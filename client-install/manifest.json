@@ -1,0 +1,84 @@
+{
+  "2015F": {
+    "scope": "references/client-install/2015F/",
+    "label": "2015F - the client installer bundle every in-window page loads: ClientInstaller.js, InstallationInstructions.js and IEMetroInstructions.js (js.rbxcdn.com/e3a913253f6cb8d64dc84ed62f8d02a7.js)",
+    "generation": "The plugin generation: Play calls Roblox.Client.WaitForRoblox, which asks the ROBLOX browser plugin (application/x-vnd-roblox-launcher) whether it is installed and, when it is not, shows #InstallationInstructions. Pages linking this same bundle hash: references/game-detail/2015F/game-pizza-20150228101148.source.html (February 28, 2015, signed out), references/forums/2015F/forum-thread-20150227215829.source.html (February 27, 2015, signed out) and references/profiles/2015F-roblox/user-1-20150114233051.source.html (January 14, 2015). The next generation's protocol-handler dialogs (#ProtocolHandlerStartingDialog, #ProtocolHandlerAreYouInstalled) first appear on March 3, 2015 with launching by protocol switched off (references/catalog/2015F/collectible-faces.source.html, data-is-protocol-handler-launch-enabled=\"False\") and stay off in June and July 2015 captures (references/badges/2015M/detail-20150610084400.source.html, references/auth-2015/login-20150727161525.source.html); so every December 2014 - February 2015 Play went through the plugin check.",
+    "files": [
+      {
+        "file": "2015F/clientinstaller-e3a913253f6cb8d64dc84ed62f8d02a7.source.js",
+        "original": "http://js.rbxcdn.com/e3a913253f6cb8d64dc84ed62f8d02a7.js",
+        "resolved": "https://web.archive.org/web/20141201045627id_/http://js.rbxcdn.com/e3a913253f6cb8d64dc84ed62f8d02a7.js",
+        "capture": "20141201045627 (content-addressed: the February 27 and 28, 2015 pages link the same name)",
+        "label": "observed (in window)",
+        "notes": [
+          "WaitForRoblox: with no plugin, InstallationInstructions.show('installation') (or 'activation' when the plugin is installed but blocked), then the hidden #downloadInstallerIFrame loads /install/setup.ashx, so the installer download starts with the dialog; Chrome and Safari also save the Play continuation in a chromeInstall cookie and #chromeInstall hash. Every 1000 ms _ontimer asks the plugin again; once it answers, the dialog hides and the game launch continues.",
+          "InstallationInstructions.show: SimpleModal with escClose, opacity 50, black overlay, minWidth and maxWidth from the image's data-modalwidth, position [50, ($(window).width() - (modalwidth - 10)) / 2]; the image's src comes from data-delaysrc (installation) or data-activationsrc (activation).",
+          "#CancelButton2 (closeBtnCircle_35h ABCloseCircle) calls Roblox.Client._onCancel: hide the dialog and stop polling.",
+          "Kept byte-exact as Wayback returned it; references/game-detail/manifest.json#2014L/behavior had fetched and discarded it."
+        ]
+      }
+    ]
+  },
+  "2014-june": {
+    "scope": "references/client-install/2014-june/",
+    "label": "2014-june - the client installer bundle June 2014's signed-in pages load (js.rbxcdn.com/a54217b65351a0bea6273548ccb0dd16.js.gzip)",
+    "generation": "The same plugin generation as 2015F. Linked by references/frame/2014-june/place-192800.source.html and the other June 20-21, 2014 signed-in cache pages (references/frame/manifest.json#2014-june), whose Play calls Roblox.Client.WaitForRoblox(function() { RobloxLaunch.RequestGame('PlaceLauncherStatusPanel', play_placeId); }).",
+    "files": [
+      {
+        "file": "2014-june/clientinstaller-a54217b65351a0bea6273548ccb0dd16.source.js.gzip",
+        "original": "https://js.rbxcdn.com/a54217b65351a0bea6273548ccb0dd16.js.gzip",
+        "resolved": "https://web.archive.org/web/20251229235601id_/https://js.rbxcdn.com/a54217b65351a0bea6273548ccb0dd16.js.gzip",
+        "capture": "20251229235601 (content-addressed: the name is the one June's pages link)",
+        "label": "observed (in window, by its name)",
+        "notes": [
+          "Served gzip-compressed under a .js.gzip name; kept as the gzip bytes. Its bundle header names clientinstaller___7ddf2f752cea84d0d6364bbc53cdf237_m with EventTracker.js, ClientInstaller.js, InstallationInstructions.js and IEMetroInstructions.js.",
+          "The same flow as February 2015's, except: InstallationInstructions.show places the modal at [20, left] (February 2015: 50); the chromeInstall resume is Chrome-only; the analytics events have no 'Plugin' category."
+        ]
+      }
+    ]
+  },
+  "images": {
+    "scope": "references/client-install/images/",
+    "label": "The #InstallationInstructions images both themes draw (static/2014/media and static/2015/media). images.rbxcdn.com names are the MD5 of their bytes, and both files match theirs.",
+    "files": [
+      {
+        "file": "images/0e5c6e93201539a0d2e72beed1590602.png",
+        "original": "http://images.rbxcdn.com/0e5c6e93201539a0d2e72beed1590602.png",
+        "resolved": "https://web.archive.org/web/20150604094130id_/http://images.rbxcdn.com/0e5c6e93201539a0d2e72beed1590602.png",
+        "size": "878x331",
+        "role": "img#win_chrome_install_img data-delaysrc, data-modalwidth=\"890\": \"How to Get Started\", 1 A window will open. Click RobloxPlayerLaunch(er), 2 Click Run, 3 Click Always run on this site, Play!",
+        "label": "observed (in window) for a Windows Chrome viewer",
+        "viewer": "The server chose the image by the visitor's browser. Signed-out Windows Chrome: references/forums/2015F/forum-thread-20150227215829.source.html (February 27, 2015) and references/profiles/2015F-roblox/user-1-20150114233051.source.html (January 14, 2015). Signed-in Windows Chrome (a free under-13 member): references/frame/2014-june/place-192800.source.html (June 20-21, 2014). The February 28, 2015 game page capture (references/game-detail/2015F) came from a non-Windows crawler: its #InstallationInstructions is empty and Roblox.Client._skip sends Play to /install/unsupported.aspx."
+      },
+      {
+        "file": "images/2af4ebb41b979e2f240378fc2fa5a517.jpg",
+        "original": "http://images.rbxcdn.com/2af4ebb41b979e2f240378fc2fa5a517.jpg",
+        "resolved": "https://web.archive.org/web/20180727033807id_/http://images.rbxcdn.com/2af4ebb41b979e2f240378fc2fa5a517.jpg",
+        "size": "869x331",
+        "role": "img#win_firefox_install_img data-delaysrc, data-modalwidth=\"879\": \"How to Get Started\", 1 A window will open. Click Save File, 2 Double-click Roblox.exe, 3 Click Run and start playing!",
+        "label": "observed (same generation): November 2014 for the 2015 theme, July 30, 2014 for the 2014 theme",
+        "viewer": "Signed-in Windows Firefox: references/friends/2014L/friends-own.source.html (on or after November 24, 2014; the November 30, 2014 site build) and references/catalog/2014/auth-november-home.source.html (November 2014). Signed-out Windows Firefox: references/renders-2014/pages/item-153059501-20140730034000.html (July 30, 2014). No in-window Firefox capture of either window was found; the markup is identical in each (same image, same data-modalwidth)."
+      }
+    ],
+    "notDrawn": [
+      "Activation images (the plugin installed but blocked), which have no Rewind counterpart: Chrome's http://images.rbxcdn.com/8ce3c169d29b75e70e7a5a59c41f29c1.jpg (460x219, June 2014 pages) and http://images.rbxcdn.com/3edc01b73bf1e1b27b83b0ab46408d2f.jpg (854x214, January-February 2015 pages); Firefox's http://images.rbxcdn.com/902418cdd45d3d443800c55cabbf21d3.jpg (672x219)."
+    ]
+  },
+  "footage": {
+    "scope": "references/client-install/footage/",
+    "label": "Footage of the install dialog in the 2015 window",
+    "files": [
+      {
+        "file": "footage/fMMdJrzlii4-storyboard3_L2-M1.jpg",
+        "video": "https://www.youtube.com/watch?v=fMMdJrzlii4 \"How to download and play ROBLOX Games - Part 1\", uploaded December 20, 2014, 5:00",
+        "original": "https://i.ytimg.com/sb/fMMdJrzlii4/storyboard3_L2/M1.jpg (YouTube's storyboard: 25 frames of 159x90, one every 1.99 s, covering 49.7 s - 99.3 s)",
+        "label": "observed (in window), low resolution",
+        "viewer": "Signed in (the Home page greets the member by name), Chrome on Windows 8 with no ROBLOX installed. The video itself could not be downloaded (YouTube answered 403), so only the storyboard was examined; extensions, zoom and translation can't be ruled out at this size.",
+        "notes": [
+          "Frames 9-10 (about 67-69 s): a game page. Frame 11 (about 71 s): an empty white modal near the top of the window over a dimmed page, the blue fixed header undimmed. Frames 12-24 (about 73-97 s): the same modal holding the three-step 'How to Get Started' image, as the served markup and images.rbxcdn.com/0e5c6e93201539a0d2e72beed1590602.png describe. The empty frame matches InstallationInstructions.js, which sets the image's src only when it shows the modal.",
+          "Agrees with the served HTML and CSS as far as the frame size shows: the modal sits near the top of the window (position 50) and the page's fixed header stays undimmed (SimpleModal's overlay at z-index 1001, the header at 1030). The overlay's opacity can't be read at this size."
+        ]
+      }
+    ]
+  }
+}

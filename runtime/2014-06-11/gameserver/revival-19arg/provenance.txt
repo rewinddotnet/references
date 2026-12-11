@@ -1,0 +1,42 @@
+What: three revival copies of one gameserver.ashx template whose ROBLOX core sits between the
+September 21, 2012 and April 10, 2015 Wayback captures (references/runtime/2014-06-11/gameserver).
+None is a ROBLOX original: no --rbxsig line, and all share revival edits.
+
+Files (retrieved 2026-11-02 with the GitHub API; found by GitHub code search for
+"Start Game Script Arguments", "maxGameInstances, injectScriptAssetID, apiKey,
+libraryRegistrationScriptAssetID = ..." and "StartGanmeSharedArgs"):
+- carly-clientstuff-2014-host.php
+  https://github.com/sdpj/carly/blob/main/ravetest2.ct8.pl/public_html/clientstuff/2014/host.php
+  blob 3e0136edf3771689764b7503ba49964ec7655b02, first commit 1bbc07f9444b 2024-09-07
+  (repo: "some of carly608's random abandoned projects"). Folder name says 2014. Contains
+  "-- SODIKM" comments (Sodikm was a revival that ran 2014-2016 clients).
+- hexagon-gameserver2013.lua
+  https://github.com/CucumberCats/Hexagon-Source-Windows/blob/master/src/routes/(rbx)/[g]ame/gameserver.ashx/gameserver2013.lua
+  blob a70b4d63d47e3b0c832445a0e726b60e58b53d77 (same blob in suush-ii/hexagon-public, first commit
+  5dd61b041599 2025-01-25). The Hexagon revival calls it its 2013 gameserver.
+- watrlabs-host.lua
+  https://github.com/watrabi/watrlabs.lol/blob/main/storage/private/lua/host.lua
+  blob 11ca31a1566cb1698aa79d6e387423820aa82115, commit ef961b15c1d7 2025-12-24 "2013".
+
+Why it is interesting: the argument list is
+  placeId, port, gameId, sleeptime, access, url, killID, deathID, timeout, machineAddress,
+  gsmInterval, gsmUrl, maxPlayers, maxSlotsUpperLimit, maxSlotsLowerLimit, maxGameInstances,
+  injectScriptAssetID, apiKey, libraryRegistrationScriptAssetID = ...
+i.e. the April 2015 list without pingTimesReportInterval, gameCode, universeId, while the
+2012 list (autosaveInterval, locationID, groupBuild, gsmAccess, servicesUrl,
+permissionsServiceUrl) is gone. It keeps 2012-only lines the 2015 capture dropped
+("-- REQUIRES: StartGanmeSharedArgs.txt", "-- REQUIRES: MonitorGameStatus.txt", the STAT prints,
+the commented FIFO / RoundRobin / SetThroughputSensitivity / __time lines, the commented
+GamePerfMonitor and reportCdn blocks, "END START GAME SHARED SCRIPT") and already has 2015
+traits (TopNErrors with ErrorComputation2 commented out, HttpPost for Knockouts/Wipeouts/PlaceVisit,
+SetAbuseReportUrl). It has none of the 2015 additions (NewBadgeServiceUrlEnabled, apiProxyUrl,
+SetUniverseId, SetVIPServerId, onlyCallGameLoadWhenInRccWithAccessKey).
+
+Revival edits common to the copies (so they share one revival ancestor, not independent ROBLOX
+copies): SetPlaceID(assetId, true); SetIsPlayerAuthenticationRequired(false);
+"InsertService:SetTrustLevel(0) -- i dont know what this does... it just works...";
+ChatFilter line commented; hard-coded url/access.
+
+Status: LEAD, not evidence. Shape fits a late-2013/2014 ROBLOX gameserver.ashx, but no signed
+ROBLOX copy and no dated pre-2015 source was found. Wayback has no 200 capture of
+gameserver.ashx between 2012-10-17 and 2015-04-10 on www.roblox.com (CDX, 2026-11-02).

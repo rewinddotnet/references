@@ -1,0 +1,38 @@
+{
+  "purpose": "Why an owner may leave a group, how the group then shows, and who may claim it. Evidence only; the served markup is compiled by scripts/compile/prepare-group-2015.mjs and scripts/compile/prepare-groups-index-2015.mjs.",
+  "inWindow": [
+    {
+      "file": "references/groups/2015F/public-states/group-20150205073355.html",
+      "date": "February 5, 2015",
+      "shows": "Tombstone Actual (gid=1001716) with no owner: the OwnershipPanel reads 'Owned By:' over an italic 'No One!' link to ../user.aspx?id= whose onclick returns false. The group itself stays up, with its emblem, description, tabs and Join Group."
+    },
+    {
+      "file": "references/groups/2015F/group-style-1.source.css",
+      "date": "February 28, 2015",
+      "shows": "The group page stylesheet defines .ClaimOwnershipPanel (2px solid black border, 2px padding, 10px bottom margin). The panel's markup and wording are not recovered."
+    },
+    {
+      "file": "references/groups/2014N-group-admin-video/manifest.json",
+      "date": "November 16, 2014 (15 days before the window) and the in-window January 2, 2015 recording in references/groups/2015J-my-groups/manifest.json",
+      "shows": "Owners' Controls include Leave Group (Executive Owner and the clan owner's views)."
+    }
+  ],
+  "donor": {
+    "file": "references/groups/2015L/groups.source.html",
+    "date": "December 2015 donor (community cache; its main stylesheet's Wayback capture is December 2, 2015)",
+    "element": "#LeaveGroupAsOwner",
+    "wording": "Warning! / You are the owner of this group.  Leaving the group will allow any Builders Club member to claim ownership. / You will lose all of the privileges of group ownership. / Continue / Cancel",
+    "why": "The only recovered statement of the claim rule and the owner's warning; no in-window source states either. The page's startup script has no opener for the modal and the Leave Group button asks the same confirm() for every member, so the server opened the warning after an owner's confirmed postback."
+  },
+  "decisions": [
+    "An owner's Leave Group asks the donor's confirm(), then shows the compiled LeaveGroupAsOwner warning; Continue removes the owner from the group and leaves it owned by no one (groups.owner_id NULL, migrations/013-ownerless-groups-and-public-funds.sql).",
+    "A group nobody owns shows 'Owned By: No One!' in the February 5, 2015 inert italic link on the group page and on My Groups; Group Admin and the audit log header read 'Owned By: No One!' as plain text.",
+    "Claiming follows the donor's 'any Builders Club member', read as an active member of the group with active Builders Club: the claimant takes the Owner role and the group's ownership, and the audit log records Change Owner to the claimant. Membership is a Rewind reading, since an owner is always a member and an approval-only group's gate should hold; a group nobody owns cannot be claimed by someone outside it. Members without Builders Club see no claim control.",
+    "The Claim Ownership control is a reconstruction: a .ClaimOwnershipPanel form holding one Controls-style button, under the left column's join controls on the group page. Its position and wording are not recovered.",
+    "Ranks below Owner keep their permissions in a group nobody owns; owner-only settings wait for a claim. No source shows an ownerless group's games or items being taken down, so they stay up, sell into group funds and run."
+  ],
+  "limits": [
+    "No in-window capture shows an owner leaving, the warning, a claim, or what a signed-in member saw on an ownerless group.",
+    "Whether 2015 required membership or Builders Club at claim time beyond the December 2015 wording is unrecovered."
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "runtime/catalog/package-preview": {
+    "purpose": "ROBLOX's blue and mint R6 clothing templates used to reconstruct the checkerboard on complete, untextured body package thumbnails.",
+    "retrievedOn": "2026-11-09",
+    "records": [
+      {
+        "file": "25251061-v1.png",
+        "source": "https://assetdelivery.roblox.com/v2/assetId/25251061/version/1",
+        "published": "2010-04-08T19:59:06Z",
+        "label": "ROBLOX TorsoOnly shirt template",
+        "note": "The version 1 model at https://assetdelivery.roblox.com/v2/assetId/25251062/version/1 names this image. The time is the image response's Last-Modified."
+      },
+      {
+        "file": "25251153-v1.png",
+        "source": "https://assetdelivery.roblox.com/v2/assetId/25251153/version/1",
+        "published": "2010-04-08T05:31:11Z",
+        "label": "ROBLOX BothLegs pants template",
+        "note": "The version 1 model at https://assetdelivery.roblox.com/v2/assetId/25251154/version/1 names this image. The time is the image response's Last-Modified."
+      }
+    ],
+    "observations": [
+      "The signed-out June 12, 2014 Robloxian 2.0 thumbnail (references/renders-2014/package/package-27112438-450d3da4-20140612095845.jpg) shows this checkerboard on the torso, arms and legs. The Man and Woman thumbnails captured September 6, 2014 show the same pattern. The April 2, 2014 Spider-Man thumbnail, named by its December 17, 2014 page, shows its costume.",
+      "The lower panels of BothLegs match the corresponding panels of ROBLOX's April 8, 2010 RightArm (https://assetdelivery.roblox.com/v2/assetId/25251070/version/1) and LeftArm (https://assetdelivery.roblox.com/v2/assetId/25251080/version/1) shirt templates pixel for pixel. Rewind combines those panels with the upper TorsoOnly panel when serving the preview shirt.",
+      "2015 donor: June 12, 2014. The February 7, 2015 Robloxian 2.0 page (references/renders-2014/pages/item-27112438-20150207094840.html) names CDN hash 1814c3018fd53f21b2f40c254fa99ebd. Wayback returned 404 for that image and the 2015 rendering of this pattern is unverified."
+    ]
+  },
+  "thumbnail-scripts": {
+    "subject": "ROBLOX thumbnail scripts (oldest recovered set) and thumbnails ROBLOX served in December 2014-2015, for Rewind render parity",
+    "retrievedOn": "2026-10-27",
+    "sources": {
+      "scripts": "GitHub InnitGroup/syntaxsource syntaxgameserver/RCCService2018/internalscripts/thumbnails (committed 2024-02-22), matching Intelinsidecom/Roblox-Webserver Arbiter/Scripts. ROBLOX code from 2017-2018 RCCService packages (v1.0.x headers, no profiling checkpoints, fast flags or R15); no 2014-2015 copy survives anywhere searched, including the Wayback Machine.",
+      "period": "Wayback captures of www.roblox.com/Game/Tools/ThumbnailAsset.ashx and Thumbs/*.ashx, whose redirects name hash-addressed t*.rbxcdn.com images (same bytes whenever captured)."
+    },
+    "observations": [
+      "Model v1.0.1 parents each loaded object to workspace and calls Click(fileExtension, x, y, true). On RCC 0.206 this gives the same image as Rewind's catalog-model wrapper (identical framing on eight Stamper set models, October 27, 2026).",
+      "Hat v1.0.1 and Gear v1.0.2 parent the item to workspace with no camera and call Click(fileExtension, x, y, true, true), the cropped capture. The 2014-2015 gear and hat thumbnails here show that framing; Rewind's computed front-left camera drew gear small and turned.",
+      "Avatar v1.0.1 and Place v1.0.2 match Rewind's avatar and place recipes; the period avatar thumbnails show the same uncropped full-body framing."
+    ],
+    "decisions": [
+      "Hats, hair and gear render as Hat and Gear do: no computed camera, Click(..., true, true). An authored ThumbnailCamera is still honored.",
+      "Models, meshes, heads, shirts, pants, avatars, headshots and places keep their recipes in this comparison."
+    ],
+    "scripts": [
+      {
+        "file": "scripts/Avatar.source.lua",
+        "header": "-- Avatar v1.0.1"
+      },
+      {
+        "file": "scripts/Closeup.source.lua",
+        "header": "-- Closeup v1.0.3"
+      },
+      {
+        "file": "scripts/Decal.source.lua",
+        "header": "-- Decal v1.0.2"
+      },
+      {
+        "file": "scripts/Gear.source.lua",
+        "header": "-- Gear v1.0.2"
+      },
+      {
+        "file": "scripts/Hat.source.lua",
+        "header": "-- Hat v1.0.1"
+      },
+      {
+        "file": "scripts/Head.source.lua",
+        "header": "-- Head v1.0.1"
+      },
+      {
+        "file": "scripts/Mesh.source.lua",
+        "header": "-- Mesh v1.0.1"
+      },
+      {
+        "file": "scripts/Model.source.lua",
+        "header": "-- Model v1.0.1"
+      },
+      {
+        "file": "scripts/Pants.source.lua",
+        "header": "-- Pants v1.0.1"
+      },
+      {
+        "file": "scripts/Place.source.lua",
+        "header": "-- Place v1.0.2"
+      },
+      {
+        "file": "scripts/Shirt.source.lua",
+        "header": "-- Shirt v1.0.1"
+      }
+    ],
+    "period": [
+      {
+        "file": "period/avatar100-1_100x100_20141204061129.png",
+        "request": "www.roblox.com/Thumbs/Avatar.ashx (a player avatar; account omitted)",
+        "requestCapturedAt": "20141204061129",
+        "image": "http://t0.rbxcdn.com/c482d3d8a7a3c962da40822f32343dc6",
+        "imageCapturedAt": "20141204061129"
+      },
+      {
+        "file": "period/avatar100-2_100x100_20141214005858.png",
+        "request": "www.roblox.com/Thumbs/Avatar.ashx (a player avatar; account omitted)",
+        "requestCapturedAt": "20141214005857",
+        "image": "http://t1.rbxcdn.com/4cec10b7d2ff56497b80b5fed6b2521f",
+        "imageCapturedAt": "20141214005858"
+      },
+      {
+        "file": "period/avatar150x200-1_150x200_20150123175632.png",
+        "request": "www.roblox.com/Thumbs/Avatar.ashx (a player avatar; account omitted)",
+        "requestCapturedAt": "20150103161159",
+        "image": "http://t1.rbxcdn.com/332e56f8a3ea7e0edce70ec67155e6da",
+        "imageCapturedAt": "20150123175632"
+      },
+      {
+        "file": "period/avatar150x200-2_150x200_20150123124837.png",
+        "request": "www.roblox.com/Thumbs/Avatar.ashx (a player avatar; account omitted)",
+        "requestCapturedAt": "20150103143418",
+        "image": "http://t7.rbxcdn.com/ce40904330f4b34f9aa28080db8e4a65",
+        "imageCapturedAt": "20150123124837"
+      },
+      {
+        "file": "period/gear-116040807_420x420_20141217223522.png",
+        "request": "http://www.roblox.com:80/Game/Tools/ThumbnailAsset.ashx?aid=116040807&fmt=png&wd=420&ht=420",
+        "requestCapturedAt": "20150113081631",
+        "image": "http://t3.rbxcdn.com/84df0c615405b3e3875d8e387370bb5c",
+        "imageCapturedAt": "20141217223522"
+      },
+      {
+        "file": "period/gear-116040828_420x420_20141217223522.png",
+        "request": "http://www.roblox.com:80/Game/Tools/ThumbnailAsset.ashx?aid=116040828&fmt=png&wd=420&ht=420",
+        "requestCapturedAt": "20150109022811",
+        "image": "http://t7.rbxcdn.com/5f9259afe6148ddad5d14c7310300ac3",
+        "imageCapturedAt": "20141217223522"
+      },
+      {
+        "file": "period/gear-122278276_420x420_20151105012123.png",
+        "request": "http://www.roblox.com/Thumbs/Asset.ashx?width=420&height=420&assetId=122278276",
+        "requestCapturedAt": "20151105012123",
+        "image": "http://t4.rbxcdn.com/8a977143b86671473405e5540f785aa5",
+        "imageCapturedAt": "20151105012123"
+      },
+      {
+        "file": "period/tshirt-1028595_420x420_20150302044951.png",
+        "request": "http://www.roblox.com/Bloxxer-item?id=1028595",
+        "requestCapturedAt": "20150227184801",
+        "image": "http://t3.rbxcdn.com/4913caf8be595603fd7ea7017161350d",
+        "imageCapturedAt": "20150302044951",
+        "note": "Signed-out February 27, 2015 item page (references/catalog-item/2015F-prices/bloxxer-20150227184801.source.html) names this exact CDN hash. Its March 2, 2015 donor is a flat blue-outlined white T-shirt with the uploaded graphic centered. The May 23 and June 19, 2014 signed-in T-Shirts wardrobe recordings (references/character/2014F-tshirt-wardrobe) show the same treatment across several items. Rewind traces the outline and centers the approved graphic, keeping its proportions. The period compositor and its exact scaling rules are unverified."
+      },
+      {
+        "file": "period/hat-1073690_420x420_20150410135223.png",
+        "request": "http://www.roblox.com:80/Game/Tools/ThumbnailAsset.ashx?aid=1073690&fmt=png&wd=420&ht=420",
+        "requestCapturedAt": "20150329055409",
+        "image": "http://t3.rbxcdn.com/8e0881bdc22d713f7bb1708811366cf5",
+        "imageCapturedAt": "20150410135223"
+      }
+    ]
+  }
+}

@@ -1,0 +1,495 @@
+{
+  "2014F-customization": {
+    "title": "ROBLOX Help and Tips #2 | Character Customization |",
+    "channel": "TheRobloxer",
+    "uploadDate": "20140614",
+    "viewer": "Signed-in desktop browser",
+    "source": "Original YouTube storyboard sheets. Cell is zero-based, left to right then down. Times approximate the sampled scene.",
+    "tileWidth": 240,
+    "tileHeight": 180,
+    "columns": 3,
+    "frames": [
+      {
+        "file": "mu3x4kVwT10-storyboard-0.jpg",
+        "cell": 0,
+        "secondsApprox": 0,
+        "url": "https://www.youtube.com/watch?v=mu3x4kVwT10&t=0s",
+        "shows": "Character Customizer with Avatar at left and Wardrobe and Outfits at right. No 3D toggle is visible."
+      },
+      {
+        "file": "mu3x4kVwT10-storyboard-0.jpg",
+        "cell": 4,
+        "secondsApprox": 20,
+        "url": "https://www.youtube.com/watch?v=mu3x4kVwT10&t=20s",
+        "shows": "Scrolling below the avatar reveals Avatar Colors on the left and Currently Wearing on the right."
+      }
+    ],
+    "note": "Cross-check the dated June profile markup and the July 17 developer forum discussion of the newly available native 3D thumbnails."
+  },
+  "2014F-tshirt-wardrobe": {
+    "scope": "June 19, 2014 T-Shirts wardrobe and body-color chooser",
+    "dateBasis": "YouTube publication date. Frame times are offsets in the downloaded stream. Frames are decoded at native stream resolution without cropping or rescaling.",
+    "sources": [
+      {
+        "id": "saY_UGCWNd8",
+        "title": "Roblox how to make a transparent T-Shirt 2014",
+        "channel": "Sparky The Gamer",
+        "published": "2014-06-19",
+        "viewer": "Signed-in desktop member with a blue BC badge visible beneath the avatar; T-Shirts selected. Taskbar reads June 19, 2014.",
+        "video": "https://www.youtube.com/watch?v=saY_UGCWNd8",
+        "decodedStream": {
+          "width": 900,
+          "height": 720
+        },
+        "frames": [
+          {
+            "seconds": 179,
+            "shows": "T-Shirts is selected. Shop | Create appears under the categories. Wear and Remove controls, Avatar Colors and Choose a Body Color are visible. The viewer is using the palette.",
+            "file": "saY_UGCWNd8-179.png",
+            "url": "https://www.youtube.com/watch?v=saY_UGCWNd8&t=179s"
+          }
+        ]
+      },
+      {
+        "id": "_4dd7UolcnA",
+        "title": "ROBLOX How to make your own  T-Shirt (NON BC)",
+        "channel": "YellowDalashy30",
+        "published": "2014-05-23",
+        "video": "https://www.youtube.com/watch?v=_4dd7UolcnA",
+        "viewer": "Signed-in desktop viewer demonstrating non-BC T-shirt creation. No membership badge is visible beneath the avatar.",
+        "frames": [
+          {
+            "seconds": 24,
+            "file": "_4dd7UolcnA-24.png",
+            "shows": "With T-Shirts selected the pointer is over Create, next to Shop.",
+            "url": "https://www.youtube.com/watch?v=_4dd7UolcnA&t=24s"
+          },
+          {
+            "seconds": 34,
+            "file": "_4dd7UolcnA-34.png",
+            "shows": "Following Create loads /develop?View=2 with T-Shirts selected, the image chooser, T-Shirt Name and Upload.",
+            "url": "https://www.youtube.com/watch?v=_4dd7UolcnA&t=34s"
+          }
+        ],
+        "decodedStream": {
+          "width": 640,
+          "height": 360
+        }
+      }
+    ],
+    "rewindComparison": [
+      "The 2014 T-Shirts category links Create to /develop?View=2. The mid-2014 saved document showing Shop alone has Hats selected."
+    ],
+    "limits": [
+      "May 23 shows the non-BC T-shirt link and its destination; June 19 shows the BC T-shirt link. These recordings do not establish Create links for other wardrobe categories."
+    ]
+  },
+  "2014M": {
+    "scope": "references/character/2014M/",
+    "label": "2014M · authenticated Change Character page from the Hamblox \"random pages\" collection (labelled donor, not in-window evidence)",
+    "records": [
+      {
+        "key": "character-page",
+        "role": "Signed-in \"ROBLOX - Change Character\" page (Character Customizer)",
+        "requested": "https://archive.hamblo.xyz/Unsorted/random%20pages/2014M_My_Character_EN.html",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/random%20pages/2014M_My_Character_EN.html",
+        "capture": "Mid-2014 per the collection label; copyright 2014. Main stylesheet main___be967d1b0b5ea4a8f7f97f7e9a4c080f_m.css is not otherwise dated in this repository.",
+        "file": "character.source.html",
+        "notes": [
+          "Content structure matches the December 2015 donor (references/character/2015L): 56 of 57 element ids inside .MyRobloxContainer. Differences: the outfit prompt reads \"Create a few Outfits!\" (December 2015: \"Make some outfits!\"), there is no \"Create\" link beside Shop, and an \"Enable 3D\" toggle plus OK dialog are present.",
+          "This file is a browser-saved DOM snapshot, not the raw server response: an analytics script tag is injected, inline styles are browser-normalized (colours as rgb()), and the 3D toggle carries its script-applied label and visibility. The compiler restores the server-rendered empty 3D toggle and reads rgb() colours.",
+          "Chosen over the December 2015 donor under the older-donor policy in AGENTS.md. Its own linked page stylesheet (page-css below) styles it; the site-wide main stylesheet is the in-window February 26, 2015 response.",
+          "The page shows one real player's outfit and wardrobe. They are evidence only and are never rendered."
+        ],
+        "status": "added 2026-09-22"
+      },
+      {
+        "key": "page-css",
+        "role": "Character page stylesheet linked by this document: Character.css, Outfits.css, Notifications.css and Navigation.css",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___2ad765c3e4926df9c25fa00b92677eed_m.css",
+        "requested": "https://web.archive.org/web/20251230042559id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___2ad765c3e4926df9c25fa00b92677eed_m.css",
+        "alternativeCapture": "https://web.archive.org/web/20230508080229id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___2ad765c3e4926df9c25fa00b92677eed_m.css",
+        "capture": "Content-addressed URL linked by the mid-2014 document. Wayback replays from May 8, 2023 and December 30, 2025 are byte-identical; no 2014 or 2015 capture of this URL exists, so the linkage date is the document. The same document's main stylesheet was captured July 15, 2014.",
+        "file": "page.source.css",
+        "notes": [
+          "Rule-by-rule, its Character.css and Outfits.css match the December 2015 page stylesheet except four rules: here .AttireCategory is 60px tall with no 10px selector margins or 2em line height, which is the compact category block of the January 25, 2015 recording and March 31, 2015 screenshot (references/character/2015J-clothing, references/character/early-2015)."
+        ],
+        "status": "added 2026-10-16"
+      }
+    ]
+  },
+  "2014M-outfit-dialogs": {
+    "scope": "Original outfit dialog configuration from the mid-2014 Character donor generation; newly recovered content-addressed JavaScript replayed in December 2025. Disclosed reconstruction evidence, not in-window JavaScript or pixel geometry.",
+    "sources": [
+      {
+        "original": "https://js.rbxcdn.com/57175e3b3622b8402395dc0652cee2b9.js.gzip",
+        "requested": "https://web.archive.org/web/20150201000000id_/https://js.rbxcdn.com/57175e3b3622b8402395dc0652cee2b9.js.gzip",
+        "resolved": "https://web.archive.org/web/20251230042531id_/https://js.rbxcdn.com/57175e3b3622b8402395dc0652cee2b9.js.gzip",
+        "replayCapture": "2025-12-30T04:25:31Z",
+        "retrievedAt": "2026-10-13T04:39:39.594Z",
+        "status": 200,
+        "role": "Unmodified Character page bundle containing Outfits.js and GenericConfirmation.js; inert provenance only",
+        "directCdnCorroboration": {
+          "url": "https://js.rbxcdn.com/57175e3b3622b8402395dc0652cee2b9.js.gzip",
+          "resolved": "https://js.rbxcdn.com/57175e3b3622b8402395dc0652cee2b9.js.gzip",
+          "status": 200,
+          "retrievedAt": "2026-10-13T04:38:31.179Z"
+        }
+      }
+    ],
+    "linkedDocument": {
+      "file": "../2014M/character.source.html",
+      "dateBasis": "Mid-2014 per the collection label; copyright 2014. Main stylesheet main___be967d1b0b5ea4a8f7f97f7e9a4c080f_m.css is not otherwise dated in this repository.",
+      "requested": "https://archive.hamblo.xyz/Unsorted/random%20pages/2014M_My_Character_EN.html",
+      "sourceManifest": "../2014M/manifest.json"
+    },
+    "styles": [
+      {
+        "file": "../2015L/main.source.css",
+        "dateBasis": "December 2, 2015 Wayback capture linked by the December 2015 Character donor; existing compatible style donor, not stylesheet linked by the mid-2014 document."
+      },
+      {
+        "file": "../2015L/page.source.css",
+        "dateBasis": "Content-addressed stylesheet linked by the December 2015 donor, replayed December 30, 2025; original December 2015 capture day unverified."
+      }
+    ],
+    "observations": [
+      "Create supplies the current avatar thumbnail. Rename, Delete and Update supply the selected saved outfit thumbnail. GenericConfirmation removes noImage whenever imageUrl is supplied.",
+      "Create and Rename body markup is a paragraph followed by a table centered with margin:auto; the label has form-label and the input has outfitNameTextBox text-box text-box-large. Rename starts with an empty field; this script does not prefill the previous name.",
+      "Confirmation controls use btn-large. Create and Update explicitly choose blue (btn-neutral); Delete explicitly chooses green (btn-primary). Rename inherits the default blue, and Cancel inherits gray (btn-negative).",
+      "Create and Update request xToCancel:true. Rename and Delete use the default false, which hides the close icon. All four use dismissable:true, permitting Escape and backdrop dismissal.",
+      "The existing donor confirmation markup supplies ImageContainer and GenericModalImage beside Message, with smallModal and unifiedModal classes. GenericConfirmation uses an 80-percent black backdrop.",
+      "The older resource strings capitalize Outfit and Character within the dialog sentences. The December 2015 strings use lowercase; this is a donor generation difference, not independently established January copy.",
+      "The compatible December 2015 styles constrain ImageContainer to 110 by 110 and GenericModalImage to at most 110 by 110. text-box-large supplies height25, line-height24 and font-size13; the older script does not specify a field width or maximum name length."
+    ],
+    "adaptation": [
+      "Rewind uses the coherent older dialog anatomy, button classes and resource copy as a disclosed reconstruction. It does not execute this bundle. Native Svelte handlers preserve the existing local submit, name validation, focus restoration and keyboard/modal behavior.",
+      "The application name length limit remains 50 and names remain required for Create/Rename; the original backend limits are unknown. Local image helpers and immutable saved-outfit CDN content replace Roblox thumbnail URLs.",
+      "The canonical simplemodal-container class exposes the already compiled donor box sizing and confirmation button rules. Responsive containment remains a local adaptation rather than original mobile evidence.",
+      "Native button elements receive the captured confirmation anchors' 6px right margin. On narrow screens the thumbnail stacks above the message to keep the local dialog contained; no original mobile geometry is inferred."
+    ],
+    "limits": [
+      "The authenticated HTML is a browser-saved community snapshot labelled mid-2014. Its exact capture time, browser zoom and absence of extensions are unverified. The original script URL is present in those preserved bytes.",
+      "The requested February 2015 replay resolved to December 30, 2025. No 2014–2016 200 capture appeared in the focused CDX query. Content-hash linkage plus equality to current first-party CDN bytes supports bundle identity, not an independently dated in-window implementation.",
+      "The bundle is raw executable historical source preserved only as inert text; it is neither imported nor served as active application JavaScript.",
+      "No new exact whole-page, dialog geometry, membership gate or January–March rollout claim is made. December 2015 CSS remains an explicitly later compatible donor."
+    ]
+  },
+  "2015J-clothing": {
+    "scope": "January 25, 2015 published Character wardrobe video: category-specific Shop and Create captions; in-window evidence for visible anatomy, not exact CSS geometry",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=dreVMSU-fLA",
+      "id": "dreVMSU-fLA",
+      "title": "ROBLOX - How to make your character look cool[BOYS]",
+      "publishedAt": "2015-01-25T12:34:43-08:00",
+      "publishedAtUtc": "2015-01-25T20:34:43Z",
+      "uploadDate": "2015-01-25T12:34:43-08:00",
+      "metadataDurationSeconds": 600,
+      "watchRetrievedAt": "2026-10-13T03:19:57.482Z",
+      "watchStatus": 200,
+      "dateBasis": "The preserved current original watch response supplies microformat.playerMicroformatRenderer.publishDate and uploadDate. This verifies the publication date; the original screen-recording exposure time and any subsequent video edits are not independently established."
+    },
+    "observations": [
+      "At decoded mediaTime 78.033333 seconds, T-Shirts is selected and the category row clearly shows Shop | Create. Eight wardrobe cards have blue Wear controls, and Currently Wearing has blue Remove controls.",
+      "At decoded mediaTime 157.8 seconds, Hats is selected and the category row shows Shop alone. Currently Wearing is empty and reads You are not wearing any items from your wardrobe.",
+      "The same empty Currently Wearing state puts the caption above First Previous Next Last, with no numeric page 1. The empty selected-category Wardrobe state is not shown.",
+      "Both frames show the Avatar preview, Enable 3D, redraw copy, Avatar Colors, Wardrobe/Outfits tabs and Party panel. These corroborate existing page anatomy; they do not establish popup contents or saved-outfit controls.",
+      "The mid-2014 HTML donor in references/character/2014M has Hats selected. Its Shop-only row is a selected-category state and does not demonstrate that clothing Create was absent in that generation.",
+      "The directory-labelled December 2015 HTML donor in references/character/2015L has T-Shirts selected and contains Shop | Create, with Shop pointing to http://www.roblox.com/catalog/ and Create pointing to http://www.roblox.com/My/ContentBuilder.aspx?ContentType=2. This later donor supplies link markup and destination only; the January 25, 2015 video independently establishes the visible T-Shirts caption."
+    ],
+    "adaptation": [
+      "Show Create for T-Shirts using Rewind’s existing clothing upload route. Preserve Shop alone on Hats and other non-clothing wardrobe categories.",
+      "Shirts and Pants use the same Create shortcut as a consistent clothing-workflow adaptation to existing local upload routes. These two selected-category captions and original destinations are not directly witnessed in the preserved frames.",
+      "Rewind creator uploads are free by project policy, including Shirts and Pants. No historical Builders Club creation gate is introduced.",
+      "Shop retains the plain catalog destination from the original selected T-Shirts donor; no matching-category filter is inferred.",
+      "Empty Currently Wearing uses the January wording and nonnumeric pager. The div.NoResults tag/class and centered zero-padding, 40px line-height styling are reconstructed from the December 2015 donor stylesheet, not recovered January DOM. Empty Wardrobe presentation is unchanged because these sources do not show it."
+    ],
+    "captureMethod": "Headless Edge with Puppeteer loads the public source video at the requested start, verifies the 600-second video and video id, waits for a decoded requestVideoFrameCallback, records currentTime and mediaTime, pauses, and screenshots the video element at its current displayed size. The requested start differs from the actual decoded frame because playback advances during startup. PNG dimensions describe image space; native video dimensions describe the delivered decoded stream. Neither is a certified mapping to original website CSS pixels.",
+    "frames": [
+      {
+        "file": "dreVMSU-fLA-70.png",
+        "requestedTime": 70,
+        "currentTime": 78.042777,
+        "mediaTime": 78.033333,
+        "videoWidth": 842,
+        "videoHeight": 480,
+        "duration": 600.0732879818594,
+        "readyState": 4,
+        "seeking": false,
+        "error": null,
+        "capturedAt": "2026-10-13T03:28:31.465Z",
+        "source": "https://www.youtube.com/watch?v=dreVMSU-fLA&t=70s",
+        "viewport": [
+          1600,
+          900
+        ],
+        "nativeDecodedDimensions": [
+          842,
+          480
+        ],
+        "displayedPngDimensions": [
+          1168,
+          666
+        ]
+      },
+      {
+        "file": "dreVMSU-fLA-150.png",
+        "requestedTime": 150,
+        "currentTime": 157.82208,
+        "mediaTime": 157.8,
+        "videoWidth": 842,
+        "videoHeight": 480,
+        "duration": 600.0732879818594,
+        "readyState": 4,
+        "seeking": false,
+        "error": null,
+        "capturedAt": "2026-10-13T03:30:37.046Z",
+        "source": "https://www.youtube.com/watch?v=dreVMSU-fLA&t=150s",
+        "viewport": [
+          1600,
+          900
+        ],
+        "nativeDecodedDimensions": [
+          842,
+          480
+        ],
+        "displayedPngDimensions": [
+          1112,
+          634
+        ]
+      }
+    ],
+    "limits": [
+      "The watch HTML is a current response, not a recovered 2015 watch response. Publication metadata does not certify that the original upload has never been edited.",
+      "The compressed decoded video is 842 × 480. The two screenshots have different displayed player dimensions and include the modern player element’s rounded clipping. These PNGs are derived capture artifacts, not original video files or original browser screenshots.",
+      "The recording is cropped, lacks complete original browser chrome and viewport metadata, and displays a Bandicam watermark. A partial dark toolbar appears at the first frame’s right edge. Browser zoom, extension absence and the toolbar’s effects are unknown.",
+      "Only visible category captions and anatomy are accepted. No exact font, weight, color, spacing, dimensions, hover, popup or responsive behavior is certified.",
+      "Account names, avatars, items, item counts, colors and Party state are source content only and never live application fixtures.",
+      "The preserved watch HTML contains raw scripts for provenance only; it remains inert and is not executed or served as application content."
+    ],
+    "sources": [
+      {
+        "file": "dreVMSU-fLA-70.png",
+        "width": 1168,
+        "height": 666,
+        "role": "Derived PNG of a paused decoded video frame at its displayed player size; preserved unchanged after capture"
+      },
+      {
+        "file": "dreVMSU-fLA-150.png",
+        "width": 1112,
+        "height": 634,
+        "role": "Derived PNG of a paused decoded video frame at its displayed player size; preserved unchanged after capture"
+      }
+    ]
+  },
+  "2015L": {
+    "label": "Pre-August 2015 Character · December implementation donor (exact day unverified)",
+    "classification": "Community cache of the signed-in /my/character.aspx document. The public Wayback index has no 200 capture of the authenticated page for any month of 2015, only 302 redirects. The document links content-hash stylesheets; the main CSS also links to a Wayback capture dated 2015-12-02 and to the accepted December catalog generation. Archived inventory, worn items, avatar thumbnail and account identity are evidence, never application state.",
+    "sources": [
+      {
+        "key": "document-december",
+        "label": "December 2015 directory-labelled authenticated character.htm (Avatar - ROBLOX)",
+        "original": "http://www.roblox.com/my/character.aspx",
+        "requested": "https://archive.hamblo.xyz/Unsorted/2015L%20cache/notevenfoundDec2015html%20-%20sorted/character.htm",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2015L%20cache/notevenfoundDec2015html%20-%20sorted/character.htm",
+        "dateEvidence": "The cache directory is labelled 2015L / notevenfoundDec2015html. The document links main___7000c43d73500e63554d81258494fa21_m.css, whose Wayback capture is 20151202053145 and which is the same main CSS linked by the accepted December 2015 authenticated catalog capture (references/catalog/2015/auth-december-catalog.source.html). Exact capture day is unverified; no public Wayback 200 capture of this document exists.",
+        "resolvedBasis": "Content-hash stylesheet linkage to a Wayback capture dated 2015-12-02 and to the accepted December catalog generation. Directory label is evidence of month, not a verified day.",
+        "status": "existing",
+        "type": "text/html",
+        "role": "primary document: authenticated Character Customizer default state",
+        "authenticated": true,
+        "mirrorNote": "The mirror injects a live static.cloudflareinsights.com beacon script into responses on some fetches. The preserved bytes are the beacon-free response; a second fetch of the same URL differed only by that trailing modern script. Once preserved, the hash check keeps the reference stable.",
+        "file": "character.source.html"
+      }
+    ],
+    "styles": [
+      {
+        "key": "page-css",
+        "label": "2015L · page___7a27dc130118fdc2c185a6a1a3db1c2f_m.css",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___7a27dc130118fdc2c185a6a1a3db1c2f_m.css",
+        "requested": "https://web.archive.org/web/20251230041446id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___7a27dc130118fdc2c185a6a1a3db1c2f_m.css",
+        "resolved": "2025-12-30 04:14:46",
+        "resolvedBasis": "Content-addressed URL linked by the December 2015 document. Wayback captured the content-hash URL in 2025 and 2026; both responses are byte-identical, which is consistent with the content hash. No 2015 Wayback capture of this URL exists; the linkage date is the document.",
+        "alternativeCapture": "20260310163748",
+        "role": "character page stylesheet linked by the primary document",
+        "file": "page.source.css",
+        "status": "existing"
+      },
+      {
+        "key": "main-css",
+        "label": "2015L · main___7000c43d73500e63554d81258494fa21_m.css",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7000c43d73500e63554d81258494fa21_m.css",
+        "requested": "https://web.archive.org/web/20151202053145id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7000c43d73500e63554d81258494fa21_m.css",
+        "resolved": "2015-12-02 05:31:45",
+        "role": "site main stylesheet linked by the primary document; the same bytes already preserved by the December catalog item captures",
+        "existing": "references/catalog-item/2015/main-7000c43d.source.css",
+        "file": "main.source.css",
+        "status": "existing"
+      }
+    ],
+    "media": [
+      {
+        "original": "http://www.roblox.com/images/NextStyleGuide/navigation_12072015.svg",
+        "capture": "20151209053418",
+        "resolved": "https://web.archive.org/web/20151209053418id_/http://www.roblox.com/images/NextStyleGuide/navigation_12072015.svg",
+        "status": 200,
+        "timestamp": "20151209053418",
+        "file": "media/b82a790fbd391776-navigation_12072015.svg",
+        "path": "/archive/2015/character-media/navigation_12072015.svg"
+      },
+      {
+        "original": "http://www.roblox.com/images/NextStyleGuide/generic_07072015.svg",
+        "capture": "20150717041604",
+        "resolved": "https://web.archive.org/web/20150717041604id_/http://www.roblox.com/images/NextStyleGuide/generic_07072015.svg",
+        "status": 200,
+        "timestamp": "20150717041604",
+        "file": "media/2e8b817a3803932e-generic_07072015.svg",
+        "path": "/archive/2015/character-media/generic_07072015.svg"
+      },
+      {
+        "original": "http://www.roblox.com/images/Badges/roblox_badges.svg",
+        "capture": "20151120041519",
+        "resolved": "https://web.archive.org/web/20151120041519id_/http://www.roblox.com/images/Badges/roblox_badges.svg",
+        "status": 200,
+        "timestamp": "20151120041519",
+        "file": "media/a558abeedb6e8320-roblox_badges.svg",
+        "path": "/archive/2015/character-media/roblox_badges.svg"
+      },
+      {
+        "original": "http://www.roblox.com/images/Home/friendsstatus.svg",
+        "capture": "20150808051112",
+        "resolved": "https://web.archive.org/web/20150808051112id_/http://www.roblox.com/images/Home/friendsstatus.svg",
+        "status": 200,
+        "timestamp": "20150808051112",
+        "file": "media/50bbe065c21f9b4d-friendsstatus.svg",
+        "path": "/archive/2015/character-media/friendsstatus.svg"
+      },
+      {
+        "original": "http://www.roblox.com/images/NextStyleGuide/negative_08272015.svg",
+        "capture": "20151027010557",
+        "resolved": "https://web.archive.org/web/20151027010557id_/http://www.roblox.com/images/NextStyleGuide/negative_08272015.svg",
+        "status": 200,
+        "timestamp": "20151027010557",
+        "file": "media/01bc468adb3acba7-negative_08272015.svg",
+        "path": "/archive/2015/character-media/negative_08272015.svg"
+      },
+      {
+        "original": "http://www.roblox.com/images/Icons/charts.svg",
+        "capture": "20150808051118",
+        "resolved": "https://web.archive.org/web/20150808051118id_/http://www.roblox.com/images/Icons/charts.svg",
+        "status": 200,
+        "timestamp": "20150808051118",
+        "file": "media/d6d7faf52ff004ec-charts.svg",
+        "path": "/archive/2015/character-media/charts.svg"
+      },
+      {
+        "original": "http://www.roblox.com/images/Logo/logo_R.svg",
+        "capture": "20151030021011",
+        "resolved": "https://web.archive.org/web/20151030021011id_/http://www.roblox.com/images/Logo/logo_R.svg",
+        "status": 200,
+        "timestamp": "20151030021011",
+        "file": "media/938f24b371e9161e-logo_R.svg",
+        "path": "/archive/2015/character-media/logo_R.svg"
+      },
+      {
+        "original": "http://www.roblox.com/images/Logo/roblox_logo.svg",
+        "capture": "20151030021011",
+        "resolved": "https://web.archive.org/web/20151030021011id_/http://www.roblox.com/images/Logo/roblox_logo.svg",
+        "status": 200,
+        "timestamp": "20151030021011",
+        "file": "media/ad1ac37839c458d6-roblox_logo.svg",
+        "path": "/archive/2015/character-media/roblox_logo.svg"
+      },
+      {
+        "original": "http://www.roblox.com/images/Chat/partychrome_11032015.svg",
+        "capture": null,
+        "resolved": null,
+        "status": null,
+        "error": "No 200 capture at or before 2017 for http://www.roblox.com/images/Chat/partychrome_11032015.svg"
+      },
+      {
+        "original": "http://www.roblox.com/images/Shop/combo.png",
+        "capture": "20151125201659",
+        "resolved": "https://web.archive.org/web/20151125201659id_/http://www.roblox.com/images/Shop/combo.png",
+        "status": 200,
+        "timestamp": "20151125201659",
+        "file": "media/274e339de8adeafd-combo.png",
+        "path": "/archive/2015/character-media/combo.png"
+      },
+      {
+        "original": "http://images.rbxcdn.com/ec4e85b0c4396cf753a06fade0a8d8af.gif",
+        "capture": "20130806180812",
+        "resolved": "https://web.archive.org/web/20130806180812id_/http://images.rbxcdn.com/ec4e85b0c4396cf753a06fade0a8d8af.gif",
+        "status": 200,
+        "timestamp": "20130806180812",
+        "file": "media/31ad867fe7f53c1a-ec4e85b0c4396cf753a06fade0a8d8af.gif",
+        "path": "/archive/2015/character-media/ec4e85b0c4396cf753a06fade0a8d8af.gif"
+      }
+    ],
+    "cdx": "wayback-character-cdx.json",
+    "gaps": [
+      "Public Wayback index holds no 200 capture of /My/Character.aspx for 2015; only 302 sign-in redirects. The document comes from a community December cache and its exact capture day is unverified.",
+      "The page stylesheet is content-addressed; its only Wayback captures are 2025 and 2026 and are byte-identical. Content-hash linkage to the December 2015 document is the dating evidence.",
+      "The captured page contains only the default Wardrobe tab with T-Shirts selected. No avatar-type, scale, advanced or classic state exists in the capture; none is reconstructed. The six body-colour popups exist in hidden modal markup only; their open presentation depends on archived SimpleModal JavaScript that is not executed.",
+      "Archived item thumbnails, the avatar preview and the account identity are other people’s records. Served content comes from PostgreSQL.",
+      "Stylesheet-support media with no resolved capture: http://www.roblox.com/images/Chat/partychrome_11032015.svg (No 200 capture at or before 2017 for http://www.roblox.com/images/Chat/partychrome_11032015.svg)"
+    ]
+  },
+  "early-2015": {
+    "reviewed": "2026-09-20",
+    "window": {
+      "from": "2014-12-01",
+      "through": "2015-03-31"
+    },
+    "records": [
+      {
+        "file": "topic-14075.json",
+        "url": "https://devforum.roblox.com/t/14075.json",
+        "title": "Search bar for the Character page",
+        "postedAt": "2015-03-31T22:41:47.000Z",
+        "updatedAt": "2024-10-27T21:38:15.034Z",
+        "scope": "March 31 discussion and retained wardrobe screenshot: two category rows, two rows of four cards, repeated Limited copies, Shop alone for Hats, five-number pager, preview/redraw and Enable 3D. No wardrobe search. The post was updated in 2024; public revision history is unavailable. This is a screenshot associated with the dated discussion, not independently timestamped image bytes."
+      },
+      {
+        "file": "topic-13302.json",
+        "url": "https://devforum.roblox.com/t/13302.json",
+        "title": "[RESOLVED] Some of the 3D Thumbnail .obj files for characters are loading backwards?",
+        "postedAt": "2015-02-28T08:27:37.000Z",
+        "updatedAt": "2015-10-25T22:14:30.768Z",
+        "scope": "February 28 discussion establishes character OBJ thumbnail export existed. The report concerns a third-party converter, so its program UI is excluded."
+      },
+      {
+        "file": "topic-7257.json",
+        "url": "https://devforum.roblox.com/t/7257.json",
+        "title": "[RDR] - Not a game but an application",
+        "postedAt": "2014-07-30T04:06:15.000Z",
+        "updatedAt": "2024-11-06T13:53:42.254Z",
+        "scope": "July 30, 2014 prior witness only: author explicitly compares saved outfit slots to the existing Roblox website feature. Game screenshots and purchasable slots are not Roblox website UI evidence."
+      },
+      {
+        "file": "2015-03-31-wardrobe.png",
+        "postedAt": "2015-03-31T22:41:47Z",
+        "dateBasis": "Containing discussion's first-post date; original image upload timestamp is unverified, and the post has a later edit.",
+        "url": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/6/c/5/16c508c23dcd9d7f5d7ada0d6d1eef8d2401e717.png",
+        "topic": 14075,
+        "width": 1057,
+        "height": 593,
+        "scope": "Retained first-post image; excludes page chrome, body colors below the crop, Currently Wearing and open outfit states. Do not import the pictured identity, assets or membership."
+      }
+    ],
+    "pagerWitness": {
+      "manifest": "references/early-2015-authenticated/manifest.json",
+      "file": "13874-2.gif",
+      "frames": [
+        0,
+        22
+      ],
+      "scope": "Five-number group 11–15 followed by 16–17, preceding/following ellipses; crop does not establish complete page geometry."
+    },
+    "limits": [
+      "Later replies are not early-2015 evidence.",
+      "The screenshot is retained on an edited post; exact original image upload time and earlier post revisions are not independently verified.",
+      "The popup and populated Outfits designs still depend on explicitly later donors."
+    ]
+  }
+}

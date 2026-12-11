@@ -1,0 +1,26 @@
+{
+  "label": "A personal server's thumbnail overlay, visit control and player list: donors and reconstructions",
+  "retrievedAt": "2026-10-29",
+  "scope": "Adds to manifest.json in this folder (left unchanged) for the 2015 game page's personal server elements.",
+  "sources": [
+    {
+      "file": "overlay_personal_big-20140531072900.png",
+      "requested": "https://web.archive.org/web/20140531072900id_/http://www.roblox.com/images/icons/overlay_personal_big.png",
+      "capturedAt": "2014-05-31T07:29:00Z",
+      "contentType": "image/png",
+      "note": "May 2014 donor: the image both personal server pages reference (/images/icons/overlay_personal_big.png), 137x38. It is the last 200 capture before the window; the Wayback CDX records one digest (MEICUQMXHONMXWKERMK3T2P6EH77PHGM) from April 5, 2012 through May 31, 2014, and no capture between June 2014 and 2025. Served as static/archive/2015/game-classic/c7d3fc4acd79e5f2df45.png."
+    }
+  ],
+  "observations": [
+    "Overlay: <img src=\"/images/icons/overlay_personal_big.png\" class=\"PlaceThumbOverlay PersonalServer\" alt=\"Personal Server\" /> is the last child of .item-media (March 2015 line 492; October 2014 line 448). The February 28, 2015 page stylesheet (references/game-detail/2015F/game-pizza-style-1.source.css) places it: .PlaceThumbOverlay{position:absolute;left:auto;top:242px} and .PlaceThumbOverlay.PersonalServer{right:0;bottom:0;top:242px}, the thumbnail's bottom-right corner.",
+    "Visit control (March 2015 lines 603-614): VisitButtonContainer holds div[style=\"overflow: hidden; position: relative\"] with #UserAccess (an empty gray UserAccessLevel span for the signed-out viewer), an empty div.VisitButtonDisabled.VisitButtonPersonalServer, and div.PersonalServerAccessDenied: \"The permission levels on this place prevent you from entering.\" and \"Private Message <owner> to request access.\" linking /My/NewMessage.aspx?RecipientID=<owner>. The February 28, 2015 stylesheet (game-pizza-style-0.source.css) has .VisitButtonDisabled{opacity:.5} and .PersonalServerAccessDenied{color:red;line-height:1.5em;text-align:left;margin:15px 0}; no rule names .VisitButtonPersonalServer.",
+    "Games tab (March 2015 lines 968-976): PersonalServerPlayerListRedesign replaces the running games list, showing \"No one is currently playing this game.\" centered and a Refresh input.Button inside .RefreshRunningGames. The same stylesheet styles .Button and #ItemContainer.PlaceItemContainer .RefreshRunningGames.",
+    "No signed-in personal server page, and no page with players in its list, was found in references/ or by a web search on 2026-10-29."
+  ],
+  "adopted": [
+    "The overlay, the refused visit state and the empty player list follow the March 2015 donor's markup, copy and February 2015 CSS.",
+    "Rewind refuses a personal server to a Banned viewer (and through the place's other access rules); that viewer sees the captured refused state. The owner link names the game's owner, a group game's owner for a group.",
+    "Reconstructed: a viewer who may join gets div.VisitButton.VisitButtonPersonalServer holding the period's 2015 Play button (btn-medium btn-primary, as February 28, 2015's VisitButtonPlay), plus Edit for an editor. The UserAccessLevel span shows the viewer's rank by the names the July 2015 PlayerlistModule uses (Visitor, Member, Admin; Owner for the owner, runtime/2015-07-23/core-scripts/Modules/PlayerlistModule.lua). Its period wording is unwitnessed.",
+    "Reconstructed: when the server has players, the list shows their 48px avatars as the Running Games rows do, centered, in place of the empty-state line."
+  ]
+}

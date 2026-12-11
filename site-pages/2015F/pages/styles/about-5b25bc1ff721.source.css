@@ -1,0 +1,205 @@
+/*
+Theme Name:     Roblox
+Description:    Website designed by Razorfrog Web Design
+Author:         Razorfrog Web Design
+Author URI:     http://razorfrog.com/
+Template:       voolium
+Version:        1.0
+*/
+
+@import url("../voolium/style.css");
+
+/* moved from theme panel */
+.single-post #primary{
+max-width: 100% !important;
+}
+
+::-webkit-input-placeholder {
+   color: white;
+}
+
+:-moz-placeholder { /* Firefox 18- */
+   color: white;  
+}
+
+::-moz-placeholder {  /* Firefox 19+ */
+   color: white 
+}
+
+:-ms-input-placeholder {  
+   color: white; 
+}
+
+
+.footer-socials a:hover {
+background-color: #5C5C5C;
+}
+
+.comment-form-email { display: none; }
+
+.comment-form-url { display: none; }
+
+#top-search-form {
+display: none;
+background: #1AACFF;
+width: 100%;
+padding: 0.8em 0.5em;
+}
+
+#top-search-form input {
+color: #FFFFFF !important; 
+}
+
+.bypostauthor .avatar {
+border-color: #7C7C7C;
+}
+
+.wolf-bigtweet-content a {
+color: #BEF5FF;
+}
+
+a#top-arrow {
+width: 50px;
+height: 50px;
+background: #C0C0C0;
+position: fixed;
+right: 40px;
+bottom: 30px;
+z-index: 9999;
+border-radius: 50%;
+transition: opacity ease 0.2s;
+}
+
+.entry-content a:not(img) {
+color: #255094;
+border-bottom: 1px dotted #000;
+-webkit-transition: color 0.1s;
+transition: color 0.1s;
+}
+
+.footer-socials a {
+width: auto;
+height: auto;
+line-height: normal;
+vertical-align: middle;
+border: none !important;
+background: #2885eb;
+color: #FFF;
+position: relative;
+display: inline-block;
+font-size: 2em;
+border-radius: 2em;
+margin: .1em .3em .5em;
+padding: 1em;
+-webkit-transition: background-color 0.2s;
+transition: background-color 0.2s;
+}
+
+#navbar-mobile-container .nav-menu li.menu-item-has-children:after, #navbar-mobile-container .nav-menu li.page_item_has_children:after {
+content: '';
+position: absolute;
+right: 20rem;
+top: 1rem;
+width: 0;
+height: 0;
+border-left: 0px solid transparent;
+border-right: 0px solid transparent;
+border-top: 8px solid #ffffff;
+transition: opacity ease 0.1s;
+opacity: 0.6;
+}
+
+.footer-socials a:hover {
+background-color: #3C72C2;
+}
+
+.site-footer {
+color: #A0A0A0;
+}
+
+/* Wrapper */
+
+.wrap {max-width: 1040px;}
+
+/* Gravity Forms */
+
+/* Header */
+
+.breakpoint #menu-toggle {
+	display: block;
+	position: absolute;
+	left: 40px;
+	top: 0px;
+}
+
+
+#top-search-form {background: #757575;}
+
+/* Sticky Header */
+
+/* Logo */
+
+#logo {
+float: none;
+width: 259px;
+margin: auto;
+}
+
+/* Navigation Menu */
+
+.menu-transform.toggled-on #page, .menu-transform.toggled-on #navbar-mobile {
+	-ms-transform: translateX(200px) !important;
+	-webkit-transform: translateX(200px) !important;
+	transform: translateX(200px) !important;
+}
+
+#navbar-mobile {left: -200px !important; width: 200px !important;}
+
+/* Mobile Navigation Menu */
+
+/* Page Header */
+
+/* Breadcrumbs */
+
+/* Body */
+
+td {font-size: 18px; font-family: "Source Sans Pro", arial, sans-serif;}
+
+/* Home Page */
+
+/* Contact Page */
+
+/* Lists */
+
+/* Buttons */
+
+.more-link {float: right;margin-top: 20px;}
+
+
+/* Sidebar */
+
+/* Widgets */
+
+/* Search Results Page */
+
+. search-results .site-header .page-header {margin-top: 175px;}
+
+/* 404 Error Page */
+
+/* Footer */
+.theme-icon-feed:before {content: "\f1e8";}
+.theme-icon-feed {font-family: 'FontAwesome';}
+
+
+
+/* Copyright Footer */
+
+/* Sitemap */
+
+
+/* --- Responsive Breakpoints Listed Below --- */
+
+@media screen and (max-width: 1030px){
+	#hello-bar .wrap {width: 100%; padding-left:50px;}
+	. search-results .site-header .page-header {margin-top: 140px;}
+}

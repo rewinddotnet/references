@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<!-- Meta Tags -->
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+	<meta name="generator" content="Voolium 1.0.3.1" />
+<meta name="generator" content="Wolf Framework 1.4.2.5" />
+	<!-- Favicons -->
+	<link rel="shortcut icon" href="http://blog.roblox.com/wp-content/themes/voolium/images/favicons/favicon.ico">
+	<link rel="apple-touch-icon" href="http://blog.roblox.com/wp-content/themes/voolium/images/favicons/touch-icon-57x57.png">
+	<link rel="apple-touch-icon" sizes="72x72" href="http://blog.roblox.com/wp-content/themes/voolium/images/favicons/touch-icon-72x72.png">
+	<link rel="apple-touch-icon" sizes="114x114" href="http://blog.roblox.com/wp-content/themes/voolium/images/favicons/touch-icon-114x114.png">
+		
+	<!-- Title -->
+	<title>Rendering | ROBLOX Blog</title>
+	<link rel="profile" href="http://gmpg.org/xfn/11" />
+	
+	<!-- RSS & Pingbacks -->
+	<link rel="alternate" type="application/rss+xml" title="ROBLOX Blog RSS Feed" href="http://blog.roblox.com/feed/" />
+	<link rel="pingback" href="http://blog.roblox.com/xmlrpc.php" />
+	<!--[if lt IE 9]>
+		<script src="http://blog.roblox.com/wp-content/themes/voolium/js/lib/html5shiv.js" type="text/javascript"></script>
+	<![endif]-->
+		<link rel="alternate" type="application/rss+xml" title="ROBLOX Blog &raquo; Feed" href="http://blog.roblox.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="ROBLOX Blog &raquo; Comments Feed" href="http://blog.roblox.com/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="ROBLOX Blog &raquo; rendering Tag Feed" href="http://blog.roblox.com/tag/rendering/feed/" />
+<link rel='stylesheet' id='wolf-shortcodes-css'  href='http://blog.roblox.com/wp-content/plugins/wolf-shortcodes/assets/css/shortcodes.min.css?ver=1.5.1' type='text/css' media='all' />
+<link rel='stylesheet' id='googlefonts-css'  href='http://fonts.googleapis.com/css?family=Source+Sans+Pro:300&subset=latin' type='text/css' media='all' />
+<link rel='stylesheet' id='normalize-css'  href='http://blog.roblox.com/wp-content/themes/voolium/css/lib/normalize.css?ver=3.0.0' type='text/css' media='all' />
+<link rel='stylesheet' id='bagpakk-css'  href='http://blog.roblox.com/wp-content/themes/voolium/css/lib/bagpakk-wordpress.min.css?ver=1.0.0' type='text/css' media='all' />
+<link rel='stylesheet' id='dashicons-css'  href='http://blog.roblox.com/wp-includes/css/dashicons.min.css?ver=4.0.1' type='text/css' media='all' />
+<link rel='stylesheet' id='swipebox-css'  href='http://blog.roblox.com/wp-content/themes/voolium/css/lib/swipebox.min.css?ver=1.2.8' type='text/css' media='all' />
+<link rel='stylesheet' id='flexslider-css'  href='http://blog.roblox.com/wp-content/themes/voolium/css/lib/flexslider.css?ver=2.2.0' type='text/css' media='all' />
+<link rel='stylesheet' id='mediaelement-css'  href='http://blog.roblox.com/wp-includes/js/mediaelement/mediaelementplayer.min.css?ver=2.15.0' type='text/css' media='all' />
+<link rel='stylesheet' id='wp-mediaelement-css'  href='http://blog.roblox.com/wp-includes/js/mediaelement/wp-mediaelement.css?ver=4.0.1' type='text/css' media='all' />
+<link rel='stylesheet' id='voolium-style-css'  href='http://blog.roblox.com/wp-content/themes/voolium-roblox/style.css?ver=1.0.3.1' type='text/css' media='all' />
+<!--[if lte IE 8]>
+<link rel='stylesheet' id='voolium-ie8-style-css'  href='http://blog.roblox.com/wp-content/themes/voolium/css/ie8.css?ver=4.0.1' type='text/css' media='all' />
+<![endif]-->
+<link rel='stylesheet' id='wolf-theme-google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Serif:400,700,400italic,700italic|Source+Sans+Pro:400,700,900|Lato:400,700|Montserrat:400,700|Noto+Serif:400,700,400italic,700italic|Lato:100,300,400,700&#038;subset=latin,latin-ext' type='text/css' media='all' />
+<link rel='stylesheet' id='redux-google-fonts-css'  href='http://fonts.googleapis.com/css?family=Open+Sans%3A700%2C400&#038;ver=1413845923' type='text/css' media='all' />
+<link rel='stylesheet' id='wolf-icon-font-css'  href='http://blog.roblox.com/wp-content/plugins/wolf-icons/assets/css/icon-font.min.css?ver=1.1.3' type='text/css' media='all' />
+<link rel='stylesheet' id='lightboxStyle-css'  href='http://blog.roblox.com/wp-content/plugins/lightbox-plus/css/shadowfax/colorbox.css?ver=2.7' type='text/css' media='screen' />
+<!-- This site uses the Yoast Google Analytics plugin v5.1.2 - Universal disabled - https://yoast.com/wordpress/plugins/google-analytics/ -->
+<script type="text/javascript">
+
+	var _gaq = _gaq || [];
+	_gaq.push(['_setAccount', 'UA-486632-6']);
+	_gaq.push(['_gat._forceSSL']);
+	_gaq.push(['_trackPageview']);
+
+	(function () {
+		var ga = document.createElement('script');
+		ga.type = 'text/javascript';
+		ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		var s = document.getElementsByTagName('script')[0];
+		s.parentNode.insertBefore(ga, s);
+	})();
+
+</script>
+<!-- / Yoast Google Analytics -->
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/jquery/jquery.js?ver=1.11.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.2.1'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://blog.roblox.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://blog.roblox.com/wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 4.0.1" />
+<link rel="stylesheet" type="text/css" href="http://blog.roblox.com/wp-content/plugins/picatcha/picatchaWP.css" /><style type='text/css' media='screen'>
+	body{ font-family:"Source Sans Pro", arial, sans-serif;}
+	h1{ font-family:"Source Sans Pro", arial, sans-serif;}
+	h2{ font-family:"Source Sans Pro", arial, sans-serif;}
+	h3{ font-family:"Source Sans Pro", arial, sans-serif;}
+	h4{ font-family:"Source Sans Pro", arial, sans-serif;}
+	h5{ font-family:"Source Sans Pro", arial, sans-serif;}
+	h6{ font-family:"Source Sans Pro", arial, sans-serif;}
+	blockquote{ font-family:"Source Sans Pro", arial, sans-serif;}
+	p{ font-family:"Source Sans Pro", arial, sans-serif;}
+	li{ font-family:"Source Sans Pro", arial, sans-serif;}
+</style>
+<!-- fonts delivered by Wordpress Google Fonts, a plugin by Adrian3.com --><style type="text/css">
+/* Customizer CSS */
+ a, .footer-socials a:hover, .site-footer a:hover{ color:#2885eb; } .entry-link:hover{ color:#2885eb!important; } #secondary .widget_text a:hover, #secondary .widget_recent_entries a:hover, #secondary .widget_recent_comments a:hover, #secondary .widget_meta a:hover, #secondary .widget_categories a:hover, #secondary .widget_archive a:hover, #secondary .widget_rss a:hover, #secondary .widget_pages a:hover, #secondary .widget_nav_menu a:hover, .entry-content a:not(img):hover, .comment-content a:not(img):hover{ color:#2885eb; border-bottom: 1px dotted #2885eb; } .button-alt:hover, .button-alt-light:hover, .button-alt-big:hover, .button-alt-light-big:hover{ background-color:#2885eb!important; border-color : #2885eb!important; } .button, .button-big, input[type='submit']{ background-color:#2885eb!important; } .button, input[type='submit']{ box-shadow: 0 4px 0 #0049af!important; } .button-big{ box-shadow: 0 6px 0 #0049af!important; } .button:hover, input[type='submit']:hover{ box-shadow: 0 2px 0 #0049af!important; } .button-big:hover{ box-shadow: 0 4px 0 #0049af!important; } .button:active, .button:focus, input[type='submit']:active, input[type='submit']:focus, .button-big:active, .button-big:focus{ box-shadow: 0 0 0 #0049af!important; } .entry-content a:hover, .comment-content a:hover, .wolf-section-light-font a:hover, .wolf-section-dark-font a:hover{ color: #2885eb; border-color: #2885eb; } .comment-reply-link, .album-thumb p, .wolf-bigtweet-content a{ color: #2885eb; } .bypostauthor .avatar{ border-color:#2885eb; } .entry-meta a:hover, .edit-link a:hover{ color: #2885eb!important; } #work-filter li a:hover, #videos-filter li a:hover, #albums-filter li a:hover, #work-filter li a.active, #videos-filter li a.active, #albums-filter li a.active{ background-color:#2885eb!important; border-color : #2885eb!important; } #infscr-loading, .footer-socials a:hover{ background-color:#2885eb; } #infscr-loading{ background-color:#2885eb!important; } h1 a:hover, h2 a:hover, h3 a:hover, h4 a:hover{ color: #2885eb; } .nav-previous:hover, .nav-links a[rel='prev']:hover, .previous:hover, .nav-next:hover, .nav-links a[rel='next']:hover, .next:hover, .pagination ul.page-numbers li .page-numbers.current, .woocommerce-pagination ul.page-numbers li .page-numbers.current {background-color: #2885eb!important;} .pagination ul.page-numbers li .page-numbers.current, .woocommerce-pagination ul.page-numbers li .page-numbers.current {border-color:#2885eb} .woocommerce .widget_price_filter .ui-slider .ui-slider-handle, .woocommerce-page .widget_price_filter .ui-slider .ui-slider-handle{ background:#1471d7; } .woocommerce .widget_price_filter .ui-slider .ui-slider-range, .woocommerce-page .widget_price_filter .ui-slider .ui-slider-range, .woocommerce span.onsale, .woocommerce-page span.onsale, .woocommerce .woocommerce-tabs .panel, .woocommerce-page .woocommerce-tabs .panel, .woocommerce .woocommerce-tabs ul.tabs li.active, .woocommerce-page .woocommerce-tabs ul.tabs li.active{ background:#2885eb; } .wolf-mailchimp .site-footer .widget_mailchimpsf_widget #mc_signup_submit:active, .wolf-mailchimp .site-footer .widget_mailchimpsf_widget #mc_signup_submit:hover, .wolf-mailchimp .site-footer .widget_mailchimpsf_widget #mc_signup_submit:focus{ background-color:#2885eb!important; border-color : #2885eb!important; } #bottom-holder {background-color:#28549d;background-color:rgba(40,84,157, 1);}#social-icons-container {background : url("http://blog.roblox.com/wp-content/uploads/2014/10/city3.jpg") center center repeat scroll}</style>
+<style type="text/css">
+/* Single Post Custom Styles CSS */
+#masthead {background : #0a0a0a url("http://blog.roblox.com/wp-content/uploads/2014/10/blog_header_texture.png") center center no-repeat scroll}#masthead { -webkit-background-size: 100%; -o-background-size: 100%; -moz-background-size: 100%; background-size: 100%; -webkit-background-size: cover; -o-background-size: cover; background-size: cover; }
+/* Custom Options CSS */
+ #navbar-container .nav-menu li a{ color:white; } #menu-toggle, #search-toggle{ color:white; } #masthead{ color:white; text-shadow: 0 0 2px rgba(0,0,0,0.8); } #masthead h1, #masthead h2, #masthead h3, #masthead h4, #masthead h5, #masthead h6, #masthead p{ color:white; text-shadow: 0 0 2px rgba(0,0,0,0.8); } .site-header, .site-header h1, .site-header h2, .site-header h3, .site-header h4, .site-header h1 a, .site-header h2 a, .site-header h3 a, .site-header h4 a, .site-header h5 a, .site-header .category-description{ color:#fff; } .site-header .theme-button-2, .site-header .button-alt, .site-header .button-alt-big{ color:#fff!important; border-color:#fff; } .site-header .entry-title a, .site-header .widget-entry .widget-entry-title a{ color:#fff; } .site-header hr{ background: rgba(255,255,255,0.05); } .site-header td{ border-bottom: 4px solid rgba(255,255,255,0.05); } .site-header .wolf-tweet-time_big a, .site-header .wolf-tweet-time_big a:hover{ color:#f7f7f7; } .site-header .wolf-last-post-summary a.more-link:hover{ color:#fff!important; } .site-header .widget_calendar #prev a:hover, .site-header .widget_calendar #next a:hover{ color:#fff!important; } .site-header .wolf-show-entry-link{ color:#fff; } h1, h2, h3, h4, h5, h2.entry-title, .widget-title{font-weight:300}.nav-menu li a{font-weight:700}.custom-font{font-weight:300}</style>
+<script type="text/javascript">jQuery(document).ready(function($) {
+
+});</script>
+<!-- All in one Favicon 4.3 --><link rel="shortcut icon" href="http://blog.roblox.com/wp-content/uploads/2014/10/favicon.ico" />
+
+<!-- All in One SEO Pack 2.2.3.1 by Michael Torbert of Semper Fi Web Design[887,956] -->
+<link rel='next' href='http://blog.roblox.com/tag/rendering/page/2/' />
+
+<link rel="canonical" href="http://blog.roblox.com/tag/rendering/" />
+<!-- /all in one seo pack -->
+<meta name="generator" content="Powered by Visual Composer - drag and drop page builder for WordPress."/>
+<link href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet"></head>
+<body class="archive tag tag-rendering tag-117 wolf voolium wolf-woocommerce wolf-mailchimp menu-transform has-hero hide-sidebar-phone fullwidth is-multi-author is-blog home-header-no-revslider wpb-js-composer js-comp-ver-4.1.2 vc_responsive">
+		<div id="top"></div><a id="top-arrow" class="scroll" href="#top"></a>
+		<div id="navbar-mobile-container">
+	<div id="navbar-mobile" class="navbar clearfix">
+		<span id="close-menu">&times;</span>
+		<nav id="site-navigation-primary-mobile" class="navigation main-navigation clearfix" role="navigation">
+			<div class="menu-main-navigation-container"><ul id="mobile-menu" class="nav-menu"><li id="menu-item-37921" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37921"><a href="http://corp.roblox.com" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com', 'Home']);" >Home</a></li>
+<li id="menu-item-37725" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37725"><a href="http://corp.roblox.com/about" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/about', 'About Us']);" >About Us</a></li>
+<li id="menu-item-37726" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37726"><a href="http://corp.roblox.com/fueled-by-roblox" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/fueled-by-roblox', 'You Make The Game']);" >You Make The Game</a></li>
+<li id="menu-item-37727" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37727"><a href="http://corp.roblox.com/careers" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/careers', 'Careers']);" >Careers</a></li>
+<li id="menu-item-37728" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-37728"><a href="http://corp.roblox.com/press" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/press', 'Press']);" >Press</a>
+<ul class="sub-menu">
+	<li id="menu-item-37729" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37729"><a href="http://corp.roblox.com/press" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/press', 'Recent News']);" >Recent News</a></li>
+	<li id="menu-item-37730" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37730"><a href="http://corp.roblox.com/metrics" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/metrics', 'Metrics']);" >Metrics</a></li>
+	<li id="menu-item-37731" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37731"><a href="http://corp.roblox.com/press-releases" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/press-releases', 'Releases']);" >Releases</a></li>
+	<li id="menu-item-37732" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37732"><a href="http://corp.roblox.com/press-kit" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/press-kit', 'Press Kit']);" >Press Kit</a></li>
+	<li id="menu-item-37733" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37733"><a href="http://corp.roblox.com/roblox-ios" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/roblox-ios', 'ROBLOX on iOS']);" >ROBLOX on iOS</a></li>
+	<li id="menu-item-37734" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37734"><a href="http://corp.roblox.com/roblox-android" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/roblox-android', 'ROBLOX on Android']);" >ROBLOX on Android</a></li>
+</ul>
+</li>
+<li id="menu-item-37735" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37735"><a href="http://corp.roblox.com/events-tours" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/events-tours', 'Events &amp; Tours']);" >Events &#038; Tours</a></li>
+<li id="menu-item-37922" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-37922"><a href="http://blog.roblox.com" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://blog.roblox.com', 'Blog']);" >Blog</a></li>
+<li id="menu-item-37736" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37736"><a href="http://corp.roblox.com/advertise" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/advertise', 'Advertise']);" >Advertise</a></li>
+<li id="menu-item-37737" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37737"><a href="http://corp.roblox.com/parents" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/parents', 'Parents']);" >Parents</a></li>
+<li id="menu-item-37738" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37738"><a href="http://corp.roblox.com/contact-us-3" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/contact-us-3', 'Contact Us']);" >Contact Us</a></li>
+<li id="menu-item-37953" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37953"><a href="http://www.roblox.com" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://www.roblox.com', 'ROBLOX.COM']);" >ROBLOX.COM</a></li>
+</ul></div>		</nav><!-- #site-navigation-primary -->
+	</div><!-- #navbar -->
+</div>
+<div id="page" class="hfeed site">
+
+			<div id="overlay"><div id="loader"><span class="theme-icon-spin theme-icon-spinner5"></span></div></div>
+		<div id="top-search-form"><form method="get" id="searchform" class="searchform" action="http://blog.roblox.com/" role="search">
+	<input type="search" class="field" autofocus name="s" value="" id="s" placeholder="Search &hellip;" />
+	<input type="submit" class="submit" id="searchsubmit" value="Search" />
+</form></div>	<header id="masthead" class="site-header clearfix" role="banner">
+				<div id="hello-bar">
+			<div class="wrap">
+				<div id="logo-container"><div id="logo">
+			<a href="http://blog.roblox.com/" rel="home">
+				<img src="http://blog.roblox.com/wp-content/uploads/2014/10/rblx3.png" alt="ROBLOX Blog">
+			</a>
+			</div></div>				
+				<h3 id="menu-toggle"></h3>
+									<h3 id="search-toggle"></h3>
+								<div id="navbar-container">
+	<div id="navbar" class="navbar clearfix">
+		<nav id="site-navigation-primary" class="navigation main-navigation clearfix" role="navigation">
+			<div class="menu-main-navigation-container"><ul id="main-menu" class="nav-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37921"><a href="http://corp.roblox.com" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com', 'Home']);" >Home</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37725"><a href="http://corp.roblox.com/about" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/about', 'About Us']);" >About Us</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37726"><a href="http://corp.roblox.com/fueled-by-roblox" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/fueled-by-roblox', 'You Make The Game']);" >You Make The Game</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37727"><a href="http://corp.roblox.com/careers" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/careers', 'Careers']);" >Careers</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-37728"><a href="http://corp.roblox.com/press" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/press', 'Press']);" >Press</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37729"><a href="http://corp.roblox.com/press" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/press', 'Recent News']);" >Recent News</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37730"><a href="http://corp.roblox.com/metrics" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/metrics', 'Metrics']);" >Metrics</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37731"><a href="http://corp.roblox.com/press-releases" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/press-releases', 'Releases']);" >Releases</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37732"><a href="http://corp.roblox.com/press-kit" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/press-kit', 'Press Kit']);" >Press Kit</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37733"><a href="http://corp.roblox.com/roblox-ios" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/roblox-ios', 'ROBLOX on iOS']);" >ROBLOX on iOS</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37734"><a href="http://corp.roblox.com/roblox-android" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/roblox-android', 'ROBLOX on Android']);" >ROBLOX on Android</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37735"><a href="http://corp.roblox.com/events-tours" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/events-tours', 'Events &amp; Tours']);" >Events &#038; Tours</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-37922"><a href="http://blog.roblox.com" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://blog.roblox.com', 'Blog']);" >Blog</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37736"><a href="http://corp.roblox.com/advertise" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/advertise', 'Advertise']);" >Advertise</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37737"><a href="http://corp.roblox.com/parents" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/parents', 'Parents']);" >Parents</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37738"><a href="http://corp.roblox.com/contact-us-3" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/contact-us-3', 'Contact Us']);" >Contact Us</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37953"><a href="http://www.roblox.com" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://www.roblox.com', 'ROBLOX.COM']);" >ROBLOX.COM</a></li>
+</ul></div>		</nav><!-- #site-navigation-primary -->
+	</div><!-- #navbar -->
+</div><!-- #navbar-container -->			</div>
+		</div>
+		<a href="#main" id="scroll-down" class="scroll"></a>
+				
+		
+
+<header class="page-header"><h1 class='page-title'>rendering</h1></header>	</header><!-- #masthead -->
+	
+		<section id="main" class="site-main clearfix">
+		<div class="site-wrapper wrap">
+			<div id="primary" class="content-area">
+		<main id="content" class="site-content clearfix" role="main">
+		
+										<article class="post-38838 post type-post status-publish format-standard has-post-thumbnail hentry category-developers category-news tag-building tag-dynamic-lighting tag-rendering clearfix has-media has-thumbnail"  id="post-38838">
+
+	<div class="entry-frame">
+		<header class="entry-header">
+							<div id="post-media-container" class="clearfix">
+					<div class="entry-thumbnail"><a href="http://blog.roblox.com/2015/02/light-your-world-with-new-surface-lights/" title="Permalink to Light Your World with New Surface Lights" rel="bookmark"><img width="800" height="187" src="http://blog.roblox.com/wp-content/uploads/2015/02/surface_lights_feat-800x187.jpg" class="attachment-image-thumb wp-post-image" alt="surface_lights_feat" /></a></div>				</div>
+					</header><!-- header.entry-header -->
+		
+		<div class="entry-inner">
+
+							<h2 class="entry-title">
+					<a class="entry-link" href="http://blog.roblox.com/2015/02/light-your-world-with-new-surface-lights/" rel="bookmark">Light Your World with New Surface Lights</a>
+				</h2>
+			
+							<div class="entry-meta">
+					
+					<span class="date"><a href="http://blog.roblox.com/2015/02/light-your-world-with-new-surface-lights/" title="Permalink to Light Your World with New Surface Lights" rel="bookmark"><time class="entry-date" datetime="2015-02-25T18:26:32+00:00">February 25, 2015</time></a></span><span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/convexrumbler/" title="View all posts by Michal &quot;ConvexRumbler&quot; Benatsky" rel="author">Michal "ConvexRumbler" Benatsky</a></span><span class="categories-links"><a href="http://blog.roblox.com/category/developers/" rel="category tag">Developers</a>, <a href="http://blog.roblox.com/category/news/" rel="category tag">News</a></span><span class="tags-links"><a href="http://blog.roblox.com/tag/building/" rel="tag">building</a>, <a href="http://blog.roblox.com/tag/dynamic-lighting/" rel="tag">dynamic lighting</a>, <a href="http://blog.roblox.com/tag/rendering/" rel="tag">rendering</a></span>					
+											<span class="comments-link">
+							<a href="http://blog.roblox.com/2015/02/light-your-world-with-new-surface-lights/#comments" title="Comment on Light Your World with New Surface Lights">View all 69 comments</a>						</span><!-- .comments-link -->
+														</div><!-- footer.entry-meta -->
+			
+							<div class="entry-content">
+											
+													<p>Lighting is one of the most important parts of designing a game. Low light and heavy shadows create tension. Bright lights and vibrant colors bring out the cheer in players. ROBLOX’s dynamic lighting engine allows you to achieve these effects – and everything in between – and we have now updated it to include the <strong>Surface Light</strong>. This new type of light complements the existing Point Light and Spot Light, and gives you an easy way to illuminate large surfaces and vast spaces.</p>
+<p> <a href="http://blog.roblox.com/2015/02/light-your-world-with-new-surface-lights/" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/2015/02/light-your-world-with-new-surface-lights/', 'Continue reading &rarr;']);"  class="more-link button">Continue reading &rarr;</a></p>
+											
+									</div><!-- .entry-content -->
+																
+
+					</div><!-- .entry-inner -->
+	</div><!-- .entry-frame -->
+</article><!-- article -->
+							<article class="post-38373 post type-post status-publish format-standard has-post-thumbnail hentry category-news category-tech tag-particle-effects tag-rendering clearfix has-media has-thumbnail"  id="post-38373">
+
+	<div class="entry-frame">
+		<header class="entry-header">
+							<div id="post-media-container" class="clearfix">
+					<div class="entry-thumbnail"><a href="http://blog.roblox.com/2014/12/the-rendering-team-closes-2014-with-a-boom/" title="Permalink to The Rendering Team Closes 2014 with a Boom" rel="bookmark"><img width="800" height="187" src="http://blog.roblox.com/wp-content/uploads/2014/12/rendering_updates_14_feat-800x187.jpg" class="attachment-image-thumb wp-post-image" alt="rendering_updates_14_feat" /></a></div>				</div>
+					</header><!-- header.entry-header -->
+		
+		<div class="entry-inner">
+
+							<h2 class="entry-title">
+					<a class="entry-link" href="http://blog.roblox.com/2014/12/the-rendering-team-closes-2014-with-a-boom/" rel="bookmark">The Rendering Team Closes 2014 with a Boom</a>
+				</h2>
+			
+							<div class="entry-meta">
+					
+					<span class="date"><a href="http://blog.roblox.com/2014/12/the-rendering-team-closes-2014-with-a-boom/" title="Permalink to The Rendering Team Closes 2014 with a Boom" rel="bookmark"><time class="entry-date" datetime="2014-12-12T16:55:07+00:00">December 12, 2014</time></a></span><span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/arsenyk/" title="View all posts by Arseny &quot;zeuxcg&quot; Kapoulkine" rel="author">Arseny "zeuxcg" Kapoulkine</a></span><span class="categories-links"><a href="http://blog.roblox.com/category/news/" rel="category tag">News</a>, <a href="http://blog.roblox.com/category/tech/" rel="category tag">Tech</a></span><span class="tags-links"><a href="http://blog.roblox.com/tag/particle-effects/" rel="tag">particle effects</a>, <a href="http://blog.roblox.com/tag/rendering/" rel="tag">rendering</a></span>					
+														</div><!-- footer.entry-meta -->
+			
+							<div class="entry-content">
+											
+													<p>The ROBLOX Rendering team made 2014 yet another year of beautification for ROBLOX, unveiling such eye candy as <a href="http://blog.roblox.com/2014/10/transforming-the-look-of-roblox-with-new-particle-effects/" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/2014/10/transforming-the-look-of-roblox-with-new-particle-effects/', 'new particle effects']);" title="Transforming the Look of ROBLOX with New Particle Effects"  target="_blank">new particle effects</a>, new <a href="http://blog.roblox.com/2014/07/new-cobblestone-metal-and-wood-plank-materials-arrive-in-studio/" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/2014/07/new-cobblestone-metal-and-wood-plank-materials-arrive-in-studio/', 'material textures']);" title="New Cobblestone, Metal, and Wood Plank Materials Arrive in Studio"  target="_blank">material textures</a>, and <a href="http://blog.roblox.com/2014/06/environment-maps-bring-dynamic-reflections-to-roblox/" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/2014/06/environment-maps-bring-dynamic-reflections-to-roblox/', 'environmental reflections']);" title="Environment Maps Bring Dynamic Reflections to ROBLOX"  target="_blank">environmental reflections</a>, and even transitioned to an entirely new rendering engine developed just for our platform. To top off the year, this week the team launched two final updates: a new texture-rendering technique that reduces repetitious tiling, and a new explosion particle effect.</p>
+<p> <a href="http://blog.roblox.com/2014/12/the-rendering-team-closes-2014-with-a-boom/" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/2014/12/the-rendering-team-closes-2014-with-a-boom/', 'Continue reading &rarr;']);"  class="more-link button">Continue reading &rarr;</a></p>
+											
+									</div><!-- .entry-content -->
+																
+
+					</div><!-- .entry-inner -->
+	</div><!-- .entry-frame -->
+</article><!-- article -->
+							<article class="post-37982 post type-post status-publish format-standard has-post-thumbnail hentry category-industry category-news category-tech tag-particle-effects tag-rendering clearfix has-media has-thumbnail"  id="post-37982">
+
+	<div class="entry-frame">
+		<header class="entry-header">
+							<div id="post-media-container" class="clearfix">
+					<div class="entry-thumbnail"><a href="http://blog.roblox.com/2014/10/transforming-the-look-of-roblox-with-new-particle-effects/" title="Permalink to Transforming the Look of ROBLOX with New Particle Effects" rel="bookmark"><img width="800" height="187" src="http://blog.roblox.com/wp-content/uploads/2014/10/FireParticles-800x187.jpg" class="attachment-image-thumb wp-post-image" alt="FireParticles" /></a></div>				</div>
+					</header><!-- header.entry-header -->
+		
+		<div class="entry-inner">
+
+							<h2 class="entry-title">
+					<a class="entry-link" href="http://blog.roblox.com/2014/10/transforming-the-look-of-roblox-with-new-particle-effects/" rel="bookmark">Transforming the Look of ROBLOX with New Particle Effects</a>
+				</h2>
+			
+							<div class="entry-meta">
+					
+					<span class="date"><a href="http://blog.roblox.com/2014/10/transforming-the-look-of-roblox-with-new-particle-effects/" title="Permalink to Transforming the Look of ROBLOX with New Particle Effects" rel="bookmark"><time class="entry-date" datetime="2014-10-23T13:48:12+00:00">October 23, 2014</time></a></span><span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/maxvolkov/" title="View all posts by Max &quot;maxvee&quot; Volkov" rel="author">Max "maxvee" Volkov</a></span><span class="categories-links"><a href="http://blog.roblox.com/category/industry/" rel="category tag">Industry</a>, <a href="http://blog.roblox.com/category/news/" rel="category tag">News</a>, <a href="http://blog.roblox.com/category/tech/" rel="category tag">Tech</a></span><span class="tags-links"><a href="http://blog.roblox.com/tag/particle-effects/" rel="tag">particle effects</a>, <a href="http://blog.roblox.com/tag/rendering/" rel="tag">rendering</a></span>					
+														</div><!-- footer.entry-meta -->
+			
+							<div class="entry-content">
+											
+													<p>Today, we launched our revamped particle effect system and a new look for the existing particle effects: smoke, fire, sparkles, and the spawn forcefield. All of these particle effects were completely redesigned from the ground up to fit the high-quality and high-definition look that we&#8217;re working hard to bring to ROBLOX, and several key members of the Rendering and Art teams collaborated to redefine what ROBLOX particle effects are. It was important to us to ensure that implementing these effects in Studio is the exact same process as it always has been, which it is. As Senior Software Engineer at ROBLOX, I want to share an under-the-hood look at the technology we developed to implement the new particle effects, and talk about an interesting challenge we overcame in the process. Get ready for a deep dive.</p>
+<p> <a href="http://blog.roblox.com/2014/10/transforming-the-look-of-roblox-with-new-particle-effects/" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/2014/10/transforming-the-look-of-roblox-with-new-particle-effects/', 'Continue reading &rarr;']);"  class="more-link button">Continue reading &rarr;</a></p>
+											
+									</div><!-- .entry-content -->
+																
+
+					</div><!-- .entry-inner -->
+	</div><!-- .entry-frame -->
+</article><!-- article -->
+							<article class="post-36168 post type-post status-publish format-standard has-post-thumbnail hentry category-developers category-news tag-building tag-rendering clearfix has-media has-thumbnail"  id="post-36168">
+
+	<div class="entry-frame">
+		<header class="entry-header">
+							<div id="post-media-container" class="clearfix">
+					<div class="entry-thumbnail"><a href="http://blog.roblox.com/2014/07/new-cobblestone-metal-and-wood-plank-materials-arrive-in-studio/" title="Permalink to New Cobblestone, Metal, and Wood Plank Materials Arrive in Studio" rel="bookmark"><img width="800" height="435" src="http://blog.roblox.com/wp-content/uploads/2014/07/DeathrunSummerRunMaterials.png" class="attachment-image-thumb wp-post-image" alt="You&#039;re going to start seeing new materials in some of your favorite titles. Here you can notice cobblestones and wooden planks in Deathrun Summer Run by Wsly" /></a></div>				</div>
+					</header><!-- header.entry-header -->
+		
+		<div class="entry-inner">
+
+							<h2 class="entry-title">
+					<a class="entry-link" href="http://blog.roblox.com/2014/07/new-cobblestone-metal-and-wood-plank-materials-arrive-in-studio/" rel="bookmark">New Cobblestone, Metal, and Wood Plank Materials Arrive in Studio</a>
+				</h2>
+			
+							<div class="entry-meta">
+					
+					<span class="date"><a href="http://blog.roblox.com/2014/07/new-cobblestone-metal-and-wood-plank-materials-arrive-in-studio/" title="Permalink to New Cobblestone, Metal, and Wood Plank Materials Arrive in Studio" rel="bookmark"><time class="entry-date" datetime="2014-07-31T16:00:48+00:00">July 31, 2014</time></a></span><span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/arsenyk/" title="View all posts by Arseny &quot;zeuxcg&quot; Kapoulkine" rel="author">Arseny "zeuxcg" Kapoulkine</a></span><span class="categories-links"><a href="http://blog.roblox.com/category/developers/" rel="category tag">Developers</a>, <a href="http://blog.roblox.com/category/news/" rel="category tag">News</a></span><span class="tags-links"><a href="http://blog.roblox.com/tag/building/" rel="tag">building</a>, <a href="http://blog.roblox.com/tag/rendering/" rel="tag">rendering</a></span>					
+														</div><!-- footer.entry-meta -->
+			
+							<div class="entry-content">
+											
+													<p>We&#8217;re always working on giving our builders the tools they need to create anything they can imagine. Today, by popular demand, we&#8217;ve revamped the look of grass and fabric, and introduced three new building materials: cobblestone, wood planks and metal. The new materials give builders more options and flexibility for realizing their ideas, and are now available for use (along with 16 others) <a href="http://wiki.roblox.com/index.php?title=Changing_Brick_Materials" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://wiki.roblox.com/index.php?title=Changing_Brick_Materials', 'in ROBLOX Studio']);"  target="_blank">in ROBLOX Studio</a>. Let&#8217;s see how they look up close.</p>
+<div id="attachment_36210" style="width: 624px" class="wp-caption alignnone"><a href="http://blog.roblox.com/wp-content/uploads/2014/07/Deathrun-2-new-materials.jpg" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/wp-content/uploads/2014/07/Deathrun-2-new-materials.jpg', '']);"  rel="lightbox[36168]" title="Deathrun 2 (new materials)"><img class="wp-image-36210" title="Deathrun 2 (new materials)" alt="Deathrun 2 with new materials" src="http://blog.roblox.com/wp-content/uploads/2014/07/Deathrun-2-new-materials.jpg" width="614" height="347" /></a><p class="wp-caption-text">You&#8217;re going to start seeing new materials in some of your favorite titles. Wsly has already added cobblestone and wood planks to the lobby of <a href="http://www.roblox.com/Deathrun-Summer-Run-place?id=6602652" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://www.roblox.com/Deathrun-Summer-Run-place?id=6602652', 'Deathrun 2']);"  target="_blank">Deathrun 2</a>.</p></div>
+<p><em id="__mceDel"> <a href="http://blog.roblox.com/2014/07/new-cobblestone-metal-and-wood-plank-materials-arrive-in-studio/" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/2014/07/new-cobblestone-metal-and-wood-plank-materials-arrive-in-studio/', 'Continue reading &rarr;']);"  class="more-link button">Continue reading &rarr;</a></em></p>
+											
+									</div><!-- .entry-content -->
+																
+
+					</div><!-- .entry-inner -->
+	</div><!-- .entry-frame -->
+</article><!-- article -->
+							<article class="post-35207 post type-post status-publish format-standard has-post-thumbnail hentry category-industry category-news category-tech tag-building tag-rendering clearfix has-media has-thumbnail"  id="post-35207">
+
+	<div class="entry-frame">
+		<header class="entry-header">
+							<div id="post-media-container" class="clearfix">
+					<div class="entry-thumbnail"><a href="http://blog.roblox.com/2014/06/environment-maps-bring-dynamic-reflections-to-roblox/" title="Permalink to Environment Maps Bring Dynamic Reflections to ROBLOX" rel="bookmark"><img width="800" height="400" src="http://blog.roblox.com/wp-content/uploads/2014/06/Reflective-objects-and-water.png" class="attachment-image-thumb wp-post-image" alt="Image courtesy of the ROBLOX Dev Tips Twitter, which you should follow for great game-development tips and information." /></a></div>				</div>
+					</header><!-- header.entry-header -->
+		
+		<div class="entry-inner">
+
+							<h2 class="entry-title">
+					<a class="entry-link" href="http://blog.roblox.com/2014/06/environment-maps-bring-dynamic-reflections-to-roblox/" rel="bookmark">Environment Maps Bring Dynamic Reflections to ROBLOX</a>
+				</h2>
+			
+							<div class="entry-meta">
+					
+					<span class="date"><a href="http://blog.roblox.com/2014/06/environment-maps-bring-dynamic-reflections-to-roblox/" title="Permalink to Environment Maps Bring Dynamic Reflections to ROBLOX" rel="bookmark"><time class="entry-date" datetime="2014-06-06T16:19:43+00:00">June 6, 2014</time></a></span><span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/maxvolkov/" title="View all posts by Max &quot;maxvee&quot; Volkov" rel="author">Max "maxvee" Volkov</a></span><span class="categories-links"><a href="http://blog.roblox.com/category/industry/" rel="category tag">Industry</a>, <a href="http://blog.roblox.com/category/news/" rel="category tag">News</a>, <a href="http://blog.roblox.com/category/tech/" rel="category tag">Tech</a></span><span class="tags-links"><a href="http://blog.roblox.com/tag/building/" rel="tag">building</a>, <a href="http://blog.roblox.com/tag/rendering/" rel="tag">rendering</a></span>					
+														</div><!-- footer.entry-meta -->
+			
+							<div class="entry-content">
+											
+													<p>Today, we launched a rendering update that gives reflective objects – both parts with a <a href="http://wiki.roblox.com/index.php?title=Reflectance_(Property)" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://wiki.roblox.com/index.php?title=Reflectance_(Property)', 'Reflectance']);"  target="_blank">Reflectance</a> value and terrain water – dynamic reflections based on the sky, the sun and moon, and the time of day. This is a relatively subtle change with a noticeable effect on the immersion of ROBLOX gameplay. <a href="http://blog.roblox.com/2014/06/environment-maps-bring-dynamic-reflections-to-roblox/" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/2014/06/environment-maps-bring-dynamic-reflections-to-roblox/', 'Continue reading &rarr;']);"  class="more-link button">Continue reading &rarr;</a></p>
+											
+									</div><!-- .entry-content -->
+																
+
+					</div><!-- .entry-inner -->
+	</div><!-- .entry-frame -->
+</article><!-- article -->
+							<article class="post-34760 post type-post status-publish format-standard has-post-thumbnail hentry category-news category-tech tag-dynamic-lighting tag-rendering clearfix has-media has-thumbnail"  id="post-34760">
+
+	<div class="entry-frame">
+		<header class="entry-header">
+							<div id="post-media-container" class="clearfix">
+					<div class="entry-thumbnail"><a href="http://blog.roblox.com/2014/05/character-shadows-get-the-dynamic-lighting-treatment/" title="Permalink to Character Shadows Get the Dynamic Lighting Treatment" rel="bookmark"><img width="800" height="469" src="http://blog.roblox.com/wp-content/uploads/2014/05/MoonShadows.png" class="attachment-image-thumb wp-post-image" alt="Your shadow will now act as it would in real life -- dependent entirely on the position of the sun or moon." /></a></div>				</div>
+					</header><!-- header.entry-header -->
+		
+		<div class="entry-inner">
+
+							<h2 class="entry-title">
+					<a class="entry-link" href="http://blog.roblox.com/2014/05/character-shadows-get-the-dynamic-lighting-treatment/" rel="bookmark">Character Shadows Get the Dynamic Lighting Treatment</a>
+				</h2>
+			
+							<div class="entry-meta">
+					
+					<span class="date"><a href="http://blog.roblox.com/2014/05/character-shadows-get-the-dynamic-lighting-treatment/" title="Permalink to Character Shadows Get the Dynamic Lighting Treatment" rel="bookmark"><time class="entry-date" datetime="2014-05-29T13:11:40+00:00">May 29, 2014</time></a></span><span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/convexrumbler/" title="View all posts by Michal &quot;ConvexRumbler&quot; Benatsky" rel="author">Michal "ConvexRumbler" Benatsky</a></span><span class="categories-links"><a href="http://blog.roblox.com/category/news/" rel="category tag">News</a>, <a href="http://blog.roblox.com/category/tech/" rel="category tag">Tech</a></span><span class="tags-links"><a href="http://blog.roblox.com/tag/dynamic-lighting/" rel="tag">dynamic lighting</a>, <a href="http://blog.roblox.com/tag/rendering/" rel="tag">rendering</a></span>					
+														</div><!-- footer.entry-meta -->
+			
+							<div class="entry-content">
+											
+													<p>Ever since we introduced dynamic lighting last May, we&#8217;ve been listening to your feedback and prioritizing improvements based on your requests. One of the most common developer requests was for objects blocking light to cast shadows &#8212; an update we <a href="http://blog.roblox.com/2013/09/dynamic-lights-now-support-shadows/" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/2013/09/dynamic-lights-now-support-shadows/', 'implemented in late 2013']);" title="Dynamic Lights Now Support Shadows">implemented in late 2013</a>. Another top request was a revamp of character shadows, which, as of today, has come to fruition. Character shadows are now integrated in the voxel-based dynamic lighting engine, making them an aesthetic match to ROBLOX worlds and preventing them from rendering when they should be blocked by walls and structures.</p>
+<p> <a href="http://blog.roblox.com/2014/05/character-shadows-get-the-dynamic-lighting-treatment/" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/2014/05/character-shadows-get-the-dynamic-lighting-treatment/', 'Continue reading &rarr;']);"  class="more-link button">Continue reading &rarr;</a></p>
+											
+									</div><!-- .entry-content -->
+																
+
+					</div><!-- .entry-inner -->
+	</div><!-- .entry-frame -->
+</article><!-- article -->
+							<article class="post-33635 post type-post status-publish format-standard has-post-thumbnail hentry category-gamers category-news tag-building tag-rendering tag-terrain clearfix has-media has-thumbnail"  id="post-33635">
+
+	<div class="entry-frame">
+		<header class="entry-header">
+							<div id="post-media-container" class="clearfix">
+					<div class="entry-thumbnail"><a href="http://blog.roblox.com/2014/04/roblox-just-got-prettier-new-textures-unify-terrain-and-parts/" title="Permalink to ROBLOX Just Got Prettier: New Textures Unify Terrain and Parts" rel="bookmark"><img width="800" height="438" src="http://blog.roblox.com/wp-content/uploads/2014/04/KlamKnightsHQ.png" class="attachment-image-thumb wp-post-image" alt="See terrain with a new set of eyes. Pictured here? The KlamKnights HQ, a part of their expanding universe of games." /></a></div>				</div>
+					</header><!-- header.entry-header -->
+		
+		<div class="entry-inner">
+
+							<h2 class="entry-title">
+					<a class="entry-link" href="http://blog.roblox.com/2014/04/roblox-just-got-prettier-new-textures-unify-terrain-and-parts/" rel="bookmark">ROBLOX Just Got Prettier: New Textures Unify Terrain and Parts</a>
+				</h2>
+			
+							<div class="entry-meta">
+					
+					<span class="date"><a href="http://blog.roblox.com/2014/04/roblox-just-got-prettier-new-textures-unify-terrain-and-parts/" title="Permalink to ROBLOX Just Got Prettier: New Textures Unify Terrain and Parts" rel="bookmark"><time class="entry-date" datetime="2014-04-24T10:18:55+00:00">April 24, 2014</time></a></span><span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/tarabyte/" title="View all posts by Tara &quot;tarabyte&quot; Byars" rel="author">Tara "tarabyte" Byars</a></span><span class="categories-links"><a href="http://blog.roblox.com/category/gamers/" rel="category tag">Gamers</a>, <a href="http://blog.roblox.com/category/news/" rel="category tag">News</a></span><span class="tags-links"><a href="http://blog.roblox.com/tag/building/" rel="tag">building</a>, <a href="http://blog.roblox.com/tag/rendering/" rel="tag">rendering</a>, <a href="http://blog.roblox.com/tag/terrain/" rel="tag">Terrain</a></span>					
+														</div><!-- footer.entry-meta -->
+			
+							<div class="entry-content">
+											
+													<div id="attachment_34226" style="width: 624px" class="wp-caption aligncenter"><a href="http://blog.roblox.com/wp-content/uploads/2014/04/KlamKnightsHQ.png" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/wp-content/uploads/2014/04/KlamKnightsHQ.png', '']);"  rel="lightbox[33635]" title="ROBLOX Just Got Prettier: New Textures Unify Terrain and Parts"><img class="size-full wp-image-34226" alt="See terrain with a new set of eyes. Pictured here? The KlamKnights HQ, a part of their expanding universe of games. " src="http://blog.roblox.com/wp-content/uploads/2014/04/KlamKnightsHQ.png" width="614" height="337" /></a><p class="wp-caption-text">See terrain with a new set of eyes. Pictured here? <a href="http://www.roblox.com/KlamKnights-Head-Quarters-place?id=139036382" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://www.roblox.com/KlamKnights-Head-Quarters-place?id=139036382', 'The KlamKnights HQ']);" >The KlamKnights HQ</a>, a part of their universe of games.</p></div>
+<p>In an effort to unify the visual aesthetic of ROBLOX, we&#8217;ve revamped all of our terrain textures. That means grass, sand, bricks, stone and every other terrain texture have higher-definiti<wbr></wbr>on textures, and more realistic slopes, ridges, and wedges &#8212; all without using any additional computational resources. Parts and terrain no longer face such a stark juxtaposition, mutually benefiting both the look of our platform, and those who build and play inside it. Let&#8217;s take a look at some of our new terrain and touch on the logic behind these changes.  <a href="http://blog.roblox.com/2014/04/roblox-just-got-prettier-new-textures-unify-terrain-and-parts/" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/2014/04/roblox-just-got-prettier-new-textures-unify-terrain-and-parts/', 'Continue reading &rarr;']);"  class="more-link button">Continue reading &rarr;</a></p>
+											
+									</div><!-- .entry-content -->
+																
+
+					</div><!-- .entry-inner -->
+	</div><!-- .entry-frame -->
+</article><!-- article -->
+			
+		
+		</main><!-- #content -->
+		
+		<div class="pagination"><ul class='page-numbers'>
+	<li><span class='page-numbers current'>1</span></li>
+	<li><a class='page-numbers' href='http://blog.roblox.com/tag/rendering/page/2/'>2</a></li>
+	<li><a class='page-numbers' href='http://blog.roblox.com/tag/rendering/page/3/'>3</a></li>
+	<li><a class='page-numbers' href='http://blog.roblox.com/tag/rendering/page/4/'>4</a></li>
+	<li><a class="next page-numbers" href="http://blog.roblox.com/tag/rendering/page/2/">&rarr;</a></li>
+</ul>
+<div style="clear:both"></div></div>		
+	</div><!-- #primary -->
+
+				</div><!-- .site-wrapper -->
+	</section><!-- section#main -->
+			<section id="bottom-holder" class="container">
+			<div class="wrap"><div class="wpb_row vc_row-fluid">
+	<div class="vc_span3 wpb_column column_container">
+		<div class="wpb_wrapper">
+			
+	<div class="wpb_text_column wpb_content_element">
+		<div class="wpb_wrapper">
+			<p><a href="http://blog.roblox.com/2014/02/how-to-stream-your-roblox-gameplay-to-twitch/" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/2014/02/how-to-stream-your-roblox-gameplay-to-twitch/', '']);" ><img class="aligncenter size-full wp-image-4917" src="http://blog.roblox.com/wp-content/uploads/2014/10/stream.png" alt="" width="305" height="132" /></a></p>
+
+		</div> 
+	</div> 
+		</div> 
+	</div> 
+
+	<div class="vc_span3 wpb_column column_container">
+		<div class="wpb_wrapper">
+			
+	<div class="wpb_text_column wpb_content_element">
+		<div class="wpb_wrapper">
+			<p><a href="http://www.zazzle.com/ROBLOXshop?rf=238242093693973513" onclick="_gaq.push(['_trackEvent', 'outbound-article', 'http://www.zazzle.com/ROBLOXshop?rf=238242093693973513', '']);"  target="blank"><img class="aligncenter size-full wp-image-4918" src="http://blog.roblox.com/wp-content/uploads/2014/11/roblox_zazzle_store.png" alt="" width="305" height="132" /></a></p>
+
+		</div> 
+	</div> 
+		</div> 
+	</div> 
+
+	<div class="vc_span3 wpb_column column_container">
+		<div class="wpb_wrapper">
+			
+	<div class="wpb_text_column wpb_content_element">
+		<div class="wpb_wrapper">
+			<p><a href="http://blog.roblox.com/blog-mailing-list-signup-form/" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/blog-mailing-list-signup-form/', '']);" ><img class="aligncenter size-full wp-image-4919" src="http://blog.roblox.com/wp-content/uploads/2014/10/email.png" alt="" width="305" height="132" /></a></p>
+
+		</div> 
+	</div> 
+		</div> 
+	</div> 
+
+	<div class="vc_span3 wpb_column column_container">
+		<div class="wpb_wrapper">
+			
+	<div class="wpb_text_column wpb_content_element">
+		<div class="wpb_wrapper">
+			<p><a href="http://blog.roblox.com/fanart/" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/fanart/', '']);" ><img class="aligncenter size-full wp-image-4916" src="http://blog.roblox.com/wp-content/uploads/2014/10/fanart.png" alt="" width="305" height="132" /></a></p>
+
+		</div> 
+	</div> 
+		</div> 
+	</div> 
+</div>
+</div>
+		</section>
+			
+	<section class="container" id="social-icons-container"><div class="footer-socials wrap"><a href="https://www.facebook.com/ROBLOX" class="theme-icon-facebook" title="Facebook" target="_blank"></a><a href="https://twitter.com/ROBLOX" class="theme-icon-twitter" title="Twitter" target="_blank"></a><a href="https://www.linkedin.com/company/147977" class="theme-icon-linkedin" title="Linkedin" target="_blank"></a><a href="http://instagram.com/ROBLOX" class="theme-icon-instagram" title="Instagram" target="_blank"></a><a href="https://www.youtube.com/user/roblox" class="theme-icon-youtube" title="Youtube" target="_blank"></a><a href="https://plus.google.com/+roblox/posts" class="theme-icon-googleplus" title="Googleplus" target="_blank"></a><a href="http://www.twitch.tv/roblox" class="theme-icon-feed" title="Feed" target="_blank"></a></div></section>	<footer id="colophon" class="site-footer" role="contentinfo">
+		
+				
+				
+		<div class="site-infos">ROBLOX.com | Copyright © 2015 ROBLOX Corporation | All Rights Reserved</div>	</footer><!-- footer#colophon .site-footer -->
+	</div><!-- #page .hfeed .site -->
+
+<!-- Lightbox Plus Colorbox v2.7/1.5.9 - 2013.01.24 - Message: 0-->
+<script type="text/javascript">
+jQuery(document).ready(function($){
+  $("a[rel*=lightbox]").colorbox({speed:200,initialWidth:"300",initialHeight:"100",maxWidth:"100%",maxHeight:"100%",opacity:0.8,current:"(current) {current} (total) {total}",previous:"",next:"",close:"",scrolling:false,top:false,right:false});
+});
+</script>
+<link rel='stylesheet' id='js_composer_front-css'  href='http://blog.roblox.com/wp-content/plugins/js_composer/assets/css/js_composer_front.css?ver=4.1.2' type='text/css' media='all' />
+<link rel='stylesheet' id='js_composer_custom_css-css'  href='http://blog.roblox.com/wp-content/uploads/js_composer/custom.css?ver=4.1.2' type='text/css' media='screen' />
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/voolium/js/lib/jquery.parallax.min.js?ver=1.1.3'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/voolium/js/lib/jquery.flexslider.min.js?ver=2.2.2'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/voolium/js/lib/jquery.swipebox.min.js?ver=1.2.9'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var WolfThemeParams = {"headerPercent":"20","lightbox":"swipebox","videoLightbox":null,"breakPoint":"2800","ajaxUrl":"http:\/\/blog.roblox.com\/wp-admin\/admin-ajax.php","infiniteScrollMsg":"Loading more posts...","infiniteScrollEndMsg":"No more post to load","infiniteScrollEmptyLoad":"http:\/\/blog.roblox.com\/wp-content\/themes\/voolium\/images\/empty.gif","newsletterPlaceholder":"Your email"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/voolium/js/min/jquery.functions.min.js?ver=1.0.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/lightbox-plus/js/jquery.colorbox.1.5.9.js?ver=1.5.9'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/js_composer/assets/js/js_composer_front.js?ver=4.1.2'></script>
+</body>
+</html>

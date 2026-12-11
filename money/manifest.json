@@ -1,0 +1,1433 @@
+{
+  "2014E-trade-currency-video": {
+    "label": "2014E · signed-in Money page (My Transactions, Trade Currency and its dialog) in a May 3, 2014 recording",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=9fqKqhl9ioE",
+      "title": "ROBLOX | How to use the Trade Currency...",
+      "channel": "Gamer. .Chaps",
+      "uploadDate": "20140503",
+      "uploadTimestampUtc": "2014-05-03T20:01:56Z",
+      "dateClassification": "Observed (in window): uploaded May 3, 2014; the recorder's Notepad reads \"20:36 03/05/2014\" (day-first) and the newest transaction row is 5/1/14.",
+      "stream": "Format 137 (1920x1080 H.264, video only), 9156369 bytes, sha256 17f6197699b0e07ddec8fa7896d19b8d4f19872ca13e6c8c5015ed0e9a592089, fetched November 5, 2026 with yt-dlp (player client web_embedded). The stream itself is not preserved."
+    },
+    "viewer": "Signed in, own Money page (/My/Money.aspx), 13+ account (13+ badge in the banner). Builders Club level not visible. Chrome on a Windows 7-style taskbar; a screen-recorder overlay at the top left reads 1360x768. No browser extension or zoom is visible; page zoom is not verifiable.",
+    "frames": [
+      {
+        "file": "9fqKqhl9ioE-stream-1.png",
+        "seconds": 1,
+        "shows": "Address bar /My/Money.aspx#/#MyTransactions_tab. Old banner (Home, Games, Catalog, Leaderboards, Builders Club, Forum, More) with the sub-navigation Profile, Character, Friends, Groups, Inventory, Develop, Sets, Trade, Money, Advertising, Account. Leaderboard ad above four tabs (My Transactions, Summary, Trade Currency, Trade Items); Transaction Type select (Purchases); Date, Member, Description columns with avatar heads and ROBUX amounts. Notepad covers the right half."
+      },
+      {
+        "file": "9fqKqhl9ioE-stream-11.png",
+        "seconds": 11,
+        "shows": "Same My Transactions tab, more rows visible beside the Notepad."
+      },
+      {
+        "file": "9fqKqhl9ioE-stream-207.png",
+        "seconds": 207,
+        "shows": "Address bar /My/Money.aspx#/#TradeCurrency_tab. Green Trade button, left menu (My ROBUX Positions, My Positions, Trade History, Trade History), 'You do not have any open ROBUX trades.' with First Previous Next Last, Pair BUX/TIX, Rate, Spread, High/Low, Available Tickets and Available Robux columns, green Buy Robux button and a skyscraper ad."
+      },
+      {
+        "file": "9fqKqhl9ioE-stream-213.png",
+        "seconds": 213,
+        "shows": "Trade Currency modal over the darkened page: Trade Type (Market Order / Limit Order radios with help icons), What I'll give (amount + Robux select), What I want (amount + Tickets select), Allow Split Trades checkbox, green Trade and grey Cancel, and the note 'Your money will be held for safe-keeping until either the trade executes or you cancel your position.'"
+      }
+    ],
+    "limits": [
+      "One account's view in one browser; the Summary and Trade Items tabs are not opened.",
+      "Video compression blurs small text; read colors and exact metrics against served CSS before building."
+    ]
+  },
+  "2014F-members-video": {
+    "title": "Roblox Help and Tips #1 | Builders Club, Money, Catalog",
+    "channel": "TheRobloxer",
+    "uploadDate": "20140608",
+    "viewer": "Signed-in desktop browser",
+    "source": "Original YouTube storyboard sheets. Cell is zero-based, left to right then down. Times approximate the sampled scene.",
+    "tileWidth": 240,
+    "tileHeight": 180,
+    "columns": 3,
+    "frames": [
+      {
+        "file": "iYHrTW4T6f4-storyboard-6.jpg",
+        "cell": 0,
+        "secondsApprox": 268,
+        "url": "https://www.youtube.com/watch?v=iYHrTW4T6f4&t=268s",
+        "shows": "Signed-in Trade Currency confirmation over the darkened balance page."
+      },
+      {
+        "file": "iYHrTW4T6f4-storyboard-7.jpg",
+        "cell": 0,
+        "secondsApprox": 312,
+        "url": "https://www.youtube.com/watch?v=iYHrTW4T6f4&t=312s",
+        "shows": "Currency exchange with four tabs, stacked position/history links, two rate columns, a buy control, leaderboard and right-side ad."
+      },
+      {
+        "file": "iYHrTW4T6f4-storyboard-14.jpg",
+        "cell": 0,
+        "secondsApprox": 625,
+        "url": "https://www.youtube.com/watch?v=iYHrTW4T6f4&t=625s",
+        "shows": "Catalog audio detail with a speaker image and playback affordance, creator information in the center and right-side action and ad."
+      }
+    ],
+    "note": "The captures establish visible arrangement, not exact typography or every account state."
+  },
+  "2015-closest-source": {
+    "label": "2015 My Money closest-source reconstruction",
+    "status": "accepted closest-source donor, not a 2015 capture",
+    "reason": "No public status-200 2015 authenticated My/Money.aspx capture exists; this is the closest complete authenticated page found in the supplied research collection.",
+    "records": [
+      {
+        "key": "document",
+        "role": "complete authenticated My Money document donor",
+        "original": "https://archive.hamblo.xyz/Unsorted/random%20pages/2013%20Money.aspx.htm",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/random%20pages/2013%20Money.aspx.htm",
+        "capture": null,
+        "label": "2013 community cache; exact day unverified",
+        "file": "2013-money.source.html"
+      },
+      {
+        "key": "main-css",
+        "role": "content-addressed main CSS linked by donor document",
+        "original": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___8e0d7ec86b108b55382d87c3f383bca6_m.css",
+        "resolved": "https://web.archive.org/web/20131013133605id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___8e0d7ec86b108b55382d87c3f383bca6_m.css",
+        "capture": "20131013133605",
+        "label": "October 13, 2013",
+        "file": "2013-money-main.source.css"
+      },
+      {
+        "key": "page-css",
+        "role": "content-addressed page CSS linked by donor document",
+        "original": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___f668fa20f16f9cd5071ec907f6ae8dc6_m.css",
+        "resolved": "https://web.archive.org/web/20131226054732id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___f668fa20f16f9cd5071ec907f6ae8dc6_m.css",
+        "capture": "20131226054732",
+        "label": "December 26, 2013",
+        "file": "2013-money-page.source.css"
+      },
+      {
+        "key": "roblox-member-icon",
+        "role": "td.Member div.Roblox icon named by the donor's main CSS",
+        "original": "http://www.roblox.com/images/Icons/roblox-icon-round-tiny.jpg",
+        "resolved": "https://web.archive.org/web/20140909004710id_/http://www.roblox.com/images/Icons/roblox-icon-round-tiny.jpg",
+        "capture": "20140909004710",
+        "label": "September 9, 2014 donor; Wayback payload digest PHHBBHYC2BEJ337DZQSZCU5IQ4P43GIE, unchanged since May 7, 2012",
+        "file": "media/roblox-icon-round-tiny.jpg",
+        "note": "No in-window capture exists. The January 3, 2015 My Transactions screenshot (references/early-2015-authenticated/11568-2.png) shows this icon before the Roblox member name and M/D/YY dates; the donor CSS gives other members the same 24px slot as a .roblox-avatar-image."
+      }
+    ]
+  },
+  "2015F": {
+    "label": "Early-2015 (February 28, 2015) sources",
+    "sources": [
+      {
+        "key": "buy-robux",
+        "original": "https://www.roblox.com/upgrades/robux",
+        "requested": "https://web.archive.org/web/20150418182321id_/https://www.roblox.com/upgrades/robux",
+        "resolved": "https://web.archive.org/web/20150418182321id_/https://www.roblox.com/upgrades/robux",
+        "stamp": "20150418182321",
+        "file": "buy-robux-20150418182321.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "note": "Nearest older-style Buy ROBUX page: the February 7 request is a 301 to an uncaptured page, and the page stays older-style until June.",
+        "styles": [
+          {
+            "original": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1cacbba05e42ebf55ef7a6de7f5dd3f0_m.css",
+            "requested": "https://web.archive.org/web/20150418182321id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1cacbba05e42ebf55ef7a6de7f5dd3f0_m.css",
+            "resolved": "https://web.archive.org/web/20150418190147id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1cacbba05e42ebf55ef7a6de7f5dd3f0_m.css",
+            "resolvedTimestamp": "20150418190147",
+            "file": "buy-robux-style-0.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___65d99f6174d36786d391aa0bdb70bfbf_m.css",
+            "requested": "https://web.archive.org/web/20150418182321id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___65d99f6174d36786d391aa0bdb70bfbf_m.css",
+            "resolved": "https://web.archive.org/web/20150430153706id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___65d99f6174d36786d391aa0bdb70bfbf_m.css",
+            "resolvedTimestamp": "20150430153706",
+            "file": "buy-robux-style-1.source.css",
+            "contentType": "text/css"
+          }
+        ]
+      },
+      {
+        "key": "buy-robux-october",
+        "original": "https://www.roblox.com/upgrades/robux",
+        "requested": "https://web.archive.org/web/20141017150728id_/https://www.roblox.com/upgrades/robux",
+        "resolved": "https://web.archive.org/web/20141017150728id_/https://www.roblox.com/upgrades/robux",
+        "stamp": "20141017150728",
+        "file": "buy-robux-october-20141017150728.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "note": "October 17, 2014 capture of the same older Buy ROBUX page, bracketing February with the April 18 donor.",
+        "styles": []
+      }
+    ]
+  },
+  "2015J-currency-wiki": {
+    "purpose": "Period wiki statements on Tickets, ROBUX, the Currency Exchange and trading, plus the dated launch of group-owned games. Evidence only; no page parity asserted.",
+    "retrieved": "2026-10-28",
+    "method": "Wayback raw id_ captures over HTTPS, saved byte-for-byte.",
+    "sources": [
+      {
+        "file": "robux-wiki-20150114210630.source.html",
+        "url": "https://web.archive.org/web/20150114210630id_/http://wiki.roblox.com:80/index.php?title=Robux_(Currency)",
+        "date": "2015-01-14 (capture)",
+        "shows": "BC 15, TBC 35, OBC 60 ROBUX daily without logging in; 100 ROBUX on signing up. Its loyalty-multiplier paragraph is stale community text and unverified for 2015."
+      },
+      {
+        "file": "tickets-wiki-20150228104341.source.html",
+        "url": "https://web.archive.org/web/20150228104341id_/http://wiki.roblox.com:80/index.php?title=Tickets",
+        "date": "2015-02-28 (capture)",
+        "shows": "10 Tickets per daily login; 1 Ticket per place visit, 10 at a BC-only place; Tickets buy catalog items and ads; Currency Exchange still exists."
+      },
+      {
+        "file": "currency-exchange-wiki-20150302041636.source.html",
+        "url": "https://web.archive.org/web/20150302041636id_/http://wiki.roblox.com:80/index.php?title=Currency_Exchange",
+        "date": "March 2, 2015 donor (capture, two days after the window)",
+        "shows": "Money > Trade Currency tab: market and limit orders, open positions, trade history, split trades."
+      },
+      {
+        "file": "trade-system-wiki-20151023155924.source.html",
+        "url": "https://web.archive.org/web/20151023155924id_/http://wiki.roblox.com:80/index.php?title=Trade_System",
+        "date": "October 2015 donor (capture; no earlier capture exists)",
+        "shows": "Trading is for Builders Club members, limited hats, gear and faces; profile More > Trade Items; trade requests arrive as a PM; Trade Value Ratio filter in account settings."
+      },
+      {
+        "file": "blog-group-owned-games-20150531212644.source.html",
+        "url": "https://web.archive.org/web/20150531212644id_/http://blog.roblox.com/2015/05/share-the-wealth-with-group-owned-games/",
+        "date": "May 2015 donor (post), 2015-05-31 capture",
+        "shows": "Group-owned public games and group payouts launched in May 2015; before that groups had only personal-server places."
+      }
+    ]
+  },
+  "2015J-members-video": {
+    "scope": "Builders Club Buy ROBUX row presentation in a video published January 6, 2015; partial in-window publication witness, corroborated by the official April 18, 2015 donor rates",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=TeDSzbSnGzI",
+      "id": "TeDSzbSnGzI",
+      "currentTitle": "ROBLOX: How To Get Robux! [STILL WORKING 2024]",
+      "publishedAt": "2015-01-06T06:59:21-08:00",
+      "publishedAtUtc": "2015-01-06T14:59:21Z",
+      "watchRetrievedAt": "2026-10-13T04:42:44.597Z",
+      "watchStatus": 200,
+      "metadataDurationSeconds": 97,
+      "dateBasis": "The preserved current original YouTube watch response supplies microformat.playerMicroformatRenderer.publishDate. The current title includes STILL WORKING 2024 and was evidently changed after publication; original title, edit history and original recording time are not recovered."
+    },
+    "frame": {
+      "file": "TeDSzbSnGzI-44.png",
+      "requestedTime": 44,
+      "currentTime": 44.250673,
+      "mediaTime": 44.2442,
+      "videoWidth": 854,
+      "videoHeight": 480,
+      "duration": 96.54857142857144,
+      "readyState": 4,
+      "seeking": false,
+      "error": null,
+      "capturedAt": "2026-10-13T04:45:01.302Z",
+      "source": "https://www.youtube.com/watch?v=TeDSzbSnGzI&t=44s",
+      "viewport": [
+        1600,
+        900
+      ],
+      "nativeDecodedDimensions": [
+        854,
+        480
+      ],
+      "displayedPngDimensions": [
+        1112,
+        626
+      ]
+    },
+    "captureMethod": "Disposable headless Edge through Puppeteer loads the public video, verifies the expected video id and approximately 97-second duration, records requestVideoFrameCallback mediaTime, pauses and screenshots the video element at displayed size. HD playback was requested; the delivered native stream was 854 × 480. The requested 44-second start and actual decoded 44.2442-second frame are recorded separately. This PNG is a derived artifact, not an original video file or original browser screenshot.",
+    "observedRows": [
+      {
+        "membership": "Builders Club Member",
+        "quantity": 450,
+        "usd": "4.95"
+      },
+      {
+        "membership": "Builders Club Member",
+        "quantity": 1000,
+        "usd": "9.95"
+      },
+      {
+        "membership": "Builders Club Member",
+        "quantity": 2750,
+        "usd": "24.95"
+      },
+      {
+        "membership": "Builders Club Member",
+        "quantity": 6000,
+        "usd": "49.95"
+      },
+      {
+        "membership": "Builders Club Member",
+        "quantity": 15000,
+        "usd": "99.95"
+      },
+      {
+        "membership": "Builders Club Member",
+        "quantity": 35000,
+        "usd": "199.95"
+      }
+    ],
+    "observations": [
+      "Each witnessed row shows the member quantity as the large package amount and again beside its price, with Builders Club Member above it and a green Buy control. These are actual selected-member package rows rather than Standard Member rows with an upsell note.",
+      "The frame also shows Buy ROBUX, introductory copy and Change country: United States. No country-control behavior or complete list of countries is recovered.",
+      "The six visible member rates exactly match the official April 18, 2015 signed-out document’s Builders Club upsell values. That unchanged donor supplies standard and member rates for all seven local packages.",
+      "The official April donor footer states Prices for Turbo and Outrageous Builders Club are the same as for regular Builders Club. This later donor establishes the shared paid-tier rule; the January frame does not independently witness each of BC, TBC and OBC.",
+      "The large seventh package, 100000 ROBUX for $499.95 for members, is below this frame’s boundary and remains supported only by the disclosed April donor."
+    ],
+    "implementationBasis": {
+      "donorManifest": "references/money/2015F/manifest.json",
+      "donorFile": "references/money/2015F/buy-robux-20150418182321.source.html",
+      "donorCapture": "20150418182321",
+      "adaptation": "Use the existing active-membership rule to show Standard Member amounts for nonmembers or expired memberships and member amounts for active BC/TBC/OBC. Keep real-payment controls disabled; no local checkout or purchase behavior is inferred."
+    },
+    "limits": [
+      "January 6, 2015 is the video publication date, not a certified original screen-recording date. A current watch response and a later-retitled video do not certify an unedited original upload.",
+      "Browser chrome and the original URL are cropped out. An extra Control Panel entry appears in the rail. Browser extensions, zoom, original viewport and production-host identity cannot be certified; the extra rail entry and all navigation differences are excluded.",
+      "The membership labels and numerical rates are accepted only together with the independent official April donor values. No exact typography, pixel dimensions, spacing, color, hover or responsive claim is established.",
+      "The current player scales and clips the decoded footage. Native video dimensions and displayed PNG dimensions describe image space, not original website CSS pixels.",
+      "Captured user identity, balances, membership, item imagery and page content are source evidence only and never application fixtures.",
+      "The raw watch response includes scripts solely for provenance. It remains inert and is not executed or served as application content."
+    ],
+    "sources": [
+      {
+        "file": "TeDSzbSnGzI-44.png",
+        "width": 1112,
+        "height": 626,
+        "role": "Derived screenshot of a paused decoded video frame at displayed player size; unchanged after capture"
+      }
+    ]
+  },
+  "2015J-transactions-video": {
+    "purpose": "Row anatomy of the December 2014-January 2015 My Transactions Purchases list (/My/Money.aspx#/#MyTransactions_tab), adopted by the 2015 My Money body (scripts/compile/svelte-2015/MoneyBalanceBody2015.svelte) and its compiler. Evidence only; the recorded members, items and places are not served.",
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=B6Cd7P-cr6g",
+        "title": "Roblox Account Hacked D: [Watch to find out how to help me!]",
+        "channel": "TeaDog",
+        "publicationUtc": "2014-12-30T23:59:44Z",
+        "dateClassification": "Published December 30, 2014 at 15:59 PST; the taskbar reads 2:37 PM and the newest rows are dated 12/29/14. Inside the window. Current watch metadata, retrieved October 17, 2026."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=AGrCgKgu94g",
+        "title": "The best way to trade tix for ROBUX on ROBLOX",
+        "channel": "VyachslavRBLX",
+        "channelId": "UCm8Dip3g6QvEj9tBYnTfy-w",
+        "publicationUtc": "2015-01-11T12:04:01Z",
+        "dateClassification": "Published January 11, 2015 at 04:04:01 PST, inside the window; the newest recorded row is dated 1/11/15. Current watch metadata, retrieved October 17, 2026."
+      }
+    ],
+    "method": "Headless Edge loads the watch page a few seconds before each time, lets the largest stream play into the buffer, pauses, seeks and draws the decoded frame to a canvas; PNGs are saved unchanged.",
+    "records": [
+      {
+        "file": "B6Cd7P-cr6g-250.png",
+        "currentTime": 250,
+        "classification": "900x720 decoded frame (itag 136) of a 1280x1024 Internet Explorer recording at http://www.roblox.com/My/Money.aspx#/#MyTransactions_tab.",
+        "shows": "My Transactions selected, Transaction Type: [Purchases], the Date / Member / Description / Amount header, rows reading Purchased <link> (game passes, catalog items and developer products whose single link reads <product> at place <place>), 24px avatars before member names in body text, unsigned R$ amounts, and the 160x600 skyscraper with Advertisement and Report at the right."
+      },
+      {
+        "file": "B6Cd7P-cr6g-200.png",
+        "currentTime": 200,
+        "classification": "Same recording, scrolled to the end of the first batch.",
+        "shows": "Purchased access to <place link> for paid places (access to in body text, only the place name linked), a member name fitted as Imagination..., and the More Records button below the rows."
+      },
+      {
+        "file": "AGrCgKgu94g-145.png",
+        "currentTime": 145,
+        "classification": "1280x662 decoded frame of the page in ROBLOX Studio's built-in browser at http://www.roblox.com/My/Money.aspx#/#TradeCurrency_tab#MyTransactions_tab.",
+        "shows": "Purchases dated 1/11/15 and 1/10/15: Purchased <item link>, a free model with no amount, two developer products as <product> at place <place>, a hoodie bought for 100 Tickets with the tickets icon, unsigned amounts and a member fitted as MakerModel...."
+      }
+    ],
+    "scale": "December 30: the 790px table spans 556 recorded px and the skyscraper 112 (0.704 per CSS px). January 11: the table spans 749 recorded px (0.948). Compression leaves about +-1.5 CSS px.",
+    "measurements": [
+      "December 30 columns: Date 95.2, Member 137.1, Description 446.9 and Amount 110.8 px; the 2013 donor CSS Rewind uses gives 96, 137, 446 and 111, so the columns are unchanged.",
+      "The skyscraper starts 7 px right of the 790px table.",
+      "Member names are the body text grey, not link blue; fitted names (Imagination..., MakerModel...) end within about 90 px."
+    ],
+    "adopted": [
+      "Purchases rows read Purchased before the item.",
+      "A paid place's row reads Purchased access to <place link>.",
+      "A developer product's row links to its place's game page as <product> at place <place>.",
+      "Amounts print without a minus sign; Rewind's ledger keeps purchases negative.",
+      "Member names keep their profile link but use the body text colour, fitted to 90px."
+    ],
+    "limits": [
+      "Only Purchases is recorded; Sales wording and the other transaction types are unwitnessed and unchanged.",
+      "January 11 lists a free model with an empty amount. Free items move no currency and have no ledger row, so Rewind's Purchases list adds its free catalog purchases from their purchase records, dated when taken, with the amount left empty.",
+      "Original MyMoney.js row builder and CSS remain unrecovered; the 2013 donor still supplies the markup and table CSS.",
+      "Both recordings use Internet Explorer engines; font rendering differs from desktop Edge."
+    ]
+  },
+  "2015M": {
+    "label": "2015 money / currency evidence",
+    "requested": "Exact Common Crawl WARC response plus its content-addressed linked stylesheets.",
+    "generatedBy": "scripts/preserve-money-2015.mjs",
+    "classification": "The account-balance page, its Summary / Transactions / Trade panes and the checkout flow have no 2015 capture. Every 2015 /My/Money.aspx row is a 302 to the sign-in wall or a revisit. The preserved dated state is the exact pre-August signed-out currency-purchase page.",
+    "sources": [
+      {
+        "key": "robux-page",
+        "role": "currency purchase: signed-out Buy ROBUX page",
+        "label": "2015M · July 28, 2015 /upgrades/robux",
+        "original": "https://www.roblox.com/upgrades/robux",
+        "requested": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2015-32/segments/1438042982013.25/warc/CC-MAIN-20150728002302-00215-ip-10-236-191-2.ec2.internal.warc.gz#offset=906377883&length=9633",
+        "capture": "20150728174752",
+        "digest": "7APOH3CENQWPQN4WFUQR4HI2Q46QH62F",
+        "file": "robux-page-20150728.source.html",
+        "commonCrawl": {
+          "collection": "CC-MAIN-2015-32",
+          "filename": "crawl-data/CC-MAIN-2015-32/segments/1438042982013.25/warc/CC-MAIN-20150728002302-00215-ip-10-236-191-2.ec2.internal.warc.gz",
+          "offset": 906377883,
+          "length": 9633
+        },
+        "note": "The exact pre-August signed-out Buy ROBUX page: the six-package grid and Builders Club upsell links. The WARC response is the accepted page source.",
+        "styles": [
+          {
+            "key": "leanbase",
+            "role": "base stylesheet linked by the Buy ROBUX page",
+            "original": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=leanbase___2686a28e76a75d623bed1864a55fa6ab_m.css",
+            "requested": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=leanbase___2686a28e76a75d623bed1864a55fa6ab_m.css",
+            "capture": "linked-20150728174752",
+            "resolved": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=leanbase___2686a28e76a75d623bed1864a55fa6ab_m.css",
+            "file": "robux-page-leanbase-2686a28.source.css",
+            "note": "Content-addressed bundle URL linked by the exact July WARC response; preserved bytes match the audited endpoint hash.",
+            "status": "fetched"
+          },
+          {
+            "key": "page",
+            "role": "Robux page stylesheet linked by the Buy ROBUX page",
+            "original": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___edc9cc743f96e22dbae2c813c21d85b8_m.css",
+            "requested": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___edc9cc743f96e22dbae2c813c21d85b8_m.css",
+            "capture": "linked-20150728174752",
+            "resolved": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___edc9cc743f96e22dbae2c813c21d85b8_m.css",
+            "file": "robux-page-edc9cc7.source.css",
+            "note": "~/CSS/Pages/Upgrades/Robux.css. Content-addressed bundle URL linked by the exact July WARC response; preserved bytes match the audited endpoint hash.",
+            "status": "fetched"
+          }
+        ],
+        "status": "fetched"
+      }
+    ],
+    "balancePageGap": {
+      "url": "https://www.roblox.com/My/Money.aspx",
+      "finding": "No status-200 response for the account-balance page or any of its panes exists in the public Wayback index for 2015. The canonical redirect target is /Login/Default.aspx?ReturnUrl=%2fMy%2fMoney.aspx.",
+      "records": [
+        {
+          "timestamp": "20150207062615",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "401"
+        },
+        {
+          "timestamp": "20150208030638",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150216035920",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "400"
+        },
+        {
+          "timestamp": "20150218022302",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150219092917",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150220112503",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150222052758",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150223095708",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "589"
+        },
+        {
+          "timestamp": "20150225015549",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "402"
+        },
+        {
+          "timestamp": "20150226111017",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150228005700",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150301075818",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "401"
+        },
+        {
+          "timestamp": "20150302214748",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "399"
+        },
+        {
+          "timestamp": "20150303214006",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "405"
+        },
+        {
+          "timestamp": "20150304044806",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150305164409",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150307041032",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "401"
+        },
+        {
+          "timestamp": "20150308103019",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150310033136",
+          "original": "http://www.roblox.com:80/my/money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "LTNH7JWXX5S7YBDSI3WOE3UNMG2NGLH4",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150310041755",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150311115248",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150312211950",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150315073908",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150316040449",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "401"
+        },
+        {
+          "timestamp": "20150408103131",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "405"
+        },
+        {
+          "timestamp": "20150421110422",
+          "original": "http://www.roblox.com/My/Money.aspx",
+          "mimetype": "warc/revisit",
+          "statuscode": "-",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "523"
+        },
+        {
+          "timestamp": "20150622025423",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "402"
+        },
+        {
+          "timestamp": "20150622025428",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "401"
+        },
+        {
+          "timestamp": "20150624005702",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150626005142",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150628170931",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150630033014",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150630231815",
+          "original": "http://www.roblox.com/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "714"
+        },
+        {
+          "timestamp": "20150702164022",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "402"
+        },
+        {
+          "timestamp": "20150705062559",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150705062604",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "406"
+        },
+        {
+          "timestamp": "20150707052450",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "399"
+        },
+        {
+          "timestamp": "20150709141216",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "600"
+        },
+        {
+          "timestamp": "20150729132825",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "406"
+        },
+        {
+          "timestamp": "20150730085952",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150801105257",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150822142202",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "399"
+        },
+        {
+          "timestamp": "20150822142207",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150829194235",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "402"
+        },
+        {
+          "timestamp": "20150901152407",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "400"
+        },
+        {
+          "timestamp": "20150907115840",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "401"
+        },
+        {
+          "timestamp": "20150916042501",
+          "original": "http://www.roblox.com/My/Money.aspx",
+          "mimetype": "warc/revisit",
+          "statuscode": "-",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "524"
+        },
+        {
+          "timestamp": "20150923153736",
+          "original": "http://www.roblox.com/My/Money.aspx",
+          "mimetype": "warc/revisit",
+          "statuscode": "-",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "736"
+        },
+        {
+          "timestamp": "20151106064312",
+          "original": "http://www.roblox.com/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "660"
+        },
+        {
+          "timestamp": "20151213204809",
+          "original": "http://www.roblox.com:80/my/money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "UOUQ3PHT74C5IX4O26OBSW5HYP27WZ4P",
+          "length": "405"
+        },
+        {
+          "timestamp": "20150207062615",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "401"
+        },
+        {
+          "timestamp": "20150208030638",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150216035920",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "400"
+        },
+        {
+          "timestamp": "20150218022302",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150219092917",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150220112503",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150222052758",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150223095708",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "589"
+        },
+        {
+          "timestamp": "20150225015549",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "402"
+        },
+        {
+          "timestamp": "20150226111017",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150228005700",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150301075818",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "401"
+        },
+        {
+          "timestamp": "20150302214748",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "399"
+        },
+        {
+          "timestamp": "20150303214006",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "405"
+        },
+        {
+          "timestamp": "20150304044806",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150305164409",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150307041032",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "401"
+        },
+        {
+          "timestamp": "20150308103019",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150310033136",
+          "original": "http://www.roblox.com:80/my/money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "LTNH7JWXX5S7YBDSI3WOE3UNMG2NGLH4",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150310041755",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150311115248",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150312211950",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150315073908",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150316040449",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "401"
+        },
+        {
+          "timestamp": "20150408103131",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "405"
+        },
+        {
+          "timestamp": "20150421110422",
+          "original": "http://www.roblox.com/My/Money.aspx",
+          "mimetype": "warc/revisit",
+          "statuscode": "-",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "523"
+        },
+        {
+          "timestamp": "20150622025423",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "402"
+        },
+        {
+          "timestamp": "20150622025428",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "401"
+        },
+        {
+          "timestamp": "20150624005702",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150626005142",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150628170931",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150630033014",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150630231815",
+          "original": "http://www.roblox.com/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "714"
+        },
+        {
+          "timestamp": "20150702164022",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "402"
+        },
+        {
+          "timestamp": "20150705062559",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150705062604",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "406"
+        },
+        {
+          "timestamp": "20150707052450",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "399"
+        },
+        {
+          "timestamp": "20150709141216",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "600"
+        },
+        {
+          "timestamp": "20150729132825",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "406"
+        },
+        {
+          "timestamp": "20150730085952",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "404"
+        },
+        {
+          "timestamp": "20150801105257",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150822142202",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "399"
+        },
+        {
+          "timestamp": "20150822142207",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "403"
+        },
+        {
+          "timestamp": "20150829194235",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "402"
+        },
+        {
+          "timestamp": "20150901152407",
+          "original": "http://www.roblox.com:80/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "400"
+        },
+        {
+          "timestamp": "20150907115840",
+          "original": "http://www.roblox.com:80/My/Money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "5BVKBRCGXK6Z4HE2SFIBPU2E7T2KN6KE",
+          "length": "401"
+        },
+        {
+          "timestamp": "20150916042501",
+          "original": "http://www.roblox.com/My/Money.aspx",
+          "mimetype": "warc/revisit",
+          "statuscode": "-",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "524"
+        },
+        {
+          "timestamp": "20150923153736",
+          "original": "http://www.roblox.com/My/Money.aspx",
+          "mimetype": "warc/revisit",
+          "statuscode": "-",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "736"
+        },
+        {
+          "timestamp": "20151106064312",
+          "original": "http://www.roblox.com/My/Money.aspx",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "E6VWECAERMAYRGDE3X7C6I5KUYPXL4SY",
+          "length": "660"
+        },
+        {
+          "timestamp": "20151213204809",
+          "original": "http://www.roblox.com:80/my/money.aspx?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "UOUQ3PHT74C5IX4O26OBSW5HYP27WZ4P",
+          "length": "405"
+        },
+        {
+          "timestamp": "20151030015947",
+          "original": "http://www.roblox.com:80/My/Money.aspx/GetMyItemTrades?",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "KHP72P5QZQKH3GZR4Z6PXT4KX2DRSZDP",
+          "length": "422"
+        },
+        {
+          "timestamp": "20150209224735",
+          "original": "http://www.roblox.com:80/My/Money.aspx?nl=true",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "IY7A3D6VKEVCBON7DDCWRTHL4Z47E5BN",
+          "length": "425"
+        },
+        {
+          "timestamp": "20150312062056",
+          "original": "http://www.roblox.com:80/My/Money.aspx?nl=true",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "IY7A3D6VKEVCBON7DDCWRTHL4Z47E5BN",
+          "length": "425"
+        },
+        {
+          "timestamp": "20150901102622",
+          "original": "http://www.roblox.com:80/My/Money.aspx?nl=true",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "IY7A3D6VKEVCBON7DDCWRTHL4Z47E5BN",
+          "length": "424"
+        },
+        {
+          "timestamp": "20151110160343",
+          "original": "http://www.roblox.com:80/My/Money.aspx?nl=true",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "IY7A3D6VKEVCBON7DDCWRTHL4Z47E5BN",
+          "length": "425"
+        },
+        {
+          "timestamp": "20151216145521",
+          "original": "http://www.roblox.com:80/my/money.aspx?nl=true",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "YF6ZLHULC6J4VNOBYQIN6F4SNHOOGQMM",
+          "length": "425"
+        },
+        {
+          "timestamp": "20150118204349",
+          "original": "http://www.roblox.com:80/My/Money.aspx?nl=true%23",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "IXUX65UIZMTVK6WJFWA5MJEVJNQ4IOMZ",
+          "length": "430"
+        },
+        {
+          "timestamp": "20150209224740",
+          "original": "http://www.roblox.com:80/My/Money.aspx?nl=true%23",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "IXUX65UIZMTVK6WJFWA5MJEVJNQ4IOMZ",
+          "length": "429"
+        },
+        {
+          "timestamp": "20150312062101",
+          "original": "http://www.roblox.com:80/My/Money.aspx?nl=true%23",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "IXUX65UIZMTVK6WJFWA5MJEVJNQ4IOMZ",
+          "length": "430"
+        },
+        {
+          "timestamp": "20150829073530",
+          "original": "http://www.roblox.com:80/My/Money.aspx?nl=true%23",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "IXUX65UIZMTVK6WJFWA5MJEVJNQ4IOMZ",
+          "length": "430"
+        },
+        {
+          "timestamp": "20151115225604",
+          "original": "http://www.roblox.com:80/My/Money.aspx?nl=true%23",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "IXUX65UIZMTVK6WJFWA5MJEVJNQ4IOMZ",
+          "length": "430"
+        },
+        {
+          "timestamp": "20150124015816",
+          "original": "http://www.roblox.com/My/Money.aspx?tab=TradeCurrency",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "M5WDHY3RHOGVYYKMF4JIKV2KKE2CFWXN",
+          "length": "417"
+        },
+        {
+          "timestamp": "20150312162430",
+          "original": "http://www.roblox.com/My/Money.aspx?tab=TradeCurrency",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "M5WDHY3RHOGVYYKMF4JIKV2KKE2CFWXN",
+          "length": "417"
+        },
+        {
+          "timestamp": "20150708052411",
+          "original": "http://www.roblox.com:80/my/money.aspx?tab=TradeCurrency",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "EL5BLQ4ET35VKKIXO5BN2LPIV5MSCNAR",
+          "length": "435"
+        },
+        {
+          "timestamp": "20151224063701",
+          "original": "http://www.roblox.com:80/my/money.aspx?tab=TradeCurrency",
+          "mimetype": "text/html",
+          "statuscode": "302",
+          "digest": "EL5BLQ4ET35VKKIXO5BN2LPIV5MSCNAR",
+          "length": "434"
+        }
+      ]
+    },
+    "gaps": [
+      "The authenticated 2015 account balance page and its Summary, Transactions and Trade tabs were never captured; they are not reconstructed from the 2011 donor or any other year.",
+      "The 2015 checkout flow (/Upgrades/PaymentMethods and success pages) has no capture in the index. Package price buttons keep the captured copy and styling with an inert disabled state.",
+      "The Buy ROBUX capture is signed out. Its page body does not depend on authentication; the served 2015 money route requires a session like the rest of the surface.",
+      "The page carries a temporary Xbox One announcement alert; it is omitted from the served page as an expired announcement.",
+      "Archived scripts, analytics and forms are evidence only and are never executed."
+    ]
+  },
+  "currency-history-2026-10-08/sources.json": {
+    "records": [
+      {
+        "key": "currency-2015L-money.source.html",
+        "original": "https://archive.hamblo.xyz/Unsorted/2015L%20cache/notevenfoundDec2015html/Money.aspx.htm",
+        "capture": null,
+        "label": "December 2015 archive directory; exact save date unknown",
+        "role": "Original populated history table DOM; later donor corroborated by January 2015 recording",
+        "file": "references/money/currency-history-2026-10-08/2015L-money.source.html"
+      },
+      {
+        "key": "currency-wiki-article.source",
+        "original": "https://web.archive.org/web/20150216122938id_/http://wiki.roblox.com/index.php/Currency_Exchange",
+        "capture": "20150216122938",
+        "label": "February 16, 2015",
+        "role": "Open positions, partial executions, cancellation and trade history semantics",
+        "file": "references/money/currency-history-2026-10-08/wiki-article.source"
+      },
+      {
+        "key": "currency-XA2elDbhL5k-450.png",
+        "original": "https://www.youtube.com/watch?v=XA2elDbhL5k&t=450s",
+        "capture": null,
+        "label": "January 13, 2015 published recording",
+        "role": "Offer / Remainder / Action; 96 R$ @ 1:16.500; decoded video frame",
+        "file": "references/money/currency-history-2026-10-08/XA2elDbhL5k-450.png"
+      },
+      {
+        "key": "currency-XA2elDbhL5k-685.png",
+        "original": "https://www.youtube.com/watch?v=XA2elDbhL5k&t=685s",
+        "capture": null,
+        "label": "January 13, 2015 published recording",
+        "role": "Trade / Rate / Date; ten history rows, short year, four numbered page links; decoded video frame",
+        "file": "references/money/currency-history-2026-10-08/XA2elDbhL5k-685.png"
+      },
+      {
+        "key": "currency-gist-20150114.source.js",
+        "original": "https://gist.github.com/VoxelEditor/52c442b2c4735d4a831d",
+        "capture": "20150114163123",
+        "label": "January 14, 2015, single gist revision",
+        "role": "Contemporary third-party DOM witness for .offer/.bid cells; not executed",
+        "file": "references/money/currency-history-2026-10-08/gist-20150114.source.js"
+      },
+      {
+        "key": "currency-shared-link-colors",
+        "original": "https://web.archive.org/web/20150228024842id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+        "capture": "20150228024842",
+        "label": "February 28, 2015 shared main CSS",
+        "role": "Link color #0055B3 and inherited text color for anchors without href; replaces older donor link-color behavior in measured controls",
+        "file": "references/profiles/2015F/profile-1-style-0.source.css"
+      }
+    ]
+  },
+  "archive-notes/archive-money-balance-2015": {
+    "archive": "src/lib/archives/archive-money-balance-2015.json, removed after commit 13dc011fa",
+    "notes": [
+      {
+        "field": "label",
+        "text": "2015 closest-source My Money reconstruction from a 2013 authenticated donor"
+      }
+    ]
+  },
+  "2014D-trade-currency-video": {
+    "label": "2014D · signed-in Trade Currency tab with empty R$ Positions in a December 23, 2014 recording",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=B8UVeVwHmqI",
+      "title": "ROBLOX Tutorials! - How to trade currency",
+      "channel": "TohitoDoesGaming (UC9a7ec0dSBtE0b65ws3VhBw)",
+      "uploadDate": "20141223",
+      "uploadTimestampUtc": "2014-12-23T15:20:12Z",
+      "dateClassification": "Observed (in window): uploaded December 23, 2014. The rail still carries December's Events (ROBLOX Holiday) and Merchandise rows; the recording date itself is not shown.",
+      "stream": "Format 136 (1280x674 H.264, video only, 348.2 s), fetched November 15, 2026 with yt-dlp 2026.10.26. The stream itself is not preserved."
+    },
+    "viewer": "Signed in, own Money page (address bar www.roblox.com/My/Money.aspx#/#TradeCurrency_tab), 0 R$ and 10 Tickets, Upgrade Now in the rail (no Builders Club shown). Chrome on Windows; the one toolbar extension is Avira Browser Safety (red icon), not a page styler. The frame is the screen scaled to about two thirds (the 238px 'You do not have any open ROBUX trades.' line measures 160px), so sizes are not read from it.",
+    "frames": [
+      {
+        "file": "B8UVeVwHmqI-180.png",
+        "seconds": 180,
+        "shows": "My R$ Positions selected with no open trades: 'You do not have any open ROBUX trades.' over a pager reading 'First Previous Next Last' with no page number. Pair BUX/TIX, Rate 17.042/0.0000, Spread -17042, High/Low 759.00/0.0027, Available Tickets rows 'N @ 17.042:1' and Available Robux rows from '60 @ Market' then 'N @ 1:17.024'."
+      }
+    ],
+    "adopted": [
+      "An empty Trade Currency pane's pager has no page number (src/lib/eras/2015/ui/money-balance-2015-ui.ts currencyPane2015.emptyPagerNumbers); Rewind had drawn 'First Previous 1 Next Last'.",
+      "The spread is written in thousandths: -17042 here is (0.0000 - 17.042) x 1000, and the January 13, 2015 recording (currency-history-2026-10-08, XA2elDbhL5k-450.png) reads 3 for 16.025/16.029. Rewind had written it to three decimal places."
+    ],
+    "notAdopted": [
+      "The 0.0000 Robux rate and negative spread while Robux offers are listed look like a ROBLOX calculation fault; Rewind keeps its dash for an empty side, which this frame does not show (unverified)."
+    ]
+  }
+}

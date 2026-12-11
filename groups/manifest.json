@@ -1,0 +1,2155 @@
+{
+  "2013S-join-pending": {
+    "purpose": "What a signed-in visitor saw on a Manual Approval group after clicking Join Group, and whether the request could be withdrawn. Used for the Join Pending state in src/lib/eras/2015/period/GroupBody2015.svelte. Evidence only; group and user names, emblems and ads are not served.",
+    "retrieved": "2026-10-31",
+    "search": "No 2014-2015 capture shows the state: every preserved 2015 group document is signed out (references/groups/2015M/manifest.json, gaps), and YouTube searches for join pending, join request, private group and manual approval in 2014-2015 found no recording of it. The donors below bracket the window on both sides with the same text.",
+    "sources": [
+      {
+        "key": "recording-2013",
+        "url": "https://www.youtube.com/watch?v=8U3S9L31Yn4",
+        "title": "How to leave and join groups on ROBLOX",
+        "channel": "RBXYoutubeTutorials",
+        "published": "2013-09-26",
+        "dateClassification": "September 26, 2013 donor, 14 months before the window. The same ASP.NET Groups/group.aspx page generation as the February 2015 captures: emblem column with Owned By:, the large button under it, the description beside it, Members / Allies / Store tabs below.",
+        "stream": {
+          "format": "H.264 640x350 (yt-dlp android client)"
+        },
+        "frames": [
+          {
+            "file": "8U3S9L31Yn4-53.0s.png",
+            "shows": "Signed-in nonmember on /Groups/group.aspx?gid=10248 (a Public: No group in the preceding search results): the blue Join Group large button under Owned By:, hovered."
+          },
+          {
+            "file": "8U3S9L31Yn4-54.0s.png",
+            "shows": "After the click the browser reloads the same URL (status bar Waiting for www.roblox.com...): a full postback; no dialog or message appears."
+          },
+          {
+            "file": "8U3S9L31Yn4-54.5s.png",
+            "shows": "The reloaded page: Join Pending in the same place and size, white text on a pale blue button (sampled about #9fc5fe through the video's colour shift), the colour of the stylesheet's btn-disabled-neutral (#9cbae2 over the blue button image). The visitor stays on Groups/group.aspx; the group does not join My Groups."
+          },
+          {
+            "file": "8U3S9L31Yn4-55.5s.png",
+            "shows": "Pointer over Join Pending: arrow cursor, no hover change; the button does nothing."
+          }
+        ]
+      },
+      {
+        "key": "recording-2012",
+        "url": "https://www.youtube.com/watch?v=5ivdOufaNC8",
+        "title": "Roblox: United Elites Organization-Join Request Pending",
+        "published": "2012-06-26",
+        "dateClassification": "June 26, 2012: an older page generation (glossy blue button), recorded only for the wording's history.",
+        "stream": {
+          "format": "H.264 640x360 (yt-dlp android client)"
+        },
+        "frames": [
+          {
+            "file": "5ivdOufaNC8-1.0s.png",
+            "shows": "The 2012 wording Join Request Pending on a two-line button under Owned By:. By September 2013 it reads Join Pending."
+          }
+        ]
+      },
+      {
+        "key": "devforum-100090",
+        "url": "https://devforum.roblox.com/t/100090.json",
+        "file": "devforum-100090.json",
+        "dateClassification": "March 3-6, 2018 donor (topic 100090, Quick Request: Ability to cancel join request to private groups), three years after the window.",
+        "shows": [
+          "Before this request, a visitor who clicked Join on a private-access group is met with a Join Pending instead of access and cannot withdraw the request: it stays in the group's admin page until someone with the permission accepts or declines it.",
+          "A pending request does not use up the member's group limit (EchoReaper), and the member is not notified on acceptance (Lightlimn).",
+          "The opening post was later edited to say cancelling became a feature; that came after 2018."
+        ]
+      }
+    ],
+    "decisions": [
+      "A visitor with a pending request sees Join Pending in Join Group's place: the period markup of Join Group with the page's own btn-disabled-neutral btn-large classes and no click handler. The exact 2015 element id is not recovered; Join Group's margin-top: 10px moves to a Rewind class.",
+      "No cancel: neither donor offers one, and the 2018 request says none existed. The request is accepted or declined from Group Admin > Members > Join Requests (November 16, 2014, references/groups/2014N-group-admin-video/), which Rewind already had.",
+      "Clicking Join Group reloads the page into the pending state with no message, as in the 2013 recording.",
+      "Pending requests do not count toward the group limit; it is checked on joining and again on acceptance (src/lib/server/groups/groups.ts)."
+    ]
+  },
+  "2014A-group-search": {
+    "label": "2014A · Group search results (Groups/Search.aspx) captured April 21, 2014, with its same-day stylesheets",
+    "records": [
+      {
+        "file": "group-search-20140421.source.html",
+        "original": "http://www.roblox.com:80/Groups/Search.aspx?val=Navy&sort=Member+Count&filter=All",
+        "requested": "http://web.archive.org/web/20140421223059id_/http://www.roblox.com:80/Groups/Search.aspx?val=Navy&sort=Member+Count&filter=All",
+        "capturedAt": "2014-04-21T22:30:59Z",
+        "role": "Raw (id_) server HTML. Old top banner (Home, Games, Catalog, Leaderboards, Upgrade, Forum, More) with signed-out Sign Up and the login iframe; search box with Search Groups and Search Users buttons (.groups-search-text-box, .search-groups-button, .search-users-button); a results table with columns (emblem), Group, Description, Members, Public; ASP.NET pager (Pager1, LinkButtonNext); leaderboard ad; footer."
+      },
+      {
+        "file": "main-b0b25e7a-20140421.source.css",
+        "original": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___b0b25e7acac88d8be05fac0ac517d974_m.css",
+        "requested": "http://web.archive.org/web/20140421223059id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___b0b25e7acac88d8be05fac0ac517d974_m.css (resolved to 20140421215942id_)",
+        "capturedAt": "2014-04-21T21:59:42Z",
+        "role": "Main stylesheet the page links. An April build: the June 2014 pages in references/frame/2014-june link main___82a9fabb... instead."
+      },
+      {
+        "file": "page-09c4a1b6-20140421.source.css",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___09c4a1b67a03bbb716c6f0c4a2a425b4_m.css",
+        "requested": "http://web.archive.org/web/20140421223059id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___09c4a1b67a03bbb716c6f0c4a2a425b4_m.css (resolved to 20140421195217id_)",
+        "capturedAt": "2014-04-21T19:52:17Z",
+        "role": "Page stylesheet the page links (begins with /CSS/PartialViews/Navigation.css)."
+      }
+    ],
+    "viewer": "Signed out (Wayback crawler): the banner offers Sign Up or Login. A signed-in member's search page is not shown; the page body's controls do not depend on sign-in in this markup, but that is unverified.",
+    "search": "Wayback CDX url=roblox.com/groups/search.aspx matchType=prefix from=20140101 to=20140630 collapse=urlkey (queried November 5, 2026): status 200 on 20140111, 20140216, 20140217, 20140218 and 20140421; 302 to login on 20140312 and 20140625. The April 21 capture is the only in-window 200.",
+    "notes": [
+      "The June 25, 2014 capture redirects to login, so by late June the page may have required sign-in; Rewind keeps it behind its login wall regardless."
+    ]
+  },
+  "2014C-2014G-admin": {
+    "scope": "Group administration on either side of June 2014",
+    "dateBasis": "YouTube publication date. Frame times are offsets in the downloaded stream. Frames are decoded at native stream resolution without cropping or rescaling.",
+    "sources": [
+      {
+        "id": "98fx2x7JyUA",
+        "title": "ROBLOX How to make shirts without builderclub[REQUIRED GROUPS]",
+        "channel": "Mike Michale",
+        "published": "2014-03-22",
+        "viewer": "Signed-in group administrator. The group owner shown at 29.15s is a different account from the signed-in account. Exact role permissions are unknown.",
+        "video": "https://www.youtube.com/watch?v=98fx2x7JyUA",
+        "decodedStream": {
+          "width": 640,
+          "height": 360
+        },
+        "frames": [
+          {
+            "seconds": 29.15,
+            "shows": "Group title and Owned By, then the emblem and description. The recorder is scrolling while the page populates.",
+            "file": "98fx2x7JyUA-29.15.png",
+            "url": "https://www.youtube.com/watch?v=98fx2x7JyUA&t=29s"
+          },
+          {
+            "seconds": 29.7,
+            "shows": "Member search, rank filter, Show All Members, rank selectors and Exile User actions. The treasury is in the right column of the same document.",
+            "file": "98fx2x7JyUA-29.7.png",
+            "url": "https://www.youtube.com/watch?v=98fx2x7JyUA&t=29s"
+          },
+          {
+            "seconds": 40.2,
+            "shows": "Below Members, Join Requests with Search and Show All Join Requests, then Allies and Enemies side by side. Empty requests and existing allies have different controls.",
+            "file": "98fx2x7JyUA-40.2.png",
+            "url": "https://www.youtube.com/watch?v=98fx2x7JyUA&t=40s"
+          },
+          {
+            "seconds": 37,
+            "shows": "Below relationships is a roles/permissions grid with editable name, description and rank, checkmarks and a color legend. The recorder overlays a caption along the bottom.",
+            "file": "98fx2x7JyUA-37.png",
+            "url": "https://www.youtube.com/watch?v=98fx2x7JyUA&t=37s"
+          }
+        ]
+      },
+      {
+        "id": "rU88GNdJgS0",
+        "title": "How To Change Owner Of Your Group On Roblox",
+        "channel": "Jims account",
+        "published": "2014-07-12",
+        "viewer": "Signed-in group owner. The account at the top matches Owned By. Buy Clan is offered.",
+        "video": "https://www.youtube.com/watch?v=rU88GNdJgS0",
+        "decodedStream": {
+          "width": 1152,
+          "height": 720
+        },
+        "frames": [
+          {
+            "seconds": 23,
+            "shows": "/My/GroupAdmin.aspx. Emblem/file picker at left, Description in the middle, Settings at right. Buy Clan, Change Group Owner and Group Treasury funds sit down the right side; Members starts below the emblem and description. The pointer is in the ownership field.",
+            "file": "rU88GNdJgS0-23.png",
+            "url": "https://www.youtube.com/watch?v=rU88GNdJgS0&t=23s"
+          }
+        ]
+      }
+    ],
+    "rewindComparison": [
+      "The June page follows the combined layout in these recordings. Members and relationships use the existing permission-checked group actions. The role matrix and legend are on the same page.",
+      "The later section menu remains in the 2015 theme."
+    ],
+    "limits": [
+      "March 22 and July 12 bracket June. The single scrolling layout for June is an inference. No June owner screenshot, actual ownership transfer, populated join-request decision, or clan purchase confirmation was verified.",
+      "The settings and action buttons vary by date and permission. The March footage alone cannot establish the July owner controls. The July recording shows no completed transfer."
+    ],
+    "search": {
+      "YouTube": [
+        "group admin, change group owner, group ranks/roles, accept join requests, group emblems, clan points, group store and personal servers. Searches included January–July 2014 and June-only queries."
+      ],
+      "archive": "A nearest-date replay for /My/GroupAdmin.aspx timed out. The official wiki Group replay resolved to February 2016. Neither was used as a June capture.",
+      "excluded": [
+        "kSyT-Dt0Ch4 and D_Dbe4pFIeQ are gameplay; 1zW-3Ign2Vk shows emblem artwork; wul3ODug2Os demonstrates a browser extension."
+      ]
+    }
+  },
+  "2014C-my-groups-video": {
+    "label": "2014C · My Groups in a March 8, 2014 recording",
+    "sources": [
+      {
+        "key": "my-groups",
+        "video": "https://www.youtube.com/watch?v=hLrUL270h0E",
+        "uploaded": "2014-03-09",
+        "file": "hLrUL270h0E-346.png",
+        "at": "5:46",
+        "shows": "www.roblox.com/My/Groups.aspx, owner view (rank Admiral, 13+ account): Create and the group list, emblem, Owned By, My Rank, shout, Personal Servers / Members / Enemies / Store tabs (no Allies), Controls with Group Admin, Advertise Group, Remove Primary, Leave Group, Audit Log, and a skyscraper."
+      }
+    ],
+    "notes": [
+      "March 2014 banner (Develop in the top row), two months before June. Matches the 2014 theme's My Groups; the empty Allies tab is now hidden for 2014 as 2015 hides it."
+    ]
+  },
+  "2014G-create-group-video": {
+    "label": "2014G · Create A Group (/My/CreateGroup.aspx) in a July 19, 2014 recording under a dark user theme: disclosed newer donor, structure only",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=xWI0cypGl5Q",
+      "title": "ROBLOX: How to make group.",
+      "channel": "Arif Naga",
+      "uploadDate": "20140719",
+      "uploadTimestampUtc": "2014-07-19T19:06:27Z",
+      "dateClassification": "Observed (named donor, July 19, 2014): 19 days after the April-June 2014 window.",
+      "stream": "1920x1080 H.264 format 137, 32444697 bytes, sha256 bd715484d84b7aa6adb4d68ddbd84dcdb7341a79987ad876092c48b6ac2ecd09, fetched November 5, 2026; not preserved."
+    },
+    "viewer": "Signed in (TheDaftPunkG..., 13+, R$84 / 169 tickets), Chrome, Bandicam recording at 1920x1080. A user theme or extension restyles the site: black top banner and a black patterned page background outside the white content column. ROBLOX's served 2014 stylesheets (references/frame/2014-june/main.source.css) draw the blue banner, so colors, banner and background here are the user's, not ROBLOX's. Use the frame for the form's content and order only.",
+    "frames": [
+      {
+        "file": "xWI0cypGl5Q-stream-75.png",
+        "seconds": 75,
+        "shows": "Address ...CreateGroup.aspx; Create A Group heading; Name field; Description textarea; Emblem with Choose File / No file chosen; 'Creating a group costs R$100. By clicking Purchase, your account will be charged R$100.'; 'Need more ROBUX? Buy some here.'; Purchase and Cancel buttons; a right Settings box with Group Entry radios (Anyone can join, Manual Approval) and a 'User must have Builders Club' checkbox (cut off at the frame edge); classic footer with the TRUSTe seal; chat bar along the bottom."
+      }
+    ],
+    "why": "No April-June 2014 source for /My/CreateGroup.aspx was found (Wayback holds only a 302 to login; searches logged in references/groups/2014-search-log.md). The R$100 price is a period fee; Rewind's free-creator rule decides what Rewind charges.",
+    "limits": [
+      "Restyled by a user theme: content only, no colors or chrome."
+    ]
+  },
+  "2014N-group-admin-video": {
+    "purpose": "Signed-in Group Admin as its owner saw it two weeks before the window: header, menu, Members, Roles and Create New Roleset, plus the group page's owner Controls. Measured for HistoricalGroupAdmin2015.svelte, its group-admin components and static/archive/2015/group-admin-reconstruction.css. Evidence only; group and user names, emblems and ads are not served.",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=BlouxptVEp0",
+      "title": "Roblox group rank problem",
+      "channel": "NewBabylon Productions",
+      "publicationUtc": "2014-11-16T20:25:08Z",
+      "dateClassification": "November 16, 2014: a disclosed pre-window donor, 15 days before December 1, 2014. Screencast-O-Matic recording of Chrome, 1280x606.",
+      "stream": {
+        "format": "136 (H.264 1280x606)",
+        "retrieved": "2026-10-17"
+      },
+      "frames": "Decoded with ffmpeg fps=1; sample N is at about N-1 seconds."
+    },
+    "inWindowCorroboration": [
+      "references/groups/roles-funds-2014-2015/succession-proposal-20150210.png (February 10, 2015): the same header (name, Owned By, Group Funds) and the same six-entry menu Members, Group Info, Settings, Relationships, Places, Roles.",
+      "DevForum topic 12293 (January 23, 2015) names Group Admin > Revenue; no screenshot."
+    ],
+    "records": [
+      {
+        "file": "BlouxptVEp0-12.png",
+        "shows": "The group page for its owner: a Funds: R$0 [ticket] 0 box above Controls with Group Admin, Advertise Group, Make Primary, Leave Group, Audit Log. That right column belongs to My Groups (another agent's surface); Rewind uses only the Audit Log button's existence: the audit log is a page of its own, /Groups/Audit.aspx?groupid=N in later Wayback captures."
+      },
+      {
+        "file": "BlouxptVEp0-18.png",
+        "shows": "Group Admin, Members: header with Group Funds as an underlined link, the menu Members, Group Info, Settings, Relationships, Places, Roles and Back To My Groups (no Revenue, Group Items or Audit Log entries); the Members heading; a left-aligned row of search box, Filter by rank, Search and Show All Members with no member count; one member card; Join Requests with No results...; no pager on one page. The status bar shows the menu links as GroupAdmin.aspx?gid=N#nav-roles."
+      },
+      {
+        "file": "BlouxptVEp0-20.png",
+        "shows": "Roles: one table with a grey header row (Name, Description, Rank (0-255), View All Permissions), each role's name, description and rank in boxes (owner's rank and Guest's row grey and fixed), a Permissions button and a red delete X beside custom roles; green Create New at the left and Save under the table; the italic note Use RoleSets to grant status and administrative permissions to valued group members."
+      },
+      {
+        "file": "BlouxptVEp0-31.png",
+        "shows": "Create New Roleset dialog: Purchasing a new RoleSet will cost R$25., Name:, Description:, Rank (1-254):, green Purchase and grey Cancel, and Your balance after this transaction will be R$175."
+      },
+      {
+        "file": "BlouxptVEp0-45.png",
+        "shows": "The Roles table with a red error panel (A roleset with that name already exists! Your account has not been charged.) under a 728x90 user ad: the scale reference."
+      }
+    ],
+    "scale": "The 728px ad spans 690 recorded px (0.948 per CSS px). Edges are read from grey-level profiles; compression leaves about ±1.5 CSS px.",
+    "measurements": {
+      "members": [
+        "The search box is 171 CSS px wide; field, Filter by rank, Search and Show All Members start at the content's left edge, 25px under the heading's baseline, with no rule under them and no count beside the heading."
+      ],
+      "roles": [
+        "The table spans 755 CSS px: header row 33px tall; columns about 117 (Name), 411 (Description) and 89 (Rank) px with right borders; boxes 103, 399 and 44 px wide and 21px tall on 32px rows.",
+        "View All Permissions is the bundle's .RolesAllPermissions (118px minimum); Permissions sits 14px into its column and the delete X (the bundle's .deleteRoleSetButton sprite) 20px after it.",
+        "Create New is a small green button at the left, Save a small green button starting 391px from the table's left edge, both 6px under the table; the italic note (14px Source Sans Pro italic, 507px measured) 12px below.",
+        "Create New Roleset: cost line bold 13px Arial (270px with the R$ mark), right-aligned 13px labels (Rank (1-254): 80px), 173 x 20 boxes 12px after them on 26px rows, Purchase / Cancel in the dialog's large green and grey buttons, the balance line in 12px Arial below."
+      ]
+    },
+    "decisions": [
+      "The Group Admin menu is the recorded six entries (Relationships only for ranks that manage relationships) plus Rewind's Group Items. Revenue leaves the menu and opens from the header's Group Funds link (the recording shows it as a link; its destination is not shown). Audit Log leaves Group Admin for its own page, /Groups/Audit.aspx?groupid=N, open to ranks that may view the audit log; /My/GroupAdmin.aspx?gid=N&section=audit redirects there.",
+      "Members: the search row moves to the left under the heading without its rule; the member and pending counts are removed; the pager shows only when there is more than one page.",
+      "Roles: the per-role tabs, inline editor and Edit Roles/View All Permissions toggle are replaced by the recorded table, which saves every role's name, description and rank at once (swaps allowed; Guest and Owner stay fixed). Permissions opens a dialog with the existing permission groups; Create New opens Create New Roleset. The roleset still costs R$25 (Use Group Funds is gone from the dialog because the recording has none; group funds still pay for Clans)."
+    ],
+    "limits": [
+      "No authenticated Group Admin HTML survives for 2014-2015. The February 10, 2015 image is an edited proposal; this recording is outside the window by 15 days. Nothing here shows Group Info, Settings, Relationships, Places, Revenue or the opened Permissions dialog; the Permissions dialog and the audit log page body are reconstructions.",
+      "The recording's #nav-roles fragments are not reproduced: Rewind keeps its section query, which also restores panes on Back."
+    ]
+  },
+  "2015-bc-only-panel": {
+    "purpose": "The group page's Builders Club Only panel and what a viewer without Builders Club saw on a Builders Club-only group: the panel and no Join Group button.",
+    "retrievedAt": "2026-11-02",
+    "records": [
+      {
+        "file": "f589396cc1835167f5b1b9ce7480bd17.png",
+        "url": "http://images.rbxcdn.com/f589396cc1835167f5b1b9ce7480bd17.png",
+        "dating": "Wayback holds one digest (M3QJM454UQPUMZ2KYIFXD55WZA4XB6WM) from October 16, 2013 through 2016; the copy served by images.rbxcdn.com on November 2, 2026 is byte-identical to the January 10, 2016 capture.",
+        "shows": "The 32x32 Builders Club icon that references/groups/2015F-roblox-admins/group-1200769-20150201061450.source.html (February 1, 2015) places in #ctl00_cphRoblox_BCOnlyPanel."
+      },
+      {
+        "file": "Tu1WwQA-W10-42.png",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=Tu1WwQA-W10",
+          "title": "[Tutorial] Roblox Join Bc Group Without Bc!",
+          "channel": "TypicalModders",
+          "uploadDate": "2015-03-23",
+          "stream": {
+            "codec": "h264",
+            "width": 640,
+            "height": 360,
+            "retrieved": "2026-11-02"
+          }
+        },
+        "time": 42,
+        "dating": "March 23, 2015, about three weeks after the window; the group page is the same generation as the February 1, 2015 capture.",
+        "shows": "A signed-in member without Builders Club (the video's subject) on a Builders Club-only group: Owned By, Members: 406, then the Builders Club Only panel, with no Join Group button. On an ordinary group in the same recording the Join Group button sits under Members."
+      }
+    ],
+    "conclusions": [
+      "A Builders Club-only group shows the Builders Club Only panel after the owner block to every viewer (February 1, 2015, signed out).",
+      "A viewer without Builders Club gets no Join Group button on such a group (March 23, 2015 donor; no in-window signed-in source shows it)."
+    ],
+    "limits": [
+      "No source shows a Builders Club viewer on a Builders Club-only group; Rewind keeps Join Group for them, as on any open group."
+    ]
+  },
+  "2015-group-admin-tabs-video": {
+    "purpose": "Group Admin tabs that the November 16, 2014 recording (references/groups/2014N-group-admin-video) does not show: Settings and Group Info from an October 3, 2014 owner recording, the later menu with Revenue and Payouts from a June 2, 2015 recording, and the permission names and audit-log behaviour described in the February 17, 2015 capture of the wiki's Groups article. Evidence only; group and user names, emblems and ads are not served.",
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=UEu0rhAPgeo",
+        "title": "[ROBLOX] Guide on Uploading HD Group Logos!",
+        "channel": "LongKill Kreations",
+        "publicationUtc": "2014-10-03T04:50:54Z",
+        "dateClassification": "October 3, 2014: a disclosed pre-window donor, 59 days before December 1, 2014. No system clock is visible. Chrome recorded at 1280x720; the page is at 1:1 (the 970px header rule spans 970 recorded px).",
+        "stream": {
+          "format": "136 (H.264 1280x720, 30 fps, video only, web_embedded player client)",
+          "retrieved": "2026-10-25"
+        },
+        "frames": "Decoded from the start of the stream without seeking; each file name carries the frame's pts.",
+        "records": [
+          {
+            "file": "UEu0rhAPgeo-222.5s.png",
+            "shows": "Scale reference. GroupAdmin.aspx?gid=N#nav-settings for the owner: header (name, Owned By, Group Funds: R$0 [ticket] 0, green Buy Clan at the right), the menu Members, Group Info, Settings (selected), Relationships, Places, Roles and Back To My Groups, and the Settings pane: Settings; Require Approval with radios Anyone can join / Manual approval (selected); Entry Qualifications with the checkbox User must have Builders Club.; Miscellaneous with the checkboxes Allow enemy declarations and Group funds are publicly visible; a small green Save; then Change Group Owner with Username: [field] [Make Owner]."
+          },
+          {
+            "file": "UEu0rhAPgeo-222.0s.png",
+            "shows": "#nav-groupInfo: Group Information heading; the emblem at the left with the native file input (Choose file / No file chosen) under it; the description in a bordered monospace textarea with a scrollbar at the right; a small green Save under them. The emblem's tooltip (seen around 231 s) is the group name."
+          },
+          {
+            "file": "UEu0rhAPgeo-237.0s.png",
+            "shows": "Group Info after Save with a new emblem: the emblem is replaced by the Review / Pending... placeholder image, the file input is back to No file chosen, the description is unchanged; no confirmation text is shown."
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=VVBwxffnDpw",
+        "title": "How to use the ROBLOX Group Payout Feature",
+        "channel": "LittleBigGaming",
+        "publicationUtc": "2015-06-02T21:06:28Z",
+        "dateClassification": "June 2, 2015: a disclosed post-window donor, 94 days after February 28, 2015, recording the group payout feature that DevForum topic 14804 places in a May 2015 beta. Hangouts On Air capture of Chrome; the 970px header rule spans 907 recorded px (0.935 per CSS px).",
+        "stream": {
+          "format": "136 (H.264 1280x720, video only, web_embedded player client)",
+          "retrieved": "2026-10-25"
+        },
+        "records": [
+          {
+            "file": "VVBwxffnDpw-1.0s.png",
+            "shows": "GroupAdmin.aspx?gid=N#nav-payouts. The menu is Members, Group Info, Settings, Relationships, Personal Servers, Roles, Revenue, Payouts, Back To My Groups. Payouts: One-Time Payout with a blue Distribute button; Recurring Payout with Distributing [R$] and [ticket], Group revenue is not being distributed., Revenue going to group fund: 100% and a blue Configure button. Green Buy Clan at the header's right."
+          }
+        ]
+      },
+      {
+        "url": "http://wiki.roblox.com:80/index.php?title=Groups",
+        "capture": "2015-02-17T15:34:27Z",
+        "raw": "http://web.archive.org/web/20150217153427id_/http://wiki.roblox.com:80/index.php?title=Groups",
+        "revisionId": 75647,
+        "dateClassification": "February 17, 2015 capture, inside the window, of first-party-hosted community documentation. The page does not state the revision's date; revision 75647 follows the January 28, 2015 Forums revision 75630 (references/forums/myforums-2015-january-guide). Prose about the pages, not native markup.",
+        "records": [
+          {
+            "file": "wiki-groups-20150217.html",
+            "shows": "The Admin section's Name / Description table of rank permissions, in the order of the November 19, 2014 Roles matrix's Posts, Members, Assets and Miscellaneous groups (DevForum 10579): View group wall, View group status, Post on group wall, Delete group wall posts; Accept join requests, Kick lower-ranked members, Manage lower-ranked member ranks, Manage allies and enemies, Manage the clan; Create group places, Create group items, Configure group items, Advertise the group, Spend group funds; View audit log. The Audit Log section: the page lists recent actions, can be filtered by action type and by the acting user. The Members section names the group page tabs Clan, Personal Servers, Members, Allies, Enemies and Store."
+          }
+        ]
+      }
+    ],
+    "scale": "UEu0rhAPgeo: 1 recorded px = 1 CSS px (header rule 970 px; the content column and Save buttons match the 2015 bundle sizes). Edges are read from colour profiles; compression leaves about ±1 px. VVBwxffnDpw: 0.935 recorded px per CSS px, ±2 CSS px.",
+    "measurements": {
+      "frame": [
+        "Header rule (#d1d1d1, 1-2 px) spanning 970 px; group name 28px Source Sans Pro (cap 18 px); Buy Clan 102 x 33, green (#008a00 to #005d02, white text with a 12 px cap), right edge on the rule's right edge, bottom 13 px above the rule.",
+        "Menu column 150 px wide with a 1px #ccc right border starting 8 px under the rule; items about 13px Source Sans Pro (cap 8 px), dark grey (#333), 15 px from the column's left edge, on a 33 px pitch; the selected item is bold on a full-width band about 34 px tall (#e6e6e6-#ebebeb) with a faint 1px line at its top. Back To My Groups is a 120 x 20 grey bordered button 8 px from the column's left edge.",
+        "Panes start 29 px right of the menu border; pane headings (Settings, Group Information, Change Group Owner) are 28px Source Sans Pro regular (cap 18 px, x-height 14 px), cap top 38 px below the header rule."
+      ],
+      "settings": [
+        "Section labels Require Approval, Entry Qualifications, Miscellaneous: Source Sans Pro regular about 14px (cap 9 px), dark grey, flush with the heading.",
+        "Radios indented 8 px, checkboxes 4 px; option text about 13px Source Sans Pro (cap 8 px) 4-5 px after the control. Cap tops: Require Approval 272, Anyone can join 295, Manual approval 318, Entry Qualifications 342, User must have Builders Club. 363, Miscellaneous 385, Allow enemy declarations 405, Group funds are publicly visible 425 (radio rows 23 px apart, checkbox rows 20 px apart).",
+        "Save: 56 x 22 green button (gradient #00900b to #006200, border #006600, white text) flush left, top at 456, 24 px under the last option's baseline. Change Group Owner's cap top sits 30 px under Save.",
+        "Username: bold at the pane's left, then a 153 x 21 text field (#adadad border) starting 68 px into the pane, then Make Owner as an unstyled browser button 82 x 20 (Chrome's grey gradient, #8e8e8e border) 7 px after the field."
+      ],
+      "groupInfo": [
+        "Emblem at the pane's left (its white image background hides the exact box; the visible art spans about 240 px, from 16 px into the pane).",
+        "Description textarea: 502 x 235 with a 1px #ccc border, monospace about 13px (Courier New, 15 px line pitch), left edge 290 px right of the pane's left edge, right edge on the header rule's right edge, top 51 px under the heading's cap top.",
+        "File input (Choose file 80 x 20, then the file name or No file chosen) at the pane's left, 20 px under the textarea's bottom; Save 56 x 22 green at x 699-754, 41 px under the textarea, roughly centred in the pane."
+      ],
+      "payoutsMenu": [
+        "June 2015 menu pitch about 35 CSS px; One-Time Payout and Recurring Payout headings about 30px Source Sans Pro (cap 20 CSS px); Distribute and Configure are blue buttons (#0163d8 to #0057b6) about 111 x 34 CSS px."
+      ]
+    },
+    "limits": [
+      "October 3, 2014 is 59 days before the window and June 2, 2015 is 94 days after it; neither is an in-window capture. Between them the menu's Places became Personal Servers and Revenue and Payouts entries appeared; the June 2015 menu does not show when Revenue joined it, and the November 16, 2014 owner recording has no Revenue entry.",
+      "Not shown by any source found: the Relationships tab (allies and enemies lists, requests, Send ally request), the Places tab, the Revenue page body (Summary, Line Items), the opened Permissions dialog and the /Groups/Audit.aspx page. The wiki prose supports only the permission names, their order and the audit log's two filters.",
+      "The wiki table omits Post group status although the November 19, 2014 matrix has five Posts columns; the wiki's descriptions are community prose, not native tooltip or dialog copy.",
+      "Make Owner, Choose file and the textarea are unstyled browser controls rendered by Chrome on Windows; their look depends on the recording machine."
+    ]
+  },
+  "2015-group-limit-gap": {
+    "purpose": "Gap record: what a group page offered a signed-in member who was already in as many groups as their membership allowed.",
+    "recordedOn": "2026-11-05",
+    "known": [
+      "Observed (in window): the February 17, 2015 Groups wiki (references/groups/2015F-wiki/groups-wiki-20150217153427.source.html) sets the limits (5 without Builders Club, 10 Builders Club, 25 Turbo, 100 Outrageous). Rewind's GROUP_MEMBERSHIP_LIMITS gives Turbo 20, which matches the Join Groups row Rewind serves on its 2015 Builders Club page; the conflict is noted here and not changed.",
+      "Observed (in window, served HTML): the February 28, 2015 group page's Join Group is a postback div (<div id=\"ctl00_cphRoblox_JoinGroup\" ... OnClick=\"__doPostBack('JoinGroupDiv', 'Click');\">, references/groups/2015F/group-20150228005640.source.html). Its server response at the limit is not in any capture."
+    ],
+    "searches": [
+      "Wayback: every preserved December 2014-June 2015 group capture is signed out (references/groups/2015F, references/groups/2015M, whose gaps note no authenticated join controls survive).",
+      "YouTube ytsearch30 'roblox maximum groups', ytsearch30 'roblox group limit join', ytsearch20 'roblox too many groups', ytsearch20 'roblox how many groups can you join', limited to uploads 2014-06-01 to 2015-06-30 (2026-11-05): no results in range.",
+      "The group recordings already preserved (references/groups/2015J-my-groups, 2015J-membership, 2015J-create-frames, 2015-bc-only-panel): their manifests record no member at the limit (not re-reviewed frame by frame)."
+    ],
+    "gap": "Unverified: whether ROBLOX answered Join Group at the limit with an alert, hid the button or disabled it.",
+    "rewind": "Per Rewind's Disabled controls rule, Join Group is drawn disabled (aria-disabled, the page's period btn-disabled-neutral) with a title giving the limit, instead of offering a join the server refuses."
+  },
+  "2015F": {
+    "label": "Early-2015 (February 28, 2015) sources",
+    "sources": [
+      {
+        "key": "group",
+        "original": "http://www.roblox.com:80/Groups/group.aspx?gid=1137607",
+        "requested": "https://web.archive.org/web/20150228005640id_/http://www.roblox.com:80/Groups/group.aspx?gid=1137607",
+        "resolved": "https://web.archive.org/web/20150228005640id_/http://www.roblox.com:80/Groups/group.aspx?gid=1137607",
+        "stamp": "20150228005640",
+        "file": "group-20150228005640.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "styles": [
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "requested": "https://web.archive.org/web/20150228005640id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolved": "https://web.archive.org/web/20150228024842id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolvedTimestamp": "20150228024842",
+            "file": "group-style-0.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___dc3c7ba996140fa0c88d691cf347e264_m.css",
+            "requested": "https://web.archive.org/web/20150228005640id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___dc3c7ba996140fa0c88d691cf347e264_m.css",
+            "resolved": "https://web.archive.org/web/20150228053518id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___dc3c7ba996140fa0c88d691cf347e264_m.css",
+            "resolvedTimestamp": "20150228053518",
+            "file": "group-style-1.source.css",
+            "contentType": "text/css"
+          }
+        ]
+      },
+      {
+        "key": "group-search",
+        "original": "http://www.roblox.com:80/Groups/Search.aspx",
+        "requested": "https://web.archive.org/web/20150228042806id_/http://www.roblox.com:80/Groups/Search.aspx",
+        "resolved": "https://web.archive.org/web/20150228042806id_/http://www.roblox.com:80/Groups/Search.aspx",
+        "stamp": "20150228042806",
+        "file": "group-search-20150228042806.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "styles": [
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "requested": "https://web.archive.org/web/20150228042806id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolved": "https://web.archive.org/web/20150228053518id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolvedTimestamp": "20150228053518",
+            "file": "group-search-style-0.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b020e2e0e723aff431cc1c9d2a2941bf_m.css",
+            "requested": "https://web.archive.org/web/20150228042806id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b020e2e0e723aff431cc1c9d2a2941bf_m.css",
+            "resolved": "https://web.archive.org/web/20150228060832id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b020e2e0e723aff431cc1c9d2a2941bf_m.css",
+            "resolvedTimestamp": "20150228060832",
+            "file": "group-search-style-1.source.css",
+            "contentType": "text/css"
+          }
+        ]
+      }
+    ]
+  },
+  "2015F-roblox-admins": {
+    "label": "ROBLOX Admins (gid 1200769), February 1, 2015",
+    "purpose": "What migrations/034-roblox-admins-group.sql and the emblem upload set on Rewind's ROBLOX Admins group: description, emblem and join policy. Evidence only.",
+    "sources": [
+      {
+        "key": "group-20150201",
+        "original": "http://www.roblox.com:80/groups/group.aspx?gid=1200769",
+        "requested": "https://web.archive.org/web/20150201061450id_/http://www.roblox.com:80/groups/group.aspx?gid=1200769",
+        "stamp": "20150201061450",
+        "file": "group-1200769-20150201061450.source.html",
+        "anonymous": true,
+        "shows": [
+          "Name 'ROBLOX Admins', description 'A group with all the Admins of ROBLOX. ' (with its trailing space), emblem http://t5.rbxcdn.com/61ca87b972767992e711b9d8e7d6e552 at 150x150.",
+          "Owned By: Games (user 21557); Members: 93; the Builders Club Only panel.",
+          "Role sets: CS & Moderator, Admin, Lead Admin, Troll, Owner.",
+          "Other in-window captures (CDX): November 10, 19 and 30 and December 11, 2014; February 15, 16 and 24, 2015."
+        ]
+      },
+      {
+        "key": "emblem",
+        "original": "http://t5.rbxcdn.com/61ca87b972767992e711b9d8e7d6e552",
+        "requested": "https://web.archive.org/web/20141215032046id_/http://t5.rbxcdn.com/61ca87b972767992e711b9d8e7d6e552",
+        "stamp": "20141215032046",
+        "file": "emblem-61ca87b9-20141215032046.png",
+        "contentType": "image/png",
+        "shows": [
+          "The emblem the February 1, 2015 page names: ROBLOX's red-and-white R on a grey shield, 150x150. Its only capture is December 15, 2014; a content-hashed image cannot change, so it is the emblem the page displayed."
+        ]
+      }
+    ],
+    "decisions": [
+      "Owner decisions (October 30, 2026): an ordinary group that admits members by approval, owned by preview_builder, membership no longer synced from the administrator role, existing members kept. The former owner (ROBLOX) keeps a seat at the joining rank, as a transfer leaves it.",
+      "Description and emblem are the period group's own. The emblem was uploaded on the live install by preview_builder through the group's emblem setting (updateGroupEmblem), so it is stored as any member's upload is.",
+      "Not reproduced: the Builders Club Only flag (the owner asked for an approval-only group), the period role sets and owner (Games), and the member count."
+    ]
+  },
+  "2015F-wall-controls": {
+    "purpose": "Bounded February 2015 signed-in group Wall controls, supporting the missing Delete link inside the existing public group and My Groups wall row. Original identities, post content and advertising remain evidence only.",
+    "preservedAt": "2026-10-14T02:34:52.896Z",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=JI41IUK7yRQ",
+      "title": "Warning To All Roblox Players:Scammers Had Been Seen!",
+      "channel": "The Human Toy Bonnie",
+      "publicationUtc": "2015-02-10T20:32:55Z",
+      "currentWatchPublishDate": "2015-02-10T12:32:55-08:00",
+      "originalRecordingTime": "Unknown; visible wall date February10 agrees with publication but does not independently certify recording time",
+      "visibleSiteUrl": "http://www.roblox.com/My/Groups.aspx?gid=1127093",
+      "visiblePostDate": "2/10/2015 2:23:30 PM"
+    },
+    "records": [
+      {
+        "classification": "Unchanged current primary watch response, retained inert; scripts never executed",
+        "url": "https://www.youtube.com/watch?v=JI41IUK7yRQ"
+      },
+      {
+        "classification": "Unchanged current primary storyboard JPEG; approximate sequence screening only",
+        "url": "https://i.ytimg.com/sb/JI41IUK7yRQ/storyboard3_L2/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMSS17UG&sigh=rs$AOn4CLDYQJyah9_TmSlA7dlRf5XjDlwPKQ",
+        "status": 200,
+        "approximateFirstSecond": 0
+      },
+      {
+        "classification": "Unchanged current primary storyboard JPEG; approximate sequence screening only",
+        "url": "https://i.ytimg.com/sb/JI41IUK7yRQ/storyboard3_L2/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMSS17UG&sigh=rs$AOn4CLDYQJyah9_TmSlA7dlRf5XjDlwPKQ",
+        "status": 200,
+        "approximateFirstSecond": 50
+      },
+      {
+        "classification": "Unchanged current primary storyboard JPEG; approximate sequence screening only",
+        "url": "https://i.ytimg.com/sb/JI41IUK7yRQ/storyboard3_L2/M2.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCMSS17UG&sigh=rs$AOn4CLDYQJyah9_TmSlA7dlRf5XjDlwPKQ",
+        "status": 200,
+        "approximateFirstSecond": 100
+      },
+      {
+        "file": "JI41IUK7yRQ-decoded-32.png",
+        "classification": "Newly derived screenshot of actual paused decoded video element; no crop/resize"
+      }
+    ],
+    "frames": [
+      {
+        "file": "JI41IUK7yRQ-decoded-32.png",
+        "url": "https://www.youtube.com/watch?v=JI41IUK7yRQ&t=32s",
+        "requestedTime": 32,
+        "currentTime": 32.020717,
+        "mediaTime": 32.033333,
+        "videoWidth": 1280,
+        "videoHeight": 666,
+        "duration": 131.77324263038548,
+        "readyState": 4,
+        "seeking": false,
+        "videoId": "JI41IUK7yRQ",
+        "viewport": {
+          "width": 1600,
+          "height": 900
+        },
+        "capturedAt": "2026-10-14T02:26:18.502Z"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=JI41IUK7yRQ&t=70s",
+        "requestedTime": 70,
+        "currentTime": 70.032825,
+        "mediaTime": 70.033333,
+        "videoWidth": 1280,
+        "videoHeight": 666,
+        "duration": 131.77324263038548,
+        "readyState": 4,
+        "seeking": false,
+        "videoId": "JI41IUK7yRQ",
+        "viewport": {
+          "width": 1600,
+          "height": 900
+        },
+        "capturedAt": "2026-10-14T02:26:24.909Z"
+      }
+    ],
+    "supported": [
+      "Signed-in group Wall visibly includes its textarea and Post control. The 32.033333-second decoded frame shows blue Delete below the existing post date/byline, with Report Abuse at right.",
+      "70.033333-second decoded frame shows a typed wall draft while the original top post remains. No successful posting or deletion is witnessed.",
+      "Rewind fills the existing GroupWall_PostBtns slot with Delete using semantic POST and its existing current active delete_posts permission. It uses the unchanged February base anchor color #0055B3, with local button-reset CSS; original Delete DOM/CSS and eligibility are not recovered."
+    ],
+    "implementation": "Both public group and My Groups use the existing groupAction deletePost backend; My Groups now forwards target and retains its current query/navigation context. No new role, own-post exception, confirmation dialog or historical action outcome is inferred.",
+    "limits": [
+      "No successful Post or Delete shown; role and permission basis unknown. No Home page, status edit/share, empty wall, or message folder shown.",
+      "Publication metadata timestamps current watch response; original recording time not independently proven, though visible wall date agrees February10.",
+      "Visible IE Portuguese browser chrome supports production host but cannot prove no extensions. Do not import browser spellchecker squiggles/recording overlays into UI.",
+      "Native delivered video1280x666; displayedPNG dimensions differ. Compression, scaling, unknownzoom prevent exact CSS/pixel claims.",
+      "Current YouTube overlays cover screenshot bottom; accepted wall composer/date/action area is above overlays. Video usernames, contents/ads must not become websitefixturestate."
+    ],
+    "presentationBasis": [
+      {
+        "file": "references/groups/2015F/group-style-0.source.css",
+        "resolved": "https://web.archive.org/web/20150228024842id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+        "resolvedTimestamp": "20150228024842"
+      },
+      {
+        "file": "references/groups/2015F/group-style-1.source.css",
+        "resolved": "https://web.archive.org/web/20150228053518id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___dc3c7ba996140fa0c88d691cf347e264_m.css",
+        "resolvedTimestamp": "20150228053518"
+      }
+    ],
+    "presentationLimit": "These February28 public-group CSS rules are the existing shared style basis, not a separately recovered February10 Delete-button stylesheet. Base a:link/a:visited/a:active color is #0055B3; page a font-weight400/transitionnone and later a:hover/a:focus cursorpointer/text-decorationnone override the base underline. Semantic button reset and native focus behavior are local integration."
+  },
+  "2015F-wiki": {
+    "label": "February 17, 2015 ROBLOX Wiki Groups article",
+    "sources": [
+      {
+        "key": "groups-wiki",
+        "original": "http://wiki.roblox.com:80/index.php?title=Groups",
+        "resolved": "https://web.archive.org/web/20150217153427id_/http://wiki.roblox.com:80/index.php?title=Groups",
+        "stamp": "20150217153427",
+        "file": "groups-wiki-20150217153427.source.html",
+        "contentType": "text/html",
+        "note": "Revision 75647. A group page has \"several tabs: Clan, Personal Servers, Members, Allies, Enemies, and Store\", and \"You may or may not see the Clan, Personal Servers, Allies, or Enemies tab depending on whether or not anything is in them.\" The role permission Create group places \"Allows you to affiliate a Personal Server place with a group.\""
+      }
+    ],
+    "related": [
+      "references/groups/2015F/group-20150228005640.source.html: the February 28, 2015 page of a group with four personal servers opens on its Personal Servers tab (#GroupsPeople_Places), whose script lists them four at a time through GetGroupPlaces; the nine public responses in references/groups/2015F/public-states lack the tab.",
+      "references/groups/2015F/group-controller.source.js, linked by that page, handles both #GroupsPeople_Places and a separate #GroupsPeople_Games pane (/groups/<id>/games/<page>), so the Games tab and the Personal Servers tab were different lists.",
+      "references/configure-place/2014D-personal-server/personal-server-wiki-210014.source.json (December 24, 2014): \"associating a personal server with a group makes that personal server appear on the group's page.\""
+    ],
+    "adopted": [
+      "A group's page shows the February 28, 2015 Personal Servers tab, between Clan and Members, when the group owns a published game whose start place is a personal server, and opens on it. It lists those personal servers four at a time with the capture's arrows and the card its script built; the Games tab keeps listing the group's games.",
+      "The Personal Servers tab doesn't depend on the group's \"Show group places on the group page\" setting, which governs the Games tab: the wiki's tab appears whenever the group has a personal server."
+    ]
+  },
+  "2015F/activity-2026-10-07": {
+    "recordedAt": "2026-10-07T21:00:39.758Z",
+    "sources": [
+      {
+        "key": "wall-and-shout",
+        "original": "http://www.roblox.com:80/Groups/group.aspx?gid=1003937",
+        "requested": "https://web.archive.org/web/20150228073342id_/http://www.roblox.com:80/Groups/group.aspx?gid=1003937",
+        "resolved": "https://web.archive.org/web/20150228073342id_/http://www.roblox.com:80/Groups/group.aspx?gid=1003937",
+        "stamp": "20150228073342",
+        "file": "references/groups/2015F/search-2026-10-07/groups/11-20150228073342.source.html",
+        "styles": [
+          "/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+          "/CSS/Base/CSS/FetchCSS?path=page___dc3c7ba996140fa0c88d691cf347e264_m.css"
+        ],
+        "retrievedAt": "2026-10-07T20:24:55.815Z"
+      },
+      {
+        "key": "empty-wall",
+        "original": "http://www.roblox.com:80/Groups/group.aspx?gid=1006342",
+        "requested": "https://web.archive.org/web/20150227034250id_/http://www.roblox.com:80/Groups/group.aspx?gid=1006342",
+        "resolved": "https://web.archive.org/web/20150227034250id_/http://www.roblox.com:80/Groups/group.aspx?gid=1006342",
+        "stamp": "20150227034250",
+        "file": "references/groups/2015F/search-2026-10-07/groups/23-20150227034250.source.html",
+        "styles": [
+          "/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+          "/CSS/Base/CSS/FetchCSS?path=page___dc3c7ba996140fa0c88d691cf347e264_m.css"
+        ],
+        "retrievedAt": "2026-10-07T20:24:57.623Z"
+      },
+      {
+        "key": "populated-enemies",
+        "original": "http://www.roblox.com:80/Groups/group.aspx?gid=1005722",
+        "requested": "https://web.archive.org/web/20141202190321id_/http://www.roblox.com:80/Groups/group.aspx?gid=1005722",
+        "resolved": "https://web.archive.org/web/20141202190321id_/http://www.roblox.com:80/Groups/group.aspx?gid=1005722",
+        "stamp": "20141202190321",
+        "file": "references/groups/2015F/search-2026-10-07/groups/19-20141202190321.source.html",
+        "styles": [
+          "/CSS/Base/CSS/FetchCSS?path=main___85e8b7dcc707bbc732dad145ac32ee59_m.css",
+          "/CSS/Base/CSS/FetchCSS?path=page___f5c7b7256e57224a0acdaa31de1cb423_m.css"
+        ],
+        "retrievedAt": "2026-10-07T20:24:56.959Z"
+      },
+      {
+        "key": "relationships",
+        "original": "http://www.roblox.com:80/Groups/group.aspx?gid=1008497",
+        "requested": "https://web.archive.org/web/20141226231102id_/http://www.roblox.com:80/Groups/group.aspx?gid=1008497",
+        "resolved": "https://web.archive.org/web/20141226231102id_/http://www.roblox.com:80/Groups/group.aspx?gid=1008497",
+        "stamp": "20141226231102",
+        "file": "references/groups/2015F/activity-2026-10-07/additional/3-20141226231102.source.html",
+        "styles": [
+          "/CSS/Base/CSS/FetchCSS?path=main___20ef154c6c525c766d4e8af4c8e261f7_m.css",
+          "/CSS/Base/CSS/FetchCSS?path=page___160b0335a73ca7e0ff7ff823e8fa4bed_m.css"
+        ],
+        "retrievedAt": "2026-10-07T20:47:32.558Z"
+      }
+    ],
+    "styles": [
+      {
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+        "requested": "https://web.archive.org/web/20150228005640id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+        "resolved": "https://web.archive.org/web/20150228024842id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+        "resolvedTimestamp": "20150228024842",
+        "file": "references/groups/2015F/group-style-0.source.css",
+        "contentType": "text/css"
+      },
+      {
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___dc3c7ba996140fa0c88d691cf347e264_m.css",
+        "requested": "https://web.archive.org/web/20150228005640id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___dc3c7ba996140fa0c88d691cf347e264_m.css",
+        "resolved": "https://web.archive.org/web/20150228053518id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___dc3c7ba996140fa0c88d691cf347e264_m.css",
+        "resolvedTimestamp": "20150228053518",
+        "file": "references/groups/2015F/group-style-1.source.css",
+        "contentType": "text/css"
+      }
+    ],
+    "files": [
+      {
+        "file": "additional/1-20141202191428.source.html"
+      },
+      {
+        "file": "additional/0-20150120161937.source.html"
+      },
+      {
+        "file": "additional/2-20141230055512.source.html"
+      },
+      {
+        "file": "additional/4-20141202190326.source.html"
+      },
+      {
+        "file": "additional/6-20150220053131.source.html"
+      },
+      {
+        "file": "additional/3-20141226231102.source.html"
+      },
+      {
+        "file": "additional/5-20141227113904.source.html"
+      },
+      {
+        "file": "additional/8-20150115192548.source.html"
+      },
+      {
+        "file": "additional/7-20141202162542.source.html"
+      },
+      {
+        "file": "additional/10-20141202191433.source.html"
+      },
+      {
+        "file": "additional/9-20141231121213.source.html"
+      },
+      {
+        "file": "additional-records.json"
+      },
+      {
+        "file": "survey.json"
+      },
+      {
+        "file": "empty-wall.reference.html"
+      },
+      {
+        "file": "relationship-structure.json"
+      }
+    ],
+    "findings": [
+      "The February 28, 2015 gid=1003937 response has ten wall posts, odd/even rows, a 15-page wall pager and a shout.",
+      "The February 27, 2015 gid=1006342 response directly contains the empty public wall: Nobody has said anything yet... in NoWallPostsPanel, without a post pager.",
+      "The December 26, 2014 gid=1008497 response supplies the populated relationship pager; two other newly recovered December 2014 captures corroborate it.",
+      "The December 2, 2014 gid=1005722 response shows two populated Enemies cards, allowing comparison against the Allies structure.",
+      "All original scripts remain inert; historical account identities and posts are not installed."
+    ],
+    "limitations": [
+      "Signed-out captures do not establish owner composer, delete or exile action behavior.",
+      "Linked wall/shout and empty-wall CSS is the same preserved February bundle as the main public group body. The December relationship markup is styled by that shared February bundle."
+    ]
+  },
+  "2015F/clan-dialogs": {
+    "derivedOn": "2026-10-05",
+    "generatedBy": "scripts/compile/prepare-clan-dialogs-2015.mjs",
+    "sources": [
+      {
+        "file": "references/groups/2015F/group-20150228005640.source.html"
+      },
+      {
+        "file": "references/profiles/2015F/profile-1-20150228010111.source.html"
+      },
+      {
+        "file": "references/groups/2015L/groups.source.html"
+      },
+      {
+        "file": "references/groups/2015F/group-controller.source.js"
+      },
+      {
+        "file": "references/groups/2015F/group-style-0.source.css"
+      },
+      {
+        "file": "references/groups/2015F/group-style-1.source.css"
+      }
+    ],
+    "basis": "February 28, 2015 group confirmation markup/CSS and profile GenericModal markup. The immutable controller linked by the February group supplies automatic invitations, Accept/Decline callbacks, optional switching footer, green invitation button, Yes/No leave confirmation and the leave-success result.",
+    "donor": "Clan wording is from the December 2015 community-cache My Groups donor, whose exact capture day is unverified. The February controller references these resource keys but its signed-out page omits their values.",
+    "limits": "Synthetic Clan Reference name; derived states, not original authenticated screenshots. Native dialog focus/keyboard handling and phone sizing are local adaptations. Other clan admin workflows remain reconstructions."
+  },
+  "2015F/descriptions": {
+    "generatedBy": "scripts/compile/prepare-group-states-2015.mjs",
+    "sources": [
+      {
+        "file": "references/groups/2015F/group-20150228005640.source.html"
+      },
+      {
+        "file": "references/groups/2015L/groups.source.html"
+      },
+      {
+        "file": "references/groups/2015F/group-controller.source.js"
+      },
+      {
+        "file": "references/groups/2015F/group-style-0.source.css"
+      },
+      {
+        "file": "references/groups/2015F/group-style-1.source.css"
+      }
+    ],
+    "evidence": [
+      "The controller linked by the February 28, 2015 public group limits initialization to URLs containing /My/. Lengths over 250 use substring(0,247), three dots, a space, and More.",
+      "toggleDesc expands to the complete text followed by three spaces and Less, or restores the shortened text. February 28, 2015 inline resources supply both labels.",
+      "The February 28, 2015 public response has a full description exceeding 250 characters. Its controller does not collapse the public route.",
+      "My Groups containing blocks remain the disclosed December 2015 HTML donor; styles come from the February 28, 2015 shared group bundle. These derived regions are not original screenshots.",
+      "Fixture text is synthetic. No application renderer or archived executable code is used to create the references."
+    ]
+  },
+  "2015F/empty-rosters": {
+    "generatedBy": "scripts/compile/prepare-group-states-2015.mjs",
+    "sources": [
+      {
+        "file": "references/groups/2015F/group-20150228005640.source.html"
+      },
+      {
+        "file": "references/groups/2015L/groups.source.html"
+      },
+      {
+        "file": "references/groups/2015F/group-controller.source.js"
+      },
+      {
+        "file": "references/groups/2015F/group-style-0.source.css"
+      },
+      {
+        "file": "references/groups/2015F/group-style-1.source.css"
+      },
+      {
+        "file": "references/groups/2015F/public-states/group-20150205073355.html"
+      },
+      {
+        "file": "references/groups/2015F/public-states/group-20150226182927.html"
+      }
+    ],
+    "evidence": [
+      "February 5, 2015 Tombstone Actual has selected rank Rookie with count 0, .NoResults text, a 69px spacer, and no pager.",
+      "February 26, 2015 Royal Navy has an empty Clan pane containing .empty text, a clear block, and no pager.",
+      "Both say No results found. February 28, 2015 CSS supplies .NoResults padding/centering and the 113px height/line-height of the Clan empty state.",
+      "Public empty states are directly captured. The December 30, 2014 recording in references/groups/2015J-membership/manifest.json now corroborates the My Groups empty Clan message. My Groups empty-role markup remains inferred; its outer layout/CSS remains the December 2015 donor.",
+      "Derived references preserve captured ancestors and use no application renderer or executed archived scripts."
+    ]
+  },
+  "2015F/member-text-2026-10-07/sources.json": {
+    "sources": [
+      {
+        "file": "references/groups/2015F/group-20150228005640.source.html"
+      },
+      {
+        "file": "references/groups/2015L/groups.source.html"
+      },
+      {
+        "file": "references/groups/2015F/group-controller.source.js"
+      },
+      {
+        "file": "references/friends/2015F/base.source.js"
+      },
+      {
+        "file": "references/groups/2015F/group-style-0.source.css"
+      },
+      {
+        "file": "references/groups/2015F/group-style-1.source.css"
+      },
+      {
+        "file": "references/frame/2015F/fonts/source-sans-pro-300-20141201140247.woff"
+      },
+      {
+        "file": "references/frame/2015F/fonts/source-sans-pro-400-20141207031859.woff"
+      },
+      {
+        "file": "references/frame/2015F/fonts/source-sans-pro-600-20141202110251.woff"
+      },
+      {
+        "file": "references/frame/2015F/fonts/source-sans-pro-700-20150227225617.woff"
+      }
+    ],
+    "note": "February 28, 2015 public HTML/CSS and its exact-linked controller and base bundle. My Groups outer markup is the December 2015 donor. Independent linear measurement uses preserved fonts. Synthetic names, avatar art and offline presence replace captured identities; archived scripts stay inert."
+  },
+  "2015F/public-states": {
+    "sources": [
+      {
+        "stamp": "20141211002037",
+        "original": "http://www.roblox.com/Groups/group.aspx?gid=10",
+        "resolved": "https://web.archive.org/web/20141211002037id_/http://www.roblox.com/Groups/group.aspx?gid=10",
+        "status": 200,
+        "file": "group-20141211002037.html",
+        "title": "ROBLOX.com",
+        "wall": "",
+        "styles": [
+          "/CSS/Base/CSS/FetchCSS?path=main___6132f63bbd2261859d1f3fe069bb29bd_m.css",
+          "/CSS/Base/CSS/FetchCSS?path=page___69befd479b6f8f178f694babd92ac8f4_m.css"
+        ],
+        "hasClan": false,
+        "hasPersonalServers": false,
+        "hasShout": false,
+        "memberCards": 12,
+        "emptyWall": false
+      },
+      {
+        "stamp": "20141211044024",
+        "original": "http://www.roblox.com/Groups/group.aspx?gid=1",
+        "resolved": "https://web.archive.org/web/20141211044024id_/http://www.roblox.com/Groups/group.aspx?gid=1",
+        "status": 200,
+        "file": "group-20141211044024.html",
+        "title": "ROBLOX.com",
+        "wall": "\n    \n        Wall\n        \n        \n    \n    \n        \n\t\n\n    \n\t\t\n            \n        \n        \n            Warning!\n            \n\t\t        \n\t\t            Are you sure you want to exile this user?\n ",
+        "styles": [
+          "/CSS/Base/CSS/FetchCSS?path=main___6132f63bbd2261859d1f3fe069bb29bd_m.css",
+          "/CSS/Base/CSS/FetchCSS?path=page___69befd479b6f8f178f694babd92ac8f4_m.css"
+        ],
+        "hasClan": true,
+        "hasPersonalServers": false,
+        "hasShout": false,
+        "memberCards": 12,
+        "emptyWall": false
+      },
+      {
+        "stamp": "20150104160206",
+        "original": "http://www.roblox.com:80/Groups/group.aspx?gid=1000386",
+        "resolved": "https://web.archive.org/web/20150104160206id_/http://www.roblox.com:80/Groups/group.aspx?gid=1000386",
+        "status": 200,
+        "file": "group-20150104160206.html",
+        "title": "ROBLOX.com",
+        "wall": "",
+        "styles": [
+          "/CSS/Base/CSS/FetchCSS?path=main___20ef154c6c525c766d4e8af4c8e261f7_m.css",
+          "/CSS/Base/CSS/FetchCSS?path=page___160b0335a73ca7e0ff7ff823e8fa4bed_m.css"
+        ],
+        "hasClan": false,
+        "hasPersonalServers": false,
+        "hasShout": false,
+        "memberCards": 2,
+        "emptyWall": false
+      },
+      {
+        "stamp": "20150123122849",
+        "original": "http://www.roblox.com:80/Groups/group.aspx?gid=1000182",
+        "resolved": "https://web.archive.org/web/20150123122849id_/http://www.roblox.com:80/Groups/group.aspx?gid=1000182",
+        "status": 200,
+        "file": "group-20150123122849.html",
+        "title": "ROBLOX.com",
+        "wall": "",
+        "styles": [
+          "/CSS/Base/CSS/FetchCSS?path=main___a165a7fbfb9076a62a4b1b7c20adbe00_m.css",
+          "/CSS/Base/CSS/FetchCSS?path=page___c7ed0e8667ee31ce987c57569c979043_m.css"
+        ],
+        "hasClan": false,
+        "hasPersonalServers": false,
+        "hasShout": false,
+        "memberCards": 8,
+        "emptyWall": false
+      },
+      {
+        "stamp": "20141227111632",
+        "original": "http://www.roblox.com:80/Groups/group.aspx?gid=1000816",
+        "resolved": "https://web.archive.org/web/20141227111632id_/http://www.roblox.com:80/Groups/group.aspx?gid=1000816",
+        "status": 200,
+        "file": "group-20141227111632.html",
+        "title": "ROBLOX.com",
+        "wall": "",
+        "styles": [
+          "/CSS/Base/CSS/FetchCSS?path=main___20ef154c6c525c766d4e8af4c8e261f7_m.css",
+          "/CSS/Base/CSS/FetchCSS?path=page___160b0335a73ca7e0ff7ff823e8fa4bed_m.css"
+        ],
+        "hasClan": false,
+        "hasPersonalServers": false,
+        "hasShout": false,
+        "memberCards": 12,
+        "emptyWall": false
+      },
+      {
+        "stamp": "20141202162537",
+        "original": "http://www.roblox.com:80/Groups/group.aspx?gid=1000634",
+        "resolved": "https://web.archive.org/web/20141202162537id_/http://www.roblox.com:80/Groups/group.aspx?gid=1000634",
+        "status": 200,
+        "file": "group-20141202162537.html",
+        "title": "ROBLOX.com",
+        "wall": "",
+        "styles": [
+          "/CSS/Base/CSS/FetchCSS?path=main___85e8b7dcc707bbc732dad145ac32ee59_m.css",
+          "/CSS/Base/CSS/FetchCSS?path=page___f5c7b7256e57224a0acdaa31de1cb423_m.css"
+        ],
+        "hasClan": false,
+        "hasPersonalServers": false,
+        "hasShout": false,
+        "memberCards": 1,
+        "emptyWall": false
+      },
+      {
+        "stamp": "20150217040622",
+        "original": "http://www.roblox.com:80/Groups/group.aspx?gid=100158",
+        "resolved": "https://web.archive.org/web/20150217040622id_/http://www.roblox.com:80/Groups/group.aspx?gid=100158",
+        "status": 200,
+        "file": "group-20150217040622.html",
+        "title": "Elite Robloxia Airforce",
+        "hasClan": false,
+        "hasPersonalServers": false,
+        "hasShout": false,
+        "hasWall": false,
+        "activeTabs": [
+          "Members"
+        ],
+        "clanCards": 0
+      },
+      {
+        "stamp": "20150205073355",
+        "original": "http://www.roblox.com:80/Groups/group.aspx?gid=1001716",
+        "resolved": "https://web.archive.org/web/20150205073355id_/http://www.roblox.com:80/Groups/group.aspx?gid=1001716",
+        "status": 200,
+        "file": "group-20150205073355.html",
+        "title": "Tombstone Actual",
+        "hasClan": false,
+        "hasPersonalServers": false,
+        "hasShout": false,
+        "hasWall": false,
+        "activeTabs": [
+          "Members"
+        ],
+        "clanCards": 0
+      },
+      {
+        "stamp": "20150226182927",
+        "original": "http://www.roblox.com:80/Groups/group.aspx?gid=1003881",
+        "resolved": "https://web.archive.org/web/20150226182927id_/http://www.roblox.com:80/Groups/group.aspx?gid=1003881",
+        "status": 200,
+        "file": "group-20150226182927.html",
+        "title": "[TRNE] The Royal Navy of England",
+        "hasClan": true,
+        "hasPersonalServers": false,
+        "hasShout": false,
+        "hasWall": true,
+        "activeTabs": [
+          "Members"
+        ],
+        "clanCards": 0
+      }
+    ],
+    "notes": [
+      "Nine December 2014–February 2015 public group responses preserve the two-column header, report links, tabs and member grid. These are signed-out responses.",
+      "All nine lack the Personal Servers tab, whereas the February 28, 2015 base group has four personal servers. A group without personal servers uses this absent-tab variant; an unavailable conditional feature is not shown on ineligible groups.",
+      "The December 11, 2014 RobloHunks capture opens Members despite having a populated Clan. The February 26, 2015 Royal Navy group also opens Members with a Clan tab. The linked controller honors the server-selected active tab.",
+      "No sampled response has a shout. These pages do not establish signed-in shout visibility or composer behavior.",
+      "The requested February 28, 2015 gid=1001399 response redirected to September 28, 2015 and was excluded."
+    ]
+  },
+  "2015F/report-icons-2026-10-07": {
+    "description": "Exact report image and hover image used by the February 2015 public group document. Original CSS hides the 19×19 legacy image; hover uses the separate 14×13 asset.",
+    "retrievedAt": "2026-10-07T21:15:55.458Z",
+    "media": [
+      {
+        "file": "references/groups/2015F/report-icons-2026-10-07/abuse-query-dec.png",
+        "requested": "https://web.archive.org/web/20141201id_/http://www.roblox.com/images/abuse.PNG?v=2",
+        "retrievedAt": "2026-10-07T21:13:43.098Z",
+        "status": 200,
+        "resolved": "https://web.archive.org/web/20141202013149id_/http://www.roblox.com/images/abuse.PNG?v=2",
+        "contentType": "image/png",
+        "key": "legacy-report-image",
+        "original": "http://www.roblox.com/images/abuse.PNG?v=2",
+        "path": "/archive/2015/group-abuse.png",
+        "stamp": "20141202013149"
+      },
+      {
+        "requested": "https://web.archive.org/web/20141201id_/http://www.roblox.com/images/cssspecific/rbx2/abuse.png",
+        "retrievedAt": "2026-10-07T21:15:05.713Z",
+        "file": "references/groups/2015F/report-icons-2026-10-07/abuse-rbx2-20141201.png",
+        "status": 200,
+        "resolved": "https://web.archive.org/web/20141203222118id_/http://www.roblox.com/images/cssspecific/rbx2/abuse.png",
+        "contentType": "image/png",
+        "key": "report-hover-image",
+        "original": "http://www.roblox.com/images/cssspecific/rbx2/abuse.png",
+        "path": "/archive/media/2011-f447c53ee57ba3aa0523.png",
+        "stamp": "20141203222118"
+      }
+    ],
+    "requests": [
+      {
+        "file": "abuse-plain.png",
+        "requested": "https://web.archive.org/web/20150228id_/http://www.roblox.com/images/abuse.PNG",
+        "retrievedAt": "2026-10-07T21:09:10.120Z",
+        "status": 200,
+        "resolved": "https://web.archive.org/web/20150808160000id_/http://www.roblox.com/images/abuse.PNG",
+        "contentType": "image/png"
+      },
+      {
+        "file": "abuse-rbx2.png",
+        "requested": "https://web.archive.org/web/20150228id_/http://www.roblox.com/images/cssspecific/rbx2/abuse.png",
+        "retrievedAt": "2026-10-07T21:09:10.121Z",
+        "status": 200,
+        "resolved": "https://web.archive.org/web/20150302005335id_/http://www.roblox.com/images/cssspecific/rbx2/abuse.png",
+        "contentType": "image/png"
+      },
+      {
+        "file": "abuse-query.png",
+        "requested": "https://web.archive.org/web/20150228id_/http://www.roblox.com/images/abuse.PNG?v=2",
+        "retrievedAt": "2026-10-07T21:09:10.081Z",
+        "status": 200,
+        "resolved": "https://web.archive.org/web/20150301010236id_/http://www.roblox.com/images/abuse.PNG?v=2",
+        "contentType": "image/png"
+      },
+      {
+        "file": "report-older.json",
+        "requested": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fabusereport%2F*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&from=20100101&to=20141130&filter=statuscode%3A200&collapse=urlkey&limit=200",
+        "retrievedAt": "2026-10-07T21:09:10.674Z",
+        "status": 503,
+        "resolved": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fabusereport%2F*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&from=20100101&to=20141130&filter=statuscode%3A200&collapse=urlkey&limit=200",
+        "contentType": "text/html"
+      },
+      {
+        "file": "report-bare-domain.json",
+        "requested": "https://web.archive.org/cdx/search/cdx?url=roblox.com%2Fabusereport%2F*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&from=20100101&to=20150228&filter=statuscode%3A200&collapse=urlkey&limit=200",
+        "retrievedAt": "2026-10-07T21:09:10.757Z",
+        "status": 503,
+        "resolved": "https://web.archive.org/cdx/search/cdx?url=roblox.com%2Fabusereport%2F*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&from=20100101&to=20150228&filter=statuscode%3A200&collapse=urlkey&limit=200",
+        "contentType": "text/html"
+      },
+      {
+        "file": "report-window.json",
+        "requested": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fabusereport%2F*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&from=20141201&to=20150228&filter=statuscode%3A200&collapse=urlkey&limit=200",
+        "retrievedAt": "2026-10-07T21:09:10.632Z",
+        "error": "TimeoutError: The operation was aborted due to timeout"
+      },
+      {
+        "file": "abuse-query-jan.png",
+        "requested": "https://web.archive.org/web/20150101id_/http://www.roblox.com/images/abuse.PNG?v=2",
+        "retrievedAt": "2026-10-07T21:13:43.138Z",
+        "status": 200,
+        "resolved": "https://web.archive.org/web/20150101223232id_/http://www.roblox.com/images/abuse.PNG?v=2",
+        "contentType": "image/png"
+      },
+      {
+        "file": "abuse-query-dec.png",
+        "requested": "https://web.archive.org/web/20141201id_/http://www.roblox.com/images/abuse.PNG?v=2",
+        "retrievedAt": "2026-10-07T21:13:43.098Z",
+        "status": 200,
+        "resolved": "https://web.archive.org/web/20141202013149id_/http://www.roblox.com/images/abuse.PNG?v=2",
+        "contentType": "image/png"
+      },
+      {
+        "file": "abuse-plain-old.png",
+        "requested": "https://web.archive.org/web/20141101id_/http://www.roblox.com/images/abuse.PNG",
+        "retrievedAt": "2026-10-07T21:13:44.418Z",
+        "status": 200,
+        "resolved": "https://web.archive.org/web/20150808160000id_/http://www.roblox.com/images/abuse.PNG",
+        "contentType": "image/png"
+      },
+      {
+        "file": "abuse-cdx.json",
+        "requested": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/images/abuse.PNG*&output=json&fl=timestamp,original,statuscode,mimetype,digest&from=20140101&to=20150302&filter=statuscode:200&collapse=digest&limit=100",
+        "retrievedAt": "2026-10-07T21:13:44.223Z",
+        "error": "TimeoutError: The operation was aborted due to timeout"
+      },
+      {
+        "requested": "https://web.archive.org/web/20141201id_/http://www.roblox.com/images/cssspecific/rbx2/abuse.png",
+        "retrievedAt": "2026-10-07T21:15:05.713Z",
+        "file": "abuse-rbx2-20141201.png",
+        "status": 200,
+        "resolved": "https://web.archive.org/web/20141203222118id_/http://www.roblox.com/images/cssspecific/rbx2/abuse.png",
+        "contentType": "image/png"
+      },
+      {
+        "requested": "https://web.archive.org/web/20150101id_/http://www.roblox.com/images/cssspecific/rbx2/abuse.png",
+        "retrievedAt": "2026-10-07T21:15:06.760Z",
+        "file": "abuse-rbx2-20150101.png",
+        "status": 200,
+        "resolved": "https://web.archive.org/web/20150102033701id_/http://www.roblox.com/images/cssspecific/rbx2/abuse.png",
+        "contentType": "image/png"
+      }
+    ],
+    "document": {
+      "file": "references/groups/2015F/search-2026-10-07/groups/11-20150228073342.source.html",
+      "stamp": "20150228073342"
+    },
+    "reference": {
+      "file": "references/groups/2015F/report-icons-2026-10-07/report.reference.html"
+    },
+    "limits": [
+      "The archived HTML image remains display:none, so replacing the old unrelated substitute does not change visible layout.",
+      "This verifies the group Report Abuse link and hover artwork, not the report form.",
+      "The full report form, reasons, submission and confirmation presentation remain unverified. Failed archive requests are not evidence of absence."
+    ]
+  },
+  "2015F/sidebar": {
+    "retrievedAt": "2026-10-05T19:23:40.668Z",
+    "evidence": [
+      "February 28, 2015 group controller delegates whole-row selection and uses fitStringToWidthSafe on sidebar labels. Its linked base bundle measures in the body font, followed by a word-boundary adjustment.",
+      "February 28, 2015 shared group CSS includes the My Groups columns, 12px top/0px bottom label padding, 90px labels and up/down sprite states.",
+      "December 30, 2014 footage, uploaded January 8, 2015, shows abbreviated sidebar names and the up arrow.",
+      "The December 2015 HTML donor initializes CarouselDataPager with windowDisplay=8, pageShift=7, orientation=vertical. Its exact-linked recovered controller wraps rows in content-inner/content-outer, measures row dimensions, and disables arrows at the ends."
+    ],
+    "limits": [
+      "The carousel capacity and step are December 2015 donor behavior, not independently established in-window. Motion is restored in the October 7, 2026 follow-up; see motion-2026-10-07/manifest.json for shared-source dating and verification.",
+      "The no-memberships page remains unverified. The Guest label in the recording does not establish nonmembership."
+    ],
+    "sources": [
+      {
+        "url": "https://js.rbxcdn.com/ec43bbe2464c7dead5f4c5f723965c3a.js.gzip",
+        "file": "references/groups/2015F/sidebar/carousel-donor.source.js",
+        "source": "references/groups/2015L/groups.source.html",
+        "status": 200,
+        "carousel": true,
+        "basis": "December 2015 donor, not an early-2015 capture."
+      },
+      {
+        "file": "references/groups/2015L/groups.source.html"
+      },
+      {
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+        "requested": "https://web.archive.org/web/20150228005640id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+        "resolved": "https://web.archive.org/web/20150228024842id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+        "resolvedTimestamp": "20150228024842",
+        "file": "references/groups/2015F/group-style-0.source.css",
+        "contentType": "text/css"
+      },
+      {
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___dc3c7ba996140fa0c88d691cf347e264_m.css",
+        "requested": "https://web.archive.org/web/20150228005640id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___dc3c7ba996140fa0c88d691cf347e264_m.css",
+        "resolved": "https://web.archive.org/web/20150228053518id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___dc3c7ba996140fa0c88d691cf347e264_m.css",
+        "resolvedTimestamp": "20150228053518",
+        "file": "references/groups/2015F/group-style-1.source.css",
+        "contentType": "text/css"
+      },
+      {
+        "file": "references/groups/2015F/group-controller.source.js"
+      },
+      {
+        "file": "references/friends/2015F/base.source.js",
+        "original": "http://js.rbxcdn.com/01b640fcb9302928e9759d0f12db15bc.js",
+        "capture": "20150228053518"
+      }
+    ],
+    "generatedBy": "scripts/compile/prepare-group-sidebar-reference-2015.mjs",
+    "referenceNote": "Derived regions use standards mode, loaded placeholder artwork and the preserved font declarations including local-font preference. The first measurement pass omitted these conditions and was invalid. Fixture names avoid a one-pixel font-dependent truncation boundary.",
+    "followup": "motion-2026-10-07/manifest.json"
+  },
+  "2015J-create": {
+    "retrievedAt": "2026-10-05T02:56:59.893Z",
+    "source": "https://www.youtube.com/watch?v=N-GlZmlKYHI",
+    "title": "How to Make a ROBLOX group (first video)",
+    "publishedAt": "2015-01-31T05:38:22-08:00",
+    "recordedClock": "January 30, 2015 (Windows taskbar)",
+    "route": "/My/CreateGroup.aspx",
+    "method": "Public YouTube playback in disposable headless Edge, decoded readiness and duration checked; source screenshots preserved unchanged.",
+    "frames": [
+      {
+        "url": "https://www.youtube.com/watch?v=N-GlZmlKYHI&t=42s",
+        "requestedTime": 42,
+        "decodedAfterSeek": true,
+        "time": 42.541804,
+        "readyState": 4,
+        "seeking": false,
+        "width": 1276,
+        "height": 720,
+        "duration": 53.161,
+        "error": null,
+        "label": "create-group-form",
+        "note": "720p source; modern playback controls obscure the lowest part of the form."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=N-GlZmlKYHI&t=38s",
+        "requestedTime": 38,
+        "decodedAfterSeek": true,
+        "time": 41.784637,
+        "readyState": 4,
+        "seeking": false,
+        "width": 638,
+        "height": 360,
+        "duration": 53.161,
+        "error": null,
+        "label": "create-group-form-without-controls",
+        "note": "360p source enlarged by the public player. Supplemental composition/copy reference only. Screenshot precedes logged paused timestamp by capture latency."
+      }
+    ],
+    "observations": [
+      "Create A Group; Name, Description, Emblem; Settings with Anyone can join / Manual Approval and User must have Builders Club.",
+      "White Settings box with dark border, beside wide Name/Description fields; no Back to My Groups link or horizontal separator above the form.",
+      "Creating a group costs R$100. By clicking Purchase, your account will be charged R$100. Need more ROBUX? Buy some here.",
+      "A 728x90 leaderboard provides a relative scale reference: roughly 600px-wide fields, 200px-high description, and 200px-wide settings panel."
+    ],
+    "limits": [
+      "No original HTML or page-specific CSS recovered; video dimensions are reconstructed, not a pixel-perfect source comparison.",
+      "Modern playback UI, browser zoom and video scaling prevent precise geometry certification.",
+      "The lower buttons are cut off at the Windows taskbar. Purchase/Cancel continue to use the August 2011 donor and February 2015 button styles.",
+      "The video never submits the form. Required fields, validation, membership-gating messages and upload-help text remain local behavior.",
+      "Advertisements and recorded identities are not installed as application content."
+    ]
+  },
+  "2015J-create-frames": {
+    "purpose": "Create A Group (/My/CreateGroup.aspx) as a signed-in member saw it inside the window, with the lower part of the form the earlier capture (references/groups/2015J-create) lost behind the player controls: Emblem, the cost copy and the Purchase and Cancel buttons. Measured for src/lib/eras/2015/components/HistoricalGroupCreation2015.svelte and static/archive/2015/group-create-reconstruction.css. Evidence only; the advertisement and recorded identities are not served.",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=N-GlZmlKYHI",
+      "title": "How to Make a ROBLOX group (first video)",
+      "channel": "Super Dev. Offical",
+      "publicationUtc": "2015-01-31T13:38:22Z",
+      "dateClassification": "Inside the window: the recorded taskbar reads 2:56 PM 1/30/2015. Bandicam recording of Internet Explorer 11 on Windows 7, delivered at 1276x720.",
+      "stream": {
+        "format": "136 (H.264 1276x720, 30 fps, video only)",
+        "retrieved": "2026-10-30"
+      },
+      "frames": "Decoded with ffmpeg -ss <t> -frames:v 1; each file name carries the requested time."
+    },
+    "records": [
+      {
+        "file": "N-GlZmlKYHI-35.0s.png",
+        "shows": "Scale reference and the top of the form: a 728x90 leaderboard with Advertisement / Report, Create A Group, bold Name: over a full-width text field, bold Description: over the textarea, the Settings: box (bold Settings:, Group Entry:, the Anyone can join / Manual Approval radios and the User must have Builders Club. checkbox) level with the Name field at the right edge, then Emblem: with IE's file field (grey path box and Browse...), Creating a group costs R$100. By clicking Purchase, your account will be charged R$100. and Need more ROBUX? Buy some here."
+      },
+      {
+        "file": "N-GlZmlKYHI-37.0s.png",
+        "shows": "The page scrolled to its foot: Emblem, the cost copy, Need more ROBUX? Buy some here. and two unstyled browser buttons, Purchase and Cancel, side by side under it, then the site footer. No help text accompanies the file field."
+      }
+    ],
+    "scale": "The 728px advertisement spans 648 recorded px (0.89 per CSS px; the 40px header bar measures 36). Edges are read from grey-level profiles; compression and IE's zoom leave about +-1.5 CSS px.",
+    "measurements": [
+      "Name field 538 recorded px (604 CSS) wide, 21 CSS tall; Description textarea 540 x 183 (607 x 206 CSS); both flush with Create A Group's left edge, labels 11-12 CSS px in.",
+      "Settings box 180 x 148 recorded (202 x 166 CSS), 2px black border, its top 2px below the Name field's top and its right edge on the 970px column's right edge.",
+      "Centre-to-centre: Create A Group to Name: 43 CSS; Emblem: to the file field 33; the file field to the cost line 21; the cost line to Need more ROBUX? 34; Need more ROBUX? to the buttons 34.",
+      "Purchase 70 x 22 recorded (79 x 24 CSS) and Cancel 56 x 22 (63 x 24 CSS), 3 recorded px (about 4 CSS) apart, left edges on the labels' 12px indent. Windows 7 IE face: a light upper half (#f4f4f4-#e7e7e7), a darker lower half (#dcdcdc-#d6d6d6) and a mid-grey 1px border; text widths match 13px Arial. The hovered Browse... at 37 s shows the same control's light-blue hover face."
+    ],
+    "decisions": [
+      "Purchase and Cancel become the browser's grey buttons drawn as recorded (they replace the August 2011 donor's green and grey sprite buttons); Cancel stays a link to My Groups with the same face.",
+      "The emblem help line (PNG or JPG, up to 4 MB. Your emblem appears after review.) is removed: the page had none. The accepted types stay enforced by the form and the server.",
+      "Spacing between the file field, the copy and the buttons follows the measured pitch; the R$100 cost and its messages stay as Rewind's group rules set them."
+    ],
+    "limits": [
+      "No CreateGroup HTML or page CSS survives: Wayback CDX has no capture of /My/CreateGroup.aspx (checked 2026-10-30). Fonts, colours and offsets are measured from one compressed recording in IE at about 89% zoom; the file field's look belongs to IE and is not reproduced.",
+      "The recording never submits the form, so error and membership messages remain Rewind's."
+    ]
+  },
+  "2015J-membership": {
+    "retrievedAt": "2026-10-05T18:33:17.084Z",
+    "scope": "Dated public recordings of member and visitor group states. Frames are evidence only; source users/content are not installed.",
+    "recordings": [
+      {
+        "id": "LKJl1kbBvn8",
+        "url": "https://www.youtube.com/watch?v=LKJl1kbBvn8",
+        "title": "how to join group by:suhaib31",
+        "published": "2015-01-02",
+        "taskbarDate": "02/01/2015",
+        "observations": [
+          "16.16 seconds: native browser Leave Group confirmation says Are you sure you'd like to leave this group? with OK and Cancel.",
+          "19.215542 seconds: My Groups owner view has Enter your shout and Group Shout controls below a populated shout.",
+          "22.210999 seconds: signed-in nonmember public /Groups/group.aspx?gid=1199202 shows Join Group, rank running (0), No results found., and public Wall text Nobody has said anything yet...",
+          "25.212172 seconds: after joining, /My/Groups.aspx?gid=1199202 is selected, membership is 7 instead of 6, viewer has rank running, and Leave Group is visible. There is no Clan tab or Clan Members row."
+        ]
+      },
+      {
+        "id": "jZCD5fU4Elk",
+        "url": "https://www.youtube.com/watch?v=jZCD5fU4Elk",
+        "title": "how to join/make a group on roblox (clan)",
+        "published": "2015-01-08",
+        "taskbarDate": "30/12/2014",
+        "observations": [
+          "143.863651 seconds: /My/Groups.aspx?gid=199219 has Clan Members: 0, selected Clan pane and No results found.",
+          "313.70169 seconds: /My/Groups.aspx?gid=72321 displays My Rank: Guest; membership status is not established (see guest-followup/manifest.json). Store has three clothing cards, blue title text, separate ROBUX and Tickets prices and centered See more items for sale by this group.",
+          "378.698864 seconds: same Store in member state, hovered first card expands its border and displays Creator, Updated, Sales and Favorited metadata."
+        ]
+      }
+    ],
+    "frames": [
+      {
+        "url": "https://www.youtube.com/watch?v=LKJl1kbBvn8&t=13s",
+        "requestedTime": 13,
+        "time": 16.16,
+        "readyState": 4,
+        "seeking": false,
+        "width": 1280,
+        "height": 720,
+        "duration": 28.781,
+        "error": null,
+        "file": "LKJl1kbBvn8-13.png"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=LKJl1kbBvn8&t=19s",
+        "requestedTime": 19,
+        "time": 19.215542,
+        "readyState": 4,
+        "seeking": false,
+        "width": 1280,
+        "height": 720,
+        "duration": 28.781,
+        "error": null,
+        "file": "LKJl1kbBvn8-19.png"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=LKJl1kbBvn8&t=22s",
+        "requestedTime": 22,
+        "time": 22.210999,
+        "readyState": 4,
+        "seeking": false,
+        "width": 1280,
+        "height": 720,
+        "duration": 28.781,
+        "error": null,
+        "file": "LKJl1kbBvn8-22.png"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=LKJl1kbBvn8&t=25s",
+        "requestedTime": 25,
+        "time": 25.212172,
+        "readyState": 4,
+        "seeking": false,
+        "width": 1280,
+        "height": 720,
+        "duration": 28.781,
+        "error": null,
+        "file": "LKJl1kbBvn8-25.png"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=jZCD5fU4Elk&t=140s",
+        "requestedTime": 140,
+        "decodedAfterSeek": true,
+        "time": 143.863651,
+        "readyState": 4,
+        "seeking": false,
+        "width": 1280,
+        "height": 720,
+        "duration": 396.041,
+        "error": null,
+        "file": "jZCD5fU4Elk-140-playing.png"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=jZCD5fU4Elk&t=310s",
+        "requestedTime": 310,
+        "decodedAfterSeek": true,
+        "time": 313.70169,
+        "readyState": 4,
+        "seeking": false,
+        "width": 1280,
+        "height": 720,
+        "duration": 396.041,
+        "error": null,
+        "file": "jZCD5fU4Elk-310-playing.png"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=jZCD5fU4Elk&t=375s",
+        "requestedTime": 375,
+        "decodedAfterSeek": true,
+        "time": 378.698864,
+        "readyState": 4,
+        "seeking": false,
+        "width": 1280,
+        "height": 720,
+        "duration": 396.041,
+        "error": null,
+        "file": "jZCD5fU4Elk-375-playing.png"
+      }
+    ],
+    "files": [
+      {
+        "file": "LKJl1kbBvn8.metadata.json"
+      },
+      {
+        "file": "LKJl1kbBvn8.storyboard.jpg"
+      },
+      {
+        "file": "jZCD5fU4Elk.metadata.json"
+      },
+      {
+        "file": "jZCD5fU4Elk.storyboard.jpg"
+      },
+      {
+        "file": "LKJl1kbBvn8-13.png"
+      },
+      {
+        "file": "LKJl1kbBvn8-19.png"
+      },
+      {
+        "file": "LKJl1kbBvn8-22.png"
+      },
+      {
+        "file": "LKJl1kbBvn8-25.png"
+      },
+      {
+        "file": "jZCD5fU4Elk-140-playing.png"
+      },
+      {
+        "file": "jZCD5fU4Elk-310-playing.png"
+      },
+      {
+        "file": "jZCD5fU4Elk-375-playing.png"
+      }
+    ],
+    "limits": [
+      "No pending join-request state or nonfresh zero-friend Home is shown in these frames.",
+      "Video timestamps use decoded playback metadata, not requested seek offsets. The first multi-seek attempt stopped at 110 seconds after media reloading; no failed frame is treated as evidence.",
+      "The My Groups empty Clan message is directly corroborated; reusing the public empty-role markup in My Groups remains an inference.",
+      "The recording corroborates desktop appearance and transitions, not original pixel geometry. Existing source HTML/CSS still supplies the measured layout.",
+      "The newly inspected February 19, 2015 Exploring Roblox For The First Time (JIqBryPcLqk) storyboard shows gameplay; this bounded sample does not establish Home absence. Other returned Home candidates overlap prior research or require login and supply no new Home evidence.",
+      "Group Store card presentation and dual prices differ from the current reconstruction and remain required follow-up work."
+    ]
+  },
+  "2015J-my-groups": {
+    "purpose": "Whole-page geometry and right-column anatomy of signed-in My Groups (/My/Groups.aspx) from three in-window recordings, measured for scripts/compile/prepare-groups-index-2015.mjs. Evidence only: the recorded usernames, group names, descriptions, shouts, funds and advertisements are never served.",
+    "retrieved": "2026-10-17",
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=93Mj7ZpEvdU",
+        "title": "Tutorial: How to avoid being scammed on Roblox",
+        "channel": "myleafs",
+        "publicationUtc": "2014-12-22T13:24:04Z",
+        "dateClassification": "December 22, 2014 UTC publication (05:24:04 PST); the recorded Windows taskbar reads 12/21/2014. Inside the December 2014 - February 2015 window.",
+        "stream": "format 136, 1280x720 H.264, 29.97 fps, 12246277 bytes, sha256 0d3273ad36b2fbb4514674369a892b2c17b4e38549c648f120211ade24d7f945, retrieved October 21, 2026 through the web_embedded client",
+        "browser": "Chrome on Windows 8, www.roblox.com"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=LKJl1kbBvn8",
+        "title": "how to join group by:suhaib31",
+        "channel": "suhaib31 roblox",
+        "publicationUtc": "2015-01-03T01:45:12Z",
+        "dateClassification": "January 3, 2015 UTC publication; the recorded Windows taskbar reads 02/01/2015 (January 2, 2015). Inside the window.",
+        "stream": "format 136, 1280x720 H.264, 25 fps, 2266075 bytes, sha256 a98764dae9361baedf444328bb7526fe1d3476d887f3043ac7ea5f20c5165529, retrieved October 17, 2026",
+        "browser": "Chrome on Windows 7, www.roblox.com; Ezvid recorder overlays at bottom left and right"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=jZCD5fU4Elk",
+        "title": "how to join/make a group on roblox (clan)",
+        "channel": "MaD TuToRialZ",
+        "publicationUtc": "2015-01-08T10:05:15Z",
+        "dateClassification": "January 8, 2015 UTC publication; the recorded taskbar reads 30/12/2014 (December 30, 2014). Inside the window. Earlier frames of this video are already cited in references/groups/2015J-membership/manifest.json.",
+        "stream": "format 136, 1280x720 H.264, 10 fps, 22508435 bytes, sha256 1f7f0181f2bb2244c2abb03337c2ca974b5fac7aa1acddf5e6e619dbe9d1e9b6, retrieved October 17, 2026 through the web_embedded client",
+        "browser": "Chrome on Windows 8, web.roblox.com; Screencast-O-Matic watermark at bottom left"
+      }
+    ],
+    "records": [
+      {
+        "file": "93Mj7ZpEvdU-stream-60.03.png",
+        "classification": "Native 1280x720 frame decoded from the delivered stream at pts 60.03 seconds; no crop or resize.",
+        "shows": "The recorder's own clan group (My Rank: Developer): a ROBLOX user ad in the leaderboard with only 'Advertisement' and 'Report' below it; a one-line Funds box (R$ '14', tickets '13K+'); Controls reading Group Admin, Advertise Group, Remove Primary, Leave Group, Leave Clan, Audit Log; the skyscraper under Controls; Clan, Members, Store tabs."
+      },
+      {
+        "file": "LKJl1kbBvn8-stream-12.52.png",
+        "classification": "Native 1280x720 frame decoded from the delivered stream at pts 12.52 seconds; no crop or resize.",
+        "shows": "A member (rank Customer) viewing a large group: a third-party leaderboard ad with 'Advertisement - Why am I seeing ads?' and Report; Create, the group list with the red selection marker; search band; emblem, name, description, Owned By / Members / Clan Members / My Rank; shout; Clan, Personal Servers, Members, Allies, Store tabs. Right column top to bottom: a Funds box (bold 'Funds:', green R$ amount '555K+', ticket amount '42K+' on the next line), Controls with Advertise Group, Remove Primary, Leave Group, then a 160x600 skyscraper."
+      },
+      {
+        "file": "LKJl1kbBvn8-stream-18.00.png",
+        "classification": "Native 1280x720 frame decoded from the delivered stream at pts 18.00 seconds; no crop or resize.",
+        "shows": "The recorder's own group (My Rank: Executive Owner), scrolled: Controls reads Group Admin, Advertise Group, Make Primary, Leave Group, Audit Log; Members and Store tabs (no Clan); the Wall header below the member grid."
+      },
+      {
+        "file": "jZCD5fU4Elk-stream-105.00.png",
+        "classification": "Native 1280x720 frame decoded from the delivered stream at pts 105.00 seconds; no crop or resize.",
+        "shows": "A Recruit viewing a clan group whose leaderboard creative has not loaded: the reserved banner box with its annotation; a Funds box ('26K+' R$, '103K+' tickets) above Controls (Advertise Group, Make Primary, Leave Group); Clan, Members, Allies, Enemies, Store tabs."
+      },
+      {
+        "file": "jZCD5fU4Elk-stream-133.00.png",
+        "classification": "Native 1280x720 frame decoded from the delivered stream at pts 133.00 seconds; no crop or resize.",
+        "shows": "A Fans-rank member of another group: loaded third-party leaderboard ad, no Funds box, Controls with Remove Primary and Leave Group only, the skyscraper under Controls; Clan, Members, Allies, Store tabs."
+      }
+    ],
+    "scale": "The 728x90 leaderboard creative spans 582.5 x 72 recorded pixels in the December 21 and January 2 frames (0.800 per CSS pixel; a 1600x900 screen recorded at 1280x720) and 681.5 x 84 in the December 30 frames (0.937). Edges are read from grey-level row and column profiles (scratch tool in work/, not kept); compression blur leaves about +/-1.5 recorded pixels, +/-2 CSS pixels.",
+    "measurements": [
+      "Two kinds of banner share the leaderboard. A third-party ad (January 2 and December 30) has the 11px 'Advertisement - Why am I seeing ads? ... Report' strip of the February 2015 GPT container (references/groups/2015F/group-20150228005640.source.html); the columns start 121 CSS px below its top (97 recorded px at 0.800; 114 at 0.937, 121.7), i.e. 90 + 11 + 10px margin + #Body's 10px padding. A ROBLOX user ad (December 21) reads only 'Advertisement ... Report', the December 2015 donor's 110px /userads/1 frame; the columns start 134 px below its top (107.5 recorded px), i.e. 110 + 10 + 10 plus about 4 px of the inline frame's baseline gap.",
+      "The left column's outer edge is 475 CSS px left of the banner's axis (-475.3 and -474.9) and the right column's outer edge 494 to 495 px right of it: the 970px #BodyWrapper holds the 990px padded #Body flush left, as on the February public group page. Rewind's My Groups template had dropped that ancestry and centred #Body (-485 / +485).",
+      "Funds box: 159-160 CSS px wide; 49-50 px tall when the amounts wrap to two lines (39 recorded px at 0.800, 47 at 0.937), 31 px on one line (25 recorded px, December 21); 9 px above Controls. Rewind's compiled box is 160 x 52 for two lines with the recovered February StandardBox rules and site line height, 2-3 px taller than measured (about 1 px beyond the error bar); left unchanged rather than tuned without a source rule.",
+      "Controls to skyscraper: 11-12 CSS px (GroupControlsBox margin-bottom 10px plus borders); the skyscraper is 159-160 px wide.",
+      "Funds amounts abbreviate from 10,000 and stay whole below it: '555K+', '42K+', '26K+', '103K+', '13K+' and '14' in the recordings; the February 26, 2015 public responses show '4,712', '1,742', '23'.",
+      "Controls order, owner of a clan group (December 21): Group Admin, Advertise Group, Remove Primary, Leave Group, Leave Clan, Audit Log. Rewind renders its clan controls after Leave Group and Audit Log last, the same order."
+    ],
+    "adopted": [
+      "Leaderboard placement above My Groups and skyscraper placement (#ad, 160x600) under Controls, with the captured #BodyWrapper/#RepositionBody ancestry: scripts/compile/prepare-groups-index-2015.mjs and scripts/compile/svelte-2015/GroupsIndexBody2015.svelte. Rewind's reviewed ads are user ads, so the banner box is the 110px user-ad box of the December 21 recording and the December 2015 donor; the third-party 101px box is not used. Empty placements collapse as everywhere in Rewind.",
+      "Funds box above Controls, compiled from the February 26, 2015 rbxGroupFundsPane markup (references/groups/2015F/public-states/group-20150226182927.html), formatted like the navbar from 10,000. Group Admin's 'Group funds are publicly visible' setting shows it to every rank, as the Recruit and Customer views above show; otherwise only members who can spend the funds see it.",
+      "Audit Log as the last Controls button for members whose role can view the audit log. Its original destination and markup are not recovered; Rewind's button is a Group Admin-styled GET form that opens Rewind's audit log."
+    ],
+    "limits": [
+      "No original My Groups HTML or CSS from the window is recovered; the December 2015 donor and February 2015 shared group CSS stay the implementation sources (docs/evidence/2015-visual-baseline.json implementationDonors.myGroups).",
+      "Rewind's banner box is a block of 110px, so its columns sit about 4 px higher than under the period's inline user-ad frame. The user ad's annotation strip reads 'Advertisement ... Report' in the recording, and Rewind's shared ad runtime (src/lib/ads/site-ads.ts) writes that user-ad strip on every 2015 page.",
+      "Browser zoom, extensions and font rendering are unknown; Chrome draws the form controls. Colours are not sampled from these compressed frames.",
+      "Whether a zero balance showed an empty Funds box, and which roles saw private funds, are not shown. The Advertise Group button appears for the Customer, Recruit and 'running' ranks in these videos but not for the Fans rank, consistent with a per-role permission; Rewind's advertise_group permission is unchanged.",
+      "The recorded Personal Servers tab belongs to groups with personal servers; Rewind groups have none and keep the absent-tab variant. The Games tab, the eight-row carousel step and the no-groups state remain December 2015 donor or local states.",
+      "The in-window left navigation rail beside the page is the frame owner's area and is not measured here."
+    ]
+  },
+  "2015J-no-groups": {
+    "purpose": "What a signed-in member who belongs to no group got from the rail's Group link (My Groups) in the window. Evidence only; the recorded username, advertisements and suggested groups are not served.",
+    "retrievedOn": "2026-11-05",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=CfZ8mSm4K2U",
+      "title": "Roblox episode 1! boringly creating a new account :/",
+      "channel": "ideck360 :D",
+      "uploadDate": "2015-01-17",
+      "dateClassification": "Observed (in window): January 17, 2015 publication; the account is created earlier in the same recording, so it has joined no group.",
+      "stream": "format 136, 1280x720 H.264, 29451755 bytes, sha256 e822659af9d3cc36fd87c7d4ad01e9afed38beb9f765b8eaf4952e7c2e6b8d78 (the stream references/profiles/2015J-owner-empty-panes records)",
+      "method": "Native frames decoded with ffmpeg (-ss after -i); no crop or resize.",
+      "viewer": "Signed in, brand-new account, no Builders Club, no groups, production www.roblox.com in Firefox with an advertising extension (injected underlined links, a Related Searches side panel)."
+    },
+    "records": [
+      {
+        "file": "CfZ8mSm4K2U-670.5.png",
+        "videoTimeSeconds": 670.5,
+        "shows": "On www.roblox.com/My/Stuff.aspx (My Inventory) with the rail open; the pointer is on the rail's Group item."
+      },
+      {
+        "file": "CfZ8mSm4K2U-673.5.png",
+        "videoTimeSeconds": 673.5,
+        "shows": "The address bar already reads www.roblox.com/groups/join while the inventory is still drawn: the rail's Group link (http://www.roblox.com/my/groups.aspx in the served rail, references/messages/2015L) ended at /groups/join."
+      },
+      {
+        "file": "CfZ8mSm4K2U-680.5.png",
+        "videoTimeSeconds": 680.5,
+        "shows": "www.roblox.com/groups/join: 'Join a Group' (Connect with people like you! ...) beside 'Create a Group' (Create your own group! ...), a 'Search All Groups' box with Search, a green Create Group button, 'Learn more about clans', then 'Suggested Categories' starting with Building and See All."
+      }
+    ],
+    "searches": [
+      "Wayback CDX url=roblox.com/groups/join* (2014-2015) and url=www.roblox.com/groups/join (2014-2016), run 2026-11-05: 14 captures, every one a 302 (signed-out, to the home page, e.g. 20150207084857); CDX filter statuscode:200 for roblox.com/groups/join and roblox.com/groups/join*: none. The landing's markup and stylesheet do not survive.",
+      "Wayback CDX url=roblox.com/my/groups.aspx, December 2014-March 2015: only signed-out 302s (20141217063742 through 20150226234850).",
+      "https://www.youtube.com/watch?v=MGLeaHsPyvQ (February 18, 2015, a zero-friend account; references/home/2015-empty-home-video): reviewed at 4 s intervals; it never opens Groups."
+    ],
+    "conclusions": [
+      "Observed (in window, January 17, 2015): My Groups sent a member without groups to /groups/join, a group search and Create Group landing, not to an empty My Groups page.",
+      "Rewind redirects such a member from My Groups to /groups/join and serves its 2015 group search there (the /groups/search.aspx page, blank search). The 'You are not a member of any groups.' message that came with commit cd958e44 had no source and is removed."
+    ],
+    "limits": [
+      "Gap: the /groups/join landing itself (Join a Group and Create a Group copy, Suggested Categories rows) is not reconstructed. Only this 1280x720 footage shows it, with an extension's injected links and side panel over it, and no served HTML or CSS survives."
+    ]
+  },
+  "2015J-store": {
+    "retrievedAt": "2026-10-05T18:43:13.078Z",
+    "sources": [
+      {
+        "stamp": "20150106131008",
+        "original": "http://www.roblox.com:80/catalog/html?CreatorId=10180844&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "url": "https://web.archive.org/web/20150106131008id_/http://www.roblox.com:80/catalog/html?CreatorId=10180844&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "retrievedAt": "2026-10-05T18:40:43.611Z",
+        "file": "catalog-html-20150106131008.html",
+        "status": 200,
+        "finalUrl": "https://web.archive.org/web/20150106131008id_/http://www.roblox.com:80/catalog/html?CreatorId=10180844&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "cards": 3
+      },
+      {
+        "stamp": "20141227100124",
+        "original": "http://www.roblox.com:80/catalog/html?CreatorId=10240168&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "url": "https://web.archive.org/web/20141227100124id_/http://www.roblox.com:80/catalog/html?CreatorId=10240168&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "retrievedAt": "2026-10-05T18:40:44.003Z",
+        "file": "catalog-html-20141227100124.html",
+        "status": 200,
+        "finalUrl": "https://web.archive.org/web/20141227100124id_/http://www.roblox.com:80/catalog/html?CreatorId=10240168&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "cards": 3
+      },
+      {
+        "stamp": "20141222214403",
+        "original": "http://www.roblox.com:80/catalog/html?CreatorId=13823242&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "url": "https://web.archive.org/web/20141222214403id_/http://www.roblox.com:80/catalog/html?CreatorId=13823242&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "retrievedAt": "2026-10-05T18:40:44.581Z",
+        "file": "catalog-html-20141222214403.html",
+        "status": 200,
+        "finalUrl": "https://web.archive.org/web/20141222214403id_/http://www.roblox.com:80/catalog/html?CreatorId=13823242&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "cards": 0
+      },
+      {
+        "stamp": "20150109172651",
+        "original": "http://www.roblox.com:80/catalog/html?CreatorId=15891421&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "url": "https://web.archive.org/web/20150109172651id_/http://www.roblox.com:80/catalog/html?CreatorId=15891421&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "retrievedAt": "2026-10-05T18:41:18.377Z",
+        "file": "catalog-html-20150109172651.html",
+        "status": 200,
+        "finalUrl": "https://web.archive.org/web/20150109172651id_/http://www.roblox.com:80/catalog/html?CreatorId=15891421&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "cards": 3
+      },
+      {
+        "stamp": "20141201180329",
+        "original": "http://www.roblox.com:80/catalog/html?CreatorId=16465666&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "url": "https://web.archive.org/web/20141201180329id_/http://www.roblox.com:80/catalog/html?CreatorId=16465666&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "retrievedAt": "2026-10-05T18:41:19.124Z",
+        "file": "catalog-html-20141201180329.html",
+        "status": 200,
+        "finalUrl": "https://web.archive.org/web/20141201180329id_/http://www.roblox.com:80/catalog/html?CreatorId=16465666&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "cards": 1
+      },
+      {
+        "stamp": "20150115073056",
+        "original": "http://www.roblox.com:80/catalog/html?CreatorId=17062467&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "url": "https://web.archive.org/web/20150115073056id_/http://www.roblox.com:80/catalog/html?CreatorId=17062467&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "retrievedAt": "2026-10-05T18:41:19.496Z",
+        "file": "catalog-html-20150115073056.html",
+        "status": 200,
+        "finalUrl": "https://web.archive.org/web/20150115073056id_/http://www.roblox.com:80/catalog/html?CreatorId=17062467&ResultsPerPage=3&IncludeNotForSale=false&SortType=3&",
+        "cards": 0
+      }
+    ],
+    "evidence": [
+      "The February 28, 2015 group response loads /catalog/html with ResultsPerPage=3, IncludeNotForSale=false and SortType=3. Its inline callback renders <p>This group has no items.</p> when the response has no CatalogItem.",
+      "January 6 and 9, 2015 and December 1 and 27, 2014 /catalog/html responses preserve the small Catalog card structure, group creator links, Updated, Sales and Favorited hover rows. January 9 preserves ROBUX then Tickets offers on the same card.",
+      "December 22, 2014 and January 15, 2015 responses contain only CRLF. They corroborate the zero-card transport, not the rendered empty layout by themselves.",
+      "The December 30, 2014 recording in ../2015J-membership/manifest.json visually corroborates these cards, both currency rows and the hover expansion inside My Groups.",
+      "Three results and recently-updated order are explicit source parameters. Equal-timestamp ties, local moderation and prices use current Rewind records; original records are never installed."
+    ],
+    "limitations": [
+      "All recovered bodies are inert evidence. Separate image-widget output is missing; the 110px thumbnail wrapper uses the existing Catalog reconstruction and synthetic artwork. It is not a recovered widget response.",
+      "The public container/CSS are February 28, 2015; My Groups outer HTML/CSS remain the disclosed December 2015 donor.",
+      "The FEAR group CDX request timed out; its archive.ph listing had only June 2013 and April 2014 captures. Neither changes the Store source choice."
+    ],
+    "frames": [
+      {
+        "url": "https://www.youtube.com/watch?v=jZCD5fU4Elk&t=340s",
+        "requestedTime": 340,
+        "decodedAfterSeek": true,
+        "time": 343.725356,
+        "readyState": 4,
+        "seeking": false,
+        "width": 1280,
+        "height": 720,
+        "duration": 396.041,
+        "error": null,
+        "file": "jZCD5fU4Elk-340-playing.png",
+        "observation": "December 30, 2014 recording, uploaded January 8, 2015. My Groups Store with three clothing cards; both ROBUX and Tickets rows, and hovered middle card showing Creator, Updated, Sales and Favorited."
+      }
+    ],
+    "referenceGenerator": "scripts/compile/prepare-group-store-reference-2015.mjs",
+    "derivedReferences": "public/mine × cards/hover/empty retain the source ancestor widths and CSS. Names, prices, times and artwork are synthetic; the Store card HTML comes from the January 9, 2015 response. Image-widget output remains reconstructed. Comparisons do not establish other group states or original inventory contents."
+  },
+  "2015L": {
+    "label": "Pre-August 2015 My Groups · December implementation donor",
+    "generatedBy": "scripts/preserve-groups-inventory-2015.mjs",
+    "classification": "The December-labelled community cache of the authenticated My Groups index. It uses the same December main bundle as the December character and messages documents and the same page bundle that the sidebar Upgrade Now donor generation uses. The three-column layout, group list, search box and controls are the page body; group content is served from PostgreSQL, never from archived user records.",
+    "document": {
+      "file": "groups.source.html",
+      "original": "http://www.roblox.com/my/groups.aspx",
+      "requested": "https://archive.hamblo.xyz/Unsorted/2015L%20cache/notevenfoundDec2015html%20-%20sorted/groups/groups.aspx.htm",
+      "resolvedBasis": "Community cache directory labelled 2015L / notevenfoundDec2015html. The document links main___7000c43d73500e63554d81258494fa21_m.css, whose Wayback capture is 20151202053145, and page___8886b17141736b16771d4f28d5fe2eda_m.css. Exact capture day is unverified; no public Wayback 200 capture of this authenticated document exists.",
+      "localSource": "work/settings-2015-research/bundle/groups.aspx.htm",
+      "acquisition": "local-reuse",
+      "status": "fetched",
+      "mirrorNote": "The mirror injects a live static.cloudflareinsights.com beacon and re-serializes the stylesheet link quotes on some fetches. The preserved bytes are the beacon-free original link form; the mirror fetch reverses exactly the two known link rewrites before hashing."
+    },
+    "styles": [
+      {
+        "key": "main",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7000c43d73500e63554d81258494fa21_m.css",
+        "existing": "references/character/2015L/main.source.css",
+        "file": "main.source.css",
+        "status": "existing"
+      },
+      {
+        "key": "page",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___8886b17141736b16771d4f28d5fe2eda_m.css",
+        "requested": "https://web.archive.org/web/20151215000000id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___8886b17141736b16771d4f28d5fe2eda_m.css",
+        "resolved": "https://web.archive.org/web/20251230041341id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___8886b17141736b16771d4f28d5fe2eda_m.css",
+        "resolvedBasis": "Content-addressed URL linked by the December document; the 2025 replay returns the same content hash. No 2015 capture of this URL exists.",
+        "file": "page.source.css",
+        "status": "fetched"
+      }
+    ],
+    "media": [],
+    "gaps": [
+      "No public Wayback status-200 capture of the authenticated My Groups index exists for 2015; this community-cache document is the closest dated source and its exact day is unverified.",
+      "The captured group names, thumbnails, owner and wall content are evidence only and are replaced by local group records.",
+      "Archived scripts, postbacks and forms are never executed."
+    ]
+  },
+  "2015M": {
+    "label": "2015M · June 27, 2015 group page",
+    "requested": "Web single-page captures replayed with the `id_` raw modifier.",
+    "generatedBy": [
+      "scripts/preserve-group-forum-2015.mjs",
+      "scripts/preserve-group-states-2015.mjs"
+    ],
+    "sources": [
+      {
+        "key": "group-home",
+        "role": "group-home-wall",
+        "requested": "20150627161331id_/http://www.roblox.com/Groups/Group.aspx?gid=1",
+        "resolvedArchive": "https://web.archive.org/web/20150627161331id_/http://www.roblox.com/Groups/Group.aspx?gid=1",
+        "stamp": "20150627161331",
+        "file": "group-home.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "note": "Clan tab with the wall, group summary, tabs and the server-rendered Members, Allies, Enemies and Store panes in the same document.",
+        "styles": [
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1d6124fe776f26313f033b6a2fc355a0_m.css",
+            "requested": "20150627161331id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1d6124fe776f26313f033b6a2fc355a0_m.css",
+            "resolvedArchive": "https://web.archive.org/web/20150627151427id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1d6124fe776f26313f033b6a2fc355a0_m.css",
+            "resolvedTimestamp": "20150627151427",
+            "file": "group-home-style-0.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___2c4c33d4ca2a474b1e07a667cca1068f_m.css",
+            "requested": "20150627161331id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___2c4c33d4ca2a474b1e07a667cca1068f_m.css",
+            "resolvedArchive": "https://web.archive.org/web/20150626200347id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___2c4c33d4ca2a474b1e07a667cca1068f_m.css",
+            "resolvedTimestamp": "20150626200347",
+            "file": "group-home-style-1.source.css",
+            "contentType": "text/css"
+          }
+        ]
+      },
+      {
+        "key": "group-search",
+        "role": "group-search-form",
+        "requested": "20150627013351id_/http://www.roblox.com/groups/search.aspx?",
+        "resolvedArchive": "https://web.archive.org/web/20150627013351id_/http://www.roblox.com/groups/search.aspx?",
+        "stamp": "20150627013351",
+        "resolvedTimestamp": "20150627013351",
+        "file": "group-search.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "note": "Blank group search form captured 01:33 the same day as the group home.",
+        "styles": [
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1d6124fe776f26313f033b6a2fc355a0_m.css",
+            "requested": "20150627013351id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1d6124fe776f26313f033b6a2fc355a0_m.css",
+            "resolvedArchive": "https://web.archive.org/web/20150627013609id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1d6124fe776f26313f033b6a2fc355a0_m.css",
+            "resolvedTimestamp": "20150627013609",
+            "file": "group-search-style-0.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___dda156635ed3119e675be1450d33b7a3_m.css",
+            "requested": "20150627013351id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___dda156635ed3119e675be1450d33b7a3_m.css",
+            "resolvedArchive": "https://web.archive.org/web/20150627125642id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___dda156635ed3119e675be1450d33b7a3_m.css",
+            "resolvedTimestamp": "20150627125642",
+            "file": "group-search-style-1.source.css",
+            "contentType": "text/css"
+          }
+        ]
+      },
+      {
+        "key": "group-search-results",
+        "role": "group-search-results",
+        "requested": "20150704090140id_/http://www.roblox.com/Groups/Search.aspx?sort=Member+Count&filter=All&val=Logic%20Squad",
+        "resolvedArchive": "https://web.archive.org/web/20150704090140id_/http://www.roblox.com/Groups/Search.aspx?sort=Member+Count&filter=All&val=Logic%20Squad",
+        "stamp": "20150704090140",
+        "resolvedTimestamp": "20150704090140",
+        "file": "group-search-results.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "note": "Populated July 4, 2015 group search results for the nearest dated result state.",
+        "styles": [
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1d6124fe776f26313f033b6a2fc355a0_m.css",
+            "requested": "20150704090140id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1d6124fe776f26313f033b6a2fc355a0_m.css",
+            "resolvedArchive": "https://web.archive.org/web/20150704090141id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1d6124fe776f26313f033b6a2fc355a0_m.css",
+            "resolvedTimestamp": "20150704090141",
+            "file": "group-search-results-style-0.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b3a269b4b19fd928c9fc69564cd40e9c_m.css",
+            "requested": "20150704090140id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b3a269b4b19fd928c9fc69564cd40e9c_m.css",
+            "resolvedArchive": "https://web.archive.org/web/20150704090141id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b3a269b4b19fd928c9fc69564cd40e9c_m.css",
+            "resolvedTimestamp": "20150704090141",
+            "file": "group-search-results-style-1.source.css",
+            "contentType": "text/css"
+          }
+        ]
+      },
+      {
+        "key": "group-status",
+        "role": "group-shout",
+        "requested": "20150622045304id_/http://www.roblox.com:80/Groups/Group.aspx?gid=100199",
+        "resolvedArchive": "https://web.archive.org/web/20150622045304id_/http://www.roblox.com:80/Groups/Group.aspx?gid=100199",
+        "stamp": "20150622045304",
+        "file": "group-status.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "note": "The only pre-August 2015 group capture found with a posted shout (June 9, 2015 by the poster, captured June 22). It supplies the GroupStatusPane speech-bubble view that the June 27 gid=1 document omits because that group had no shout. Selected from 18 July/June captures fetched on 2026-09-18; the other 17 had no shout."
+      }
+    ],
+    "media": [
+      {
+        "key": "abuse-icon",
+        "original": "http://www.roblox.com/images/abuse.PNG",
+        "requested": "20150627161331id_/http://www.roblox.com/images/abuse.PNG",
+        "resolvedArchive": "https://web.archive.org/web/20150808160000id_/http://www.roblox.com/images/abuse.PNG",
+        "resolvedTimestamp": "20150808160000",
+        "file": "media-abuse.source.png",
+        "contentType": "image/png"
+      }
+    ],
+    "gaps": [
+      "Group admin (owner/officer) has no 2015 capture: CDX for Groups/GroupAdmin.aspx, My/GroupAdmin.aspx, Groups/GroupManage.aspx and My/GroupManage.aspx returns no 2015 response for any 200 status.",
+      "Authenticated join-request / pending / leave controls are not present in any 2015 group capture; every preserved group document renders signed-out chrome with the Join Group control only.",
+      "Member-management controls (role change, exile) are not present in any 2015 group capture; the captured member pane is the public roster with its role dropdown only.",
+      "Allies and enemies relationships are not present in the local database; the captured relationship entries are evidence and are not served. The captured empty pane treatment is used.",
+      "Later 2015 group captures (August 22, September 20, October 23, November 20) use different base and page bundles and were not preserved for parity; see cdx-2015.json.",
+      "The June 27 group document contains the wall and the Members, Allies, Enemies and Store panes in one response; tab selection is client-side in the original and is not a separate URL.",
+      "The blank search form is captured 01:33 on June 27, 2015, hours before the group home. The populated results state is July 4, 2015 and its page bundle is recorded in the manifest."
+    ]
+  },
+  "games-2026-10-07/sources.json": {
+    "sources": [
+      {
+        "file": "references/groups/2015L/groups.source.html"
+      },
+      {
+        "file": "references/groups/2015F/group-20150228005640.source.html"
+      },
+      {
+        "file": "references/groups/2015F/group-style-0.source.css"
+      },
+      {
+        "file": "references/groups/2015F/group-style-1.source.css"
+      },
+      {
+        "file": "references/groups/2015F/group-controller.source.js"
+      },
+      {
+        "file": "references/frame/2015F/fonts/source-sans-pro-300-20141201140247.woff"
+      },
+      {
+        "file": "references/frame/2015F/fonts/source-sans-pro-400-20141207031859.woff"
+      },
+      {
+        "file": "references/frame/2015F/fonts/source-sans-pro-600-20141202110251.woff"
+      },
+      {
+        "file": "references/frame/2015F/fonts/source-sans-pro-700-20150227225617.woff"
+      }
+    ],
+    "note": "Archived JavaScript is read as text only. The three-card donor does not prove page capacity or empty-state copy."
+  },
+  "roles-funds-2014-2015": {
+    "retrieved": "2026-09-20T18:46:45.886Z",
+    "target": "2015-02-28",
+    "window": [
+      "2015-01-01",
+      "2015-03-05"
+    ],
+    "sources": [
+      {
+        "id": 10579,
+        "name": "roles-matrix",
+        "date": "2014-11-19",
+        "scope": "Authenticated Roles matrix crop; disabled non-owner checkboxes. Predates February; donor, not exact February proof.",
+        "url": "https://devforum.roblox.com/t/10579"
+      },
+      {
+        "id": 7426,
+        "name": "assets-permissions",
+        "date": "2014-08-02",
+        "scope": "Authenticated Assets permission accordion: Create group items, Configure group items, Advertise the group, Spend group funds. August 2, 2014 publication is an older donor outside the December 2014–February 2015 product window; the image-bearing post was edited November 6, 2024 and original image upload/capture dates and byte identity remain unverified. The inserted Can delete group assets row is a feature request, not implemented behavior evidence. Advertise the group supplies the restored permission label/control; Rewind's current-role delegation, uploader-owned ads and free 24-hour runs are local implementations, not recovered historical authorization, spending, bidding or shared-ad-management semantics.",
+        "url": "https://devforum.roblox.com/t/7426"
+      },
+      {
+        "id": 8785,
+        "name": "group-clothing",
+        "date": "2014-09-09",
+        "scope": "Contemporaneous reports confirm non-BC group uploads and an uploader copy.",
+        "url": "https://devforum.roblox.com/t/8785"
+      },
+      {
+        "id": 8877,
+        "name": "role-limit",
+        "date": "2014-09-12",
+        "scope": "Contemporaneous request identifies the current 19-rank limit; boundary counts are inferred as 19 non-Guest roles.",
+        "url": "https://devforum.roblox.com/t/8877"
+      },
+      {
+        "id": 7842,
+        "name": "roles-tabs",
+        "date": "2014-08-13",
+        "scope": "Contemporaneous description of Roles and View All Permissions.",
+        "url": "https://devforum.roblox.com/t/7842"
+      },
+      {
+        "id": 12293,
+        "name": "revenue",
+        "date": "2015-01-23",
+        "scope": "In-window confirmation of Group Admin > Revenue paginated transaction logs, with no search. No screenshot.",
+        "url": "https://devforum.roblox.com/t/12293"
+      },
+      {
+        "id": 11116,
+        "name": "pending-robux",
+        "date": "2014-12-09",
+        "scope": "Contemporaneous 72-hour pending Robux discussion; general marketplace evidence, group application is an inference.",
+        "url": "https://devforum.roblox.com/t/11116"
+      },
+      {
+        "id": 14804,
+        "name": "payouts-after-cutoff",
+        "date": "2015-05-02",
+        "scope": "Group payment beta in May: rules out presenting this as a confirmed February feature.",
+        "url": "https://devforum.roblox.com/t/14804"
+      },
+      {
+        "id": 12831,
+        "name": "succession-proposal",
+        "date": "2015-02-10",
+        "scope": "Edited Group Admin screenshot proposing Succession. Preserve as a proposal; never count it as an unmodified Settings capture or implement successor from it. Since October 1, 2026 the regions outside the Succession block (header, menu, Settings, Change Group Owner) are the layout evidence for the reconstructed Group Admin, with that caveat (docs/evidence/groups.md).",
+        "url": "https://devforum.roblox.com/t/12831"
+      },
+      {
+        "id": 12076,
+        "name": "revenue-split-proposal",
+        "date": "2015-01-15",
+        "scope": "Revenue Split screenshot is explicitly a mockup; not evidence of a shipped payout UI.",
+        "url": "https://devforum.roblox.com/t/12076"
+      },
+      {
+        "file": "succession-proposal-20150210.png",
+        "sourceTopic": 12831
+      }
+    ]
+  },
+  "archive-notes/archive-group-2015": {
+    "archive": "src/lib/archives/archive-group-2015.json, removed after commit 13dc011fa",
+    "notes": [
+      {
+        "field": "0",
+        "text": "Scoped CSS urls with no preserved local media: /images/NextStyleGuide/generic.svg, /images/NextStyleGuide/labels.svg"
+      },
+      {
+        "field": "label",
+        "text": "2015F · February 28, 2015 group page"
+      },
+      {
+        "field": "gaps[0]",
+        "text": "The capture is signed out. Join Group is the only relationship control it proves; leave, pending, join-request and member views are not present and are not reconstructed."
+      },
+      {
+        "field": "gaps[1]",
+        "text": "Signed-out captures do not establish member-management action behavior. The hidden exile modal is removed from the public template; Group Admin provides local member management."
+      },
+      {
+        "field": "gaps[2]",
+        "text": "Both local relationship kinds use the February Allies card geometry, corroborated by December 2, 2014 populated Enemies markup. An empty Enemies pane retains the captured blank treatment."
+      },
+      {
+        "field": "gaps[3]",
+        "text": "Some authenticated controls remain reconstructions. December 2014–January 2015 catalog/html responses now supply Store cards and dual-price/hover metadata, corroborated by December 30, 2014 footage. Separate image-widget output is missing; its 110px wrapper uses the existing Catalog reconstruction with local artwork."
+      },
+      {
+        "field": "adaptations[0]",
+        "text": "Captured user and group names, avatars, counts, dates, posts, relationships, advertisements and clan records are evidence and are never served; they become tokens filled from PostgreSQL."
+      },
+      {
+        "field": "adaptations[1]",
+        "text": "The exile modal, ASP.NET hidden fields and scripts are removed; the exile control was not captured in a usable state."
+      },
+      {
+        "field": "adaptations[2]",
+        "text": "The member-only wall composer is supplied from the preserved December 2015 My Groups capture, whose structure is independently corroborated by the May 2015 DevForum screenshot corpus."
+      },
+      {
+        "field": "adaptations[3]",
+        "text": "The archived skyscraper ad becomes an inert 160x600 reviewed-ad reservation; the captured 728x90 leaderboard reservation is served above the body from the group renderer. No third-party creative is used."
+      },
+      {
+        "field": "adaptations[4]",
+        "text": "The hidden /images/abuse.PNG?v=2 image and separate CSS hover icon use exact December 2 and 3, 2014 captures. Original CSS keeps the former hidden; no report-form presentation is inferred from these images."
+      },
+      {
+        "field": "adaptations[5]",
+        "text": "The Personal Servers tab lists the group's personal servers four at a time, as the capture's GetGroupPlaces script did, in cards built from its #GroupPlaceTemplate and the markup that script appended; its padding and arrow visibility become rules. Its paging keeps the script's Math.floor(count / 4) + 1 last page (references/groups/2015F-wiki)."
+      },
+      {
+        "field": "adaptations[6]",
+        "text": "The wall and shout view are compiled from the February 28, 2015 capture of gid=1003937; February 27 supplies the empty wall, and December 26, 2014 supplies relationship paging. The manager post controls come from the 2017 owner capture, whose GroupStatusPane control matches the June-July 2012 My Groups cache; their localization class is dropped and the field posts to the local shout action."
+      }
+    ]
+  },
+  "archive-notes/archive-group-overview": {
+    "archive": "src/lib/archives/archive-group-overview.json, removed after commit 13dc011fa",
+    "notes": [
+      {
+        "field": "label",
+        "text": "2012M · June–July cache (exact day unverified)"
+      },
+      {
+        "field": "source",
+        "text": "https://archive.robloxopolis.com/archive/Webcache/Anonymous1/Release2011_2012.7z"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Groups/blue_arrow_btns_12x12_sprite.png].timestamp",
+        "text": "20120705155736"
+      },
+      {
+        "field": "gaps[0]",
+        "text": "Active members use the personal sidebar, eight-member pane and Controls; nonmembers use the eleven-member visitor pane. Group Admin opens the dedicated 2012M administration page. Advertising and owner abandonment are unavailable; the selected-primary display state is unverified. Shout/search prompts use placeholders; dates use UTC because the source timezone is unverified. Modal shell/focus uses a native dialog."
+      },
+      {
+        "field": "gaps[1]",
+        "text": "Role names come from local roles; custom role editing and role reports are absent."
+      },
+      {
+        "field": "gaps[2]",
+        "text": "Allies and Enemies have no relationships service and are hidden as in the source when their panels are absent."
+      },
+      {
+        "field": "gaps[3]",
+        "text": "Presence and membership overlays are absent; name fitting is reimplemented from the archived 43px rule."
+      }
+    ]
+  },
+  "2015F/clan-pane-2026-11-14": {
+    "label": "February 28, 2015 populated Clan pane, derived reference",
+    "derivedAt": "2026-11-14",
+    "sources": [
+      {
+        "file": "references/groups/2015F/group-20150228005640.source.html"
+      },
+      {
+        "file": "references/groups/2015F/member-text-2026-10-07/fixture.json"
+      },
+      {
+        "file": "references/groups/2015F/group-style-0.source.css"
+      },
+      {
+        "file": "references/groups/2015F/group-style-1.source.css"
+      }
+    ],
+    "records": [
+      {
+        "file": "public-clan-page1.reference.html",
+        "derivation": "The captured page's ancestors down to #GroupsPeoplePane_Clan (display: block), its first GroupMember card (source lines 438-448) repeated for the first twelve names of member-text-2026-10-07/fixture.json (their fitted reference text, ids 1-12, class OnlineStatus offline), and the captured clear and FooterPager (source lines 571-587) unchanged but for the hidden group id. The avatar anchor, which the AvatarImage widget filled, holds a 100x100 placeholder as in member-text-2026-10-07."
+      }
+    ],
+    "evidence": [
+      "February 28, 2015, signed out, not a member: Sky Warriors Clan shows Clan Members: 19 and serves the Clan pane with twelve cards and a Page 1 of 2 pager (12 per page, get-clan-members-data).",
+      "The Clan pane's presence is an empty span with class online or offline, drawn by group-style-1's #GroupsPeoplePane_Clan .OnlineStatus rules as a 5x5 /images/online.png or offline.png background; the Members pane keeps an img inside span.OnlineStatus.",
+      "The Clans.js pager has no wrapper div around .paging_wrapper, reads Page&nbsp;<input>&nbsp;of&nbsp;<count>, and its arrows are anchors without an href (the previous one disabled). Rewind's arrows are links to the neighbouring page; a disabled one is span.pagerbtns, which the same stylesheet styles like a[disabled].",
+      "The February 3, 2015 Clan screenshot (references/social/manifest.json#2015F, clan.png) corroborates the red/green dots and the previous/next pager."
+    ]
+  },
+  "2015F-owner-no-funds-video": {
+    "purpose": "An owner's My Groups page drawn without a Funds box, recorded so the observation is not lost. Rewind is unchanged: it keeps the Funds box for members who can spend funds. Evidence only; the recorded group, members and ads are not served.",
+    "recordedOn": "2026-11-15",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=1hwaKqOnueQ",
+      "title": "How To Add Group Ranks To Your Roblox Place!",
+      "channel": "InternetFreaks101",
+      "uploadDate": "2015-02-21",
+      "publicationUtc": "2015-02-21T20:44:12Z",
+      "recordedClock": "February 21, 2015 (Windows taskbar 2/21/2015)",
+      "viewer": "TheyCallMeMel, signed in, the group's owner (My Rank: [11]Owner), no Builders Club (Upgrade Now in the rail; 2,408 ROBUX), Chrome on www.roblox.com/My/Groups.aspx?gid=2522094."
+    },
+    "observation": "About 352 s (not preserved): Controls (Group Admin, Advertise Group, Make Primary, Leave Group, Audit Log) at the top of the right column with no Funds box above it; Members and Store tabs; the owner's shout box; the empty Wall. Everything else matches Rewind's My Groups.",
+    "assessment": [
+      "Unverified why there is no Funds box. The group's balance is not shown anywhere in the recording; a nine-member group with an empty Store may simply have had nothing in its funds, and references/groups/manifest.json#2015J-my-groups already records that whether a zero balance showed an empty box is unknown.",
+      "No announcement or other source ties the box to a balance or a role. Absence in one recording is not evidence, so Rewind keeps what it has."
+    ]
+  }
+}

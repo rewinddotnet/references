@@ -1,0 +1,597 @@
+<!doctype html><html><body><div class="MyMoneyPage text">
+    <div class="WhiteSquareTabsContainer">
+        <ul class="SquareTabsContainer">
+            
+            <li class="SquareTabGray selected" contentid="MyTransactions_tab">
+                <span><a>My Transactions</a></span>
+            </li>
+            
+            <li class="SquareTabGray " contentid="Summary_tab">
+                <span><a>Summary</a></span>
+            </li>
+            
+            <li class="SquareTabGray " contentid="TradeCurrency_tab">
+               <span><a>Trade Currency</a></span>
+            </li>
+            
+            <li class="SquareTabGray " contentid="TradeItems_tab">
+               <span><a>Trade Items</a></span>
+            </li>
+            
+        </ul>
+    </div>
+    <a href="#" class="BuyRobuxButton btn-medium btn-primary">Buy Robux<span class="btn-text">Buy Robux</span></a>
+    <div class="StandardPanelContainer">
+        <div id="TabsContentContainer" class="StandardPanelWhite">
+        
+            <div id="MyTransactions_tab" class="TabContent uninitialized">
+                <div class="SortsAndFilters">
+                    <div class="TransactionType">
+                        <span class="form-label">Transaction Type:</span>
+                        <select class="form-select" id="MyTransactions_TransactionTypeSelect">
+                            <option value="purchase">Purchases</option>
+                            <option value="sale">Sales</option>
+                            <option value="affiliatesale">Commissions</option>
+                            
+                        </select>
+                    </div>
+                    <div style="clear:both;float:none;"></div>
+                </div>
+                <div class="TransactionsContainer">
+                    <table class="table" cellpadding="0" cellspacing="0" border="0">
+                        <tbody><tr class="table-header">
+                            <th class="Date first">Date</th>
+                            <th class="Member">Member</th>
+                            <th class="Description">Description</th>
+                            <th class="Amount">Amount</th>
+                        </tr>
+                        <tr class="datarow" colspan="4">
+                            <td class="loading"></td>
+                        </tr>
+                    </tbody></table>
+                </div>
+            </div>
+            
+            <div id="Summary_tab" class="TabContent uninitialized">
+                <div class="SortsAndFilters">
+                    <span class="form-label">Time Period:</span>
+                    <select class="form-select" id="TimePeriod">
+                        <option value="day">Past Day</option>
+                        <option value="week">Past Week</option>
+                        <option value="month">Past Month</option>
+                        <option value="year">Past Year</option>
+                    </select>
+                </div>
+                <div class="ColumnsContainer">
+                    <div class="RobuxColumn divider-right">
+                        <div>
+                            <h2 class="light">
+                                    <span class="robux">&nbsp;</span>
+                                    <span>Robux</span>
+                                    
+                            </h2>
+                            <table class="table" cellpadding="0" cellspacing="0" border="0">
+                            <tbody><tr class="table-header">
+                                <th class="Categories first">Categories</th>
+                                <th class="Credit">Credit</th>
+                            </tr>
+                            <tr>
+                                <td class="Categories">Builders Club Stipend</td>
+                                <td class="Credit BCStipend">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="Categories">Builders Club Stipend Bonus</td>
+                                <td class="Credit BCStipendBonus">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="Categories">Sale of Goods</td>
+                                <td class="Credit R_SaleOfGoods">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="Categories">Currency Purchase</td>
+                                <td class="Credit CurrencyPurchase">&nbsp;</td>
+                            </tr>
+                            
+                            <tr>
+                                <td class="Categories">Trade System Trades</td>
+                                <td class="Credit R_TradeSystem">&nbsp;</td>
+                            </tr> 
+                            
+                            <tr>
+                                <td class="Categories">Pending Sales </td>
+                                <td class="Credit R_PendingSales">&nbsp;</td>
+                            </tr> 
+                            <tr class="total">
+                                <td colspan="3"><h2 class="light">TOTAL&nbsp;</h2><span class="robux money">(xxx)</span></td>
+                            </tr>
+
+                            </tbody></table>
+                        </div>
+                    </div>
+                    <div class="TicketsColumn">
+                        <div>
+                            <h2 class="light">
+                                <span class="tickets">&nbsp;</span>
+                                <span>Tickets</span>
+                                
+                            </h2>
+                            <table class="table" cellpadding="0" cellspacing="0" border="0">
+                            <tbody><tr class="table-header">
+                                <th class="Categories first">Categories</th>
+                                <th class="Credit">Credit</th>
+                            </tr>
+                            <tr>
+                                <td class="Categories">Login Award</td>
+                                <td class="Credit LoginAward">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="Categories">Place Traffic Award</td>
+                                <td class="Credit PlaceTraffic">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="Categories">Sale of Goods</td>
+                                <td class="Credit T_SaleOfGoods">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="Categories">Pending Sales </td>
+                                <td class="Credit T_PendingSales">&nbsp;</td>
+                            </tr> 
+
+                            <tr class="total">
+                                <td colspan="3"><h2 class="light">TOTAL&nbsp;</h2><span class="tickets money">(xxx)</span></td>
+                            </tr>
+
+                            </tbody></table>
+                        </div>
+                    </div>
+                    <div style="clear:both;"></div>
+                </div>
+            </div>
+            
+            <div id="TradeCurrency_tab" class="TabContent  selected">
+                
+
+<div id="TradeCurrencyContainer">
+    <div class="LeftColumn">
+        
+            
+        <div class="TradingDashboard">
+            <div class="menu-area divider-right">
+                <div id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_CurrencyTradePane">
+                    <a class="btn-medium btn-primary TradeCurrencyModalBtn">Trade</a>
+                </div>
+                <div class="tab-item tab-item-selected" contentid="RobuxPositions">My <span class="robux">&nbsp;</span> Positions</div>
+                <div class="tab-item" contentid="TicketsPositions">My <span class="tickets">&nbsp;</span> Positions</div>
+                <div class="tab-item" contentid="RobuxTradeHistory"><span class="robux">&nbsp;</span> Trade History</div>
+                <div class="tab-item" contentid="TicketsTradeHistory"><span class="tickets">&nbsp;</span> Trade History</div>
+            </div>
+            <div class="content-area divider-right">
+                <div id="RobuxPositions" class="tab-content">
+                    
+
+<div class="OpenOffers">
+    <div id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_OpenOffers_OpenOffersUpdatePanel">
+	
+            
+            
+                    <div class="NoResults">You do not have any open ROBUX trades.</div>
+                
+            <div class="FooterPager">
+                <span id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_OpenOffers_OpenOffersDataPager_Footer"><a disabled="disabled">First</a>&nbsp;<a disabled="disabled">Previous</a>&nbsp;<a disabled="disabled">Next</a>&nbsp;<a disabled="disabled">Last</a>&nbsp;</span>
+            </div>
+        
+</div>
+</div>
+                </div>
+                <div id="TicketsPositions" class="tab-content tab-content-selected"><div class="OpenBids"><table class="table" cellpadding="0" cellspacing="0" border="0"><tbody><tr class="table-header"><th class="first bid">Bid</th><th class="remainder">Remainder</th><th class="action">Action</th></tr><tr class="TileGroup"><td class="bid">2,000 Tx @ 20.000:1</td><td class="remainder">2,000</td><td class="action"><a href="#">Cancel</a></td></tr></tbody></table><div class="FooterPager">
+                <span><a disabled="disabled">First</a>&nbsp;<a disabled="disabled">Previous</a>&nbsp;<span>1</span>&nbsp;<a disabled="disabled">Next</a>&nbsp;<a disabled="disabled">Last</a>&nbsp;</span>
+            </div></div></div>
+                <div id="RobuxTradeHistory" class="tab-content">
+                    
+
+<div class="TradeHistory">
+    <div id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_MyTradesOffers_MyTradesOffersUpdatePanel">
+	
+            
+            
+                    <div class="NoResults">You have not executed any Tickets currency trades.</div>
+                
+            <div class="FooterPager">
+                <span id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_MyTradesOffers_MyTradesOffersDataPager_Footer"><a disabled="disabled">First</a>&nbsp;<a disabled="disabled">Previous</a>&nbsp;<a disabled="disabled">Next</a>&nbsp;<a disabled="disabled">Last</a>&nbsp;</span>
+            </div>
+        
+</div>
+</div>
+                </div>
+                <div id="TicketsTradeHistory" class="tab-content">
+                    
+
+<div class="TradeHistory">
+    <div id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_MyTradesBids_MyTradesBidsUpdatePanel">
+	
+            
+            
+                    <div class="NoResults">You have not executed any Tickets currency trades.</div>
+                
+            <div class="FooterPager">
+                <span id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_MyTradesBids_MyTradesBidsDataPager_Footer"><a disabled="disabled">First</a>&nbsp;<a disabled="disabled">Previous</a>&nbsp;<a disabled="disabled">Next</a>&nbsp;<a disabled="disabled">Last</a>&nbsp;</span>
+            </div>
+        
+</div>
+</div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    <div class="RightColumn">
+        <div id="CurrencyQuotePane">
+            
+
+<div class="CurrencyQuote">
+    
+       
+    <div class="column">
+        <div class="form-label">Pair: </div><div>BUX/TIX</div>
+        <div class="form-label padding-top">Spread: </div><div>-13521</div>
+    </div>
+    <div class="column">
+        <div class="form-label">Rate: </div><div>13.521/0.0000</div>
+        <div class="form-label padding-top">High/Low: </div><div>2606.0/0.0005</div>
+    </div>
+    
+</div>
+            <div class="clear"></div>
+        </div>
+        <div id="CurrencyBidsPane">
+            
+
+<div class="CurrencyBids padding-top">
+    
+    <span class="form-label">Available Tickets:</span>
+    
+            <div class="CurrencyBid">
+                71,852 @ 13.521:1
+            </div>
+        
+            <div class="AlternatingCurrencyBid">
+                8,353 @ 13.516:1
+            </div>
+        
+            <div class="CurrencyBid">
+                1,446 @ 13.514:1
+            </div>
+        
+            <div class="AlternatingCurrencyBid">
+                3,134 @ 13.450:1
+            </div>
+        
+            <div class="CurrencyBid">
+                14,510 @ 13.447:1
+            </div>
+        
+            <div class="AlternatingCurrencyBid">
+                1,734 @ 13.441:1
+            </div>
+        
+            <div class="CurrencyBid">
+                692,312 @ 13.434:1
+            </div>
+        
+            <div class="AlternatingCurrencyBid">
+                7,323 @ 13.412:1
+            </div>
+        
+            <div class="CurrencyBid">
+                124,500 @ 13.371:1
+            </div>
+        
+            <div class="AlternatingCurrencyBid">
+                29,869 @ 13.364:1
+            </div>
+        
+            <div class="CurrencyBid">
+                1,641 @ 13.341:1
+            </div>
+        
+            <div class="AlternatingCurrencyBid">
+                40 @ 13.333:1
+            </div>
+        
+            <div class="CurrencyBid">
+                45,808 @ 13.235:1
+            </div>
+        
+            <div class="AlternatingCurrencyBid">
+                69,958 @ 13.232:1
+            </div>
+        
+            <div class="CurrencyBid">
+                33,644 @ 13.204:1
+            </div>
+        
+            <div class="AlternatingCurrencyBid">
+                221,820 @ 13.203:1
+            </div>
+        
+            <div class="CurrencyBid">
+                26,600 @ 13.200:1
+            </div>
+        
+            <div class="AlternatingCurrencyBid">
+                132 @ 13.200:1
+            </div>
+        
+            <div class="CurrencyBid">
+                132 @ 13.200:1
+            </div>
+        
+            <div class="AlternatingCurrencyBid">
+                33,143 @ 13.188:1
+            </div>
+        
+    
+</div>
+        </div>
+        <div id="CurrencyOffersPane">
+            
+
+<div class="CurrencyOffers padding-top">
+    
+    <span class="form-label">Available Robux:</span>
+    
+            <div class="CurrencyOffer">
+                <span class="notranslate">4</span> @ Market
+            </div>
+        
+            <div class="AlternatingCurrencyOffer">
+                <span class="notranslate">15,657</span> @ 1:13.552
+            </div>
+        
+            <div class="CurrencyOffer">
+                <span class="notranslate">246</span> @ 1:13.577
+            </div>
+        
+            <div class="AlternatingCurrencyOffer">
+                <span class="notranslate">16,074</span> @ 1:13.662
+            </div>
+        
+            <div class="CurrencyOffer">
+                <span class="notranslate">938</span> @ 1:13.663
+            </div>
+        
+            <div class="AlternatingCurrencyOffer">
+                <span class="notranslate">14,000</span> @ 1:13.666
+            </div>
+        
+            <div class="CurrencyOffer">
+                <span class="notranslate">13,327</span> @ 1:13.667
+            </div>
+        
+            <div class="AlternatingCurrencyOffer">
+                <span class="notranslate">95</span> @ 1:13.684
+            </div>
+        
+            <div class="CurrencyOffer">
+                <span class="notranslate">8,934</span> @ 1:13.702
+            </div>
+        
+            <div class="AlternatingCurrencyOffer">
+                <span class="notranslate">104</span> @ 1:13.932
+            </div>
+        
+            <div class="CurrencyOffer">
+                <span class="notranslate">20</span> @ 1:13.950
+            </div>
+        
+            <div class="AlternatingCurrencyOffer">
+                <span class="notranslate">43</span> @ 1:13.953
+            </div>
+        
+            <div class="CurrencyOffer">
+                <span class="notranslate">48</span> @ 1:14.000
+            </div>
+        
+            <div class="AlternatingCurrencyOffer">
+                <span class="notranslate">880</span> @ 1:14.000
+            </div>
+        
+            <div class="CurrencyOffer">
+                <span class="notranslate">16</span> @ 1:14.000
+            </div>
+        
+            <div class="AlternatingCurrencyOffer">
+                <span class="notranslate">10</span> @ 1:14.000
+            </div>
+        
+            <div class="CurrencyOffer">
+                <span class="notranslate">6,861</span> @ 1:14.037
+            </div>
+        
+            <div class="AlternatingCurrencyOffer">
+                <span class="notranslate">35</span> @ 1:14.057
+            </div>
+        
+            <div class="CurrencyOffer">
+                <span class="notranslate">4,770</span> @ 1:14.092
+            </div>
+        
+            <div class="AlternatingCurrencyOffer">
+                <span class="notranslate">6,918</span> @ 1:14.108
+            </div>
+        
+    
+</div>
+
+        </div>
+    </div>
+                    
+    <div id="TradeCurrencyModal" class="PurchaseModal text">
+        <div class="titleBar" style="text-align:center">Trade Currency</div>
+        <div class="PurchaseModalBody">
+            <div class="PurchaseModalMessage" style="height:auto;">
+                <div class="validation-summary-errors" style="display:none">
+                    Market Orders must be at least <span class="tickets">20</span>.
+                </div>
+                <div class="CurrencyTradeDetails">
+                    <div class="CurrencyTradeDetail">
+                        <span class="form-label">Trade Type: </span>
+                        <span class="MarketOrderRadioButton"><input id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_MarketOrderRadioButton" type="radio" name="ctl00$ctl00$cphRoblox$cphMyRobloxContent$ctl00$OrderType" value="MarketOrderRadioButton" checked="checked"><label for="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_MarketOrderRadioButton">Market Order</label></span>
+                        <span class="info-tool-tip tooltip" title="A market order is a buy or sell order to be executed immediately at current market prices. As long as there are willing sellers and buyers, a market order will be filled.">&nbsp;</span>
+                            
+                        <span class="LimitOrderRadioButton"><input id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_LimitOrderRadioButton" type="radio" name="ctl00$ctl00$cphRoblox$cphMyRobloxContent$ctl00$OrderType" value="LimitOrderRadioButton"><label for="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_LimitOrderRadioButton">Limit Order</label></span>
+                        <span class="info-tool-tip tooltip" title="A limit order is an order to buy at no more (or sell at no less) than a specific price. This gives you some control over the price at which the trade is executed, but may prevent the order from being executed.">&nbsp;</span>
+                    </div>
+                    <div class="CurrencyTradeDetail">
+                        <span class="form-label">What I'll give:</span>
+                        <input name="ctl00$ctl00$cphRoblox$cphMyRobloxContent$ctl00$HaveAmountTextBoxRestyle" type="text" maxlength="9" id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_HaveAmountTextBoxRestyle" tabindex="1" class="TradeBox HaveAmountTextBox text-box text-box-medium" autocomplete="off">
+                        <select name="ctl00$ctl00$cphRoblox$cphMyRobloxContent$ctl00$HaveCurrencyDropDownList" id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_HaveCurrencyDropDownList" class="HaveCurrencyDropDownList form-select">
+	<option value="Tickets">Tickets</option>
+	<option value="Robux">Robux</option>
+
+</select>
+                        <span id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_HaveAmountRequiredFieldValidatorRestyle" class="HaveAmountRequiredFieldValidator" style="color:Red;display:none;"></span>
+                        <span id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_HaveAmountRangeValidatorRestyle" style="color:Red;visibility:hidden;"></span>&nbsp;
+                    </div>
+                    <div id="LimitOrder" class="CurrencyTradeDetail" style="display: none;">
+                        <span class="form-label">What I want:</span>
+                        <input name="ctl00$ctl00$cphRoblox$cphMyRobloxContent$ctl00$WantAmountTextBox" type="text" maxlength="9" id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_WantAmountTextBox" tabindex="2" class="TradeBox WantAmountTextBox text-box text-box-medium" autocomplete="off">
+                            <span id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_WantAmountRequiredFieldValidatorRestyle" class="WantAmountRequiredFieldValidator" style="color:Red;display:none;">!</span>
+                        &nbsp;
+                        <select name="ctl00$ctl00$cphRoblox$cphMyRobloxContent$ctl00$WantCurrencyDropDownList" id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_WantCurrencyDropDownList" class="WantCurrencyDropDownList form-select">
+	<option value="Robux">Robux</option>
+	<option value="Tickets">Tickets</option>
+
+</select>
+                    </div>
+                    <div id="SplitTrades" class="CurrencyTradeDetail" style="display: none;">
+                        <span class="form-label">Allow Split Trades: </span>
+                        <input id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_AllowSplitTradesCheckBox" type="checkbox" name="ctl00$ctl00$cphRoblox$cphMyRobloxContent$ctl00$AllowSplitTradesCheckBox" checked="checked" tabindex="3">
+                    </div>
+                    <div id="MarketOrder" class="CurrencyTradeDetail">
+                        <span class="form-label">What I'll get:</span>
+                        <span id="EstimatedTrade"></span><span class="estimated invisible">&nbsp;(estimated)</span>
+                    </div>
+                </div>
+                                        
+            </div>
+            <div class="PurchaseModalButtonContainer">
+                <a id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_SubmitTradeButton" tabindex="4" class="btn-medium btn-primary translate" href="#">Trade<span class="btn-text">Trade</span></a>&nbsp;
+                <a class="btn-medium btn-negative">
+                    Cancel
+                    <span class="btn-text">Cancel</span>
+                </a>
+            </div>
+            <div class="PurchaseModalFooter">
+                Your money will be held for safe-keeping until either the trade executes or you cancel your position.
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="FundsPopupBux" class="modalPopup PurchaseModal trade-currency">
+    <div class="titleBar">
+        Insufficient Funds
+    </div>
+    <div class="PurchaseModalBody">
+        <div class="PurchaseModalMessage">
+            <div>
+                <p>
+                    You need
+                    
+                    more ROBUX to execute this trade.</p>
+            </div>
+        </div>
+        <div class="PurchaseModalButtonContainer">
+            <a id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_CurrencyPurchaseButton" class="btn-medium btn-primary" href="#">Buy Robux<span class="btn-text">Buy Robux</span></a>
+            <a class="btn-medium btn-negative">Cancel<span class="btn-text">Cancel</span></a>
+        </div>
+        <div class="PurchaseModalFooter"></div>
+    </div>
+</div>
+                
+<div id="FundsPopupTix" class="modalPopup PurchaseModal trade-currency">
+    <div class="titleBar">
+        Insufficient Funds
+    </div>
+    <div class="PurchaseModalBody">
+        <div class="PurchaseModalMessage">
+            <div>
+                <p>You need
+                    -40
+                    more Tickets to execute this trade.</p>
+            </div>
+        </div>
+        <div class="PurchaseModalButtonContainer">
+            <a class="btn-medium btn-negative">Cancel<span class="btn-text">Cancel</span></a>
+        </div>
+        <div class="PurchaseModalFooter"></div>
+    </div>
+</div>
+
+
+
+
+                
+            </div>
+            
+                <div id="TradeItems_tab" class="TabContent uninitialized">
+                    <div class="status-confirm" style="display:none;"></div>   
+                    <div class="SortsAndFilters">
+                    <div class="TradeType">
+                        <span class="form-label">Trade Type:</span>
+                        <select class="form-select" id="TradeItems_TradeType">
+                            <option value="inbound">Inbound</option>
+                            <option value="outbound">Outbound</option>
+                            <option value="completed">Completed</option>
+                            <option value="inactive">Inactive</option>
+                        </select>
+						<a href="#" target="_blank" id="trade-help-link" class="text-link">How do I send a trade?</a>
+                        <span class="tool-tip" style="display:none;" data-js-trade-write-disabled="">Trading is currently disabled. Trades can be viewed, but they may not be changed. Please check back later.</span>
+                    </div>
+                    <div style="clear:both;float:none;"></div>
+                </div>
+                <div class="TradeItemsContainer">
+                    <table class="table" cellpadding="0" cellspacing="0" border="0">
+                        <tbody><tr class="table-header">
+                            <th class="Date first">Date</th>
+                            <th class="Expires">Expires</th>
+                            <th class="TradePartner">Trade Partner</th>
+                            <th class="Status">Status</th>
+                            <th class="Action">Action</th>
+                        </tr>
+                        <tr class="datarow" colspan="4">
+                            <td class="loading"></td>
+                        </tr>
+                    </tbody></table>
+                </div>
+                    <table class="template table">
+                        <tbody><tr class="datarow">
+                            <td class="Date" data-se="trade-date"></td>
+                            <td class="Expires" data-se="trade-expires"></td>
+                            <td class="TradePartner" data-se="trade-tradepartner"></td>
+                            <td class="Status" data-se="trade-status"></td>
+                            <td class="Action" data-se="trade-Action"></td>
+                        </tr>
+                    </tbody></table>
+                </div>
+                <div tradeupdater=""></div>
+                
+            <div id="AdContainer" class="Ads_WideSkyscraper">
+                
+            <div style="width: 160px">
+    <span id="3434303839303531" class="GPTAd skyscraper" data-js-adtype="gptAd">
+        
+    </span>
+    <div class="ad-annotations " style="width: 160px">
+        <span class="ad-identification">Advertisement</span>
+            <a class="BadAdButton" href="#" title="click to report an offensive ad">Report</a>
+    </div>
+</div>
+
+            </div>
+            <div style="clear: both;"></div>
+        </div>
+    </div>
+
+</div></body></html>

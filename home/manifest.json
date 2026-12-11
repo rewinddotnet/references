@@ -1,0 +1,1162 @@
+{
+  "2015-empty-home-video": {
+    "purpose": "Ordinary empty Home states in December 2014–February 2015: which sections Home drops when they are empty, from a brand-new account (no friends, no games played) on January 17, 2015 and a zero-friend account with played games on February 18, 2015. Evidence only; the recorded usernames, avatars, games, blog posts, Facebook names and balances are not served.",
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=MGLeaHsPyvQ",
+        "title": "How to Roblox 2015",
+        "channel": "How do I change my channel name",
+        "publicationUtc": "2015-02-19T02:14:58Z",
+        "dateClassification": "February 18, 2015 Pacific publication; the recorded taskbar reads 1:21 PM 2/18/2015. Inside the December 2014–February 2015 window. Production www.roblox.com/home?nl=true in Chrome on Windows 7, zoomed out to about 67%.",
+        "stream": {
+          "format": "136",
+          "codec": "h264",
+          "width": 1280,
+          "height": 720,
+          "retrieved": "2026-10-25"
+        }
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=CfZ8mSm4K2U",
+        "title": "Roblox episode 1! boringly creating a new account :/",
+        "channel": "ideck360 :D",
+        "publicationUtc": "2015-01-17T13:20:12Z",
+        "dateClassification": "January 17, 2015 publication; the account is created earlier in the same recording. Inside the window. Production www.roblox.com/home in Firefox. Already the source of references/home/2015F-new-user; this record adds the top of the first Home, before the recorder's advertising extension starts injecting links.",
+        "stream": {
+          "format": "136",
+          "codec": "h264",
+          "width": 1280,
+          "height": 720,
+          "retrieved": "2026-10-25"
+        }
+      }
+    ],
+    "method": "Streams downloaded with yt-dlp; frames decoded with ffmpeg (-ss T, one frame) and saved unchanged as PNG. Edges are read from grey-level row and column profiles.",
+    "records": [
+      {
+        "file": "MGLeaHsPyvQ-0.5.png",
+        "source": "MGLeaHsPyvQ",
+        "time": 0.5,
+        "shows": "February 18, 2015 Home of an account with 0 ROBUX and 161 Tickets: Hello, vagana!; RECENTLY PLAYED with See All and six game cards; MY FEED with the status box and Share, then the guide's Play Games section in place of feed stories; BLOG NEWS and the Facebook card at right. No Friends strip, no Best Friends row and no My Favorites row. A temporary orange site notice reads 'Virtual and real-world purchases are temporarily disabled.'"
+      },
+      {
+        "file": "CfZ8mSm4K2U-290.png",
+        "source": "CfZ8mSm4K2U",
+        "time": 290,
+        "shows": "January 17, 2015 first Home of the just-created account (0 ROBUX, 10 Tickets): Hello, ideck360FTW! followed directly by MY FEED (status box, Share, the guide's Play Games) and BLOG NEWS with the Facebook card. No Friends strip, no Recently Played and no My Favorites."
+      }
+    ],
+    "scale": [
+      "MGLeaHsPyvQ: 0.668 recorded px per CSS px. The 475px My Feed panel spans 318 columns (309.5–627.5), the Blog News panel 317 (640.5–957.5) and the 40px header 26.5 rows (39.5–66). About ±1.5 CSS px.",
+      "CfZ8mSm4K2U: the 40px header spans 45 rows (87.5–132.5), about 1.125; the frame is used for section order, not measured further."
+    ],
+    "measurements": {
+      "sections": [
+        "Empty sections are omitted, not shown empty: neither account has a Friends strip (no 'Friends (0)' heading or placeholder copy), the fresh account has no Recently Played section at all, and neither shows My Favorites or a Best Friends row.",
+        "Order when Recently Played has games (February 18): greeting, Recently Played, then My Feed beside Blog News. Order on a fresh account (January 17): greeting, then My Feed beside Blog News.",
+        "The empty feed shows the new-user guide inside My Feed, below the status row: first Play Games ('Nearly all ROBLOX games are built by players like you. Here are some of our favorites:' with four games), as recorded in references/home/2015F-new-user. The February 18 account is not new (161 Tickets against the 10 a just-created account shows on January 17 and January 25, 2015, and six recently played games), so the guide is not limited to an account's first visit; it appears whenever the feed has no stories, or for a zero-friend account.",
+        "The right column on both: BLOG NEWS (two post links and See More) above the Facebook card ('Link your ROBLOX account with your Facebook account to let your Facebook friends see what you're doing on ROBLOX!', blue Connect with facebook). On February 18 the card also shows Facebook's own friend-faces line under the button, which is third-party content."
+      ],
+      "february18Geometry": [
+        "Status input 318.5–543.5 recorded px (337 CSS px); Share 547–618 (106 CSS px wide) and 397.5–421.5 (36 CSS px tall), matching the February 16, 2015 measurements in references/home/2015F-home-video (106px wide, 37.5px tall).",
+        "Headings: Hello, vagana! ink 178 recorded px (266 CSS px), RECENTLY PLAYED 119 (178 CSS px; references/home/2015F-home-video gives 176.8px for 24px light), MY FEED 53 (79 CSS px), Play Games 111 (166 CSS px).",
+        "Recently Played card images start at row 259.5, 16.5 recorded px (25 CSS px) below the bottom of the RECENTLY PLAYED ink (rows 232–243); the MY FEED heading ink starts at row 376, 27.5 recorded px (41 CSS px) below the card row's bottom edge at about 348.5."
+      ]
+    },
+    "limits": [
+      "The friend count is not displayed; zero friends is inferred from the missing Friends strip. Whether a Friends strip appears with one friend, and whether My Favorites appears empty for an account with favourites hidden, are not shown.",
+      "The guide's eligibility is narrowed, not recovered: it shows for a just-created account and for an account with played games and no Friends strip.",
+      "Browser zoom, extensions and font rendering are the recorders'; the January 17 recording later shows an extension injecting links, absent from this frame. Colours are not measured.",
+      "No authenticated Home HTML or stylesheet from the window is recovered."
+    ]
+  },
+  "2015F-feed-controls": {
+    "scope": "February 6–7, 2015 Home friend-status feed anatomy and February 7, 2015 report of disabled Home linkification. Partial in-window evidence; original authenticated Home HTML/CSS and status composer interaction remain unrecovered.",
+    "retrievedAt": "2026-10-13T11:08:47Z",
+    "topics": [
+      {
+        "url": "https://devforum.roblox.com/t/more-feed-features/6134",
+        "title": "More Feed Features",
+        "imagePost": {
+          "id": 65057,
+          "number": 1,
+          "author": "GollyGreg",
+          "createdAt": "2014-06-29T21:51:26Z",
+          "updatedAt": "2024-11-08T06:40:35.678Z",
+          "version": 2
+        },
+        "editCorroboration": {
+          "id": 138835,
+          "number": 10,
+          "author": "GollyGreg",
+          "createdAt": "2015-02-08T01:54:43Z",
+          "updatedAt": "2015-10-25T22:07:57.141Z",
+          "version": 1,
+          "says": "Updated OP with Edit"
+        },
+        "dateBasis": "The crop visibly dates its rows February 6–7, 2015. The current first post labels its added discussion Post F&F update phase 1, and the February 8, 2015 reply acknowledges an edit. This corroborates a February association, but the image-bearing post was changed in November 2024 and neither the original image upload/exposure nor exact historical edit content is independently verified. Its original June 2014 topic date does not date this crop."
+      },
+      {
+        "url": "https://devforum.roblox.com/t/links-get-modified-with-html-entities/12316/6",
+        "title": "Links get modified with HTML entities",
+        "post": {
+          "id": 138626,
+          "number": 6,
+          "author": "Seranok",
+          "createdAt": "2015-02-07T07:05:00Z",
+          "updatedAt": "2015-10-25T22:07:42.032Z",
+          "version": 1
+        },
+        "dateBasis": "Current primary topic and post responses preserve the February 7, 2015 post timestamp. It reports an inspected Home page source, not a preserved original Home response. Later forum migration/update metadata and current presentation do not independently certify unchanged original bytes."
+      }
+    ],
+    "image": {
+      "file": "friend-status-feed.png",
+      "originalName": "JkCnbJZ.png",
+      "width": 591,
+      "height": 703,
+      "visibleDates": "February 6–7, 2015. The fully readable friend-status timestamp is 2/6/2015 at 10:15 PM; displayed timezone is unknown."
+    },
+    "observations": [
+      "The crop shows one friend status among repeated place-creation entries. Its full-body avatar sits left of a blue username, followed by quoted status text and a pale timestamp below. No posted-by attribution appears on the friend-status row; horizontal rules divide rows.",
+      "The status row's title, quoted body and timestamp order agrees with the existing September 2015 donor markup compiled into Home. Current Home renders a linked username/avatar, plain text surrounded by straight double quotes, and month/day/year at hour:minute AM/PM without a group-style byline. This evidence supports that treatment; it requires no copy or hierarchy change.",
+      "The avatar and username are visibly presented in link-colored/name anatomy. The crop cannot prove their click destinations or handler behavior. Its apparent thin username/body type, pale date and relative spacing corroborate the selected donor family without certifying fonts, CSS pixel sizes or exact colors.",
+      "The February 7, 2015 post explicitly reports Home linkification was disabled: Roblox.Linkify.Enabled was 0 and the roblox-linkify element was absent in inspected source. Current Home already renders status bodies as escaped plain text. This supports keeping text URLs unlinked on that surface; it does not reproduce the unrelated HTML-entity defect discussed in the topic.",
+      "The February-associated first-post edit says the author did not see their own shouts in their feed after submitting. Rewind includes the author in its Home status query. This is a bounded possible behavior difference, not proof of a universal intended eligibility rule: it may reflect a defect, account state or the editor's terminology, and the edit's exact historical text is not independently recovered.",
+      "Captured accounts, avatars, status body, place IDs and timestamps are source evidence only, never application fixtures."
+    ],
+    "implementationScope": [
+      "No app or compiler change follows from this source. It replaces reliance on the September donor for the narrow observed friend-status content order and supplies an in-window report supporting plain-text Home feed URLs.",
+      "Existing report-abuse hover treatment remains a September donor behavior. No report icon is visible in the unhovered crop, which is compatible with it but does not independently prove the hover state.",
+      "Status editing, saved-value versus empty composer presentation, Share pending/error/success visuals, own-post eligibility, ordinary empty feed/game/friend states, guide eligibility and responsive behavior remain bounded gaps. The preserved fresh-account guide and upper Home sources are separate evidence and are not reclassified here."
+    ],
+    "limits": [
+      "Original authenticated Home response and stylesheet bytes are not recovered. The crop excludes browser chrome, the composer, heading, surrounding viewport and page bottom. It establishes neither an empty state nor share controls.",
+      "Original screenshot exposure/upload date, viewport, zoom, browser extension inventory/effects and original image bytes before forum rehosting remain unknown. The 2024 edit/rehosting caveat applies to the image and associated first-post discussion.",
+      "Image dimensions describe preserved pixels rather than certified website CSS geometry. No exact typography, colors, hover, focus, narrow-screen or full-page identity claim follows.",
+      "A participant's source-inspection report supports a dated behavior without supplying original executable code or proving universal deployment. It does not establish January or March linkification behavior."
+    ],
+    "sources": [
+      {
+        "file": "friend-status-feed.png",
+        "original": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/b/f/a/3/bfa34a32e694087538c07639412d5d86940646e8.png",
+        "role": "Unchanged current original-resolution forum attachment; not independently verified original 2015 upload bytes"
+      },
+      {
+        "original": "https://devforum.roblox.com/t/6134.json",
+        "role": "Unchanged current primary topic response"
+      },
+      {
+        "original": "https://devforum.roblox.com/posts/65057.json",
+        "role": "Unchanged current image-bearing primary post response"
+      },
+      {
+        "original": "https://devforum.roblox.com/posts/138835.json",
+        "role": "Unchanged current primary post response acknowledging the February edit"
+      },
+      {
+        "original": "https://devforum.roblox.com/t/12316.json",
+        "role": "Unchanged current primary topic response containing the Home linkification report"
+      },
+      {
+        "file": "post-138626.json",
+        "original": "https://devforum.roblox.com/posts/138626.json",
+        "role": "Unchanged current February 7, 2015 primary post response reporting inspected Home source"
+      }
+    ]
+  },
+  "2015F-home-video": {
+    "purpose": "Section order, game-card count, status row and rail geometry of the signed-in Home in February 2015, measured for scripts/compile/prepare-home-2015.mjs (static/archive/home-2015/home.css, the Home template) and static/archive/frame-2015/layout.css. Evidence only; recorded accounts, friends, games, counts, statuses, feed rows and advertisements are not served.",
+    "retrievedOn": "2026-10-17",
+    "method": "yt-dlp video-only stream (player client web_embedded), native frames decoded with ffmpeg at the listed times. Edges from single-pixel colour profiles; text widths are dark-ink bounding boxes compared with canvas measureText ink of the preserved Source Sans Pro files (static/archive/frame-2015/) in headless Edge.",
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=1c_mX5xM6fU",
+        "title": "ROBLOX TUTORIALS: How to get TIX!",
+        "channel": "Vauldron RBLX",
+        "publicationUtc": "2015-02-17T06:52:57Z",
+        "dateClassification": "February 16, 2015 Pacific publication; the recorded feed rows are dated 2/16–2/17/2015 and the taskbar reads 12:42 AM. Inside the window. references/home/2015F-upper-video holds an earlier displayed-player capture of the same video.",
+        "stream": {
+          "format": "136",
+          "codec": "h264",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=B_H4HwC6NeE",
+        "title": "[Roblox Reaction Commentery] Friend List and Suggsetions",
+        "channel": "Lopous",
+        "publicationUtc": "2015-02-08T18:01:27Z",
+        "dateClassification": "February 8, 2015 UTC publication; recording date not visible. Inside the window.",
+        "stream": {
+          "format": "136",
+          "codec": "h264",
+          "width": 1280,
+          "height": 534
+        }
+      }
+    ],
+    "records": [
+      {
+        "file": "1c_mX5xM6fU-4.png",
+        "videoTimeSeconds": 4,
+        "classification": "Native 1280x720 frame, February 16–17, 2015: Home with the rail opened from the menu button.",
+        "shows": "Rail labelled Groups and ending at Upgrade Now over the Home page."
+      },
+      {
+        "file": "1c_mX5xM6fU-216.png",
+        "videoTimeSeconds": 216,
+        "classification": "Native 1280x720 frame, February 16–17, 2015: upper Home at about 1585 CSS px wide.",
+        "shows": "Hello greeting with avatar and membership icon; FRIENDS (17) with a friend shown in game; RECENTLY PLAYED and MY FAVORITES rows of six cards with See All; a 160px skyscraper on each side."
+      },
+      {
+        "file": "1c_mX5xM6fU-221.5.png",
+        "videoTimeSeconds": 221.5,
+        "classification": "Native 1280x720 frame, February 16–17, 2015: lower Home.",
+        "shows": "The last My Favorites cards directly above MY FEED (no Friend Activity row); the status box holding the saved status, green Share; place-creation and group-shout feed rows; BLOG NEWS with two posts and See More; the Facebook Connect card, ending (rows 595–610) in the centred light-grey note 'Only your Facebook friends can see this.' under the blank facepile space, so that line is in-window, not only from the September 2015 donor."
+      },
+      {
+        "file": "B_H4HwC6NeE-126.png",
+        "videoTimeSeconds": 126,
+        "classification": "Native 1280x534 frame of a zoomed browser, February 8, 2015.",
+        "shows": "RECENTLY PLAYED and MY FAVORITES rows with \"N Online\" counts, then the My Feed panel and a temporary ANNOUNCEMENT panel (the Friends and Followers rollout notice) directly below My Favorites; no Friend Activity row."
+      }
+    ],
+    "scale": "The 40px header spans 48.5–80.5 recorded px (0.80) in the February 16 frames, giving a 1585 CSS px viewport; the right skyscraper's 160px spans 128 recorded px (0.80) and the 475px My Feed panel 379.5 (0.80). The February 8 frame's zoom is unknown and is used for order and copy only.",
+    "measurements": {
+      "sections": [
+        "Home order in both videos: greeting, Friends, Recently Played, My Favorites, then My Feed beside Blog News and the Facebook card. February 16 shows a friend with the green in-game icon and still no Friend Activity row; the January 5, 2015 crop (references/early-2015-authenticated/11791-1.png) also goes from My Favorites to My Feed. The September 2015 donor's Friend Activity row is removed.",
+        "The February 8 ANNOUNCEMENT panel is temporary rollout copy and is not reproduced."
+      ],
+      "cards": [
+        "Counts read \"N Online\" (capital O) in both videos and in the February 3, 2015 crop (references/home/2015F-recently-played).",
+        "Count ink widths: \"219 Online\" 47 recorded px (58.8 CSS px) and \"0 Online\" 36 (45.0) on February 16; \"542 Online\" 59px and \"0 Online\" 46px in the 1:1 February 3 crop. Source Sans Pro regular ink: 13px 58.4 and 45.5; 14px light 60.5 and 47.0; 16px regular 71.2 and 55.3. The count is 13px regular; its darkest pixel is #cccccc in the February 3 crop.",
+        "Card height 139px (February 3 crop: edge rows 51–191; February 16: 430.5–542 recorded, 139.4 CSS px) against the January crop's 142px; count ink starts 116px below the card top in both (Rewind drew 120px before the title's baseline gap was removed)."
+      ],
+      "statusRow": [
+        "The status input spans 255–525 recorded px (75% of the 451px row, as rendered); Share spans 529–614.5 (106 CSS px, 23.5%), its right edge 2.5px inside the panel padding; the September donor's 22% gives 99px. Share is 37.5 CSS px tall, as rendered.",
+        "Headings measure as rendered: Hello, Vauldron! ink 302.5px (48px light: 302.5), RECENTLY PLAYED 176px (24px light: 176.8)."
+      ],
+      "rail": [
+        "On Home the rail items keep the leanbase 37.2px pitch (1.25), but the divider sits 40.6px below the header (37.5px at 1.25) and Upgrade Now 429.4px below it; references/frame/2015F-rail-video gives the classic-page measurements."
+      ]
+    },
+    "limits": [
+      "No authenticated Home HTML or stylesheet from the window is recovered; these are visual measurements of two recordings and two crops.",
+      "Browser zoom, extensions and font rendering are the recorders'; the February 8 frame is zoomed and its game titles look heavier than the January crop's regular weight, which is not adopted from one compressed frame.",
+      "Colours other than the crop's count grey are not measured from the compressed frames. The Facebook button's blue stays disabled-grey under Rewind's disabled-control rule.",
+      "Whether Friend Activity appeared for other accounts or later in February is not established; none of the three in-window Homes that reach My Feed (January 5, February 8 and February 16, 2015) shows it."
+    ]
+  },
+  "2015F-new-user": {
+    "video": {
+      "url": "https://www.youtube.com/watch?v=CfZ8mSm4K2U",
+      "title": "Roblox episode 1! boringly creating a new account :/",
+      "uploader": "ideck360 :D",
+      "uploadDate": "20150117",
+      "durationSeconds": 833
+    },
+    "capturedOn": "2026-10-04",
+    "method": "Public YouTube playback in a disposable headless Edge session. Native video 1280x720; screenshots capture the video element. Frames read and checked manually.",
+    "observations": [
+      "No friends strip above My Feed on a fresh account.",
+      "Four games in two columns, each with a title; four example avatars.",
+      "Play Games, Customize Your Character, Build Something, Make Friends with green, orange, orange, blue outline icons.",
+      "This recording has a browser extension injecting advertising links into ordinary words. Those injected links, uppercase substitutions and extra sidebar are excluded.",
+      "The original eligibility rule and the nonfresh zero-friend state are not established.",
+      "Large Facebook Connect card: preserved ROBLOX-to-Facebook logo, centered copy, blue Connect with facebook button and privacy note. The older Home iframe reservation and surviving Shared/Facebook.css are disclosed reconstruction donors; exact January dimensions are not claimed."
+    ],
+    "frames": [
+      {
+        "file": "home-play-games.png",
+        "videoTimeSeconds": 300
+      },
+      {
+        "file": "home-customize.png",
+        "videoTimeSeconds": 313.44321
+      },
+      {
+        "file": "home-build-and-friends.png",
+        "videoTimeSeconds": 318.438739
+      }
+    ],
+    "guideEndReview": {
+      "reviewedOn": "2026-10-05",
+      "manifest": "guide-end/manifest.json",
+      "correction": "The original saved frames did not establish the end of the guide. Decoded playback at 316 seconds shows a fifth section, ROBLOX forums for help, before the panel ends and footer begins."
+    },
+    "firstHomeReview": {
+      "reviewedOn": "2026-10-06",
+      "manifest": "first-home-2026-10-06/manifest.json",
+      "observation": "The 290-second decoded frame directly shows the fresh Home top before advertising-extension injection; game images are still loading. It does not establish guide eligibility or nonfresh zero-friend behavior."
+    }
+  },
+  "2015F-new-user/guide-end": {
+    "reviewedOn": "2026-10-05",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=CfZ8mSm4K2U",
+      "title": "Roblox episode 1! boringly creating a new account :/",
+      "publishedOn": "2015-01-17"
+    },
+    "method": "Disposable headless Edge public playback; verify duration ~833 seconds and no ad marker, seek and require seeked plus a decoded video frame before pausing and capturing the video element. Preserved original frame PNGs are unmodified.",
+    "observations": [
+      "The 316-second frame shows Make Friends followed by a fifth section, ROBLOX forums for help, then the end of the white feed panel and page footer.",
+      "The fifth section has the blue two-speech-bubble forum sprite, a blue top divider and no bottom divider.",
+      "Text: No matter what you’re looking for, if it’s ROBLOX related, there are people talking about it here. The word here is the actual forum link.",
+      "The recording’s ad extension also injects a ROBLOX link and request link; these are excluded. The June 2014 donor independently preserves the same body wording and /Forum/Default.aspx destination. Its older heading adds and more; the January heading does not.",
+      "At 319 seconds the recording has returned to the top of Home. Later frames navigate to the owner profile."
+    ],
+    "frames": [
+      {
+        "requested": 316,
+        "time": 316.02685,
+        "duration": 833.410612244898,
+        "width": 1280,
+        "height": 720,
+        "seeking": false,
+        "readyState": 4,
+        "file": "CfZ8mSm4K2U-316.png"
+      },
+      {
+        "requested": 317,
+        "time": 317.020337,
+        "duration": 833.410612244898,
+        "width": 1280,
+        "height": 720,
+        "seeking": false,
+        "readyState": 4,
+        "file": "CfZ8mSm4K2U-317.png"
+      },
+      {
+        "requested": 318,
+        "time": 318.018405,
+        "duration": 833.410612244898,
+        "width": 1280,
+        "height": 720,
+        "seeking": false,
+        "readyState": 4,
+        "file": "CfZ8mSm4K2U-318.png"
+      },
+      {
+        "requested": 318.6,
+        "time": 318.618148,
+        "duration": 833.410612244898,
+        "width": 1280,
+        "height": 720,
+        "seeking": false,
+        "readyState": 4,
+        "file": "CfZ8mSm4K2U-318.6.png"
+      },
+      {
+        "requested": 318.8,
+        "time": 318.818743,
+        "duration": 833.410612244898,
+        "width": 1280,
+        "height": 720,
+        "seeking": false,
+        "readyState": 4,
+        "file": "CfZ8mSm4K2U-318.8.png"
+      },
+      {
+        "requested": 319,
+        "time": 319.013509,
+        "duration": 833.410612244898,
+        "width": 1280,
+        "height": 720,
+        "seeking": false,
+        "readyState": 4,
+        "file": "CfZ8mSm4K2U-319.png"
+      },
+      {
+        "requested": 321,
+        "time": 321.018478,
+        "duration": 833.410612244898,
+        "width": 1280,
+        "height": 720,
+        "seeking": false,
+        "readyState": 4,
+        "file": "CfZ8mSm4K2U-321.png"
+      },
+      {
+        "requested": 324,
+        "time": 324.015155,
+        "duration": 833.410612244898,
+        "width": 1280,
+        "height": 720,
+        "seeking": false,
+        "readyState": 4,
+        "file": "CfZ8mSm4K2U-324.png"
+      },
+      {
+        "requested": 327,
+        "time": 327.01832,
+        "duration": 833.410612244898,
+        "width": 1280,
+        "height": 720,
+        "seeking": false,
+        "readyState": 4,
+        "file": "CfZ8mSm4K2U-327.png"
+      }
+    ],
+    "limits": [
+      "Prior screenshots at 313 and 318 seconds showed four sections but did not establish the end of the guide; the earlier four-section reconstruction was incomplete.",
+      "No original guide-eligibility predicate or nonfresh zero-friend Home behavior is established."
+    ]
+  },
+  "2015F-new-user/illustrations": {
+    "reviewedOn": "2026-10-05",
+    "source": {
+      "label": "June 2014 Hamblo cache donor; exact capture day unverified",
+      "document": {
+        "name": "june-home",
+        "url": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/home.htm",
+        "retrievedAt": "2026-10-06T05:12:48.004Z",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/home.htm",
+        "status": 200,
+        "file": "june-home.source"
+      },
+      "stylesheet": {
+        "name": "june-css-cache",
+        "url": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/page___b78c89c9effd76449f9ce5346fad4be7_m.css",
+        "retrievedAt": "2026-10-06T05:14:34.932Z",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/page___b78c89c9effd76449f9ce5346fad4be7_m.css",
+        "status": 200,
+        "file": "june-css-cache.source"
+      },
+      "scope": "Only four illustrative image identities/order/intrinsic sizes are adopted. This older Home is a different page generation."
+    },
+    "witness": {
+      "file": "../home-customize.png",
+      "url": "https://www.youtube.com/watch?v=CfZ8mSm4K2U&t=313s",
+      "publishedOn": "2015-01-17",
+      "videoTimeSeconds": 313.44321,
+      "observation": "The four original illustrations visually match the January 17, 2015 guide in the same order: purple animal hat, black/white character, blue winged creature, red/black robot. PNG alpha bounds and natural sizes explain their unequal visible heights; these are illustrations, not live account renders.",
+      "layout": "The January frame shows four evenly spaced illustration columns, starting at the text left edge. Use four equal columns and natural 56x83 images. Exact full guide HTML/CSS and pixel equivalence are not claimed."
+    },
+    "characters": [
+      {
+        "name": "character-1",
+        "url": "https://images.rbxcdn.com/005a0f4d764d9c609ff4c37a2bb99006.png",
+        "retrievedAt": "2026-10-06T05:13:29.029Z",
+        "resolved": "https://images.rbxcdn.com/005a0f4d764d9c609ff4c37a2bb99006.png",
+        "status": 200,
+        "file": "character-1.png",
+        "width": 56,
+        "height": 83,
+        "cache": {
+          "name": "character-1-cache-body",
+          "url": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/005a0f4d764d9c609ff4c37a2bb99006~1.png",
+          "retrievedAt": "2026-10-06T05:14:47.961Z",
+          "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/005a0f4d764d9c609ff4c37a2bb99006~1.png",
+          "status": 200,
+          "file": "character-1-cache-body.source"
+        }
+      },
+      {
+        "name": "character-2",
+        "url": "https://images.rbxcdn.com/e861c0c517df63e9f17e96685cc4bb14.png",
+        "retrievedAt": "2026-10-06T05:13:29.067Z",
+        "resolved": "https://images.rbxcdn.com/e861c0c517df63e9f17e96685cc4bb14.png",
+        "status": 200,
+        "file": "character-2.png",
+        "width": 56,
+        "height": 83,
+        "cache": {
+          "name": "character-2-cache-body",
+          "url": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/e861c0c517df63e9f17e96685cc4bb14~1.png",
+          "retrievedAt": "2026-10-06T05:14:47.999Z",
+          "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/e861c0c517df63e9f17e96685cc4bb14~1.png",
+          "status": 200,
+          "file": "character-2-cache-body.source"
+        }
+      },
+      {
+        "name": "character-3",
+        "url": "https://images.rbxcdn.com/7fd0bef40b29834e8add92234b352c3e.png",
+        "retrievedAt": "2026-10-06T05:13:29.069Z",
+        "resolved": "https://images.rbxcdn.com/7fd0bef40b29834e8add92234b352c3e.png",
+        "status": 200,
+        "file": "character-3.png",
+        "width": 56,
+        "height": 83,
+        "cache": {
+          "name": "character-3-cache-body",
+          "url": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/7fd0bef40b29834e8add92234b352c3e~1.png",
+          "retrievedAt": "2026-10-06T05:14:48.000Z",
+          "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/7fd0bef40b29834e8add92234b352c3e~1.png",
+          "status": 200,
+          "file": "character-3-cache-body.source"
+        }
+      },
+      {
+        "name": "character-4",
+        "url": "https://images.rbxcdn.com/294ebb9ceaac3c5352de0ebecab909ec.png",
+        "retrievedAt": "2026-10-06T05:13:29.069Z",
+        "resolved": "https://images.rbxcdn.com/294ebb9ceaac3c5352de0ebecab909ec.png",
+        "status": 200,
+        "file": "character-4.png",
+        "width": 56,
+        "height": 83,
+        "cache": {
+          "name": "character-4-cache-body",
+          "url": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/294ebb9ceaac3c5352de0ebecab909ec~1.png",
+          "retrievedAt": "2026-10-06T05:14:48.001Z",
+          "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/294ebb9ceaac3c5352de0ebecab909ec~1.png",
+          "status": 200,
+          "file": "character-4-cache-body.source"
+        }
+      }
+    ],
+    "limits": [
+      "Image bytes fetched from current immutable CDN URLs exactly match all four preserved June 2014 cache bodies (~1 filenames). The unsuffixed cache entries return empty bodies.",
+      "The June 2014 CSS explicitly sizes images at 56x83. Its surrounding margin rule and older page layout are not transplanted.",
+      "The older default-feed block includes data-feed-required-count and hides rows after that count; this is a lead about a different page generation, not proof of January 2015 guide eligibility or nonfresh zero-friend Home."
+    ],
+    "research": [
+      {
+        "name": "home-images",
+        "url": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fimages%2FHome%2F*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&filter=statuscode%3A200&collapse=urlkey&from=2010&to=201502&limit=1000",
+        "retrievedAt": "2026-10-06T05:11:06.845Z",
+        "resolved": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fimages%2FHome%2F*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&filter=statuscode%3A200&collapse=urlkey&from=2010&to=201502&limit=1000",
+        "status": 503,
+        "file": "home-images.source",
+        "retained": false
+      },
+      {
+        "name": "character-images",
+        "url": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fimages%2F*character*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&filter=statuscode%3A200&collapse=urlkey&from=2010&to=201502&limit=1000",
+        "retrievedAt": "2026-10-06T05:11:06.884Z",
+        "resolved": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fimages%2F*character*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&filter=statuscode%3A200&collapse=urlkey&from=2010&to=201502&limit=1000",
+        "status": 503,
+        "file": "character-images.source",
+        "retained": false
+      },
+      {
+        "name": "older-home",
+        "url": "https://archive.hamblo.xyz/Unsorted/random%20pages/2013%20Home%20Page/ROBLOX.com.htm",
+        "retrievedAt": "2026-10-06T05:11:06.885Z",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/random%20pages/2013%20Home%20Page/ROBLOX.com.htm",
+        "status": 200,
+        "file": "older-home.source",
+        "retained": false
+      },
+      {
+        "name": "home-settings",
+        "url": "https://archive.hamblo.xyz/Unsorted/misc/2019_site_src/Roblox.WebsiteSettings/Roblox.WebsiteSettings.Properties/HomePage.cs",
+        "retrievedAt": "2026-10-06T05:11:06.886Z",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/misc/2019_site_src/Roblox.WebsiteSettings/Roblox.WebsiteSettings.Properties/HomePage.cs",
+        "status": 200,
+        "file": "home-settings.source",
+        "retained": false
+      },
+      {
+        "name": "home-images-narrow",
+        "url": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fimages%2FHome%2F*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&filter=statuscode%3A200&collapse=urlkey&from=2014&to=2015&limit=250",
+        "retrievedAt": "2026-10-06T05:11:46.294Z",
+        "resolved": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fimages%2FHome%2F*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&filter=statuscode%3A200&collapse=urlkey&from=2014&to=2015&limit=250",
+        "status": 200,
+        "file": "home-images-narrow.source",
+        "retained": false
+      },
+      {
+        "name": "home-images-web",
+        "url": "https://web.archive.org/cdx/search/cdx?url=web.roblox.com%2Fimages%2FHome%2F*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&filter=statuscode%3A200&collapse=urlkey&from=2014&to=2015&limit=250",
+        "retrievedAt": "2026-10-06T05:11:46.332Z",
+        "error": "TimeoutError: The operation was aborted due to timeout",
+        "retained": false
+      },
+      {
+        "name": "grep-characters",
+        "url": "https://grep.app/api/search?q=feed-creation",
+        "retrievedAt": "2026-10-06T05:11:46.333Z",
+        "resolved": "https://grep.app/api/search?q=feed-creation",
+        "status": 429,
+        "file": "grep-characters.source",
+        "retained": false
+      },
+      {
+        "name": "template-2014",
+        "url": "https://archive.hamblo.xyz/Unsorted/misc/2014_site_template.zip",
+        "retrievedAt": "2026-10-06T05:11:46.334Z",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/misc/2014_site_template.zip",
+        "status": 200,
+        "file": "template-2014.source",
+        "retained": false
+      },
+      {
+        "name": "image-names",
+        "url": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fimages%2F*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&from=201412&to=201502&collapse=urlkey&limit=3000&filter=statuscode%3A200&filter=original%3A%28%3Fi%29.*%28avatar%7Ccharacter%7Chome%7Cnewuser%7Ctutorial%7Cwelcome%29.*",
+        "retrievedAt": "2026-10-06T05:12:47.965Z",
+        "error": "TimeoutError: The operation was aborted due to timeout",
+        "retained": false
+      },
+      {
+        "name": "june-home",
+        "url": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/home.htm",
+        "retrievedAt": "2026-10-06T05:12:48.004Z",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/home.htm",
+        "status": 200,
+        "file": "june-home.source",
+        "retained": true
+      },
+      {
+        "name": "character-1",
+        "url": "https://images.rbxcdn.com/005a0f4d764d9c609ff4c37a2bb99006.png",
+        "retrievedAt": "2026-10-06T05:13:29.029Z",
+        "resolved": "https://images.rbxcdn.com/005a0f4d764d9c609ff4c37a2bb99006.png",
+        "status": 200,
+        "file": "character-1.png",
+        "retained": true
+      },
+      {
+        "name": "character-2",
+        "url": "https://images.rbxcdn.com/e861c0c517df63e9f17e96685cc4bb14.png",
+        "retrievedAt": "2026-10-06T05:13:29.067Z",
+        "resolved": "https://images.rbxcdn.com/e861c0c517df63e9f17e96685cc4bb14.png",
+        "status": 200,
+        "file": "character-2.png",
+        "retained": true
+      },
+      {
+        "name": "character-3",
+        "url": "https://images.rbxcdn.com/7fd0bef40b29834e8add92234b352c3e.png",
+        "retrievedAt": "2026-10-06T05:13:29.069Z",
+        "resolved": "https://images.rbxcdn.com/7fd0bef40b29834e8add92234b352c3e.png",
+        "status": 200,
+        "file": "character-3.png",
+        "retained": true
+      },
+      {
+        "name": "character-4",
+        "url": "https://images.rbxcdn.com/294ebb9ceaac3c5352de0ebecab909ec.png",
+        "retrievedAt": "2026-10-06T05:13:29.069Z",
+        "resolved": "https://images.rbxcdn.com/294ebb9ceaac3c5352de0ebecab909ec.png",
+        "status": 200,
+        "file": "character-4.png",
+        "retained": true
+      },
+      {
+        "name": "character-1-cdx",
+        "url": "https://web.archive.org/cdx/search/cdx?url=images.rbxcdn.com%2F005a0f4d764d9c609ff4c37a2bb99006.png&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&from=2013&to=201502&filter=statuscode%3A200&collapse=digest",
+        "retrievedAt": "2026-10-06T05:14:10.924Z",
+        "resolved": "https://web.archive.org/cdx/search/cdx?url=images.rbxcdn.com%2F005a0f4d764d9c609ff4c37a2bb99006.png&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&from=2013&to=201502&filter=statuscode%3A200&collapse=digest",
+        "status": 200,
+        "file": "character-1-cdx.source",
+        "retained": false
+      },
+      {
+        "name": "june-css",
+        "url": "https://web.archive.org/web/20140630000000id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b78c89c9effd76449f9ce5346fad4be7_m.css",
+        "retrievedAt": "2026-10-06T05:14:10.962Z",
+        "resolved": "https://web.archive.org/web/20140630000000id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b78c89c9effd76449f9ce5346fad4be7_m.css",
+        "status": 404,
+        "file": "june-css.source",
+        "retained": false
+      },
+      {
+        "name": "character-1-cache",
+        "url": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/005a0f4d764d9c609ff4c37a2bb99006.png",
+        "retrievedAt": "2026-10-06T05:14:34.891Z",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/005a0f4d764d9c609ff4c37a2bb99006.png",
+        "status": 200,
+        "file": "character-1-cache.source",
+        "retained": false
+      },
+      {
+        "name": "character-2-cache",
+        "url": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/e861c0c517df63e9f17e96685cc4bb14.png",
+        "retrievedAt": "2026-10-06T05:14:34.929Z",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/e861c0c517df63e9f17e96685cc4bb14.png",
+        "status": 200,
+        "file": "character-2-cache.source",
+        "retained": false
+      },
+      {
+        "name": "character-3-cache",
+        "url": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/7fd0bef40b29834e8add92234b352c3e.png",
+        "retrievedAt": "2026-10-06T05:14:34.930Z",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/7fd0bef40b29834e8add92234b352c3e.png",
+        "status": 200,
+        "file": "character-3-cache.source",
+        "retained": false
+      },
+      {
+        "name": "character-4-cache",
+        "url": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/294ebb9ceaac3c5352de0ebecab909ec.png",
+        "retrievedAt": "2026-10-06T05:14:34.931Z",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/294ebb9ceaac3c5352de0ebecab909ec.png",
+        "status": 200,
+        "file": "character-4-cache.source",
+        "retained": false
+      },
+      {
+        "name": "june-css-cache",
+        "url": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/page___b78c89c9effd76449f9ce5346fad4be7_m.css",
+        "retrievedAt": "2026-10-06T05:14:34.932Z",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/page___b78c89c9effd76449f9ce5346fad4be7_m.css",
+        "status": 200,
+        "file": "june-css-cache.source",
+        "retained": true
+      },
+      {
+        "name": "character-1-cache-body",
+        "url": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/005a0f4d764d9c609ff4c37a2bb99006~1.png",
+        "retrievedAt": "2026-10-06T05:14:47.961Z",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/005a0f4d764d9c609ff4c37a2bb99006~1.png",
+        "status": 200,
+        "file": "character-1-cache-body.source",
+        "retained": false
+      },
+      {
+        "name": "character-2-cache-body",
+        "url": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/e861c0c517df63e9f17e96685cc4bb14~1.png",
+        "retrievedAt": "2026-10-06T05:14:47.999Z",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/e861c0c517df63e9f17e96685cc4bb14~1.png",
+        "status": 200,
+        "file": "character-2-cache-body.source",
+        "retained": false
+      },
+      {
+        "name": "character-3-cache-body",
+        "url": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/7fd0bef40b29834e8add92234b352c3e~1.png",
+        "retrievedAt": "2026-10-06T05:14:48.000Z",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/7fd0bef40b29834e8add92234b352c3e~1.png",
+        "status": 200,
+        "file": "character-3-cache-body.source",
+        "retained": false
+      },
+      {
+        "name": "character-4-cache-body",
+        "url": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/294ebb9ceaac3c5352de0ebecab909ec~1.png",
+        "retrievedAt": "2026-10-06T05:14:48.001Z",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/294ebb9ceaac3c5352de0ebecab909ec~1.png",
+        "status": 200,
+        "file": "character-4-cache-body.source",
+        "retained": false
+      }
+    ]
+  },
+  "2015F-new-user/typography": {
+    "reviewedOn": "2026-10-05",
+    "sources": [
+      {
+        "file": "references/home/2015F-new-user/home-customize.png"
+      },
+      {
+        "file": "references/home/2015F-new-user/home-build-and-friends.png"
+      },
+      {
+        "file": "references/home/2015F-new-user/home-play-games.png"
+      },
+      {
+        "file": "references/auth-2015/2015F/register-style-0.source.css"
+      },
+      {
+        "file": "references/home/2015L/leanbase.source.css"
+      },
+      {
+        "file": "references/home/2015L/page.source.css"
+      }
+    ],
+    "datedInputs": [
+      {
+        "date": "January 17, 2015",
+        "kind": "Decoded public recording frames, preserved without modification",
+        "url": "https://www.youtube.com/watch?v=CfZ8mSm4K2U&t=313s",
+        "note": "The recording includes an advertising extension; injected links/capitalization and its sidebar are excluded."
+      },
+      {
+        "date": "February 27, 2015",
+        "kind": "Original shared leanbase stylesheet",
+        "url": "https://web.archive.org/web/20150227214702id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=leanbase___71f465fc3508bdea4bb0caae519e9836_m.css",
+        "rules": [
+          "h2,.h2{font-size:36px}",
+          "heading weight:300",
+          "body font-family:Source Sans Pro"
+        ]
+      },
+      {
+        "date": "September 22, 2015",
+        "kind": "Disclosed Home donor and its surviving stylesheets",
+        "note": "Same source/hash provenance as references/home/2015L/manifest.json; not a new in-window Home capture.",
+        "rules": [
+          ".feeds h2{margin:0;line-height:60px}",
+          "guide icons:60px",
+          "list-header right margin:24px; list-body width:calc(100% - 84px)",
+          "list-header/list-body padding:12px 0; list-item margin-bottom:12px",
+          "list-gallery li padding-bottom:20px",
+          "body font-size:16px; font-weight:300; font-family:Source Sans Pro; p line-height:1.5em"
+        ]
+      }
+    ],
+    "measurements": {
+      "method": "Original 1112x626 video-element screenshots. Compare the recovered 56x83 illustration PNGs, composited on white, resized near their natural size, with a bounded 0-1px blur/location search. This estimates an effective scale near 0.98 (approximately 0.96-1.00 across compressed examples), not an exact browser zoom. Text advances are measured using the same preserved Source Sans Pro Light font served by the project.",
+      "textBounds": "Manual readings, with roughly 2px uncertainty: Customize Your about 220px, Character about 138px; Build Something about 238px; Make Friends about 188px. The two heading lines are about 59px apart.",
+      "fontComparison": "36px text advances are 223.81px / 140.76px / 242.86px / 190.76px before scaling; 32px advances are 198.94px / 125.12px / 215.87px / 169.57px. Only 36px matches the recorded widths and wraps the Customize heading at the recorded column width.",
+      "iconComparison": "Using the preserved original SVG, the 60px candidate fits the recorded Customize glyph better than the 56px candidate at the illustration-derived scale. Per-candidate bounded results retained in icon-scale.json; compression/rasterization prevent pixel-identity claims.",
+      "layout": "Divider and status input left edges coincide in the recording. Text starts about 83px right of the divider start, consistent with 84px at scale ~0.98. The Customize divider spans about y=249..587, with illustrations ending about y=543: about 44px to the next divider. The Build section spans about y=225..427 and has four body lines. Combined original 12px top/body padding, 12px list margin and 20px gallery padding reproduce this spacing.",
+      "bodyText": "The unlinked first Make Friends line has a 320px dark-ink box in the decoded frame; the Build Something first-line prefix has a 188px box. Source Sans Pro Light at 16px measures 327.89px and 192.99px before scaling (~321.33px and ~189.13px at 0.98), matching within edge/raster uncertainty. The 14px regular override measures 296.38px and 175.36px, substantially too narrow. Full candidate results, including 16px regular and Arial alternatives, are in body-metrics.json; bounded ink regions/threshold are in body-ink.json and body-ink.py."
+    },
+    "implementation": [
+      "Remove extra 12px inset from the guide wrapper.",
+      "Use 36px/60px headings with zero margin and 60px sprites at the matching sprite offsets.",
+      "Use the donor 84px text offset and 12px top padding.",
+      "Section bottom combines 12px body padding plus 12px list margin (24px), with another 20px below image galleries (44px).",
+      "Keep the simplified local section/grid markup; exact original guide HTML remains unrecovered.",
+      "Remove the 14px regular paragraph override so paragraphs inherit the original 16px light body type; retain the 24px line spacing visible in the January footage."
+    ],
+    "limits": [
+      "No exact whole-page pixel identity, original guide eligibility or nonfresh zero-friend behavior is established.",
+      "The original guide DOM is not recovered; September 2015 spacing rules are disclosed donors corroborated by January 2015 frame geometry.",
+      "Video resize/compression, browser font rasterization and injected advertising text limit precise measurement.",
+      "No archived scripts are executed. The measured-text scratch script initially timed out with relative fonts in an image document, then succeeded using preserved inline font bytes.",
+      "Text-advance measurements used the preserved Source Sans Pro Light font. October 6, 2026 recovery verifies identical bytes in a December 1, 2014 capture; the February 2015 stylesheet establishes family, weight and size."
+    ],
+    "measurementFont": {
+      "original": "http://themes.googleusercontent.com/static/fonts/sourcesanspro/v7/toadOcfmlt9b38dHJxOBGNbE_oMaV8t2eFeISPpzbdE.woff",
+      "requested": "https://web.archive.org/web/20150728095607id_/http://themes.googleusercontent.com/static/fonts/sourcesanspro/v7/toadOcfmlt9b38dHJxOBGNbE_oMaV8t2eFeISPpzbdE.woff",
+      "resolved": "https://web.archive.org/web/20150728101333id_/https://themes.googleusercontent.com/static/fonts/sourcesanspro/v7/toadOcfmlt9b38dHJxOBGNbE_oMaV8t2eFeISPpzbdE.woff",
+      "status": 200,
+      "capture": "20150728101333",
+      "type": "font/woff",
+      "file": "midyear-media/10.woff",
+      "accepted": true,
+      "state": "direct-primary-window",
+      "path": "/archive/frame-2015/10.woff",
+      "scope": "Existing Source Sans Pro Light WOFF used only to measure candidate text advances. July 28, 2015 capture is outside the target window; this does not certify native January Firefox rasterization.",
+      "inWindowVerification": {
+        "reviewedOn": "2026-10-06",
+        "source": "https://web.archive.org/web/20141201140247id_/http://themes.googleusercontent.com/static/fonts/sourcesanspro/v7/toadOcfmlt9b38dHJxOBGNbE_oMaV8t2eFeISPpzbdE.woff",
+        "manifest": "references/frame/2015F/fonts/manifest.json",
+        "note": "December 1, 2014 recovery is byte-identical to this measurement font. Original recovery metadata retained; no historical-rasterization claim."
+      }
+    }
+  },
+  "2015F-presence-icons": {
+    "subject": "Home's friend presence icons (in game, in Studio, online) in December 2014–February 2015",
+    "retrievedOn": "2026-11-02",
+    "files": [
+      {
+        "file": "home-page-20150103142111.source.css",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___23eaa2a02daf58e4abd328f865100dba_m.css",
+        "source": "https://web.archive.org/web/20150103142111id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___23eaa2a02daf58e4abd328f865100dba_m.css",
+        "capturedAt": "2015-01-03T14:21:11Z",
+        "found": "The only in-window bundle carrying Home's Friend.css among the first 60 of the 194 page bundles (FetchCSS?path=page___…) that the Wayback CDX lists with status 200 from December 2014 to March 2015; the other hit, page___22e434f54f93bd4d46f671c0223d3641 (March 21, 2015), is outside the window. Its sections are SiteStyle.css, Pages/Home/HomePage.css, Pages/Shared/Game.css, Pages/Shared/Friend.css, Pages/Shared/DevEx.css and Pages/Shared/Facebook.css."
+      }
+    ],
+    "observations": [
+      "Observed, January 3, 2015: Friend.css gives .rbx-icon-default-friendstatus, .rbx-icon-ingame, .rbx-icon-instudio and .rbx-icon-online the /images/Home/friendsstatus.svg sprite at 28px, with .rbx-icon-ingame at 0 0, .rbx-icon-instudio at 0 -28px and .rbx-icon-online at 0 -56px.",
+      "Observed, January 3, 2015: only .friend .rbx-icon-online is positioned (right -8px, top 70px) and given the narrow-layout #00a2ff bar; the September 2015 donor (references/home/2015L/page.source.css) positions every .friend .friend-status instead and adds #02b757 and #f68802 bars for in game and in Studio.",
+      "Donor, August–September 2015: the sprite itself (references/home/2015L/media/friendsstatus.svg, Wayback captures from August 8, 2015) draws InGame green #02B757 at the top, InStudio orange #F68802 at 28px and Available blue #00A2FF at 56px. No in-window capture of the sprite exists in the Wayback CDX.",
+      "Observed, February 14, 2015 (references/frame/2015F-rail-video/_YlJBPi5mbc-153.png, signed-in Home): friend cards carry green, blue and one orange icon, consistent with the three sprite positions."
+    ],
+    "decisions": [
+      "Rewind's Home (static/archive/home-2015/home.css, built from the September 2015 donor) adds the donor's .rbx-icon-instudio rules beside its in-game and online ones; the class and its sprite position are in-window, the orange colour is the donor sprite's, matched by the February 14 frame.",
+      "The icon's title is the location the friends list names after 'is online at': the place, 'Studio - <place>' or 'Website'. The September 2015 donor shows the place and 'Website' titles; no capture shows a Studio title."
+    ]
+  },
+  "2015F-recently-played": {
+    "scope": "Recently Played Home game-card crop associated with a February 3, 2015 first-hand website report",
+    "topic": "https://devforum.roblox.com/t/can-this-text-be-slightly-darker/12632",
+    "post": {
+      "id": 137517,
+      "number": 1,
+      "createdAt": "2015-02-03T21:25:00.000Z",
+      "updatedAt": "2024-10-29T21:23:58.630Z",
+      "version": 2
+    },
+    "screenshot": {
+      "file": "recently-played.png",
+      "width": 483,
+      "height": 211
+    },
+    "observations": [
+      "RECENTLY PLAYED heading and three white game cards with rectangular thumbnail artwork, single-line clipped titles and pale player counts ending in Online.",
+      "The crop independently supports the January 5, 2015 screenshot’s rectangular-card anatomy and light player count, but its sans-serif count and capitalized Online differ from that January crop. It does not supply the same font or spacing measurements.",
+      "Account names, game titles, imagery and live counts are source content, not application fixtures."
+    ],
+    "limits": [
+      "The containing post was edited October 29, 2024. The February 3, 2015 date establishes the report date; no original image upload or screenshot capture date is recovered.",
+      "The crop excludes browser chrome, extensions, the navigation and the rest of Home. Extension absence and exact page-scale mapping cannot be established.",
+      "Preserve this as corroborating partial evidence. The selected January 2015 card treatment remains based on its own screenshot; do not silently combine typography, capitalization or spacing from incompatible variants.",
+      "No original authenticated Home HTML/CSS, hover state, narrow viewport, card ordering rule or recommendation behavior is established."
+    ],
+    "sources": [
+      {
+        "file": "recently-played.png",
+        "original": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/8/6/a/9/86a9d9b15a11c068c5b71774f20f69fa5897b770.png",
+        "retrievedAt": "2026-10-13T01:56:25.808Z"
+      },
+      {
+        "original": "https://devforum.roblox.com/t/12632.json",
+        "retrievedAt": "2026-10-13T01:55:38.126Z"
+      }
+    ]
+  },
+  "2015F-upper-video": {
+    "scope": "Authenticated upper Home from a video published February 16, 2015 Pacific / February 17, 2015 UTC; in-window corroboration of anatomy, not exact CSS geometry",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=1c_mX5xM6fU",
+      "id": "1c_mX5xM6fU",
+      "title": "ROBLOX TUTORIALS: How to get TIX!",
+      "publishedAt": "2015-02-16T22:52:57-08:00",
+      "publishedAtUtc": "2015-02-17T06:52:57Z",
+      "watchRetrievedAt": "2026-10-13T04:01:07.962Z",
+      "watchStatus": 200,
+      "metadataDurationSeconds": 250,
+      "dateBasis": "The preserved current original YouTube watch response supplies microformat.playerMicroformatRenderer.publishDate. The screen-recording exposure time and any subsequent video edits are not independently established."
+    },
+    "frame": {
+      "file": "1c_mX5xM6fU-hd-0.png",
+      "requestedTime": 0,
+      "currentTime": 10.013534,
+      "mediaTime": 10,
+      "videoWidth": 1280,
+      "videoHeight": 720,
+      "duration": 249.701,
+      "readyState": 4,
+      "seeking": false,
+      "error": null,
+      "capturedAt": "2026-10-13T04:04:05.066Z",
+      "source": "https://www.youtube.com/watch?v=1c_mX5xM6fU&t=0s",
+      "viewport": [
+        1250,
+        900
+      ],
+      "nativeDecodedDimensions": [
+        1280,
+        720
+      ],
+      "displayedPngDimensions": [
+        858,
+        483
+      ]
+    },
+    "captureMethod": "Public YouTube playback in disposable headless Edge through Puppeteer. The expected video id and 250-second duration were checked, HD playback was selected with the player API, and requestVideoFrameCallback supplied the actual decoded mediaTime before pausing. Screenshot covers the video element at displayed size. The requested start was 0 seconds; playback advanced to mediaTime 10 seconds during startup. The PNG is a derived capture artifact, not an original video file or original browser screenshot.",
+    "observations": [
+      "The decoded frame shows the original browser address www.roblox.com/home and an authenticated page with Hello, Vauldron!, a cropped full-body avatar and a membership icon.",
+      "FRIENDS (17) heads a strip of nine visible friend cards with avatars and names; a green in-game indicator is visible on one friend. See All is present at the right.",
+      "RECENTLY PLAYED shows six white rectangular game cards, clipped single-line titles and pale counts ending in Online. MY FAVORITES follows with six visible cards and its own See All.",
+      "The frame independently corroborates upper Home anatomy implemented from earlier partial evidence and the disclosed September 2015 donor. No maintained UI change is required.",
+      "Capitalized Online and sans-serif player counts agree with the separate February 3, 2015 Recently Played crop. They differ from the selected January 5, 2015 card treatment. This source does not replace or combine the January typography/capitalization measurements."
+    ],
+    "limits": [
+      "Publication metadata comes from a current watch response, not a recovered original 2015 response. It establishes publication, not recording time or an unedited original upload.",
+      "This is compressed screen-recording footage, with an original Chrome window and taskbar captured inside the video. Chrome extension icons are visible in the toolbar; their effects and original browser zoom are unknown. No obvious word-link injections or extra sidebar are visible in this frame, but absence of extension effects is not certified.",
+      "The delivered decoded stream is 1280 × 720; the displayed PNG has its own dimensions. Modern player clipping and scaling affect the derived screenshot. Neither set of image dimensions establishes original website CSS pixels, fonts, colors or spacing.",
+      "The inspected recording leaves this upper view for a profile and sign-up page, then returns to the same upper Home view. No lower Home status composer, Blog News, My Feed, fresh-account guide, nonfresh zero-friend state, empty personal games, hover or responsive behavior is established.",
+      "Captured account identity, membership, friend count, presence, avatars, games, online counts, balances, advertisements and browser text are source content only, never application fixtures.",
+      "The preserved current watch HTML includes scripts for provenance only. It remains inert and is not executed or served as application content."
+    ],
+    "sources": [
+      {
+        "file": "1c_mX5xM6fU-hd-0.png",
+        "width": 858,
+        "height": 483,
+        "role": "Derived screenshot of a paused decoded video frame at displayed player size; unchanged after capture"
+      }
+    ]
+  },
+  "2015L": {
+    "label": "2015L · September 22, 2015, 18:44:17 UTC (Wayback replay key preserved in the replay's inlined asset URLs)",
+    "requested": "https://archive.miikart.co/2015/2015.html_Files/Sept6home-90ea70607c1da97f.html",
+    "resolved": "2015-09-22 18:44:17",
+    "resolvedBasis": "Fifty inlined asset URLs carry the Wayback rewrite key /web/20150922184417im_/ and the recovered leanbase CSS ends with the Wayback comment FILE ARCHIVED ON 18:44:17 Sep 22, 2015. The asset /images/NextStyleGuide/generic_07072015.svg was also captured at 20150922184424, seven seconds later, consistent with the same crawl.",
+    "records": [
+      {
+        "role": "document-replay",
+        "file": "miikart-2015-09-22-home.replay.html",
+        "source": "https://archive.miikart.co/2015/2015.html_Files/Sept6home-90ea70607c1da97f.html",
+        "retrieved": "2026-09-10",
+        "note": "Miikart/Frontend Research mirror of a Wayback replay. The original document had its stylesheet links replaced by two inlined style blocks (one of which carries a contributor comment) and one archive-corrupted gigya URL; all fifty other asset URLs remain rewritten to /web/20150922184417im_/. This is the dated primary markup. The original Wayback document record is not in the public CDX: http://www.roblox.com/home has no 2015 200 capture and 2015-09-22 has no /home, / or /My/Home.aspx capture. The capture is a Save Page Now-style authenticated crawl, not an anonymous one."
+      },
+      {
+        "role": "document-mirror",
+        "file": "hamblo-2015-home.source.html",
+        "source": "https://archive.hamblo.xyz/Unsorted/random%20pages/9-6-2015%20Home%20Page.html",
+        "retrieved": "2026-09-07",
+        "note": "Copied unchanged from references/finobeans/hamblox/2015-home-sept.source.html. Clean relative markup with the same two content-hash stylesheet URLs. The '9-6-2015' label is a filename claim, not a verified capture date; its HTTP Last-Modified is 2024-12-11. It lacks the #HomeContainer wrapper and the facebook-jssdk/SocialIdentitiesInformation/PlaceLauncherStatusPanel hooks present in the dated replay, so it corroborates content but is not the build source."
+      },
+      {
+        "role": "screenshot",
+        "file": "miikart-2015-09-22-home.png",
+        "source": "https://archive.miikart.co/2015/2015.html_Files/image-dd8f5d5b14aefffd.png",
+        "retrieved": "2026-09-10",
+        "note": "Full-page render of the replay. Confirms the signed-in page with Hello, CPProGamer!, Friends (122), Recently Played, My Favorites, Friend Activity, Blog News, My Feed and Connect With Facebook, and the 160px skyscraper reservations."
+      }
+    ],
+    "styles": [
+      {
+        "role": "leanbase",
+        "file": "leanbase.source.css",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=leanbase___f9e2a82b042c4b4f945b16e30fb19e87_m.css",
+        "requested": "https://web.archive.org/web/20150818233934id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=leanbase___f9e2a82b042c4b4f945b16e30fb19e87_m.css",
+        "resolved": "2015-08-18 23:39:34",
+        "contentHash": "f9e2a82b042c4b4f945b16e30fb19e87",
+        "note": "Content-hashed URL linked by both documents. The replay's inlined copy matches these bytes up to the Wayback FILE ARCHIVED ON comment. The content hash dates the stylesheet version to August 2015; the document was served with it on September 22."
+      },
+      {
+        "role": "page",
+        "file": "page.source.css",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___0513ca5a00c9bdedff82380744b7def6_m.css",
+        "requested": "https://web.archive.org/web/20220918172801id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___0513ca5a00c9bdedff82380744b7def6_m.css",
+        "resolved": "2022-09-18 17:28:01",
+        "contentHash": "0513ca5a00c9bdedff82380744b7def6",
+        "note": "HomePage.css (~/CSS/Pages/Home/HomePage.css), content-addressed by the URL hash. Its only Wayback captures are 2022-09-18 and 2026; the September 2015 bytes are not separately archived. The replay's inlined copy matches these bytes except for one archive-corrupted gigya URL, which the recovered capture preserves correctly."
+      }
+    ],
+    "gaps": [
+      "No signed-out 2015 home/landing capture is part of this reference; the January to November 2015 root landing pages (ROBLOX.com You Make the Game) and the March 2015 signed-in home screenshot are separate leads.",
+      "The original document response bytes are not recoverable from the public CDX; recording the replay key is the strongest resolved date available.",
+      "friendly mirror comparisons: the hamblo copy lacks #HomeContainer and three JS-hook nodes, so it is not used as the build source.",
+      "Presence state for friends (online vs in-game), live recommendation content, temporary blog announcements, user advertisements and account identities in the capture are evidence, never application state."
+    ]
+  },
+  "2015L/controls": {
+    "retrievedAt": "2026-09-21T17:51:32.616Z",
+    "document": "../miikart-2015-09-22-home.replay.html",
+    "records": [
+      {
+        "file": "home-controller.source.js",
+        "url": "https://js.rbxcdn.com/89b019cd9fe489276f2230250c461975.js.gzip",
+        "scope": "Exact content-addressed bundle linked by the September implementation donor; not February evidence."
+      },
+      {
+        "file": "sharing.gif",
+        "url": "https://images.rbxcdn.com/ec4e85b0c4396cf753a06fade0a8d8af.gif",
+        "scope": "Exact image URL linked by the September Home status composer."
+      }
+    ],
+    "limitations": "Busy/error styling is a September donor adaptation. No complete in-window Home or authenticated Games personal-sort body was recovered. Failed drafts are retained and duplicate pending submits suppressed as local usability fixes. Recovering the linked bytes today does not independently establish their deployment date; the bundle also contains an unused two-step-verification prompt, which is not imported or backdated."
+  },
+  "2015M-feed": {
+    "scope": "March 17, 2015 Home group-shout feed crop; partial donor outside the December 2014–February 2015 website window",
+    "topic": "https://devforum.roblox.com/t/rbxdev-logo-is-difficult-to-see/13700/7",
+    "post": {
+      "id": 149100,
+      "number": 7,
+      "author": "Lilly_S",
+      "createdAt": "2015-03-17T19:22:45.000Z",
+      "updatedAt": "2024-10-28T09:24:55.288Z",
+      "version": 2
+    },
+    "screenshot": {
+      "file": "group-shouts.png",
+      "width": 465,
+      "height": 925,
+      "visibleDates": "All five visible shout timestamps read 3/17/2015, from 4:15 PM through 4:23 PM. The displayed timezone is unknown."
+    },
+    "observations": [
+      "The crop shows linked group titles beside group-logo images, quoted shout text, parenthesized posted-by attribution and pale timestamps, with horizontal separators between entries.",
+      "It independently corroborates the group-shout row anatomy supplied by the disclosed September 2015 Home implementation donor. The current implementation already follows that anatomy; preserving this crop does not change the UI.",
+      "Group names, logos, shout content, authors and live timestamps are source evidence only, never application fixtures."
+    ],
+    "limits": [
+      "The report was posted March 17, 2015, outside the website window. The visible dates corroborate the depicted shout dates; no independent original screenshot exposure or upload timestamp is recovered.",
+      "The containing post was edited October 28, 2024. The current original-resolution attachment bytes are preserved together with the unmodified retrieved topic response; their association with the initial post cannot be independently verified.",
+      "The crop excludes browser chrome, the navigation, the remainder of Home and its original viewport. Browser zoom and the absence or effect of extensions are unknown.",
+      "Image dimensions describe preserved pixels, not certified CSS geometry. No exact font, size, spacing, color, hover behavior, narrow viewport or complete page-layout claim follows from this crop.",
+      "The surrounding topic reports a thumbnail transparency defect. Black thumbnail backgrounds in the crop do not establish the intended website presentation."
+    ],
+    "sourceQualityDecisions": [
+      {
+        "topic": "https://devforum.roblox.com/t/why-dont-we-have-any-control-of-how-the-website-looks-to-us/13327",
+        "createdAt": "2015-03-01T02:10:18.000Z",
+        "decision": "Exclude its illustrated Home and navigation layouts from original-site geometry evidence. The first post explicitly describes a hand-built redesign; later posts explicitly describe a custom Chrome extension. No unrelated mockup images are preserved here."
+      }
+    ],
+    "sources": [
+      {
+        "file": "group-shouts.png",
+        "original": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/f/4/e/8/f4e88a1624b8bb0710545a1ae0d9ee4e9f5db400.png",
+        "retrievedAt": "2026-10-13T02:27:44.224Z"
+      },
+      {
+        "original": "https://devforum.roblox.com/t/13700.json",
+        "retrievedAt": "2026-10-13T02:27:22.032Z"
+      }
+    ]
+  },
+  "2015M-upper": {
+    "scope": "Photographed upper authenticated Home associated with a March 20, 2015 Twitter post; disclosed partial donor outside the December 2014–February 2015 website window",
+    "post": {
+      "url": "https://x.com/joebrewerRblx/status/578784956295434240/photo/1",
+      "id": "578784956295434240",
+      "author": "joebrewerRblx",
+      "createdAt": "2015-03-20T05:07:41.000Z",
+      "text": "Maintenance Again http://t.co/YDs6N6GSBR",
+      "currentSyndicationReportsEdited": false,
+      "mediaUrl": "https://pbs.twimg.com/media/CAhB2YnUwAAFISP.jpg"
+    },
+    "dateAndMediaBasis": "The unmodified current Twitter syndication response supplies the tweet creation timestamp and links this exact media URL. The original-resolution Twitter CDN JPEG is preserved unchanged. The screenshot exposure time is not independently established.",
+    "image": {
+      "file": "upper-home.jpg",
+      "width": 1024,
+      "height": 768
+    },
+    "observations": [
+      "A photographed monitor shows the Hello, joebrewer! greeting beside an avatar crop, followed by FRIENDS (26), a partly cropped See All button and nine visible friend cards.",
+      "Friend cards contain full-body avatars, names and green in-game indicators on some cards. This independently supports the post-rollout Friends caption and upper Home anatomy already used by Rewind; it does not require a UI change.",
+      "A temporary orange maintenance announcement is visible above Home. Its incident-specific copy is evidence only, not a permanent product fixture.",
+      "The previously cached mirror attachment for this tweet contained an Invalid resource JSON response. These are newly recovered actual image bytes from the media URL reported by Twitter."
+    ],
+    "limits": [
+      "The March 20, 2015 tweet date is outside the website window. Preserve its real date and donor classification; do not present it as January or February 2015 evidence.",
+      "The image is a camera photograph with perspective distortion, glare, blur, partial clipping and no reliable browser viewport or page-scale mapping. No exact CSS pixel, color, font or spacing claim is established.",
+      "The photo excludes most browser chrome and does not establish the absence or effects of browser extensions. Only visible anatomy and captions are corroborated.",
+      "The current syndication response reports isEdited false. No original 2015 API response, original media-upload time or independent edit history is recovered.",
+      "No status-form presentation, zero-friend state, fresh-account eligibility predicate, hover state, narrow-layout behavior or lower Home composition is established.",
+      "The maintenance incident, account identity, avatars, friend names, friend count and presence are source content only, never live application fixtures."
+    ],
+    "sources": [
+      {
+        "file": "upper-home.jpg",
+        "original": "https://pbs.twimg.com/media/CAhB2YnUwAAFISP.jpg?name=orig",
+        "retrievedAt": "2026-10-13T03:01:26.499Z"
+      },
+      {
+        "original": "https://cdn.syndication.twimg.com/tweet-result?id=578784956295434240&lang=en&token=1eib1b6cehcn",
+        "retrievedAt": "2026-10-13T03:01:13.553Z"
+      }
+    ]
+  },
+  "2014F-feed-kinds": {
+    "scope": "Which kinds of rows June 2014's My Feed held, for the 2014 theme's Home (src/lib/server/eras/2014/home.ts). Observed (in window, forum text) and observed (named donor, November 24, 2014).",
+    "retrieved": "2026-11-15",
+    "sources": [
+      {
+        "url": "https://devforum.roblox.com/t/more-feed-features/6134",
+        "read": "https://devforum.roblox.com/t/6134.json",
+        "post": {
+          "id": 65057,
+          "number": 1,
+          "author": "GollyGreg",
+          "createdAt": "2014-06-29T21:51:26Z",
+          "version": 2
+        },
+        "viewer": "a signed-in member describing his own Home",
+        "says": "Its first paragraph: the current Home 'sends you to your news feed, where groups and players can shout at you', and the feed goes unupdated for days when friends don't post. It proposes new feed reasons (favoriting a place, playing a game, a place update, an item selling well); replies of June 29 and July 4, 2014 agree the feed has nothing else.",
+        "limits": "Version 2 of the post: GollyGreg appended an edit on February 8, 2015 (post 10, 'Updated OP with Edit'). The quoted opening is read as June's text, but the revision history is not public (posts/65057/revisions/1.json answers invalid parameters), so that is not independently verified."
+      },
+      {
+        "file": "references/frame/2014-june/home-november-donor.source.html",
+        "says": "November 24, 2014's signed-in Home: 19 feed rows, 13 group shouts (feed-asset, 'posted by') and 6 friend statuses (feed-user-avatar); no place rows."
+      },
+      {
+        "file": "references/home/2015F-feed-controls/friend-status-feed.png",
+        "says": "February 6-7, 2015: the earliest crop with place-creation rows."
+      },
+      {
+        "file": "src/lib/archives/hosts/blog/2015/2015-02-friends-and-followers-makes-roblox-more-social-and-even-more-fun.html",
+        "says": "Friends and Followers launched February 4, 2015 (the post's datetime), naming an intelligent feed among what it unlocks. The February 6-7, 2015 crop with place-creation rows is the one GollyGreg posted under \"Edit - Post F&F update phase 1\" (February 8, 2015), complaining of the new rows as spam, so the rows arrive with that launch."
+      }
+    ],
+    "decision": "The 2014 theme's My Feed draws group shouts and statuses only; place-creation rows stay in the 2015 theme.",
+    "searches": [
+      "Wayback CDX roblox.com/home and roblox.com/my/home.aspx, prefix, January 1, 2013 to September 30, 2014, collapse=urlkey (November 15, 2026): no 200 /home page, only place and item pages whose names start with Home.",
+      "YouTube 'roblox home page 2014' with uploads April 1 to June 30, 2014: one hit, a June 8, 2014 ROBLOX livestream (XMCneSckwJQ), not a Home page."
+    ],
+    "reasoning": "Absence from the November 24, 2014 capture alone would not show the kind was missing: a member's feed shows place rows only when someone they follow makes a place. The decision rests on three agreeing sources: the June 2014 post describing a shouts-and-statuses feed and proposing place activity as new, the November capture, and place rows first appearing two days after Friends and Followers launched, called new by the same member. Not proven: no April-June 2014 signed-in Home survives."
+  }
+}

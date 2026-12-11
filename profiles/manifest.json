@@ -1,0 +1,2181 @@
+{
+  "2014L": {
+    "scope": "references/profiles/2014L/",
+    "label": "2014L · authenticated own Profile page from the Hamblox November 2014 browser cache (labelled donor, not in-window evidence)",
+    "records": [
+      {
+        "key": "own-profile-page",
+        "role": "Signed-in viewer's own profile (User.aspx): owner-only heading, status editor, friends Edit button and place owner menu",
+        "requested": "https://archive.hamblo.xyz/Unsorted/2014%20cache/november/web.roblox.com/User.aspx",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/november/web.roblox.com/User.aspx",
+        "capture": "On or after 2014-11-24 18:44 (latest friend \"last seen\" timestamp in the page); cache file date not preserved",
+        "file": "profile-own.source.html",
+        "notes": [
+          "Its main stylesheet main___ccb0870e5c356f13245dc096ba3df9ae_m.css is the one served by the Wayback catalog capture 20141130064412 (references/catalog/2014/public-december-landing.source.html), so this is the site build of the day before the December 1, 2014 window opens.",
+          "Body structure matches the February 28, 2015 public profile capture (references/profiles/2015F): 71 of its 81 element ids and the same section order. The differences are owner-only controls versus the visitor Friend/Message buttons.",
+          "Owner-only donors: \"Your Profile\" heading with \"(View Public Profile)\"; \"> Update My Status\" editor (254-character field, Save); \"My Friends\" heading with an Edit button; place menu Configure, Advertise, Create Badge, Create Game Pass, Developer Stats; Create Set dialog.",
+          "The page shows one real player's account, friends, badges and inventory. They are evidence only and are never rendered."
+        ],
+        "status": "added 2026-09-22"
+      },
+      {
+        "key": "own-profile-stylesheet",
+        "role": "Page stylesheet named by the November owner profile; centers the 450px avatar pane, including the public-view link.",
+        "requested": "https://web.archive.org/web/20141122004711id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___6c1cdae9f378ac053b781fbca3a17753_m.css",
+        "capture": "November 22, 2014 00:47:11 UTC",
+        "file": "profile-own.source.css"
+      }
+    ]
+  },
+  "2015F": {
+    "label": "Early-2015 (February 28, 2015) sources",
+    "sources": [
+      {
+        "key": "profile-1",
+        "original": "http://www.roblox.com:80/User.aspx?ID=1",
+        "requested": "https://web.archive.org/web/20150228010111id_/http://www.roblox.com:80/User.aspx?ID=1",
+        "resolved": "https://web.archive.org/web/20150228010111id_/http://www.roblox.com:80/User.aspx?ID=1",
+        "stamp": "20150228010111",
+        "file": "profile-1-20150228010111.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "styles": [
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "requested": "https://web.archive.org/web/20150228010111id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolved": "https://web.archive.org/web/20150228024842id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolvedTimestamp": "20150228024842",
+            "file": "profile-1-style-0.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9871c8af96b45c57d2ede0234f283e3f_m.css",
+            "requested": "https://web.archive.org/web/20150228010111id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9871c8af96b45c57d2ede0234f283e3f_m.css",
+            "resolved": "https://web.archive.org/web/20150227183301id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9871c8af96b45c57d2ede0234f283e3f_m.css",
+            "resolvedTimestamp": "20150227183301",
+            "file": "profile-1-style-1.source.css",
+            "contentType": "text/css"
+          }
+        ]
+      }
+    ]
+  },
+  "2015F-builderman": {
+    "label": "builderman (User.aspx?ID=156), February 2015, with a September 2015 donor",
+    "purpose": "What migrations/031-builderman-2015.sql and 032-builderman-clothes-and-signup-rules.sql set on Rewind's builderman account: role, membership, ROBLOX Badges, knockouts, join date, body colours and worn items. Evidence only.",
+    "sources": [
+      {
+        "key": "profile-20150207",
+        "original": "http://www.roblox.com:80/User.aspx?id=156",
+        "requested": "https://web.archive.org/web/20150207083833id_/http://www.roblox.com:80/User.aspx?id=156",
+        "stamp": "20150207083833",
+        "file": "user-156-20150207083833.source.html",
+        "anonymous": true,
+        "shows": [
+          "'builderman's Profile', '[ Offline ]', an empty UserBlurb (display:none), Send Friend Request and Send Message.",
+          "Avatar http://t7.rbxcdn.com/581fcc62fcf42bac5700ff3818dc15d4 with the overlay http://images.rbxcdn.com/bf448d2ee7f7c482b345427936c128a3.png, the TBC overlay Rewind serves as /archive/2015/profile-media/ea46a6fc3bbcf49a-avatar-overlay.png (references/profiles/2015M/manifest.json, avatar-overlay).",
+          "ROBLOX Badges, in order: Administrator, Friendship, Combat Initiation, Homestead, Bricksmith, Veteran, Warrior, Inviter, Turbo Builders Club, Welcome To The Club. No Bloxxer.",
+          "Statistics: Friends 0, Place Visits 9,297,280, Knockouts 352, Forum Posts 916, Followers 67,867,965.",
+          "Groups: Builderman (gid 5), Builders Club (gid 8), Staff (gid 3829), Turbo Builders Club (gid 9).",
+          "Active Places, first: Ninjas vs. Samurai Pagoda Battle (430517), Martian Invasion, King of the Hill v1.5 UPDATED, Castle Warfare, Elemental Lake, Emerald Forest, …; player badges from other creators' games."
+        ]
+      },
+      {
+        "key": "profile-20150226",
+        "original": "http://www.roblox.com:80/User.aspx?id=156",
+        "requested": "https://web.archive.org/web/20150226203805id_/http://www.roblox.com:80/User.aspx?id=156",
+        "stamp": "20150226203805",
+        "file": "user-156-20150226203805.source.html",
+        "anonymous": true,
+        "shows": [
+          "The same avatar image (581fcc62…) and TBC overlay at the end of the window. The November 9, 2014 and February 10, 2015 captures (not preserved) show the same avatar hash."
+        ]
+      },
+      {
+        "key": "avatar-2014",
+        "original": "http://t7.rbxcdn.com/581fcc62fcf42bac5700ff3818dc15d4",
+        "requested": "https://web.archive.org/web/20140612095759id_/http://t7.rbxcdn.com/581fcc62fcf42bac5700ff3818dc15d4",
+        "stamp": "20140612095759",
+        "file": "avatar-581fcc62-20140612095759.png",
+        "contentType": "image/png",
+        "shows": [
+          "The 352x352 render both in-window captures name; its only archived copy is from June 12, 2014, and a content-hashed image cannot change, so this is the render the February 2015 page displayed.",
+          "Orange Turbo Builders Club Hard Hat, a smiling face, a black ROBLOX hoodie over a red shirt, blue jeans with grey shoes, Roblox 2.0 body, light skin on the head and hands."
+        ]
+      },
+      {
+        "key": "profile-donor-20150905",
+        "donor": "September 5, 2015 donor: the 2015 User.aspx lists no worn items or join date. The avatar matches the February render (below), so the outfit is the same.",
+        "original": "http://www.roblox.com:80/users/156/profile",
+        "requested": "https://web.archive.org/web/20150905005049id_/http://www.roblox.com:80/users/156/profile",
+        "stamp": "20150905005049",
+        "file": "users-156-profile-20150905005049.source.html",
+        "anonymous": true,
+        "shows": [
+          "Join Date 3/8/2006; Place Visits 8,563,647; the TBC overlay; a group link to gid 3829 (Staff).",
+          "CURRENTLY WEARING: Mr. Chuckles (10907541), Roblox 2.0 Torso (27112025), Right Arm (27112039), Left Leg (27112056), Right Leg (27112068), Left Arm (27112052), Jeans (Builderman Bought) ORIGINAL. (27223104), ROBLOX R&R&R Hoodie by 1blox (13343843), Turbo Builders Club Hard Hat (11844853).",
+          "Avatar http://t5.rbxcdn.com/020aa5f13106602b57a5f8b3267d9294."
+        ]
+      },
+      {
+        "key": "avatar-donor",
+        "original": "http://t5.rbxcdn.com/020aa5f13106602b57a5f8b3267d9294",
+        "requested": "https://web.archive.org/web/20150905005049im_/http://t5.rbxcdn.com/020aa5f13106602b57a5f8b3267d9294",
+        "stamp": "20160102033356",
+        "file": "avatar-020aa5f1-20160102033356.png",
+        "contentType": "image/png",
+        "shows": [
+          "The donor profile's render, the only capture (January 2, 2016). Pose, hat, face, hoodie, jeans and skin match the 2014 render; pixels differ only by re-render noise (mean absolute difference about 4 per channel)."
+        ]
+      },
+      {
+        "key": "item-13343843-20150212",
+        "original": "http://www.roblox.com:80/ROBLOX-R-R-R-Hoodie-by-1blox-item?id=13343843",
+        "requested": "https://web.archive.org/web/20150212070253id_/http://www.roblox.com:80/ROBLOX-R-R-R-Hoodie-by-1blox-item?id=13343843",
+        "stamp": "20150212070253",
+        "file": "item-13343843-20150212070253.source.html",
+        "anonymous": true,
+        "shows": [
+          "'ROBLOX R&R&R Hoodie by 1blox', a Shirt, Creator: 1blox (seller id 1738589), Created 7/20/2009, updated 10/4/2013 4:45:01 PM, Genres: All.",
+          "On sale: Price 10 ROBUX and 100 Tickets, 285171 Sold.",
+          "The description that Rewind lists, beginning 'The \"Original\" builderman shirt!' and naming builderman and 1blox as its wearers."
+        ]
+      },
+      {
+        "key": "item-27223104-20130515",
+        "donor": "May 15, 2013 donor: no capture between it and 2019. The item's own text says it is off sale, and the page's Buy Now is disabled ('This item is no longer for sale.'), so it stays off sale.",
+        "original": "http://www.roblox.com:80/Jeans-Builderman-Bought-ORIGINAL-item?id=27223104",
+        "requested": "https://web.archive.org/web/20130515215624id_/http://www.roblox.com:80/Jeans-Builderman-Bought-ORIGINAL-item?id=27223104",
+        "stamp": "20130515215624",
+        "file": "item-27223104-20130515215624.source.html",
+        "anonymous": true,
+        "shows": [
+          "'Jeans (Builderman Bought) ORIGINAL.', Pants, Creator: GagaforGaga, Created 5/16/2010, updated 5/18/2012 1:51:33 PM, Genres: All, 2813 Sold, off sale.",
+          "The description that Rewind lists, beginning 'Jeans...these go great with the Action Figure body.'"
+        ]
+      }
+    ],
+    "decisions": [
+      "Role admin (the Administrator badge), Turbo Builders Club with no end date, knockouts 352.",
+      "Wipeouts 352: not shown anywhere; Bloxxer (250 knockouts, more knockouts than wipeouts) is missing from his badges, so wipeouts were at least his knockouts. The least such value is used.",
+      "Join date March 8, 2006, from the donor.",
+      "Body colours: Pastel brown (1030, #FFCC99) on every part. No capture names them. The render's lit skin is about rgb(230,189,146) (green/red 0.82, blue/red 0.63), nearer Pastel brown than Light orange (125); Pastel brown left the palette in May 2017, when builderman's body colour turned grey (roblox.fandom.com Player:Builderman, citing the May 25, 2017 avatar editor update), while Light orange stayed. All parts share one colour because they all turned grey together. Checked on Rewind's own render with Pastel brown (same pose and lighting): face patches resized to 420px average rgb(157,128,98), (136,110,83), (151,122,93) in the 2014 render and (159,128,97), (136,109,82), (151,121,91) in Rewind's, within 2 per channel. The torso and legs are hidden by the clothes and are not evidenced separately.",
+      "Worn: Turbo Builders Club Hard Hat, Mr. Chuckles, the Robloxian 2.0 package's parts, ROBLOX R&R&R Hoodie by 1blox (13343843) and Jeans (Builderman Bought) ORIGINAL. (27223104).",
+      "The hoodie (really by 1blox) and the jeans (really by GagaforGaga) are listed with builderman as their creator: owner decision, October 30, 2026 ('just say builderman uploaded them'). They keep their period names, descriptions, Created and Updated dates and recovered content; the hoodie is on sale at 10 ROBUX or 100 Tickets as February 12, 2015 shows, the jeans off sale as their 2013 donor shows. Imported with the period catalog importer (importPeriodCatalog) from a two-item list, then credited by migration 032.",
+      "Not reproduced: Friends 0, Followers, Forum Posts and Place Visits (Rewind counts its own), the four groups (not in Rewind), his places (place files not recovered), player badges.",
+      "Rewind's render of the finished outfit matches the 2014 render by eye: hat, face, hoodie with red shirt, jeans with grey shoes, skin."
+    ]
+  },
+  "2015F-follow-policy-gap": {
+    "purpose": "Gap record: the profile's Follow button when its owner does not accept new followers (Settings 'Who can follow me').",
+    "recordedOn": "2026-11-05",
+    "background": "Follow came with the February 4, 2015 Friends and Followers rollout (references/friends/2015F-followers-rollout). The same article says Account Settings control whether people can follow you; it does not say what the profile shows a visitor who may not.",
+    "searches": [
+      "references/friends/2015F-followers-rollout (February 4, 2015 blog): prose only, no presentation.",
+      "Signed-in profile footage already preserved: ZgfYlPe1iaI (January 11, 2015; references/profiles/2015F-signed-in-frames and 2015J-send-message-viewer) predates the rollout and shows no Follow button on any of three profiles; B_H4HwC6NeE (February 8, 2015) is the owner's own profile; QZE6bXoGE1M (February 15, 2015; references/inventory/2015F-owner-video) is the owner's own profile.",
+      "Signed-out profile captures of February 2015 (references/profiles/2015F/presence-2026-10-08/profile-1-20150228010111.source.html, references/profiles/2015F/empty-panes/profile-7.source.html): no #FollowButton element is served to a guest; the inline script only sizes #ProfileButtons with $('#FollowButton').outerWidth() and sends followButton clicks to /Login/Signup.aspx.",
+      "The four page scripts that capture loads (js.rbxcdn.com 01b640fcb9302928e9759d0f12db15bc, 938eb84321850f552506944fd587884f, e3a913253f6cb8d64dc84ed62f8d02a7, f1364fca59e2f679232656d1b13991ba, fetched as Wayback id_ on 2026-11-05): no follow-button logic (the only 'Follow' is PlaceLauncher's RequestFollowUser).",
+      "YouTube ytsearch for 'roblox tbc 2015', 'roblox obc 2015', 'roblox turbo builders club 2015', 'roblox builders club tour 2015' limited to uploads December 1, 2014-March 31, 2015 (2026-11-05): no profile visit with a Follow button among the results reviewed."
+    ],
+    "gap": "Unverified: whether ROBLOX hid, disabled or kept the Follow button for a visitor the owner's setting refused. Rewind keeps showing Follow to every non-blocked signed-in visitor and refuses the follow on submit with 'This user is not accepting new followers.' (src/lib/server/social/social.ts)."
+  },
+  "2015F-roblox": {
+    "label": "ROBLOX (User.aspx?ID=1), January and February 2015, with a September 2015 donor",
+    "purpose": "What migrations/035-roblox-2015.sql sets on Rewind's ROBLOX account: role, membership, blurb, ROBLOX Badges, knockouts, join date, body colours and worn items. Evidence only.",
+    "sources": [
+      {
+        "key": "profile-20150114",
+        "original": "http://www.roblox.com/User.aspx?ID=1",
+        "requested": "https://web.archive.org/web/20150114233051id_/http://www.roblox.com/User.aspx?ID=1",
+        "stamp": "20150114233051",
+        "file": "user-1-20150114233051.source.html",
+        "anonymous": true,
+        "shows": [
+          "The same blurb, badges and avatar image (1b43eb63…) as February 7."
+        ]
+      },
+      {
+        "key": "profile-20150207",
+        "original": "http://www.roblox.com:80/User.aspx?ID=1",
+        "requested": "https://web.archive.org/web/20150207062942id_/http://www.roblox.com:80/User.aspx?ID=1",
+        "stamp": "20150207062942",
+        "file": "user-1-20150207062942.source.html",
+        "anonymous": true,
+        "shows": [
+          "'ROBLOX's Profile', '[ Offline ]', blurb 'Looking to talk directly to ROBLOX? Send a tweet @DavidBaszucki our CEO.'",
+          "Avatar http://t6.rbxcdn.com/1b43eb630a551e5a9e58f2fe696db5d6 with the TBC overlay http://images.rbxcdn.com/bf448d2ee7f7c482b345427936c128a3.png (as builderman's, references/profiles/2015F-builderman/).",
+          "ROBLOX Badges, in order: Homestead, Bricksmith, Combat Initiation, Veteran, Warrior, Friendship, Bloxxer, Inviter, Administrator, Turbo Builders Club, Welcome To The Club.",
+          "Statistics: Friends 0, Place Visits 25,049,180, Knockouts 3,330, Forum Posts 289, Followers 3,443.",
+          "Groups: DarkAge Ninjas, Emerald Knights of the Seventh Sanctum, Knights of RedCliff, Knights of the Splintered Skies, Korblox's Empire, Ne'Kotikoz, Orinthians, Retexture Artists Official Channel, Retexturing Apprentices, Roblox (gid 7), ROBLOX Community Staff and Forum Users, Roblox Wiki. Not ROBLOX Admins.",
+          "Active Places, first: Welcome to ROBLOX Building (41324860), Building With Friends (16184658), Happy Home in Robloxia (65033), Glass Houses, Rocket Arena, Community Construction, Temple of the Ninja Masters!, Crossroads, Chaos Canyon, …; player badges from other creators' games.",
+          "In-window captures also exist for February 16–28, 2015 (CDX)."
+        ]
+      },
+      {
+        "key": "avatar-2014",
+        "original": "http://t6.rbxcdn.com/1b43eb630a551e5a9e58f2fe696db5d6",
+        "requested": "https://web.archive.org/web/20140908052146id_/http://t6.rbxcdn.com/1b43eb630a551e5a9e58f2fe696db5d6",
+        "stamp": "20140908052146",
+        "file": "avatar-1b43eb63-20140908052146.png",
+        "contentType": "image/png",
+        "shows": [
+          "The 352x352 render both in-window captures name (Wayback also holds January 14, 2015 revisits of it); a content-hashed image cannot change, so this is the render the 2015 page displayed.",
+          "A white block head with the default smile, a black ROBLOX logo shirt with black sleeves and a TM mark, black legs."
+        ]
+      },
+      {
+        "key": "profile-donor-20150904",
+        "donor": "September 4, 2015 donor: the 2015 User.aspx lists no worn items or join date.",
+        "original": "http://www.roblox.com:80/users/1/profile",
+        "requested": "https://web.archive.org/web/20150904212559id_/http://www.roblox.com:80/users/1/profile",
+        "stamp": "20150904212559",
+        "file": "users-1-profile-20150904212559.source.html",
+        "anonymous": true,
+        "shows": [
+          "Join Date 2/27/2006; Place Visits 27,148,732; Forum Posts 289; the TBC overlay.",
+          "CURRENTLY WEARING: Guest Shirt (8561741) only."
+        ]
+      }
+    ],
+    "decisions": [
+      "Role admin (the Administrator badge), Turbo Builders Club with no end date, the period blurb, knockouts 3,330.",
+      "Wipeouts 3,329: not shown anywhere; Bloxxer needs more knockouts than wipeouts, so the most that agrees is used.",
+      "Join date February 27, 2006, from the donor.",
+      "Body colours: head White (1), the rest Really black (1003). No capture names them. The render's head is neutral white and its legs a neutral black with no blue cast (Black, 26, is bluish). Checked on Rewind's own render (same pose and lighting): leg patches average rgb(12,12,12) in both renders, the head rgb(234,234,234) in 2015 and rgb(232,232,232) in Rewind's. Torso and arms are covered by the shirt.",
+      "Worn: Guest Shirt (ROBLOX's own item, already listed) and the default Smile face. Rewind's render matches the 2015 render by eye.",
+      "Not reproduced: Friends, Followers, Forum Posts and Place Visits (Rewind counts its own), the twelve groups (not in Rewind), its places (place files not recovered), player badges. ROBLOX keeps its seat in ROBLOX Admins from before (owner, October 30, 2026), though its 2015 profile does not list that group."
+    ]
+  },
+  "2015F-signed-in-frames": {
+    "purpose": "Signed-in profile states: an owner's Statistics table (no HTML capture shows it) and the Builders Club ribbons on the profile's friend avatars as a signed-in visitor saw them.",
+    "provenance": "Both frames were first captured on October 5, 2026 into references/profiles/2015F/signed-in-actions/ and pruned with that folder in commit 6d359287. They are restored byte-for-byte from 6d359287^ (hashes as recorded then). Method then: unmodified screenshots of public video playback in disposable headless Edge at the recorded decoded time; they show readable text, order and placement, not pixel identity.",
+    "restoredAt": "2026-11-02",
+    "videos": [
+      {
+        "id": "ZgfYlPe1iaI",
+        "url": "https://www.youtube.com/watch?v=ZgfYlPe1iaI",
+        "title": "ROBLOX: Family, Friends and Old Accounts.",
+        "publishedAt": "2015-01-11T05:06:39-08:00",
+        "browser": "Chrome on Mac OS X, www.roblox.com, no translation; the recorder is signed in and visits another member's profile."
+      },
+      {
+        "id": "B_H4HwC6NeE",
+        "url": "https://www.youtube.com/watch?v=B_H4HwC6NeE",
+        "title": "[Roblox Reaction Commentery] Friend List and Suggsetions",
+        "publishedAt": "2015-02-08T10:01:27-08:00",
+        "browser": "www.roblox.com with a webcam overlay at bottom left; the recorder views their own profile (owner Sets with View Subscribed, [ delete ] under Favorites)."
+      }
+    ],
+    "records": [
+      {
+        "file": "ZgfYlPe1iaI-135.png",
+        "time": 135.207077,
+        "width": 1152,
+        "height": 720,
+        "viewer": "Signed-in visitor (not the profile's owner).",
+        "shows": "SarahPisSik2's Friends pane: under the 100px friend avatars, a TBC ribbon (builderman) and BC ribbons (XDesireZY, 12packkid) at the avatar's bottom left, above the presence dot and name; Friend Request Pending and Send Message disabled, More, Report Abuse at left."
+      },
+      {
+        "file": "B_H4HwC6NeE-395.png",
+        "time": 395.210322,
+        "width": 1280,
+        "height": 534,
+        "viewer": "The profile's owner.",
+        "shows": "Statistics in three rows: Friends 7 / Place Visits 335, Knockouts 6,996 / Forum Posts 33, Followers 706 / Wipeouts 10,497."
+      }
+    ],
+    "conclusions": [
+      "An owner's Statistics shows Wipeouts beside Followers (February 8, 2015). Visitors' February 28, 2015 table (references/profiles/2015F/profile-1-20150228010111.source.html) has no Wipeouts and leaves that cell empty. The Wipeouts cells' markup and acronym title come from the November 2014 own-profile donor (references/profiles/2014L/profile-own.source.html, rbxUserStatisticsPane_pDeaths).",
+      "The profile Friends pane draws the membership ribbon on each friend's avatar (January 11, 2015). The signed-out February 12, 2015 capture (references/profiles/2015F/primary-group/primary-group.source.html, rbxFriendsPane_dlFriends) has the markup: an img.bcOverlay after the avatar inside its link."
+    ],
+    "limits": [
+      "No source shows an owner's table without Wipeouts, or a visitor's with it.",
+      "The January 11, 2015 frame is a visitor's view; no source shows the owner's own Friends pane with ribbons."
+    ]
+  },
+  "2015F/empty-panes": {
+    "recordedAt": "2026-10-06T09:49:40.139Z",
+    "purpose": "Direct January and February 2015 empty profile evidence. Raw archived scripts are inert.",
+    "sources": [
+      {
+        "index": 7,
+        "timestamp": "20150224045909",
+        "original": "http://www.roblox.com:80/User.aspx?id=70035888",
+        "url": "https://web.archive.org/web/20150224045909id_/http://www.roblox.com:80/User.aspx?id=70035888",
+        "retrievedAt": "2026-10-06T09:47:33.671Z",
+        "status": 200,
+        "resolvedUrl": "https://web.archive.org/web/20150224045909id_/http://www.roblox.com:80/User.aspx?id=70035888",
+        "file": "profile-7.source.html",
+        "title": "starmarine614247 - ROBLOX",
+        "empty": [
+          {
+            "id": "ctl00_cphRoblox_rbxUserBadgesPane_pNoResults",
+            "text": "starmarine614247 does not have any Roblox badges."
+          },
+          {
+            "text": "starmarine614247 does not have any Roblox badges."
+          },
+          {
+            "text": "This user hasn't earned any user-created badges."
+          },
+          {
+            "id": "ctl00_cphRoblox_rbxUserGroupsPane_pNoResults",
+            "text": "starmarine614247 is not in any groups."
+          },
+          {
+            "text": "starmarine614247 is not in any groups."
+          },
+          {
+            "id": "ctl00_cphRoblox_rbxFriendsPane_pNoResults",
+            "text": "starmarine614247 does not have any Roblox friends."
+          },
+          {
+            "id": "ctl00_cphRoblox_rbxFavoritesPane_NoResultsPanel",
+            "text": "starmarine614247 has not chosen any favorite places."
+          },
+          {
+            "id": "ctl00_cphRoblox_rbxFavoritesPane_NoResultsLabel",
+            "text": "starmarine614247 has not chosen any favorite places."
+          }
+        ],
+        "key": "empty-panes",
+        "capture": "20150224045909"
+      },
+      {
+        "index": 11,
+        "timestamp": "20150111102550",
+        "original": "http://www.roblox.com:80/User.aspx?id=70058813",
+        "url": "https://web.archive.org/web/20150111102550id_/http://www.roblox.com:80/User.aspx?id=70058813",
+        "retrievedAt": "2026-10-06T09:47:34.121Z",
+        "status": 200,
+        "resolvedUrl": "https://web.archive.org/web/20150111102550id_/http://www.roblox.com:80/User.aspx?id=70058813",
+        "file": "profile-11.source.html",
+        "title": "nikilistoj - ROBLOX",
+        "empty": [
+          {
+            "id": "ctl00_cphRoblox_rbxUserBadgesPane_pNoResults",
+            "text": "nikilistoj does not have any Roblox badges."
+          },
+          {
+            "text": "nikilistoj does not have any Roblox badges."
+          },
+          {
+            "text": "This user hasn't earned any user-created badges."
+          },
+          {
+            "id": "ctl00_cphRoblox_rbxUserGroupsPane_pNoResults",
+            "text": "nikilistoj is not in any groups."
+          },
+          {
+            "text": "nikilistoj is not in any groups."
+          },
+          {
+            "id": "ctl00_cphRoblox_rbxFavoritesPane_NoResultsPanel",
+            "text": "nikilistoj has not chosen any favorite places."
+          },
+          {
+            "id": "ctl00_cphRoblox_rbxFavoritesPane_NoResultsLabel",
+            "text": "nikilistoj has not chosen any favorite places."
+          }
+        ],
+        "key": "empty-panes-corroboration",
+        "capture": "20150111102550"
+      }
+    ],
+    "styles": [
+      {
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d7f658c4695ed776947e7d072c17ef0f_m.css",
+        "url": "https://web.archive.org/web/20150224045909id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d7f658c4695ed776947e7d072c17ef0f_m.css",
+        "resolvedUrl": "https://web.archive.org/web/20150224034146id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d7f658c4695ed776947e7d072c17ef0f_m.css",
+        "capture": "20150224034146",
+        "status": 200,
+        "file": "style-0.source.css"
+      },
+      {
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___45e707873ac9c21fb3b33ab28e0ee731_m.css",
+        "url": "https://web.archive.org/web/20150224045909id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___45e707873ac9c21fb3b33ab28e0ee731_m.css",
+        "resolvedUrl": "https://web.archive.org/web/20150223225457id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___45e707873ac9c21fb3b33ab28e0ee731_m.css",
+        "capture": "20150223225457",
+        "status": 200,
+        "file": "style-1.source.css"
+      }
+    ],
+    "findings": [
+      "February 24, 2015 preserves empty ROBLOX Badges, Player Badges, Groups, Friends and favorite Places together. January 11, 2015 independently corroborates the first four applicable empty panes (Friends is populated).",
+      "Reference regions retain original ancestors and CSS, substitute only the fixture username and remove unrelated siblings and inert scripts. Body and column positions outside these regions are not certified by this comparison.",
+      "Owner wording remains separately supported by January 17, 2015 footage. Empty Favorites wording for categories other than Places and empty Inventory copy remain generalized local behavior."
+    ]
+  },
+  "2015F/presence-2026-10-08": {
+    "recordedAt": "2026-10-08T10:21:53.394Z",
+    "sources": [
+      {
+        "index": 12,
+        "timestamp": "20150222212603",
+        "original": "http://www.roblox.com:80/User.aspx?ID=10036379",
+        "url": "https://web.archive.org/web/20150222212603id_/http://www.roblox.com:80/User.aspx?ID=10036379",
+        "retrievedAt": "2026-10-06T09:07:11.571Z",
+        "status": 200,
+        "resolvedUrl": "https://web.archive.org/web/20150222212603id_/http://www.roblox.com:80/User.aspx?ID=10036379",
+        "file": "profile-12.source",
+        "title": "conor68 - ROBLOX",
+        "key": "presence-12",
+        "capture": "20150222212603",
+        "state": "game",
+        "fragment": "<div id=\"ctl00_cphRoblox_rbxUserPane_onlineStatusRow\">\n            <div style=\"text-align: center;\">\n                \n                <span id=\"ctl00_cphRoblox_rbxUserPane_lUserOnlineStatus\" class=\"UserOnlineMessage\">[ Online: In-Game ]</span>\n                \n            </div>\n        </div>"
+      },
+      {
+        "index": 19,
+        "timestamp": "20150216222857",
+        "original": "http://www.roblox.com:80/User.aspx?ID=10079526",
+        "url": "https://web.archive.org/web/20150216222857id_/http://www.roblox.com:80/User.aspx?ID=10079526",
+        "retrievedAt": "2026-10-06T09:07:13.035Z",
+        "status": 200,
+        "resolvedUrl": "https://web.archive.org/web/20150216222857id_/http://www.roblox.com:80/User.aspx?ID=10079526",
+        "file": "profile-19.source",
+        "title": "cpblock - ROBLOX",
+        "key": "presence-19",
+        "capture": "20150216222857",
+        "state": "game"
+      },
+      {
+        "index": 81,
+        "timestamp": "20150219184332",
+        "original": "http://www.roblox.com:80/User.aspx?ID=10451443&page=2",
+        "url": "https://web.archive.org/web/20150219184332id_/http://www.roblox.com:80/User.aspx?ID=10451443&page=2",
+        "retrievedAt": "2026-10-06T09:13:32.042Z",
+        "status": 200,
+        "resolvedUrl": "https://web.archive.org/web/20150219184332id_/http://www.roblox.com:80/User.aspx?ID=10451443&page=2",
+        "file": "profile-81.source",
+        "title": "Bakers - ROBLOX",
+        "key": "presence-81",
+        "capture": "20150219184332",
+        "state": "game"
+      },
+      {
+        "index": 2,
+        "timestamp": "20150222155018",
+        "original": "http://www.roblox.com/User.aspx?ID=15997289&ForcePublicView=true",
+        "url": "https://web.archive.org/web/20150222155018id_/http://www.roblox.com/User.aspx?ID=15997289&ForcePublicView=true",
+        "retrievedAt": "2026-10-06T09:07:09.738Z",
+        "status": 200,
+        "resolvedUrl": "https://web.archive.org/web/20150222155018id_/http://www.roblox.com/User.aspx?ID=15997289&ForcePublicView=true",
+        "file": "profile-2.source",
+        "title": "megaviktor00 - ROBLOX",
+        "key": "presence-2",
+        "capture": "20150222155018",
+        "state": "website",
+        "fragment": "<div id=\"ctl00_cphRoblox_rbxUserPane_onlineStatusRow\">\n            <div style=\"text-align: center;\">\n                \n                <span id=\"ctl00_cphRoblox_rbxUserPane_lUserOnlineStatus\" class=\"UserOnlineMessage\">[ Online: Website ]</span>\n                \n            </div>\n        </div>"
+      },
+      {
+        "index": 0,
+        "timestamp": "20150211223337",
+        "original": "http://www.roblox.com/User.aspx?ID=20507164&",
+        "url": "https://web.archive.org/web/20150211223337id_/http://www.roblox.com/User.aspx?ID=20507164&",
+        "retrievedAt": "2026-10-06T09:07:09.724Z",
+        "status": 200,
+        "resolvedUrl": "https://web.archive.org/web/20150211223337id_/http://www.roblox.com/User.aspx?ID=20507164&",
+        "file": "profile-0.source",
+        "title": "HellSlayer523 - ROBLOX",
+        "key": "presence-0",
+        "capture": "20150211223337",
+        "state": "website"
+      },
+      {
+        "key": "presence-offline",
+        "original": "http://www.roblox.com:80/User.aspx?ID=1",
+        "requested": "https://web.archive.org/web/20150228010111id_/http://www.roblox.com:80/User.aspx?ID=1",
+        "resolved": "https://web.archive.org/web/20150228010111id_/http://www.roblox.com:80/User.aspx?ID=1",
+        "stamp": "20150228010111",
+        "file": "profile-1-20150228010111.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "styles": [
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "requested": "https://web.archive.org/web/20150228010111id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolved": "https://web.archive.org/web/20150228024842id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolvedTimestamp": "20150228024842",
+            "file": "profile-1-style-0.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9871c8af96b45c57d2ede0234f283e3f_m.css",
+            "requested": "https://web.archive.org/web/20150228010111id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9871c8af96b45c57d2ede0234f283e3f_m.css",
+            "resolved": "https://web.archive.org/web/20150227183301id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9871c8af96b45c57d2ede0234f283e3f_m.css",
+            "resolvedTimestamp": "20150227183301",
+            "file": "profile-1-style-1.source.css",
+            "contentType": "text/css"
+          }
+        ],
+        "capture": "20150228010111",
+        "state": "offline",
+        "fragment": "<div id=\"ctl00_cphRoblox_rbxUserPane_onlineStatusRow\">\n            <div style=\"text-align: center;\">\n                \n                <span id=\"ctl00_cphRoblox_rbxUserPane_lUserOnlineStatus\" class=\"UserOfflineMessage\">[ Offline ]</span>\n                \n            </div>\n        </div>"
+      }
+    ],
+    "styles": [
+      {
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d7f658c4695ed776947e7d072c17ef0f_m.css",
+        "url": "https://web.archive.org/web/20150217050613id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d7f658c4695ed776947e7d072c17ef0f_m.css",
+        "resolvedUrl": "https://web.archive.org/web/20150217061147id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d7f658c4695ed776947e7d072c17ef0f_m.css",
+        "status": 200,
+        "file": "mid-0.source.css",
+        "capture": "20150217061147"
+      },
+      {
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___45e707873ac9c21fb3b33ab28e0ee731_m.css",
+        "url": "https://web.archive.org/web/20150217050613id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___45e707873ac9c21fb3b33ab28e0ee731_m.css",
+        "resolvedUrl": "https://web.archive.org/web/20150217035832id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___45e707873ac9c21fb3b33ab28e0ee731_m.css",
+        "status": 200,
+        "file": "mid-1.source.css",
+        "capture": "20150217035832"
+      },
+      {
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+        "requested": "https://web.archive.org/web/20150228010111id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+        "resolved": "https://web.archive.org/web/20150228024842id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+        "resolvedTimestamp": "20150228024842",
+        "file": "late-0.source.css",
+        "contentType": "text/css"
+      },
+      {
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9871c8af96b45c57d2ede0234f283e3f_m.css",
+        "requested": "https://web.archive.org/web/20150228010111id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9871c8af96b45c57d2ede0234f283e3f_m.css",
+        "resolved": "https://web.archive.org/web/20150227183301id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9871c8af96b45c57d2ede0234f283e3f_m.css",
+        "resolvedTimestamp": "20150227183301",
+        "file": "late-1.source.css",
+        "contentType": "text/css"
+      }
+    ],
+    "derived": [
+      {
+        "file": "game.reference.html",
+        "source": "profile-12.source",
+        "note": "Unchanged status row inside original ancestor elements; unrelated siblings removed. No archived scripts."
+      },
+      {
+        "file": "website.reference.html",
+        "source": "profile-2.source",
+        "note": "Unchanged status row inside original ancestor elements; unrelated siblings removed. No archived scripts."
+      },
+      {
+        "file": "offline.reference.html",
+        "source": "profile-1-20150228010111.source.html",
+        "note": "Unchanged status row inside original ancestor elements; unrelated siblings removed. No archived scripts."
+      }
+    ],
+    "scope": "Public profile presence text and class. In-game witnesses February 16, 19, 22, 2015; Website February 11 and 22, 2015; Offline February 28, 2015. No game title/link in adopted anonymous-view fragments.",
+    "limits": [
+      "Eligibility/priority uses Rewind existing visible game presence and website activity, not recovered original backend logic.",
+      "Studio and Mobile Website labels are observed elsewhere in the corpus, but their presence predicates are not available in Rewind; they remain gaps."
+    ],
+    "stylePathNote": "Locally retained CSS copies are indexed by the top-level styles array. The Offline source embeds its original manifest metadata, whose nested stylesheet file paths are relative to references/profiles/2015F/."
+  },
+  "2015F/primary-group": {
+    "sources": [
+      {
+        "key": "primary-group",
+        "original": "http://www.roblox.com/User.aspx?ID=%20658170",
+        "timestamp": "20150212024209",
+        "replay": "https://web.archive.org/web/20150212024209id_/http://www.roblox.com/User.aspx?ID=%20658170",
+        "file": "primary-group.source.html"
+      },
+      {
+        "key": "clan",
+        "original": "http://www.roblox.com/User.aspx?ID=20507164&",
+        "timestamp": "20150211223337",
+        "replay": "https://web.archive.org/web/20150211223337id_/http://www.roblox.com/User.aspx?ID=20507164&",
+        "file": "clan.source.html"
+      }
+    ],
+    "notes": [
+      "February 12, 2015 HalfPumpkin and February 11, 2015 HellSlayer523 profiles establish the same 42x42 emblem block between the avatar and UserBlurb, with Primary Group: and Clan: labels respectively.",
+      "March 23, 2015 developer discussion corroborates that clan membership supersedes the primary group on the profile: https://devforum.roblox.com/t/primary-group-is-not-updating/13856 (supporting evidence outside the target window)."
+    ]
+  },
+  "2015F/social-links/recovered": {
+    "recordedAt": "2026-10-06T09:17:29.872Z",
+    "purpose": "Original classic profile social row, discovered in 100 February 2015 User.aspx captures. Archived scripts were inspected as text only.",
+    "sources": [
+      {
+        "index": 8,
+        "timestamp": "20150217050613",
+        "original": "http://www.roblox.com:80/User.aspx?ID=10001570",
+        "url": "https://web.archive.org/web/20150217050613id_/http://www.roblox.com:80/User.aspx?ID=10001570",
+        "retrievedAt": "2026-10-06T09:07:10.601Z",
+        "status": 200,
+        "resolvedUrl": "https://web.archive.org/web/20150217050613id_/http://www.roblox.com:80/User.aspx?ID=10001570",
+        "file": "profile-8.source",
+        "title": "MrHistory - ROBLOX",
+        "key": "social-profile-8",
+        "capture": "20150217050613",
+        "fragment": "<div id=\"SocialButtons\" style=\"margin:10px auto;\">        \n        \n            <a target=\"_blank\" href=\"http://twitter.com/MrHistoryRBX\">\n                <img src=\"http://images.rbxcdn.com/09c0579f0ac8f8b38e79ca59948cffbf.png\">\n            </a> \n        \n    </div>",
+        "styles": [
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d7f658c4695ed776947e7d072c17ef0f_m.css",
+            "url": "https://web.archive.org/web/20150217050613id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d7f658c4695ed776947e7d072c17ef0f_m.css",
+            "resolvedUrl": "https://web.archive.org/web/20150217061147id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d7f658c4695ed776947e7d072c17ef0f_m.css",
+            "status": 200,
+            "file": "style-0.source.css",
+            "capture": "20150217061147"
+          },
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___45e707873ac9c21fb3b33ab28e0ee731_m.css",
+            "url": "https://web.archive.org/web/20150217050613id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___45e707873ac9c21fb3b33ab28e0ee731_m.css",
+            "resolvedUrl": "https://web.archive.org/web/20150217035832id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___45e707873ac9c21fb3b33ab28e0ee731_m.css",
+            "status": 200,
+            "file": "style-1.source.css",
+            "capture": "20150217035832"
+          }
+        ]
+      },
+      {
+        "index": 71,
+        "timestamp": "20150217171553",
+        "original": "http://www.roblox.com:80/user.aspx?id=10394303",
+        "url": "https://web.archive.org/web/20150217171553id_/http://www.roblox.com:80/user.aspx?id=10394303",
+        "retrievedAt": "2026-10-06T09:13:29.978Z",
+        "status": 200,
+        "resolvedUrl": "https://web.archive.org/web/20150217171553id_/http://www.roblox.com:80/user.aspx?id=10394303",
+        "file": "profile-71.source",
+        "title": "mrsmith23 - ROBLOX",
+        "key": "social-profile-71",
+        "capture": "20150217171553",
+        "fragment": "<div id=\"SocialButtons\" style=\"margin:10px auto;\">        \n        \n            <a target=\"_blank\" href=\"http://twitter.com/RBX_JetEire\">\n                <img src=\"http://images.rbxcdn.com/09c0579f0ac8f8b38e79ca59948cffbf.png\">\n            </a> \n        \n            <a target=\"_blank\" href=\"http://youtube.com/user/jeteire\">\n                <img src=\"http://images.rbxcdn.com/ad4da3285919000f9eccfa4efa63d8ac.png\">\n            </a> \n        \n            <a target=\"_blank\" href=\"http://twitch.tv/jeteire/profile\">\n                <img src=\"http://images.rbxcdn.com/b777e69710a9b15cea048ce274b6635f.png\">\n            </a> \n        \n    </div>",
+        "styles": [
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d7f658c4695ed776947e7d072c17ef0f_m.css",
+            "url": "https://web.archive.org/web/20150217050613id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d7f658c4695ed776947e7d072c17ef0f_m.css",
+            "resolvedUrl": "https://web.archive.org/web/20150217061147id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d7f658c4695ed776947e7d072c17ef0f_m.css",
+            "status": 200,
+            "file": "style-0.source.css",
+            "capture": "20150217061147"
+          },
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___45e707873ac9c21fb3b33ab28e0ee731_m.css",
+            "url": "https://web.archive.org/web/20150217050613id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___45e707873ac9c21fb3b33ab28e0ee731_m.css",
+            "resolvedUrl": "https://web.archive.org/web/20150217035832id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___45e707873ac9c21fb3b33ab28e0ee731_m.css",
+            "status": 200,
+            "file": "style-1.source.css",
+            "capture": "20150217035832"
+          }
+        ]
+      },
+      {
+        "index": 88,
+        "timestamp": "20150216125404",
+        "original": "http://www.roblox.com:80/User.aspx?id=10490099",
+        "url": "https://web.archive.org/web/20150216125404id_/http://www.roblox.com:80/User.aspx?id=10490099",
+        "retrievedAt": "2026-10-06T09:13:33.111Z",
+        "status": 200,
+        "resolvedUrl": "https://web.archive.org/web/20150216125404id_/http://www.roblox.com:80/User.aspx?id=10490099",
+        "file": "profile-88.source",
+        "title": "wardudeweather - ROBLOX",
+        "key": "social-profile-88",
+        "capture": "20150216125404",
+        "fragment": "<div id=\"SocialButtons\" style=\"margin:10px auto;\">        \n        \n            <a target=\"_blank\" href=\"http://facebook.com/thecolbertreport\">\n                <img src=\"http://images.rbxcdn.com/521a9ddee54c9984badc8bcff73b11a7.png\">\n            </a> \n        \n            <a target=\"_blank\" href=\"http://twitter.com/StephenAtHome\">\n                <img src=\"http://images.rbxcdn.com/09c0579f0ac8f8b38e79ca59948cffbf.png\">\n            </a> \n        \n            <a target=\"_blank\" href=\"http://youtube.com/user/comedycentral\">\n                <img src=\"http://images.rbxcdn.com/ad4da3285919000f9eccfa4efa63d8ac.png\">\n            </a> \n        \n    </div>",
+        "styles": [
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d7f658c4695ed776947e7d072c17ef0f_m.css",
+            "url": "https://web.archive.org/web/20150217050613id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d7f658c4695ed776947e7d072c17ef0f_m.css",
+            "resolvedUrl": "https://web.archive.org/web/20150217061147id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d7f658c4695ed776947e7d072c17ef0f_m.css",
+            "status": 200,
+            "file": "style-0.source.css",
+            "capture": "20150217061147"
+          },
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___45e707873ac9c21fb3b33ab28e0ee731_m.css",
+            "url": "https://web.archive.org/web/20150217050613id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___45e707873ac9c21fb3b33ab28e0ee731_m.css",
+            "resolvedUrl": "https://web.archive.org/web/20150217035832id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___45e707873ac9c21fb3b33ab28e0ee731_m.css",
+            "status": 200,
+            "file": "style-1.source.css",
+            "capture": "20150217035832"
+          }
+        ]
+      },
+      {
+        "index": 97,
+        "timestamp": "20150227135702",
+        "original": "http://www.roblox.com:80/user.aspx?id=10524136",
+        "url": "https://web.archive.org/web/20150227135702id_/http://www.roblox.com:80/user.aspx?id=10524136",
+        "retrievedAt": "2026-10-06T09:13:35.341Z",
+        "status": 200,
+        "resolvedUrl": "https://web.archive.org/web/20150227135702id_/http://www.roblox.com:80/user.aspx?id=10524136",
+        "file": "profile-97.source",
+        "title": "TimeForge - ROBLOX",
+        "key": "social-profile-97",
+        "capture": "20150227135702",
+        "fragment": "<div id=\"SocialButtons\" style=\"margin:10px auto;\">        \n        \n            <a target=\"_blank\" href=\"http://youtube.com/user/Demonshriller\">\n                <img src=\"http://images.rbxcdn.com/ad4da3285919000f9eccfa4efa63d8ac.png\">\n            </a> \n        \n            <a target=\"_blank\" href=\"http://twitch.tv/timeforge/profile\">\n                <img src=\"http://images.rbxcdn.com/b777e69710a9b15cea048ce274b6635f.png\">\n            </a> \n        \n    </div>",
+        "styles": [
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "url": "https://web.archive.org/web/20150227135702id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolvedUrl": "https://web.archive.org/web/20150227162333id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "status": 200,
+            "file": "style-2.source.css",
+            "capture": "20150227162333"
+          },
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9871c8af96b45c57d2ede0234f283e3f_m.css",
+            "url": "https://web.archive.org/web/20150227135702id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9871c8af96b45c57d2ede0234f283e3f_m.css",
+            "resolvedUrl": "https://web.archive.org/web/20150227183301id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9871c8af96b45c57d2ede0234f283e3f_m.css",
+            "status": 200,
+            "file": "style-3.source.css",
+            "capture": "20150227183301"
+          }
+        ]
+      }
+    ],
+    "media": [
+      {
+        "name": "facebook",
+        "original": "http://images.rbxcdn.com/521a9ddee54c9984badc8bcff73b11a7.png",
+        "url": "https://web.archive.org/web/20150217050613id_/http://images.rbxcdn.com/521a9ddee54c9984badc8bcff73b11a7.png",
+        "resolvedUrl": "https://web.archive.org/web/20150219180957id_/http://images.rbxcdn.com/521a9ddee54c9984badc8bcff73b11a7.png",
+        "status": 200,
+        "file": "facebook.png",
+        "width": 48,
+        "height": 48,
+        "capture": "20150219180957",
+        "path": "/archive/2015/profile-media/social-facebook.png"
+      },
+      {
+        "name": "twitter",
+        "original": "http://images.rbxcdn.com/09c0579f0ac8f8b38e79ca59948cffbf.png",
+        "url": "https://web.archive.org/web/20150217050613id_/http://images.rbxcdn.com/09c0579f0ac8f8b38e79ca59948cffbf.png",
+        "resolvedUrl": "https://web.archive.org/web/20150219181135id_/http://images.rbxcdn.com/09c0579f0ac8f8b38e79ca59948cffbf.png",
+        "status": 200,
+        "file": "twitter.png",
+        "width": 48,
+        "height": 48,
+        "capture": "20150219181135",
+        "path": "/archive/2015/profile-media/social-twitter.png"
+      },
+      {
+        "name": "youtube",
+        "original": "http://images.rbxcdn.com/ad4da3285919000f9eccfa4efa63d8ac.png",
+        "url": "https://web.archive.org/web/20150217050613id_/http://images.rbxcdn.com/ad4da3285919000f9eccfa4efa63d8ac.png",
+        "resolvedUrl": "https://web.archive.org/web/20150215032505id_/http://images.rbxcdn.com/ad4da3285919000f9eccfa4efa63d8ac.png",
+        "status": 200,
+        "file": "youtube.png",
+        "width": 48,
+        "height": 48,
+        "capture": "20150215032505",
+        "path": "/archive/2015/profile-media/social-youtube.png"
+      },
+      {
+        "name": "twitch",
+        "original": "http://images.rbxcdn.com/b777e69710a9b15cea048ce274b6635f.png",
+        "url": "https://web.archive.org/web/20150217050613id_/http://images.rbxcdn.com/b777e69710a9b15cea048ce274b6635f.png",
+        "resolvedUrl": "https://web.archive.org/web/20150219175736id_/http://images.rbxcdn.com/b777e69710a9b15cea048ce274b6635f.png",
+        "status": 200,
+        "file": "twitch.png",
+        "width": 48,
+        "height": 48,
+        "capture": "20150219175736",
+        "path": "/archive/2015/profile-media/social-twitch.png"
+      }
+    ],
+    "findings": [
+      "Native icon images are 48x48. SocialButtons follows ProfileButtons and precedes ProfileAlertPanel. The row has margin:10px auto and inherits centered alignment from UserPaneContainer.",
+      "The three-icon combinations establish Facebook, Twitter, YouTube, Twitch order. All-four composition is a reconstruction from those overlaps, not a captured full row.",
+      "Signed-out source responses display configured links. Visibility dropdown options and age rules are not established. Settings defaults to the recorded All Users option; other policies remain unavailable.",
+      "Owner-specific icon placement is not directly evidenced. This change uses the recovered public row; owners can view their public profile to inspect saved links.",
+      "Three archive.ph links returned 429. Their security responses are not historical evidence. The user-supplied builderman capture was re-fetched successfully but contains no social row.",
+      "Bounded searches did not resolve Home eligibility, zero-friend Home, incoming-request controls, or Unfriend confirmation. No absence inference is made.",
+      "The first single-icon comparison exposed a missing DOCTYPE in the isolated reference. The original captures declare HTML5; restoring that declaration removes a six-pixel quirks-mode line-box difference without changing production CSS."
+    ]
+  },
+  "2015J-owner-empty-panes": {
+    "purpose": "The empty-pane copy a profile's owner saw on their own profile (User.aspx, 'Your Profile') in the window: Friends, Favorites, ROBLOX Badges, Player Badges, Groups and Sets. Evidence only; the recorded username, avatar and advertisements are not served.",
+    "retrievedOn": "2026-11-05",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=CfZ8mSm4K2U",
+      "title": "Roblox episode 1! boringly creating a new account :/",
+      "channel": "ideck360 :D",
+      "uploadDate": "2015-01-17",
+      "publicationUtc": "2015-01-17T13:20:12Z",
+      "dateClassification": "Observed (in window): January 17, 2015 publication; the account is created earlier in the same recording.",
+      "stream": {
+        "format": "136",
+        "codec": "h264",
+        "width": 1280,
+        "height": 720,
+        "client": "yt-dlp 2026.07.04, player client web_embedded"
+      },
+      "method": "Native frames decoded with ffmpeg (-ss after -i) at the listed times; no crop or resize.",
+      "viewer": "The profile's owner, signed in, a brand-new account without Builders Club (Upgrade Now in the rail), on production www.roblox.com/User.aspx in Firefox. The recorder's advertising extension (see references/home/2015F-new-user) underlines words and links them with a green external-link mark; it is the source of the linked, upper-case ROBLOX, EARNED, chosen and favorite in these frames."
+    },
+    "records": [
+      {
+        "file": "CfZ8mSm4K2U-334.5.png",
+        "videoTimeSeconds": 334.5,
+        "shows": "My Friends: 'You do not have any [ROBLOX] friends.' Favorites (Category: Places): 'You have not [chosen] any [favorite] places.' ROBLOX Badges: 'You do not yet have any [ROBLOX] badges.' Brackets mark the extension's injected links."
+      },
+      {
+        "file": "CfZ8mSm4K2U-337.5.png",
+        "videoTimeSeconds": 337.5,
+        "shows": "Player Badges: 'This user hasn't [EARNED] any user-created badges.' (third person even for the owner). Groups: 'You are not in any groups yet.'"
+      }
+    ],
+    "alsoSeen": [
+      "The same recording at about 343 s: the owner's Sets pane reads 'This user has no sets.' (third person), as Rewind draws it.",
+      "https://www.youtube.com/watch?v=QZE6bXoGE1M ('ROBLOX: Account Tour.', published February 15, 2015; references/inventory/2015F-owner-video), about 392 s: another owner's Favorites, Category Places, reads 'You have not chosen any favorite places.' Not saved; it agrees with the frame above."
+    ],
+    "conclusions": [
+      "Observed (in window, January 17, 2015): an owner's empty Friends, Favorites (Places), ROBLOX Badges and Groups panes speak to the owner in the second person; Player Badges and Sets stay third person.",
+      "Rewind writes Roblox, not ROBLOX, in the owner's Friends and Badges copy: the visitors' served HTML of the same panes (references/profiles/2015F/empty-panes, January 11 and February 24, 2015) reads 'does not have any Roblox friends/badges', and the upper case in this footage is the extension's substitution, as its EARNED is."
+    ],
+    "limits": [
+      "Unverified: the owner's Favorites copy for categories other than Places. No source shows an owner's empty Favorites in another category; Rewind uses 'You have not chosen any favorite <category>.' by analogy with the Places frame and the visitors' '<name> has not chosen any favorite <category>.'"
+    ]
+  },
+  "2015J-send-message-viewer": {
+    "purpose": "Test of the hypothesis that the profile's greyed Send Message in the January 11, 2015 frame (references/profiles/2015F-signed-in-frames/ZgfYlPe1iaI-135.png, 135.2 s) followed the profile owner's message privacy. Evidence only; usernames, avatars and blurbs are not served.",
+    "retrievedOn": "2026-11-05",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=ZgfYlPe1iaI",
+      "title": "ROBLOX: Family, Friends and Old Accounts.",
+      "uploadDate": "2015-01-11",
+      "publicationUtc": "2015-01-11T13:06:39Z",
+      "dateClassification": "Observed (in window): January 11, 2015.",
+      "stream": {
+        "format": "136",
+        "codec": "h264",
+        "width": 1152,
+        "height": 720,
+        "client": "yt-dlp 2026.07.04, player client web_embedded"
+      },
+      "method": "Native frames decoded with ffmpeg (-ss after -i); no crop or resize.",
+      "viewer": "One signed-in recorder (Chrome on Mac OS X, www.roblox.com, 0 ROBUX and 80 Tickets in the header, no translation) visiting three other members' profiles in a row."
+    },
+    "records": [
+      {
+        "file": "ZgfYlPe1iaI-216.png",
+        "videoTimeSeconds": 216,
+        "shows": "JoyfulJess09's profile (User.aspx?id=38611522): Send Friend Request enabled, Send Message greyed, More."
+      },
+      {
+        "file": "ZgfYlPe1iaI-249.png",
+        "videoTimeSeconds": 249,
+        "shows": "Zcoon's profile (User.aspx?id=35747064), buttons at the bottom edge: Send Friend Request enabled, Send Message greyed, More."
+      }
+    ],
+    "findings": [
+      "Observed (in window): the same viewer saw Send Message greyed on all three profiles visited (SarahPisSik2 at 135 s, JoyfulJess09 at 216 s, Zcoon at 249 s), whatever the friendship state (a pending request on the first, none on the other two).",
+      "Observed (in window): at 135 s the status bar shows www.roblox.com/My/NewMessage.aspx?RecipientID=55128086 for the hovered greyed button, so it kept its compose link.",
+      "Observed (served files, in window): the profile stylesheet positions a Super Safe panel inside the button's container (.SendMessageProfileBtnDiv .SuperSafePanel{left:7px}, references/inventory/2015F-empty-profile/style-1.source.css), and the February 26, 2015 Info/PrivacyMode.aspx (references/site-pages/2015F/pages/captures/privacy-mode-20150226110725.source.html) says a Privacy Mode account (every account made under 13) can neither send nor receive private messages.",
+      "Conclusion: the hypothesis is not supported. A constant greyed button across three owners points to the viewer's own state, most consistent with this viewer's Privacy Mode (unverified: the viewer's age setting is not shown). Rewind has no under-13 Privacy Mode accounts, so it draws no such state."
+    ],
+    "gap": "No source shows the profile's Send Message to a viewer whom the profile's owner does not accept messages from (Settings 'Who can message me'). Rewind keeps the button enabled for that viewer, as for anyone else, and the compose page refuses the send with the reason (src/lib/server/social/social.ts). Searched: the frames above; the four December 2014-February 2015 signed-in profile recordings already preserved (references/profiles/2015F-signed-in-frames, references/inventory/2015F-owner-video); the signed-out February 2015 profile captures (references/profiles/2015F/empty-panes, references/inventory/2015F-empty-profile), whose MessageButton always carries the class list 'btn-control btn-control-large ' with an empty conditional slot and no title."
+  },
+  "2015M": {
+    "label": "2015M · July 1, 2015 public User.aspx profile",
+    "classification": "Anonymous public profile view. The July capture links the July main and page CSS. No authenticated owner capture exists in the Wayback index for 2015.",
+    "sources": [
+      {
+        "key": "public",
+        "label": "2015M · July 1, 2015 public profile view",
+        "original": "http://www.roblox.com/User.aspx?id=1",
+        "resolved": "https://web.archive.org/web/20150701071017id_/http://www.roblox.com/User.aspx?id=1",
+        "capture": "20150701071017",
+        "anonymous": true,
+        "notes": [
+          "Resolved capture hash equals the 2015 profile record already in static/archive/community-manifest.json.",
+          "Wayback crawls are anonymous; the signed-in owner view was never captured."
+        ],
+        "file": "profile-id1-20150701071017.source.html",
+        "status": "existing"
+      },
+      {
+        "key": "page",
+        "label": "2015M · page___5faf39a20fd72062e95f65bd239a7a42_m.css",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___5faf39a20fd72062e95f65bd239a7a42_m.css",
+        "resolved": "https://web.archive.org/web/20150701043901id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___5faf39a20fd72062e95f65bd239a7a42_m.css",
+        "capture": "20150701043901",
+        "notes": [
+          "Page stylesheet linked by the preserved profile document.",
+          "Byte-identical copy already served as static/archive/2015/source-profile-0.css."
+        ],
+        "file": "page.source.css",
+        "status": "existing"
+      },
+      {
+        "key": "main",
+        "label": "2015M · main___1d6124fe776f26313f033b6a2fc355a0_m.css",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1d6124fe776f26313f033b6a2fc355a0_m.css",
+        "resolved": "https://web.archive.org/web/20150701043900id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1d6124fe776f26313f033b6a2fc355a0_m.css",
+        "capture": "20150701043900",
+        "notes": [
+          "Site base stylesheet linked by the preserved profile document; owns the legacy profile skeleton (#Container, #BodyWrapper, #RepositionBody, .divider-left/right).",
+          "The canonical 2015 frame uses the August leanbase linked by the complete September signed-in replay; this July profile body remains inside the accepted May–September design window."
+        ],
+        "file": "main.source.css",
+        "status": "existing"
+      },
+      {
+        "key": "empty-profile",
+        "label": "Pre-August 2015 empty profile pane evidence",
+        "original": "http://www.roblox.com:80/User.aspx?ID=90008817",
+        "resolved": "https://web.archive.org/web/20150730195702id_/http://www.roblox.com:80/User.aspx?ID=90008817",
+        "capture": "20150730195702",
+        "file": "profile-id90008817-20150730195702.source.html",
+        "status": "freshly-fetched-2026-09-18"
+      },
+      {
+        "key": "empty-groups",
+        "label": "Pre-August 2015 empty profile pane evidence",
+        "original": "http://www.roblox.com/User.aspx?id=3",
+        "resolved": "https://web.archive.org/web/20150531015106id_/http://www.roblox.com/User.aspx?id=3",
+        "capture": "20150531015106",
+        "file": "profile-id3-20150531015106.source.html",
+        "status": "freshly-fetched-2026-09-18"
+      }
+    ],
+    "styles": [
+      {
+        "key": "page",
+        "label": "2015M · page___5faf39a20fd72062e95f65bd239a7a42_m.css",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___5faf39a20fd72062e95f65bd239a7a42_m.css",
+        "resolved": "https://web.archive.org/web/20150701043901id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___5faf39a20fd72062e95f65bd239a7a42_m.css",
+        "capture": "20150701043901",
+        "notes": [
+          "Page stylesheet linked by the preserved profile document.",
+          "Byte-identical copy already served as static/archive/2015/source-profile-0.css."
+        ],
+        "file": "page.source.css",
+        "status": "existing"
+      },
+      {
+        "key": "main",
+        "label": "2015M · main___1d6124fe776f26313f033b6a2fc355a0_m.css",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1d6124fe776f26313f033b6a2fc355a0_m.css",
+        "resolved": "https://web.archive.org/web/20150701043900id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1d6124fe776f26313f033b6a2fc355a0_m.css",
+        "capture": "20150701043900",
+        "notes": [
+          "Site base stylesheet linked by the preserved profile document; owns the legacy profile skeleton (#Container, #BodyWrapper, #RepositionBody, .divider-left/right).",
+          "The canonical 2015 frame uses the August leanbase linked by the complete September signed-in replay; this July profile body remains inside the accepted May–September design window."
+        ],
+        "file": "main.source.css",
+        "status": "existing"
+      }
+    ],
+    "siblings": [
+      {
+        "key": "public-pager-page2",
+        "label": "2015E · January 20, 2015 paged sibling state (page=2)",
+        "original": "http://www.roblox.com/User.aspx?ID=21242913&ForcePublicView=true&page=2",
+        "resolved": "https://web.archive.org/web/20150120070851id_/http://www.roblox.com/User.aspx?ID=21242913&ForcePublicView=true&page=2",
+        "capture": "20150120070851",
+        "anonymous": true,
+        "notes": [
+          "Same legacy User.aspx design generation as the July capture, different stylesheet hashes and different viewed account (DogeStudioz).",
+          "Preserved as a pager-state sibling only; not a 2015M reference and not used for chrome."
+        ],
+        "file": "siblings/profile-id21242913-page2-20150120070851.source.html",
+        "status": "existing"
+      },
+      {
+        "key": "public-pager-page3",
+        "label": "2015E · January 20, 2015 paged sibling state (page=3)",
+        "original": "http://www.roblox.com/User.aspx?ID=21242913&ForcePublicView=true&page=3",
+        "resolved": "https://web.archive.org/web/20150120070856id_/http://www.roblox.com/User.aspx?ID=21242913&ForcePublicView=true&page=3",
+        "capture": "20150120070856",
+        "anonymous": true,
+        "notes": [
+          "Same legacy User.aspx design generation as the July capture, different stylesheet hashes and different viewed account (DogeStudioz).",
+          "Preserved as a pager-state sibling only; not a 2015M reference and not used for chrome."
+        ],
+        "file": "siblings/profile-id21242913-page3-20150120070856.source.html",
+        "status": "existing"
+      }
+    ],
+    "media": [
+      {
+        "key": "avatar-overlay",
+        "original": "http://images.rbxcdn.com/bf448d2ee7f7c482b345427936c128a3.png",
+        "resolved": "https://web.archive.org/web/20150701071017id_/http://images.rbxcdn.com/bf448d2ee7f7c482b345427936c128a3.png",
+        "capture": "20150701071017",
+        "status": 200,
+        "type": "image/png",
+        "file": "media/ea46a6fc3bbcf49a-avatar-overlay.png"
+      },
+      {
+        "key": "avatar-placeholder-modal",
+        "original": "http://images.rbxcdn.com/ae345c0d59b00329758518edc104d573.png",
+        "resolved": "https://web.archive.org/web/20150701071017id_/http://images.rbxcdn.com/ae345c0d59b00329758518edc104d573.png",
+        "capture": "20150701071017",
+        "status": 200,
+        "type": "image/png",
+        "file": "media/723926a47415467e-avatar-placeholder-modal.png"
+      },
+      {
+        "key": "badge-homestead",
+        "original": "http://images.rbxcdn.com/b66bc601e2256546c5dd6188fce7a8d1.png",
+        "resolved": "https://web.archive.org/web/20150701071017id_/http://images.rbxcdn.com/b66bc601e2256546c5dd6188fce7a8d1.png",
+        "capture": "20150701071017",
+        "status": 200,
+        "type": "image/png",
+        "file": "media/f46be6eab47f3c3c-badge-homestead.png"
+      },
+      {
+        "key": "badge-bricksmith",
+        "original": "http://images.rbxcdn.com/49f3d30f5c16a1c25ea0f97ea8ef150e.png",
+        "resolved": "https://web.archive.org/web/20150701071017id_/http://images.rbxcdn.com/49f3d30f5c16a1c25ea0f97ea8ef150e.png",
+        "capture": "20150701071017",
+        "status": 200,
+        "type": "image/png",
+        "file": "media/8a9589f76738788f-badge-bricksmith.png"
+      },
+      {
+        "key": "badge-combat-initiation",
+        "original": "http://images.rbxcdn.com/8d77254fc1e6d904fd3ded29dfca28cb.png",
+        "resolved": "https://web.archive.org/web/20150701071017id_/http://images.rbxcdn.com/8d77254fc1e6d904fd3ded29dfca28cb.png",
+        "capture": "20150701071017",
+        "status": 200,
+        "type": "image/png",
+        "file": "media/86f0daedabac263a-badge-combat-initiation.png"
+      },
+      {
+        "key": "badge-veteran",
+        "original": "http://images.rbxcdn.com/b7e6cabb5a1600d813f5843f37181fa3.png",
+        "resolved": "https://web.archive.org/web/20150701071017id_/http://images.rbxcdn.com/b7e6cabb5a1600d813f5843f37181fa3.png",
+        "capture": "20150701071017",
+        "status": 200,
+        "type": "image/png",
+        "file": "media/a6d7448777fbd6d7-badge-veteran.png"
+      },
+      {
+        "key": "badge-warrior",
+        "original": "http://images.rbxcdn.com/0a010c31a8b482731114810590553be3.png",
+        "resolved": "https://web.archive.org/web/20150701071017id_/http://images.rbxcdn.com/0a010c31a8b482731114810590553be3.png",
+        "capture": "20150701071017",
+        "status": 200,
+        "type": "image/png",
+        "file": "media/6325ddc3cbe58649-badge-warrior.png"
+      },
+      {
+        "key": "badge-friendship",
+        "original": "http://images.rbxcdn.com/5eb20917cf530583e2641c0e1f7ba95e.png",
+        "resolved": "https://web.archive.org/web/20150701071017id_/http://images.rbxcdn.com/5eb20917cf530583e2641c0e1f7ba95e.png",
+        "capture": "20150701071017",
+        "status": 200,
+        "type": "image/png",
+        "file": "media/db8e4610ec49563f-badge-friendship.png"
+      },
+      {
+        "key": "badge-bloxxer",
+        "original": "http://images.rbxcdn.com/139a7b3acfeb0b881b93a40134766048.png",
+        "resolved": "https://web.archive.org/web/20150701071017id_/http://images.rbxcdn.com/139a7b3acfeb0b881b93a40134766048.png",
+        "capture": "20150701071017",
+        "status": 200,
+        "type": "image/png",
+        "file": "media/2b69e0cabba52d5b-badge-bloxxer.png"
+      },
+      {
+        "key": "badge-inviter",
+        "original": "http://images.rbxcdn.com/01044aca1d917eb20bfbdc5e25af1294.png",
+        "resolved": "https://web.archive.org/web/20150701071017id_/http://images.rbxcdn.com/01044aca1d917eb20bfbdc5e25af1294.png",
+        "capture": "20150701071017",
+        "status": 200,
+        "type": "image/png",
+        "file": "media/6662aa8005dc2a09-badge-inviter.png"
+      },
+      {
+        "key": "badge-administrator",
+        "original": "http://images.rbxcdn.com/f8f5d7b22a7efb09f0aabff9d003b862.png",
+        "resolved": "https://web.archive.org/web/20150701071017id_/http://images.rbxcdn.com/f8f5d7b22a7efb09f0aabff9d003b862.png",
+        "capture": "20150701071017",
+        "status": 200,
+        "type": "image/png",
+        "file": "media/7d9e90a9b72cc53f-badge-administrator.png"
+      },
+      {
+        "key": "badge-turbo-builders-club",
+        "original": "http://images.rbxcdn.com/61f5f43c05222fc2ce06b9983d4e1107.png",
+        "resolved": "https://web.archive.org/web/20150701071017id_/http://images.rbxcdn.com/61f5f43c05222fc2ce06b9983d4e1107.png",
+        "capture": "20150701071017",
+        "status": 200,
+        "type": "image/png",
+        "file": "media/78415954fc89ac36-badge-turbo-builders-club.png"
+      },
+      {
+        "key": "badge-welcome-to-the-club",
+        "original": "http://images.rbxcdn.com/6c2a598114231066a386fa716ac099c4.png",
+        "resolved": "https://web.archive.org/web/20150701071017id_/http://images.rbxcdn.com/6c2a598114231066a386fa716ac099c4.png",
+        "capture": "20150701071017",
+        "status": 200,
+        "type": "image/png",
+        "file": "media/8298f8ae3808c32e-badge-welcome-to-the-club.png"
+      }
+    ],
+    "gaps": [
+      "No authenticated owner profile was captured in 2015; owner-only controls are recorded as a gap, not reconstructed from another year.",
+      "No alternate viewport-width capture of this page exists. The fixed 900px legacy layout is compared at the project-wide standard widths.",
+      "The pager page-2/page-3 states for the July profile account were not captured; only January 2015 siblings for a different account exist.",
+      "Archived identity, biography, counts, badges, groups, places, favorites and media responses are evidence only. Local PostgreSQL records supply served content."
+    ]
+  },
+  "2015M-send-message-policy": {
+    "purpose": "When the profile's Send Message was greyed: follows up references/profiles/2015J-send-message-viewer (January 11, 2015: greyed on three non-friends' profiles for one viewer). Usernames, avatars and blurbs are evidence only and are never served.",
+    "recordedOn": "2026-11-05",
+    "method": "Streams fetched with yt-dlp 2026.07.04 (player client web_embedded); native frames decoded with ffmpeg (-ss after -i), no crop or resize.",
+    "videos": [
+      {
+        "id": "H5GEHAxtoao",
+        "url": "https://www.youtube.com/watch?v=H5GEHAxtoao",
+        "title": "Roblox.com, soy234 TBC, Roblox Guide, part 2. Profiles",
+        "uploadDate": "2015-03-04",
+        "stream": {
+          "format": "136",
+          "codec": "h264",
+          "width": 1280,
+          "height": 720
+        },
+        "viewer": "soy234, a Turbo Builders Club member (own profile: 'Builders Club Subscriber (renews 3/9/2015)'), Internet Explorer with the Ask toolbar outside the document, web.roblox.com, taskbar clock 3/3/2015 7:31-7:33 PM. The account sends and receives private messages (its Inbox has member messages in 2CCs0dMl5kw, April 4, 2015), so it is not a Privacy Mode account.",
+        "dateClassification": "Observed (March 3, 2015 donor)."
+      },
+      {
+        "id": "kVhzWSMEE74",
+        "url": "https://www.youtube.com/watch?v=kVhzWSMEE74",
+        "title": "Beginners Guide to RAP trading on roblox.",
+        "uploadDate": "2015-01-27",
+        "stream": {
+          "format": "18",
+          "codec": "h264",
+          "width": 638,
+          "height": 360
+        },
+        "viewer": "ewakr on www.roblox.com in Chrome, 170 ROBUX. An extension is installed: the rail carries an extra 'Control Panel' item and an 'Inventory Viewer' overlay opens on the viewer's own profile. Neither touches the profile buttons, which match the served markup (a.btn-control.btn-control-large).",
+        "dateClassification": "Observed (in window): January 27, 2015 (360p only)."
+      }
+    ],
+    "records": [
+      {
+        "file": "H5GEHAxtoao-183.png",
+        "videoTimeSeconds": 183,
+        "shows": "ROBLOX's profile (User.aspx?id=1): Follow, Friend Request Pending (greyed), Send Message greyed, More."
+      },
+      {
+        "file": "H5GEHAxtoao-216.png",
+        "videoTimeSeconds": 216,
+        "shows": "A friend's profile (Friend Options): Stop Following, Friend Options, Send Message enabled, More."
+      },
+      {
+        "file": "H5GEHAxtoao-290.png",
+        "videoTimeSeconds": 290,
+        "shows": "An Outrageous member's profile whose blurb says 'I don't accept PM's': Stop Following, Send Friend Request, Send Message greyed, More."
+      },
+      {
+        "file": "kVhzWSMEE74-215.png",
+        "videoTimeSeconds": 215,
+        "shows": "A non-friend's profile ([ Online: Website ]): Send Friend Request, Send Message enabled, More."
+      }
+    ],
+    "servedMarkup": "Every surviving profile capture serves the button as <a id=\"MessageButton\" style=\"margin:0 5px\" class=\"btn-control btn-control-large \" href=\"/My/NewMessage.aspx?RecipientID=…\">, the class list ending in an empty slot (February 28, 2015: references/profiles/2015F/profile-1-20150228010111.source.html; June 2014 signed-in visits to friends: references/frame/2014-june/user-28431535.source.html). The period sheet greys .btn-control.disabled (border #ccc, colour #a7a7a7, default cursor). No profile script toggles the class: the four page bundles (01b640fc…, 938eb843…, e3a91325…, f1364fca…, Wayback id_) contain no MessageButton or message-privacy logic, so the server filled the slot. The SuperSafePanel rules in the profile stylesheet belong to Privacy Mode (references/site-pages/2015F/pages/captures/privacy-mode-20150226110725.source.html); a July 2013 profile serves data-js-supersafeprivacymode on the same button (references/sets/stamper-official-sets/wayback/User.aspx-11744447-20130704015554.html).",
+    "findings": [
+      "Observed (March 3, 2015 donor): the same viewer saw Send Message enabled on a friend's profile and greyed on two non-friends' profiles, one of them an owner who says he accepts no private messages, the other ROBLOX. The greyed state follows the owner's 'Who can send me private messages' against the viewer, not the viewer's own account.",
+      "Observed (in window, January 27, 2015): Send Message enabled on a non-friend's profile, so non-friends were not refused as such; an owner accepting All Users left it enabled.",
+      "Consistent with the January 11, 2015 frames (references/profiles/2015J-send-message-viewer): three non-friends, all greyed, which fits owners set to Friends (unverified: their settings are not shown).",
+      "Not applicable: Privacy Mode (accounts made under 13, which could neither send nor receive private messages) greyed it for every owner. Rewind's sign-up requires 13 or older, so it has no such viewer and draws no such state.",
+      "Unverified: whether the greyed button kept a tooltip. It kept its compose link (January 11, 2015 status bar)."
+    ],
+    "built": "src/lib/eras/2015/period/ProfileActions2015.svelte greys Send Message (aria-disabled, the refusal as its title) when the owner's message privacy refuses the signed-in viewer: No One, Friends for a non-friend, or the 2014 theme's Best Friends. The rule is the send path's own (messagePolicyRefusal in src/lib/server/social/social.ts). Blocks already greyed it.",
+    "searches": "YouTube, limited with after:2014-11-30 before:2015-08-01 (2026-11-05): roblox send message, roblox message, roblox how to message, roblox privacy mode, roblox privacy settings, roblox account settings, roblox under 13, roblox private message, roblox pm, roblox inbox, roblox cant send message, roblox send message greyed, roblox privacy mode under 13, roblox how to turn off privacy mode, roblox super safe chat, roblox how to change age, roblox how to message friends, roblox messages tutorial, roblox how to unblock, roblox my account settings, roblox privacy tab, roblox profile, roblox profile tour, roblox visiting profiles, roblox looking at profiles, roblox reacting to profiles, roblox rating profiles. No footage of a Privacy Mode viewer on another member's profile was found. ROBLOX wiki (Wayback CDX, 2014-06 to 2015-12): no captures of Privacy_Mode, Privacy_mode, Super_Safe_Chat, Private_Messaging, Messages, Inbox, Settings, My_Account or Account_settings. Help Center (en.help.roblox.com) CDX answered with section listings only; no in-window message-privacy article."
+  },
+  "archive-notes/archive-profile-2015": {
+    "archive": "src/lib/archives/archive-profile-2015.json, removed after commit 13dc011fa",
+    "notes": [
+      {
+        "field": "label",
+        "text": "2015F · February 28, 2015 public profile"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/User.aspx?ID=10036379].file",
+        "text": "references/profiles/2015F/presence-2026-10-08/profile-12.source"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/User.aspx?ID=10079526].file",
+        "text": "references/profiles/2015F/presence-2026-10-08/profile-19.source"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/User.aspx?ID=10451443&page=2].file",
+        "text": "references/profiles/2015F/presence-2026-10-08/profile-81.source"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com/User.aspx?ID=15997289&ForcePublicView=true].file",
+        "text": "references/profiles/2015F/presence-2026-10-08/profile-2.source"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com/User.aspx?ID=20507164&].file",
+        "text": "references/profiles/2015F/presence-2026-10-08/profile-0.source"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/User.aspx?ID=10001570].file",
+        "text": "references/profiles/2015F/social-links/recovered/profile-8.source"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/user.aspx?id=10394303].file",
+        "text": "references/profiles/2015F/social-links/recovered/profile-71.source"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/User.aspx?id=10490099].file",
+        "text": "references/profiles/2015F/social-links/recovered/profile-88.source"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/user.aspx?id=10524136].file",
+        "text": "references/profiles/2015F/social-links/recovered/profile-97.source"
+      },
+      {
+        "field": "secondarySources[https://js.rbxcdn.com/938eb84321850f552506944fd587884f.js].key",
+        "text": "profile-shared"
+      },
+      {
+        "field": "secondarySources[https://js.rbxcdn.com/938eb84321850f552506944fd587884f.js].original",
+        "text": "https://js.rbxcdn.com/938eb84321850f552506944fd587884f.js"
+      },
+      {
+        "field": "secondarySources[https://js.rbxcdn.com/938eb84321850f552506944fd587884f.js].retrievedAt",
+        "text": "2026-10-05T05:30:59.698Z"
+      },
+      {
+        "field": "secondarySources[https://js.rbxcdn.com/938eb84321850f552506944fd587884f.js].file",
+        "text": "references/sets/2015F/profile-shared.source"
+      },
+      {
+        "field": "secondarySources[https://js.rbxcdn.com/938eb84321850f552506944fd587884f.js].contentType",
+        "text": "application/javascript"
+      },
+      {
+        "field": "secondarySources[https://js.rbxcdn.com/938eb84321850f552506944fd587884f.js].linkedUrl",
+        "text": "http://js.rbxcdn.com/938eb84321850f552506944fd587884f.js"
+      },
+      {
+        "field": "secondarySources[https://js.rbxcdn.com/938eb84321850f552506944fd587884f.js].qualification",
+        "text": "Immutable bundle URL linked by the February 28, 2015 profile; response retrieved in October 2026, not a separately dated Wayback JavaScript capture."
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com/User.aspx?ID=20507164&].file",
+        "text": "references/profiles/2015F/primary-group/clan.source.html"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/User.aspx?id=70058813].file",
+        "text": "references/profiles/2015F/empty-panes/profile-11.source.html"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/User.aspx?ID=14543].timestamp",
+        "text": "20150225183132"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/User.aspx?ID=14543].original",
+        "text": "http://www.roblox.com:80/User.aspx?ID=14543"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/User.aspx?ID=14543].id",
+        "text": "14543"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/User.aspx?ID=14543].url",
+        "text": "https://web.archive.org/web/20150225183132id_/http://www.roblox.com:80/User.aspx?ID=14543"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/User.aspx?ID=14543].retrievedAt",
+        "text": "2026-10-07T19:23:28.118Z"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/User.aspx?ID=14543].file",
+        "text": "references/inventory/2015F-empty-profile/profile-20150225183132.source.html"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/User.aspx?ID=14543].title",
+        "text": "kylerox - ROBLOX"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/User.aspx?ID=14543].inventoryText",
+        "text": "This user has no hats. Try using the catalog to find new items."
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/User.aspx?ID=14543].empty[0].text",
+        "text": "kylerox is not in any groups."
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/User.aspx?ID=14543].empty[1].id",
+        "text": "ctl00_cphRoblox_rbxUserGroupsPane_lNoResults"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com:80/User.aspx?ID=14543].empty[2].text",
+        "text": "kylerox has not chosen any favorite places."
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com/User.aspx?ID=15844].timestamp",
+        "text": "20150222182538"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com/User.aspx?ID=15844].original",
+        "text": "http://www.roblox.com/User.aspx?ID=15844"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com/User.aspx?ID=15844].id",
+        "text": "15844"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com/User.aspx?ID=15844].url",
+        "text": "https://web.archive.org/web/20150222182538id_/http://www.roblox.com/User.aspx?ID=15844"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com/User.aspx?ID=15844].retrievedAt",
+        "text": "2026-10-07T19:23:28.981Z"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com/User.aspx?ID=15844].file",
+        "text": "references/inventory/2015F-empty-profile/profile-20150222182538.source.html"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com/User.aspx?ID=15844].title",
+        "text": "yoyo17 - ROBLOX"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com/User.aspx?ID=15844].empty[0].text",
+        "text": "yoyo17 is not in any groups."
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com/User.aspx?ID=15844].empty[2].text",
+        "text": "yoyo17 does not have any Roblox friends."
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com/User.aspx?ID=15844].empty[3].id",
+        "text": "ctl00_cphRoblox_rbxFriendsPane_lNoResults"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com/User.aspx?ID=15844].empty[4].text",
+        "text": "yoyo17 has not chosen any favorite places."
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com/User.aspx?ID=21242913&ForcePublicView=true&page=2].file",
+        "text": "references/profiles/2015M/siblings/profile-id21242913-page2-20150120070851.source.html"
+      },
+      {
+        "field": "secondarySources[http://www.roblox.com/User.aspx?ID=21242913&ForcePublicView=true&page=3].file",
+        "text": "references/profiles/2015M/siblings/profile-id21242913-page3-20150120070856.source.html"
+      },
+      {
+        "field": "sprites[http://www.roblox.com/images/NextStyleGuide/navigation.svg].capture",
+        "text": "20150227225617"
+      },
+      {
+        "field": "sprites[http://www.roblox.com/images/NextStyleGuide/games.svg].capture",
+        "text": "20150226173219"
+      },
+      {
+        "field": "sprites[http://www.roblox.com/images/NextStyleGuide/generic.svg].capture",
+        "text": "20150226175433"
+      },
+      {
+        "field": "sprites[http://www.roblox.com/images/NextStyleGuide/social.svg].capture",
+        "text": "20150226173222"
+      },
+      {
+        "field": "sprites[http://www.roblox.com/images/NextStyleGuide/creation.svg].capture",
+        "text": "20150226173221"
+      },
+      {
+        "field": "sprites[http://www.roblox.com/images/NextStyleGuide/branded.svg].capture",
+        "text": "20150226173220"
+      },
+      {
+        "field": "sprites[http://www.roblox.com/images/NextStyleGuide/bc.svg].capture",
+        "text": "20150228000305"
+      },
+      {
+        "field": "sprites[http://www.roblox.com/images/NextStyleGuide/logo_ROBLOX_120x30.svg].capture",
+        "text": "20150228060836"
+      },
+      {
+        "field": "gaps[0]",
+        "text": "No authenticated early-2015 owner HTML survives. Owner-only markup comes from a signed-in own profile saved on or after November 24, 2014 (references/profiles/2014L), whose main stylesheet was served on November 30, 2014. January 17, 2015 footage corroborates the status bar, Your Profile heading, View Public Profile and Play/Build/Edit row and establishes empty status, ROBLOX Badges, Groups and favorite Places copy. Build Mode remains visibly unavailable. Relationship actions remain local adaptations."
+      },
+      {
+        "field": "gaps[1]",
+        "text": "Populated Friends markup comes from the January 20, 2015 pager sibling (different stylesheet hash); the February capture only has the empty sentence."
+      },
+      {
+        "field": "gaps[2]",
+        "text": "Sets owned/subscribed messages, nine-card paging and measured 90px/55px name/creator shortening follow the immutable SetsPane.js bundle linked by the February 28, 2015 capture, retrieved in October 2026. Populated cards use local persisted Sets and the recovered card template. Text stays literal instead of being interpreted as HTML; standalone collection limits and several authenticated controls remain unverified."
+      },
+      {
+        "field": "gaps[3]",
+        "text": "Favorites paging uses the January 20, 2015 sibling; the February account has only three favorites and no pager."
+      },
+      {
+        "field": "gaps[4]",
+        "text": "Active Places page-2/3 states exist only in the January sibling captures."
+      },
+      {
+        "field": "gaps[5]",
+        "text": "Empty ROBLOX Badges, Player Badges, Groups and favorite Places use the February 24, 2015 profile, independently corroborated on January 11, 2015. Other empty Favorites categories generalize the Places sentence. Public empty Hats Inventory uses February 22, 2015 markup, corroborated February 25, 2015; owner and other-category Inventory copy remain local reconstructions."
+      },
+      {
+        "field": "gaps[6]",
+        "text": "Badge and avatar media include later preserved responses; their original URLs match the February document, but their response dates are disclosed separately."
+      }
+    ]
+  },
+  "2014F-own-profile-video": {
+    "scope": "The signed-in owner's own profile (User.aspx) in the 2014 window, checked against the 2014 theme's own view, which follows the November 2014 own profile (references/profiles/manifest.json#2014L). Observed (in window).",
+    "retrieved": "2026-11-15",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=LqqZh_E75os&t=72s",
+      "title": "How to Reply/Make Messgaes On Roblox",
+      "channel": "StopMoiton111_Rblx",
+      "published": "2014-06-17",
+      "dateClassification": "Inside the 2014 window: the recorded taskbar reads 18:21 17/06/2014. Screencast-O-Matic recording of Chrome on Windows 7, a 1366px screen delivered at 1280x720 (0.937 per CSS px).",
+      "stream": "format 136 (H.264 1280x720), yt-dlp with player client web_embedded, decoded with ffmpeg at 72 s",
+      "viewer": "the signed-in account owner on web.roblox.com/User.aspx (no ID). A Rewind-unrelated sticky note, a recording highlight, a keyboard indicator, the website chat and the party panel cover parts of the page."
+    },
+    "records": [
+      {
+        "file": "LqqZh_E75os-72.png",
+        "seconds": 72,
+        "shows": [
+          "A bordered status box across the column: 'Right now I'm:' in small gray type, the status in italics within straight double quotes, and '> Update My Status' as a link below it.",
+          "Under it, two columns: 'Your Profile' with '(View Public Profile)' centered under the heading and the avatar below, and 'Active Places' with a collapsible place header, 'Visited 0 times (0 last week)' and the place image.",
+          "No 3D toggle under the avatar."
+        ]
+      }
+    ],
+    "comparison": "Rewind's 2014 own profile (work/era-smoke/2014-_User_aspx_ID_2.png, November 15, 2026) draws the same box, heading, public-profile link and Active Places, at the same column positions once scaled by 0.937 (Your Profile at 188 px recorded / 208 px drawn, Active Places at 660 / 713). Nothing contradicts the November 2014 donor in what the frame shows.",
+    "gaps": "The frame does not reach the Statistics box (Friends Invited, Wipeouts), the owner's place gear menu or the open status editor; those stay on the November 2014 donor. Searches for more April-June 2014 own-profile footage: YouTube 'roblox my profile 2014', 'roblox update my status', 'roblox how to change your status 2014', 'roblox profile tour 2014', 'roblox how to change blurb 2014' (uploads March-July 2014, November 15, 2026): no own profile in the hits."
+  },
+  "2014D-owner-inventory-shop": {
+    "purpose": "The Shop link an owner saw above the items of their own profile's Inventory pane (User.aspx, 'Your Profile'). Used for the owner-only HeaderPager in src/lib/eras/common/period/ProfileInventory2015.svelte. Evidence only; the recorded username, items and Notepad overlay are not served.",
+    "retrievedOn": "2026-11-15",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=lafnseA4Iww",
+      "title": "5 Sub Special - ROBLOX Full profile tour",
+      "channel": "ScectixGaming",
+      "uploadDate": "2014-12-17",
+      "publicationUtc": "2014-12-17T02:29:44Z",
+      "recordedClock": "December 16, 2014, 8:16-8:24 PM (Windows taskbar)",
+      "dateClassification": "Observed (in window): December 16, 2014 recording, published December 17, 2014.",
+      "stream": {
+        "format": "136",
+        "codec": "h264",
+        "width": 1276,
+        "height": 720
+      },
+      "method": "yt-dlp 2026.10.26 in work/ytvenv; native frame decoded with ffmpeg (-ss after -i), no crop or resize.",
+      "viewer": "The profile's owner (Scectix), signed in, without Builders Club (0 ROBUX, 188 Tickets, no membership ribbon), in Chrome on www.roblox.com/User.aspx at a 1360x768 recording. The page is at 100% zoom: the 40px navbar and 1276px-wide frame match the served layout. No user style or translation; the Chrome extension icons at the address bar's end draw nothing in the page."
+    },
+    "records": [
+      {
+        "file": "lafnseA4Iww-300.png",
+        "videoTimeSeconds": 300,
+        "shows": "Scectix's Sets ('This user has no sets.', View Subscribed), then Inventory with Hats selected: a centred blue 'Shop' link above the six-column item rows. Other frames of the same recording (about 306 to 318 s, not saved) show the same Shop link with Faces selected."
+      }
+    ],
+    "servedMarkup": "references/profiles/2014L/profile-own.source.html (November 2014 own-profile cache) serves <div id=\"ctl00_cphRoblox_rbxUserAssetsPane_HeaderPagerPanel\" class=\"HeaderPager\" style=\"width: 735px;\"> with <a id=\"ctl00_cphRoblox_rbxUserAssetsPane_CatalogHyperLink\" href=\"Catalog/?m=ForSale&amp;c=8&amp;d=All\">Shop</a> as the first child of #AssetsContent. The visitors' February 28, 2015 capture (references/profiles/2015F/profile-1-20150228010111.source.html) has no HeaderPager there. The February 2015 stylesheet (references/profiles/2015F/profile-1-style-1.source.css) still carries the #UserContainer #AssetsContent .HeaderPager rule (centred, 10px below).",
+    "conclusions": [
+      "Observed (in window, December 16, 2014), agreeing with the November 2014 served HTML: the owner's Inventory pane has a centred Shop link above the items. Rewind draws it for the owner only, linking its own catalog (as the My Inventory page's Shop does).",
+      "Observed (in window, February 15, 2015, QZE6bXoGE1M at about 450-480 s, references/inventory/2015F-owner-video): My Inventory (My/Stuff.aspx) carries the same centred Shop above its rows."
+    ],
+    "limits": [
+      "Unverified: the link's target per category. The served href is the Hats catalog (c=8); Rewind links /catalog for every category, as its My Inventory page does.",
+      "Unverified: whether a signed-in visitor saw Shop. Only signed-out captures show a visitor's pane, and they have none; Rewind draws none for visitors.",
+      "Not applied to the 2014 theme: no April-June 2014 own-profile source was found in this round."
+    ]
+  },
+  "2015F-previous-usernames": {
+    "purpose": "The profile's 'This user has changed usernames.' line and its Previous usernames tooltip, for the owner and for visitors. Used for src/lib/eras/2015/period/ProfileOverview2015.svelte. Evidence only; the recorded username, avatar, blurb, friends and Sticky Notes overlay are not served.",
+    "retrievedOn": "2026-11-15",
+    "servedMarkup": {
+      "markup": "<div id=\"ctl00_cphRoblox_rbxUserPane_PreviousUserNames\" style=\"text-align:center;\">This user has changed usernames. <img class='tooltip-bottom' style='cursor:pointer;' src='http://images.rbxcdn.com/d3246f1ece35d773099f876a31a38e5a.png' title='Previous usernames: …'/></div>, after the user pane's <div style=\"margin-right: 20px\"> (report) block.",
+      "captures": [
+        "references/profiles/2015F/primary-group/primary-group.source.html (February 12, 2015): one name.",
+        "references/profiles/2015F/social-links/recovered/profile-97.source and presence-2026-10-08/profile-81.source (February 2015): two names.",
+        "references/profiles/2015M/siblings/profile-id21242913-page2-20150120070851.source.html (January 20, 2015): six names joined with a comma and a space. Their order is not dated in the capture; Rewind lists newest first, as its Settings page does (unverified).",
+        "references/game-detail/2015F-closed-place/builder-profile-18266236-20150224193643.source.html (February 24, 2015): two names."
+      ],
+      "note": "All are signed-out captures, so they show the visitors' view."
+    },
+    "media": {
+      "file": "d3246f1ece35d773099f876a31a38e5a.png",
+      "original": "http://images.rbxcdn.com/d3246f1ece35d773099f876a31a38e5a.png",
+      "requested": "https://web.archive.org/web/20141202010249id_/http://images.rbxcdn.com/d3246f1ece35d773099f876a31a38e5a.png",
+      "capture": "20141202010249",
+      "note": "CDX 20141201-20150228 lists in-window revisits of one digest (RKKOMGHDZO3HHC55ONULLPQDB2W5NT6E), which the downloaded bytes match; their MD5 is the file name. Served as static/2015/profile-media/d3246f1ece35d773099f876a31a38e5a.png."
+    },
+    "source": {
+      "url": "https://www.youtube.com/watch?v=0HxvDEOrZdY",
+      "title": "My roblox profile :D",
+      "channel": "The Gamer Chris",
+      "uploadDate": "2015-02-16",
+      "publicationUtc": "2015-02-16T20:23:33Z",
+      "recordedClock": "February 16, 2015, 2:08 PM (Windows taskbar)",
+      "dateClassification": "Observed (in window): February 16, 2015.",
+      "stream": {
+        "codec": "h264",
+        "width": 1154,
+        "height": 720
+      },
+      "method": "yt-dlp 2026.10.26 in work/ytvenv; native frames decoded with ffmpeg (-ss after -i), no crop or resize.",
+      "viewer": "TheGamerChris, signed in, a Builders Club member (BC ribbon; 19 ROBUX, 54 Tickets), on production www.roblox.com in Chrome. The browser has a Minecraft-grass theme (title bar and bookmarks bar only) and extension icons at the address bar's end (an S, an N and Adblock Plus); none draws in the page, and the line matches the served markup above. A Sticky Notes window floats over the top right."
+    },
+    "records": [
+      {
+        "file": "0HxvDEOrZdY-105.png",
+        "videoTimeSeconds": 105,
+        "viewer": "The profile's owner (Your Profile).",
+        "shows": "Under the owner's alert box (messages 3, friend requests 5, ROBUX 19, Tickets 54): 'This user has changed usernames.' with the round help icon, then 'Builders Club Member until 10/5/2015'."
+      },
+      {
+        "file": "0HxvDEOrZdY-110.png",
+        "videoTimeSeconds": 110,
+        "viewer": "The owner through ForcePublicView=true (the visitors' layout).",
+        "shows": "Under the greyed Send Friend Request and Send Message: 'This user has changed usernames.' with the help icon, centred."
+      }
+    ],
+    "conclusions": [
+      "Observed (in window): served February 2015 HTML (visitors) and the February 16, 2015 recording (owner and public view) agree. Rewind draws the line in both views when the member has given up a name, with the names in the icon's title."
+    ],
+    "openWork": [
+      "Not built yet: the owner's 'Builders Club Member until 10/5/2015' line under it (February 16, 2015, frame 105 above). The March 3, 2015 donor (references/profiles/manifest.json#2015M-send-message-policy, H5GEHAxtoao) shows a renewing member's 'Builders Club Subscriber (renews 3/9/2015)'. No source shows the Turbo or Outrageous wording, a lifetime plan or the line's markup."
+    ]
+  },
+  "2014A-own-profile-video": {
+    "purpose": "The 2014 window's own profile below the status box: Active Places' owner controls and footer, My Friends' Edit, and the owner's Statistics. Checked against the 2014 theme's own view, which followed the November 2014 own profile (references/profiles/2014L) for these parts. Evidence only; the recorded username, avatar and items are not served.",
+    "retrievedOn": "2026-11-15",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=xdnUvUKC1Sc",
+      "title": "My roblox profile",
+      "uploadDate": "2014-04-27",
+      "found": "YouTube results page, query 'my roblox profile after:2013-01-01 before:2014-10-31' (November 15, 2026)",
+      "dateClassification": "Observed (in window): uploaded April 27, 2014; the taskbar clock reads 2014/4/27.",
+      "stream": "1920x1080 H.264, yt-dlp 2026.10.26 default client; frames decoded with ffmpeg (-ss before -i), no crop or resize",
+      "viewer": "The signed-in owner Gummyyyyyy (13+, R$2, 175 tickets) on www.roblox.com/User.aspx?submenu=true, Chrome with Chinese-language bookmarks and toolbar extension icons, which sit outside the page; sticky-note overlays cover parts of the left column. Page zoom about 100% (the 970px column fills about half the 1920px frame)."
+    },
+    "records": [
+      {
+        "file": "xdnUvUKC1Sc-100.png",
+        "seconds": 100,
+        "shows": "Active Places: the place's accordion header, the grey gear button with its arrow at the right above 'Visited 21 times (1 last week)', and the place image."
+      },
+      {
+        "file": "xdnUvUKC1Sc-120.png",
+        "seconds": 120,
+        "shows": "Under the place, the green Play, Build and Edit buttons and the footer link 'Manage My Places'; then My Friends with the blue Edit button."
+      },
+      {
+        "file": "xdnUvUKC1Sc-238.png",
+        "seconds": 238,
+        "shows": "Statistics for the owner: Friends 58, Friends Invited 0, Forum Posts 0, Place Visits 21, Knockouts 4, Wipeouts 293, Highest Ever Voting Accuracy 50%, right-aligned bold labels in one column, then Gummyyyyyy's Sets with View Subscribed and Inventory."
+      }
+    ],
+    "comparison": "The 2014 theme already draws the gear button, Play/Build/Edit, My Friends' Edit and the owner's seven statistics in this order (src/lib/eras/2014/period/ProfileBody2014.svelte), so those parts now rest on this in-window recording instead of the November 2014 donor. Manage My Places, which the November 2014 own profile also has (profile-own.source.html, ConfigureShowcaseHyperLink to /develop?View=9), was missing; both themes now draw it for the owner.",
+    "gaps": "The gear menu is not opened here, so its items still follow the November 2014 donor."
+  },
+  "2014-2015-trade-entry-video": {
+    "purpose": "How a member started a trade from another member's profile in the 2014 window (April-June 2014) and the 2015 window (December 2014-February 2015): the More menu's Trade Items item, its order and the viewer states that showed or left it out; the inventory pane's Trade Items button; and the other entry points. Follows references/trade/manifest.json#2015-trade-items-gap and #2015J-more-menu-video. Usernames, avatars, items and advertisements are evidence only and are never served.",
+    "retrievedOn": "2026-11-16",
+    "method": "YouTube searches with yt-dlp 2026.07.04 (ytsearch25, the query passed to YouTube with its before:/after: operators), upload dates read per hit with player client web_embedded; candidate videos fetched video-only (format 136, else 135, 134 or 18) with player client web_embedded, screened on contact sheets (one frame every 3-10 s, 8 per second around menus), and the listed frames decoded with ffmpeg (-ss after -i) and cropped to the UI without resizing.",
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=WAG61rjNWWg",
+        "title": "How to Trade on ROBLOX",
+        "channel": "BaconBros",
+        "publicationUtc": "2014-06-15T22:14:35Z",
+        "stream": {
+          "format": "136",
+          "codec": "h264",
+          "width": 1280,
+          "height": 720
+        },
+        "dateClassification": "Observed (in window): the recorded Trade Items list dates the sent trade 6/15/14 (98 s), the upload day. www.roblox.com with the old top banner and My ROBLOX sub-menu of the June 2014 cache (references/frame/2014-june), Bandicam recording of Chrome on Windows 7 at 1360x768 delivered at 1280x720; no extension icons beside the address bar, page zoom 100%.",
+        "viewer": "iiKaiden (13+, R$36, 41 tickets) on mariomadnezz's profile (User.aspx?id=382618): not friends (Send Friend Request), owner [ Offline ] with the Builders Club overlay under the avatar. The viewer sends the trade (outbound 'Pending approval from mariomadnezz', 98 s), which the May 2013 and September 2015 help entries (references/help/2015L-trading-system) allow Builders Club members only, so the viewer had Builders Club; the header itself does not show membership."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=aOvq-fewXPM",
+        "title": "how to send a trade in roblox",
+        "channel": "Nacho Gutierrez 2",
+        "publicationUtc": "2014-07-01T20:53:17Z",
+        "stream": {
+          "format": "136",
+          "codec": "h264",
+          "width": 1280,
+          "height": 658
+        },
+        "dateClassification": "Observed (in window or the day after): recorded between the newest completed trade, dated 6/27/14 (196 s), and the July 1, 2014 upload, on the same old-banner site build as June 20, 2014. Bandicam recording of Chrome with an Ask toolbar and bookmark-bar shortcuts outside the page.",
+        "viewer": "nachocoolstyle (13+, R$6, 3,538 tickets), whose Completed list holds trades back to 5/31/14, the newest 6/27/14, so a Builders Club member by the same rule, on marleyxo's profile (User.aspx?ID=25160438): a friend (Friend Options), online (green dot on the viewer's friends list), with the Turbo Builders Club overlay."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=AupKPye4lJ8",
+        "title": "Roblox - Trade System Tutorial",
+        "channel": "Marcio Coelho (guest6777)",
+        "publicationUtc": "2014-08-22T13:24:48Z",
+        "stream": {
+          "format": "134",
+          "codec": "h264",
+          "width": 638,
+          "height": 360
+        },
+        "dateClassification": "Observed (same generation, August 22, 2014): the taskbar reads 09:32 22/08/2014. After the August 2014 left-rail header (Navigation2014) and before Block User (October 2014); the profile body is the June 2014 one. 360p only: legible for copy and order, not geometry.",
+        "viewer": "A signed-in member whose rail shows Upgrade Now (membership not established: references/frame/manifest.json#2015F-rail-member-gap) on iCewlKid's profile (User.aspx?ID=55897132): not friends (Friend Request Pending), owner online in a game, Send Message greyed. The trade window opens (TradePartnerID=55897132) and the viewer builds an offer; no send is shown."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=jFIjwulUmwk",
+        "title": "How To Block Users On ROBLOX 2014",
+        "channel": "ROBLOXhelpTutorials",
+        "publicationUtc": "2014-11-08T15:08:31Z",
+        "stream": {
+          "format": "135",
+          "codec": "h264",
+          "width": 642,
+          "height": 480
+        },
+        "dateClassification": "Observed (same generation, November 2, 2014): the recorder's overlay and the taskbar read 02.11.2014 / 02/11/2014, with the October 2014 Block User in More; one month before the 2015 window, with the left-rail header the window has. Internet Explorer with a Facebook and YouTube favourites bar; recorded at about 642x480.",
+        "viewer": "hihi624 (R$41, 82 tickets), whose Home avatar carries the Builders Club overlay (6 s), on hihi426's profile (User.aspx?ID=38981139): a friend (Friend Options), [ Offline ], no membership overlay under the avatar."
+      }
+    ],
+    "records": [
+      {
+        "file": "WAG61rjNWWg-50.png",
+        "videoTimeSeconds": 50,
+        "shows": "mariomadnezz's Profile, [ Offline ], the avatar with the BC overlay below it, Player Points 181 and the primary group."
+      },
+      {
+        "file": "WAG61rjNWWg-51.45.png",
+        "videoTimeSeconds": 51.45,
+        "shows": "Under the blurb: Send Friend Request, Send Message and More▼ in one row, More open with a single item, 'Trade Items', in the small grey dropdown under the button; Report Abuse below Send Friend Request."
+      },
+      {
+        "file": "WAG61rjNWWg-51.75.png",
+        "videoTimeSeconds": 51.75,
+        "shows": "The same menu with Trade Items hovered: white text on a blue bar the menu's width."
+      },
+      {
+        "file": "WAG61rjNWWg-60.5.png",
+        "videoTimeSeconds": 60.5,
+        "shows": "The click opens a separate browser window at www.roblox.com/Trade/TradeWindow.aspx?TradePartnerID=382618: 'TRADING with mariomadnezz', Your Offer, Your Request, Send Request, Your Inventory and mariomadnezz's Inventory with Category: Hats, Exit Trading."
+      },
+      {
+        "file": "WAG61rjNWWg-98.png",
+        "videoTimeSeconds": 98,
+        "shows": "My Money's Trade Items tab: Trade Type: Outbound, the 'How do I send a trade?' link, and the row 6/15/14 mariomadn... 'Pending approval from mariomadnezz' View Details. The tab has no control that starts a trade."
+      },
+      {
+        "file": "aOvq-fewXPM-196.png",
+        "videoTimeSeconds": 196,
+        "shows": "Trade Items tab, Trade Type: Completed, newest rows 6/27/14 Shedletsky, 6/19/14 Xertios, 6/10/14 and 6/2/14 NoGreaterG..., all Completed; again only Trade Type and 'How do I send a trade?'."
+      },
+      {
+        "file": "aOvq-fewXPM-264.png",
+        "videoTimeSeconds": 264,
+        "shows": "marleyxo's profile: the TBC overlay, Player Points 19K+, primary group Gold Vice, the blurb, and Friend Options▼, Send Message, More▼."
+      },
+      {
+        "file": "aOvq-fewXPM-267.png",
+        "videoTimeSeconds": 267,
+        "shows": "More open on the online friend: 'Join Game', then 'Trade Items' (hovered blue). No Invite To Party or Start Chatting."
+      },
+      {
+        "file": "AupKPye4lJ8-99.3.png",
+        "videoTimeSeconds": 99.3,
+        "shows": "Friend Request Pending, Send Message (greyed) and More open: 'Join Game', 'Start Chatting', 'Trade Items' (pointer on Trade Items). No Invite To Party, no Block User."
+      },
+      {
+        "file": "jFIjwulUmwk-6.png",
+        "videoTimeSeconds": 6,
+        "shows": "Home, 'Hello, hihi624!', the avatar with the BC overlay; header R$41 and 82."
+      },
+      {
+        "file": "jFIjwulUmwk-58.png",
+        "videoTimeSeconds": 58,
+        "shows": "hihi426's Profile, [ Offline ], the avatar with Enable 3D and no membership overlay; Active Places beside it."
+      },
+      {
+        "file": "jFIjwulUmwk-92.png",
+        "videoTimeSeconds": 92,
+        "shows": "Friend Options▼, Send Message, More▼ open with one item, 'Block User'; no Trade Items. The recorder's timestamp reads 02.11.2014 14:28:34."
+      }
+    ],
+    "findings": [
+      "Profile More menu, 2014 window: observed (in window, June 15, 2014): a Builders Club viewer on an offline non-friend Builders Club member's profile got More with Trade Items as its only item; More sits after Send Friend Request and Send Message. Clicking it opened /Trade/TradeWindow.aspx?TradePartnerID=<owner id> in its own window.",
+      "Order, 2014 window: observed (in window or the day after, June 27-July 1, 2014): on an online friend in a game the menu read Join Game, Trade Items. Observed (same generation, August 22, 2014): on an online non-friend, Join Game, Start Chatting, Trade Items. With the June 20, 2014 served markup (references/frame/2014-june/user-54554575.source.html: Join Game, Invite To Party, Start Chatting), Trade Items comes after the presence items. Block User did not exist in the 2014 window (none of these menus has it; it dates from October 2014).",
+      "More for non-friends, both windows: observed (in window, June 15, 2014) and observed (same generation, August 22, 2014): More was drawn for a non-friend. Observed (same generation, August 22, 2014) and observed (in window, January 27, 2015, references/trade/manifest.json#2015J-more-menu-video): a non-friend online also got Start Chatting (and Join Game, or Invite To Party). Rewind does not draw these for non-friends because its chat, party and join admit friends only (src/lib/server/social/chat/website-chat.ts); unchanged.",
+      "Free viewer, 2014 window: observed (in window, June 20, 2014, served markup, references/frame/2014-june/viewer-states.json): the free account (data-user-bc=\"0\") got no Trade Items on a Builders Club owner's profile (user-28431535, hypersonic09, offline friend: no More menu at all) or a free owner's (user-54554575, ChaseMcKay, online friend: Join Game, Invite To Party, Start Chatting). The menu leaves the item out rather than greying it. The served script also runs tipsy on '#MoreButton [original-title]', so some state drew a More item with a tooltip; no capture shows which. For the 2015 window this is observed (same generation, June 20, 2014): the profile page was not redesigned in between; the header changed in August 2014 and More gained Block User in October 2014.",
+      "Owner without Builders Club, 2015 window: observed (same generation, November 2, 2014): a Builders Club viewer on a free, offline friend's profile got More with Block User alone; Trade Items was left out, not greyed. More was drawn even with no other item.",
+      "2015 window order: observed (in window, January 27, 2015, references/trade/manifest.json#2015J-more-menu-video): Invite To Party, Start Chatting, Trade Items, Block User for an online non-friend; the viewer's membership is not shown there.",
+      "Inventory pane: unverified in both windows. No reviewed footage from 2014 or 2015 shows a Trade Items button on or beside the profile's inventory pane: the in-window and same-generation recordings above open the trade from More and never scroll to the inventory, and the March 3, 2015 recording (references/trade/manifest.json#2015J-more-menu-video, H5GEHAxtoao-298) of a Turbo member on an Outrageous member's inventory shows none (the owner's trade privacy is not shown). The served stylesheets of both windows carry the button's style: .OpenTradeButton, a 91x23 px sprite /images/Buttons/tradeItems.png reading 'Trade Items' (blue, hover state in the lower half), float:right, margin-right:10px, *margin-top:-24px, in the trade section of references/frame/2014-june/main.source.css (June 2014) and references/catalog/2015F/catalog-browse-style-0.source.css (February 2015); the image is preserved as static/2015/media/tradeItems.png. The June 20, 2014 and February 28, 2015 profile markup (references/profiles/2015F/profile-1-20150228010111.source.html) leave an empty server-rendered slot after 'Inventory' in the pane's h2, but neither viewer could trade there (a free viewer; a signed-out capture), so no markup places the button. The help prose is the only placement source ('a Trade button on their inventory', May 2013; 'scroll down to their inventory and click the Trade Items button', September 2015). Not built: its position in the pane is not shown.",
+      "Other entry points: observed (in window, June 15, 2014; June 27-July 1, 2014): My Money's Trade Items tab offers only Trade Type and 'How do I send a trade?', no control that starts a trade. Friend cards on the Friends page carry only Add Best Friend or Remove Best Friend and Remove Friend (references/frame/2014-june/friends-59896360.source.html, June 2014; references/friends/2014L and 2015F captures). The September 2015 redesigned profile (references/profiles/2015F-builderman/users-156-profile-20150905005049.source.html) shows Trade Items only when profileHeaderLayout.canTrade, a later generation that also hides rather than greys.",
+      "Not reproduced: the trade window recorded on June 15, 2014 ('TRADING with', Your Offer, Your Request, Send Request) is recorded here for the composer's own research and was not compared with Rewind's 2014 composer."
+    ],
+    "built": "Both themes now list Trade Items in More only when both players have Builders Club (tradeListed in src/lib/server/profiles/profile-page.ts): src/lib/themes/2014/period/ProfileActions2014.svelte keeps it after the friend items and before Rewind's Block User, src/lib/themes/2015/period/ProfileActions2015.svelte before Block User. A blocked pair, a seller ban or a trade privacy that refuses still draws it greyed with aria-disabled and the reason as its title, as before: no source shows those states. The inventory pane is unchanged.",
+    "gaps": [
+      "Trade privacy (Who can trade with me) refusing, a block or a ban: unverified whether More greyed or omitted Trade Items in either window; Rewind keeps it greyed with the reason.",
+      "A free viewer in the 2015 window: no in-window footage; the June 20, 2014 served markup (same profile generation) is the source.",
+      "The inventory pane's Trade Items button: style and image known, placement and viewer states not shown (see findings).",
+      "Video downloads refused (HTTP 403 for every client): Y0qPgxyf178 ('Roblox: How to trade', February 5, 2014), iJaTcsdca9Q ('How to send a trade on roblox.', January 20, 2014, HTTP 500), x_iGwclHqlw ('ROBLOX- How to join people', July 1, 2014), WFdH-lTwnLo (December 31, 2014), CKM-PQ6Is_Q ('How To Trade on ROBLOX (RAP, Sharks, and Scammers)', April 20, 2015), yjinMc8jNA0 ('Roblox Trade', April 22, 2015), UxoPaaVTIGs ('My Roblox Inventory', December 8, 2014). Their storyboards were not reviewed."
+    ],
+    "searchesRun": [
+      {
+        "query": "how to trade on roblox after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "WAG61rjNWWg 20140615, J7MFbqxgoPU 20140718, OdSZ2SNVZfw 20140506, tr0G8DVUk9Q 20140713, aOvq-fewXPM 20140701, 9fqKqhl9ioE 20140503, Yr_f44WzLdw 20140714, XW6OerFwGXA 20140513, XXsJBZPo8Cc 20140321, e7Rme7c5aHs 20140806, BTelrYGcABo 20140805, g9Upv9VaHYg 20140711, xMhZ078vmSo 20140324, 0RcWT9JFNjE 20140515, 9GVRWBJccMQ 20140423, QWNSsGHz_LY 20140527, 5PxFpGPqJvg 20140508, MaMCof6bYGA 20140803, 1_XbtdYDRfE 20140723, bf8jKrTNsLI 20140408, HPdW6w_BbNI 20140318, EAi3ZaUqhk4 20140314, j-4mbUs6dK8 20140303, zk9v4moXrNc 20140731, xmmd-yp-Vnk 20140518"
+      },
+      {
+        "query": "roblox trading tutorial after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "WAG61rjNWWg 20140615, OdSZ2SNVZfw 20140506, tr0G8DVUk9Q 20140713, Yr_f44WzLdw 20140714, J7MFbqxgoPU 20140718, e7Rme7c5aHs 20140806, W2NvU62FnAk 20140504, R9P2n4NWni0 20140807, aOvq-fewXPM 20140701, iaF6qwFUTmQ 20140413, 0RcWT9JFNjE 20140515, 59o4ty5W9Fo 20140703, zk9v4moXrNc 20140731, BTelrYGcABo 20140805, rFmE1wCW9mA 20140406, xVzdAXP63VY 20140503, 9GVRWBJccMQ 20140423, MaMCof6bYGA 20140803, 3_8sSUEHURA 20140401, LTDsl8M_ajA 20140504, w93Wxrbw9Mw 20140810, j-4mbUs6dK8 20140303, bf8jKrTNsLI 20140408, 5PxFpGPqJvg 20140508, HPdW6w_BbNI 20140318"
+      },
+      {
+        "query": "how to trade items roblox after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "WAG61rjNWWg 20140615, J7MFbqxgoPU 20140718, aOvq-fewXPM 20140701, FRTIKNXaEFo 20140629, Yr_f44WzLdw 20140714, xmmd-yp-Vnk 20140518, QWNSsGHz_LY 20140527, 9GVRWBJccMQ 20140423, e7Rme7c5aHs 20140806, zk9v4moXrNc 20140731, xMhZ078vmSo 20140324, g9Upv9VaHYg 20140711, HPdW6w_BbNI 20140318, xVzdAXP63VY 20140503, MH2NSqsMIyE 20140620, O0BEGvvv7DM 20140810, Tsj6WdOw-hg 20140401, xcfv1NsDWqQ 20140623, cRkNCqWDqbY 20140627, bMJHUqqRKsQ 20140516, 6kkPORrt2x0 20140410, Xbmyq9uwsY4 20140702, VzywWi3gPIA 20140616, auUvVwb0gyk 20140711, KDVYFpx0eqo 20140704"
+      },
+      {
+        "query": "roblox trade hats after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "7PU_Yz9UJ8M 20140517, 5PxFpGPqJvg 20140508, QN_EQcJE27I 20140527, jhWZD_GJVfw 20140628, e7Rme7c5aHs 20140806, j-4mbUs6dK8 20140303, 3_8sSUEHURA 20140401, MH2NSqsMIyE 20140620, b0N2ftgpNm8 20140610, Wc0OkzS2ZL8 20140511, 3C8Ka7PK0Uw 20140707, Sk_I7Ougo6I 20140614, 6kkPORrt2x0 20140410, KDVYFpx0eqo 20140704, WAG61rjNWWg 20140615, xcfv1NsDWqQ 20140623, oWAPZriGI9Q 20140521, j1-YUNqla_o 20140813, kEbuaFKJFkQ 20140407, -K0kXyVOiQ8 20140703, o7CpsHdT-vM 20140711, mhMnHMvMTZs 20140408, EHaxq4FS5t8 20140317, taBfTL8xWaU 20140508, 0zThQPyMNIw 20140524"
+      },
+      {
+        "query": "how to trad roblox after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "_MHz9qwqtHc 20140811, 1BKGCKY5m0I 20140720, ToBqK9QNCJU 20140419, y4aEhVO22J0 20140521, 2IviSEeFuas 20140530, xQY2ciFoU6c 20140508, sw-yRg_4YFk 20140727, LaOMjo2nSJ8 20140726, HYR-tKOsFuo 20140726, RrHE-fMxRWA 20140517, _i92eaccPnc 20140314, axI40nlKjWc 20140622, Odnr1cW3SpM 20140722, puWYjzIks84 20140810, eY-XM58SIOo 20140412, 96JDkI2tBhI 20140622, C6ViEwfEkq8 20140623, --TnvGE1i-M 20140317, ONcmG1VcYU0 20140424, EbME-eWVbYg 20140615, tlYcUqEPN58 20140523, qH1suyfyBIk 20140626, mZUe-gFZO4g 20140526, k69KRiJky80 20140728, cw-ApXloCaw 20140727"
+      },
+      {
+        "query": "como tradear en roblox after:2014-03-01 before:2014-08-15",
+        "results": 5,
+        "hits": "j-4mbUs6dK8 20140303, g1eHB6Y_UEM 20140614, xFEZx1OGzl8 20140419, 9Cm6Hps-o7E 20140524, L9a7sjmkh_E 20140521"
+      },
+      {
+        "query": "roblox how to send a trade after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "aOvq-fewXPM 20140701, WAG61rjNWWg 20140615, OdSZ2SNVZfw 20140506, xnXVaFl1bI0 20140701, Tsj6WdOw-hg 20140401, 0RcWT9JFNjE 20140515, fE6lHha7oKc 20140521, j-4mbUs6dK8 20140303, QWNSsGHz_LY 20140527, Ltdbod_Cf24 20140321, Meu8cvHiJhg 20140813, 59o4ty5W9Fo 20140703, QXxTaQ0RHc8 20140511, O0BEGvvv7DM 20140810, xmmd-yp-Vnk 20140518, s2Wr442ZgXI 20140314, kY7GV7LQlS8 20140611, 8jtYgFQGE6A 20140728, w93Wxrbw9Mw 20140810, xcfv1NsDWqQ 20140623, Ws7UGZxzoV0 20140302, SWhp8O_K3RU 20140318, JHF52STG71U 20140714, 7t4wr-8V4_M 20140505, kyXd7SJQXtE 20140629"
+      },
+      {
+        "query": "roblox trade request after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "xnXVaFl1bI0 20140701, fE6lHha7oKc 20140521, zk9v4moXrNc 20140731, kV01z4vpxC4 20140505, ZcNXbjsu8V8 20140727, WAG61rjNWWg 20140615, kb3MLL86OpI 20140429, 6cPHj2GyEHc 20140621, bf8jKrTNsLI 20140408, lyUvZeSjG_4 20140627, 1_XbtdYDRfE 20140723, LTDsl8M_ajA 20140504, HPdW6w_BbNI 20140318, QWNSsGHz_LY 20140527, W2NvU62FnAk 20140504, 7t4wr-8V4_M 20140505, e7Rme7c5aHs 20140806, xmmd-yp-Vnk 20140518, kY7GV7LQlS8 20140611, xcfv1NsDWqQ 20140623, OdSZ2SNVZfw 20140506, aOvq-fewXPM 20140701, DrWoImCPKqg 20140717, rFmE1wCW9mA 20140406, 59o4ty5W9Fo 20140703"
+      },
+      {
+        "query": "roblox trading after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "J7MFbqxgoPU 20140718, zk9v4moXrNc 20140731, EAi3ZaUqhk4 20140314, tr0G8DVUk9Q 20140713, HPdW6w_BbNI 20140318, WAG61rjNWWg 20140615, LTDsl8M_ajA 20140504, bf8jKrTNsLI 20140408, ZcNXbjsu8V8 20140727, e7Rme7c5aHs 20140806, 1_XbtdYDRfE 20140723, 6cPHj2GyEHc 20140621, 2G8Ix_GzS24 20140805, 0RcWT9JFNjE 20140515, g9Upv9VaHYg 20140711, Ws7UGZxzoV0 20140302, Han6wOe_i0U 20140713, OdSZ2SNVZfw 20140506, OdCEjV6HvYc 20140523, 8jtYgFQGE6A 20140728, 3rZvlAwSNgc 20140623, 6kkPORrt2x0 20140410, QWNSsGHz_LY 20140527, 59o4ty5W9Fo 20140703, iaF6qwFUTmQ 20140413"
+      },
+      {
+        "query": "roblox limited trading after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "J7MFbqxgoPU 20140718, iaF6qwFUTmQ 20140413, bf8jKrTNsLI 20140408, HPdW6w_BbNI 20140318, WAG61rjNWWg 20140615, 0RcWT9JFNjE 20140515, j-4mbUs6dK8 20140303, QWNSsGHz_LY 20140527, MH2NSqsMIyE 20140620, q6Q6nixgU-I 20140502, -K0kXyVOiQ8 20140703, NuPgdUu06Pk 20140413, mhMnHMvMTZs 20140408, Yr_f44WzLdw 20140714, O0BEGvvv7DM 20140810, _0AM6bn5xdk 20140707, ksNwp0uknfo 20140531, wUNHcmcdcho 20140805, xVzdAXP63VY 20140503, Ws7UGZxzoV0 20140302, 0u2Wd2aqid8 20140502, fE6lHha7oKc 20140521, auUvVwb0gyk 20140711, Z6_cLOwBVTg 20140407, 2bNjBChQ4Ck 20140517"
+      },
+      {
+        "query": "how to trade limiteds roblox after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "WAG61rjNWWg 20140615, FRTIKNXaEFo 20140629, J7MFbqxgoPU 20140718, iaF6qwFUTmQ 20140413, Yr_f44WzLdw 20140714, zk9v4moXrNc 20140731, W2NvU62FnAk 20140504, 5PxFpGPqJvg 20140508, j-4mbUs6dK8 20140303, HPdW6w_BbNI 20140318, QWNSsGHz_LY 20140527, bf8jKrTNsLI 20140408, Z7hd61Rc8rg 20140622, tjTv-I8AWzo 20140805, 0RcWT9JFNjE 20140515, KDVYFpx0eqo 20140704, MH2NSqsMIyE 20140620, q6Q6nixgU-I 20140502, xVzdAXP63VY 20140503, Han6wOe_i0U 20140713, 0YycVjWHeLs 20140619, Tsj6WdOw-hg 20140401, NvyJpso5a3E 20140408, O0BEGvvv7DM 20140810, mhMnHMvMTZs 20140408"
+      },
+      {
+        "query": "roblox how to trade with friends after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "QWNSsGHz_LY 20140527, Tsj6WdOw-hg 20140401, Ltdbod_Cf24 20140321, zk9v4moXrNc 20140731, BTelrYGcABo 20140805, 3_8sSUEHURA 20140401, Han6wOe_i0U 20140713, 1_XbtdYDRfE 20140723, jfcUIvjkGPM 20140416, -K0kXyVOiQ8 20140703, w93Wxrbw9Mw 20140810, RbJFT_6rWZU 20140711, o7CpsHdT-vM 20140711, wUNHcmcdcho 20140805, ejS6wo4eJw4 20140602, 6pSQm50O__k 20140711, JHF52STG71U 20140714, SJCpl0jVaFk 20140402, kV01z4vpxC4 20140505, ZIWoXgIMogM 20140627, mgo3MJBi9mQ 20140811, AUkMXa8kpNg 20140414, 0XBPQ8dQtrw 20140603, 6psQKSVJlvQ 20140705, 6vUvvdHoh00 20140407"
+      },
+      {
+        "query": "roblox trade items tutorial after:2014-01-01 before:2014-11-30",
+        "results": 25,
+        "hits": "Y0qPgxyf178 20140205, WAG61rjNWWg 20140615, iJaTcsdca9Q 20140120, OdSZ2SNVZfw 20140506, FRTIKNXaEFo 20140629, 3crh4beU_Cg 20140202, x0FeAYgecP0 20141002, J7MFbqxgoPU 20140718, AupKPye4lJ8 20140822, zYBpjeBAKVA 20141110, aOvq-fewXPM 20140701, e7Rme7c5aHs 20140806, k6VgHGyuUdo 20140129, SWhp8O_K3RU 20140318, nuqHbKHxpKY 20140120, dZDlI7zPRg8 20140826, D5YyLt7TB8M 20140514, 0RcWT9JFNjE 20140515, Jtph8l9krzw 20140104, gObNUYpMQkk 20141014, zk9v4moXrNc 20140731, jHZ57t5X_lE 20141017, XXsJBZPo8Cc 20140321, iaF6qwFUTmQ 20140413, 8dUQ68NcbT0 20140213"
+      },
+      {
+        "query": "how to trade on roblox after:2014-01-01 before:2014-11-30",
+        "results": 25,
+        "hits": "WAG61rjNWWg 20140615, Y0qPgxyf178 20140205, J7MFbqxgoPU 20140718, iJaTcsdca9Q 20140120, x0FeAYgecP0 20141002, 3crh4beU_Cg 20140202, OdSZ2SNVZfw 20140506, tr0G8DVUk9Q 20140713, 0qdIAG0eIyQ 20140202, 9fqKqhl9ioE 20140503, XXsJBZPo8Cc 20140321, e7Rme7c5aHs 20140806, 8iNA3L9i2WQ 20140120, 0QwO58N-vHA 20140910, 9YNIT8RZXpw 20140124, aOvq-fewXPM 20140701, k6VgHGyuUdo 20140129, 9kY9ON1t5aU 20140207, g9Upv9VaHYg 20140711, n1uMneF_KKM 20141122, nuqHbKHxpKY 20140120, 0RcWT9JFNjE 20140515, Jtph8l9krzw 20140104, 3C8Ka7PK0Uw 20140707, QWNSsGHz_LY 20140527"
+      },
+      {
+        "query": "roblox trading tutorial after:2014-01-01 before:2014-11-30",
+        "results": 25,
+        "hits": "Y0qPgxyf178 20140205, WAG61rjNWWg 20140615, OdSZ2SNVZfw 20140506, tr0G8DVUk9Q 20140713, 3crh4beU_Cg 20140202, iJaTcsdca9Q 20140120, J7MFbqxgoPU 20140718, Yr_f44WzLdw 20140714, eqT6fNV9KlQ 20140213, x0FeAYgecP0 20141002, e7Rme7c5aHs 20140806, W2NvU62FnAk 20140504, R9P2n4NWni0 20140807, 0qdIAG0eIyQ 20140202, MYAQ3TJ71aA 20140113, zYBpjeBAKVA 20141110, aOvq-fewXPM 20140701, k6VgHGyuUdo 20140129, iaF6qwFUTmQ 20140413, PnmMBeqdpLA 20141127, 0RcWT9JFNjE 20140515, n1uMneF_KKM 20141122, AupKPye4lJ8 20140822, zk9v4moXrNc 20140731, 59o4ty5W9Fo 20140703"
+      },
+      {
+        "query": "how to trade in roblox after:2014-11-15 before:2015-03-15",
+        "results": 25,
+        "hits": "b0HbmSN_zPo 20150117, efgy0vaOLxw 20150207, hWRYdY6DKVY 20150111, XA2elDbhL5k 20150114, B8UVeVwHmqI 20141223, 5Dk6Bn1NVsM 20150110, kVhzWSMEE74 20150127, XNMv9F_xHLQ 20150314, tEaXacbcFmg 20150131, mmmLK5b_HGs 20150108, JqsZF0aXmtE 20141210, 2Y2VpdDCGto 20150131, ZWZFhVnDymg 20150120, wSpxGx5eycs 20150119, HGvQH9uCCHs 20150111, ZQ8idwPUnVc 20150309, lB3mVkhgIls 20141220, Od9G5BwtSRI 20150104, PgCit0xM1tw 20150216, YLqZMotFIDA 20141203, HMn7Hfavp4I 20150314, n1uMneF_KKM 20141122, Pg4AbFiJ8f8 20141128, AGrCgKgu94g 20150111, g7bIt8XD7aI 20150131"
+      },
+      {
+        "query": "how to trade on roblox after:2014-11-15 before:2015-03-15",
+        "results": 25,
+        "hits": "b0HbmSN_zPo 20150117, efgy0vaOLxw 20150207, hWRYdY6DKVY 20150111, XA2elDbhL5k 20150114, kVhzWSMEE74 20150127, XNMv9F_xHLQ 20150314, 5Dk6Bn1NVsM 20150110, B8UVeVwHmqI 20141223, tEaXacbcFmg 20150131, 2Y2VpdDCGto 20150131, JqsZF0aXmtE 20141210, mmmLK5b_HGs 20150108, HGvQH9uCCHs 20150111, ZWZFhVnDymg 20150120, wSpxGx5eycs 20150119, ZQ8idwPUnVc 20150309, lB3mVkhgIls 20141220, n1uMneF_KKM 20141122, Od9G5BwtSRI 20150104, PgCit0xM1tw 20150216, u2VZjEKP22U 20150129, HMn7Hfavp4I 20150314, AGrCgKgu94g 20150111, 6qYATeugebI 20150131, YLqZMotFIDA 20141203"
+      },
+      {
+        "query": "roblox trade tutorial after:2014-11-15 before:2015-03-15",
+        "results": 25,
+        "hits": "b0HbmSN_zPo 20150117, kVhzWSMEE74 20150127, B8UVeVwHmqI 20141223, XA2elDbhL5k 20150114, wSpxGx5eycs 20150119, 5Dk6Bn1NVsM 20150110, efgy0vaOLxw 20150207, mmmLK5b_HGs 20150108, ZQ8idwPUnVc 20150309, XNMv9F_xHLQ 20150314, tEaXacbcFmg 20150131, 2Y2VpdDCGto 20150131, JqsZF0aXmtE 20141210, PgCit0xM1tw 20150216, _xUQ3U0spGw 20150314, PnmMBeqdpLA 20141127, x8Xc_YGmZ8o 20150220, ZWZFhVnDymg 20150120, 93Mj7ZpEvdU 20141222, 8AtVdyouCC8 20150119, zv45OI1B2wI 20150309, YLqZMotFIDA 20141203, lB3mVkhgIls 20141220, n1uMneF_KKM 20141122, AGrCgKgu94g 20150111"
+      },
+      {
+        "query": "como hacer trade en roblox after:2014-01-01 before:2015-03-31",
+        "results": 25,
+        "hits": "XNMv9F_xHLQ 20150314, jvTIt4UuKiU 20150219, IuSCJYucrfk 20141130, FNTSvRoj4Cw 20140608, l2I5ul56QWM 20150322, yu9atAU7Krs 20150218, BUSrfpnedzA 20140718, L3zaiM1TGmc 20140502, ZQq6G8AsGKI 20141114, 28sVSFmei_M 20140601, upewqPZrk7Y 20150108, 3LSujjsrrAU 20150301, MkziDH293ts 20140223, n1x1p1Lsir0 20150101, SI86kYn4ljk 20140203, l_0-_N0VAZg 20140531, E5CQSpNIU0U 20140415, 0FsQYBQz-oE 20140415, 6KSwPtiZqtM 20140215, 98L8cX3x7fo 20140728, AcxD7eUOXg8 20141220, i7zfzUvm-6s 20140718, miPBa9aRKt8 20140704, 5P2-1G5Twhk 20140711, v1X0t2WJa74 20140721"
+      },
+      {
+        "query": "como tradear roblox after:2014-01-01 before:2015-03-31",
+        "results": 25,
+        "hits": "b0HbmSN_zPo 20150117, j-4mbUs6dK8 20140303, s3Zps67zpYg 20140619, ZMonhrM6mik 20141029, TJpLhLg7m1s 20140419, GxRaK6RUA9M 20150119, hV2dCafd8ek 20140923, y31CiuPnX_g 20140616, oHr0jwfv72A 20140802, E5CQSpNIU0U 20140415, 1GEGDsSHN6Q 20140629, ozaw9QhxkQU 20140711, onGVEv_PHGQ 20141025, LisIw7-sSss 20150312, 6FosgFGZWwg 20150324, 96NmfMjgy2g 20140308, YSmeWiUc2Mw 20141025, hN7GJmB4riM 20150303, t5tnBFvejb4 20140521, 9GOengxrdAs 20141008, DWpv3UtVHAU 20150202, CFM89V_LwOU 20140423, BSEcTb7SFDI 20150325, BWdRlDKTt9A 20141229, 5F1C6pCYVFY 20140630"
+      },
+      {
+        "query": "como trocar itens roblox after:2014-01-01 before:2015-03-31",
+        "results": 25,
+        "hits": "nuqHbKHxpKY 20140120, 3LSujjsrrAU 20150301, 3hdlLjzV8G8 20150301, XWKXRDRccFw 20141114, hcL26YGm8Mg 20150106, TjgGpBGmDw8 20150108, krDNt7oRdvg 20140411, iiBsokuaoCM 20141220, OmVvnPvFOQI 20140216, takegL9ThjI 20150131, LcUt64ptmPM 20150311, _7uh-K6vqBU 20150112, uKILOZR4wm8 20140624, 145xWI1WE1M 20140703, apRlU0DqHYs 20140402, 1350DxJesbI 20141111, 1e5A0b4qjbY 20150117, XbHJWeDD8Nk 20141020, mB2FT3AMIlI 20140707, KiAA7LyHQ14 20140811, pA0pDfc1sA0 20141216, 6Ub1i_q9r48 20141112, rhtNiysIJ2c 20150325, iOfhPUi2bIc 20141122, ZzN1QnKM-bA 20150221"
+      },
+      {
+        "query": "roblox tbc trading after:2014-01-01 before:2015-03-31",
+        "results": 25,
+        "hits": "WAG61rjNWWg 20140615, lskwkkuV0xw 20140102, O5ZqWU68Yhs 20140624, McgnG5N6sDk 20140712, DDUmzijtFpc 20140225, 8AtVdyouCC8 20150119, fsTge1LUHkY 20140829, rVPeAfnEWnk 20150306, X8cfw4VwMO8 20141129, h491nHm9kpE 20140627, Oi6zZ0SS6-0 20140110, dMrouIgKfeY 20140811, TfjdZS_XL14 20141229, QWNSsGHz_LY 20140527, AJe_x3cW-Cs 20150216, yyuNFjyEEn8 20140828, xMhZ078vmSo 20140324, bpjReyEjuh8 20141209, kE2z01xvHHA 20141027, wCjMGOAAgDU 20140930, SBKrRKehQxg 20140217, Tu1WwQA-W10 20150323, vuOvi33BxnQ 20150302, LpZfqFiJauE 20140908, 84v-2UI1hPM 20140219"
+      },
+      {
+        "query": "roblox obc trading after:2014-01-01 before:2015-03-31",
+        "results": 25,
+        "hits": "XNMv9F_xHLQ 20150314, ph_TaDdaM64 20141019, McgnG5N6sDk 20140712, etnEQfWVmnI 20140125, eb8Uiui8l1k 20140629, 4QEA1TLIGHk 20140405, FLgkbm-IWPg 20141019, YG9zinDL1I8 20150320, TfjdZS_XL14 20141229, WcelJe7m-8I 20141010, WyO2jvORFKU 20150330, kAeHwTmM5vU 20140111, 5yGp4Vt3Foo 20140801, OU7d8NOdoDo 20140314, G1z3MQb9uHM 20140218, Vig8YKompL4 20140104, zYBpjeBAKVA 20141110, veEYWwCaa2U 20150203, nGItLX5hOTs 20140812, bpjReyEjuh8 20141209, WAG61rjNWWg 20140615, 3ZDqTXukrHY 20140329, AMD3CpatK4k 20140308, me8SU4ZdcDU 20150207, jHZ57t5X_lE 20141017"
+      },
+      {
+        "query": "roblox my first trade after:2014-01-01 before:2015-03-31",
+        "results": 25,
+        "hits": "zk9v4moXrNc 20140731, Y0qPgxyf178 20140205, a1tmim9Et8U 20141222, zQvfczkIdLo 20150306, tEaXacbcFmg 20150131, 3crh4beU_Cg 20140202, fT9cLDIf2kE 20140328, 0QwO58N-vHA 20140910, k2N-QpaTUBg 20140527, JPFw_sGvMBo 20150324, B8UVeVwHmqI 20141223, QfH9y3OyCmY 20140929, Tsj6WdOw-hg 20140401, hw2q0TkIvE8 20141001, p9KhNuMNDiI 20150118, 1vkZC1UZoLg 20140113, dMKdW6S3v-8 20150113, XW6OerFwGXA 20140513, lskwkkuV0xw 20140102, moMQss8QveQ 20150131, MEAfPz9woLg 20150315, WQxJ5EUwf70 20140827, Od9G5BwtSRI 20150104, 497E5LNC7E4 20141211, k6VgHGyuUdo 20140129"
+      },
+      {
+        "query": "roblox trading with bc after:2014-01-01 before:2015-03-31",
+        "results": 25,
+        "hits": "6kkPORrt2x0 20140410, WAG61rjNWWg 20140615, lskwkkuV0xw 20140102, jHZ57t5X_lE 20141017, Y0qPgxyf178 20140205, hWRYdY6DKVY 20150111, 4zJtRPGMSnk 20140927, G1z3MQb9uHM 20140218, e7Rme7c5aHs 20140806, iJaTcsdca9Q 20140120, bf8jKrTNsLI 20140408, 8iNA3L9i2WQ 20140120, bfEVAdcd4dk 20140804, 8AtVdyouCC8 20150119, 5Xe-S1phclQ 20150215, Tu1WwQA-W10 20150323, HMn7Hfavp4I 20150314, McgnG5N6sDk 20140712, PgCit0xM1tw 20150216, g9Upv9VaHYg 20140711, xmmd-yp-Vnk 20140518, QIXGSI2X15w 20141127, QWNSsGHz_LY 20140527, 5Dk6Bn1NVsM 20150110, MH2NSqsMIyE 20140620"
+      },
+      {
+        "query": "roblox how to trade without bc after:2014-01-01 before:2015-03-31",
+        "results": 25,
+        "hits": "WAG61rjNWWg 20140615, Tu1WwQA-W10 20150323, Y0qPgxyf178 20140205, 6kkPORrt2x0 20140410, OdSZ2SNVZfw 20140506, lVS06791G3k 20140901, 9fqKqhl9ioE 20140503, evghgtDF4DM 20140901, pi2Clff1pts 20141018, _kG5Qbm2gq0 20140222, vp3E7Dvjoag 20140604, gaHznp28GEw 20141018, hWRYdY6DKVY 20150111, PgCit0xM1tw 20150216, iJaTcsdca9Q 20140120, 8iNA3L9i2WQ 20140120, QIXGSI2X15w 20141127, jHZ57t5X_lE 20141017, lskwkkuV0xw 20140102, 4zJtRPGMSnk 20140927, 5Dk6Bn1NVsM 20150110, h8P78P5XEvw 20140526, LAI-b7J6syg 20141001, GIpDDFPnZtw 20140725, NZG-L_cw548 20140509"
+      },
+      {
+        "query": "roblox trade hangout limited trade after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "J7MFbqxgoPU 20140718, bf8jKrTNsLI 20140408, HPdW6w_BbNI 20140318, j-4mbUs6dK8 20140303, mhMnHMvMTZs 20140408, MH2NSqsMIyE 20140620, NvyJpso5a3E 20140408, Yr_f44WzLdw 20140714, O0BEGvvv7DM 20140810, WAG61rjNWWg 20140615, Ws7UGZxzoV0 20140302, QWNSsGHz_LY 20140527, wUNHcmcdcho 20140805, 3rZvlAwSNgc 20140623, Z7hd61Rc8rg 20140622, xMhZ078vmSo 20140324, FRTIKNXaEFo 20140629, q6Q6nixgU-I 20140502, iaF6qwFUTmQ 20140413, NuPgdUu06Pk 20140413, fE6lHha7oKc 20140521, -K0kXyVOiQ8 20140703, aOvq-fewXPM 20140701, h-xb_i7FGaU 20140426, 60agX_dIFDA 20140803"
+      },
+      {
+        "query": "roblox rap trading after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "zk9v4moXrNc 20140731, 3rZvlAwSNgc 20140623, yG5HvRmQ0sE 20140325, 5PxFpGPqJvg 20140508, j-4mbUs6dK8 20140303, 8jtYgFQGE6A 20140728, MH2NSqsMIyE 20140620, EAi3ZaUqhk4 20140314, sw3eeKoUrtM 20140504, 6cPHj2GyEHc 20140621, 7NV39gHzLO4 20140331, HPdW6w_BbNI 20140318, JHF52STG71U 20140714, Meu8cvHiJhg 20140813, bf8jKrTNsLI 20140408, LTDsl8M_ajA 20140504, wUNHcmcdcho 20140805, 6pSQm50O__k 20140711, OdCEjV6HvYc 20140523, 6kkPORrt2x0 20140410, 1_XbtdYDRfE 20140723, O0BEGvvv7DM 20140810, EucntLQi1MA 20140305, Yr_f44WzLdw 20140714, mhMnHMvMTZs 20140408"
+      },
+      {
+        "query": "roblox sending trades after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "WAG61rjNWWg 20140615, xnXVaFl1bI0 20140701, e7Rme7c5aHs 20140806, fE6lHha7oKc 20140521, j-4mbUs6dK8 20140303, aOvq-fewXPM 20140701, QWNSsGHz_LY 20140527, lyUvZeSjG_4 20140627, 7t4wr-8V4_M 20140505, kV01z4vpxC4 20140505, Lu3lYInxMIU 20140416, QN_EQcJE27I 20140527, h-xb_i7FGaU 20140426, AUkMXa8kpNg 20140414, Zbnhms4Yr1I 20140609, jBSIQpVvCw4 20140728, 9GbrBLqZMvA 20140523, aFdFAuE5WpY 20140516, MFUztjUjpIc 20140328, sBo_cFOcYj4 20140622, a5x4rW3PiCs 20140519, fSdKxURESM8 20140814, VX5f0PSxpb8 20140305, o41L7mN7VM4 20140303, lp_R6D4wz60 20140311"
+      },
+      {
+        "query": "roblox trade window after:2014-01-01 before:2014-11-30",
+        "results": 25,
+        "hits": "1_XbtdYDRfE 20140723, oq1teYOqU0w 20140716, yXi1sQ-qU9o 20141022, 4b7jkaAnGZE 20140405, y9NRX1ODZMI 20141027, uRvq33jpvto 20140419, 9v8_XneVI1w 20140725, ChNbkRVruDk 20140927, 0BJoPqTB6tg 20140413, pMuG_mwqZgo 20140823, c2ScuhboTuE 20140326, QamKImq9V-o 20140607, uQ0sOKw8ohY 20140819, Nl149IHQJEw 20140914, HOutsopLQmo 20140705, yuA3g_5NCbw 20140309, RuKtYs2feHM 20141013, gVM58SvWoiQ 20141102, FAUh7uVQ754 20140912, mK6J2ZBHgko 20141102, saY_UGCWNd8 20140619, 4w97rAzzSLM 20141019, oONJaRWRjuE 20141108, _jsgciXzRVs 20141120, K41qQbjvkpA 20140202"
+      },
+      {
+        "query": "how to block someone on roblox after:2014-10-01 before:2015-04-30",
+        "results": 25,
+        "hits": "jFIjwulUmwk 20141108, uxnMe7nOHUM 20141003, VbkGcdix0QI 20150429, 0UvMxX__G48 20150117, USE86UbsV8c 20141204, wb5MZJNeJNU 20150207, a9PZATArHWg 20141220, wLt1oxBbbHo 20150310, 2DSMUx5-Lg4 20141017, xqnJEwcNDuM 20150428, Xz47tS3MIpw 20141001, D-eDNDfU3oY 20150120, IxOla2pyq5Q 20141231, Z7JiPUinWgY 20141219, iGLRNq-JP4s 20150418, 87TxntPuu-w 20141101, H6NyqLKBeyY 20141225, NqJvN9389zI 20141228, JQbiR2gtyw0 20150417, VFhvttPpx1k 20141210, -LDnnx9zT4k 20150125, xCRu8gjnYCw 20150315, nTlOljFl3Bw 20150123, gxV_w6zf68k 20141109, 8B8WgSoy1YQ 20150118"
+      },
+      {
+        "query": "how to block people on roblox after:2014-10-01 before:2015-04-30",
+        "results": 25,
+        "hits": "jFIjwulUmwk 20141108, uxnMe7nOHUM 20141003, sZO8okzK_wQ 20150217, pcloXK6ygFM 20150203, cfD1HHChJnw 20141115, 7NPWd8Qr7xk 20141221, tCOifxNVDJw 20150128, a9PZATArHWg 20141220, XaRd0RmTXSM 20150323, VbkGcdix0QI 20150429, Bjqb6JwP2Qk 20150331, TvlTCrKAcnk 20150325, HzMMQo2ogVQ 20141228, 0UvMxX__G48 20150117, NJLBPIwTtAY 20150110, MuMvMJZthFI 20141011, -m6ihgDTWd8 20150403, 3FFwNzTtfhM 20150413, i020Z1KCynM 20150117, lscVkY7qEjg 20150117, kMOTTlRqB1U 20150124, GIvr31spYOw 20150119, oxPMlYXu1WA 20150118, VFhvttPpx1k 20141210, EnZxwrDzhvU 20150315"
+      },
+      {
+        "query": "roblox block user after:2014-10-01 before:2015-04-30",
+        "results": 25,
+        "hits": "jFIjwulUmwk 20141108, pcloXK6ygFM 20150203, cfD1HHChJnw 20141115, 7NPWd8Qr7xk 20141221, tCOifxNVDJw 20150128, 0UvMxX__G48 20150117, SmL3Zgb0BJk 20141007, sZO8okzK_wQ 20150217, VbkGcdix0QI 20150429, EfttqFR8Ztc 20150117, wb5MZJNeJNU 20150207, XaRd0RmTXSM 20150323, iBTz2WCqehk 20141027, Bjqb6JwP2Qk 20150331, agtpCHI3XNI 20150310, 34thJAnmmO8 20150105, -9bYPduucTA 20150106, oxPMlYXu1WA 20150118, 3FFwNzTtfhM 20150413, VodUKIpDiX0 20141117, XTbTwQdII6I 20150118, 4TV5a9zuUFI 20141102, NJLBPIwTtAY 20150110, kFgNGhpOPwc 20141025, 1PkcBCmptdw 20141129"
+      },
+      {
+        "query": "how to unblock someone on roblox after:2014-10-01 before:2015-04-30",
+        "results": 25,
+        "hits": "jFIjwulUmwk 20141108, 4sFw8kpLDik 20150330, vhZNXwB6ZiM 20150223, wSGicQNLMhU 20150218, 80Hz-fwizwg 20141003, qFZ8vo9gHqk 20141012, sZO8okzK_wQ 20150217, UfZwlzLcJB8 20150328, P1asqKV7grc 20150226, eEEUg2f7iP0 20150209, yMCRGRR3TYw 20150106, WCfyqfQLC8A 20150406, -1ldHrbtLeI 20150222, q0sSulnf5bc 20150322, U7Djns8RLGM 20141013, CHMw_cVREZI 20150117, AvANfGvT-L8 20150107, Fxh_lKaJ0vA 20150421, tQGLq7kRhOE 20141214, f6_TRdffPHg 20150330, 8oLgUGlnxps 20150206, -UehZSfx260 20150108, olNbWs-fsoY 20150112, _81ELVkDz34 20150328, NttKzM1DoFo 20141105"
+      },
+      {
+        "query": "how to blok someone roblox after:2014-10-01 before:2015-04-30",
+        "results": 25,
+        "hits": "jFIjwulUmwk 20141108, uxnMe7nOHUM 20141003, pcloXK6ygFM 20150203, sZO8okzK_wQ 20150217, cfD1HHChJnw 20141115, 7NPWd8Qr7xk 20141221, wb5MZJNeJNU 20150207, 0UvMxX__G48 20150117, tCOifxNVDJw 20150128, XaRd0RmTXSM 20150323, VbkGcdix0QI 20150429, TvlTCrKAcnk 20150325, ptzk28mo4DM 20150228, GKRXbEvcaEE 20150324, 87TxntPuu-w 20141101, -m6ihgDTWd8 20150403, EnZxwrDzhvU 20150315, HzMMQo2ogVQ 20141228, 6sM8kvlpYM4 20150115, Bjqb6JwP2Qk 20150331, 3FFwNzTtfhM 20150413, NJLBPIwTtAY 20150110, MuMvMJZthFI 20141011, eMscZ464TzM 20150104, GIvr31spYOw 20150119"
+      },
+      {
+        "query": "como bloquear a alguien en roblox after:2014-10-01 before:2015-04-30",
+        "results": 25,
+        "hits": "otNTEP_7j_8 20150426, 9dIOfwZr_cI 20150420, Y02OZh0Y67k 20141206, JSIwTSmO5Is 20150314, _DuNQ64fIlw 20141108, 3TyXgn3Zucc 20150424, WcOYEqHBv98 20150322, S5aZrWzTVsU 20150418, gVCPcWmrgsw 20141014, pv4OmbjwsHk 20150304, D_ulTRro1FE 20141104, 6mfcf4pKBfM 20150119, w0F1vue5I7c 20150106, JjbAFhW3Cxc 20150404, 4OVLxVqfp70 20150107, bncww0ej_Os 20150223, O99ku00wXbE 20141111, dCLjxSx-AX8 20141119, r4x9Lji8QZE 20141225, Bgv2nopMu2Y 20141108, ehleflW4KEo 20150410, 7oTONYxCbdk 20141007, Z7EglRXYKoM 20141003, guO9AyZAO-M 20141104, y3f5B6hZrtI ?"
+      },
+      {
+        "query": "how to join a friends game on roblox after:2014-03-01 before:2015-04-30",
+        "results": 25,
+        "hits": "x_iGwclHqlw 20140701, M3qLOnqcxik 20150301, mzh7cg6-CwE 20140609, Ltdbod_Cf24 20140321, D3FoCEGMbVs 20140831, G0n-nfHRpzY 20150416, HL0d6Z49Wyw 20140930, akXb8hFu4ow 20150405, mBZMpMSSFWg 20140512, B5BflfB4Vgc 20150206, YtERDt2A_N4 20140613, 32myyqUDqZw 20150117, DhIi5nbMglI 20140428, r-ISmDRzVGc 20140507, hAgVcvmIGfk 20141230, kMdOKsGZck4 20140426, e1S0qZswKbY 20140608, NVrgcldW2z0 20140824, jtP2sa3biFk 20150113, DG7nj4q0clE 20150314, W-gVnvgoq04 20140419, D1j4QGIPhds 20140310, -O67wYSsuC0 20141127, BOK88pDtsZI 20140310, cH0t40WTS9g 20150223"
+      },
+      {
+        "query": "how to follow someone into a game roblox after:2014-03-01 before:2015-04-30",
+        "results": 25,
+        "hits": "sqv3bre-w-0 20150320, BdJ0-Hphh9g 20140803, kO-nWM93TL8 20150130, xANXMhDHcxk 20140805, Rm0kuFdBU1I 20140615, zB-ee8YvQVg 20140823, Am223FOqvT8 20141014, N-cEcaINAIE 20140527, X2dtRH8ogTA 20140914, _hOmD4qM4qE 20150323, hUqsO3jVgTs 20140818, Yb9k-ZpGcQ0 20140901, pV4mlGiAoyM 20150406, VUL_XJp7pxU 20141109, 5wevOvzQ9fI 20140915, rGg33lQKNNI 20140722, Jn5zfTeMQUA 20140905, d4nw_WNBfcg 20150218, CbNXB-Wk6b8 20140808, 0WFH3JJ5bJk 20141024, L9VRtsJSAwY 20140714, 3H4zF6VhIFc 20140802, n_x8YxIzFFY 20141104, QNkM8tuGED8 20140728, fMMdJrzlii4 20141220"
+      },
+      {
+        "query": "how to invite to party roblox after:2014-03-01 before:2015-04-30",
+        "results": 25,
+        "hits": "kjW2Y542qYQ 20140817, A4-sPO_GbkQ ?, F2KlchFqOAc 20140520, cFmqW8t6okA 20141109, tdoJ9-RHTU8 20140528, nwJA_jjByWU 20140530, XB93VoVMb_8 20140504, EChv7JGuXxw 20150406, 0tMfeyLieSU 20140330, na4l9_9H9XQ 20140316, XH1Iu_UfJ1U 20140725, xRgD99ctn_c 20150404, 1nHVfH6gACU 20141220, zF74uknpeyw 20140815, m83n-847PhA 20140822, Ce7iQtFT18A 20140513, nk9gk5U6QVU 20150414, h0OqssifE-g 20140815, S8ov7-WtEcY 20150414, Z3IjloOll34 20141013, gnrg-6Y3M8U 20140823, ANVU4pu6oqo 20140714, 1AwbVxR1i_w 20150216, zUZaHQh4CWU 20150327, FJP20CGzQpE 20141211"
+      },
+      {
+        "query": "roblox party chat after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "dfNBbGgYKq8 20140528, nwJA_jjByWU 20140530, PW1AZtlx1w8 20140401, 7KjldDEyfGI 20140303, DCoob03oapU 20140421, EoRyiE6Ln7g 20140801, hpC0yn0LUZ8 20140517, wX9E-nkZMvc 20140405, Scyvfae0Hm4 20140327, M6U9ixkTpT8 20140623, kqzCAu2y6v8 20140704, OK7Dg59UPEg 20140404, McfxKHKQh1k 20140421, 6BPPjmOw4V4 20140705, A1tNwn4g52M 20140714, pLZ4seU3YR8 20140610, d60itDWx9yw 20140614, sogL5BOZAxk 20140620, M1CT5BhOtKI 20140502, i3_LsfNCWaM 20140614, C_Ll-9Sohqw 20140614, bdUnePGqCgc 20140524, X4Od1GEAHl0 20140615, sdmduK7Ehho 20140614, 7Fk-WMnS-VU 20140626"
+      },
+      {
+        "query": "how to send a trade on roblox after:2014-08-15 before:2015-04-30",
+        "results": 25,
+        "hits": "8AtVdyouCC8 20150119, P3-xpVFM0_U 20150414, CKM-PQ6Is_Q 20150420, kVhzWSMEE74 20150127, ZWZFhVnDymg 20150120, 4zJtRPGMSnk 20140927, 4CAssrcCT8s 20150204, 7-tSdDRc444 20150412, HMn7Hfavp4I 20150314, I2f7009E9i0 20150404, XNMv9F_xHLQ 20150314, G0n-nfHRpzY 20150416, q4NQLYLf8m4 20150129, nBw5Cri2d4E 20150326, WQxJ5EUwf70 20140827, a1tmim9Et8U 20141222, JqsZF0aXmtE 20141210, pGc-LAiwBAo 20141119, 6qYATeugebI 20150131, PgCit0xM1tw 20150216, DCT9OV0oPvg 20141008, e1HfUT_jWeI 20141227, Szb0tgrGIKU 20150127, n9imH5UNROs 20150430, x8Xc_YGmZ8o 20150220"
+      },
+      {
+        "query": "how to send a trade roblox after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "WAG61rjNWWg 20140615, aOvq-fewXPM 20140701, OdSZ2SNVZfw 20140506, Tsj6WdOw-hg 20140401, 0RcWT9JFNjE 20140515, xnXVaFl1bI0 20140701, QWNSsGHz_LY 20140527, j-4mbUs6dK8 20140303, fE6lHha7oKc 20140521, xmmd-yp-Vnk 20140518, w93Wxrbw9Mw 20140810, Ltdbod_Cf24 20140321, SWhp8O_K3RU 20140318, xcfv1NsDWqQ 20140623, O0BEGvvv7DM 20140810, 59o4ty5W9Fo 20140703, Meu8cvHiJhg 20140813, JHF52STG71U 20140714, kb3MLL86OpI 20140429, s2Wr442ZgXI 20140314, 7t4wr-8V4_M 20140505, kyXd7SJQXtE 20140629, 8jtYgFQGE6A 20140728, wUNHcmcdcho 20140805, 6pSQm50O__k 20140711"
+      },
+      {
+        "query": "how to trade on roblox 2015 after:2014-12-01 before:2015-06-30",
+        "results": 25,
+        "hits": "Hq3wloyNM4I 20150616, XNMv9F_xHLQ 20150314, XA2elDbhL5k 20150114, aBzCRlPXrkM 20150616, CKM-PQ6Is_Q 20150420, 62jqi7A9imo 20150406, b0HbmSN_zPo 20150117, yjinMc8jNA0 20150422, 5Dk6Bn1NVsM 20150110, kVhzWSMEE74 20150127, ZQ8idwPUnVc 20150309, tEaXacbcFmg 20150131, efgy0vaOLxw 20150207, zv45OI1B2wI 20150309, ZWZFhVnDymg 20150120, E4X8HDY99ZA 20150409, 1fr9OTcIdxE 20150403, 7-tSdDRc444 20150412, wSpxGx5eycs 20150119, hWRYdY6DKVY 20150111, PgCit0xM1tw 20150216, 2Y2VpdDCGto 20150131, HGvQH9uCCHs 20150111, dnhpY3xH5wM 20150413, iU2V3L-Rnuo 20150412"
+      },
+      {
+        "query": "how to trade on roblox with bc after:2014-03-01 before:2015-06-30",
+        "results": 25,
+        "hits": "WAG61rjNWWg 20140615, OdSZ2SNVZfw 20140506, 6kkPORrt2x0 20140410, 5Dk6Bn1NVsM 20150110, x0FeAYgecP0 20141002, 8AtVdyouCC8 20150119, K0IFRJRHuYk 20150405, iaF6qwFUTmQ 20140413, Tu1WwQA-W10 20150323, TOOs8EyvSfs 20150115, jHZ57t5X_lE 20141017, ZWZFhVnDymg 20150120, orfs6MO6Fdw 20141231, yyuNFjyEEn8 20140828, hWRYdY6DKVY 20150111, dejo5nFXCnY 20150507, QIXGSI2X15w 20141127, XXsJBZPo8Cc 20140321, B8UVeVwHmqI 20141223, OMYbDnQUyhk 20141230, bfEVAdcd4dk 20140804, WFdH-lTwnLo 20141231, 9fqKqhl9ioE 20140503, 4zJtRPGMSnk 20140927, JqsZF0aXmtE 20141210"
+      },
+      {
+        "query": "roblox how to trade limiteds 2015 after:2014-12-01 before:2015-06-30",
+        "results": 25,
+        "hits": "efgy0vaOLxw 20150207, CKM-PQ6Is_Q 20150420, ou8K8_znt1Y 20150616, JPFw_sGvMBo 20150324, 5Dk6Bn1NVsM 20150110, yjinMc8jNA0 20150422, kVhzWSMEE74 20150127, Ze_HK-eZeuI 20150616, I2f7009E9i0 20150404, zPdpL-_NWY4 20150321, ZWZFhVnDymg 20150120, AJe_x3cW-Cs 20150216, dnhpY3xH5wM 20150413, 4sTn32hkQk4 20150131, vzz7J__wT5c 20150127, 49Mv80upXu4 20150406, DzJH8HHd_nw 20141224, dsii113tDfk 20150217, vBgGHBo7xjc 20150629, eWGyZKXfFA0 20150618, 8NnIeXMirQ0 20150404, fFXmCu_umss 20150228, Nbd_qf7FbwI 20150220, 0RfYVsBwl6E 20150309, YafhDPTuy2M 20150219"
+      },
+      {
+        "query": "roblox inventory trade button after:2014-01-01 before:2015-06-30",
+        "results": 25,
+        "hits": "AUUE5_C_3tg 20141017, zm5YlCjfgCw 20141126, ntIAD1xNXHs 20150416, gKyORrNihHU 20140112, bBH7I1iZUBA 20150114, rNe1Q8kRf9s 20140814, Z2E06Y2bSSc 20140302, x-yTQowyy3M 20140719, 5nlosiqo9HE 20140623, hNB4D64PmQ8 20150603, TW3S8OOkpW8 20150629, rlNkdom5tIU 20140915, tixBklXIlxA 20140407, -J44ijDf948 20150111, 4utXb3auOew 20150524, 6Y9XepeAE7E 20140428, 6Yn96o1d3vk 20140310, CHC70hi_ZEM 20141203, qCpWyzO1eCg 20140209, z1W_osxqnnA 20140927, Ijj1tmSiMoA 20140217, Pix6n2bd0pw 20150403, D-FFygrbl9s 20141011, XvAoYsQ4BXQ 20140309, vn3e37VWc0k 20140603"
+      },
+      {
+        "query": "how to see someones inventory on roblox after:2014-01-01 before:2015-06-30",
+        "results": 25,
+        "hits": "dTJzcRA1XHI 20140201, LqmDRjTJuuM 20150108, ruLKkCqlMdY 20140413, h1j8Q55geKU 20141016, G9muNxtYO5I 20150325, fEIQPPyMAxI 20141129, riCdqjAcu4o 20140101, AIC__34RALc 20150201, ACjsfAgUEXU 20150605, mw2cr342OsI 20140207, sQV4VBC_qhM 20140615, 9N74qSOkFJw 20150104, Q1A4vvzKAUI 20140508, pyhvvySrMQA 20150315, lH975DymhNU 20150207, JNTlKZu7rV4 20150424, K5-aiXu4ea0 20150306, OQ67voJ21s0 20150209, B7V__GuMmFU 20150131, G5fQLN5obOY 20140622, BJD0uCvzM_8 20140421, SYIpyPuTtS4 20140615, Wa83L8TvoaM 20140831, 0A3nifqisc4 20141205, sPFuegJdkRA 20140704"
+      },
+      {
+        "query": "roblox profile tour after:2014-03-01 before:2015-04-30",
+        "results": 25,
+        "hits": "lafnseA4Iww 20141217, QZE6bXoGE1M 20150215, I7ZTt8rKMTU ?, 0HxvDEOrZdY 20150216, 3brl9Cn_BJo 20140315, huY5RynQbYQ 20150412, n_SSwn7T8H4 20140419, gqGecTlXQTQ 20150414, FkOV_ueUo08 20140828, gRFEctqjPDo 20140415, hVuNNlCJnm4 20140629, DPZTt57ma_c 20141220, feghFt7KzN4 20140815, 5zh6LVX4HI8 20141219, CKWIvLYx7oU 20140803, g174KGvgq10 20140413, cDzKGA1V9tc 20140521, JeWsJQ2AKrY 20140707, lG95rq7N8po 20150121, sUzx7gXUsXA 20141011, Ma5DO6jQla0 20140907, 2BwWLCOT9a4 20141102, 4hqQ3cIvbfA 20141013, S6pkoV1YyrE 20141110, VoA9tBQT-_E 20141111"
+      },
+      {
+        "query": "roblox profile after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "NgVyEmfSHtw 20140425, 3iEw-9Kh780 20140728, xdnUvUKC1Sc 20140427, R_Gu161_vmc 20140312, ytD0uCd9Mrs 20140815, b4eltdIIprU 20140730, oq1teYOqU0w 20140716, 3brl9Cn_BJo 20140315, E-25jyUJRX8 20140418, o4pBI_U6XfI 20140526, wj-Mg5LauoE 20140624, 7gJo6ecVAPA 20140712, IJIR1JxV7_M 20140324, xJw75wiaBoA 20140418, n5XJYhMZTd8 20140629, 6o58HJIMLJM 20140310, EXylj1QESBk 20140501, CKWIvLYx7oU 20140803, ZOOIjqJQnmg 20140625, yqBblGlYeQY 20140813, WaPyyy7nkro 20140730, iRAjVE-brWA 20140719, zk9v4moXrNc 20140731, nhxt6_wyvbI 20140504, DRQU3q_Lprc 20140702"
+      },
+      {
+        "query": "roblox my inventory after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "vuk-GEXwjlw 20140327, g_07BBfr0T8 20140527, HbaMNLsIFtI 20140709, 3p5nPHTVZXM 20140801, nkixXgBaGXQ 20140727, leRdKpRXwi0 20140305, HD23sQwcIXk 20140308, uWAay_Y4oCo 20140727, isclHSKh98s 20140723, 2--Kz_7v3Xw 20140321, bH1m-OY36Ps 20140727, XJyZ8eLdgyo 20140701, BkS7gqlNvzI 20140418, Jydov2C9ar0 20140716, MqTUAnYjRqM 20140318, WvZcE4HNJO0 20140603, 0UkZBILmFQw 20140626, 25DIX50w_kc 20140720, MSgD18F-qUA 20140616, 7H__bq1LspY 20140807, xhRwxa_GsYQ 20140412, 32p7V3vkEOo 20140607, ExgYh3fcw-w 20140811, BNlLwQoHc4Y 20140421, fXefKdeKAMo 20140412"
+      },
+      {
+        "query": "roblox trade request from shedletsky after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "fE6lHha7oKc 20140521, xnXVaFl1bI0 20140701, ZcNXbjsu8V8 20140727, kV01z4vpxC4 20140505, 6cPHj2GyEHc 20140621, lyUvZeSjG_4 20140627, kb3MLL86OpI 20140429, 7t4wr-8V4_M 20140505, M3HWRJKZl-0 20140611, DpDvnuPQb6s 20140417, VX5f0PSxpb8 20140305, d_Pzh_-wni4 20140615, FC9LLi-uJVI 20140315, MXpi8KlQGWs 20140415, ifv4GxwXenM 20140418, vPEx0FImv1A 20140313, bf8jKrTNsLI 20140408, US8cXfI1U5A 20140811, juTsXZDjn6Y 20140317, fETTESigoXE 20140605, Yiqw5r8_rFI 20140716, bm1aEaOTCX8 20140730, 1_XbtdYDRfE 20140723, PcSH74cl3dY 20140716, k0DPsEdZqG4 20140702"
+      },
+      {
+        "query": "how to trade robux for items roblox after:2014-03-01 before:2015-04-30",
+        "results": 25,
+        "hits": "wSpxGx5eycs 20150119, XNMv9F_xHLQ 20150314, vzFHSC2IHBw 20150228, 1fr9OTcIdxE 20150403, 9GVRWBJccMQ 20140423, J7MFbqxgoPU 20140718, WyO2jvORFKU 20150330, yjinMc8jNA0 20150422, E4X8HDY99ZA 20150409, x0FeAYgecP0 20141002, w93Wxrbw9Mw 20140810, yyuNFjyEEn8 20140828, XXsJBZPo8Cc 20140321, orfs6MO6Fdw 20141231, kVhzWSMEE74 20150127, xmmd-yp-Vnk 20140518, PgCit0xM1tw 20150216, e7Rme7c5aHs 20140806, 2Y2VpdDCGto 20150131, FRTIKNXaEFo 20140629, CKM-PQ6Is_Q 20150420, 1wfcwuzc-Ow 20140526, TGXnAp_q9SE 20140626, zk9v4moXrNc 20140731, efgy0vaOLxw 20150207"
+      },
+      {
+        "query": "como hacer un tradeo en roblox after:2014-01-01 before:2015-06-30",
+        "results": 25,
+        "hits": "XNMv9F_xHLQ 20150314, l2I5ul56QWM 20150322, jvTIt4UuKiU 20150219, SI86kYn4ljk 20140203, L3zaiM1TGmc 20140502, 3LSujjsrrAU 20150301, mbB8CSlK6rs 20150424, upewqPZrk7Y 20150108, 28sVSFmei_M 20140601, 0FsQYBQz-oE 20140415, OhyC2W9Wm-I 20140831, FNTSvRoj4Cw 20140608, miPBa9aRKt8 20140704, AcxD7eUOXg8 20141220, v1X0t2WJa74 20140721, l_0-_N0VAZg 20140531, c_nELKkBz1Q 20150124, n1x1p1Lsir0 20150101, laPDiHWsgn8 20150410, crv3ZxqdY9A 20150208, 98L8cX3x7fo 20140728, i7zfzUvm-6s 20140718, IuSCJYucrfk 20141130, jDFo2uTScfw 20140201, 5P2-1G5Twhk 20140711"
+      },
+      {
+        "query": "como tradear en roblox after:2014-08-15 before:2015-06-30",
+        "results": 25,
+        "hits": "BSEcTb7SFDI 20150325, G3cRKnbXxqo 20150401, IkrLMgbVeiI 20140919, 1AoZ_aA7ocA 20150606, 0v30JTDRIT0 20150626, sUVOtvZleS8 20150327, 1xvd6G-498Y 20150419, DIYJPeY-54I 20150331, Abm8lTvDqtc 20150102, sGTdtpSLqvM 20141003, 2bXfRlEF-IY 20141224, UB2EYh6sblU 20150220, elLkiE2IfvY 20150420, 3SAWEVaFcpE 20140911, k_-1p7fHJR0 20150620, 39tuL_iM27g 20150114, C_fPsb6dxu0 20141213, C3AbeqfrKQE 20150530, akV_taj8PnI 20141003, RQnXF_dAP2w 20150531, irhw9xGNh2g 20150525, HlL693QxUGU 20150518, H9ljOOasUV8 20150108, mtStaiLPBQc 20141106, uRcCbVcgnHk 20141220"
+      },
+      {
+        "query": "como trocar no roblox after:2014-01-01 before:2015-06-30",
+        "results": 25,
+        "hits": "CKE5ELscoZM 20140822, GUnXpSjhDMA 20150518, XWKXRDRccFw 20141114, OmVvnPvFOQI 20140216, uKILOZR4wm8 20140624, nuqHbKHxpKY 20140120, JqsZF0aXmtE 20141210, 6Ub1i_q9r48 20141112, 145xWI1WE1M 20140703, 3gFKhK1wQaE 20140815, gU2ULWYyC8Q 20150228, 9kY9ON1t5aU 20140207, LcUt64ptmPM 20150311, evKvtLppZxY 20140131, Xhla3G5PPqY 20150611, qqLevJX1d1U 20140411, 0TrX4nRSub4 20140301, UC25viJKMDM 20140701, kn31UJ4yBqQ 20150618, 9MVwk3fdmA0 20150413, 3LSujjsrrAU 20150301, TjgGpBGmDw8 20150108, tt7VBytttbA 20140820, crAjUhK_bSo 20150615, WTMEiW92dws 20150603"
+      },
+      {
+        "query": "roblox trade tutorial after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "WAG61rjNWWg 20140615, OdSZ2SNVZfw 20140506, tr0G8DVUk9Q 20140713, Yr_f44WzLdw 20140714, J7MFbqxgoPU 20140718, W2NvU62FnAk 20140504, aOvq-fewXPM 20140701, SWhp8O_K3RU 20140318, e7Rme7c5aHs 20140806, XW6OerFwGXA 20140513, xVzdAXP63VY 20140503, 9fqKqhl9ioE 20140503, XXsJBZPo8Cc 20140321, rFmE1wCW9mA 20140406, w93Wxrbw9Mw 20140810, 0RcWT9JFNjE 20140515, cmWo4G9kInU 20140516, jfcUIvjkGPM 20140416, zk9v4moXrNc 20140731, FRTIKNXaEFo 20140629, HPdW6w_BbNI 20140318, QWNSsGHz_LY 20140527, xMhZ078vmSo 20140324, XGN4Dgwhe8o 20140313, bf8jKrTNsLI 20140408"
+      },
+      {
+        "query": "roblox how to trade hats after:2014-01-01 before:2015-06-30",
+        "results": 25,
+        "hits": "Y0qPgxyf178 20140205, efgy0vaOLxw 20150207, iJaTcsdca9Q 20140120, Ze_HK-eZeuI 20150616, AvF9Xa0YC-Y 20150214, WAG61rjNWWg 20140615, ou8K8_znt1Y 20150616, 5BeUsKWfwWs 20150413, yXi1sQ-qU9o 20141022, ZWZFhVnDymg 20150120, CKM-PQ6Is_Q 20150420, tEaXacbcFmg 20150131, b0HbmSN_zPo 20150117, e7Rme7c5aHs 20140806, 3crh4beU_Cg 20140202, 7-tSdDRc444 20150412, kVhzWSMEE74 20150127, JqdrHIneGEw 20150310, HMn7Hfavp4I 20150314, q0Csb9HMAUs 20150112, I2f7009E9i0 20150404, J8Nw55Ubnbg 20140119, jgKGBO7njGI 20140903, b0N2ftgpNm8 20140610, XNMv9F_xHLQ 20150314"
+      },
+      {
+        "query": "roblox how 2 trade after:2014-01-01 before:2015-06-30",
+        "results": 25,
+        "hits": "efgy0vaOLxw 20150207, Y0qPgxyf178 20140205, 3crh4beU_Cg 20140202, WAG61rjNWWg 20140615, iJaTcsdca9Q 20140120, 62jqi7A9imo 20150406, J7MFbqxgoPU 20140718, 5Dk6Bn1NVsM 20150110, bf8jKrTNsLI 20140408, x0FeAYgecP0 20141002, 8iNA3L9i2WQ 20140120, 9fqKqhl9ioE 20140503, I2f7009E9i0 20150404, JqsZF0aXmtE 20141210, g9Upv9VaHYg 20140711, HPdW6w_BbNI 20140318, 6GRUT1YWSNM 20150111, P3-xpVFM0_U 20150414, JoLzRkprHqQ 20140215, 6qYATeugebI 20150131, xmmd-yp-Vnk 20140518, HVM_5PtX6pE 20150329, jJtLEgcKeIE 20140208, _dKDDSXVByo 20150507, LzFg8Y9XcKg 20140313"
+      },
+      {
+        "query": "roblox tradeing after:2014-01-01 before:2015-06-30",
+        "results": 25,
+        "hits": "efgy0vaOLxw 20150207, zk9v4moXrNc 20140731, b0HbmSN_zPo 20150117, Y0qPgxyf178 20140205, JPFw_sGvMBo 20150324, 8iNA3L9i2WQ 20140120, yjinMc8jNA0 20150422, WAG61rjNWWg 20140615, uX3uzkUEJnA 20141230, iJaTcsdca9Q 20140120, EAi3ZaUqhk4 20140314, OdSZ2SNVZfw 20140506, tr0G8DVUk9Q 20140713, bf8jKrTNsLI 20140408, 3crh4beU_Cg 20140202, lRMgGIPmuBs 20140929, e7Rme7c5aHs 20140806, I2f7009E9i0 20150404, ZWZFhVnDymg 20150120, 1_XbtdYDRfE 20140723, MYAQ3TJ71aA 20140113, vzz7J__wT5c 20150127, x8Xc_YGmZ8o 20150220, wSpxGx5eycs 20150119, HPdW6w_BbNI 20140318"
+      },
+      {
+        "query": "roblox how to trade with someone after:2014-01-01 before:2015-06-30",
+        "results": 25,
+        "hits": "Y0qPgxyf178 20140205, 0QwO58N-vHA 20140910, efgy0vaOLxw 20150207, b0HbmSN_zPo 20150117, B8UVeVwHmqI 20141223, hWRYdY6DKVY 20150111, XNMv9F_xHLQ 20150314, QWNSsGHz_LY 20140527, 4zJtRPGMSnk 20140927, wSpxGx5eycs 20150119, 8iNA3L9i2WQ 20140120, JqsZF0aXmtE 20141210, zLeDTvFlwsg 20140209, j-4mbUs6dK8 20140303, P3-xpVFM0_U 20150414, WQxJ5EUwf70 20140827, I2f7009E9i0 20150404, 5BeUsKWfwWs 20150413, -LIpuM-K3vU 20150603, vzz7J__wT5c 20150127, 6GRUT1YWSNM 20150111, dZDlI7zPRg8 20140826, 6cPHj2GyEHc 20140621, rmD_9_Gf8cg 20150321, yyuNFjyEEn8 20140828"
+      },
+      {
+        "query": "roblox richest players inventory after:2014-01-01 before:2015-04-30",
+        "results": 25,
+        "hits": "UxoPaaVTIGs 20141208, Wlo_rvaz_v8 20141207, dTJzcRA1XHI 20140201, uKvx3GrLLyw 20140707, LetDY8lCpjQ 20140624, 6NiOUI8g4IY 20150425, zzgSwAxOvME 20140619, i8pXMXownZ4 20150209, YScMsi45zCo 20150118, 4V077-TwCP4 20141103, BkS7gqlNvzI 20140418, Syt1E5tTDeA 20150101, gKxiUA7BYD4 20140222, yV8I2y4ifJ0 20141213, LpCIHyLoFCY 20140608, gKyORrNihHU 20140112, 39DxXl6CnBc 20140909, Qi9W23QfAeA 20150201, VbyoR0Zcir4 20140807, Yzu9Z61eJWY 20140317, a1j0SRYSLSQ 20150222, pH1Ojskqs3E 20140825, PlEe90a8UHA 20141223, F6c6JXm9lXw 20150313, dnFxcDL05YI 20140308"
+      },
+      {
+        "query": "roblox looking at rich peoples profiles after:2014-01-01 before:2015-04-30",
+        "results": 25,
+        "hits": "e5R8oSkPYS8 20150408, zk9v4moXrNc 20140731, ku5VkmpKKdY 20141116, zBvBZATZg9w 20140418, EnKH4Rpb644 ?, uKvx3GrLLyw 20140707, yQRkOK0ywKk 20140417, Q7Tjv8tm3Mo 20140107, uhy1RARd5Bg 20140714, 6z3teNvErGg 20140201, hWyAGO8VEYs 20140527, z0hxpLGrvuM 20150303, AvF9Xa0YC-Y 20150214, JRG9RJMxVVE 20140724, d5laXWIahQI 20141115, V0QwFiTNSRs 20150227, JLpdGko1yC8 20140722, qHn0Ia9E68I 20150129, OCeL5cEINdY 20150114, ZgfYlPe1iaI 20150111, Xu20dl6ic0o 20150308, 9uYrKl7hX88 20150123, I4Lsw_eNY1E 20140629, OOGEopf9z-0 20141025, cOBJLszbv6c 20140722"
+      },
+      {
+        "query": "roblox stalking rich people after:2014-01-01 before:2015-04-30",
+        "results": 25,
+        "hits": "zdpoCa9UMtk 20140123, LDL1yW97-Eg 20140717, oz5hjw97O-w 20150306, CyIpdgXEnWo 20140119, 5qBG4f02CgE 20150328, Y5bZGkqUA4k 20141013, ctcF_4aomBw 20140804, DmMmFIIj8Ck 20140210, k-ZQHOaAFMM 20141004, dbfBSizZxu0 20141102, PeLqdoMIj4c 20150119, HRvIHHztDZQ 20150118, EQI3fvxD0eQ 20150306, uKvx3GrLLyw 20140707, b4pPQ2tcRqk 20140127, ziyMslUF7wc 20150405, rOWrQe-1E-s 20140929, 3kmYZmcrOWs 20150121, KPEzWVEfmqM 20150104, y0qcHpl-nTI 20140806, r2xakGZvLjI 20140726, wicOMbZ830o 20150410, bB4uNTYRdSA 20140819, CQZDw-hyWZE 20141207, DzDft45oKYs 20150101"
+      },
+      {
+        "query": "roblox profile limiteds tour after:2014-01-01 before:2015-04-30",
+        "results": 25,
+        "hits": "zk9v4moXrNc 20140731, dsii113tDfk 20150217, DzJH8HHd_nw 20141224, q6Q6nixgU-I 20140502, zPdpL-_NWY4 20150321, _0AM6bn5xdk 20140707, 2bNjBChQ4Ck 20140517, n4Q832l1TLA 20140110, tjTv-I8AWzo 20140805, SEF7O3pMhs4 20140317, iaF6qwFUTmQ 20140413, MLmwkEkLafE 20150108, Zv1ql_vaNgM 20150103, 0YycVjWHeLs 20140619, 7PU_Yz9UJ8M 20140517, 0llu7MFz_Mg 20140117, yGvwdmDAmBw 20150105, MPNC9cT7ifY 20140308, Z7hd61Rc8rg 20140622, tv8gONX67Sc 20141008, jKiTkWzKbUg 20140719, 0ehEm8hFmVY 20141122, okC8cyQwGhY 20141116, O5ZqWU68Yhs 20140624, L3wL2ZorJ_Q 20150407"
+      },
+      {
+        "query": "roblox dominus owners after:2014-01-01 before:2015-04-30",
+        "results": 25,
+        "hits": "tHBo7IEytQU 20140730, lDayds4bZjQ 20140708, mB5wCAQQGCw 20140415, UMn-RvFZA30 20140719, eFFTAongECY 20140910, PeBRaBijKzE 20140323, uYs1VpUC1c0 20140324, b3b7lf_0Ie0 20141223, JHRnNEtj4q0 20140622, 5KoMRhfUaZ8 20150108, F6c6JXm9lXw 20150313, NtTwI-OPhRo 20140323, sXzGE_mKydo 20141207, Htn-4X57BpA 20140112, giIzSIBh_ss 20150103, BLkMOVmqRWc 20150108, N53iBMTZBYQ 20150329, NtafKL2o8RQ 20141022, DWg-K0qvMxk 20140223, YDwuT4iwmwA 20140830, 3fG-dZJCRFU 20140211, TulxjT2xwYM 20141018, QMqGTG3op7s 20150401, -247iDVaNv4 20140426, rarpcySzQSU 20140630"
+      },
+      {
+        "query": "roblox how to trade with someone on their profile after:2014-01-01 before:2015-06-30",
+        "results": 25,
+        "hits": "iJaTcsdca9Q 20140120, ZWZFhVnDymg 20150120, yjinMc8jNA0 20150422, OdSZ2SNVZfw 20140506, Yw59Fw59Kts 20140120, zk9v4moXrNc 20140731, Feuyl-Z3f9k 20140825, vYB25LaKna8 20140129, 1b8wOQALLFw 20141109, 7NV39gHzLO4 20140331, U0nurSgJr9E 20141010, miBExr0xjZU 20140313, MB_Ie0FK6Lw 20141207, cdWLtJYEYKU 20150124, mMV5toAxIJM 20140228, qpX5Hksb_3I 20150227, YdETSZ5PJqY 20150221, kjW2Y542qYQ 20140817, 36uNhum5bbE 20140307, sfZQP22rZVQ 20140628, 2p2AQlTwo_k 20140510, AvF9Xa0YC-Y 20150214, jj7rIMmE6B4 20140127, nZOA4zIDIMY 20140315, 6IaJI2B51HE 20140806"
+      },
+      {
+        "query": "roblox trade items button after:2014-01-01 before:2015-06-30",
+        "results": 25,
+        "hits": "efgy0vaOLxw 20150207, n9imH5UNROs 20150430, I2f7009E9i0 20150404, Tsj6WdOw-hg 20140401, i0ijT0f0ghM 20140104, ktBRPL0plCE 20150321, ge3SxEYgkLQ 20150403, e3sjeuIc8aw 20150527, e1dePY-w0Qc 20150407, iO1hMc6Zjsw 20150527, NR4vlteCz_k 20150503, bfEVAdcd4dk 20140804, fnQWPBAYbdA 20150527, g1lkVwmyZf8 20150403, D5YyLt7TB8M 20140514, qy2SKCZPl9Q 20150527, Dz2wY7ZbKsw 20150524, vzFHSC2IHBw 20150228, h-EKSDWOujo 20150214, ZXKG-VAew0g 20150403, lVZVKgx08Bk 20150428, yXi1sQ-qU9o 20141022, OuUfmCENI24 20140105, YtPuMadV86w 20141214, Bd98U7PAoqY 20141222"
+      },
+      {
+        "query": "roblox trading 2014 after:2014-03-01 before:2014-08-15",
+        "results": 25,
+        "hits": "W2NvU62FnAk 20140504, xVzdAXP63VY 20140503, 6KpQdqUJdDQ 20140715, 9fqKqhl9ioE 20140503, HA51kvkiRrY 20140607, Han6wOe_i0U 20140713, J7MFbqxgoPU 20140718, 2G8Ix_GzS24 20140805, e7Rme7c5aHs 20140806, w93Wxrbw9Mw 20140810, lPDQc79P5s4 20140428, xmmd-yp-Vnk 20140518, tr0G8DVUk9Q 20140713, XW6OerFwGXA 20140513, LFrIsorM6bM 20140601, WAG61rjNWWg 20140615, XXsJBZPo8Cc 20140321, g9Upv9VaHYg 20140711, zk9v4moXrNc 20140731, 95v8DWoHSG0 20140514, kiy75lLX_34 20140723, bf8jKrTNsLI 20140408, LTDsl8M_ajA 20140504, _Vsmo2iuMhc 20140420, QWNSsGHz_LY 20140527"
+      },
+      {
+        "query": "roblox sending a trade after:2014-01-01 before:2015-06-30",
+        "results": 25,
+        "hits": "iJaTcsdca9Q 20140120, HMn7Hfavp4I 20150314, 4CAssrcCT8s 20150204, 7PCaKuYVxxA 20150529, zOiF5nbdCQo 20140820, WAG61rjNWWg 20140615, 8AtVdyouCC8 20150119, 4zJtRPGMSnk 20140927, ue-d4C3d2gc 20140829, fE6lHha7oKc 20140521, aOvq-fewXPM 20140701, tR-QpAiT1Bw 20140119, sfjpzHH4QCQ 20150131, P3-xpVFM0_U 20150414, ZiraNG1sj1o 20150302, OdSZ2SNVZfw 20140506, dnhpY3xH5wM 20150413, I2f7009E9i0 20150404, xnXVaFl1bI0 20140701, pGc-LAiwBAo 20141119, nBw5Cri2d4E 20150326, x0FeAYgecP0 20141002, WQxJ5EUwf70 20140827, lyUvZeSjG_4 20140627, xmmd-yp-Vnk 20140518"
+      },
+      {
+        "query": "roblox how to do a trade after:2014-01-01 before:2015-06-30",
+        "results": 25,
+        "hits": "iJaTcsdca9Q 20140120, OdSZ2SNVZfw 20140506, dnhpY3xH5wM 20150413, k6VgHGyuUdo 20140129, 9kY9ON1t5aU 20140207, P3-xpVFM0_U 20150414, 8iNA3L9i2WQ 20140120, xMhZ078vmSo 20140324, JqsZF0aXmtE 20141210, YLqZMotFIDA 20141203, HGvQH9uCCHs 20150111, e7Rme7c5aHs 20140806, Eu_C-AklT0M 20150618, 0QwO58N-vHA 20140910, iiuvzjnzNOI 20140811, nuqHbKHxpKY 20140120, nBw5Cri2d4E 20150326, bf8jKrTNsLI 20140408, 1_XbtdYDRfE 20140723, cmWo4G9kInU 20140516, 9YNIT8RZXpw 20140124, _wNzvMb_c3s 20141130, O09DA5Qm_dg 20141022, q4NQLYLf8m4 20150129, h0c8aVYu92o 20150314"
+      },
+      {
+        "query": "roblox how to make a trade after:2014-01-01 before:2015-06-30",
+        "results": 25,
+        "hits": "Y0qPgxyf178 20140205, 62jqi7A9imo 20150406, efgy0vaOLxw 20150207, WAG61rjNWWg 20140615, b0HbmSN_zPo 20150117, iJaTcsdca9Q 20140120, P3-xpVFM0_U 20150414, J7MFbqxgoPU 20140718, yjinMc8jNA0 20150422, OdSZ2SNVZfw 20140506, 3crh4beU_Cg 20140202, x0FeAYgecP0 20141002, 5Dk6Bn1NVsM 20150110, XA2elDbhL5k 20150114, 9fqKqhl9ioE 20140503, wSpxGx5eycs 20150119, zYBpjeBAKVA 20141110, XXsJBZPo8Cc 20140321, CKM-PQ6Is_Q 20150420, AupKPye4lJ8 20140822, 8iNA3L9i2WQ 20140120, i0ijT0f0ghM 20140104, ZWZFhVnDymg 20150120, k6VgHGyuUdo 20140129, 5BeUsKWfwWs 20150413"
+      },
+      {
+        "query": "roblox trading guide after:2014-01-01 before:2015-04-30",
+        "results": 25,
+        "hits": "b0HbmSN_zPo 20150117, JPFw_sGvMBo 20150324, J7MFbqxgoPU 20140718, 3crh4beU_Cg 20140202, kVhzWSMEE74 20150127, _xUQ3U0spGw 20150314, WAG61rjNWWg 20140615, eqT6fNV9KlQ 20140213, MYAQ3TJ71aA 20140113, Yr_f44WzLdw 20140714, wSpxGx5eycs 20150119, mmmLK5b_HGs 20150108, efgy0vaOLxw 20150207, 5Dk6Bn1NVsM 20150110, CKM-PQ6Is_Q 20150420, iJaTcsdca9Q 20140120, yjinMc8jNA0 20150422, zk9v4moXrNc 20140731, 0qdIAG0eIyQ 20140202, OdSZ2SNVZfw 20140506, JqsZF0aXmtE 20141210, HGvQH9uCCHs 20150111, n1uMneF_KKM 20141122, 2Y2VpdDCGto 20150131, XNMv9F_xHLQ 20150314"
+      }
+    ],
+    "reviewed": [
+      {
+        "id": "WAG61rjNWWg",
+        "uploaded": "2014-06-15",
+        "result": "Used (see sources)."
+      },
+      {
+        "id": "aOvq-fewXPM",
+        "uploaded": "2014-07-01",
+        "result": "Used (see sources)."
+      },
+      {
+        "id": "AupKPye4lJ8",
+        "uploaded": "2014-08-22",
+        "result": "Used (see sources)."
+      },
+      {
+        "id": "jFIjwulUmwk",
+        "uploaded": "2014-11-08",
+        "result": "Used (see sources)."
+      },
+      {
+        "id": "QWNSsGHz_LY",
+        "uploaded": "2014-05-27",
+        "result": "'Trading With Good Friends In Roblox.': in-game only."
+      },
+      {
+        "id": "iaF6qwFUTmQ",
+        "uploaded": "2014-04-13",
+        "result": "'Buying and selling limteds on roblox' (first 3.5 minutes): WordPad captions, Home, catalog and an item's Sell dialog; no profile More menu."
+      },
+      {
+        "id": "0qdIAG0eIyQ",
+        "uploaded": "2014-02-02",
+        "result": "'My Trades on ROBLOX' (first 3.5 minutes): Trade Request reviews of completed trades only."
+      },
+      {
+        "id": "MaMCof6bYGA",
+        "uploaded": "2014-08-03",
+        "result": "'[MJR Gaming] How to: Trade [Basics]': messages, catalog, an item page, Builders Club and the Trade Items list; no profile."
+      },
+      {
+        "id": "x0FeAYgecP0",
+        "uploaded": "2014-10-02",
+        "result": "'ROBLOX Tutorial | How to Trade |': Trade Currency only."
+      },
+      {
+        "id": "tr0G8DVUk9Q",
+        "uploaded": "2014-07-13",
+        "result": "'Tips On Trading | ROBLOX': captions over trade-window shots; no entry point."
+      },
+      {
+        "id": "0QwO58N-vHA",
+        "uploaded": "2014-09-10",
+        "result": "'How (NOT) to Get People to Trade with You!': in-game only."
+      },
+      {
+        "id": "orfs6MO6Fdw",
+        "uploaded": "2014-12-31",
+        "result": "'how to trade items' (7 s): an open trade window over a profile; the entry is not shown."
+      },
+      {
+        "id": "jtP2sa3biFk",
+        "uploaded": "2015-01-13",
+        "result": "'ROBLOX: learn how to join a friends game...': phone footage of the screen, illegible."
+      },
+      {
+        "id": "kjW2Y542qYQ",
+        "uploaded": "2014-08-17",
+        "result": "'ROBLOX How To - Invite People To Your Party': the chat bar's Party panel, no profile."
+      },
+      {
+        "id": "62jqi7A9imo",
+        "uploaded": "2015-04-06",
+        "result": "'Roblox Trade Tips!': in-game only."
+      },
+      {
+        "id": "7-tSdDRc444",
+        "uploaded": "2015-04-12",
+        "result": "'Roblox Trading': in-game only."
+      },
+      {
+        "id": "DzDft45oKYs",
+        "uploaded": "2015-01-01",
+        "result": "'[ROBLOX] How to donate to a NBC 2015': donation through a game's gear sale; a profile is opened but not its More menu."
+      },
+      {
+        "id": "tR-QpAiT1Bw",
+        "uploaded": "2014-01-19",
+        "result": "'Add me on roblox and send me trades!': the recorder's own pages and in-game."
+      },
+      {
+        "id": "i0ijT0f0ghM",
+        "uploaded": "2014-01-04",
+        "result": "'Roblox- trade': in-game only."
+      },
+      {
+        "id": "CyIpdgXEnWo",
+        "uploaded": "2014-01-19",
+        "result": "'Roblox Rich': in-game only."
+      }
+    ]
+  }
+}

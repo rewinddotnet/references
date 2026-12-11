@@ -1,0 +1,1816 @@
+{
+  ".": {
+    "label": "2015 signed-out authentication pages",
+    "classification": "Pre-August Wayback/Common Crawl HTML captures, their linked stylesheets, inline styles and referenced images/fonts. Archived scripts, forms and account state are evidence only and are never executed.",
+    "pages": [
+      {
+        "key": "login",
+        "label": "2015M · July 27, 2015 login",
+        "role": "login-default",
+        "original": "https://www.roblox.com/NewLogin",
+        "capture": "20150727161525",
+        "file": "login-20150727161525.source.html",
+        "resolved": "https://web.archive.org/web/20150727161525id_/https://www.roblox.com/NewLogin",
+        "type": "text/html; charset=utf-8",
+        "status": "existing",
+        "inline": {
+          "file": "styles/login-inline.source.css",
+          "source": "https://www.roblox.com/NewLogin"
+        }
+      },
+      {
+        "key": "register",
+        "label": "2015M · July 28, 2015 signed-out registration landing",
+        "role": "register-root",
+        "original": "http://www.roblox.com/",
+        "capture": "20150728012953",
+        "commonCrawl": {
+          "collection": "CC-MAIN-2015-32",
+          "filename": "crawl-data/CC-MAIN-2015-32/segments/1438042981460.12/warc/CC-MAIN-20150728002301-00218-ip-10-236-191-2.ec2.internal.warc.gz",
+          "offset": 680220854,
+          "length": 9197,
+          "digest": "O2APW6RQNWPAQ4UBT2ZGFVFPX4FIOHC7"
+        },
+        "file": "register-20150728012953.source.html",
+        "resolved": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2015-32/segments/1438042981460.12/warc/CC-MAIN-20150728002301-00218-ip-10-236-191-2.ec2.internal.warc.gz#offset=680220854&length=9197",
+        "type": "text/html; charset=utf-8",
+        "status": "fetched",
+        "provider": "Common Crawl",
+        "inline": {
+          "file": "styles/register-inline.source.css",
+          "source": "http://www.roblox.com/"
+        }
+      }
+    ],
+    "styles": [
+      {
+        "key": "CSS-Base-CSS-FetchCSS-path-main___a76e9d67a7c5d49d6472ba525c6a130d_m.c",
+        "page": "login",
+        "original": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___a76e9d67a7c5d49d6472ba525c6a130d_m.css",
+        "resolved": "https://web.archive.org/web/20150727161325id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___a76e9d67a7c5d49d6472ba525c6a130d_m.css",
+        "capture": "20150727161325",
+        "file": "styles/CSS-Base-CSS-FetchCSS-path-main___a76e9d67a7c5d49d6472ba525c6a130d_m.c.css",
+        "type": "text/css",
+        "status": "existing"
+      },
+      {
+        "key": "CSS-Base-CSS-FetchCSS-path-page___6eb7dc71b33ac11e30dc3053e2d3463b_m.c",
+        "page": "login",
+        "original": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___6eb7dc71b33ac11e30dc3053e2d3463b_m.css",
+        "resolved": "https://web.archive.org/web/20150727161325id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___6eb7dc71b33ac11e30dc3053e2d3463b_m.css",
+        "capture": "20150727161325",
+        "file": "styles/CSS-Base-CSS-FetchCSS-path-page___6eb7dc71b33ac11e30dc3053e2d3463b_m.c.css",
+        "type": "text/css",
+        "status": "existing"
+      },
+      {
+        "key": "css-family-Source-Sans-Pro-300-400-500-600-700",
+        "page": "register",
+        "original": "http://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,500,600,700",
+        "resolved": "https://web.archive.org/web/20150916234839id_/http://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,500,600,700",
+        "capture": "20150916234839",
+        "file": "styles/css-family-Source-Sans-Pro-300-400-500-600-700.css",
+        "type": "text/css",
+        "status": "existing"
+      },
+      {
+        "key": "CSS-Base-CSS-FetchCSS-th-leanbase___71f465fc3508bdea4bb0caae519e9836_m",
+        "page": "register",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=leanbase___71f465fc3508bdea4bb0caae519e9836_m.css",
+        "resolved": "https://web.archive.org/web/20150914225858id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=leanbase___71f465fc3508bdea4bb0caae519e9836_m.css",
+        "capture": "20150914225858",
+        "file": "styles/CSS-Base-CSS-FetchCSS-th-leanbase___71f465fc3508bdea4bb0caae519e9836_m.css",
+        "type": "text/css",
+        "status": "existing"
+      },
+      {
+        "key": "CSS-Base-CSS-FetchCSS-path-page___285f087855fc723aa91d5d3395bc7d35_m.c",
+        "page": "register",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___285f087855fc723aa91d5d3395bc7d35_m.css",
+        "resolved": "https://web.archive.org/web/20150728060320id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___285f087855fc723aa91d5d3395bc7d35_m.css",
+        "capture": "20150728060320",
+        "file": "styles/CSS-Base-CSS-FetchCSS-path-page___285f087855fc723aa91d5d3395bc7d35_m.c.css",
+        "type": "text/css",
+        "status": "fetched"
+      }
+    ],
+    "media": [
+      {
+        "key": "privacy-seal-Roblox-Corporation-seal-rid-2428aa2a-f278-4b6d-9095-98c4a2954215",
+        "page": "login",
+        "role": "image",
+        "original": "https://privacy-policy.truste.com/privacy-seal/Roblox-Corporation/seal?rid=2428aa2a-f278-4b6d-9095-98c4a2954215",
+        "resolved": "https://web.archive.org/web/20151104175350id_/http://privacy-policy.truste.com/privacy-seal/Roblox-Corporation/seal?rid=2428aa2a-f278-4b6d-9095-98c4a2954215",
+        "capture": "20151104175350",
+        "file": "media/privacy-seal-Roblox-Corporation-seal-rid-2428aa2a-f278-4b6d-9095-98c4a2954215",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "ages.roblox.com-e998fb4c03e8c2e30792f2f3436e9416.gif",
+        "page": "login",
+        "role": "image",
+        "original": "https://s3.amazonaws.com/images.roblox.com/e998fb4c03e8c2e30792f2f3436e9416.gif",
+        "resolved": "https://web.archive.org/web/20151103155737id_/https://s3.amazonaws.com/images.roblox.com/e998fb4c03e8c2e30792f2f3436e9416.gif",
+        "capture": "20151103155737",
+        "file": "media/ages.roblox.com-e998fb4c03e8c2e30792f2f3436e9416.gif",
+        "type": "image/gif",
+        "status": "existing"
+      },
+      {
+        "key": "images-Logo-logo_meatball.svg",
+        "page": "login",
+        "role": "image",
+        "original": "https://www.roblox.com/images/Logo/logo_meatball.svg",
+        "resolved": "https://web.archive.org/web/20151104175350id_/http://www.roblox.com/images/Logo/logo_meatball.svg",
+        "capture": "20151104175350",
+        "file": "media/images-Logo-logo_meatball.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "ages.roblox.com-4bed93c91f909002b1f17f05c0ce13d1.gif",
+        "page": "login",
+        "role": "image",
+        "original": "https://s3.amazonaws.com/images.roblox.com/4bed93c91f909002b1f17f05c0ce13d1.gif",
+        "resolved": "https://web.archive.org/web/20151103155737id_/https://s3.amazonaws.com/images.roblox.com/4bed93c91f909002b1f17f05c0ce13d1.gif",
+        "capture": "20151103155737",
+        "file": "media/ages.roblox.com-4bed93c91f909002b1f17f05c0ce13d1.gif",
+        "type": "image/gif",
+        "status": "existing"
+      },
+      {
+        "key": "ages.roblox.com-7c8d7a39b4335931221857cca2b5430b.png",
+        "page": "login",
+        "role": "image",
+        "original": "https://s3.amazonaws.com/images.roblox.com/7c8d7a39b4335931221857cca2b5430b.png",
+        "resolved": "https://web.archive.org/web/20151103155741id_/https://s3.amazonaws.com/images.roblox.com/7c8d7a39b4335931221857cca2b5430b.png",
+        "capture": "20151103155741",
+        "file": "media/ages.roblox.com-7c8d7a39b4335931221857cca2b5430b.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "10722000cfdcfe1f5b447d83e6d6c761.png",
+        "page": "register",
+        "role": "image",
+        "original": "http://images.rbxcdn.com/10722000cfdcfe1f5b447d83e6d6c761.png",
+        "resolved": "https://web.archive.org/web/20150914225859id_/http://images.rbxcdn.com/10722000cfdcfe1f5b447d83e6d6c761.png",
+        "capture": "20150914225859",
+        "file": "media/10722000cfdcfe1f5b447d83e6d6c761.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "f76c76889f4b167ca1f27edc27eb8146.png",
+        "page": "register",
+        "role": "image",
+        "original": "http://images.rbxcdn.com/f76c76889f4b167ca1f27edc27eb8146.png",
+        "resolved": "https://web.archive.org/web/20150914225859id_/http://images.rbxcdn.com/f76c76889f4b167ca1f27edc27eb8146.png",
+        "capture": "20150914225859",
+        "file": "media/f76c76889f4b167ca1f27edc27eb8146.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "9819a104fc46fb90d183387ba81065a0.png",
+        "page": "register",
+        "role": "image",
+        "original": "http://images.rbxcdn.com/9819a104fc46fb90d183387ba81065a0.png",
+        "resolved": "https://web.archive.org/web/20150914225900id_/http://images.rbxcdn.com/9819a104fc46fb90d183387ba81065a0.png",
+        "capture": "20150914225900",
+        "file": "media/9819a104fc46fb90d183387ba81065a0.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "75ba3866ee59c113220b369c2432c7f9.png",
+        "page": "register",
+        "role": "image",
+        "original": "http://images.rbxcdn.com/75ba3866ee59c113220b369c2432c7f9.png",
+        "resolved": "https://web.archive.org/web/20150914225900id_/http://images.rbxcdn.com/75ba3866ee59c113220b369c2432c7f9.png",
+        "capture": "20150914225900",
+        "file": "media/75ba3866ee59c113220b369c2432c7f9.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "5ed7d6f37de88cc74c581d9a97fdcbb2.png",
+        "page": "register",
+        "role": "image",
+        "original": "http://images.rbxcdn.com/5ed7d6f37de88cc74c581d9a97fdcbb2.png",
+        "resolved": "https://web.archive.org/web/20150914225900id_/http://images.rbxcdn.com/5ed7d6f37de88cc74c581d9a97fdcbb2.png",
+        "capture": "20150914225900",
+        "file": "media/5ed7d6f37de88cc74c581d9a97fdcbb2.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "d7fb7b6fecd91e0c5eccf79c943b0286.png",
+        "page": "register",
+        "role": "image",
+        "original": "http://images.rbxcdn.com/d7fb7b6fecd91e0c5eccf79c943b0286.png",
+        "resolved": "https://web.archive.org/web/20150914225900id_/http://images.rbxcdn.com/d7fb7b6fecd91e0c5eccf79c943b0286.png",
+        "capture": "20150914225900",
+        "file": "media/d7fb7b6fecd91e0c5eccf79c943b0286.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "6288b7c9683f37f50efef75a5e10f2ad.png",
+        "page": "register",
+        "role": "image",
+        "original": "http://images.rbxcdn.com/6288b7c9683f37f50efef75a5e10f2ad.png",
+        "resolved": "https://web.archive.org/web/20150228115408id_/http://images.rbxcdn.com/6288b7c9683f37f50efef75a5e10f2ad.png",
+        "capture": "20150228115408",
+        "file": "media/6288b7c9683f37f50efef75a5e10f2ad.png",
+        "type": "image/png",
+        "status": "fetched"
+      },
+      {
+        "key": "20e7d1543d2c5caf201184d86530fc35.png",
+        "page": "register",
+        "role": "image",
+        "original": "http://images.rbxcdn.com/20e7d1543d2c5caf201184d86530fc35.png",
+        "resolved": "https://web.archive.org/web/20150919202711id_/http://images.rbxcdn.com/20e7d1543d2c5caf201184d86530fc35.png",
+        "capture": "20150919202711",
+        "file": "media/20e7d1543d2c5caf201184d86530fc35.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "dcbdfaf1c08058e71f65c09f7b98ff04.jpg",
+        "page": "register",
+        "role": "image",
+        "original": "http://images.rbxcdn.com/dcbdfaf1c08058e71f65c09f7b98ff04.jpg",
+        "resolved": "https://web.archive.org/web/20150914225901id_/http://images.rbxcdn.com/dcbdfaf1c08058e71f65c09f7b98ff04.jpg",
+        "capture": "20150914225901",
+        "file": "media/dcbdfaf1c08058e71f65c09f7b98ff04.jpg",
+        "type": "image/jpeg",
+        "status": "existing"
+      },
+      {
+        "key": "379f4f1018f31cbb62ef52a22d9f2118.png",
+        "page": "register",
+        "role": "image",
+        "original": "http://images.rbxcdn.com/379f4f1018f31cbb62ef52a22d9f2118.png",
+        "resolved": "https://web.archive.org/web/20150919202711id_/http://images.rbxcdn.com/379f4f1018f31cbb62ef52a22d9f2118.png",
+        "capture": "20150919202711",
+        "file": "media/379f4f1018f31cbb62ef52a22d9f2118.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "cca69eca62f23ca413fc920549e936ea.jpg",
+        "page": "register",
+        "role": "image",
+        "original": "http://images.rbxcdn.com/cca69eca62f23ca413fc920549e936ea.jpg",
+        "resolved": "https://web.archive.org/web/20150914225902id_/http://images.rbxcdn.com/cca69eca62f23ca413fc920549e936ea.jpg",
+        "capture": "20150914225902",
+        "file": "media/cca69eca62f23ca413fc920549e936ea.jpg",
+        "type": "image/jpeg",
+        "status": "existing"
+      },
+      {
+        "key": "42268b6264d89827401ef912f174f288.jpg",
+        "page": "register",
+        "role": "image",
+        "original": "http://images.rbxcdn.com/42268b6264d89827401ef912f174f288.jpg",
+        "resolved": "https://web.archive.org/web/20150914225902id_/http://images.rbxcdn.com/42268b6264d89827401ef912f174f288.jpg",
+        "capture": "20150914225902",
+        "file": "media/42268b6264d89827401ef912f174f288.jpg",
+        "type": "image/jpeg",
+        "status": "existing"
+      },
+      {
+        "key": "04baeb33ef66ef1395cd5464309fece6.jpg",
+        "page": "register",
+        "role": "image",
+        "original": "http://images.rbxcdn.com/04baeb33ef66ef1395cd5464309fece6.jpg",
+        "resolved": "https://web.archive.org/web/20150914225902id_/http://images.rbxcdn.com/04baeb33ef66ef1395cd5464309fece6.jpg",
+        "capture": "20150914225902",
+        "file": "media/04baeb33ef66ef1395cd5464309fece6.jpg",
+        "type": "image/jpeg",
+        "status": "existing"
+      },
+      {
+        "key": "e8b89d14690203420d64b5b2fda0b461.jpg",
+        "page": "register",
+        "role": "image",
+        "original": "http://images.rbxcdn.com/e8b89d14690203420d64b5b2fda0b461.jpg",
+        "resolved": "https://web.archive.org/web/20150914225902id_/http://images.rbxcdn.com/e8b89d14690203420d64b5b2fda0b461.jpg",
+        "capture": "20150914225902",
+        "file": "media/e8b89d14690203420d64b5b2fda0b461.jpg",
+        "type": "image/jpeg",
+        "status": "existing"
+      },
+      {
+        "key": "images-cssthemes-base-img-robloxlogo.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/cssthemes/base/img-robloxlogo.png",
+        "resolved": "https://web.archive.org/web/20151104175350id_/http://www.roblox.com/images/cssthemes/base/img-robloxlogo.png",
+        "capture": "20151104175350",
+        "file": "media/images-cssthemes-base-img-robloxlogo.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Icons-MyMoney_fakeborderbg2.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Icons/MyMoney_fakeborderbg2.png",
+        "resolved": "https://web.archive.org/web/20151104175350id_/http://www.roblox.com/images/Icons/MyMoney_fakeborderbg2.png",
+        "capture": "20151104175350",
+        "file": "media/images-Icons-MyMoney_fakeborderbg2.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-btn-updatenow.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/btn-updatenow.png",
+        "resolved": "https://web.archive.org/web/20151104175350id_/http://www.roblox.com/images/Buttons/btn-updatenow.png",
+        "capture": "20151104175350",
+        "file": "media/images-Buttons-btn-updatenow.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-cssspecific-rbx2-abuse.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/cssspecific/rbx2/abuse.png",
+        "resolved": "https://web.archive.org/web/20151104175350id_/http://www.roblox.com/images/cssspecific/rbx2/abuse.png",
+        "capture": "20151104175350",
+        "file": "media/images-cssspecific-rbx2-abuse.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-accept.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/accept.png",
+        "resolved": "https://web.archive.org/web/20151104175958id_/https://www.roblox.com/images/accept.png",
+        "capture": "20151104175958",
+        "file": "media/images-accept.png",
+        "type": null,
+        "status": "existing"
+      },
+      {
+        "key": "images-Sets-img-update_available-left.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Sets/img-update_available-left.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/Sets/img-update_available-left.png",
+        "capture": "20151104175351",
+        "file": "media/images-Sets-img-update_available-left.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Sets-bg-drop_down_btn.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Sets/bg-drop_down_btn.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/Sets/bg-drop_down_btn.png",
+        "capture": "20151104175351",
+        "file": "media/images-Sets-bg-drop_down_btn.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Contests-not_checked_box.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Contests/not_checked_box.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/Contests/not_checked_box.png",
+        "capture": "20151104175351",
+        "file": "media/images-Contests-not_checked_box.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Contests-checked_box.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Contests/checked_box.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/Contests/checked_box.png",
+        "capture": "20151104175351",
+        "file": "media/images-Contests-checked_box.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-buttons-btn-playnow_big2.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/buttons/btn-playnow_big2.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/buttons/btn-playnow_big2.png",
+        "capture": "20151104175351",
+        "file": "media/images-buttons-btn-playnow_big2.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-facebook-bg-fblogin_sides.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/facebook/bg-fblogin_sides.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/facebook/bg-fblogin_sides.png",
+        "capture": "20151104175351",
+        "file": "media/images-facebook-bg-fblogin_sides.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-facebook-bg-fblogin_middle.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/facebook/bg-fblogin_middle.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/facebook/bg-fblogin_middle.png",
+        "capture": "20151104175351",
+        "file": "media/images-facebook-bg-fblogin_middle.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-GenreIcons-GenreIconsSprite.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/GenreIcons/GenreIconsSprite.png",
+        "resolved": "https://web.archive.org/web/20151104175958id_/https://www.roblox.com/images/GenreIcons/GenreIconsSprite.png",
+        "capture": "20151104175958",
+        "file": "media/images-GenreIcons-GenreIconsSprite.png",
+        "type": null,
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-closeBtnCircle_35h.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/closeBtnCircle_35h.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/Buttons/closeBtnCircle_35h.png",
+        "capture": "20151104175351",
+        "file": "media/images-Buttons-closeBtnCircle_35h.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-btn-x.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/btn-x.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/Buttons/btn-x.png",
+        "capture": "20151104175351",
+        "file": "media/images-Buttons-btn-x.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-btn_blue_ok_l.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/btn_blue_ok_l.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/Buttons/btn_blue_ok_l.png",
+        "capture": "20151104175351",
+        "file": "media/images-Buttons-btn_blue_ok_l.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Icons-comment-user-owns-asset.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Icons/comment-user-owns-asset.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/Icons/comment-user-owns-asset.png",
+        "capture": "20151104175351",
+        "file": "media/images-Icons-comment-user-owns-asset.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-cssspecific-rbx2-head_infobox_icons.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/cssspecific/rbx2/head_infobox_icons.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/cssspecific/rbx2/head_infobox_icons.png",
+        "capture": "20151104175351",
+        "file": "media/images-cssspecific-rbx2-head_infobox_icons.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-AssetIcons-MediaPlayerIcons.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/AssetIcons/MediaPlayerIcons.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/AssetIcons/MediaPlayerIcons.png",
+        "capture": "20151104175351",
+        "file": "media/images-AssetIcons-MediaPlayerIcons.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-LanguageChangeInstructions.jpg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/LanguageChangeInstructions.jpg",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/LanguageChangeInstructions.jpg",
+        "capture": "20151104175351",
+        "file": "media/images-LanguageChangeInstructions.jpg",
+        "type": "image/jpeg",
+        "status": "existing"
+      },
+      {
+        "key": "images-Groups-x_icon_red.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Groups/x_icon_red.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/Groups/x_icon_red.png",
+        "capture": "20151104175351",
+        "file": "media/images-Groups-x_icon_red.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-online.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/online.png",
+        "resolved": "https://web.archive.org/web/20151104175958id_/https://www.roblox.com/images/online.png",
+        "capture": "20151104175958",
+        "file": "media/images-online.png",
+        "type": null,
+        "status": "existing"
+      },
+      {
+        "key": "images-offline.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/offline.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/offline.png",
+        "capture": "20151104175351",
+        "file": "media/images-offline.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-friendsbar-friend_dropdownBtn20h.jpg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/friendsbar/friend_dropdownBtn20h.jpg",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/friendsbar/friend_dropdownBtn20h.jpg",
+        "capture": "20151104175351",
+        "file": "media/images-friendsbar-friend_dropdownBtn20h.jpg",
+        "type": "image/jpeg",
+        "status": "existing"
+      },
+      {
+        "key": "images-cssspecific-rbx2-favoriteStar_20h.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/cssspecific/rbx2/favoriteStar_20h.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/cssspecific/rbx2/favoriteStar_20h.png",
+        "capture": "20151104175351",
+        "file": "media/images-cssspecific-rbx2-favoriteStar_20h.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-EditMode2.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/EditMode2.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/EditMode2.png",
+        "capture": "20151104175351",
+        "file": "media/images-EditMode2.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-cssspecific-rbx2-icon_public.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/cssspecific/rbx2/icon_public.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/cssspecific/rbx2/icon_public.png",
+        "capture": "20151104175351",
+        "file": "media/images-cssspecific-rbx2-icon_public.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-StyleGuide-I18N_play_now.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/StyleGuide/I18N_play_now.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/StyleGuide/I18N_play_now.png",
+        "capture": "20151104175351",
+        "file": "media/images-StyleGuide-I18N_play_now.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-buttons-playRoblox01.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/buttons/playRoblox01.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/buttons/playRoblox01.png",
+        "capture": "20151104175351",
+        "file": "media/images-buttons-playRoblox01.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-AB-female_character.jpg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/AB-female_character.jpg",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/Buttons/AB-female_character.jpg",
+        "capture": "20151104175351",
+        "file": "media/images-Buttons-AB-female_character.jpg",
+        "type": "image/jpeg",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-AB-male_character.jpg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/AB-male_character.jpg",
+        "resolved": "https://web.archive.org/web/20151104175958id_/https://www.roblox.com/images/Buttons/AB-male_character.jpg",
+        "capture": "20151104175958",
+        "file": "media/images-Buttons-AB-male_character.jpg",
+        "type": null,
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-sign_up_small.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/sign_up_small.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/Buttons/sign_up_small.png",
+        "capture": "20151104175351",
+        "file": "media/images-Buttons-sign_up_small.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-buttons-btn-make_trade.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/buttons/btn-make_trade.png",
+        "resolved": "https://web.archive.org/web/20151104175351id_/http://www.roblox.com/images/buttons/btn-make_trade.png",
+        "capture": "20151104175351",
+        "file": "media/images-buttons-btn-make_trade.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-yes-gray2.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/yes-gray2.png",
+        "resolved": "https://web.archive.org/web/20151104175958id_/https://www.roblox.com/images/Buttons/yes-gray2.png",
+        "capture": "20151104175958",
+        "file": "media/images-Buttons-yes-gray2.png",
+        "type": null,
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-cancel-blue2.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/cancel-blue2.png",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/Buttons/cancel-blue2.png",
+        "capture": "20151104175352",
+        "file": "media/images-Buttons-cancel-blue2.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-btn-small_silver_tile.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/btn-small_silver_tile.png",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/Buttons/btn-small_silver_tile.png",
+        "capture": "20151104175352",
+        "file": "media/images-Buttons-btn-small_silver_tile.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-sendTrade2.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/sendTrade2.png",
+        "resolved": "https://web.archive.org/web/20151104175958id_/https://www.roblox.com/images/Buttons/sendTrade2.png",
+        "capture": "20151104175958",
+        "file": "media/images-Buttons-sendTrade2.png",
+        "type": null,
+        "status": "existing"
+      },
+      {
+        "key": "images-missing_user_asset.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/missing_user_asset.png",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/missing_user_asset.png",
+        "capture": "20151104175352",
+        "file": "media/images-missing_user_asset.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-deleted_user_asset.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/deleted_user_asset.png",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/deleted_user_asset.png",
+        "capture": "20151104175352",
+        "file": "media/images-deleted_user_asset.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-tradeItems.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/tradeItems.png",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/Buttons/tradeItems.png",
+        "capture": "20151104175352",
+        "file": "media/images-Buttons-tradeItems.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Sets-blue_arrow_btns_sprite.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Sets/blue_arrow_btns_sprite.png",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/Sets/blue_arrow_btns_sprite.png",
+        "capture": "20151104175352",
+        "file": "media/images-Sets-blue_arrow_btns_sprite.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-btn-purchase_another.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/btn-purchase_another.png",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/Buttons/btn-purchase_another.png",
+        "capture": "20151104175352",
+        "file": "media/images-Buttons-btn-purchase_another.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-cssspecific-rbx2-tab_white_31h_t1.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/cssspecific/rbx2/tab_white_31h_t1.png",
+        "resolved": "https://web.archive.org/web/20151104175958id_/https://www.roblox.com/images/cssspecific/rbx2/tab_white_31h_t1.png",
+        "capture": "20151104175958",
+        "file": "media/images-cssspecific-rbx2-tab_white_31h_t1.png",
+        "type": null,
+        "status": "existing"
+      },
+      {
+        "key": "images-cssspecific-rbx2-tab_white_31h_t2.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/cssspecific/rbx2/tab_white_31h_t2.png",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/cssspecific/rbx2/tab_white_31h_t2.png",
+        "capture": "20151104175352",
+        "file": "media/images-cssspecific-rbx2-tab_white_31h_t2.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-cssspecific-rbx2-standardBox_01_bkg.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/cssspecific/rbx2/standardBox_01_bkg.png",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/cssspecific/rbx2/standardBox_01_bkg.png",
+        "capture": "20151104175352",
+        "file": "media/images-cssspecific-rbx2-standardBox_01_bkg.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-cssspecific-rbx2-tab_black_33h_t1.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/cssspecific/rbx2/tab_black_33h_t1.png",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/cssspecific/rbx2/tab_black_33h_t1.png",
+        "capture": "20151104175352",
+        "file": "media/images-cssspecific-rbx2-tab_black_33h_t1.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-cssspecific-rbx2-tab_black_33h_t2.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/cssspecific/rbx2/tab_black_33h_t2.png",
+        "resolved": "https://web.archive.org/web/20151104175958id_/https://www.roblox.com/images/cssspecific/rbx2/tab_black_33h_t2.png",
+        "capture": "20151104175958",
+        "file": "media/images-cssspecific-rbx2-tab_black_33h_t2.png",
+        "type": null,
+        "status": "existing"
+      },
+      {
+        "key": "images-spinners-spinner16x16.gif",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/spinners/spinner16x16.gif",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/spinners/spinner16x16.gif",
+        "capture": "20151104175352",
+        "file": "media/images-spinners-spinner16x16.gif",
+        "type": "image/gif",
+        "status": "existing"
+      },
+      {
+        "key": "images-UI-img-check.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/UI/img-check.png",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/UI/img-check.png",
+        "capture": "20151104175352",
+        "file": "media/images-UI-img-check.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-StyleGuide-btn-control-small-tile.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/StyleGuide/btn-control-small-tile.png",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/StyleGuide/btn-control-small-tile.png",
+        "capture": "20151104175352",
+        "file": "media/images-StyleGuide-btn-control-small-tile.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-StyleGuide-btn-control-medium-tile.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/StyleGuide/btn-control-medium-tile.png",
+        "resolved": "https://web.archive.org/web/20151104175958id_/https://www.roblox.com/images/StyleGuide/btn-control-medium-tile.png",
+        "capture": "20151104175958",
+        "file": "media/images-StyleGuide-btn-control-medium-tile.png",
+        "type": null,
+        "status": "existing"
+      },
+      {
+        "key": "images-StyleGuide-btn-control-large-tile.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/StyleGuide/btn-control-large-tile.png",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/StyleGuide/btn-control-large-tile.png",
+        "capture": "20151104175352",
+        "file": "media/images-StyleGuide-btn-control-large-tile.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-StyleGuide-bg-btn-green.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/StyleGuide/bg-btn-green.png",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-green.png",
+        "capture": "20151104175352",
+        "file": "media/images-Buttons-StyleGuide-bg-btn-green.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-StyleGuide-bg-btn-blue.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue.png",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue.png",
+        "capture": "20151104175352",
+        "file": "media/images-Buttons-StyleGuide-bg-btn-blue.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-StyleGuide-bg-btn-gray.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/StyleGuide/bg-btn-gray.png",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-gray.png",
+        "capture": "20151104175352",
+        "file": "media/images-Buttons-StyleGuide-bg-btn-gray.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-StyleGuide-bg-lg-green-play.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/StyleGuide/bg-lg-green-play.png",
+        "resolved": "https://web.archive.org/web/20151104175352id_/http://www.roblox.com/images/Buttons/StyleGuide/bg-lg-green-play.png",
+        "capture": "20151104175352",
+        "file": "media/images-Buttons-StyleGuide-bg-lg-green-play.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-StyleGuide-bg-btn-blue-arrow-md.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue-arrow-md.png",
+        "resolved": "https://web.archive.org/web/20151104175958id_/https://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue-arrow-md.png",
+        "capture": "20151104175958",
+        "file": "media/images-Buttons-StyleGuide-bg-btn-blue-arrow-md.png",
+        "type": null,
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-StyleGuide-bg-btn-gray-arrow-md.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/StyleGuide/bg-btn-gray-arrow-md.png",
+        "resolved": "https://web.archive.org/web/20151104175353id_/http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-gray-arrow-md.png",
+        "capture": "20151104175353",
+        "file": "media/images-Buttons-StyleGuide-bg-btn-gray-arrow-md.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-Arrows-btn-silver-left-27.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/Arrows/btn-silver-left-27.png",
+        "resolved": "https://web.archive.org/web/20151104175353id_/http://www.roblox.com/images/Buttons/Arrows/btn-silver-left-27.png",
+        "capture": "20151104175353",
+        "file": "media/images-Buttons-Arrows-btn-silver-left-27.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-Arrows-btn-silver-right-27.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/Arrows/btn-silver-right-27.png",
+        "resolved": "https://web.archive.org/web/20151104175353id_/http://www.roblox.com/images/Buttons/Arrows/btn-silver-right-27.png",
+        "capture": "20151104175353",
+        "file": "media/images-Buttons-Arrows-btn-silver-right-27.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-buttons-bg-drop_down_btn.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/buttons/bg-drop_down_btn.png",
+        "resolved": "https://web.archive.org/web/20151104175958id_/https://www.roblox.com/images/buttons/bg-drop_down_btn.png",
+        "capture": "20151104175958",
+        "file": "media/images-buttons-bg-drop_down_btn.png",
+        "type": null,
+        "status": "existing"
+      },
+      {
+        "key": "images-BuildPage-btn-gear_sprite_27px.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/BuildPage/btn-gear_sprite_27px.png",
+        "resolved": "https://web.archive.org/web/20151104175353id_/http://www.roblox.com/images/BuildPage/btn-gear_sprite_27px.png",
+        "capture": "20151104175353",
+        "file": "media/images-BuildPage-btn-gear_sprite_27px.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Icons-img-robux.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Icons/img-robux.png",
+        "resolved": "https://web.archive.org/web/20151104175353id_/http://www.roblox.com/images/Icons/img-robux.png",
+        "capture": "20151104175353",
+        "file": "media/images-Icons-img-robux.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Tickets.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Tickets.png",
+        "resolved": "https://web.archive.org/web/20151104175353id_/http://www.roblox.com/images/Tickets.png",
+        "capture": "20151104175353",
+        "file": "media/images-Tickets.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-questionmark-12x12.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Buttons/questionmark-12x12.png",
+        "resolved": "https://web.archive.org/web/20151104175353id_/http://www.roblox.com/images/Buttons/questionmark-12x12.png",
+        "capture": "20151104175353",
+        "file": "media/images-Buttons-questionmark-12x12.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-GamesPage-arrow_left.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/GamesPage/arrow_left.png",
+        "resolved": "https://web.archive.org/web/20151104175353id_/http://www.roblox.com/images/GamesPage/arrow_left.png",
+        "capture": "20151104175353",
+        "file": "media/images-GamesPage-arrow_left.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-GamesPage-arrow_right.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/GamesPage/arrow_right.png",
+        "resolved": "https://web.archive.org/web/20151104175353id_/http://www.roblox.com/images/GamesPage/arrow_right.png",
+        "capture": "20151104175353",
+        "file": "media/images-GamesPage-arrow_right.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "-v7-toadOcfmlt9b38dHJxOBGNbE_oMaV8t2eFeISPpzbdE.woff",
+        "page": "login",
+        "role": "css",
+        "original": "https://themes.googleusercontent.com/static/fonts/sourcesanspro/v7/toadOcfmlt9b38dHJxOBGNbE_oMaV8t2eFeISPpzbdE.woff",
+        "resolved": "https://web.archive.org/web/20151104175353id_/http://themes.googleusercontent.com/static/fonts/sourcesanspro/v7/toadOcfmlt9b38dHJxOBGNbE_oMaV8t2eFeISPpzbdE.woff",
+        "capture": "20151104175353",
+        "file": "media/-v7-toadOcfmlt9b38dHJxOBGNbE_oMaV8t2eFeISPpzbdE.woff",
+        "type": "font/woff",
+        "status": "existing"
+      },
+      {
+        "key": "-v5-ODelI1aHBYDBqgeIAH2zlBM0YzuT7MdOe03otPbuUS0.woff",
+        "page": "login",
+        "role": "css",
+        "original": "https://themes.googleusercontent.com/static/fonts/sourcesanspro/v5/ODelI1aHBYDBqgeIAH2zlBM0YzuT7MdOe03otPbuUS0.woff",
+        "resolved": "https://web.archive.org/web/20151104175958id_/https://themes.googleusercontent.com/static/fonts/sourcesanspro/v5/ODelI1aHBYDBqgeIAH2zlBM0YzuT7MdOe03otPbuUS0.woff",
+        "capture": "20151104175958",
+        "file": "media/-v5-ODelI1aHBYDBqgeIAH2zlBM0YzuT7MdOe03otPbuUS0.woff",
+        "type": null,
+        "status": "existing"
+      },
+      {
+        "key": "-v5-toadOcfmlt9b38dHJxOBGJ6-ys_j0H4QL65VLqzI3wI.woff",
+        "page": "login",
+        "role": "css",
+        "original": "https://themes.googleusercontent.com/static/fonts/sourcesanspro/v5/toadOcfmlt9b38dHJxOBGJ6-ys_j0H4QL65VLqzI3wI.woff",
+        "resolved": "https://web.archive.org/web/20151104175353id_/http://themes.googleusercontent.com/static/fonts/sourcesanspro/v5/toadOcfmlt9b38dHJxOBGJ6-ys_j0H4QL65VLqzI3wI.woff",
+        "capture": "20151104175353",
+        "file": "media/-v5-toadOcfmlt9b38dHJxOBGJ6-ys_j0H4QL65VLqzI3wI.woff",
+        "type": "font/woff",
+        "status": "existing"
+      },
+      {
+        "key": "-v5-toadOcfmlt9b38dHJxOBGFkQc6VGVFSmCnC_l7QZG60.woff",
+        "page": "login",
+        "role": "css",
+        "original": "https://themes.googleusercontent.com/static/fonts/sourcesanspro/v5/toadOcfmlt9b38dHJxOBGFkQc6VGVFSmCnC_l7QZG60.woff",
+        "resolved": "https://web.archive.org/web/20151104175353id_/http://themes.googleusercontent.com/static/fonts/sourcesanspro/v5/toadOcfmlt9b38dHJxOBGFkQc6VGVFSmCnC_l7QZG60.woff",
+        "capture": "20151104175353",
+        "file": "media/-v5-toadOcfmlt9b38dHJxOBGFkQc6VGVFSmCnC_l7QZG60.woff",
+        "type": "font/woff",
+        "status": "existing"
+      },
+      {
+        "key": "images-Upgrades-Purchase-icon_downarrow.svg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Upgrades/Purchase/icon_downarrow.svg",
+        "resolved": "https://web.archive.org/web/20151104175354id_/http://www.roblox.com/images/Upgrades/Purchase/icon_downarrow.svg",
+        "capture": "20151104175354",
+        "file": "media/images-Upgrades-Purchase-icon_downarrow.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-Upgrades-Purchase-icon_downarrow_on.svg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Upgrades/Purchase/icon_downarrow_on.svg",
+        "resolved": "https://web.archive.org/web/20151104175354id_/http://www.roblox.com/images/Upgrades/Purchase/icon_downarrow_on.svg",
+        "capture": "20151104175354",
+        "file": "media/images-Upgrades-Purchase-icon_downarrow_on.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-facebook.svg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/NextStyleGuide/facebook.svg",
+        "resolved": "https://web.archive.org/web/20151104193537id_/https://www.roblox.com/images/NextStyleGuide/facebook.svg",
+        "capture": "20151104193537",
+        "file": "media/images-NextStyleGuide-facebook.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-Icons-thumbs_up.png",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Icons/thumbs_up.png",
+        "resolved": "https://web.archive.org/web/20151104183651id_/http://www.roblox.com/images/Icons/thumbs_up.png",
+        "capture": "20151104183651",
+        "file": "media/images-Icons-thumbs_up.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-navigation.svg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/NextStyleGuide/navigation.svg",
+        "resolved": "https://web.archive.org/web/20151104175353id_/http://www.roblox.com/images/NextStyleGuide/navigation.svg",
+        "capture": "20151104175353",
+        "file": "media/images-NextStyleGuide-navigation.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-generic_07072015.svg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/NextStyleGuide/generic_07072015.svg",
+        "resolved": "https://web.archive.org/web/20151104175958id_/https://www.roblox.com/images/NextStyleGuide/generic_07072015.svg",
+        "capture": "20151104175958",
+        "file": "media/images-NextStyleGuide-generic_07072015.svg",
+        "type": null,
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-games.svg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/NextStyleGuide/games.svg",
+        "resolved": "https://web.archive.org/web/20151104175354id_/http://www.roblox.com/images/NextStyleGuide/games.svg",
+        "capture": "20151104175354",
+        "file": "media/images-NextStyleGuide-games.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-Badges-badges.svg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Badges/badges.svg",
+        "resolved": "https://web.archive.org/web/20151104175354id_/http://www.roblox.com/images/Badges/badges.svg",
+        "capture": "20151104175354",
+        "file": "media/images-Badges-badges.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-creation.svg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/NextStyleGuide/creation.svg",
+        "resolved": "https://web.archive.org/web/20151104175354id_/http://www.roblox.com/images/NextStyleGuide/creation.svg",
+        "capture": "20151104175354",
+        "file": "media/images-NextStyleGuide-creation.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-social.svg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/NextStyleGuide/social.svg",
+        "resolved": "https://web.archive.org/web/20151104175958id_/https://www.roblox.com/images/NextStyleGuide/social.svg",
+        "capture": "20151104175958",
+        "file": "media/images-NextStyleGuide-social.svg",
+        "type": null,
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-branded.svg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/NextStyleGuide/branded.svg",
+        "resolved": "https://web.archive.org/web/20151104175354id_/http://www.roblox.com/images/NextStyleGuide/branded.svg",
+        "capture": "20151104175354",
+        "file": "media/images-NextStyleGuide-branded.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-bc.svg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/NextStyleGuide/bc.svg",
+        "resolved": "https://web.archive.org/web/20151104175354id_/http://www.roblox.com/images/NextStyleGuide/bc.svg",
+        "capture": "20151104175354",
+        "file": "media/images-NextStyleGuide-bc.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-negative.svg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/NextStyleGuide/negative.svg",
+        "resolved": "https://web.archive.org/web/20150727152854id_/http://www.roblox.com/images/NextStyleGuide/negative.svg",
+        "capture": "20150727152854",
+        "file": "media/images-NextStyleGuide-negative.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-Games-stars.svg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Games/stars.svg",
+        "resolved": "https://web.archive.org/web/20151104175354id_/http://www.roblox.com/images/Games/stars.svg",
+        "capture": "20151104175354",
+        "file": "media/images-Games-stars.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-Icons-thumbs.svg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/Icons/thumbs.svg",
+        "resolved": "https://web.archive.org/web/20151104175958id_/https://www.roblox.com/images/Icons/thumbs.svg",
+        "capture": "20151104175958",
+        "file": "media/images-Icons-thumbs.svg",
+        "type": null,
+        "status": "existing"
+      },
+      {
+        "key": "images-AssetIcons-icon_labels.svg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/AssetIcons/icon_labels.svg",
+        "resolved": "https://web.archive.org/web/20151104175354id_/http://www.roblox.com/images/AssetIcons/icon_labels.svg",
+        "capture": "20151104175354",
+        "file": "media/images-AssetIcons-icon_labels.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-logo_R_30X30.svg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/NextStyleGuide/logo_R_30X30.svg",
+        "resolved": "https://web.archive.org/web/20151104175958id_/https://www.roblox.com/images/NextStyleGuide/logo_R_30X30.svg",
+        "capture": "20151104175958",
+        "file": "media/images-NextStyleGuide-logo_R_30X30.svg",
+        "type": null,
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-logo_ROBLOX_120x30.svg",
+        "page": "login",
+        "role": "css",
+        "original": "https://www.roblox.com/images/NextStyleGuide/logo_ROBLOX_120x30.svg",
+        "resolved": "https://web.archive.org/web/20151104175355id_/http://www.roblox.com/images/NextStyleGuide/logo_ROBLOX_120x30.svg",
+        "capture": "20151104175355",
+        "file": "media/images-NextStyleGuide-logo_ROBLOX_120x30.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "v9-toadOcfmlt9b38dHJxOBGD_j0nMiB9fPhg_k1wdK2h0.woff2",
+        "page": "register",
+        "role": "css",
+        "original": "http://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGD_j0nMiB9fPhg_k1wdK2h0.woff2",
+        "resolved": "https://web.archive.org/web/20150917131324id_/http://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGD_j0nMiB9fPhg_k1wdK2h0.woff2",
+        "capture": "20150917131324",
+        "file": "media/v9-toadOcfmlt9b38dHJxOBGD_j0nMiB9fPhg_k1wdK2h0.woff2",
+        "type": "font/woff2",
+        "status": "existing"
+      },
+      {
+        "key": "v9-toadOcfmlt9b38dHJxOBGDRVvBvQIc1z78c__uoBcyI.woff2",
+        "page": "register",
+        "role": "css",
+        "original": "http://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGDRVvBvQIc1z78c__uoBcyI.woff2",
+        "resolved": "https://web.archive.org/web/20150916175415id_/http://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGDRVvBvQIc1z78c__uoBcyI.woff2",
+        "capture": "20150916175415",
+        "file": "media/v9-toadOcfmlt9b38dHJxOBGDRVvBvQIc1z78c__uoBcyI.woff2",
+        "type": "font/woff2",
+        "status": "existing"
+      },
+      {
+        "key": "v9-toadOcfmlt9b38dHJxOBGOode0-EuMkY--TSyExeINg.woff2",
+        "page": "register",
+        "role": "css",
+        "original": "http://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGOode0-EuMkY--TSyExeINg.woff2",
+        "resolved": "https://web.archive.org/web/20150916215719id_/http://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGOode0-EuMkY--TSyExeINg.woff2",
+        "capture": "20150916215719",
+        "file": "media/v9-toadOcfmlt9b38dHJxOBGOode0-EuMkY--TSyExeINg.woff2",
+        "type": "font/woff2",
+        "status": "existing"
+      },
+      {
+        "key": "v9-ODelI1aHBYDBqgeIAH2zlNOAHFN6BivSraYkjhveRHY.woff2",
+        "page": "register",
+        "role": "css",
+        "original": "http://fonts.gstatic.com/s/sourcesanspro/v9/ODelI1aHBYDBqgeIAH2zlNOAHFN6BivSraYkjhveRHY.woff2",
+        "resolved": "https://web.archive.org/web/20150916200111id_/https://fonts.gstatic.com/s/sourcesanspro/v9/ODelI1aHBYDBqgeIAH2zlNOAHFN6BivSraYkjhveRHY.woff2",
+        "capture": "20150916200111",
+        "file": "media/v9-ODelI1aHBYDBqgeIAH2zlNOAHFN6BivSraYkjhveRHY.woff2",
+        "type": "font/woff2",
+        "status": "existing"
+      },
+      {
+        "key": "v9-ODelI1aHBYDBqgeIAH2zlC2Q8seG17bfDXYR_jUsrzg.woff2",
+        "page": "register",
+        "role": "css",
+        "original": "http://fonts.gstatic.com/s/sourcesanspro/v9/ODelI1aHBYDBqgeIAH2zlC2Q8seG17bfDXYR_jUsrzg.woff2",
+        "resolved": "https://web.archive.org/web/20150916200110id_/https://fonts.gstatic.com/s/sourcesanspro/v9/ODelI1aHBYDBqgeIAH2zlC2Q8seG17bfDXYR_jUsrzg.woff2",
+        "capture": "20150916200110",
+        "file": "media/v9-ODelI1aHBYDBqgeIAH2zlC2Q8seG17bfDXYR_jUsrzg.woff2",
+        "type": "font/woff2",
+        "status": "existing"
+      },
+      {
+        "key": "v9-ODelI1aHBYDBqgeIAH2zlNV_2ngZ8dMf8fLgjYEouxg.woff2",
+        "page": "register",
+        "role": "css",
+        "original": "http://fonts.gstatic.com/s/sourcesanspro/v9/ODelI1aHBYDBqgeIAH2zlNV_2ngZ8dMf8fLgjYEouxg.woff2",
+        "resolved": "https://web.archive.org/web/20150916214752id_/https://fonts.gstatic.com/s/sourcesanspro/v9/ODelI1aHBYDBqgeIAH2zlNV_2ngZ8dMf8fLgjYEouxg.woff2",
+        "capture": "20150916214752",
+        "file": "media/v9-ODelI1aHBYDBqgeIAH2zlNV_2ngZ8dMf8fLgjYEouxg.woff2",
+        "type": "font/woff2",
+        "status": "existing"
+      },
+      {
+        "key": "v9-toadOcfmlt9b38dHJxOBGClYwVOhDRq2vbpGRTZ7bbs.woff2",
+        "page": "register",
+        "role": "css",
+        "original": "http://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGClYwVOhDRq2vbpGRTZ7bbs.woff2",
+        "resolved": "https://web.archive.org/web/20150916164221id_/http://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGClYwVOhDRq2vbpGRTZ7bbs.woff2",
+        "capture": "20150916164221",
+        "file": "media/v9-toadOcfmlt9b38dHJxOBGClYwVOhDRq2vbpGRTZ7bbs.woff2",
+        "type": "font/woff2",
+        "status": "existing"
+      },
+      {
+        "key": "v9-toadOcfmlt9b38dHJxOBGFKFh1TDTPrUZWzVp6FtpG8.woff2",
+        "page": "register",
+        "role": "css",
+        "original": "http://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGFKFh1TDTPrUZWzVp6FtpG8.woff2",
+        "resolved": "https://web.archive.org/web/20150916175415id_/http://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGFKFh1TDTPrUZWzVp6FtpG8.woff2",
+        "capture": "20150916175415",
+        "file": "media/v9-toadOcfmlt9b38dHJxOBGFKFh1TDTPrUZWzVp6FtpG8.woff2",
+        "type": "font/woff2",
+        "status": "existing"
+      },
+      {
+        "key": "v9-toadOcfmlt9b38dHJxOBGCOFnW3Jk0f09zW_Yln67Ac.woff2",
+        "page": "register",
+        "role": "css",
+        "original": "http://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGCOFnW3Jk0f09zW_Yln67Ac.woff2",
+        "resolved": "https://web.archive.org/web/20150916220410id_/http://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGCOFnW3Jk0f09zW_Yln67Ac.woff2",
+        "capture": "20150916220410",
+        "file": "media/v9-toadOcfmlt9b38dHJxOBGCOFnW3Jk0f09zW_Yln67Ac.woff2",
+        "type": "font/woff2",
+        "status": "existing"
+      },
+      {
+        "key": "v9-toadOcfmlt9b38dHJxOBGDovqjS_dXPZszO_XltPdNg.woff2",
+        "page": "register",
+        "role": "css",
+        "original": "http://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGDovqjS_dXPZszO_XltPdNg.woff2",
+        "resolved": "https://web.archive.org/web/20150916200111id_/https://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGDovqjS_dXPZszO_XltPdNg.woff2",
+        "capture": "20150916200111",
+        "file": "media/v9-toadOcfmlt9b38dHJxOBGDovqjS_dXPZszO_XltPdNg.woff2",
+        "type": "font/woff2",
+        "status": "existing"
+      },
+      {
+        "key": "v9-toadOcfmlt9b38dHJxOBGFxe-GPfKKFmiXaJ_Q0GFr8.woff2",
+        "page": "register",
+        "role": "css",
+        "original": "http://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGFxe-GPfKKFmiXaJ_Q0GFr8.woff2",
+        "resolved": "https://web.archive.org/web/20150916200109id_/https://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGFxe-GPfKKFmiXaJ_Q0GFr8.woff2",
+        "capture": "20150916200109",
+        "file": "media/v9-toadOcfmlt9b38dHJxOBGFxe-GPfKKFmiXaJ_Q0GFr8.woff2",
+        "type": "font/woff2",
+        "status": "existing"
+      },
+      {
+        "key": "v9-toadOcfmlt9b38dHJxOBGEo0As1BFRXtCDhS66znb_k.woff2",
+        "page": "register",
+        "role": "css",
+        "original": "http://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGEo0As1BFRXtCDhS66znb_k.woff2",
+        "resolved": "https://web.archive.org/web/20150916214753id_/https://fonts.gstatic.com/s/sourcesanspro/v9/toadOcfmlt9b38dHJxOBGEo0As1BFRXtCDhS66znb_k.woff2",
+        "capture": "20150916214753",
+        "file": "media/v9-toadOcfmlt9b38dHJxOBGEo0As1BFRXtCDhS66znb_k.woff2",
+        "type": "font/woff2",
+        "status": "existing"
+      },
+      {
+        "key": "images-Upgrades-Purchase-icon_downarrow.svg",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/Upgrades/Purchase/icon_downarrow.svg",
+        "resolved": "https://web.archive.org/web/20150914225901id_/http://www.roblox.com/images/Upgrades/Purchase/icon_downarrow.svg",
+        "capture": "20150914225901",
+        "file": "media/images-Upgrades-Purchase-icon_downarrow.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-Upgrades-Purchase-icon_downarrow_on.svg",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/Upgrades/Purchase/icon_downarrow_on.svg",
+        "resolved": "https://web.archive.org/web/20150905135451id_/http://www.roblox.com/images/Upgrades/Purchase/icon_downarrow_on.svg",
+        "capture": "20150905135451",
+        "file": "media/images-Upgrades-Purchase-icon_downarrow_on.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-navigation.svg",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/NextStyleGuide/navigation.svg",
+        "resolved": "https://web.archive.org/web/20150916233252id_/http://www.roblox.com/images/NextStyleGuide/navigation.svg",
+        "capture": "20150916233252",
+        "file": "media/images-NextStyleGuide-navigation.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-generic_07072015.svg",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/NextStyleGuide/generic_07072015.svg",
+        "resolved": "https://web.archive.org/web/20150916234850id_/http://www.roblox.com/images/NextStyleGuide/generic_07072015.svg",
+        "capture": "20150916234850",
+        "file": "media/images-NextStyleGuide-generic_07072015.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-games.svg",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/NextStyleGuide/games.svg",
+        "resolved": "https://web.archive.org/web/20150916181249id_/http://www.roblox.com/images/NextStyleGuide/games.svg",
+        "capture": "20150916181249",
+        "file": "media/images-NextStyleGuide-games.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-creation.svg",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/NextStyleGuide/creation.svg",
+        "resolved": "https://web.archive.org/web/20150905145331id_/http://www.roblox.com/images/NextStyleGuide/creation.svg",
+        "capture": "20150905145331",
+        "file": "media/images-NextStyleGuide-creation.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-social.svg",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/NextStyleGuide/social.svg",
+        "resolved": "https://web.archive.org/web/20150909201404id_/http://www.roblox.com/images/NextStyleGuide/social.svg",
+        "capture": "20150909201404",
+        "file": "media/images-NextStyleGuide-social.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-branded.svg",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/NextStyleGuide/branded.svg",
+        "resolved": "https://web.archive.org/web/20150916181252id_/http://www.roblox.com/images/NextStyleGuide/branded.svg",
+        "capture": "20150916181252",
+        "file": "media/images-NextStyleGuide-branded.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-bc.svg",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/NextStyleGuide/bc.svg",
+        "resolved": "https://web.archive.org/web/20150917031100id_/http://www.roblox.com/images/NextStyleGuide/bc.svg",
+        "capture": "20150917031100",
+        "file": "media/images-NextStyleGuide-bc.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-NextStyleGuide-negative.svg",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/NextStyleGuide/negative.svg",
+        "resolved": "https://web.archive.org/web/20150925085133id_/http://www.roblox.com/images/NextStyleGuide/negative.svg",
+        "capture": "20150925085133",
+        "file": "media/images-NextStyleGuide-negative.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-Games-stars.svg",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/Games/stars.svg",
+        "resolved": "https://web.archive.org/web/20150905132901id_/http://www.roblox.com/images/Games/stars.svg",
+        "capture": "20150905132901",
+        "file": "media/images-Games-stars.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-Icons-thumbs.svg",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/Icons/thumbs.svg",
+        "resolved": "https://web.archive.org/web/20150916181254id_/http://www.roblox.com/images/Icons/thumbs.svg",
+        "capture": "20150916181254",
+        "file": "media/images-Icons-thumbs.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-AssetIcons-icon_labels.svg",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/AssetIcons/icon_labels.svg",
+        "resolved": "https://web.archive.org/web/20150905150650id_/http://www.roblox.com/images/AssetIcons/icon_labels.svg",
+        "capture": "20150905150650",
+        "file": "media/images-AssetIcons-icon_labels.svg",
+        "type": "image/svg+xml",
+        "status": "existing"
+      },
+      {
+        "key": "images-LanguageChangeInstructions.jpg",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/LanguageChangeInstructions.jpg",
+        "resolved": "https://web.archive.org/web/20150905134326id_/http://www.roblox.com/images/LanguageChangeInstructions.jpg",
+        "capture": "20150905134326",
+        "file": "media/images-LanguageChangeInstructions.jpg",
+        "type": "image/jpeg",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-btn-x.png",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/Buttons/btn-x.png",
+        "resolved": "https://web.archive.org/web/20150905135847id_/http://www.roblox.com/images/Buttons/btn-x.png",
+        "capture": "20150905135847",
+        "file": "media/images-Buttons-btn-x.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-StyleGuide-bg-btn-blue.png",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue.png",
+        "resolved": "https://web.archive.org/web/20150917030529id_/https://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue.png",
+        "capture": "20150917030529",
+        "file": "media/images-Buttons-StyleGuide-bg-btn-blue.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-StyleGuide-bg-btn-gray.png",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-gray.png",
+        "resolved": "https://web.archive.org/web/20150917030529id_/https://www.roblox.com/images/Buttons/StyleGuide/bg-btn-gray.png",
+        "capture": "20150917030529",
+        "file": "media/images-Buttons-StyleGuide-bg-btn-gray.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-StyleGuide-bg-btn-green.png",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-green.png",
+        "resolved": "https://web.archive.org/web/20150916233252id_/http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-green.png",
+        "capture": "20150916233252",
+        "file": "media/images-Buttons-StyleGuide-bg-btn-green.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-cssspecific-rbx2-head_infobox_icons.png",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/cssspecific/rbx2/head_infobox_icons.png",
+        "resolved": "https://web.archive.org/web/20150905150654id_/http://www.roblox.com/images/cssspecific/rbx2/head_infobox_icons.png",
+        "capture": "20150905150654",
+        "file": "media/images-cssspecific-rbx2-head_infobox_icons.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Icons-thumbs_up.png",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/Icons/thumbs_up.png",
+        "resolved": "https://web.archive.org/web/20150921235801id_/http://www.roblox.com/images/Icons/thumbs_up.png",
+        "capture": "20150921235801",
+        "file": "media/images-Icons-thumbs_up.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-btn_blue_ok_l.png",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/Buttons/btn_blue_ok_l.png",
+        "resolved": "https://web.archive.org/web/20150921235801id_/http://www.roblox.com/images/Buttons/btn_blue_ok_l.png",
+        "capture": "20150921235801",
+        "file": "media/images-Buttons-btn_blue_ok_l.png",
+        "type": "image/png",
+        "status": "existing"
+      },
+      {
+        "key": "images-Buttons-closeBtnCircle_35h.png",
+        "page": "register",
+        "role": "css",
+        "original": "http://www.roblox.com/images/Buttons/closeBtnCircle_35h.png",
+        "resolved": "https://web.archive.org/web/20150905134051id_/http://www.roblox.com/images/Buttons/closeBtnCircle_35h.png",
+        "capture": "20150905134051",
+        "file": "media/images-Buttons-closeBtnCircle_35h.png",
+        "type": "image/png",
+        "status": "existing"
+      }
+    ],
+    "gaps": [
+      "The login capture has data-is-captcha-on=\"False\"; no 2015 login capture with the captcha challenge markup exists in the index, so that state is not reconstructed.",
+      "The login failure destination /NewLogin?failureReason=3 was never captured; no failure copy or placement is invented. The application renders its own existing sign-in message inside the captured login panel and records it as an adaptation.",
+      "The February 28 recovery request body is preserved in references/early-2015-authenticated, and since November 14, 2026 its linked page CSS too (manifest.json, reset-20150228-page___b020e2e0…); its main CSS is the game page's main___7634deb0. /2015/auth-reset.css follows those sheets: the login page sheet's leanbase body, heading, paragraph, link and table rules it had carried are gone. The emailed-link form remains unrecovered (references/auth-2014/2014-search-log.md, November 14, 2026 searches) and is a local adaptation in the request's look.",
+      "The registration page reCAPTCHA exists only as a hidden Angular container with an external script; no capture shows a visible challenge, so no challenge is reconstructed.",
+      "The July signed-out root is the accepted registration presentation. The /account/signupredir response itself has no accepted pre-August capture."
+    ]
+  },
+  "2015F": {
+    "label": "Early-2015 (February 28, 2015) sources",
+    "sources": [
+      {
+        "key": "login",
+        "original": "https://www.roblox.com/NewLogin",
+        "requested": "https://web.archive.org/web/20150303015140id_/https://www.roblox.com/NewLogin",
+        "resolved": "https://web.archive.org/web/20150303015140id_/https://www.roblox.com/NewLogin",
+        "stamp": "20150303015140",
+        "file": "login-20150303015140.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "styles": [
+          {
+            "original": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d4fb15b209d6a20b849efc935d22e215_m.css",
+            "requested": "https://web.archive.org/web/20150303015140id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d4fb15b209d6a20b849efc935d22e215_m.css",
+            "resolved": "https://web.archive.org/web/20150303015141id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d4fb15b209d6a20b849efc935d22e215_m.css",
+            "resolvedTimestamp": "20150303015141",
+            "file": "login-style-0.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9de12086c673cda861e989db4f6a22cf_m.css",
+            "requested": "https://web.archive.org/web/20150303015140id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9de12086c673cda861e989db4f6a22cf_m.css",
+            "resolved": "https://web.archive.org/web/20150303015142id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9de12086c673cda861e989db4f6a22cf_m.css",
+            "resolvedTimestamp": "20150303015142",
+            "file": "login-style-1.source.css",
+            "contentType": "text/css"
+          }
+        ]
+      },
+      {
+        "key": "register",
+        "original": "http://www.roblox.com:80/",
+        "requested": "https://web.archive.org/web/20150228005402id_/http://www.roblox.com:80/",
+        "resolved": "https://web.archive.org/web/20150228005402id_/http://www.roblox.com:80/",
+        "stamp": "20150228005402",
+        "file": "register-20150228005402.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "styles": [
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=leanbase___71f465fc3508bdea4bb0caae519e9836_m.css",
+            "requested": "https://web.archive.org/web/20150228005402id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=leanbase___71f465fc3508bdea4bb0caae519e9836_m.css",
+            "resolved": "https://web.archive.org/web/20150227214702id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=leanbase___71f465fc3508bdea4bb0caae519e9836_m.css",
+            "resolvedTimestamp": "20150227214702",
+            "file": "register-style-0.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___2313bed085b31b903bf93fdca6e4f1a7_m.css",
+            "requested": "https://web.archive.org/web/20150228005402id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___2313bed085b31b903bf93fdca6e4f1a7_m.css",
+            "resolved": "https://web.archive.org/web/20150227214702id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___2313bed085b31b903bf93fdca6e4f1a7_m.css",
+            "resolvedTimestamp": "20150227214702",
+            "file": "register-style-1.source.css",
+            "contentType": "text/css"
+          }
+        ]
+      },
+      {
+        "key": "login-20150208",
+        "original": "https://www.roblox.com/NewLogin",
+        "resolved": "https://web.archive.org/web/20150208004256id_/https://www.roblox.com/NewLogin",
+        "stamp": "20150208004256",
+        "file": "login-20150208004256.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "styles": [
+          {
+            "key": "main",
+            "original": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___cf93d63f7f493ce04b4cf71d1a81a082_m.css",
+            "resolved": "https://web.archive.org/web/20150208013436id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___cf93d63f7f493ce04b4cf71d1a81a082_m.css",
+            "resolvedTimestamp": "20150208013436",
+            "file": "login-20150208-main___cf93d63f7f493ce04b4cf71d1a81a082_m.css",
+            "contentType": "text/css"
+          },
+          {
+            "key": "page",
+            "original": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b24f32363a56492a578b10900f8d7458_m.css",
+            "resolved": "https://web.archive.org/web/20150207234013id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b24f32363a56492a578b10900f8d7458_m.css",
+            "resolvedTimestamp": "20150207234013",
+            "file": "login-20150208-page___b24f32363a56492a578b10900f8d7458_m.css",
+            "contentType": "text/css"
+          }
+        ],
+        "inline": {
+          "file": "login-20150208-inline.source.css",
+          "source": "https://www.roblox.com/NewLogin"
+        },
+        "note": "In-window February 8, 2015 login. The March 3 capture above is outside the window. Served since September 24, 2026; its stylesheet keeps the R-icon header logo below 1480px."
+      }
+    ]
+  },
+  "archive-notes/archive-auth-2015": {
+    "archive": "src/lib/archives/archive-auth-2015.json, removed after commit 13dc011fa",
+    "notes": [
+      {
+        "field": "label",
+        "text": "Early-2015 authentication: February 8, 2015 login, February 28, 2015 registration and password recovery body"
+      },
+      {
+        "field": "captures.login.label",
+        "text": "2015F · February 8, 2015 login"
+      },
+      {
+        "field": "captures.register.label",
+        "text": "2015F · February 28, 2015 signed-out registration landing"
+      },
+      {
+        "field": "captures.reset.label",
+        "text": "February 28, 2015 password recovery body"
+      },
+      {
+        "field": "captures.reset.role",
+        "text": "reset-request-captured-body"
+      },
+      {
+        "field": "captures.reset.donor",
+        "text": "login frame/CSS only"
+      },
+      {
+        "field": "captures.reset.capture",
+        "text": "20150228155555"
+      },
+      {
+        "field": "captures.reset.manifest",
+        "text": "references/early-2015-authenticated/manifest.json"
+      },
+      {
+        "field": "adaptations[0]",
+        "text": "Archived scripts, event attributes, tracking, client plumbing and the installer dialogs are removed; Rewind never executes archived code. The Facebook login and Play as Guest controls stay visible as unavailable controls."
+      },
+      {
+        "field": "adaptations[1]",
+        "text": "The footer corporate, blog, support, privacy and terms destinations resolve to the local dated pages. Remaining unimplemented destinations (currency purchase, mobile downloads and deep article or post links) are inactive with an explanatory title; no link points at web.archive.org or any other archive."
+      },
+      {
+        "field": "adaptations[2]",
+        "text": "The login panel carries an application error region after the captured credentials table because no 2015 failure capture exists. Its copy belongs to the local authentication flow, not to the source."
+      },
+      {
+        "field": "adaptations[3]",
+        "text": "The registration page is the February 28, 2015 signed-out root response from the Wayback Machine, with its Landing.css page sheet. As in the source, sign-up asks for no email and has Confirm Password (\"Passwords don't match\"); an email is added later from My Account. The sign-up controller behavior is restated locally: 31 days, the current year back 100 years, gender selection, per-field has-error/has-success states and the AnimatedSignupFormValidator messages; the password minimum is June 2014's 6 characters, and the placeholder keeps the source's wording. Birthday and gender are required as in the source but are not stored."
+      },
+      {
+        "field": "adaptations[4]",
+        "text": "The February 28 Common Crawl response supplies the recovery body, labels and action copy. The July login supplies the frame and CSS; complete February pixel identity is not claimed. ASP.NET links become keyboard-accessible submit buttons; reset/reminder mail uses local accounts and generic confirmation copy."
+      }
+    ]
+  }
+}

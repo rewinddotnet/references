@@ -1,0 +1,61 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Preserved currency dialog opened outside its page container</title></head><body><form><div id="TradeCurrencyModal" class="PurchaseModal text" style="display:block;position:fixed;left:50%;top:50%;transform:translate(-50%,-50%)">
+        <div class="titleBar" style="text-align:center">Trade Currency</div>
+        <div class="PurchaseModalBody">
+            <div class="PurchaseModalMessage" style="height:auto;">
+                <div class="validation-summary-errors" style="display:none">
+                    Market Orders must be at least <span class="tickets">20</span>.
+                </div>
+                <div class="CurrencyTradeDetails">
+                    <div class="CurrencyTradeDetail">
+                        <span class="form-label">Trade Type: </span>
+                        <span class="MarketOrderRadioButton"><input id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_MarketOrderRadioButton" type="radio" name="ctl00$ctl00$cphRoblox$cphMyRobloxContent$ctl00$OrderType" value="MarketOrderRadioButton"><label for="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_MarketOrderRadioButton">Market Order</label></span>
+                        <span class="info-tool-tip tooltip" title="A market order is a buy or sell order to be executed immediately at current market prices. As long as there are willing sellers and buyers, a market order will be filled.">&nbsp;</span>
+                            
+                        <span class="LimitOrderRadioButton"><input id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_LimitOrderRadioButton" type="radio" name="ctl00$ctl00$cphRoblox$cphMyRobloxContent$ctl00$OrderType" value="LimitOrderRadioButton" checked="checked"><label for="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_LimitOrderRadioButton">Limit Order</label></span>
+                        <span class="info-tool-tip tooltip" title="A limit order is an order to buy at no more (or sell at no less) than a specific price. This gives you some control over the price at which the trade is executed, but may prevent the order from being executed.">&nbsp;</span>
+                    </div>
+                    <div class="CurrencyTradeDetail">
+                        <span class="form-label">What I'll give:</span>
+                        <input name="ctl00$ctl00$cphRoblox$cphMyRobloxContent$ctl00$HaveAmountTextBoxRestyle" type="text" maxlength="9" id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_HaveAmountTextBoxRestyle" tabindex="1" class="TradeBox HaveAmountTextBox text-box text-box-medium" autocomplete="off">
+                        <select name="ctl00$ctl00$cphRoblox$cphMyRobloxContent$ctl00$HaveCurrencyDropDownList" id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_HaveCurrencyDropDownList" class="HaveCurrencyDropDownList form-select">
+	<option value="Tickets">Tickets</option>
+	<option value="Robux">Robux</option>
+
+</select>
+                        <span id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_HaveAmountRequiredFieldValidatorRestyle" class="HaveAmountRequiredFieldValidator" style="color:Red;display:none;"></span>
+                        <span id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_HaveAmountRangeValidatorRestyle" style="color:Red;visibility:hidden;"></span>&nbsp;
+                    </div>
+                    <div id="LimitOrder" class="CurrencyTradeDetail" style="">
+                        <span class="form-label">What I want:</span>
+                        <input name="ctl00$ctl00$cphRoblox$cphMyRobloxContent$ctl00$WantAmountTextBox" type="text" maxlength="9" id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_WantAmountTextBox" tabindex="2" class="TradeBox WantAmountTextBox text-box text-box-medium" autocomplete="off">
+                            <span id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_WantAmountRequiredFieldValidatorRestyle" class="WantAmountRequiredFieldValidator" style="color:Red;display:none;">!</span>
+                        &nbsp;
+                        <select name="ctl00$ctl00$cphRoblox$cphMyRobloxContent$ctl00$WantCurrencyDropDownList" id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_WantCurrencyDropDownList" class="WantCurrencyDropDownList form-select">
+	<option value="Robux">Robux</option>
+	<option value="Tickets">Tickets</option>
+
+</select>
+                    </div>
+                    <div id="SplitTrades" class="CurrencyTradeDetail" style="">
+                        <span class="form-label">Allow Split Trades: </span>
+                        <input id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_AllowSplitTradesCheckBox" type="checkbox" name="ctl00$ctl00$cphRoblox$cphMyRobloxContent$ctl00$AllowSplitTradesCheckBox" checked="checked" tabindex="3">
+                    </div>
+                    <div id="MarketOrder" class="CurrencyTradeDetail" style="display: none;">
+                        <span class="form-label">What I'll get:</span>
+                        <span id="EstimatedTrade"></span><span class="estimated invisible">&nbsp;(estimated)</span>
+                    </div>
+                </div>
+                                        
+            </div>
+            <div class="PurchaseModalButtonContainer">
+                <a id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_ctl00_SubmitTradeButton" tabindex="4" class="btn-medium btn-primary translate">Trade<span class="btn-text">Trade</span></a>&nbsp;
+                <a class="btn-medium btn-negative">
+                    Cancel
+                    <span class="btn-text">Cancel</span>
+                </a>
+            </div>
+            <div class="PurchaseModalFooter">
+                Your money will be held for safe-keeping until either the trade executes or you cancel your position.
+            </div>
+        </div>
+    </div></form></body></html>

@@ -1,0 +1,64 @@
+{
+  "purpose": "Why RCCService 2014's engine (the 0.154.0.47383 Player, June 11, 2014) gets the client settings in tools/rcc-2014/ClientAppSettings.json, and what answers its PointsService, badge, JoinRate and HttpService calls. Evidence only.",
+  "recorded": "2026-11-03",
+  "observedInTheBuild": {
+    "who": "The engine itself (RobloxPlayerBeta.exe SHA-256 dedda541b85c0c666980d967143d0c87e6373b00ed6a3f2e88d8990f03a74018), probed through RCCService 2014's SOAP with settings():GetFVariable after each settings body; disassembly of the same file.",
+    "compiledDefaults": "DataStoreEnabled=false, UserHttpAPIEnabled=false, LogServiceEnabled=false, PointsServiceEnabledForEveryone=false, InGamePurchases=false, OrderedDataStoreEnabled=true, PointsServiceDisabledIfLoadStringEnabled=true. With these, GetDataStore returns nil, HttpService answers 'API disabled', LogService.MessageOut never fires, PointsService answers 'requires beta access' and MarketplaceService:GetProductInfo returns an empty table without a request (the InGamePurchases flag, at VA 0xfd26cd, gates it at VA 0x780f93).",
+    "settingsUrl": "Built at start (before Direct3D) as https://clientsettings-api.<domain>/Setting/QuietGet/ClientAppSettings/?apiKey=D6925E56-BFB9-4908-AAA2-A5B1EC4B2D79 (Rewind's one-level host patch; ROBLOX's clientsettings.api.roblox.com), then ClientSharedSettings. The builder (VA 0x6c3700-0x6c383f) returns an empty URL unless BaseUrl starts with 'http://www' or 'http://m': the log line 'httpGet failed. Error: empty url.' at 0.33 s.",
+    "keyTypes": "Only the variable's own type prefix takes: FFlagDataStoreEnabled, FFlagInGamePurchases, DFFlagUserHttpAPIEnabled, DFFlagLogServiceEnabled, DFFlagPointsServiceEnabledForEveryone (FFlag, DFFlag and SFFlag forms of each were tried). Place filters: FStringPlaceFilter_<variable> = '<value>;<placeId>;...', applied when the place id is set (DataModel code at VA 0x5721c0 splits on ';' and compares each id with the place's).",
+    "parser": "A body ending in a line break loses its last entry (the same entry was read when it wasn't last, or when the body had no trailing line break).",
+    "experimentalFeatures": "%s/game/GetAllowedExperimentalFeatures?placeId=%i (VA 0x55a0f3) is fetched over HTTPS from the engine's own name; only PointsServiceAllowed is read ('Enabling PointsService API'). PointsService's gate (VA 0x78c040) allows a place when PointsServiceEnabledForEveryone is set or that answer allowed it.",
+    "awardBadge": "AwardBadge POSTs an empty body; the callback (VA 0x740a70) answers false for an empty or '0' body and true (firing BadgeAwarded with the body) otherwise. The POST failed in the engine with 'InternetWriteFile failed, The parameter is incorrect' (zero-byte write) after the site had recorded the award.",
+    "awardablePoints": "points/get-awardable-points?placeId=%d, with the JSON key 'points' following it among PointsService's strings.",
+    "httpService": "GetAsync to the engine's own name answers 'trust check failed for <url>'; to any other host it works. GenerateGUID takes no argument and always returns a braced GUID."
+  },
+  "periodSources": [
+    {
+      "what": "HttpService turned on for every game",
+      "source": "ROBLOX blog, 'ROBLOX Enables HTTP Requests from Game Servers', December 12, 2013 (Wayback capture 20131215202529)",
+      "label": "observed (named donor, December 12, 2013: six months before the build)"
+    },
+    {
+      "what": "DataStores (and universes, teleports) available to all developers",
+      "source": "ROBLOX blog, 'The Doors to Massive, Multi-Place, Ever-Expanding Games Are Open', March 3, 2014 (Wayback capture 20150118081852); 'Yesterday's Data Persistence Error: An Explanation', May 30, 2014",
+      "label": "observed (named donor, March 3, 2014)"
+    },
+    {
+      "what": "The server output that LogService carries shown to developers in live games",
+      "source": "ROBLOX blog, 'Find Bugs in Live Games with the Developer Console', April 21, 2014 (Wayback capture 20150512221758). The post doesn't name LogService.",
+      "label": "unverified that the flag itself was on; inferred from the console's server log, which 0.154 builds on LogService (RequestServerOutput, ServerMessageOut)"
+    },
+    {
+      "what": "In-game purchases and developer products in use at the build date",
+      "source": "runtime/2014-06-11/corescripts/107893730-PurchasePromptScript-v28.lua (the purchase prompt current at the June 11, 2014 deploy) calls GetProductInfo(productId, Enum.InfoType.Product) and SignalPromptProductPurchaseFinished",
+      "label": "observed (in the build's own CoreScripts)"
+    },
+    {
+      "what": "PointsService still a beta for top developers at the build date; unlimited points for every developer from about October 2014",
+      "source": "ROBLOX blog, 'The Point of Points', April 15, 2014 (capture 20150219064123); 'We're Getting to the Point(s)', June 4, 2014; 'Unlimited Player Points Available Soon to Developers', September 26, 2014 (capture 20150216013123)",
+      "label": "observed (named donors). Rewind deviates from June 11, 2014 here: every place gets points, as from October 2014, because Rewind is a sandbox without beta whitelists (AGENTS.md, 'Free creator workflows')."
+    },
+    {
+      "what": "GetAllowedExperimentalFeatures' answer shape",
+      "source": "Wayback 20140709151856, http://api.roblox.com/Game/GetAllowedExperimentalFeatures?placeId=1818: {\"HttpAccessAllowed\":false,\"PersistenceAccessAllowed\":false,\"CreatePlaceAllowed\":false,\"PointsServiceAllowed\":false}",
+      "label": "observed (named donor, July 9, 2014). The site already answers with it (src/lib/server/engine/engine-legacy-api.ts)."
+    },
+    {
+      "what": "Game/JoinRate.ashx's answer",
+      "source": "Wayback 20140612100023, http://www.roblox.com/Game/JoinRate.ashx?c=InstallClient&r=Cancel&d=6825&_=1402567172693: 200, text/plain, empty body (every capture through 2017 alike)",
+      "label": "observed (in the build's week)"
+    },
+    {
+      "what": "Settings key naming with type prefixes",
+      "source": "Wayback 20190107002714, http://clientsettings.api.roblox.com/Setting/QuietGet/ClientAppSettings/?apiKey=D6925E56-BFB9-4908-AAA2-A5B1EC4B2D79: \"DFFlagUserHttpAPIEnabled\": \"True\" (the same type the 0.154 probe found); 20170120221816 ClientSharedSettings: a one-line body with ': ' and ', ' separators",
+      "label": "observed (named donors, 2017 and 2019)"
+    }
+  ],
+  "searchedWithoutResult": [
+    "Wayback CDX, 2012-2016: clientsettings.api.roblox.com/Setting (prefix), api.roblox.com/Setting, www.roblox.com/Setting, roblox.com/Setting, clientsettings.roblox.com: no settings body before January 20, 2017 (the host's root, 20140813203009, answers 'RCSS OK!').",
+    "Wayback CDX: www.roblox.com/game/GetAllowedExperimentalFeatures, www.roblox.com/Game/GetAllowed, roblox.com/Game/GetAllowed: no captures (only api.roblox.com's above).",
+    "Wayback CDX: www.roblox.com/Game/Badge (one capture, 20120806012345, AwardBadge.ashx with no query: 200, body '0'), HasBadge, IsBadgeDisabled, api.roblox.com/assets/award: no success body survives.",
+    "GitHub code search for the apiKey and PlaceFilter_DataStoreEnabled: only revival-made settings files, not period sources.",
+    "archive.roblonium.com /Web/ and /Client/ listings: no settings dump."
+  ]
+}

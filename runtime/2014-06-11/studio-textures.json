@@ -1,0 +1,13 @@
+{
+  "build": "Studio 0.154.0.47383, June 11, 2014",
+  "source": "June 4, 2014 Studio support package",
+  "sourcePackage": "version-4b4538e707444292-content-textures3.zip",
+  "donor": "May 7, 2014 Windows Player support package",
+  "donorPackage": "version-187659e292024b9d-content-textures3.zip",
+  "checks": {
+    "completeJuneFilesMatchingMay": 35,
+    "missingJuneFilesFilledFromMay": 60
+  },
+  "observed": "On startup the June editor requested textures/sky/sky512_{bk,dn,ft,lf,rt,up}.tex and textures/reflection.dds. Its recovered June support package lacks these files. Its 35 complete PC textures and every surviving byte of marble/specular.dds match May. The files missing from June use the earlier Windows package; their June revisions remain unverified.",
+  "searched": "The setup.rbxcdn.com content-textures3.zip endpoints for June 11 Studio and Player and June 4 Studio returned HTTP 403. The androdome.com DeployHistory mirror returned HTTP 404 for the June 11 Studio and Player packages. Both donor packages are in the pinned client-source-2014 archive."
+}

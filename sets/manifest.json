@@ -1,0 +1,2142 @@
+{
+  "2014F-sets-search": {
+    "label": "2014F · Sets search results (Catalog/Lists.aspx?m=AssetSets) captured June 28, 2014, with its same-day stylesheets",
+    "records": [
+      {
+        "file": "sets-search-20140628.source.html",
+        "original": "http://www.roblox.com:80/Catalog/Lists.aspx?m=AssetSets&q=robloxia",
+        "requested": "http://web.archive.org/web/20140628112532id_/http://www.roblox.com:80/Catalog/Lists.aspx?m=AssetSets&q=robloxia",
+        "capturedAt": "2014-06-28T11:25:32Z",
+        "role": "Raw (id_) server HTML. Old top banner (signed out, Sign Up); 'Search Results' with a Search Filters column (Browse: Top Favorited, Recently Updated, Sets), 'Page 1 of 66 Next >>' and '(Keyword: robloxia)'; 20 .Asset rows each with thumbnail, set name, Updated date, Creator and Subscribers."
+      },
+      {
+        "file": "main-ee1e0edd-20140628.source.css",
+        "original": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___ee1e0edd193dfe1dd1462331d185e22e_m.css",
+        "requested": "http://web.archive.org/web/20140628112532id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___ee1e0edd193dfe1dd1462331d185e22e_m.css (resolved to 20140628110641id_)",
+        "capturedAt": "2014-06-28T11:06:41Z",
+        "role": "Main stylesheet the page links. A late-June build, different from the June 17-21 main___82a9fabb... in references/frame/2014-june (this one sets html{background-color:#fff})."
+      },
+      {
+        "file": "page-08bf20f1-20140628.source.css",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___08bf20f1b2af0fc4e742a1a75d9fd102_m.css",
+        "requested": "http://web.archive.org/web/20140628112532id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___08bf20f1b2af0fc4e742a1a75d9fd102_m.css (resolved to 20140628031708id_)",
+        "capturedAt": "2014-06-28T03:17:08Z",
+        "role": "Page stylesheet (/CSS/Pages/Catalog/PlacesAndSets.css first)."
+      }
+    ],
+    "viewer": "Signed out (Wayback crawler). The June 2014 Hamblox cache holds signed-in Place search results from the same Lists.aspx page (m=TopFavorites&c=9, title 'Virtual Good Place Items', https://archive.hamblo.xyz/Unsorted/2014%20cache/june/), not preserved here; it shows the same page family to a member.",
+    "search": "Wayback CDX url=roblox.com/catalog/lists matchType=prefix from=20140101 to=20140630 collapse=urlkey (queried November 5, 2026): 176 status-200 captures, 21 of them m=AssetSets (sets search) and the rest place search (c=9). In-window AssetSets captures: 20140401, 20140416, 20140422, 20140427, 20140524, 20140608, 20140612, 20140628. The June 28 capture is the latest in the window and shares the late-June main stylesheet."
+  },
+  "2015-preview": {
+    "label": "Sets Preview Update destination research, October 5, 2026",
+    "sources": [
+      {
+        "name": "item-version-20130610084648",
+        "url": "https://web.archive.org/web/20130610084648id_/http://www.roblox.com:80/item.aspx?setItemId=13019378&avID=278199551",
+        "retrievedAt": "2026-10-05T22:34:33.742Z",
+        "resolved": "https://web.archive.org/web/20130610084648id_/http://www.roblox.com:80/item.aspx?setItemId=13019378&avID=278199551",
+        "status": 200,
+        "type": "text/html; charset=utf-8",
+        "file": "item-version-20130610084648.source",
+        "capture": "20130610084648",
+        "original": "http://www.roblox.com:80/item.aspx?setItemId=13019378&avID=278199551",
+        "observed": {
+          "title": "Splashin' Into June Logo! ;) Beautique, a Decal by BeautiquefulFlip - ROBLOX (updated 6/6/2013 5:03:15 PM)",
+          "imageCount": 0,
+          "thumbnailUrl": null,
+          "imageSource": null,
+          "updateInSetsContainers": 0,
+          "pluginMessageStyle": null
+        },
+        "qualification": "Out-of-window supporting evidence; preserves the date and signed-out state. Not used as an in-window capture."
+      },
+      {
+        "name": "item-version-20140906024807",
+        "url": "https://web.archive.org/web/20140906024807id_/http://www.roblox.com/item.aspx?setItemId=7392033&avID=155633653",
+        "retrievedAt": "2026-10-05T22:34:33.697Z",
+        "resolved": "https://web.archive.org/web/20140906024807id_/http://www.roblox.com/item.aspx?setItemId=7392033&avID=155633653",
+        "status": 200,
+        "type": "text/html; charset=utf-8",
+        "file": "item-version-20140906024807.source",
+        "capture": "20140906024807",
+        "original": "http://www.roblox.com/item.aspx?setItemId=7392033&avID=155633653",
+        "observed": {
+          "title": "The truth behind Christmas pudding, a Model by jackisback12321 - ROBLOX (updated 11/29/2011 10:21:48 AM)",
+          "imageCount": 1,
+          "thumbnailUrl": "/thumbnail/asset?assetId=64880960&thumbnailFormatId=6912&width=320&height=320",
+          "imageSource": "http://t3.rbxcdn.com/90948ddc2bed77c536c90bb52b68a13c",
+          "updateInSetsContainers": 0,
+          "pluginMessageStyle": "display: none;"
+        },
+        "qualification": "Out-of-window supporting evidence; preserves the date and signed-out state. Not used as an in-window capture."
+      },
+      {
+        "name": "item-version-20140920100215",
+        "url": "https://web.archive.org/web/20140920100215id_/http://www.roblox.com/item.aspx?setItemId=14018828&avID=332453655",
+        "retrievedAt": "2026-10-05T22:34:33.745Z",
+        "resolved": "https://web.archive.org/web/20140920100215id_/http://www.roblox.com/item.aspx?setItemId=14018828&avID=332453655",
+        "status": 200,
+        "type": "text/html; charset=utf-8",
+        "file": "item-version-20140920100215.source",
+        "capture": "20140920100215",
+        "original": "http://www.roblox.com/item.aspx?setItemId=14018828&avID=332453655",
+        "observed": {
+          "title": "SecutityDoor, a Model by kevini44 - ROBLOX (updated 1/2/2014 5:07:59 PM)",
+          "imageCount": 1,
+          "thumbnailUrl": "/thumbnail/asset?assetId=140872848&thumbnailFormatId=6912&width=320&height=320",
+          "imageSource": "http://t5.rbxcdn.com/8720f09654267e0d70101bd0e24181e2",
+          "updateInSetsContainers": 0,
+          "pluginMessageStyle": "display: none;"
+        },
+        "qualification": "Out-of-window supporting evidence; preserves the date and signed-out state. Not used as an in-window capture."
+      },
+      {
+        "name": "item-version-20150302050127",
+        "url": "https://web.archive.org/web/20150302050127id_/http://www.roblox.com/item.aspx?setItemId=14434069&avID=111379651",
+        "retrievedAt": "2026-10-05T22:35:26.594Z",
+        "resolved": "https://web.archive.org/web/20150302050127id_/http://www.roblox.com/item.aspx?setItemId=14434069&avID=111379651",
+        "status": 200,
+        "type": "text/html; charset=utf-8",
+        "file": "item-version-20150302050127.source",
+        "capture": "20150302050127",
+        "original": "http://www.roblox.com/item.aspx?setItemId=14434069&avID=111379651",
+        "observed": {
+          "title": "Check it, a Decal by JMansta - ROBLOX (updated 2/25/2011 6:17:57 AM)",
+          "imageCount": 1,
+          "thumbnailUrl": "/thumbnail/asset?assetId=46802211&thumbnailFormatId=254&width=320&height=320",
+          "imageSource": "http://t7.rbxcdn.com/4aeabacfddf2b58c0e405c07c663d7d8",
+          "updateInSetsContainers": 0,
+          "pluginMessageStyle": "display: none;"
+        },
+        "qualification": "March 2, 2015 signed-out donor, two days beyond the target window. Used for current-asset thumbnail request and single-preview structure, not authenticated Set Options."
+      },
+      {
+        "name": "item-version-20150316192935",
+        "url": "https://web.archive.org/web/20150316192935id_/http://www.roblox.com:80/item.aspx?setItemId=15058602&avID=468867317",
+        "retrievedAt": "2026-10-05T22:35:26.643Z",
+        "resolved": "https://web.archive.org/web/20150316192935id_/http://www.roblox.com:80/item.aspx?setItemId=15058602&avID=468867317",
+        "status": 200,
+        "type": "text/html; charset=utf-8",
+        "file": "item-version-20150316192935.source",
+        "capture": "20150316192935",
+        "original": "http://www.roblox.com:80/item.aspx?setItemId=15058602&avID=468867317",
+        "observed": {
+          "title": "Ice Table, a Model by ContentRepeled - ROBLOX (updated 2/21/2015 12:55:36 PM)",
+          "imageCount": 1,
+          "thumbnailUrl": "/thumbnail/asset?assetId=219047933&thumbnailFormatId=254&width=320&height=320",
+          "imageSource": "http://t1.rbxcdn.com/e72e17d31623a65ee4a0df1227c87803",
+          "updateInSetsContainers": 0,
+          "pluginMessageStyle": "display: none;"
+        },
+        "qualification": "Out-of-window supporting evidence; preserves the date and signed-out state. Not used as an in-window capture."
+      },
+      {
+        "name": "item-version-archive-ph",
+        "url": "https://archive.ph/http://www.roblox.com/item.aspx?setItemId=*",
+        "retrievedAt": "2026-10-05T22:34:05.443Z",
+        "resolved": "https://archive.ph/http://www.roblox.com/item.aspx?setItemId=*",
+        "status": 200,
+        "type": "text/html;charset=utf-8",
+        "file": "item-version-archive-ph.source"
+      },
+      {
+        "name": "item-version-cdx-2015",
+        "url": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fitem.aspx*&output=json&fl=timestamp%2Coriginal%2Cmimetype&from=201412&to=201502&collapse=urlkey&limit=80&filter=statuscode%3A200&filter=original%3A%28%3Fi%29.*setitemid%3D.*",
+        "retrievedAt": "2026-10-05T22:34:05.400Z",
+        "resolved": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fitem.aspx*&output=json&fl=timestamp%2Coriginal%2Cmimetype&from=201412&to=201502&collapse=urlkey&limit=80&filter=statuscode%3A200&filter=original%3A%28%3Fi%29.*setitemid%3D.*",
+        "status": 200,
+        "type": "application/json",
+        "file": "item-version-cdx-2015.source"
+      },
+      {
+        "name": "item-version-cdx-newer",
+        "url": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fitem.aspx*&output=json&fl=timestamp%2Coriginal%2Cmimetype&from=201503&to=201506&collapse=urlkey&limit=80&filter=statuscode%3A200&filter=original%3A%28%3Fi%29.*setitemid%3D.*",
+        "retrievedAt": "2026-10-05T22:34:33.747Z",
+        "resolved": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fitem.aspx*&output=json&fl=timestamp%2Coriginal%2Cmimetype&from=201503&to=201506&collapse=urlkey&limit=80&filter=statuscode%3A200&filter=original%3A%28%3Fi%29.*setitemid%3D.*",
+        "status": 200,
+        "type": "application/json",
+        "file": "item-version-cdx-newer.source"
+      },
+      {
+        "name": "item-version-cdx-older",
+        "url": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fitem.aspx*&output=json&fl=timestamp%2Coriginal%2Cmimetype&from=201001&to=201411&collapse=urlkey&limit=80&filter=statuscode%3A200&filter=original%3A%28%3Fi%29.*setitemid%3D.*",
+        "retrievedAt": "2026-10-05T22:34:05.441Z",
+        "resolved": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fitem.aspx*&output=json&fl=timestamp%2Coriginal%2Cmimetype&from=201001&to=201411&collapse=urlkey&limit=80&filter=statuscode%3A200&filter=original%3A%28%3Fi%29.*setitemid%3D.*",
+        "status": 200,
+        "type": "application/json",
+        "file": "item-version-cdx-older.source"
+      }
+    ],
+    "observations": [
+      "The February 8, 2015 Sets controller sends both the item card and Preview Update to /item.aspx?setItemId=...&avID=... using the saved membership version. It does not open a separate comparison dialog.",
+      "The bounded December 2014-February 2015 CDX query returned an empty array. Older and newer bounded queries recovered signed-out item destinations; this is not proof that no in-window capture survives.",
+      "September 6 and 20, 2014 and March 2 and 16, 2015 destinations contain one AssetThumbnail. Its data-url requests /thumbnail/asset by assetId, not asset-version ID. Rewind therefore uses the ordinary current-item thumbnail at the preview destination, while preserving the saved image/version in the Set grid.",
+      "The A newer version is available sentence belongs to a hidden PluginMessageContainer. It is not evidence for a visible Set-update banner and is not added to the page.",
+      "The chosen March 2, 2015 donor is substantially closer than September 2014 and retains the early-2015 item layout. No part of the March 2015 global navigation is imported.",
+      "The archive.ph listing returns March 31, 2014 and October 14, 2013 snapshots. Only the listing is preserved; its linked snapshot pages were not fetched.",
+      "February 2015 linked Item code still defines UpdateSet/UpdateAllSets handlers. Their authenticated markup is absent from these signed-out captures and remains a separate gap. The recovered destination does not justify inventing a side-by-side comparison."
+    ]
+  },
+  "2015F": {
+    "label": "Early-2015 profile Sets and standalone Sets source recovery",
+    "sources": [
+      {
+        "key": "profile-shared",
+        "original": "https://js.rbxcdn.com/938eb84321850f552506944fd587884f.js",
+        "requested": "https://js.rbxcdn.com/938eb84321850f552506944fd587884f.js",
+        "resolved": "https://js.rbxcdn.com/938eb84321850f552506944fd587884f.js",
+        "capture": null,
+        "retrievedAt": "2026-10-05T05:30:59.698Z",
+        "file": "profile-shared.source",
+        "contentType": "application/javascript",
+        "linkedBy": "references/profiles/2015F/profile-1-20150228010111.source.html",
+        "linkedUrl": "http://js.rbxcdn.com/938eb84321850f552506944fd587884f.js",
+        "qualification": "Immutable bundle URL linked by the February 28, 2015 profile; response retrieved in October 2026, not a separately dated Wayback JavaScript capture."
+      },
+      {
+        "key": "profile-owned-data",
+        "original": "http://www.roblox.com/Sets/SetHandler.ashx?rqtype=getsets&maxsets=10&UserID=1",
+        "requested": "https://web.archive.org/web/20150114233055id_/http://www.roblox.com/Sets/SetHandler.ashx?rqtype=getsets&maxsets=10&UserID=1",
+        "resolved": "https://web.archive.org/web/20150114233055id_/http://www.roblox.com/Sets/SetHandler.ashx?rqtype=getsets&maxsets=10&UserID=1",
+        "capture": "20150114233055",
+        "retrievedAt": "2026-10-05T05:35:11.393Z",
+        "file": "profile-owned-data.source",
+        "contentType": "application/json; charset=utf-8"
+      },
+      {
+        "key": "profile-empty-data",
+        "original": "http://www.roblox.com/Sets/SetHandler.ashx?rqtype=getsets&maxsets=10&UserID=10162286",
+        "requested": "https://web.archive.org/web/20141213205253id_/http://www.roblox.com/Sets/SetHandler.ashx?rqtype=getsets&maxsets=10&UserID=10162286",
+        "resolved": "https://web.archive.org/web/20141213205253id_/http://www.roblox.com/Sets/SetHandler.ashx?rqtype=getsets&maxsets=10&UserID=10162286",
+        "capture": "20141213205253",
+        "retrievedAt": "2026-10-05T05:35:11.431Z",
+        "file": "profile-empty-data.source",
+        "contentType": "application/json; charset=utf-8"
+      },
+      {
+        "key": "sets-feb03",
+        "original": "http://www.roblox.com:80/My/Sets.aspx?id=1203047",
+        "requested": "https://web.archive.org/web/20150203065644id_/http://www.roblox.com:80/My/Sets.aspx?id=1203047",
+        "resolved": "https://web.archive.org/web/20150203065644id_/http://www.roblox.com:80/My/Sets.aspx?id=1203047",
+        "capture": "20150203065644",
+        "retrievedAt": "2026-10-05T05:32:05.695Z",
+        "file": "sets-feb03.source",
+        "contentType": "text/html; charset=utf-8"
+      },
+      {
+        "key": "sets-feb08",
+        "original": "http://www.roblox.com:80/My/Sets.aspx?id=1450426",
+        "requested": "https://web.archive.org/web/20150208051212id_/http://www.roblox.com:80/My/Sets.aspx?id=1450426",
+        "resolved": "https://web.archive.org/web/20150208051212id_/http://www.roblox.com:80/My/Sets.aspx?id=1450426",
+        "capture": "20150208051212",
+        "retrievedAt": "2026-10-05T05:32:05.733Z",
+        "file": "sets-feb08.source",
+        "contentType": "text/html; charset=utf-8"
+      },
+      {
+        "key": "sets-jan20",
+        "original": "http://www.roblox.com:80/My/Sets.aspx?id=582627",
+        "requested": "https://web.archive.org/web/20150120063327id_/http://www.roblox.com:80/My/Sets.aspx?id=582627",
+        "resolved": "https://web.archive.org/web/20150120063327id_/http://www.roblox.com:80/My/Sets.aspx?id=582627",
+        "capture": "20150120063327",
+        "retrievedAt": "2026-10-05T05:32:05.734Z",
+        "file": "sets-jan20.source",
+        "contentType": "text/html; charset=utf-8"
+      },
+      {
+        "key": "sets-controller",
+        "original": "https://js.rbxcdn.com/122ab54a8ce16fce1767fc4147412b14.js",
+        "requested": "https://js.rbxcdn.com/122ab54a8ce16fce1767fc4147412b14.js",
+        "resolved": "https://js.rbxcdn.com/122ab54a8ce16fce1767fc4147412b14.js",
+        "capture": null,
+        "retrievedAt": "2026-10-05T05:32:51.773Z",
+        "file": "sets-controller.source",
+        "contentType": "application/javascript"
+      },
+      {
+        "key": "sets-main-css",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___cf93d63f7f493ce04b4cf71d1a81a082_m.css",
+        "requested": "https://web.archive.org/web/20150208051212id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___cf93d63f7f493ce04b4cf71d1a81a082_m.css",
+        "resolved": "https://web.archive.org/web/20150208054412id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___cf93d63f7f493ce04b4cf71d1a81a082_m.css",
+        "capture": "20150208054412",
+        "retrievedAt": "2026-10-05T05:32:51.812Z",
+        "file": "sets-main-css.source",
+        "contentType": "text/css"
+      },
+      {
+        "key": "sets-page-css",
+        "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___cd641111e4f370741cb9cdc9f063ec29_m.css",
+        "requested": "https://web.archive.org/web/20150208051212id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___cd641111e4f370741cb9cdc9f063ec29_m.css",
+        "resolved": "https://web.archive.org/web/20220428053004id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___cd641111e4f370741cb9cdc9f063ec29_m.css",
+        "capture": "20220428053004",
+        "retrievedAt": "2026-10-05T05:32:51.811Z",
+        "file": "sets-page-css.source",
+        "contentType": "text/css",
+        "qualification": "Requested at February 8, 2015; Wayback resolved to April 28, 2022 for the identical hash-named CSS URL. This is a later response donor, not in-window CSS preservation."
+      },
+      {
+        "key": "sets-cdx",
+        "original": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/My/Sets.aspx*&output=json&fl=timestamp,original&filter=statuscode:200&from=201412&to=201502&collapse=urlkey&limit=100",
+        "requested": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/My/Sets.aspx*&output=json&fl=timestamp,original&filter=statuscode:200&from=201412&to=201502&collapse=urlkey&limit=100",
+        "resolved": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/My/Sets.aspx*&output=json&fl=timestamp,original&filter=statuscode:200&from=201412&to=201502&collapse=urlkey&limit=100",
+        "capture": null,
+        "retrievedAt": "2026-10-05T05:30:59.701Z",
+        "file": "sets-cdx.source",
+        "contentType": "application/json"
+      },
+      {
+        "key": "sets-profile-data-cdx",
+        "original": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/Sets/SetHandler.ashx*&output=json&fl=timestamp,original&filter=statuscode:200&from=201412&to=201502&collapse=urlkey&limit=100",
+        "requested": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/Sets/SetHandler.ashx*&output=json&fl=timestamp,original&filter=statuscode:200&from=201412&to=201502&collapse=urlkey&limit=100",
+        "resolved": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/Sets/SetHandler.ashx*&output=json&fl=timestamp,original&filter=statuscode:200&from=201412&to=201502&collapse=urlkey&limit=100",
+        "capture": null,
+        "retrievedAt": "2026-10-05T05:32:51.813Z",
+        "file": "sets-profile-data-cdx.source",
+        "contentType": "application/json"
+      },
+      {
+        "key": "sets-archive-list",
+        "original": "https://archive.ph/http://www.roblox.com/My/Sets.aspx*",
+        "requested": "https://archive.ph/http://www.roblox.com/My/Sets.aspx*",
+        "resolved": "https://archive.ph/http://www.roblox.com/My/Sets.aspx*",
+        "capture": null,
+        "retrievedAt": "2026-10-05T05:30:59.702Z",
+        "file": "sets-archive-list.source",
+        "contentType": "text/html;charset=utf-8"
+      },
+      {
+        "key": "item-shared",
+        "requested": "https://js.rbxcdn.com/60ad215645d0a10a1937010308c30192.js",
+        "resolved": "https://js.rbxcdn.com/60ad215645d0a10a1937010308c30192.js",
+        "status": 200,
+        "file": "item-shared.source",
+        "contentType": "application/javascript",
+        "retrievedAt": "2026-10-05T06:53:36.494Z",
+        "linkedBy": "references/catalog-item/2015F/catalog-item-any-20150228005959.source.html",
+        "linkedUrl": "http://js.rbxcdn.com/60ad215645d0a10a1937010308c30192.js",
+        "qualification": "Immutable bundle linked by February 28, 2015 item page, fetched October 2026; not a dated JavaScript replay."
+      },
+      {
+        "key": "sets-blog",
+        "requested": "https://web.archive.org/web/20150101000000id_/http://blog.roblox.com/2010/01/introducing-sets/",
+        "resolved": "https://web.archive.org/web/20141204214727id_/http://blog.roblox.com/2010/01/introducing-sets/",
+        "status": 200,
+        "file": "sets-blog.source",
+        "contentType": "text/html; charset=UTF-8",
+        "retrievedAt": "2026-10-05T06:53:36.528Z",
+        "capture": "20141204214727",
+        "published": "2010-01-24",
+        "qualification": "January 24, 2010 announcement preserved December 4, 2014; eligibility evidence, not a 2015 UI capture. The date is read from the article's time element, corrected October 5, 2026."
+      },
+      {
+        "key": "sets-shared",
+        "original": "https://js.rbxcdn.com/04ebcf5836e63e316b2b2b83d312577b.js",
+        "requested": "https://js.rbxcdn.com/04ebcf5836e63e316b2b2b83d312577b.js",
+        "resolved": "https://js.rbxcdn.com/04ebcf5836e63e316b2b2b83d312577b.js",
+        "file": "sets-shared.source",
+        "retrievedAt": "2026-10-05T22:04:48.762Z",
+        "linkedBy": "references/sets/2015F/sets-feb08.source",
+        "qualification": "Immutable shared bundle linked by February 8, 2015 Sets page; retrieved October 2026, not a separately dated JavaScript replay."
+      },
+      {
+        "file": "6HpVI2hiK60-295.png",
+        "retrievedAt": "2026-10-06T18:27:36.858Z",
+        "key": "edit-metadata-frame",
+        "original": "https://www.youtube.com/watch?v=6HpVI2hiK60&t=295s",
+        "published": "2013-05-05",
+        "captureDetails": {
+          "url": "https://www.youtube.com/watch?v=6HpVI2hiK60&t=295s",
+          "requestedTime": 295,
+          "decodedTime": 295.24,
+          "time": 295.221885,
+          "readyState": 4,
+          "seeking": false,
+          "width": 854,
+          "height": 480,
+          "duration": 343.3534693877551,
+          "error": null,
+          "file": "6HpVI2hiK60-295.png"
+        },
+        "qualification": "May 5, 2013 older donor: visible Name and Description labels on Set editing; exact historical input attributes/fonts are not established."
+      }
+    ],
+    "accessLimits": [
+      {
+        "url": "https://archive.ph/XKqya",
+        "retrievedAt": "2026-10-05T05:32:05.735Z",
+        "status": 429,
+        "description": "archive.ph listing was readable, but its August 7, 2014 snapshot returned HTTP 429. No snapshot content is used."
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FSets%2FSetHandler.ashx*&output=json&fl=timestamp%2Coriginal&from=201412&to=201502&collapse=urlkey&limit=20&filter=statuscode%3A200&filter=original%3A.*rqtype%3D%28getsubscribedsets%29.*",
+        "retrievedAt": "2026-10-05T05:40:26.497Z",
+        "error": "The operation was aborted due to timeout",
+        "description": "Filtered CDX request timed out; no response body was available."
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FSets%2FSetHandler.ashx*&output=json&fl=timestamp%2Coriginal&from=201412&to=201502&collapse=urlkey&limit=20&filter=statuscode%3A200&filter=original%3A.*rqtype%3D%28getsetinfo%7Cgetsetitems%29.*",
+        "retrievedAt": "2026-10-05T05:40:26.537Z",
+        "error": "The operation was aborted due to timeout",
+        "description": "Filtered CDX request timed out; no response body was available."
+      }
+    ],
+    "observations": [
+      "SetsPane.js produces This user has no sets. for an empty owned array and This user is not subscribed to any sets. for an empty subscribed array, in a div.NoSets. The source does not specialize this copy for the owner.",
+      "The December 13, 2014 handler capture is an empty JSON array. January 14, 2015 returns five ROBLOX sets. These values are research evidence, not content to seed into local accounts.",
+      "The February profile initializes DataPager with nine sets per page. Cards clone SetsPaneItemTemplate, use TiledSets, request 75 by 75 thumbnails, shorten the name to 90px and creator to 55px, and link to /My/Sets.aspx?id=.",
+      "The standalone January 20, February 3 and February 8, 2015 captures contain the page shell and templates. Their dynamic set content requires the controller and handler; hidden missing/empty panels in raw HTML are not proof of the visible state.",
+      "The preserved February 2015 controller supports owned/subscribed views, set metadata, subscription, item versions, sorting and moving. Current implementation status is tracked separately in docs/evidence/sets.md.",
+      "LoadSetInfo's guest branch inserts one selected SetList-Set card with a 30px image and a name anchor without href, then left-aligns SetsListContainer. LoadAssetSetItems adds one clearing div after the complete item list; six cards fit naturally under the preserved fixed-width styles.",
+      "CurrentlySorting checks whether sortable is enabled, including empty edit mode. Sidebar selection and switching My Sets to Subscribed Sets call it. Save Sort uses OK to call UpdateSetHandler then the requested selection, and the default No to change selection without saving. The original update is asynchronous; the callback does not wait for it.",
+      "The bundled GenericConfirmation uses gray No by default, blue OK at all four Sets call sites, noImage when no image URL is supplied, a hidden empty footer and hidden close icon. Escape/overlay dismissal invoke neither accept nor decline. The February 8, 2015 page preserves the template and all four dialog titles/messages.",
+      "Move Item has a separate captured template with green Move Item and gray Cancel. LoadSets fits owned Set option names to 200px. openMoveItemModal uses the saved thumbnail, current Set first and [120,0] positioning. The linked shared SimpleModal implementation treats horizontal zero as centered, focuses the first input and defaults overlayClose to false. Escape is explicitly enabled.",
+      "SubmitMoveItem supplies assetVId from the source membership to addtoset, then removes the source only on HTTP 200. Same-Set selection alerts the captured cantMove string; failed requests alert moveProblem. The archived handler response for an already-present destination item is not preserved."
+    ],
+    "gaps": [
+      "Standalone signed-in creation/edit fields are omitted by the anonymous captures. November 2014 own-profile HTML includes a Create Set dialog donor; in-window confirmation remains to find.",
+      "The CDX Sets handler search was capped at 100 URL keys and returned only getsets in that prefix segment; this is not an exhaustive absence result for other actions."
+    ]
+  },
+  "2015F-discovery": {
+    "reviewedOn": "2026-10-06",
+    "scope": "Find Set destination source recovery; implemented and verified in the separately recorded qa/summary.json.",
+    "sources": [
+      {
+        "name": "catalog-index",
+        "requested": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/catalog/lists.aspx*&output=json&fl=timestamp,original,statuscode,digest&from=201412&to=201502&filter=statuscode:200&collapse=urlkey&limit=100",
+        "retrievedAt": "2026-10-06T13:07:20.668Z",
+        "resolved": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/catalog/lists.aspx*&output=json&fl=timestamp,original,statuscode,digest&from=201412&to=201502&filter=statuscode:200&collapse=urlkey&limit=100",
+        "status": 200,
+        "contentType": "application/json",
+        "file": "catalog-index.source"
+      },
+      {
+        "name": "sets-index",
+        "requested": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/sets/lists.aspx*&output=json&fl=timestamp,original,statuscode,digest&from=201412&to=201502&filter=statuscode:200&collapse=urlkey&limit=100",
+        "retrievedAt": "2026-10-06T13:07:20.708Z",
+        "resolved": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/sets/lists.aspx*&output=json&fl=timestamp,original,statuscode,digest&from=201412&to=201502&filter=statuscode:200&collapse=urlkey&limit=100",
+        "status": 200,
+        "contentType": "application/json",
+        "file": "sets-index.source"
+      },
+      {
+        "name": "catalog-replay",
+        "requested": "https://web.archive.org/web/20150228000000id_/http://www.roblox.com/Catalog/Lists.aspx?m=AssetSets&q=",
+        "retrievedAt": "2026-10-06T13:07:20.710Z",
+        "resolved": "https://web.archive.org/web/20150303061158id_/http://www.roblox.com/Catalog/Lists.aspx?m=AssetSets&q=",
+        "status": 200,
+        "contentType": "text/html; charset=utf-8",
+        "file": "catalog-replay.source",
+        "capturedAt": "20150303061158"
+      },
+      {
+        "name": "archiveph",
+        "requested": "https://archive.ph/http://www.roblox.com/Catalog/Lists.aspx*",
+        "retrievedAt": "2026-10-06T13:07:20.711Z",
+        "resolved": "https://archive.ph/http://www.roblox.com/Catalog/Lists.aspx*",
+        "status": 200,
+        "contentType": "text/html;charset=utf-8",
+        "file": "archiveph.source"
+      },
+      {
+        "name": "sets-search-dec24",
+        "requested": "https://web.archive.org/web/20141224174429id_/http://www.roblox.com:80/catalog/lists.aspx?m=AssetSets&q=",
+        "retrievedAt": "2026-10-06T13:08:34.861Z",
+        "resolved": "https://web.archive.org/web/20141224174429id_/http://www.roblox.com:80/catalog/lists.aspx?m=AssetSets&q=",
+        "status": 200,
+        "contentType": "text/html; charset=utf-8",
+        "file": "sets-search-dec24.source",
+        "capturedAt": "20141224174429"
+      },
+      {
+        "name": "sets-search-style-1",
+        "requested": "https://web.archive.org/web/20141224174429id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___2fa341c01dcc6d565d871e8fa199ac4c_m.css",
+        "retrievedAt": "2026-10-06T13:08:35.450Z",
+        "resolved": "https://web.archive.org/web/20151012221449id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___2fa341c01dcc6d565d871e8fa199ac4c_m.css",
+        "status": 200,
+        "contentType": "text/css",
+        "file": "sets-search-style-1.source",
+        "capturedAt": "20151012221449"
+      },
+      {
+        "name": "sets-search-style-0",
+        "requested": "https://web.archive.org/web/20141224174429id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___20ef154c6c525c766d4e8af4c8e261f7_m.css",
+        "retrievedAt": "2026-10-06T13:08:35.449Z",
+        "resolved": "https://web.archive.org/web/20141224174646id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___20ef154c6c525c766d4e8af4c8e261f7_m.css",
+        "status": 200,
+        "contentType": "text/css",
+        "file": "sets-search-style-0.source",
+        "capturedAt": "20141224174646"
+      },
+      {
+        "name": "search-nov22",
+        "requested": "https://web.archive.org/web/20141122072702id_/http://www.roblox.com:80/catalog/Lists.aspx?m=AssetSets&q=06zay",
+        "retrievedAt": "2026-10-06T13:10:56.909Z",
+        "resolved": "https://web.archive.org/web/20141122072702id_/http://www.roblox.com:80/catalog/Lists.aspx?m=AssetSets&q=06zay",
+        "status": 200,
+        "file": "search-nov22.source",
+        "capturedAt": "20141122072702"
+      },
+      {
+        "name": "search-oct17",
+        "requested": "https://web.archive.org/web/20141017031438id_/http://www.roblox.com:80/catalog/Lists.aspx?m=AssetSets&q=2+player+tycoon",
+        "retrievedAt": "2026-10-06T13:10:56.923Z",
+        "resolved": "https://web.archive.org/web/20141017031438id_/http://www.roblox.com:80/catalog/Lists.aspx?m=AssetSets&q=2+player+tycoon",
+        "status": 200,
+        "file": "search-oct17.source",
+        "capturedAt": "20141017031438"
+      },
+      {
+        "name": "places-sets-css",
+        "requested": "https://web.archive.org/web/20141224174429id_/http://www.roblox.com/CSS/Pages/Catalog/PlacesAndSets.css",
+        "retrievedAt": "2026-10-06T13:11:24.304Z",
+        "resolved": "https://web.archive.org/web/20141011015402id_/http://www.roblox.com/CSS/Pages/Catalog/PlacesAndSets.css",
+        "status": 200,
+        "file": "places-sets-css.source",
+        "capturedAt": "20141011015402"
+      },
+      {
+        "name": "catalog-css",
+        "requested": "https://web.archive.org/web/20141224174429id_/http://www.roblox.com/CSS/Pages/Catalog.css",
+        "retrievedAt": "2026-10-06T13:11:24.343Z",
+        "resolved": "https://web.archive.org/web/20141018014433id_/http://www.roblox.com/CSS/Pages/Catalog.css",
+        "status": 200,
+        "file": "catalog-css.source",
+        "capturedAt": "20141018014433"
+      },
+      {
+        "name": "sets-search-feb09",
+        "requested": "https://web.archive.org/web/20150209235157id_/http://www.roblox.com:80/catalog/lists.aspx?m=AssetSets&q=",
+        "retrievedAt": "2026-10-06T13:15:45.805Z",
+        "resolved": "https://web.archive.org/web/20150209235157id_/http://www.roblox.com:80/catalog/lists.aspx?m=AssetSets&q=",
+        "status": 200,
+        "contentType": "text/html; charset=utf-8",
+        "file": "sets-search-feb09.source",
+        "capturedAt": "20150209235157"
+      },
+      {
+        "name": "sets-search-feb-style-0",
+        "requested": "https://web.archive.org/web/20150209235157id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___cf93d63f7f493ce04b4cf71d1a81a082_m.css",
+        "retrievedAt": "2026-10-06T13:15:46.298Z",
+        "resolved": "https://web.archive.org/web/20150210005655id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___cf93d63f7f493ce04b4cf71d1a81a082_m.css",
+        "status": 200,
+        "contentType": "text/css",
+        "file": "sets-search-feb-style-0.source",
+        "capturedAt": "20150210005655"
+      },
+      {
+        "name": "sets-search-feb-style-1",
+        "requested": "https://web.archive.org/web/20150209235157id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9015c95b70249339c42b9592d0bbd5e4_m.css",
+        "retrievedAt": "2026-10-06T13:15:46.298Z",
+        "resolved": "https://web.archive.org/web/20200510202530id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9015c95b70249339c42b9592d0bbd5e4_m.css",
+        "status": 200,
+        "contentType": "text/css",
+        "file": "sets-search-feb-style-1.source",
+        "capturedAt": "20200510202530"
+      },
+      {
+        "name": "sets-search-mar03",
+        "requested": "https://web.archive.org/web/20150303061158id_/http://www.roblox.com:80/catalog/lists.aspx?m=AssetSets&q=",
+        "retrievedAt": "2026-10-06T13:16:29.478Z",
+        "resolved": "https://web.archive.org/web/20150303061158id_/http://www.roblox.com:80/catalog/lists.aspx?m=AssetSets&q=",
+        "status": 200,
+        "contentType": "text/html; charset=utf-8",
+        "file": "sets-search-mar03.source",
+        "capturedAt": "20150303061158"
+      },
+      {
+        "name": "sets-search-mar-style-1",
+        "requested": "https://web.archive.org/web/20150303061158id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___d47e8a79850914de3efa8e91a99ae89a_m.css",
+        "retrievedAt": "2026-10-06T13:16:29.917Z",
+        "resolved": "https://web.archive.org/web/20151012221321id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___d47e8a79850914de3efa8e91a99ae89a_m.css",
+        "status": 200,
+        "contentType": "text/css",
+        "file": "sets-search-mar-style-1.source",
+        "capturedAt": "20151012221321"
+      },
+      {
+        "name": "sets-search-mar-style-0",
+        "requested": "https://web.archive.org/web/20150303061158id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d4fb15b209d6a20b849efc935d22e215_m.css",
+        "retrievedAt": "2026-10-06T13:16:29.916Z",
+        "resolved": "https://web.archive.org/web/20150303041544id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___d4fb15b209d6a20b849efc935d22e215_m.css",
+        "status": 200,
+        "contentType": "text/css",
+        "file": "sets-search-mar-style-0.source",
+        "capturedAt": "20150303041544"
+      },
+      {
+        "name": "all-period-captures",
+        "requested": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fcatalog%2Flists.aspx%3Fm%3DAssetSets%26q%3D&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&from=201412&to=201502&filter=original%3A%28%3Fi%29.*AssetSets.*&collapse=digest&limit=100",
+        "retrievedAt": "2026-10-06T13:14:22.553Z",
+        "error": "TimeoutError: The operation was aborted due to timeout"
+      },
+      {
+        "name": "late-period-variants",
+        "requested": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fcatalog%2Flists.aspx*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&from=201501&to=201503&filter=original%3A%28%3Fi%29.*AssetSets.*&collapse=digest&limit=100",
+        "retrievedAt": "2026-10-06T13:14:22.593Z",
+        "status": 200,
+        "resolved": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fcatalog%2Flists.aspx*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&from=201501&to=201503&filter=original%3A%28%3Fi%29.*AssetSets.*&collapse=digest&limit=100",
+        "file": "late-period-variants.source"
+      },
+      {
+        "requested": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fcatalog%2Flists.aspx*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&from=201301&to=201503&filter=original%3A%28%3Fi%29.*AssetSets.*&collapse=urlkey&limit=200",
+        "retrievedAt": "2026-10-06T13:10:07.649Z",
+        "status": 200,
+        "resolved": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fcatalog%2Flists.aspx*&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&from=201301&to=201503&filter=original%3A%28%3Fi%29.*AssetSets.*&collapse=urlkey&limit=200",
+        "name": "search-variants",
+        "file": "search-variants.source"
+      },
+      {
+        "name": "search-page2",
+        "requested": "https://web.archive.org/web/20150228000000id_/http://www.roblox.com/Catalog/Lists.aspx?m=AssetSets&c=9&t=AllTime&d=All&q=&p=2&mn=-9223372036854775808&mx=9223372036854775807",
+        "retrievedAt": "2026-10-06T13:28:59.520Z",
+        "resolved": "https://web.archive.org/web/20130605205338id_/http://www.roblox.com/catalog/Lists.aspx?m=AssetSets&c=9&t=AllTime&d=All&q=&p=2&mn=-9223372036854775808&mx=9223372036854775807",
+        "status": 200,
+        "file": "search-page2.source",
+        "capturedAt": "20130605205338"
+      }
+    ],
+    "states": [
+      {
+        "name": "sets-search-dec24",
+        "cardCount": 20,
+        "columnsPerRow": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "browseFilters": true,
+        "inputMaxlength": "100",
+        "thumbnailSizes": [
+          "110x110"
+        ],
+        "pagers": [
+          {
+            "id": "ctl00_cphRoblox_rbxCatalog_HeaderPagerPanel",
+            "style": "display: none;",
+            "text": "Page 1 of 51,095 Next >>",
+            "links": [
+              "Lists.aspx?m=AssetSets&c=9&t=AllTime&d=All&q=&p=2&mn=-9223372036854775808&mx=9223372036854775807"
+            ]
+          },
+          {
+            "id": "ctl00_cphRoblox_rbxCatalog_FooterPagerPanel",
+            "style": "",
+            "text": "Page 1 of 51,095 Next >>",
+            "links": [
+              "Lists.aspx?m=AssetSets&c=9&t=AllTime&d=All&q=&p=2&mn=-9223372036854775808&mx=9223372036854775807"
+            ]
+          }
+        ],
+        "keyword": "",
+        "emptyCopy": null
+      },
+      {
+        "name": "sets-search-feb09",
+        "cardCount": 20,
+        "columnsPerRow": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "browseFilters": false,
+        "inputMaxlength": "100",
+        "thumbnailSizes": [
+          "110x110"
+        ],
+        "pagers": [
+          {
+            "id": "ctl00_cphRoblox_rbxCatalog_HeaderPagerPanel",
+            "style": "display: none;",
+            "text": "Page 1 of 51,622 Next >>",
+            "links": [
+              "Lists.aspx?q=&p=2"
+            ]
+          },
+          {
+            "id": "ctl00_cphRoblox_rbxCatalog_FooterPagerPanel",
+            "style": "",
+            "text": "Page 1 of 51,622 Next >>",
+            "links": [
+              "Lists.aspx?q=&p=2"
+            ]
+          }
+        ],
+        "keyword": "",
+        "emptyCopy": null
+      },
+      {
+        "name": "search-nov22",
+        "cardCount": 0,
+        "columnsPerRow": [],
+        "browseFilters": true,
+        "inputMaxlength": "100",
+        "thumbnailSizes": [],
+        "pagers": [],
+        "keyword": "(Keyword: 06zay )",
+        "emptyCopy": "(Keyword: 06zay ) There are no items to display!"
+      },
+      {
+        "name": "search-oct17",
+        "cardCount": 9,
+        "columnsPerRow": [
+          5,
+          5
+        ],
+        "browseFilters": true,
+        "inputMaxlength": "100",
+        "thumbnailSizes": [
+          "110x110"
+        ],
+        "pagers": [],
+        "keyword": "(Keyword: 2 player tycoon )",
+        "emptyCopy": null
+      },
+      {
+        "name": "sets-search-mar03",
+        "cardCount": 20,
+        "columnsPerRow": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "browseFilters": false,
+        "inputMaxlength": "100",
+        "thumbnailSizes": [
+          "110x110"
+        ],
+        "pagers": [
+          {
+            "id": "ctl00_cphRoblox_rbxCatalog_HeaderPagerPanel",
+            "style": "display: none;",
+            "text": "Page 1 of 51,852 Next >>",
+            "links": [
+              "Lists.aspx?q=&p=2"
+            ]
+          },
+          {
+            "id": "ctl00_cphRoblox_rbxCatalog_FooterPagerPanel",
+            "style": "",
+            "text": "Page 1 of 51,852 Next >>",
+            "links": [
+              "Lists.aspx?q=&p=2"
+            ]
+          }
+        ],
+        "keyword": "",
+        "emptyCopy": null
+      }
+    ],
+    "controller": {
+      "file": "references/sets/2015F/sets-controller.source",
+      "linkedBy": "references/sets/2015F/sets-feb08.source",
+      "excerpt": "Set+\"</span>\"),$(\"[roblox-create-find]\").unbind(\"click\"),$(\"[roblox-create-find]\").click(function(){window.location.href=\"/catalog/lists.aspx?m=AssetSets&q=\"}))}function getParameterByName(n){n=n.repl"
+    },
+    "styleComparison": {
+      "file": "style-rule-comparison.json",
+      "finding": "All 23 normalized PlacesAndSets rules from October 11, 2014 match the December-linked bundle recovered October 12, 2015. The February-linked May 10, 2020 response and March-linked October 12, 2015 response agree exactly on this section. They differ from the older section only by left:145px on .Assets, consistent with removal of the Browse sidebar in both February/March HTML.",
+      "qualification": "This equality concerns the PlacesAndSets section, not entire bundles. It does not backdate the 2015/2020 replay timestamps."
+    },
+    "findings": [
+      "The February 8, 2015 Sets controller directs Find Set to /catalog/lists.aspx?m=AssetSets&q=. Its empty subscribed panel links the same document.",
+      "February 9, 2015 HTML provides a Search Results heading, maxlength=100 search field and Search control, twenty cards in four rows of five, 110x110 thumbnails, names, Updated/Creator/Subscribers metadata and only a visible bottom pager.",
+      "December 24, 2014 HTML retains a Browse sidebar (Top Favorited, Recently Updated, Sets); February 9, 2015 and March 3, 2015 omit it. Use the February generation rather than combining those states.",
+      "February pager links omit m: Lists.aspx?q=&p=2. This is an evidenced destination variant, not a generic Games/Catalog listing.",
+      "November 22, 2014 empty search is an older donor: (Keyword: 06zay ) followed by There are no items to display!, with neither result table nor pager.",
+      "October 17, 2014 nine-result search is an older donor: five table cells per row, final empty cell, no pager, and a Keyword heading.",
+      "Default blank-query results are descending Updated timestamps in both in-window documents. Original keyword ranking cannot be inferred: the October result order is not date order.",
+      "archive.ph exact-prefix listing returned a June 2013 game search and a November 2025 404; neither provides the target Set search body.",
+      "June 5, 2013 later-page donor preserves << Previous before the Page label. Its date remains outside the window."
+    ],
+    "limits": [
+      "No authenticated Find Set search capture or in-window keyword/empty response was recovered.",
+      "The February main stylesheet is captured February 10, 2015. Its linked page bundle resolves to May 10, 2020; the equivalent relevant section in the March bundle is captured October 12, 2015. Both later dates must remain disclosed.",
+      "The exact all-period CDX query timed out; the broader January–March query found February 9, 2015. A request timeout is not evidence of absence.",
+      "No archived scripts were executed. Raw sources contain historical identities and are evidence only, never seed data.",
+      "The literal backslash in February and March HTML is retained as a source quirk; no screenshot corroboration is claimed."
+    ],
+    "verification": {
+      "file": "qa/summary.json"
+    }
+  },
+  "2015F/profile-text-2026-10-07": {
+    "reviewedAt": "2026-10-07T10:32:06.761Z",
+    "scope": "Profile owned/subscribed Sets text fitting",
+    "sources": [
+      {
+        "file": "references/profiles/2015F/profile-1-style-0.source.css"
+      },
+      {
+        "file": "references/profiles/2015F/profile-1-style-1.source.css"
+      },
+      {
+        "file": "references/profiles/2015F/profile-1-20150228010111.source.html"
+      },
+      {
+        "file": "references/sets/2015F/profile-shared.source"
+      },
+      {
+        "file": "references/friends/2015F/base.source.js"
+      },
+      {
+        "file": "references/frame/2015F/fonts/source-sans-pro-300-20141201140247.woff",
+        "capturedAt": "20141201140247"
+      },
+      {
+        "file": "references/frame/2015F/fonts/source-sans-pro-400-20141207031859.woff",
+        "capturedAt": "20141207031859"
+      },
+      {
+        "file": "references/frame/2015F/fonts/source-sans-pro-600-20141202110251.woff",
+        "capturedAt": "20141202110251"
+      },
+      {
+        "file": "references/frame/2015F/fonts/source-sans-pro-700-20150227225617.woff",
+        "capturedAt": "20150227225617"
+      }
+    ],
+    "fixture": "fixture.json",
+    "measurement": "Independent linear prefix measurement in preserved February 2015 body CSS with hash-verified archived Source Sans Pro bytes, loaded through data URLs with no installed-font candidates. Archived scripts are inert. Synthetic fixture strings are not captured identities.",
+    "sourceDates": "February 28, 2015 HTML, February 27–28, 2015 CSS; immutable SetsPane.js linked by that HTML, fetched October 2026. Base StringTruncator is preserved in a February 28, 2015 replay. No authenticated incoming-profile or Home state is established.",
+    "widths": {
+      "setName": 90,
+      "creator": 55
+    },
+    "qa": {
+      "status": "passed",
+      "sourceComparisons": 6,
+      "widths": [
+        1366,
+        1024
+      ],
+      "browsers": [
+        {
+          "name": "Edge",
+          "version": 154,
+          "pages": 8,
+          "controls": 486,
+          "issues": 0,
+          "pageErrors": 0
+        },
+        {
+          "name": "Firefox",
+          "version": 157,
+          "pages": 8,
+          "controls": 486,
+          "issues": 0,
+          "pageErrors": 0
+        }
+      ],
+      "build": "passed",
+      "svelteCheck": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "scopedLint": {
+        "errors": 0,
+        "existingWarnings": 3
+      },
+      "format": "passed",
+      "origins": "generated",
+      "visualReview": "Owned nine-card application/reference grids and owned/subscribed browser screenshots inspected. Fixed-height multirow creator overlap remains as documented. Full subscribed-profile images retain the creator line beyond the Firefox element-crop boundary.",
+      "preview": {
+        "health": 200
+      },
+      "attempts": [
+        "Previous build failed with 152 differences per width against the initial fixture; the initial font fixture was subsequently corrected.",
+        "Intermediate app selected an installed font; the independent reference exposed five link-width differences per width. The development compiler invocation had omitted normalization.",
+        "Final Edge page run initially hit a 3D-check read/click race; the updated check passed its rerun. No 3D production change."
+      ],
+      "files": [
+        {
+          "file": "qa/check.log"
+        },
+        {
+          "file": "qa/edge-ledger.json"
+        },
+        {
+          "file": "qa/edge-owned.json"
+        },
+        {
+          "file": "qa/edge-owned.png"
+        },
+        {
+          "file": "qa/edge-pages.log"
+        },
+        {
+          "file": "qa/edge-subscribed-full.png"
+        },
+        {
+          "file": "qa/edge-subscribed.json"
+        },
+        {
+          "file": "qa/edge-subscribed.png"
+        },
+        {
+          "file": "qa/firefox-ledger.json"
+        },
+        {
+          "file": "qa/firefox-owned.json"
+        },
+        {
+          "file": "qa/firefox-owned.png"
+        },
+        {
+          "file": "qa/firefox-subscribed-full.png"
+        },
+        {
+          "file": "qa/firefox-subscribed.json"
+        },
+        {
+          "file": "qa/firefox-subscribed.png"
+        },
+        {
+          "file": "qa/format.log"
+        },
+        {
+          "file": "qa/intermediate-edge-3d-race.json"
+        },
+        {
+          "file": "qa/intermediate-edge-and-final-firefox.log"
+        },
+        {
+          "file": "qa/intermediate-font-comparison.log"
+        },
+        {
+          "file": "qa/intermediate-font-selection.json"
+        },
+        {
+          "file": "qa/intermediate-installed-font-fixture.json"
+        },
+        {
+          "file": "qa/lint.log"
+        },
+        {
+          "file": "qa/origins.log"
+        },
+        {
+          "file": "qa/previous-build.log"
+        },
+        {
+          "file": "qa/profile-sets-owned-1366-app-region.png"
+        },
+        {
+          "file": "qa/profile-sets-owned-1366-reference-region.png"
+        },
+        {
+          "file": "qa/profile-sets-owned-page2-1366-app-region.png"
+        },
+        {
+          "file": "qa/profile-sets-owned-page2-1366-reference-region.png"
+        },
+        {
+          "file": "qa/profile-sets-subscribed-page2-1366-app-region.png"
+        },
+        {
+          "file": "qa/profile-sets-subscribed-page2-1366-reference-region.png"
+        },
+        {
+          "file": "qa/source-comparisons.json"
+        },
+        {
+          "file": "qa/source-comparisons.log"
+        }
+      ]
+    },
+    "generator": "scripts/compile/prepare-profile-sets-text-reference-2015.mjs",
+    "limits": [
+      "Literal text handling intentionally replaces archived HTML-string manipulation.",
+      "Derived loaded references establish text and geometry, not a pixel-identical historical session or browser rasterization.",
+      "The original fixed-height cards allow slight multirow creator overlap in both application and source-derived reference; no new historical multirow capture resolves it.",
+      "Standalone Set label fitting, collection limits, authenticated incoming-profile controls and fresh/zero-friend Home behavior remain outside this correction."
+    ],
+    "generated": [
+      {
+        "file": "references/sets/2015F/profile-text-2026-10-07/fixture.json"
+      },
+      {
+        "file": "scripts/compile/prepare-profile-sets-text-reference-2015.mjs"
+      },
+      {
+        "file": "references/sets/2015F/profile-owned-1.reference.html"
+      },
+      {
+        "file": "references/sets/2015F/profile-owned-2.reference.html"
+      },
+      {
+        "file": "references/sets/2015F/profile-subscribed-2.reference.html"
+      }
+    ]
+  },
+  "2015F/standalone-text-2026-10-07/sources.json": [
+    {
+      "key": "sets-feb08",
+      "original": "http://www.roblox.com:80/My/Sets.aspx?id=1450426",
+      "requested": "https://web.archive.org/web/20150208051212id_/http://www.roblox.com:80/My/Sets.aspx?id=1450426",
+      "resolved": "https://web.archive.org/web/20150208051212id_/http://www.roblox.com:80/My/Sets.aspx?id=1450426",
+      "capture": "20150208051212",
+      "retrievedAt": "2026-10-05T05:32:05.733Z",
+      "file": "references/sets/2015F/sets-feb08.source",
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "key": "sets-controller",
+      "original": "https://js.rbxcdn.com/122ab54a8ce16fce1767fc4147412b14.js",
+      "requested": "https://js.rbxcdn.com/122ab54a8ce16fce1767fc4147412b14.js",
+      "resolved": "https://js.rbxcdn.com/122ab54a8ce16fce1767fc4147412b14.js",
+      "capture": null,
+      "retrievedAt": "2026-10-05T05:32:51.773Z",
+      "file": "references/sets/2015F/sets-controller.source",
+      "contentType": "application/javascript"
+    },
+    {
+      "key": "sets-shared",
+      "original": "https://js.rbxcdn.com/04ebcf5836e63e316b2b2b83d312577b.js",
+      "requested": "https://js.rbxcdn.com/04ebcf5836e63e316b2b2b83d312577b.js",
+      "resolved": "https://js.rbxcdn.com/04ebcf5836e63e316b2b2b83d312577b.js",
+      "file": "references/sets/2015F/sets-shared.source",
+      "retrievedAt": "2026-10-05T22:04:48.762Z",
+      "linkedBy": "references/sets/2015F/sets-feb08.source",
+      "qualification": "Immutable shared bundle linked by February 8, 2015 Sets page; retrieved October 2026, not a separately dated JavaScript replay."
+    },
+    {
+      "key": "sets-main-css",
+      "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___cf93d63f7f493ce04b4cf71d1a81a082_m.css",
+      "requested": "https://web.archive.org/web/20150208051212id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___cf93d63f7f493ce04b4cf71d1a81a082_m.css",
+      "resolved": "https://web.archive.org/web/20150208054412id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___cf93d63f7f493ce04b4cf71d1a81a082_m.css",
+      "capture": "20150208054412",
+      "retrievedAt": "2026-10-05T05:32:51.812Z",
+      "file": "references/sets/2015F/sets-main-css.source",
+      "contentType": "text/css"
+    },
+    {
+      "key": "sets-page-css",
+      "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___cd641111e4f370741cb9cdc9f063ec29_m.css",
+      "requested": "https://web.archive.org/web/20150208051212id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___cd641111e4f370741cb9cdc9f063ec29_m.css",
+      "resolved": "https://web.archive.org/web/20220428053004id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___cd641111e4f370741cb9cdc9f063ec29_m.css",
+      "capture": "20220428053004",
+      "retrievedAt": "2026-10-05T05:32:51.811Z",
+      "file": "references/sets/2015F/sets-page-css.source",
+      "contentType": "text/css",
+      "qualification": "Requested at February 8, 2015; Wayback resolved to April 28, 2022 for the identical hash-named CSS URL. This is a later response donor, not in-window CSS preservation."
+    },
+    {
+      "file": "references/frame/2015F/fonts/source-sans-pro-300-20141201140247.woff",
+      "capture": "20141201140247"
+    },
+    {
+      "file": "references/frame/2015F/fonts/source-sans-pro-400-20141207031859.woff",
+      "capture": "20141207031859"
+    },
+    {
+      "file": "references/frame/2015F/fonts/source-sans-pro-600-20141202110251.woff",
+      "capture": "20141202110251"
+    },
+    {
+      "file": "references/frame/2015F/fonts/source-sans-pro-700-20150227225617.woff",
+      "capture": "20150227225617"
+    }
+  ],
+  "2015J-image-editor": {
+    "label": "January 8, 2015 Sets image editor",
+    "sources": [
+      {
+        "name": "image-editor-replay",
+        "url": "https://web.archive.org/web/20150201000000id_/http://www.roblox.com/Sets/EditImage.aspx",
+        "retrievedAt": "2026-10-05T20:47:11.018Z",
+        "resolved": "https://web.archive.org/web/20150108110659id_/http://www.roblox.com/Sets/EditImage.aspx",
+        "status": 200,
+        "type": "text/html; charset=utf-8",
+        "file": "image-editor-replay.source"
+      },
+      {
+        "name": "image-editor-cdx",
+        "url": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FSets%2FEditImage.aspx*&output=json&fl=timestamp%2Coriginal%2Cmimetype&filter=statuscode%3A200&from=201412&to=201502&collapse=urlkey&limit=60",
+        "retrievedAt": "2026-10-05T20:47:10.979Z",
+        "resolved": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FSets%2FEditImage.aspx*&output=json&fl=timestamp%2Coriginal%2Cmimetype&filter=statuscode%3A200&from=201412&to=201502&collapse=urlkey&limit=60",
+        "status": 200,
+        "type": "application/json",
+        "file": "image-editor-cdx.source"
+      },
+      {
+        "name": "image-editor-archive-ph",
+        "url": "https://archive.ph/http://www.roblox.com/Sets/EditImage.aspx*",
+        "retrievedAt": "2026-10-05T20:47:11.019Z",
+        "resolved": "https://archive.ph/http://www.roblox.com/Sets/EditImage.aspx*",
+        "status": 200,
+        "type": "text/html;charset=utf-8",
+        "file": "image-editor-archive-ph.source"
+      }
+    ],
+    "observations": [
+      "The January 8, 2015 EditImage.aspx capture includes complete inline styling and the upload markup, despite an anonymous request with no imgID.",
+      "The iframe body uses Arial/Helvetica/sans-serif. The image wrapper and SetIcon are 75 by 75 pixels. Choose Image is white 11px text on a black strip with .75 opacity, increasing to 1 on file-input hover.",
+      "File selection submits the image upload immediately. A hidden newAssetID communicates the staged upload to the outer Sets page; its linked controller commits that image when Save calls UpdateImage.",
+      "The February 2015 parent markup gives the image-editor iframe its 95px left-column width and 94px height. toggleEditView hides Create New during editing and reloads the original Set on cancellation.",
+      "The broader edit mode also loads all items and enables sorting; those behaviors remain a separate incomplete part of the reconstruction.",
+      "The archive.ph exact-prefix listing returned no saved results. The bounded in-window Wayback CDX query returned one URL key at a limit of 60; neither proves an exhaustive absence of parameterized captures."
+    ],
+    "limits": [
+      "The initial capture has assetID -1 and no uploaded-image result. Its thumbnail is not adopted as a real Set icon.",
+      "Uploaded-content approval, error presentation, duplicate submission protection and local service endpoints are Rewind implementation policies.",
+      "Archived scripts, ASP.NET state fields and third-party resources are never executed by the reconstruction."
+    ]
+  },
+  "stamper-official-sets": {
+    "subject": "The ROBLOX set accounts Stamper 2.0 (asset 73089166, April 16, 2013 release) browses with InsertService:GetUserSets and GetCollection",
+    "retrievedOn": "2026-10-27",
+    "accounts": {
+      "11744447": "usabilityman",
+      "18881789": "usabilityman2",
+      "18881808": "usabilityman3",
+      "18881829": "happyhomeman",
+      "18881853": "happyhomeman2",
+      "18881866": "happyhomeman3"
+    },
+    "sources": {
+      "mirror": "https://sets.pizzaboxer.xyz/Game/Tools/InsertAsset.ashx?nsets=20&type=user&userid=<id> and ?sid=<id>: a community mirror of ROBLOX InsertAsset responses, about 2021 (its sid=2 answer is byte-identical to the October 7, 2021 Wayback capture of roblox.com). The same dump is in GitHub Builder-Pals/native-legacy sets/ at commit 2cbbafe5899556aa6142df0591b1ad388d5472f2.",
+      "wayback": "Raw id_ captures of www.roblox.com/Sets/SetHandler.ashx (rqtype=getsets for 11744447 on January 16, 2016; rqtype=getsetitems for eight of the ten usabilityman sets, January 2013 to March 2018) and User.aspx?ID=11744447 (July 4, 2013)."
+    },
+    "observations": [
+      "The January 16, 2016 getsets capture lists the same ten usabilityman sets, ids, names, image ids and descriptions, in the same order, as the mirror; all were created July 14, 2011, and only House Interior Kit changed later (August 25, 2011).",
+      "For sets 360360, 360362, 360363, 360369, 360371, 360375, 360378 and 360380 the getsetitems captures (2013-2018) match the mirror item for item (AssetId and AssetVersionId, in order). 360365 and 360372 have no capture; their newest items date from 2011-2012.",
+      "usabilityman3, happyhomeman2 and happyhomeman3 answer an empty List."
+    ],
+    "decisions": [
+      "No capture falls inside December 2014-February 2015. The sets were unchanged from August 2011 through at least 2018, so the mirror bytes are served as disclosed donors with their real dates.",
+      "Rewind serves these responses verbatim for these account and set ids when no local account or set has the id (src/lib/archives/archive-official-sets.json, compiled by scripts/compile/prepare-official-sets.mjs). Items load through the asset recovery queue."
+    ],
+    "files": [
+      {
+        "file": "mirror/sid-360360.xml"
+      },
+      {
+        "file": "mirror/sid-360362.xml"
+      },
+      {
+        "file": "mirror/sid-360363.xml"
+      },
+      {
+        "file": "mirror/sid-360365.xml"
+      },
+      {
+        "file": "mirror/sid-360369.xml"
+      },
+      {
+        "file": "mirror/sid-360371.xml"
+      },
+      {
+        "file": "mirror/sid-360372.xml"
+      },
+      {
+        "file": "mirror/sid-360375.xml"
+      },
+      {
+        "file": "mirror/sid-360378.xml"
+      },
+      {
+        "file": "mirror/sid-360380.xml"
+      },
+      {
+        "file": "mirror/sid-383875.xml"
+      },
+      {
+        "file": "mirror/sid-383878.xml"
+      },
+      {
+        "file": "mirror/sid-383879.xml"
+      },
+      {
+        "file": "mirror/sid-400993.xml"
+      },
+      {
+        "file": "mirror/sid-433570.xml"
+      },
+      {
+        "file": "mirror/sid-433603.xml"
+      },
+      {
+        "file": "mirror/sid-438059.xml"
+      },
+      {
+        "file": "mirror/sid-462226.xml"
+      },
+      {
+        "file": "mirror/user-11744447.xml"
+      },
+      {
+        "file": "mirror/user-18881789.xml"
+      },
+      {
+        "file": "mirror/user-18881808.xml"
+      },
+      {
+        "file": "mirror/user-18881829.xml"
+      },
+      {
+        "file": "mirror/user-18881853.xml"
+      },
+      {
+        "file": "mirror/user-18881866.xml"
+      },
+      {
+        "file": "wayback/User.aspx-11744447-20130704015554.html"
+      },
+      {
+        "file": "wayback/sethandler_20130124233932_startRowIndex=0_setID=360378_.raw"
+      },
+      {
+        "file": "wayback/sethandler_20130125000844_startRowIndex=0_setID=360380_.raw"
+      },
+      {
+        "file": "wayback/sethandler_20160422022655_startRowIndex=0_setID=360369_.raw"
+      },
+      {
+        "file": "wayback/sethandler_20160605153642_startRowIndex=26_setID=360380_.raw"
+      },
+      {
+        "file": "wayback/sethandler_20160605195433_startRowIndex=0_setID=360363_.raw"
+      },
+      {
+        "file": "wayback/sethandler_20160605214652_startRowIndex=0_setID=360360_.raw"
+      },
+      {
+        "file": "wayback/sethandler_20180115214945_startRowIndex=0_setID=360375_.raw"
+      },
+      {
+        "file": "wayback/sethandler_20180221012646_startRowIndex=0_setID=360371_.raw"
+      },
+      {
+        "file": "wayback/sethandler_20180330020835_startRowIndex=0_setID=360362_.raw"
+      },
+      {
+        "file": "wayback/sethandler_getsets_11744447_20160116.raw"
+      }
+    ]
+  },
+  "archive-notes/archive-set-search-2015": {
+    "archive": "src/lib/archives/archive-set-search-2015.json, removed after commit 13dc011fa",
+    "notes": [
+      {
+        "field": "label",
+        "text": "2015F · February 9, 2015 Set search"
+      },
+      {
+        "field": "source.file",
+        "text": "references/sets/2015F-discovery/sets-search-feb09.source"
+      },
+      {
+        "field": "styles[1].corroboration.file",
+        "text": "references/sets/2015F-discovery/sets-search-mar-style-1.source"
+      },
+      {
+        "field": "secondarySources[0].file",
+        "text": "references/sets/2015F-discovery/search-nov22.source"
+      },
+      {
+        "field": "secondarySources[1].file",
+        "text": "references/sets/2015F-discovery/search-oct17.source"
+      },
+      {
+        "field": "secondarySources[2].file",
+        "text": "references/sets/2015F-discovery/search-page2.source"
+      },
+      {
+        "field": "gaps[0]",
+        "text": "Keyword and empty states are October 17 and November 22, 2014 donors. Previous pagination is a June 5, 2013 donor; no in-window later page was recovered."
+      },
+      {
+        "field": "gaps[1]",
+        "text": "Page-specific CSS is a May 10, 2020 response at the February-linked hash URL, corroborated by the identical section in an October 12, 2015 response. The February main CSS is captured February 10, 2015."
+      },
+      {
+        "field": "gaps[2]",
+        "text": "Literal backslash preceding the header is retained from both February 9 and March 3, 2015 HTML. There is no screenshot corroboration of this source quirk."
+      },
+      {
+        "field": "gaps[3]",
+        "text": "Search matches visible Set names with literal case-insensitive substrings and sorts by update time/id. Original keyword ranking and timestamp timezone are unverified; deterministic ranking and UTC display are local policies."
+      }
+    ]
+  },
+  "archive-notes/archive-sets-2015": {
+    "archive": "src/lib/archives/archive-sets-2015.json, removed after commit 750d4886f",
+    "notes": [
+      {
+        "field": "label",
+        "text": "2015F · February 8, 2015 Sets"
+      },
+      {
+        "field": "source.key",
+        "text": "sets-feb08"
+      },
+      {
+        "field": "source.capture",
+        "text": "20150208051212"
+      },
+      {
+        "field": "source.retrievedAt",
+        "text": "2026-10-05T05:32:05.733Z"
+      },
+      {
+        "field": "source.contentType",
+        "text": "text/html; charset=utf-8"
+      },
+      {
+        "field": "secondarySources[https://js.rbxcdn.com/122ab54a8ce16fce1767fc4147412b14.js].key",
+        "text": "sets-controller"
+      },
+      {
+        "field": "secondarySources[https://js.rbxcdn.com/122ab54a8ce16fce1767fc4147412b14.js].retrievedAt",
+        "text": "2026-10-05T05:32:51.773Z"
+      },
+      {
+        "field": "secondarySources[https://js.rbxcdn.com/122ab54a8ce16fce1767fc4147412b14.js].contentType",
+        "text": "application/javascript"
+      },
+      {
+        "field": "secondarySources[https://js.rbxcdn.com/04ebcf5836e63e316b2b2b83d312577b.js].key",
+        "text": "sets-shared"
+      },
+      {
+        "field": "secondarySources[https://js.rbxcdn.com/04ebcf5836e63e316b2b2b83d312577b.js].retrievedAt",
+        "text": "2026-10-05T22:04:48.762Z"
+      },
+      {
+        "field": "secondarySources[https://www.youtube.com/watch?v=6HpVI2hiK60&t=295s].file",
+        "text": "references/sets/2015F/6HpVI2hiK60-295.png"
+      },
+      {
+        "field": "secondarySources[https://www.youtube.com/watch?v=6HpVI2hiK60&t=295s].retrievedAt",
+        "text": "2026-10-06T18:27:36.858Z"
+      },
+      {
+        "field": "secondarySources[https://www.youtube.com/watch?v=6HpVI2hiK60&t=295s].key",
+        "text": "edit-metadata-frame"
+      },
+      {
+        "field": "secondarySources[https://www.youtube.com/watch?v=6HpVI2hiK60&t=295s].published",
+        "text": "2013-05-05"
+      },
+      {
+        "field": "secondarySources[https://www.youtube.com/watch?v=6HpVI2hiK60&t=295s].captureDetails.file",
+        "text": "6HpVI2hiK60-295.png"
+      },
+      {
+        "field": "secondarySources[https://www.youtube.com/watch?v=6HpVI2hiK60&t=295s].date",
+        "text": "2013-05-05"
+      },
+      {
+        "field": "secondarySources[image-editor-replay].name",
+        "text": "image-editor-replay"
+      },
+      {
+        "field": "secondarySources[image-editor-replay].retrievedAt",
+        "text": "2026-10-05T20:47:11.018Z"
+      },
+      {
+        "field": "secondarySources[image-editor-replay].type",
+        "text": "text/html; charset=utf-8"
+      },
+      {
+        "field": "secondarySources[image-editor-replay].file",
+        "text": "references/sets/2015J-image-editor/image-editor-replay.source"
+      },
+      {
+        "field": "secondarySources[image-editor-replay].capture",
+        "text": "20150108110659"
+      },
+      {
+        "field": "secondarySources[own-profile-page].key",
+        "text": "own-profile-page"
+      },
+      {
+        "field": "secondarySources[own-profile-page].role",
+        "text": "Signed-in viewer's own profile (User.aspx): owner-only heading, status editor, friends Edit button and place owner menu"
+      },
+      {
+        "field": "secondarySources[own-profile-page].requested",
+        "text": "https://archive.hamblo.xyz/Unsorted/2014%20cache/november/web.roblox.com/User.aspx"
+      },
+      {
+        "field": "secondarySources[own-profile-page].resolved",
+        "text": "https://archive.hamblo.xyz/Unsorted/2014%20cache/november/web.roblox.com/User.aspx"
+      },
+      {
+        "field": "secondarySources[own-profile-page].capture",
+        "text": "On or after 2014-11-24 18:44 (latest friend \"last seen\" timestamp in the page); cache file date not preserved"
+      },
+      {
+        "field": "secondarySources[own-profile-page].file",
+        "text": "references/profiles/2014L/profile-own.source.html"
+      },
+      {
+        "field": "secondarySources[own-profile-page].notes[0]",
+        "text": "Its main stylesheet main___ccb0870e5c356f13245dc096ba3df9ae_m.css is the one served by the Wayback catalog capture 20141130064412 (references/catalog/2014/public-december-landing.source.html), so this is the site build of the day before the December 1, 2014 window opens."
+      },
+      {
+        "field": "secondarySources[own-profile-page].notes[1]",
+        "text": "Body structure matches the February 28, 2015 public profile capture (references/profiles/2015F): 71 of its 81 element ids and the same section order. The differences are owner-only controls versus the visitor Friend/Message buttons."
+      },
+      {
+        "field": "secondarySources[own-profile-page].notes[2]",
+        "text": "Owner-only donors: \"Your Profile\" heading with \"(View Public Profile)\"; \"> Update My Status\" editor (254-character field, Save); \"My Friends\" heading with an Edit button; place menu Configure, Advertise, Create Badge, Create Game Pass, Developer Stats; Create Set dialog."
+      },
+      {
+        "field": "secondarySources[own-profile-page].notes[3]",
+        "text": "The page shows one real player's account, friends, badges and inventory. They are evidence only and are never rendered."
+      },
+      {
+        "field": "secondarySources[own-profile-page].status",
+        "text": "added 2026-09-22"
+      },
+      {
+        "field": "styles[http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___cf93d63f7f493ce04b4cf71d1a81a082_m.css].key",
+        "text": "sets-main-css"
+      },
+      {
+        "field": "styles[http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___cf93d63f7f493ce04b4cf71d1a81a082_m.css].capture",
+        "text": "20150208054412"
+      },
+      {
+        "field": "styles[http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___cf93d63f7f493ce04b4cf71d1a81a082_m.css].retrievedAt",
+        "text": "2026-10-05T05:32:51.812Z"
+      },
+      {
+        "field": "styles[http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___cf93d63f7f493ce04b4cf71d1a81a082_m.css].contentType",
+        "text": "text/css"
+      },
+      {
+        "field": "styles[http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___cd641111e4f370741cb9cdc9f063ec29_m.css].key",
+        "text": "sets-page-css"
+      },
+      {
+        "field": "styles[http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___cd641111e4f370741cb9cdc9f063ec29_m.css].capture",
+        "text": "20220428053004"
+      },
+      {
+        "field": "styles[http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___cd641111e4f370741cb9cdc9f063ec29_m.css].retrievedAt",
+        "text": "2026-10-05T05:32:51.811Z"
+      },
+      {
+        "field": "styles[http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___cd641111e4f370741cb9cdc9f063ec29_m.css].contentType",
+        "text": "text/css"
+      },
+      {
+        "field": "css",
+        "text": "/2015/sets-2015.css"
+      },
+      {
+        "field": "scope",
+        "text": "#rbx-body.archive-site.era-2015 .rw-content .historical-sets-2015"
+      },
+      {
+        "field": "progress.key",
+        "text": "2013-66793b97cccbd1899797"
+      },
+      {
+        "field": "progress.path",
+        "text": "/2015/media/ProgressIndicator4.gif"
+      },
+      {
+        "field": "progress.original",
+        "text": "http://www.roblox.com/images/ProgressIndicator4.gif"
+      },
+      {
+        "field": "progress.timestamp",
+        "text": "20130628212324"
+      },
+      {
+        "field": "progress.archive",
+        "text": "https://web.archive.org/web/20130622202649id_/https://www.roblox.com/images/ProgressIndicator4.gif"
+      },
+      {
+        "field": "progress.type",
+        "text": "image/gif"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssthemes/base/img-robloxlogo.png].original",
+        "text": "http://www.roblox.com/images/cssthemes/base/img-robloxlogo.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssthemes/base/img-robloxlogo.png].path",
+        "text": "/2015/media/img-robloxlogo.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Icons/MyMoney_fakeborderbg2.png].original",
+        "text": "http://www.roblox.com/images/Icons/MyMoney_fakeborderbg2.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Icons/MyMoney_fakeborderbg2.png].path",
+        "text": "/2015/media/MyMoney_fakeborderbg2.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/btn-updatenow.png].original",
+        "text": "http://www.roblox.com/images/Buttons/btn-updatenow.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/btn-updatenow.png].path",
+        "text": "/2015/media/btn-updatenow.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/abuse.png].original",
+        "text": "http://www.roblox.com/images/cssspecific/rbx2/abuse.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/abuse.png].path",
+        "text": "/2015/media/abuse.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/accept.png].original",
+        "text": "http://www.roblox.com/images/accept.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/accept.png].path",
+        "text": "/2015/media/accept.2010-07-01.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Sets/img-update_available-left.png].original",
+        "text": "http://www.roblox.com/images/Sets/img-update_available-left.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Sets/img-update_available-left.png].path",
+        "text": "/2015/media/img-update_available-left.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Sets/bg-drop_down_btn.png].original",
+        "text": "http://www.roblox.com/images/Sets/bg-drop_down_btn.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Sets/bg-drop_down_btn.png].path",
+        "text": "/2015/media/Sets-bg-drop_down_btn.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Contests/not_checked_box.png].original",
+        "text": "http://www.roblox.com/images/Contests/not_checked_box.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Contests/not_checked_box.png].path",
+        "text": "/2015/media/not_checked_box.2010-07-01.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Contests/checked_box.png].original",
+        "text": "http://www.roblox.com/images/Contests/checked_box.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Contests/checked_box.png].path",
+        "text": "/2015/media/checked_box.2010-07-01.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/buttons/btn-playnow_big2.png].original",
+        "text": "http://www.roblox.com/images/buttons/btn-playnow_big2.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/buttons/btn-playnow_big2.png].path",
+        "text": "/2015/media/btn-playnow_big2.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/facebook/bg-fblogin_sides.png].original",
+        "text": "http://www.roblox.com/images/facebook/bg-fblogin_sides.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/facebook/bg-fblogin_sides.png].path",
+        "text": "/2015/media/bg-fblogin_sides.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/facebook/bg-fblogin_middle.png].original",
+        "text": "http://www.roblox.com/images/facebook/bg-fblogin_middle.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/facebook/bg-fblogin_middle.png].path",
+        "text": "/2015/media/bg-fblogin_middle.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/GenreIcons/GenreIconsSprite.png].original",
+        "text": "http://www.roblox.com/images/GenreIcons/GenreIconsSprite.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/GenreIcons/GenreIconsSprite.png].path",
+        "text": "/2015/media/GenreIconsSprite.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/closeBtnCircle_35h.png].original",
+        "text": "http://www.roblox.com/images/Buttons/closeBtnCircle_35h.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/closeBtnCircle_35h.png].path",
+        "text": "/2015/media/closeBtnCircle_35h.2011-06-30.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/btn-x.png].original",
+        "text": "http://www.roblox.com/images/Buttons/btn-x.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/btn-x.png].path",
+        "text": "/2015/media/btn-x.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/btn_blue_ok_l.png].original",
+        "text": "http://www.roblox.com/images/Buttons/btn_blue_ok_l.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/btn_blue_ok_l.png].path",
+        "text": "/2015/media/Buttons-btn_blue_ok_l.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Icons/comment-user-owns-asset.png].original",
+        "text": "http://www.roblox.com/images/Icons/comment-user-owns-asset.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Icons/comment-user-owns-asset.png].path",
+        "text": "/2015/media/comment-user-owns-asset.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/head_infobox_icons.png].original",
+        "text": "http://www.roblox.com/images/cssspecific/rbx2/head_infobox_icons.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/head_infobox_icons.png].path",
+        "text": "/2015/media/head_infobox_icons.2011-06-30.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/AssetIcons/MediaPlayerIcons.png].original",
+        "text": "http://www.roblox.com/images/AssetIcons/MediaPlayerIcons.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/AssetIcons/MediaPlayerIcons.png].path",
+        "text": "/2015/media/MediaPlayerIcons.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/LanguageChangeInstructions.jpg].original",
+        "text": "http://www.roblox.com/images/LanguageChangeInstructions.jpg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/LanguageChangeInstructions.jpg].path",
+        "text": "/2015/media/LanguageChangeInstructions.jpg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Groups/x_icon_red.png].original",
+        "text": "http://www.roblox.com/images/Groups/x_icon_red.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Groups/x_icon_red.png].path",
+        "text": "/2015/media/x_icon_red.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/online.png].original",
+        "text": "http://www.roblox.com/images/online.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/online.png].path",
+        "text": "/2015/media/online.2010-07-01.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/offline.png].original",
+        "text": "http://www.roblox.com/images/offline.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/offline.png].path",
+        "text": "/2015/media/offline.2010-07-01.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/friendsbar/friend_dropdownBtn20h.jpg].original",
+        "text": "http://www.roblox.com/images/friendsbar/friend_dropdownBtn20h.jpg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/friendsbar/friend_dropdownBtn20h.jpg].path",
+        "text": "/2015/media/friend_dropdownBtn20h.jpg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/favoriteStar_20h.png].original",
+        "text": "http://www.roblox.com/images/cssspecific/rbx2/favoriteStar_20h.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/favoriteStar_20h.png].path",
+        "text": "/2015/media/favoriteStar_20h.2011-06-30.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/EditMode2.png].original",
+        "text": "http://www.roblox.com/images/EditMode2.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/EditMode2.png].path",
+        "text": "/2015/media/EditMode2.2011-06-30.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/icon_public.png].original",
+        "text": "http://www.roblox.com/images/cssspecific/rbx2/icon_public.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/icon_public.png].path",
+        "text": "/2015/media/icon_public.2011-06-30.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/StyleGuide/I18N_play_now.png].original",
+        "text": "http://www.roblox.com/images/StyleGuide/I18N_play_now.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/StyleGuide/I18N_play_now.png].path",
+        "text": "/2015/media/I18N_play_now.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/buttons/playRoblox01.png].original",
+        "text": "http://www.roblox.com/images/buttons/playRoblox01.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/buttons/playRoblox01.png].path",
+        "text": "/2015/media/playRoblox01.2011-06-30.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/AB-female_character.jpg].original",
+        "text": "http://www.roblox.com/images/Buttons/AB-female_character.jpg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/AB-female_character.jpg].path",
+        "text": "/2015/media/AB-female_character.jpg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/AB-male_character.jpg].original",
+        "text": "http://www.roblox.com/images/Buttons/AB-male_character.jpg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/AB-male_character.jpg].path",
+        "text": "/2015/media/AB-male_character.jpg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/sign_up_small.png].original",
+        "text": "http://www.roblox.com/images/Buttons/sign_up_small.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/sign_up_small.png].path",
+        "text": "/2015/media/sign_up_small.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/buttons/btn-make_trade.png].original",
+        "text": "http://www.roblox.com/images/buttons/btn-make_trade.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/buttons/btn-make_trade.png].path",
+        "text": "/2015/media/btn-make_trade.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/yes-gray2.png].original",
+        "text": "http://www.roblox.com/images/Buttons/yes-gray2.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/yes-gray2.png].path",
+        "text": "/2015/media/yes-gray2.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/cancel-blue2.png].original",
+        "text": "http://www.roblox.com/images/Buttons/cancel-blue2.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/cancel-blue2.png].path",
+        "text": "/2015/media/cancel-blue2.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/btn-small_silver_tile.png].original",
+        "text": "http://www.roblox.com/images/Buttons/btn-small_silver_tile.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/btn-small_silver_tile.png].path",
+        "text": "/2015/media/btn-small_silver_tile.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/sendTrade2.png].original",
+        "text": "http://www.roblox.com/images/Buttons/sendTrade2.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/sendTrade2.png].path",
+        "text": "/2015/media/sendTrade2.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/missing_user_asset.png].original",
+        "text": "http://www.roblox.com/images/missing_user_asset.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/missing_user_asset.png].path",
+        "text": "/2015/media/missing_user_asset.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/deleted_user_asset.png].original",
+        "text": "http://www.roblox.com/images/deleted_user_asset.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/deleted_user_asset.png].path",
+        "text": "/2015/media/deleted_user_asset.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/tradeItems.png].original",
+        "text": "http://www.roblox.com/images/Buttons/tradeItems.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/tradeItems.png].path",
+        "text": "/2015/media/tradeItems.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Sets/blue_arrow_btns_sprite.png].original",
+        "text": "http://www.roblox.com/images/Sets/blue_arrow_btns_sprite.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Sets/blue_arrow_btns_sprite.png].path",
+        "text": "/2015/media/blue_arrow_btns_sprite.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/btn-purchase_another.png].original",
+        "text": "http://www.roblox.com/images/Buttons/btn-purchase_another.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/btn-purchase_another.png].path",
+        "text": "/2015/media/btn-purchase_another.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/tab_white_31h_t1.png].original",
+        "text": "http://www.roblox.com/images/cssspecific/rbx2/tab_white_31h_t1.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/tab_white_31h_t1.png].path",
+        "text": "/2015/media/tab_white_31h_t1.2011-06-30.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/tab_white_31h_t2.png].original",
+        "text": "http://www.roblox.com/images/cssspecific/rbx2/tab_white_31h_t2.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/tab_white_31h_t2.png].path",
+        "text": "/2015/media/tab_white_31h_t2.2011-06-30.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/standardBox_01_bkg.png].original",
+        "text": "http://www.roblox.com/images/cssspecific/rbx2/standardBox_01_bkg.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/standardBox_01_bkg.png].path",
+        "text": "/2015/media/standardBox_01_bkg.2011-06-30.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/tab_black_33h_t1.png].original",
+        "text": "http://www.roblox.com/images/cssspecific/rbx2/tab_black_33h_t1.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/tab_black_33h_t1.png].path",
+        "text": "/2015/media/tab_black_33h_t1.2011-06-30.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/tab_black_33h_t2.png].original",
+        "text": "http://www.roblox.com/images/cssspecific/rbx2/tab_black_33h_t2.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/cssspecific/rbx2/tab_black_33h_t2.png].path",
+        "text": "/2015/media/tab_black_33h_t2.2011-06-30.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/UI/img-check.png].original",
+        "text": "http://www.roblox.com/images/UI/img-check.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/UI/img-check.png].path",
+        "text": "/2015/media/img-check.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/StyleGuide/btn-control-small-tile.png].original",
+        "text": "http://www.roblox.com/images/StyleGuide/btn-control-small-tile.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/StyleGuide/btn-control-small-tile.png].path",
+        "text": "/2015/media/btn-control-small-tile.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/StyleGuide/btn-control-medium-tile.png].original",
+        "text": "http://www.roblox.com/images/StyleGuide/btn-control-medium-tile.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/StyleGuide/btn-control-medium-tile.png].path",
+        "text": "/2015/media/btn-control-medium-tile.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/StyleGuide/btn-control-large-tile.png].original",
+        "text": "http://www.roblox.com/images/StyleGuide/btn-control-large-tile.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/StyleGuide/btn-control-large-tile.png].path",
+        "text": "/2015/media/btn-control-large-tile.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-green.png].original",
+        "text": "http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-green.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-green.png].path",
+        "text": "/2015/media/bg-btn-green.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue.png].original",
+        "text": "http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue.png].path",
+        "text": "/2015/media/bg-btn-blue.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-gray.png].original",
+        "text": "http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-gray.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-gray.png].path",
+        "text": "/2015/media/bg-btn-gray.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/StyleGuide/bg-lg-green-play.png].original",
+        "text": "http://www.roblox.com/images/Buttons/StyleGuide/bg-lg-green-play.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/StyleGuide/bg-lg-green-play.png].path",
+        "text": "/2015/media/bg-lg-green-play.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue-arrow-md.png].original",
+        "text": "http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue-arrow-md.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue-arrow-md.png].path",
+        "text": "/2015/media/bg-btn-blue-arrow-md.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-gray-arrow-md.png].original",
+        "text": "http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-gray-arrow-md.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-gray-arrow-md.png].path",
+        "text": "/2015/media/bg-btn-gray-arrow-md.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/Arrows/btn-silver-left-27.png].original",
+        "text": "http://www.roblox.com/images/Buttons/Arrows/btn-silver-left-27.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/Arrows/btn-silver-left-27.png].path",
+        "text": "/2015/media/btn-silver-left-27.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/Arrows/btn-silver-right-27.png].original",
+        "text": "http://www.roblox.com/images/Buttons/Arrows/btn-silver-right-27.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/Arrows/btn-silver-right-27.png].path",
+        "text": "/2015/media/btn-silver-right-27.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/buttons/bg-drop_down_btn.png].original",
+        "text": "http://www.roblox.com/images/buttons/bg-drop_down_btn.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/buttons/bg-drop_down_btn.png].path",
+        "text": "/2015/media/buttons-bg-drop_down_btn.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/BuildPage/btn-gear_sprite_27px.png].original",
+        "text": "http://www.roblox.com/images/BuildPage/btn-gear_sprite_27px.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/BuildPage/btn-gear_sprite_27px.png].path",
+        "text": "/2015/media/btn-gear_sprite_27px.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Icons/img-robux.png].original",
+        "text": "http://www.roblox.com/images/Icons/img-robux.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Icons/img-robux.png].path",
+        "text": "/2015/media/img-robux.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Tickets.png].original",
+        "text": "http://www.roblox.com/images/Tickets.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Tickets.png].path",
+        "text": "/2015/media/Tickets.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/questionmark-12x12.png].original",
+        "text": "http://www.roblox.com/images/Buttons/questionmark-12x12.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Buttons/questionmark-12x12.png].path",
+        "text": "/2015/media/questionmark-12x12.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/GamesPage/arrow_left.png].original",
+        "text": "http://www.roblox.com/images/GamesPage/arrow_left.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/GamesPage/arrow_left.png].path",
+        "text": "/2015/media/arrow_left.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/GamesPage/arrow_right.png].original",
+        "text": "http://www.roblox.com/images/GamesPage/arrow_right.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/GamesPage/arrow_right.png].path",
+        "text": "/2015/media/arrow_right.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Sets/btn-gear_sprite.png].original",
+        "text": "http://www.roblox.com/images/Sets/btn-gear_sprite.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Sets/btn-gear_sprite.png].path",
+        "text": "/2015/media/btn-gear_sprite.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Sets/update_available.png].original",
+        "text": "http://www.roblox.com/images/Sets/update_available.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Sets/update_available.png].path",
+        "text": "/2015/media/update_available.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/ProgressIndicator4.gif].original",
+        "text": "http://www.roblox.com/images/ProgressIndicator4.gif"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/ProgressIndicator4.gif].path",
+        "text": "/2015/media/ProgressIndicator4.gif"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Groups/btn-arrowsprite-up_down.png].original",
+        "text": "http://www.roblox.com/images/Groups/btn-arrowsprite-up_down.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/Groups/btn-arrowsprite-up_down.png].path",
+        "text": "/2015/media/btn-arrowsprite-up_down.png"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/navigation.svg].original",
+        "text": "http://www.roblox.com/images/NextStyleGuide/navigation.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/navigation.svg].path",
+        "text": "/2015/profile-media/navigation.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/generic.svg].original",
+        "text": "http://www.roblox.com/images/NextStyleGuide/generic.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/generic.svg].path",
+        "text": "/2015/profile-media/generic.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/games.svg].original",
+        "text": "http://www.roblox.com/images/NextStyleGuide/games.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/games.svg].path",
+        "text": "/2015/profile-media/games.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/creation.svg].original",
+        "text": "http://www.roblox.com/images/NextStyleGuide/creation.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/creation.svg].path",
+        "text": "/2015/profile-media/creation.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/social.svg].original",
+        "text": "http://www.roblox.com/images/NextStyleGuide/social.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/social.svg].path",
+        "text": "/2015/profile-media/social.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/branded.svg].original",
+        "text": "http://www.roblox.com/images/NextStyleGuide/branded.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/branded.svg].path",
+        "text": "/2015/profile-media/branded.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/bc.svg].original",
+        "text": "http://www.roblox.com/images/NextStyleGuide/bc.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/bc.svg].path",
+        "text": "/2015/profile-media/bc.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/labels.svg].original",
+        "text": "http://www.roblox.com/images/NextStyleGuide/labels.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/labels.svg].path",
+        "text": "/2015/profile-media/labels.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/negative.svg].original",
+        "text": "http://www.roblox.com/images/NextStyleGuide/negative.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/negative.svg].path",
+        "text": "/2015/profile-media/negative.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/logo_R_30X30.svg].original",
+        "text": "http://www.roblox.com/images/NextStyleGuide/logo_R_30X30.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/logo_R_30X30.svg].path",
+        "text": "/2015/profile-media/logo_R_30X30.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/logo_ROBLOX_120x30.svg].original",
+        "text": "http://www.roblox.com/images/NextStyleGuide/logo_ROBLOX_120x30.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/NextStyleGuide/logo_ROBLOX_120x30.svg].path",
+        "text": "/2015/profile-media/logo_ROBLOX_120x30.svg"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/abuse.PNG?v=2].original",
+        "text": "http://www.roblox.com/images/abuse.PNG?v=2"
+      },
+      {
+        "field": "media[http://www.roblox.com/images/abuse.PNG?v=2].path",
+        "text": "/2015/profile-media/abuse.PNG"
+      },
+      {
+        "field": "gaps[0]",
+        "text": "Page CSS is an April 28, 2022 response at the identical hash-named URL linked in February 2015; it is a later donor, not an in-window response."
+      },
+      {
+        "field": "gaps[1]",
+        "text": "Creation fields use the November 2014 owner-profile donor. Native forms, dialog focus handling and subscription state are local implementations of the recovered controls."
+      },
+      {
+        "field": "gaps[2]",
+        "text": "Set editing now includes the visible Description label shown in May 5, 2013 footage. This is an older donor; the authenticated metadata HTML and exact field typography/geometry remain unrecovered. Its label uses the February 8, 2015 form-label style already present on Name, with native label-to-field association."
+      },
+      {
+        "field": "gaps[3]",
+        "text": "Saved membership, version thumbnails, explicit version updates, staged image replacement, all-items edit sorting, moving and the Preview Update item link are implemented. Both February 8, 2015 assetset Report Abuse links open the existing local reporting and moderation service; the authenticated report form remains a disclosed reconstruction. Find Set now opens the February 9, 2015 discovery page. Authenticated item-page Update Set/Update All Sets controls remain unimplemented."
+      },
+      {
+        "field": "gaps[4]",
+        "text": "Sorting uses modern pointer/touch handling, local keyboard controls and the recovered grid boundary for its helper. Exact historical swap/scroll timing remains unverified. Save Sort and the other Set confirmations use the February 2015 template/controller."
+      },
+      {
+        "field": "gaps[5]",
+        "text": "The controller creates a ten-row/five-step sidebar carousel, but the disclosed page-CSS donor hides its arrows and requests use maxsets=10. Over-ten sidebar behavior remains unverified; no new arrows or account quota are inferred from these fragments."
+      }
+    ]
+  }
+}

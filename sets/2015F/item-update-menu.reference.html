@@ -1,0 +1,193 @@
+<!doctype html><html><head><meta charset="utf-8"></head><body><div id="Body" style="width:970px;">
+                    
+    
+    <link rel="stylesheet" href="//ajax.googleapis.com/ajax/libs/jqueryui/1.10.4/themes/smoothness/jquery-ui.css">
+    <div id="SetsContainer" class="text">
+        <div class="WhiteSquareTabsContainer">
+        <div id="MySets_Tab" class="SquareTabGray selected">
+            <span><a>My Sets</a></span>
+        </div>
+        <div id="SubscribedSets_Tab" class="SquareTabGray">
+            <span><a>Subscribed Sets</a></span>
+        </div>
+        </div>
+        <div id="SetsPane" class="StandardPanelWhite">
+            <div id="SetsListContainer">
+                <div id="SetsList" class="CarouselPager"></div>
+            </div>
+            <div>
+                <div id="SetInfoPane">
+                    <div class="DisplaySetInfo">
+                        <div class="SetIcon"><img id="SetIconIMG" src="/archive/thumbs/unavail-100x100.png" width="75" height="75">
+                            <div id="EditDeleteSubscribe_Container">
+                                <div id="PrivateSetText" style="display:none;">
+                                    This set does not exist.
+                                </div>
+                                <div class="button-container">
+                                    
+                                    <a id="DeleteUnsubscribe_delete" class="btn-control btn-control-small" onclick="DeleteSetModal();return false;">Delete</a>
+                                    <a id="DeleteUnsubscribe_unsubscribe" class="btn-control btn-control-small" onclick="UnsubscribeSet();return false;" style="display:none">Unsubscribe</a>
+                                        
+                                </div>
+                            </div>
+                        </div>
+                        <div class="SetInfo">
+                            <h3 id="SetNameLong" class="SetNameLong">Set 01</h3>
+                            <div id="SetSubscribersOwner">
+                                <span class="stat-label">Subscribers: </span>
+                                <span class="stat">0</span>
+                            </div>
+                            <div id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_AbuseReportButton_AbuseReportPanel" class="ReportAbuse">
+	
+    <span class="AbuseIcon"><a id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_AbuseReportButton_ReportAbuseIconHyperLink" href="../abusereport/assetset?id=1450426&amp;RedirectUrl=http%3a%2f%2fwww.roblox.com%2fMy%2fSets.aspx%3fid%3d1450426"><img src="../images/abuse.PNG?v=2" alt="Report Abuse" style="border-width:0px;"></a></span>
+    <span class="AbuseButton"><a id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_AbuseReportButton_ReportAbuseTextHyperLink" href="../abusereport/assetset?id=1450426&amp;RedirectUrl=http%3a%2f%2fwww.roblox.com%2fMy%2fSets.aspx%3fid%3d1450426">Report Abuse</a></span>
+
+</div>
+                            <div id="SelectedSetDescription"></div>
+                            <div style="clear:both;"></div>
+                        </div>
+                    </div>
+                    <div id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_EditSetPanelDiv" class="EditSetInfo" style="float: left; display: none;width:100%;">
+	
+                        <div id="editSetContainerDiv" class="container">
+                            <div class="content left">
+                                <iframe src="../Sets/EditImage.aspx" style="border: none;width: 100%;height:94px;background:transparent;" frameborder="0" allowtransparency="true"></iframe>
+                                <div class="ButtonDiv">
+                                    <a onclick="UpdateSetHandler();return false;" class="btn-control btn-control-small translate">Save</a>
+                                    <a onclick="toggleEditView(true);return false;" class="btn-control btn-control-small translate">Cancel</a>
+                                </div>
+                            </div>
+                            <div class="content right">
+                                <span id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_SetName" style="display: none;"></span>
+                                
+                                <span class="form-label">Name:</span><br>
+                                
+                                
+                            </div>
+                            <div class="sort-msg hint-text">Click and drag items into your preferred order.</div>
+                        </div>
+                    
+</div>
+                    <div id="CreateFind_Button" roblox-create-find="" class="btn-large btn-primary">Create New <span class="btn-text">Create New</span></div>
+                    <div class="clear"></div>
+                </div>
+                
+                <div class="clear"></div>
+                <div id="AssetSetItemsContainer">
+                    <div id="HasNoSubscribedSetsPanel" style="display: none">
+                        You are not subscribed to any sets. Find some <a href="/Catalog/Lists.aspx?m=AssetSets&amp;q=">
+                            here</a>.
+                    </div>
+                    <div id="HasNoOwnedSetsPanel" style="display: none">
+                        You do not own any sets. 
+                    </div>
+                    <div id="PagingContainerDivTop">
+                        <div class="pager previous disabled" onclick=""></div>
+                        <div class="page text">
+                            Page <input class="Paging_Input" type="text" value="1"> of 
+                            <span class="paging_pagenums_container">2</span>
+                        </div>
+                        <div class="pager next" onclick=""></div>
+                    </div>
+                    <div id="AssetSetItems"><div class="item"><a class="link_container" href="/item.aspx?setItemId=1&amp;avID=1"><img alt="Model 01" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 01<br></a><div class="setitem_options true true2" style="display: block;"><div class="spacer" style="display: block;"></div><div class="container outer" style="display: block;"><div class="container inner" style="top: 0; width: auto;"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div><div class="NewVersionDropDownItem">Preview Update</div><div class="NewVersionDropDownItem">Update</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=2&amp;avID=1"><img alt="Model 02" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 02<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=3&amp;avID=1"><img alt="Model 03" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 03<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=4&amp;avID=1"><img alt="Model 04" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 04<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=5&amp;avID=1"><img alt="Model 05" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 05<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=6&amp;avID=1"><img alt="Model 06" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 06<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=7&amp;avID=1"><img alt="Model 07" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 07<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=8&amp;avID=1"><img alt="Model 08" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 08<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=9&amp;avID=1"><img alt="Model 09" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 09<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=10&amp;avID=1"><img alt="Model 10" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 10<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=11&amp;avID=1"><img alt="Model 11" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 11<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=12&amp;avID=1"><img alt="Model 12" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 12<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=13&amp;avID=1"><img alt="Model 13" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 13<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=14&amp;avID=1"><img alt="Model 14" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 14<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=15&amp;avID=1"><img alt="Model 15" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 15<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=16&amp;avID=1"><img alt="Model 16" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 16<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=17&amp;avID=1"><img alt="Model 17" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 17<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=18&amp;avID=1"><img alt="Model 18" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 18<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=19&amp;avID=1"><img alt="Model 19" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 19<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=20&amp;avID=1"><img alt="Model 20" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 20<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=21&amp;avID=1"><img alt="Model 21" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 21<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=22&amp;avID=1"><img alt="Model 22" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 22<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=23&amp;avID=1"><img alt="Model 23" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 23<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=24&amp;avID=1"><img alt="Model 24" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 24<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="item"><a class="link_container" href="/item.aspx?setItemId=25&amp;avID=1"><img alt="Model 25" class="handle" src="/archive/2015/catalog-item-media/script-thumbnail.png"><br>Model 25<br></a><div class="setitem_options false"><div class="spacer"></div><div class="container outer"><div class="container inner"><div class="removeButton NewVersionDropDownItem">Delete</div><div class="moveItem NewVersionDropDownItem">Move to Another Set</div></div></div></div></div><div class="clear"></div></div>
+                    <div id="PagingContainerDivBottom">
+                        <div class="pager previous disabled" onclick=""></div>
+                        <div class="page text">
+                            Page <input class="Paging_Input" type="text" value="1"> of 
+                            <span class="paging_pagenums_container">2</span>
+                        </div>
+                        <div class="pager next" onclick=""></div>
+                    </div>
+                    <div id="SetUrlDiv" class="footnote clear text"></div>
+                    <div class="clear"></div>
+                </div>
+            <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+
+            <div id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_CreateSetPanelDiv" class="createSetPanelPopup" style="width: 400px; height: 100%;padding: 0px; float: left; display: none;">
+	
+                
+            
+</div>
+
+            <div id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_Div1" class="ConfirmationModal moveItemContainerDiv SetsPagePopupContainer smallModal" style="display: none;">
+
+                        <div class="Title">Move Item</div>
+                        
+                        <div class="GenericModalBody">
+                            <div class="set-body">
+                                <div class="set-section">
+                                    <img>
+                                    <span class="itemName"></span>
+                                </div>
+                                <div class="set-section">
+                                    <label class="set-label">Select Set:</label>
+                                    <select class="dropdown"></select>
+                                    <input type="hidden" id="assetItemIDHidden" value="">
+                                </div>
+                            </div>
+                            <div class="ConfirmationModalButtonContainer">
+                                <div id="roblox-move-btn" class="btn-large btn-primary">
+                                    Move Item
+                                </div>
+                                <div id="roblox-cancel-btn" class="btn-large btn-negative">
+                                    Cancel
+                                </div>
+                            </div>
+                        </div>
+            </div>
+        </div>
+    </div>
+    
+
+    
+    <script type="text/javascript" language="javascript">
+        if(typeof Roblox === "undefined"){
+            Roblox = {}
+        }
+        if(typeof Roblox.Sets === "undefined"){
+            Roblox.Sets = {};
+        }
+
+        //<sl:translate>
+        Roblox.Sets.Resources = {
+            doesNotExist: "This set does not exist..."
+            , noItems: "This set contains no items..."
+            , addSome: "Add some now!"
+            , shareLink: "Share this set with anyone by sending them this link: "
+            , deleteSet: "Delete Set"
+            , areYouSureDelete: "Are you sure you want to delete this set?\nThis action cannot be undone."
+            , ok: "OK"
+            , unsubscribeSet: "Unsubscribe from Set"
+            , unsubscribeSure: "Are you sure you want to unsubscribe from this set?"
+            , findSet: "Find Set"
+            , problemWithImage: 'There was a problem with this image.'
+            , problemWithDesc: 'There was a problem with this description.'
+            , nameExists: "You already have a set with that name."
+            , nameProblem: 'There was a problem with this name.'
+            , less: "Less"
+            , more: "More"
+            , saveSort: "Save Sort"
+            , doYouWantToSave: "Do you want to save your sort?"
+            , cantMove: "You can't move an item to the set it's currently in."
+            , moveProblem: 'There was a problem moving your item.'
+            , deleteItem: "Delete Item"
+            , removeItem: "Are you sure you want to remove this item?"
+        }
+        //</sl:translate>
+
+        var myRobloxUserName = '';
+        var domainUrl = 'http://www.roblox.com';
+        var setNameClientID = 'ctl00_ctl00_cphRoblox_cphMyRobloxContent_SetName';
+        var setDescriptionEditableClientID = 'ctl00_ctl00_cphRoblox_cphMyRobloxContent_SetDescriptionEditableDiv';
+        var setNameEditableClientID = 'ctl00_ctl00_cphRoblox_cphMyRobloxContent_SetNameEditableDiv';
+        var setEditableClientID = 'ctl00_ctl00_cphRoblox_cphMyRobloxContent_EditSetPanelDiv';
+        var createSetPanelDivClientID = 'ctl00_ctl00_cphRoblox_cphMyRobloxContent_CreateSetPanelDiv';
+        var IsSuperSafe = false;
+    </script>
+    <script src="//ajax.googleapis.com/ajax/libs/jqueryui/1.10.4/jquery-ui.min.js"></script>
+
+
+                    <div style="clear:both"></div>
+                </div></body></html>

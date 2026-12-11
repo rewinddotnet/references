@@ -1,0 +1,9 @@
+Copyright 2010, 2012 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. All Rights Reserved.
+
+Rewind Sans Bold is a modified, unhinted derivative of the February 27, 2015 captured Source Sans Pro 1.038 webfont by Adobe Systems Incorporated and Paul D. Hunt. Modification by the Rewind project: remove TrueType hint programs and rename the font; retain original outlines, character mapping, glyph order, advances and kerning. Original SHA-256: 5b7c477cf0c224f554604e06c47f6d5eef4f153e7b14ae35a9439b790d07e32c. Licensed under SIL Open Font License 1.1.
+
+The preserved source WOFF is unchanged. This 2026 derivative retains its WOFF container and all layout data and outline geometry. It removes TrueType hint programs, resets their flags and instruction limits, and renames the modified font to Rewind Sans / RewindSans-Bold. FontTools recalculates checksums and glyph offsets. The original copyright/license remain embedded and the unchanged license accompanies this file.
+
+The captured name ID 0 contains the malformed text "Straight l". Its replacement restores the original Adobe copyright statement from the unchanged embedded name ID 13/license; this repairs attribution metadata without changing preserved source bytes.
+
+Reproduce with Python and FontTools 4.66.1 using derive.py. FontTools is a reproduction dependency only; archive compilation can copy the resulting hash-pinned WOFF without a Python or frontend runtime dependency.

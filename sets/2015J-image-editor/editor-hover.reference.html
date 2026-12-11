@@ -1,0 +1,72 @@
+<!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" id="www-roblox-com"><head>
+        <title></title>
+        
+
+
+
+
+        
+
+        <style>
+        #uploader-style
+        {
+            position:absolute;
+            top:0;
+            left:0;
+            z-index:1;
+            background-color:#000;
+            color:#fff;
+            width:100%;
+            font-size:11px;
+            text-align:center;
+            opacity: .75;
+            cursor:pointer;
+        }
+        #uploader-style.hover
+        {
+            opacity: 1;
+            cursor:pointer;
+        }
+        input:hover
+        {
+            cursor:pointer;
+        }
+        .Uploader
+        {
+            position:relative;
+            left:-158px;    
+        }
+        @-moz-document url-prefix() {
+            .Uploader
+            {
+                position:relative;
+                left:-140px;
+            }
+        }
+        </style>
+    </head>
+    <body style="margin:0;padding:0;font-family:Arial,Helvetica,sans-serif;">
+        <form name="Sets_UpdateImage" method="post" action="/Sets/EditImage.aspx" id="Sets_UpdateImage" onsubmit="Upload_Click" style="margin:0;padding:0;" enctype="multipart/form-data">
+<div>
+
+</div>
+
+<div>
+
+	
+	
+</div>
+            <div style="position:relative;height:75px;width:75px;overflow:hidden;" id="image-editor-box">
+                <input type="file" name="Uploader" id="Uploader" class="Uploader" style="cursor:pointer;position:relative;z-index:2;opacity: 0;filter: alpha(opacity=0);-ms-filter: 'progid:DXImageTransform.Microsoft.Alpha(Opacity=0)';-khtml-opacity: 0;">
+                <div id="uploader-style" class="hover">Choose Image</div>
+                <img id="SetIcon" src="/archive/thumbs/unavail-100x100.png" width="75px" height="75px" style="position:absolute;top:0;left:0;">
+            </div>
+            
+            
+            
+        
+        
+        </form>
+    
+
+</body></html>

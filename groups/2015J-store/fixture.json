@@ -1,0 +1,29 @@
+{
+  "name": "Store Reference",
+  "items": [
+    {
+      "name": "Store dual-price shirt",
+      "kind": "shirt",
+      "price": 10,
+      "currency": "robux",
+      "alternate_price": 100,
+      "ageDays": 2
+    },
+    {
+      "name": "Store ticket pants",
+      "kind": "pants",
+      "price": 20,
+      "currency": "tickets",
+      "alternate_price": null,
+      "ageDays": 3
+    },
+    {
+      "name": "Store Robux shirt",
+      "kind": "tshirt",
+      "price": 40,
+      "currency": "robux",
+      "alternate_price": null,
+      "ageDays": 7
+    }
+  ]
+}

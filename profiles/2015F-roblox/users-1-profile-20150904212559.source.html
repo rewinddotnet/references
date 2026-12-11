@@ -1,0 +1,3117 @@
+
+<!DOCTYPE html>
+<!--[if IE 8]><html class="ie8" ng-app="robloxApp"><![endif]-->
+<!--[if gt IE 8]><!-->
+<html>
+<!--<![endif]-->
+<head>
+    <!-- MachineID: WEB154 -->
+    <title>ROBLOX.com</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,requiresActiveX=true" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="ROBLOX Corporation" />
+    <meta name="description" content="User-generated MMO gaming site for kids, teens, and adults. Players architect their own worlds. Builders create free online games that simulate the real world. Create and play amazing 3D games. An online gaming cloud and distributed physics engine." />
+    <meta name="keywords" content="free games, online games, building games, virtual worlds, free mmo, gaming cloud, physics engine" />
+    <meta name="apple-itunes-app" content="app-id=431946152" />
+
+    
+    <link rel="icon" type="image/vnd.microsoft.icon" href="/favicon.ico" />
+
+    
+    <link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,500,600,700" rel="stylesheet" type="text/css">
+
+    
+    
+<link rel='stylesheet' href='/CSS/Base/CSS/FetchCSS?path=leanbase___f9e2a82b042c4b4f945b16e30fb19e87_m.css' />
+
+    
+<link rel='stylesheet' href='/CSS/Base/CSS/FetchCSS?path=page___4894e0966bc59fe58296b25686c8eaf5_m.css' />
+
+    
+    
+    
+    <script type='text/javascript' src='//ajax.aspnetcdn.com/ajax/jQuery/jquery-1.11.1.min.js'></script>
+<script type='text/javascript'>window.jQuery || document.write("<script type='text/javascript' src='/js/jquery/jquery-1.11.1.js'><\/script>")</script>
+<script type='text/javascript' src='//ajax.aspnetcdn.com/ajax/jquery.migrate/jquery-migrate-1.2.1.min.js'></script>
+<script type='text/javascript'>window.jQuery || document.write("<script type='text/javascript' src='/js/jquery/jquery-migrate-1.2.1.js'><\/script>")</script>
+
+
+    
+    <script type='text/javascript' src='http://js.rbxcdn.com/35442da4b07e6a0ed6b085424d1a52cb.js'></script>
+
+
+    
+    
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+
+    <script type="text/javascript">
+    googletag.cmd.push(function() {
+        Roblox = Roblox || {};
+        Roblox.AdsHelper = Roblox.AdsHelper || {};
+        Roblox.AdsHelper.slots = [];
+        Roblox.AdsHelper.slots = Roblox.AdsHelper.slots || []; Roblox.AdsHelper.slots.push({slot:googletag.defineSlot("/1015347/Roblox_Profile_Left_300x250", [300, 250], "3331393534353839").addService(googletag.pubads()), id: "3331393534353839", path: "/1015347/Roblox_Profile_Left_300x250"});
+Roblox.AdsHelper.slots = Roblox.AdsHelper.slots || []; Roblox.AdsHelper.slots.push({slot:googletag.defineSlot("/1015347/Roblox_Profile_Right_300x250", [300, 250], "3331313039343931").addService(googletag.pubads()), id: "3331313039343931", path: "/1015347/Roblox_Profile_Right_300x250"});
+Roblox.AdsHelper.slots = Roblox.AdsHelper.slots || []; Roblox.AdsHelper.slots.push({slot:googletag.defineSlot("/1015347/Roblox_Profile_Top_728x90", [728, 90], "3130383637333735").addService(googletag.pubads()), id: "3130383637333735", path: "/1015347/Roblox_Profile_Top_728x90"});
+
+        for (var key in Roblox.AdsHelper.slots) {
+            var slot = Roblox.AdsHelper.slots[key].slot;
+            var id = Roblox.AdsHelper.slots[key].id;
+            var path = Roblox.AdsHelper.slots[key].path;
+
+            if (slot.renderEnded != "undefined") {
+                (function(slot, id)
+                {
+                    slot.renderEndedOld = slot.renderEnded;
+                    slot.renderEnded = function() {
+                        slot.renderEndedOld();
+                        if ($('#' + id + '.gutter').css('display') == "none") {
+                            $(document).trigger("GuttersHidden");
+                        }
+                        if ($('#' + id + '.filmstrip').css('display') == "none") {
+                            $(document).trigger("FilmStripHidden");
+                        }
+                    };
+                }(slot, id));
+            }
+        }
+
+        googletag.pubads().setTargeting("Age", "Unknown");
+                    googletag.pubads().setTargeting("Env",  "Production");
+                                                googletag.pubads().enableSingleRequest();
+        googletag.pubads().collapseEmptyDivs();
+        googletag.enableServices();
+    });
+    </script>  
+<script type="text/javascript">
+    var Roblox = Roblox || {};
+    Roblox.AdsHelper = Roblox.AdsHelper || {};
+
+    Roblox.AdsHelper.toggleAdsSlot = function (slotId, GPTRandomSlotIdentifier) {
+        var gutterAdsEnabled = false;
+        if (gutterAdsEnabled) {
+            googletag.display(GPTRandomSlotIdentifier);
+            return;
+        }
+        
+        if (typeof slotId !== 'undefined' && slotId && slotId.length > 0) {
+            var slotElm = $("#"+slotId);
+            if (slotElm.is(":visible")) {
+                googletag.display(GPTRandomSlotIdentifier);
+            }else {
+                switch(slotId) {
+                    case "Skyscraper-Adp-Left":
+                        Roblox.AdsHelper.adLeftTemplate = slotElm.html();
+                        slotElm.empty();
+                        break;
+                    case "Skyscraper-Adp-Right":
+                        Roblox.AdsHelper.adRightTemplate = slotElm.html();
+                        slotElm.empty();
+                        break;
+                    case "Leaderboard-Abp":
+                        Roblox.AdsHelper.adLeaderboardTemplate = slotElm.html();
+                        slotElm.empty();
+                        break;
+                    case "GamePageAdDiv1":
+                        Roblox.AdsHelper.adGamePageAdDiv1Template = slotElm.html();
+                        slotElm.empty();
+                        break;
+                    case "GamePageAdDiv2":
+                        Roblox.AdsHelper.adGamePageAdDiv2Template = slotElm.html();
+                        slotElm.empty();
+                        break;
+                    case "GamePageAdDiv3":
+                        Roblox.AdsHelper.adGamePageAdDiv3Template = slotElm.html();
+                        slotElm.empty();
+                        break;
+                    case "ProfilePageAdDiv1":
+                        Roblox.AdsHelper.adProfilePageAdDiv1Template = slotElm.html();
+                        slotElm.empty();
+                        break;
+                    case "ProfilePageAdDiv2":
+                        Roblox.AdsHelper.adProfilePageAdDiv2Template = slotElm.html();
+                        slotElm.empty();
+                        break;
+                    default:
+                        return;
+                } 
+            }
+        }
+    }
+</script><script type="text/javascript">
+    $(function () {
+        Roblox.JSErrorTracker.initialize({ 'suppressConsoleError': true});
+    });
+</script>
+    <meta property="description" content="View ROBLOX&#39;s profile on ROBLOX.  ROBLOX is the place for free games online, where people like ROBLOX imagine, build, and share their creations with their friends in a kid-safe environment.  There are millions of free games on ROBLOX.  3 of them are ROBLOX&#39;s pics on ROBLOX for best free games.  ROBLOX is the creator of 27 free games.  Visit ROBLOX now to play ROBLOX&#39;s free games and discover thousands of others!" />
+
+
+
+    
+    <!--[if lt IE 9]>
+        <script src="//oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+        <script src="//oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+    
+    	<script type="text/javascript">
+
+        var _gaq = _gaq || [];
+
+		    _gaq.push(['_setAccount', 'UA-11419793-1']);
+		    _gaq.push(['_setCampSourceKey', 'rbx_source']);
+		    _gaq.push(['_setCampMediumKey', 'rbx_medium']);
+		    _gaq.push(['_setCampContentKey', 'rbx_campaign']);
+		        _gaq.push(['_setDomainName', 'roblox.com']);
+		_gaq.push(['b._setAccount', 'UA-486632-1']);
+		_gaq.push(['b._setCampSourceKey', 'rbx_source']);
+		_gaq.push(['b._setCampMediumKey', 'rbx_medium']);
+		_gaq.push(['b._setCampContentKey', 'rbx_campaign']);
+
+		_gaq.push(['b._setDomainName', 'roblox.com']);
+        
+            _gaq.push(['b._setCustomVar', 1, 'Visitor', 'Anonymous', 2]);
+            _gaq.push(['b._trackPageview']);    
+        
+        
+        
+
+		_gaq.push(['c._setAccount', 'UA-26810151-2']);
+		_gaq.push(['c._setDomainName', 'roblox.com']);
+
+		(function() {
+			var ga = document.createElement('script');
+			ga.type = 'text/javascript';
+			ga.async = true;
+			ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+			var s = document.getElementsByTagName('script')[0];
+			s.parentNode.insertBefore(ga, s);
+		})();
+
+	</script>
+
+    <div id="roblox-linkify" data-enabled="true" data-regex="(https?\:\/\/)?(?:www\.)?([a-z0-9\-]{2,}\.)*((m|de|www|web|api|blog|wiki|help|corp|polls|bloxcon|developer)\.roblox\.com|robloxlabs\.com)((\/[A-Za-z0-9-+&amp;@#\/%?=~_|!:,.;]*)|(\b|\s))" data-regex-flags="gm"></div>
+            <script type="text/javascript">
+            $(function() {
+                if (Roblox.EventStream) {
+                    Roblox.EventStream.InitializeEventStream("http://ecsv2.roblox.com/www/e.png");
+                }
+            });
+        </script>
+
+    
+    
+</head>
+<body>
+    
+    
+
+
+<div id="fb-root"></div>
+
+<div class="wrap no-gutter-ads logged-out"
+     data-gutter-ads-enabled="false">
+
+
+<div id="header" class="navbar-fixed-top rbx-header" role="navigation">
+    <div class="container-fluid">
+        <div class="rbx-navbar-header">
+            <div data-behavior="nav-notification" class="rbx-nav-collapse" onselectstart="return false;">
+                
+                <div class="rbx-nav-notification hide rbx-font-xs"
+                       title="0">
+                    
+                </div>
+                
+            </div>
+            <div class="navbar-header">
+                <a class="navbar-brand" href="/"><span class="logo"></span></a>
+            </div>
+        </div>
+        <ul class="nav rbx-navbar hidden-xs hidden-sm col-md-4 col-lg-3">
+            <li>
+                <a href="/games">Games</a>
+            </li>
+            <li>
+                <a href="/catalog">Catalog</a>
+            </li>
+            <li>
+                <a href="/develop">Develop</a>
+            </li>
+            <li>
+                <a class="buy-robux" href="/upgrades/robux?ctx=nav">ROBUX</a>
+            </li>
+        </ul><!--rbx-navbar-->
+        <div id="navbar-universal-search" class="navbar-left rbx-navbar-search col-xs-5 col-sm-6 col-md-3" data-behavior="univeral-search" role="search">
+            <div class="input-group rbx-input-group">
+
+                <input id="navbar-search-input" class="form-control rbx-input-field" type="text" placeholder="Search" maxlength="120" />
+                <div class="input-group-btn rbx-input-group-btn">
+                    <button id="navbar-search-btn" class="rbx-input-addon-btn" type="submit">
+                        <span class="rbx-icon-nav-search"></span>
+                    </button>
+                </div>
+            </div>
+            <ul data-toggle="dropdown-menu" class="rbx-dropdown-menu" role="menu">
+                <li class="rbx-navbar-search-option selected" data-searchurl="/search/users?keyword=">
+                    <span class="rbx-navbar-search-text">Search <span class="rbx-navbar-search-string"></span> in People</span>
+                </li>
+                        <li class="rbx-navbar-search-option" data-searchurl="/games/?Keyword=">
+                            <span class="rbx-navbar-search-text">Search <span class="rbx-navbar-search-string"></span> in Games</span>
+                        </li>
+                        <li class="rbx-navbar-search-option" data-searchurl="/catalog/browse.aspx?CatalogContext=1&amp;Keyword=">
+                            <span class="rbx-navbar-search-text">Search <span class="rbx-navbar-search-string"></span> in Catalog</span>
+                        </li>
+                        <li class="rbx-navbar-search-option" data-searchurl="/groups/search.aspx?val=">
+                            <span class="rbx-navbar-search-text">Search <span class="rbx-navbar-search-string"></span> in Groups</span>
+                        </li>
+                        <li class="rbx-navbar-search-option" data-searchurl="/develop/library?CatalogContext=2&amp;Category=6&amp;Keyword=">
+                            <span class="rbx-navbar-search-text">Search <span class="rbx-navbar-search-string"></span> in Library</span>
+                        </li>
+            </ul>
+        </div><!--rbx-navbar-search-->
+        <div class="navbar-right rbx-navbar-right col-xs-4 col-sm-3">
+                <ul class="nav navbar-right rbx-navbar-right-nav" data-display-opened="False">
+                    <li>
+                        <a id="header-login" class="rbx-navbar-login" data-behavior="login" data-toggle="popover" data-bind="popover-login" data-viewport="#header">Log In</a>
+                    </li>
+                    <div id="iFrameLogin" class="rbx-popover-content" data-toggle="popover-login" role="menu">
+                        <iframe class="rbx-navbar-login-iframe" src="https://www.roblox.com/Login/iFrameLogin.aspx?loginRedirect=True&amp;parentUrl=http%3a%2f%2fwww.roblox.com%2fusers%2f1%2fprofile" scrolling="no" frameborder="0" width="320"></iframe>
+                    </div>
+                    <li>
+                        <a class="rbx-navbar-signup" href="/Login/NewAge.aspx">Sign Up</a>
+                    </li>
+                    <li class="rbx-navbar-right-search" data-toggle="toggle-search">
+                        <a class="rbx-menu-icon">
+                            <span class="rbx-icon-nav-search-white"></span>
+                        </a>
+                    </li>
+                </ul>
+        </div><!-- navbar right-->
+        <ul class="nav rbx-navbar hidden-md hidden-lg col-xs-12">
+            <li>
+                <a href="/games">Games</a>
+            </li>
+            <li>
+                <a href="/catalog">Catalog</a>
+            </li>
+            <li>
+                <a href="/develop">Develop</a>
+            </li>
+            <li>
+                <a class="buy-robux" href="/upgrades/robux?ctx=nav">ROBUX</a>
+            </li>
+        </ul><!--rbx-navbar-->
+    </div>
+</div>
+
+
+<!-- LEFT NAV MENU -->
+    <div class="container-main    ">
+            <script type="text/javascript">
+                if (top.location != self.location) {
+                    top.location = self.location.href;
+                }
+            </script>
+        <noscript><div class="SystemAlert"><div class="rbx-alert-info" role="alert">Please enable Javascript to use all the features on this site.</div></div></noscript>
+        <div class="content  ">
+
+                                        <div id="Leaderboard-Abp" class="abp leaderboard-abp">
+                    
+
+<div style="width: 728px; " class="abp adp-gpt-container">
+    <span id='3130383637333735' class="GPTAd banner" data-js-adtype="gptAd">
+    </span>
+        <div class="ad-annotations " style="width: 728px">
+            <span class="ad-identification">
+                Advertisement
+                    <span> - </span>
+                    <a href="" class="UpsellAdButton" title="Click to learn how to remove ads!">Why am I seeing ads?</a>
+            </span>
+                <a class="BadAdButton" href="/Ads/ReportAd.aspx" title="click to report an offensive ad">Report</a>
+        </div>
+    <script type="text/javascript">
+        googletag.cmd.push(function () {
+            if (typeof Roblox.AdsHelper !== "undefined" && typeof Roblox.AdsHelper.toggleAdsSlot !== "undefined") {
+                Roblox.AdsHelper.toggleAdsSlot("Leaderboard-Abp", "3130383637333735");
+            } else {
+                googletag.display("3130383637333735");
+            }
+        });
+    </script>
+</div>
+
+
+                </div>
+            
+
+
+<script type="text/javascript">
+    var Roblox = Roblox || {};
+</script>
+
+<div class="profile-container" ng-modules="robloxApp, profile, robloxApp.helpers">
+
+<div class="section profile-header">
+    <div class="profile-avatar-image">
+        <span class="avatar-image-link" data-3d-url="/avatar-thumbnail-3d/json?userId=1"  data-js-files='http://js.rbxcdn.com/1b5ff54032ecaa6588a0c5f2ad7e1a4c.js' ><img alt='ROBLOX' class='' src='http://t7.rbxcdn.com/c81e2592378ba0829a02fbcf33b48f58' /></span>
+    </div>
+    <div class="profile-header-content" ng-controller="profileHeaderController">
+
+
+<div data-userid="0"
+     data-profileuserid="1"
+     data-profileusername="ROBLOX"
+     data-friendscount="0"
+     data-followerscount="120537"
+     data-followingscount="1"
+     data-acceptfriendrequesturl="/api/friends/acceptfriendrequest"
+     data-incomingfriendrequestid="0"
+     data-arefriends=false
+     data-friendurl="/friends.aspx"
+     data-incomingfriendrequestpending=false
+     data-maysendfriendinvitation=false
+     data-friendrequestpending=false
+     data-sendfriendrequesturl="/api/friends/sendfriendrequest"
+     data-removefriendrequesturl="/api/friends/removefriend"
+     data-mayfollow=false
+     data-isfollowing=false
+     data-followurl="/user/follow"
+     data-unfollowurl="/api/user/unfollow"
+     data-canmessage=true
+     data-messageurl="/messages/compose?recipientId=1"
+     data-canbefollowed=false
+     data-canpartywithuser=false
+     data-canchatwithuser=false
+     data-cantrade=false
+     data-isblockbuttonvisible=false
+     data-getfollowscript=""
+     data-ismorebtnvisible=false
+     data-isvieweeblocked=false
+     data-mayimpersonate=false
+     data-impersonateurl=""
+     profile-header-data
+     profile-header-layout="profileHeaderLayout"
+     class="hidden"></div>
+        <div class="header-title">
+            <h1>ROBLOX</h1>
+                <span class="rbx-icon-tbc"></span>
+        </div>
+        <div class="header-userstatus">
+            <span ng-non-bindable>"Welcome to ROBLOX!"</span>
+        </div>
+        <div class="header-details">
+            <ul class="details-info">
+                <li>
+                    <div>Friends</div>
+                    <div class="rbx-lead">
+                        <a class="rbx-link" href="/friends.aspx?UserID=1" ng-cloak>{{profileHeaderLayout.friendsCount | number }}</a>
+                    </div>
+                </li>
+                <li>
+                    <div>Followers</div>
+                    <div class="rbx-lead">
+                        <a class="rbx-link" href="/friends.aspx?UserID=1" ng-cloak>{{profileHeaderLayout.followersCount | number }}</a>
+                    </div>
+                </li>
+                <li>
+                    <div>Following</div>
+                    <div class="rbx-lead">
+                        <a class="rbx-link" href="/friends.aspx?UserID=1" ng-cloak>{{profileHeaderLayout.followingsCount | number }}</a>
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="details-actions">
+                     <li class="btn-friends" ng-if="!profileHeaderLayout.areFriends" ng-cloak>
+                         <button ng-if="profileHeaderLayout.incomingFriendRequestPending"
+                                 ng-cloak
+                                 class="rbx-btn-control-sm"
+                                 data-target-url="/api/friends/acceptfriendrequest"
+                                 data-friend-request-id="0"
+                                 data-target-user-id="1"
+                                 data-friends-url="/friends.aspx"
+                                 ng-click="acceptFriendRequest()">
+                             Accept Friend Request
+                         </button>
+                         <button ng-if="!profileHeaderLayout.incomingFriendRequestPending
+                                        && profileHeaderLayout.maySendFriendInvitation"
+                                 ng-cloak
+                                 class="rbx-btn-control-sm"
+                                 ng-click="sendFriendRequest()">
+                             Send Friend Request
+                         </button>
+                         <button ng-if="!profileHeaderLayout.incomingFriendRequestPending
+                                    && !profileHeaderLayout.maySendFriendInvitation
+                                    && profileHeaderLayout.friendRequestPending"
+                                 ng-cloak
+                                 class="rbx-btn-control-sm disabled">
+                             Friend Request Pending
+                         </button>
+                         <button ng-if="!profileHeaderLayout.incomingFriendRequestPending
+                                    && !profileHeaderLayout.maySendFriendInvitation
+                                    && !profileHeaderLayout.friendRequestPending"
+                                 ng-cloak
+                                 class="rbx-btn-control-sm disabled">
+                             Send Friend Request
+                         </button>
+
+                     </li>
+                    <li class="btn-friends" ng-if="profileHeaderLayout.areFriends" ng-cloak>
+                        <button class="rbx-btn-control-sm"
+                                data-target-url="/api/friends/removefriend"
+                                data-target-user-id="1"
+                                ng-mouseenter="hover = true"
+                                ng-mouseleave="hover =false"
+                                ng-class="{'btn-unfollow': hover}"
+                                ng-click="removeFriend()">
+                            Unfriend
+                        </button>
+                    </li>
+                <li class="btn-messages">
+                    <button class="rbx-btn-control-sm"
+                            ng-disabled="!profileHeaderLayout.canMessage || profileHeaderLayout.userId == 0"
+                            ng-click="sendMessage()"
+                            ng-cloak>
+                        Message
+                    </button>
+                </li>
+                <li class="btn-follow" ng-if="profileHeaderLayout.mayFollow" ng-cloak>
+                    <button class="rbx-btn-control-sm"
+                            ng-click="unFollow()"
+                            ng-cloak
+                            ng-if="profileHeaderLayout.isFollowing"
+                            ng-mouseenter="hover = true"
+                            ng-mouseleave="hover =false"
+                            ng-class="{'btn-unfollow': hover}">
+                        <span ng-show="!hover">Following</span>
+                        <span ng-show="hover">Unfollow</span>
+                    </button>
+
+                    <button class="rbx-btn-control-sm"
+                            ng-click="follow()"
+                            ng-cloak
+                            ng-if="!profileHeaderLayout.isFollowing">
+                        Follow
+                    </button>
+                </li>
+            </ul>
+        </div><!--header-details-->
+        <p ng-show="profileHeaderLayout.hasError" ng-cloak class="rbx-font-sm rbx-text-danger header-details-error">{{profileHeaderLayout.errorMsg}}</p>
+        <div id="profile-header-more" class="profile-header-more" ng-show="profileHeaderLayout.isMoreBtnVisible"
+             ng-cloak>
+            <a id="popover-link" class="rbx-menu-item" data-toggle="popover" data-bind="profile-header-popover-content">
+                <span class="rbx-icon-more"></span>
+            </a>
+            <div id="popover-content" class="rbx-popover-content" data-toggle="profile-header-popover-content">
+                <ul class="rbx-dropdown-menu" role="menu">
+                    <li ng-show="profileHeaderLayout.canBeFollowed" ng-cloak><a id="profile-join-game">Join Game</a></li>
+                    <li ng-show="profileHeaderLayout.canPartyWithUser" ng-cloak><a ng-click="inviteToParty()" id="profile-invite-to-party">Invite To Party</a></li>
+                    <li ng-show="profileHeaderLayout.canChatWithUser" ng-cloak><a ng-click="startChatting()" id="profile-start-chatting">Start Chatting</a></li>
+                    <li ng-show="profileHeaderLayout.canTrade" ng-cloak><a ng-click="tradeItems()" id="profile-trade-items">Trade Items</a></li>
+                    <li ng-show="profileHeaderLayout.isBlockButtonVisible" ng-cloak>
+                        <a ng-bind="!profileHeaderLayout.isVieweeBlocked ? 'Block User' : 'Unblock User'"
+                           ng-click="blockUser()"
+                           id="profile-block-user"
+                           ng-cloak></a>
+                    </li>
+                </ul>
+            </div>
+            <script type="text/javascript">
+                $(function() {
+                    $("#profile-header-more").on("click touchstart", "#profile-join-game", function() {
+                        // NOTE: global var set due to legacy game launch code.
+                        play_placeId = 0;
+                        
+                    });
+                });
+            </script>
+<div>
+    <script type="text/javascript">
+        Roblox.uiBootstrap = {};
+        Roblox.uiBootstrap = {
+            modalBackdropTemplateLink: "/viewapp/common/template/modal/backdrop.html",
+            modalWindowTemplateLink: "/viewapp/common/template/modal/window.html"
+        };
+    </script>
+    <script type="text/ng-template" id="ProfileBlockUserModel.html">
+        <div class="modal-content ">
+            <div class="modal-header">
+                <button type="button" class="close" ng-click="close()">
+                    <span aria-hidden="true"><span class="rbx-icon-close"></span></span><span class="sr-only">Close</span>
+                </button>
+                <h4>Warning</h4>
+            </div>
+            <div class="modal-body">
+                Are you sure you want to unblock this user?
+            </div>
+            <div class="modal-footer">
+                    <button type="submit" id="purchaseConfirm" class="rbx-btn-control-xs" ng-click="submit()">
+                        Unblock
+                    </button>
+
+                    <button type="button" class="rbx-btn-secondary-xs" ng-click="close()">
+                        Cancel
+                    </button>
+            </div>
+            </div><!-- /.modal-content -->
+    </script>
+</div>
+<div>
+    <script type="text/javascript">
+        Roblox.uiBootstrap = {};
+        Roblox.uiBootstrap = {
+            modalBackdropTemplateLink: "/viewapp/common/template/modal/backdrop.html",
+            modalWindowTemplateLink: "/viewapp/common/template/modal/window.html"
+        };
+    </script>
+    <script type="text/ng-template" id="ProfileUnblockUserModel.html">
+        <div class="modal-content ">
+            <div class="modal-header">
+                <button type="button" class="close" ng-click="close()">
+                    <span aria-hidden="true"><span class="rbx-icon-close"></span></span><span class="sr-only">Close</span>
+                </button>
+                <h4>Warning</h4>
+            </div>
+            <div class="modal-body">
+                Are you sure you want to block this user?
+            </div>
+            <div class="modal-footer">
+                    <button type="submit" id="purchaseConfirm" class="rbx-btn-control-xs" ng-click="submit()">
+                        Block
+                    </button>
+
+                    <button type="button" class="rbx-btn-secondary-xs" ng-click="close()">
+                        Cancel
+                    </button>
+            </div>
+                <p class="rbx-font-sm modal-footer-note">When you&#39;ve blocked a user, neither of you can directly contact the other.</p>
+            </div><!-- /.modal-content -->
+    </script>
+</div>
+        </div>
+    </div><!--profile-header-content-->
+</div><!-- profile-header -->
+    <div class="rbx-tabs-horizontal">
+        <ul id="horizontal-tabs" class="nav nav-tabs" role="tablist">
+            <li class="rbx-tab active">
+                <a class="rbx-tab-heading" href="#about" id="tab-about">
+                    <span class="rbx-lead">About</span>
+                    <span class="rbx-tab-subtitle"></span>
+                </a>
+            </li>
+            <li class="rbx-tab">
+                <a class="rbx-tab-heading" href="#creations" id="tab-creations">
+                    <span class="rbx-lead">Creations</span>
+                    <span class="rbx-tab-subtitle"></span>
+                </a>
+            </li>
+        </ul>
+        <div class="tab-content rbx-tab-content">
+            <div class="tab-pane active" id="about">
+                
+<div class="section profile-about" ng-controller="profileUtilitiesController">
+    <div class="container-header">
+        <h3>ABOUT</h3>
+            <ul class="profile-social-networks">
+                    <li>
+                        <a href="http://youtube.com/user/roblox" target="_blank" title="YouTube">
+                            <span class="profile-social YouTube"></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="http://twitch.tv/roblox/profile" target="_blank" title="Twitch">
+                            <span class="profile-social Twitch"></span>
+                        </a>
+                    </li>
+            </ul>
+    </div>
+    <div class="profile-about-content">
+        <p class="rbx-para-overflow"
+           ng-class="{'profile-blurb-more': !layoutContent.showMore}"
+           truncate
+           layout-content="layoutContent" ng-non-bindable>
+            
+        </p>
+        <span class="rbx-font-bold show-more-link"
+              ng-show="layoutContent.hasMoreContent"
+              ng-click="toggleContent(layoutContent.showMore)"
+              ng-cloak>Read {{layoutContent.linkName}}</span>
+    </div>
+    <div class="rbx-font-sm profile-about-footer">
+            <a href="/abusereport/UserProfile?id=1&amp;redirectUrl=%2Fusers%2F1%2Fprofile" class="abuse-report-link">
+                <span class="rbx-text-danger">Report Abuse</span>
+            </a>
+
+
+    </div>
+</div>
+<div class="container-list profile-avatar">
+    <h3>CURRENTLY WEARING</h3>
+    <div class="col-sm-6 profile-avatar-left">
+
+
+<div id="UserAvatar" class="thumbnail-holder" data-reset-enabled-every-page data-3d-thumbs-enabled 
+     data-url="/thumbnail/user-avatar?userId=1&amp;thumbnailFormatId=124&amp;width=300&amp;height=300" style="width:300px; height:300px;">
+    <span class="thumbnail-span" data-3d-url="/avatar-thumbnail-3d/json?userId=1"  data-js-files='http://js.rbxcdn.com/1b5ff54032ecaa6588a0c5f2ad7e1a4c.js' ><img alt='ROBLOX' class='' src='http://t7.rbxcdn.com/c81e2592378ba0829a02fbcf33b48f58' /></span>
+        <img class="user-avatar-overlay-image thumbnail-overlay" src="http://images.rbxcdn.com/bf448d2ee7f7c482b345427936c128a3.png" alt="" />
+    <span class="enable-three-dee btn-control btn-control-small"></span>
+</div>
+
+
+    </div>
+    <div class="col-sm-6 profile-avatar-right">
+        <div class="profile-avatar-mask">
+
+<div class="profile-accoutrements-container" ng-controller="profileAccoutrementsController">
+<div data-numberofaccoutrements="1"
+     data-accoutrementsperpage="8"
+     profile-accoutrements-data
+     profile-accoutrements-layout="profileAccoutrementsLayout"
+     class="hidden"></div>
+    <div id="accoutrements-slider" class="profile-accoutrements-slider"
+        profile-accoutrements-slider
+        profile-accoutrements-layout="profileAccoutrementsLayout">
+                    <ul class="accoutrement-items-container">
+                <li class="accoutrement-item">
+                    <a href="/Guest-Shirt-item?id=8561741">
+                        <img title="Guest Shirt" alt="Guest Shirt" class="accoutrement-image" src="http://t0.rbxcdn.com/0c3e218c9f1288125e14eff6865464f8" />
+                    </a>
+                </li>
+
+</div><!--profile-accoutrement-slider-->
+    <div id="accoutrments-page" class="profile-accoutrements-page-container"
+         profile-accoutrements-page
+         profile-accoutrements-layout="profileAccoutrementsLayout">
+        <span class="profile-accoutrements-page hidden" 
+              ng-class="{'page-active': profileAccoutrementsLayout.currentPageNumber == 0}" 
+              ng-click="getAccoutrementsPage(0)"></span>
+        <span class="profile-accoutrements-page hidden"
+              ng-class="{'page-active': profileAccoutrementsLayout.currentPageNumber == 1}"
+              ng-click="getAccoutrementsPage(1)"></span>
+    </div>
+</div>
+    </div>
+</div>
+</div>
+
+
+        <div class="section profile-collections" ng-controller="profileCollectionsController">
+        <div class="container-header">
+            <h3>Collections</h3>
+                        
+        </div>
+        <ul class="hlist collections-list item-list">
+                    <li class="list-item asset-item collections-item">
+                        <a href="/Pickle-and-Peanut-item?id=292853851" class="collections-link" title="Pickle and Peanut">
+                            <img src="http://t2.rbxcdn.com/05ac183d553de84a33d6e26707e01bb4" alt="Pickle and Peanut" thumbnail='{"Final":true,"Url":"http://t2.rbxcdn.com/05ac183d553de84a33d6e26707e01bb4","RetryUrl":null}' image-retry />
+                            <span class="item-name rbx-text-overflow">Pickle and Peanut</span>
+                        </a>
+            
+                    </li>
+                    <li class="list-item asset-item collections-item">
+                        <a href="/Nonquincal-The-Eldest-Junior-item?id=292012071" class="collections-link" title="Nonquincal The Eldest Junior">
+                            <img src="http://t7.rbxcdn.com/5768a08a081091756654b774da947eac" alt="Nonquincal The Eldest Junior" thumbnail='{"Final":true,"Url":"http://t7.rbxcdn.com/5768a08a081091756654b774da947eac","RetryUrl":null}' image-retry />
+                            <span class="item-name rbx-text-overflow">Nonquincal The Eldest Junior</span>
+                        </a>
+            
+                    </li>
+                    <li class="list-item asset-item collections-item">
+                        <a href="/Medium-sized-Bad-Wolf-item?id=292011521" class="collections-link" title="Medium-sized Bad Wolf">
+                            <img src="http://t3.rbxcdn.com/e9efd39a6a1ee2be525e7aa9589e7b46" alt="Medium-sized Bad Wolf" thumbnail='{"Final":true,"Url":"http://t3.rbxcdn.com/e9efd39a6a1ee2be525e7aa9589e7b46","RetryUrl":null}' image-retry />
+                            <span class="item-name rbx-text-overflow">Medium-sized Bad Wolf</span>
+                        </a>
+            
+                    </li>
+                    <li class="list-item asset-item collections-item">
+                        <a href="/Flying-Vengeance-item?id=292010998" class="collections-link" title="Flying Vengeance">
+                            <img src="http://t0.rbxcdn.com/ad22b082f084c52fefd625adae787d01" alt="Flying Vengeance" thumbnail='{"Final":true,"Url":"http://t0.rbxcdn.com/ad22b082f084c52fefd625adae787d01","RetryUrl":null}' image-retry />
+                            <span class="item-name rbx-text-overflow">Flying Vengeance</span>
+                        </a>
+            
+                    </li>
+                    <li class="list-item asset-item collections-item">
+                        <a href="/Renaissance-Bird-Keeper-item?id=292010234" class="collections-link" title="Renaissance Bird Keeper">
+                            <img src="http://t6.rbxcdn.com/3bea8d960471996040c333087820bb93" alt="Renaissance Bird Keeper" thumbnail='{"Final":true,"Url":"http://t6.rbxcdn.com/3bea8d960471996040c333087820bb93","RetryUrl":null}' image-retry />
+                            <span class="item-name rbx-text-overflow">Renaissance Bird Keeper</span>
+                        </a>
+            
+                    </li>
+                    <li class="list-item asset-item collections-item">
+                        <a href="/Loyal-Vassal-of-the-South-item?id=292009643" class="collections-link" title="Loyal Vassal of the South">
+                            <img src="http://t7.rbxcdn.com/206329dd9bbf58399c00b3a943765c69" alt="Loyal Vassal of the South" thumbnail='{"Final":true,"Url":"http://t7.rbxcdn.com/206329dd9bbf58399c00b3a943765c69","RetryUrl":null}' image-retry />
+                            <span class="item-name rbx-text-overflow">Loyal Vassal of the South</span>
+                        </a>
+            
+                    </li>
+
+            
+        </ul>
+    </div>
+
+
+
+
+
+    
+<div class="container-list">
+    <h3>GROUPS</h3>
+<div class="profile-slide-container">
+    <div id="groups-switcher" class="rbx-switcher slide-switcher groups" switcher itemscount="switcher.groups.itemsCount" currpage="switcher.groups.currPage">
+                    <ul class="slide-items-container rbx-switcher-items hlist">
+                <li class="rbx-switcher-item profile-slide-item active" ng-class="{'active': switcher.groups.currPage == 0}" data-index="0">
+                    <div class="col-sm-6 profile-slide-item-left">
+                        <div class="slide-item-emblem-container">
+                            <a href="/groups/group.aspx?gid=696519">
+                    <img class="group-item-image" src="http://t2.rbxcdn.com/6ee275fe19b870888c5c4e61522cf2a5" data-src="http://t2.rbxcdn.com/6ee275fe19b870888c5c4e61522cf2a5" data-emblem-id="135321582" />
+
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 profile-slide-item-right groups">
+                        <div class="slide-item-info">
+                            <h2 class="slide-item-name groups" ng-non-bindable>Orinthians</h2>
+                            <p class="slide-item-description groups" ng-non-bindable>With Bird-like Grace and Dragon-like Strength
+▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
+We are the Orinthians, an elite group of space marines descended from the Knights of RedCliff. We are born to defend the universe from the evil Ne&#39;Kotikoz, aliens of a sinister nature. 
+▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
+[Guide:] http://www.roblox.com/Forum/ShowPost.aspx?PostID=118356321
+▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
+*This is an official clan recognized by ROBLOX*
+▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
+This group is endorsed by ROBLOX and ran by ROBLOX Staff.</p>
+                        </div>
+                        <div class="slide-item-stats">
+                            <ul class="hlist">
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">Members</p>
+                                    <p class="slide-item-members-count rbx-font-bold">1,535</p>
+                                </li>
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">My Rank</p>
+                                    <p class="slide-item-my-rank rbx-font-bold groups">Council</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.groups.currPage == 1}" data-index="1">
+                    <div class="col-sm-6 profile-slide-item-left">
+                        <div class="slide-item-emblem-container">
+                            <a href="/groups/group.aspx?gid=679727">
+                    <img class="group-item-image" data-src="http://t2.rbxcdn.com/cb1d11737771c3a59bd7e5079fb97586" data-emblem-id="90708870" />
+
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 profile-slide-item-right groups">
+                        <div class="slide-item-info">
+                            <h2 class="slide-item-name groups" ng-non-bindable>ROBLOX Community Staff and Forum Users</h2>
+                            <p class="slide-item-description groups" ng-non-bindable>Purpose: For users to see when the Community Staff are online, so you can post on the wall or PM them about forum issues.
+
+Member ranks are organized as follows:
+*Schwagmeister - Configures items in the store.
+*PBS Manager - Every Group PBS should allow Forumers and higher ranks to be Visitors.
+*Name Level – Known around the forums for their maturity and communication skills. These players are often famous. 
+*Next Level – Recognized, very active group members who actively participate in relevant group-discussions and posts reported, bad threads.
+*Forumer - Someone who posts AND/OR reads on the forums. Politeness and 60 forum posts required for this rank. PM an organizer if you feel you meet these requirements but are still a ‘Lurker’.
+*Lurker – First rank of the group, unable to post on the wall. PM an organizer if you have 60 posts or more.</p>
+                        </div>
+                        <div class="slide-item-stats">
+                            <ul class="hlist">
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">Members</p>
+                                    <p class="slide-item-members-count rbx-font-bold">6,945</p>
+                                </li>
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">My Rank</p>
+                                    <p class="slide-item-my-rank rbx-font-bold groups">Other Staff</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.groups.currPage == 2}" data-index="2">
+                    <div class="col-sm-6 profile-slide-item-left">
+                        <div class="slide-item-emblem-container">
+                            <a href="/groups/group.aspx?gid=620877">
+                    <img class="group-item-image" data-src="http://t6.rbxcdn.com/c3024bf699f9d1e9319cf2ccdf75d975" data-emblem-id="135322050" />
+
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 profile-slide-item-right groups">
+                        <div class="slide-item-info">
+                            <h2 class="slide-item-name groups" ng-non-bindable>Wizards of the Astral Isles</h2>
+                            <p class="slide-item-description groups" ng-non-bindable>A noble alliance consisting of powerful Wizards. Casting spells of brilliancy, we control our path to success using the endless knowledge of our noble sorcerers. We can make decisive decisions that can not only save an ally, but provide welfare to the innocent people of ROBLOXia. We strive for the most efficient outcome, and we see the potential in everyone. When the mighty wizard, HotThoth, had fallen in battle, a new wizard had taken his place. Arch-Mage SolarCrane now illuminates the situation, and now, in 1543 I.R., we, the Wizards of the Astral Isles, shall defend the magic of ROBLOXia!
+---------
+Guide : http://www.roblox.com/Forum/ShowPost.aspx?PostID=136855813
+Uniform top: http://www.roblox.com/Wizards-of-the-Astral-Isles-Uniform-Top-item?id=157806284
+Uniform bottom: http://www.roblox.com/Wizards-of-the-Astral-Isles-Uniform-Bottom-item?id=157806310
+---------
+*This is both a role-play group and a war group.*
+*This is an official clan recognized by ROBLOX*</p>
+                        </div>
+                        <div class="slide-item-stats">
+                            <ul class="hlist">
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">Members</p>
+                                    <p class="slide-item-members-count rbx-font-bold">1,516</p>
+                                </li>
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">My Rank</p>
+                                    <p class="slide-item-my-rank rbx-font-bold groups">Council</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.groups.currPage == 3}" data-index="3">
+                    <div class="col-sm-6 profile-slide-item-left">
+                        <div class="slide-item-emblem-container">
+                            <a href="/groups/group.aspx?gid=585932">
+                    <img class="group-item-image" data-src="http://t4.rbxcdn.com/d43ab74d86c28f78dabedb68861d0b81" data-emblem-id="279213413" />
+
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 profile-slide-item-right groups">
+                        <div class="slide-item-info">
+                            <h2 class="slide-item-name groups" ng-non-bindable>Retexturing Apprentices </h2>
+                            <p class="slide-item-description groups" ng-non-bindable>The purpose of this group is to help those interested in learning how to retexture find out all they need to know to become experts.
+
+If you are completely new to Retexturing or in need of a refresher, follow the instructions on this forum post: http://www.roblox.com/Forum/ShowPost.aspx?PostID=72768348
+
+RA Rules:
+1. DO NOT post links on the wall (unless it is a tutorial)  All links posted will be deleted without warning.  This is a place to discuss and ask questions. Not share your work. Send these links to Mentors &amp; Journeymen.
+
+2. DO NOT use someone else&#39;s work and pass it off as your own.  You will be demoted into &quot;Discredited&quot; and everyone will know what you have done.  It&#39;s not worth it.  You can ask to recolor someone else&#39;s work when beginning but always give credit and never claim you did it all.
+
+Rank Up:
+Show improvement in retexturing through Contests to become Mentors, Mentors show excellence in teaching to become Journeymen.</p>
+                        </div>
+                        <div class="slide-item-stats">
+                            <ul class="hlist">
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">Members</p>
+                                    <p class="slide-item-members-count rbx-font-bold">1,748</p>
+                                </li>
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">My Rank</p>
+                                    <p class="slide-item-my-rank rbx-font-bold groups">Herald</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.groups.currPage == 4}" data-index="4">
+                    <div class="col-sm-6 profile-slide-item-left">
+                        <div class="slide-item-emblem-container">
+                            <a href="/groups/group.aspx?gid=387867">
+                    <img class="group-item-image" data-src="http://t1.rbxcdn.com/3e4c875fd033f5726603163da0e96991" data-emblem-id="138183345" />
+
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 profile-slide-item-right groups">
+                        <div class="slide-item-info">
+                            <h2 class="slide-item-name groups" ng-non-bindable>Ne&#39;Kotikoz</h2>
+                            <p class="slide-item-description groups" ng-non-bindable>We, the Ne&#39;Kotikoz come from the darkest corners of the galaxy. Much of our home land has been destroyed through corrupted technology. We now travel the galaxy claiming land as our own. Our sworn goal is to eliminate any and everyone in our way. 
+●▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬●
+Guide: http://www.roblox.com/Forum/ShowPost.aspx?PostID=122782970
+●▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬●
+*This is an official clan recognized by ROBLOX*</p>
+                        </div>
+                        <div class="slide-item-stats">
+                            <ul class="hlist">
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">Members</p>
+                                    <p class="slide-item-members-count rbx-font-bold">677</p>
+                                </li>
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">My Rank</p>
+                                    <p class="slide-item-my-rank rbx-font-bold groups">Emissary</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.groups.currPage == 5}" data-index="5">
+                    <div class="col-sm-6 profile-slide-item-left">
+                        <div class="slide-item-emblem-container">
+                            <a href="/groups/group.aspx?gid=382779">
+                    <img class="group-item-image" data-src="http://t6.rbxcdn.com/f15ed16af6b8a8b09ac2afb6e1ad411b" data-emblem-id="60888643" />
+
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 profile-slide-item-right groups">
+                        <div class="slide-item-info">
+                            <h2 class="slide-item-name groups" ng-non-bindable>DarkAge Ninjas</h2>
+                            <p class="slide-item-description groups" ng-non-bindable></p>
+                        </div>
+                        <div class="slide-item-stats">
+                            <ul class="hlist">
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">Members</p>
+                                    <p class="slide-item-members-count rbx-font-bold">654</p>
+                                </li>
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">My Rank</p>
+                                    <p class="slide-item-my-rank rbx-font-bold groups">Member</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.groups.currPage == 6}" data-index="6">
+                    <div class="col-sm-6 profile-slide-item-left">
+                        <div class="slide-item-emblem-container">
+                            <a href="/groups/group.aspx?gid=377291">
+                    <img class="group-item-image" data-src="http://t7.rbxcdn.com/07d749c410885e69d5181a4e76213b02" data-emblem-id="135329671" />
+
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 profile-slide-item-right groups">
+                        <div class="slide-item-info">
+                            <h2 class="slide-item-name groups" ng-non-bindable>Emerald Knights of the Seventh Sanctum</h2>
+                            <p class="slide-item-description groups" ng-non-bindable>New Guide: (1.3)
+http://www.roblox.com/Forum/ShowPost.aspx?PostID=123121250
+
+With our duty to stabilize Robloxia, we care not for what is right nor for what is wrong, but for stability. With our unholy power and undead nature, we shall maintain the Balance.
+</p>
+                        </div>
+                        <div class="slide-item-stats">
+                            <ul class="hlist">
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">Members</p>
+                                    <p class="slide-item-members-count rbx-font-bold">1,359</p>
+                                </li>
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">My Rank</p>
+                                    <p class="slide-item-my-rank rbx-font-bold groups">Unholy Council</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.groups.currPage == 7}" data-index="7">
+                    <div class="col-sm-6 profile-slide-item-left">
+                        <div class="slide-item-emblem-container">
+                            <a href="/groups/group.aspx?gid=375307">
+                    <img class="group-item-image" data-src="http://t6.rbxcdn.com/1dbd8141b26c0c521b46ca290b0585da" data-emblem-id="70392499" />
+
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 profile-slide-item-right groups">
+                        <div class="slide-item-info">
+                            <h2 class="slide-item-name groups" ng-non-bindable>Korblox&#39;s Empire</h2>
+                            <p class="slide-item-description groups" ng-non-bindable>●▬▬▬▬▬▬▬▬▬▬▬[KE]▬▬▬▬▬▬▬▬▬▬▬▬●
+
+Welcome To Korblox&#39;s Empire 
+Earn promotions by helping the group and training!
+
+●▬▬▬▬▬▬▬▬▬▬▬[The Empire]▬▬▬▬▬▬▬▬▬▬●
+ History: http://www.roblox.com/Forum/ShowPost.aspx?PostID=69965755 
+* Korblox&#39;s Empire is the official group for Korbloxia.
+
+●▬▬▬▬▬▬▬▬▬▬▬[Joining Motto]▬▬▬▬▬▬▬▬▬▬●
+
+&quot;Join Today Or Die Tomorrow&quot;
+
+●▬▬▬▬▬▬▬▬▬▬▬[War Status]▬▬▬▬▬▬▬▬▬▬●
+
+Peaceful
+
+[No Current Wars]
+
+●▬▬▬▬▬▬▬▬▬▬▬▬[Uniform]▬▬▬▬▬▬▬▬▬▬▬●
+
+Shirt: http://www.roblox.com/--item?id=65878601
+
+Pants: http://www.roblox.com/--item?id=6056700
+
+Wear the modern uniform at modern raids and trainings and vice versa.
+Badge: http://www.roblox.com/--item?id=67485174 
+You can wear badge instead of uniform to show you are korbloxian.
+
+●▬▬▬▬▬▬▬▬▬▬▬▬[Creation]▬▬▬▬▬▬▬▬▬▬▬▬●
+
+Korblox&#39;s Empire,</p>
+                        </div>
+                        <div class="slide-item-stats">
+                            <ul class="hlist">
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">Members</p>
+                                    <p class="slide-item-members-count rbx-font-bold">3,302</p>
+                                </li>
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">My Rank</p>
+                                    <p class="slide-item-my-rank rbx-font-bold groups">Korblox Assassins</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.groups.currPage == 8}" data-index="8">
+                    <div class="col-sm-6 profile-slide-item-left">
+                        <div class="slide-item-emblem-container">
+                            <a href="/groups/group.aspx?gid=288278">
+                    <img class="group-item-image" data-src="http://t1.rbxcdn.com/1119b3a57986b9a20e91001558166ff6" data-emblem-id="135489187" />
+
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 profile-slide-item-right groups">
+                        <div class="slide-item-info">
+                            <h2 class="slide-item-name groups" ng-non-bindable>Knights of the Splintered Skies </h2>
+                            <p class="slide-item-description groups" ng-non-bindable>From our bases high in the frigid air above Mount Xargasdon, to the farthest reaches of the world, we, the Knights of the Splintered Skies, fight to defend Robloxia against all those who would overtake its peace in chaos. 5 centuries ago, blessed with powers of holy light, the great knight Dukran discovered the power of flight and founded our great city Locindor in the sky. 
+Since that day, we have defended the honor and the peace of Robloxia many times, yet no war has been as hard-fought as the current battle against the Korblox. With our mighty siege weapons making strides against the Korbloxian advance, and the powers of light still defending against their aerial assault, we may -- nay, we must -- yet prevail. 1543 shall be the year not only of our greatest hardships, but of our greatest triumph!
+▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
+Guide: http://www.roblox.com/Forum/ShowPost.aspx?PostID=166919851
+▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
+This is an official group recognized by ROBLOX.</p>
+                        </div>
+                        <div class="slide-item-stats">
+                            <ul class="hlist">
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">Members</p>
+                                    <p class="slide-item-members-count rbx-font-bold">5,702</p>
+                                </li>
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">My Rank</p>
+                                    <p class="slide-item-my-rank rbx-font-bold groups">[❋] Foreign Dignitary</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.groups.currPage == 9}" data-index="9">
+                    <div class="col-sm-6 profile-slide-item-left">
+                        <div class="slide-item-emblem-container">
+                            <a href="/groups/group.aspx?gid=271454">
+                    <img class="group-item-image" data-src="http://t5.rbxcdn.com/ce9d7e0cc67d068ea7ef339d08c18942" data-emblem-id="50860100" />
+
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 profile-slide-item-right groups">
+                        <div class="slide-item-info">
+                            <h2 class="slide-item-name groups" ng-non-bindable>Knights of RedCliff</h2>
+                            <p class="slide-item-description groups" ng-non-bindable>Born to defend Robloxia from all that is mortal evil, We, the RedCliff Knights inhabit the center of the Robloxian world. With honor we defend, with pride we protect the weak from the ruthless Korbloxian invasion. Founded by the mighty Knight Xargas in 1324 I.R., when he and his Knights finally managed to exile the Barbarian King Canavus and his men out of Robloxia. Currently led by his descendant Sorcus, the age is 1543 I.R. 
+
+---------------------------------------
+Guide : http://www.roblox.com/Forum/ShowPost.aspx?PostID=71330502
+----------------------------------------
+
+*This is both a role-play group and a war group. We do not impose any restrictions on the members*
+
+
+*This is an official clan recognized by ROBLOX*</p>
+                        </div>
+                        <div class="slide-item-stats">
+                            <ul class="hlist">
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">Members</p>
+                                    <p class="slide-item-members-count rbx-font-bold">9,323</p>
+                                </li>
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">My Rank</p>
+                                    <p class="slide-item-my-rank rbx-font-bold groups">Elite Commanders</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.groups.currPage == 10}" data-index="10">
+                    <div class="col-sm-6 profile-slide-item-left">
+                        <div class="slide-item-emblem-container">
+                            <a href="/groups/group.aspx?gid=127081">
+                    <img class="group-item-image" data-src="http://t1.rbxcdn.com/e74e7d74359a0e3a20f36392f0a454d3" data-emblem-id="135247891" />
+
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 profile-slide-item-right groups">
+                        <div class="slide-item-info">
+                            <h2 class="slide-item-name groups" ng-non-bindable>Roblox Wiki</h2>
+                            <p class="slide-item-description groups" ng-non-bindable>Roblox Wiki: http://wiki.roblox.com/ =================================
+The official Roblox Wiki group.  The purpose of this group is:      
+
+1) Normal users to give the wiki staff ideas and suggestions.
+2) The wiki staff to collaborate in a more organized and efficient manner.
+
+Wiki applications are open once per month. The application can be found on the main page of the wiki.
+
+Please join if you are a wiki supporter and would like to share your ideas to the people actually who write the wiki.
+</p>
+                        </div>
+                        <div class="slide-item-stats">
+                            <ul class="hlist">
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">Members</p>
+                                    <p class="slide-item-members-count rbx-font-bold">3,827</p>
+                                </li>
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">My Rank</p>
+                                    <p class="slide-item-my-rank rbx-font-bold groups">Wiki System Operator</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.groups.currPage == 11}" data-index="11">
+                    <div class="col-sm-6 profile-slide-item-left">
+                        <div class="slide-item-emblem-container">
+                            <a href="/groups/group.aspx?gid=27770">
+                    <img class="group-item-image" data-src="http://t4.rbxcdn.com/392d06f96ac6d6ece1b0c65679783ba1" data-emblem-id="15954217" />
+
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 profile-slide-item-right groups">
+                        <div class="slide-item-info">
+                            <h2 class="slide-item-name groups" ng-non-bindable>Retexture Artists Official Channel</h2>
+                            <p class="slide-item-description groups" ng-non-bindable>The purpose of this group is to help official ROBLOX content creators find high-quality item retextures for asset production. Admission to this group is invitation only. Members should post links to their most recent creations on the wall. Members of the ROBLOX dev team will be through periodically to sort through them. If we publish your retexture, you will be rewarded with a copy of your item or with 1000R. We are not interested in publishing a ton of retextures, so we&#39;ll be looking for quality. Off-topic discussion, asking for donations, causing drama and complaining will get you kicked from the group.</p>
+                        </div>
+                        <div class="slide-item-stats">
+                            <ul class="hlist">
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">Members</p>
+                                    <p class="slide-item-members-count rbx-font-bold">125</p>
+                                </li>
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">My Rank</p>
+                                    <p class="slide-item-my-rank rbx-font-bold groups">Super Admin</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.groups.currPage == 12}" data-index="12">
+                    <div class="col-sm-6 profile-slide-item-left">
+                        <div class="slide-item-emblem-container">
+                            <a href="/groups/group.aspx?gid=3829">
+                    <img class="group-item-image" data-src="http://t5.rbxcdn.com/b48d965b1a9482d5dfb13ff9a4b000a3" data-emblem-id="20703642" />
+
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 profile-slide-item-right groups">
+                        <div class="slide-item-info">
+                            <h2 class="slide-item-name groups" ng-non-bindable>Staff</h2>
+                            <p class="slide-item-description groups" ng-non-bindable>This group is for the ROBLOX Staff and fans.
+▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
+
+You can find a list of some staff here:
+http://en.help.roblox.com/entries/222041
+▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬
+Actual staff who want to join this group should come over to my desk and let me know. -Becky :P 
+▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬</p>
+                        </div>
+                        <div class="slide-item-stats">
+                            <ul class="hlist">
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">Members</p>
+                                    <p class="slide-item-members-count rbx-font-bold">13K+</p>
+                                </li>
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">My Rank</p>
+                                    <p class="slide-item-my-rank rbx-font-bold groups">ROBLOX Staff</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.groups.currPage == 13}" data-index="13">
+                    <div class="col-sm-6 profile-slide-item-left">
+                        <div class="slide-item-emblem-container">
+                            <a href="/groups/group.aspx?gid=7">
+                    <img class="group-item-image" data-src="http://t0.rbxcdn.com/62f65426264fef3291fc1674ee43f468" data-emblem-id="13757480" />
+
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 profile-slide-item-right groups">
+                        <div class="slide-item-info">
+                            <h2 class="slide-item-name groups" ng-non-bindable>Roblox</h2>
+                            <p class="slide-item-description groups" ng-non-bindable>Official fan club!</p>
+                        </div>
+                        <div class="slide-item-stats">
+                            <ul class="hlist">
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">Members</p>
+                                    <p class="slide-item-members-count rbx-font-bold">63K+</p>
+                                </li>
+                                <li class="list-item">
+                                    <p class="slide-item-stat-title rbx-font-bold">My Rank</p>
+                                    <p class="slide-item-my-rank rbx-font-bold groups">Owner</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                    </ul>
+
+                <a class="rbx-switcher-control left" data-switch="prev"><span class="glyphicon glyphicon-chevron-left rbx-icon-carousel-left"></span></a>
+                <a class="rbx-switcher-control right" data-switch="next"><span class="glyphicon glyphicon-chevron-left rbx-icon-carousel-right"></span></a>
+
+    </div>
+
+
+    
+</div>
+
+</div>
+
+
+
+
+    <div class="section" ng-controller="profileUtilitiesController">
+            <div class="container-header">
+                <h3>Roblox Badges (11)</h3>
+
+                <a ng-click="toggleContent(layoutContent.showMore)"
+                   class="rbx-btn-secondary-xs btn-more"
+                   ng-show="layoutContent.hasMoreContent"
+                   ng-cloak>See {{layoutContent.linkName}}</a>
+            </div>
+
+            <ul class="hlist badge-list" truncate layout-content="layoutContent" ng-class="{'badge-list-more': !layoutContent.showMore}">
+                <li class="list-item badge-item asset-item" ng-non-bindable>
+                    <a href="/Badges.aspx#Badge6" class="badge-link" title="Homestead">
+                        <span class="rbx-icon-homestead" title="Homestead"></span>
+                        <span class="item-name rbx-text-overflow">Homestead</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item" ng-non-bindable>
+                    <a href="/Badges.aspx#Badge7" class="badge-link" title="Bricksmith">
+                        <span class="rbx-icon-bricksmith" title="Bricksmith"></span>
+                        <span class="item-name rbx-text-overflow">Bricksmith</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item" ng-non-bindable>
+                    <a href="/Badges.aspx#Badge3" class="badge-link" title="Combat Initiation">
+                        <span class="rbx-icon-combat-initiation" title="Combat Initiation"></span>
+                        <span class="item-name rbx-text-overflow">Combat Initiation</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item" ng-non-bindable>
+                    <a href="/Badges.aspx#Badge12" class="badge-link" title="Veteran">
+                        <span class="rbx-icon-veteran" title="Veteran"></span>
+                        <span class="item-name rbx-text-overflow">Veteran</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item" ng-non-bindable>
+                    <a href="/Badges.aspx#Badge4" class="badge-link" title="Warrior">
+                        <span class="rbx-icon-warrior" title="Warrior"></span>
+                        <span class="item-name rbx-text-overflow">Warrior</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item" ng-non-bindable>
+                    <a href="/Badges.aspx#Badge2" class="badge-link" title="Friendship">
+                        <span class="rbx-icon-friendship" title="Friendship"></span>
+                        <span class="item-name rbx-text-overflow">Friendship</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item" ng-non-bindable>
+                    <a href="/Badges.aspx#Badge5" class="badge-link" title="Bloxxer">
+                        <span class="rbx-icon-bloxxer" title="Bloxxer"></span>
+                        <span class="item-name rbx-text-overflow">Bloxxer</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item" ng-non-bindable>
+                    <a href="/Badges.aspx#Badge8" class="badge-link" title="Inviter">
+                        <span class="rbx-icon-inviter" title="Inviter"></span>
+                        <span class="item-name rbx-text-overflow">Inviter</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item" ng-non-bindable>
+                    <a href="/Badges.aspx#Badge1" class="badge-link" title="Administrator">
+                        <span class="rbx-icon-administrator" title="Administrator"></span>
+                        <span class="item-name rbx-text-overflow">Administrator</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item" ng-non-bindable>
+                    <a href="/Badges.aspx#Badge15" class="badge-link" title="Turbo Builders Club">
+                        <span class="rbx-icon-turbo-builders-club" title="Turbo Builders Club"></span>
+                        <span class="item-name rbx-text-overflow">Turbo Builders Club</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item" ng-non-bindable>
+                    <a href="/Badges.aspx#Badge18" class="badge-link" title="Welcome To The Club">
+                        <span class="rbx-icon-welcome-to-the-club" title="Welcome To The Club"></span>
+                        <span class="item-name rbx-text-overflow">Welcome To The Club</span>
+                    </a>
+                </li>
+        </ul>
+
+</div>
+
+    <div class="section" ng-controller="profileUtilitiesController">
+            <div class="container-header">
+                <h3>Player Badges (30)</h3>
+
+                <a ng-click="toggleContent(layoutContent.showMore)"
+                   class="rbx-btn-secondary-xs btn-more"
+                   ng-show="layoutContent.hasMoreContent"
+                   ng-cloak>See {{layoutContent.linkName}}</a>
+            </div>
+
+            <ul class="hlist badge-list" truncate layout-content="layoutContent" ng-class="{'badge-list-more': !layoutContent.showMore}">
+                <li class="list-item badge-item asset-item">
+                    <a href="/Breakout-item?id=89175794" class="badge-link" title="Breakout">
+                        <img src="http://t3.rbxcdn.com/e43facd5198ae1b387ff4816d3abe5a6" alt="Breakout" thumbnail='{"Final":true,"Url":"http://t3.rbxcdn.com/e43facd5198ae1b387ff4816d3abe5a6","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>Breakout</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/The-Law-item?id=89175852" class="badge-link" title="The Law">
+                        <img src="http://t2.rbxcdn.com/2f140239d1e06b376d056ffda6219c3d" alt="The Law" thumbnail='{"Final":true,"Url":"http://t2.rbxcdn.com/2f140239d1e06b376d056ffda6219c3d","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>The Law</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/Welcome-to-Spleef-item?id=76285821" class="badge-link" title="Welcome to Spleef!">
+                        <img src="http://t3.rbxcdn.com/726de6e731902e87029e058a87a6e718" alt="Welcome to Spleef!" thumbnail='{"Final":true,"Url":"http://t3.rbxcdn.com/726de6e731902e87029e058a87a6e718","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>Welcome to Spleef!</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/OMG-ITS-CLONETROOPER1019-You-Met-the-Creator-item?id=76286530" class="badge-link" title="OMG ITS CLONETROOPER1019! (You Met the Creator!)">
+                        <img src="http://t2.rbxcdn.com/2014482311b0efadb0dc2c96e4fd3a90" alt="OMG ITS CLONETROOPER1019! (You Met the Creator!)" thumbnail='{"Final":true,"Url":"http://t2.rbxcdn.com/2014482311b0efadb0dc2c96e4fd3a90","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>OMG ITS CLONETROOPER1019! (You Met the Creator!)</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/House-Tipper-item?id=76286206" class="badge-link" title="House Tipper">
+                        <img src="http://t0.rbxcdn.com/15f78941a3dabb021ad0926097796004" alt="House Tipper" thumbnail='{"Final":true,"Url":"http://t0.rbxcdn.com/15f78941a3dabb021ad0926097796004","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>House Tipper</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/Winner-item?id=76285879" class="badge-link" title="Winner!">
+                        <img src="http://t0.rbxcdn.com/aa2f7a8aacf1275b098925b9a539b641" alt="Winner!" thumbnail='{"Final":true,"Url":"http://t0.rbxcdn.com/aa2f7a8aacf1275b098925b9a539b641","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>Winner!</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/http-www-roblox-com-The-Stalker-place-id-2286502-item?id=52331725" class="badge-link" title="http://www.roblox.com/The-Stalker-place?id=2286502">
+                        <img src="http://t0.rbxcdn.com/e93bffd68c946fb7354ebae70845a746" alt="http://www.roblox.com/The-Stalker-place?id=2286502" thumbnail='{"Final":true,"Url":"http://t0.rbxcdn.com/e93bffd68c946fb7354ebae70845a746","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>http://www.roblox.com/The-Stalker-place?id=2286502</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/You-won-Hacked-badge-item?id=83516904" class="badge-link" title="You won! (Hacked badge)">
+                        <img src="http://t1.rbxcdn.com/8540abd070d0a66d382530a167977dcf" alt="You won! (Hacked badge)" thumbnail='{"Final":true,"Url":"http://t1.rbxcdn.com/8540abd070d0a66d382530a167977dcf","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>You won! (Hacked badge)</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/The-Muscly-Egg-of-Boing-Boing-item?id=50544634" class="badge-link" title="The Muscly Egg of Boing Boing">
+                        <img src="http://t7.rbxcdn.com/07a384ac2ae165e140f4ff6fbde56dd5" alt="The Muscly Egg of Boing Boing" thumbnail='{"Final":true,"Url":"http://t7.rbxcdn.com/07a384ac2ae165e140f4ff6fbde56dd5","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>The Muscly Egg of Boing Boing</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/Shiny-Red-Egg-of-Confusion-item?id=54507938" class="badge-link" title="Shiny Red Egg of Confusion">
+                        <img src="http://t2.rbxcdn.com/1ff2756f29ca018e7332c14eca0a4fa7" alt="Shiny Red Egg of Confusion" thumbnail='{"Final":true,"Url":"http://t2.rbxcdn.com/1ff2756f29ca018e7332c14eca0a4fa7","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>Shiny Red Egg of Confusion</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/The-Egg-of-KOOL-KILLER-VI-The-Final-Inception-item?id=54507390" class="badge-link" title="The Egg of KOOL KILLER VI The Final Inception">
+                        <img src="http://t5.rbxcdn.com/dcd2a1cc21e91ce84edddfd54da9e279" alt="The Egg of KOOL KILLER VI The Final Inception" thumbnail='{"Final":true,"Url":"http://t5.rbxcdn.com/dcd2a1cc21e91ce84edddfd54da9e279","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>The Egg of KOOL KILLER VI The Final Inception</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/You-own-KOOL-KILLER-VIP-item?id=52331105" class="badge-link" title="You own KOOL KILLER VIP">
+                        <img src="http://t3.rbxcdn.com/ceee12161b13bd17d6100521475d1cf4" alt="You own KOOL KILLER VIP" thumbnail='{"Final":true,"Url":"http://t3.rbxcdn.com/ceee12161b13bd17d6100521475d1cf4","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>You own KOOL KILLER VIP</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/Turkey-item?id=44218791" class="badge-link" title="Turkey?">
+                        <img src="http://t4.rbxcdn.com/7702b7030d7edb1614ae9d270705373d" alt="Turkey?" thumbnail='{"Final":true,"Url":"http://t4.rbxcdn.com/7702b7030d7edb1614ae9d270705373d","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>Turkey?</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/http-www-roblox-com-The-Stalker-place-id-2286502-item?id=43192401" class="badge-link" title="http://www.roblox.com/The-Stalker-place?id=2286502">
+                        <img src="http://t4.rbxcdn.com/1c861137bb5d3d583b4aa0fd38fd69b3" alt="http://www.roblox.com/The-Stalker-place?id=2286502" thumbnail='{"Final":true,"Url":"http://t4.rbxcdn.com/1c861137bb5d3d583b4aa0fd38fd69b3","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>http://www.roblox.com/The-Stalker-place?id=2286502</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/You-met-adamfontenot-item?id=67546429" class="badge-link" title="You met adamfontenot">
+                        <img src="http://t7.rbxcdn.com/0dfdf38f7a8e8b08c71e3367faf8ab16" alt="You met adamfontenot" thumbnail='{"Final":true,"Url":"http://t7.rbxcdn.com/0dfdf38f7a8e8b08c71e3367faf8ab16","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>You met adamfontenot</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/You-met-swordfights100-item?id=43834271" class="badge-link" title="You met swordfights100">
+                        <img src="http://t0.rbxcdn.com/90e82176552455760c6f28e4cafeba73" alt="You met swordfights100" thumbnail='{"Final":true,"Url":"http://t0.rbxcdn.com/90e82176552455760c6f28e4cafeba73","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>You met swordfights100</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/Crackling-Egg-of-Murder-item?id=50543915" class="badge-link" title="Crackling Egg of Murder">
+                        <img src="http://t6.rbxcdn.com/6306fc9f60d57f1a70365205f54c5722" alt="Crackling Egg of Murder" thumbnail='{"Final":true,"Url":"http://t6.rbxcdn.com/6306fc9f60d57f1a70365205f54c5722","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>Crackling Egg of Murder</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/You-met-FBIMiro-item?id=85268811" class="badge-link" title="You met FBIMiro">
+                        <img src="http://t7.rbxcdn.com/8ae9199c05312e32d498fd2d67d24077" alt="You met FBIMiro" thumbnail='{"Final":true,"Url":"http://t7.rbxcdn.com/8ae9199c05312e32d498fd2d67d24077","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>You met FBIMiro</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/Humiliation-item?id=71695801" class="badge-link" title="Humiliation">
+                        <img src="http://t1.rbxcdn.com/6bf4b5eb71ddfa7ba61e1a899da0228b" alt="Humiliation" thumbnail='{"Final":true,"Url":"http://t1.rbxcdn.com/6bf4b5eb71ddfa7ba61e1a899da0228b","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>Humiliation</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/You-Met-Tyranitar123-item?id=43466685" class="badge-link" title="You Met Tyranitar123">
+                        <img src="http://t4.rbxcdn.com/f893732130101b3fa3c4b23742984d6d" alt="You Met Tyranitar123" thumbnail='{"Final":true,"Url":"http://t4.rbxcdn.com/f893732130101b3fa3c4b23742984d6d","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>You Met Tyranitar123</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/You-met-Legostuntman-item?id=43192123" class="badge-link" title="You met Legostuntman">
+                        <img src="http://t5.rbxcdn.com/84964d8191dfcef6b296cb5f755397d7" alt="You met Legostuntman" thumbnail='{"Final":true,"Url":"http://t5.rbxcdn.com/84964d8191dfcef6b296cb5f755397d7","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>You met Legostuntman</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/You-met-gcckiller-item?id=52192541" class="badge-link" title="You met gcckiller">
+                        <img src="http://t6.rbxcdn.com/46a624c881cf656ccd4f47cf13000d3e" alt="You met gcckiller" thumbnail='{"Final":true,"Url":"http://t6.rbxcdn.com/46a624c881cf656ccd4f47cf13000d3e","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>You met gcckiller</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/You-Met-Me-At-My-Crusher-Game-item?id=21446204" class="badge-link" title="You Met Me At My Crusher Game">
+                        <img src="http://t4.rbxcdn.com/d10497181d140a06bcefc8aa5fc70a8e" alt="You Met Me At My Crusher Game" thumbnail='{"Final":true,"Url":"http://t4.rbxcdn.com/d10497181d140a06bcefc8aa5fc70a8e","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>You Met Me At My Crusher Game</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/30-Player-Server-item?id=52777285" class="badge-link" title="30 Player Server">
+                        <img src="http://t7.rbxcdn.com/219303130ee9434577854f246f7cb132" alt="30 Player Server" thumbnail='{"Final":true,"Url":"http://t7.rbxcdn.com/219303130ee9434577854f246f7cb132","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>30 Player Server</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/1-000-000-Cash-item?id=44685679" class="badge-link" title="1,000,000 Cash">
+                        <img src="http://t3.rbxcdn.com/b8d2d0519ae6889db5a2619a17272af3" alt="1,000,000 Cash" thumbnail='{"Final":true,"Url":"http://t3.rbxcdn.com/b8d2d0519ae6889db5a2619a17272af3","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>1,000,000 Cash</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/Silver-Tester-item?id=86027793" class="badge-link" title="Silver Tester">
+                        <img src="http://t3.rbxcdn.com/bc9e0edc05b70914f015af22b0b59fff" alt="Silver Tester" thumbnail='{"Final":true,"Url":"http://t3.rbxcdn.com/bc9e0edc05b70914f015af22b0b59fff","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>Silver Tester</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/Find-the-magic-item?id=88668858" class="badge-link" title="Find the magic ">
+                        <img src="http://t2.rbxcdn.com/480fb280466c0f99c7ea7a739abced8d" alt="Find the magic " thumbnail='{"Final":true,"Url":"http://t2.rbxcdn.com/480fb280466c0f99c7ea7a739abced8d","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>Find the magic </span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/The-Mark-of-Coolbob44-item?id=88693822" class="badge-link" title="The Mark of Coolbob44">
+                        <img src="http://t6.rbxcdn.com/2d9f5396ec2329f75f6332643f1a9973" alt="The Mark of Coolbob44" thumbnail='{"Final":true,"Url":"http://t6.rbxcdn.com/2d9f5396ec2329f75f6332643f1a9973","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>The Mark of Coolbob44</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/Temple-Run-Visitor-item?id=74402011" class="badge-link" title="Temple Run Visitor">
+                        <img src="http://t2.rbxcdn.com/ca688cf4154add511b065bd29d99a2fa" alt="Temple Run Visitor" thumbnail='{"Final":true,"Url":"http://t2.rbxcdn.com/ca688cf4154add511b065bd29d99a2fa","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>Temple Run Visitor</span>
+                    </a>
+                </li>
+                <li class="list-item badge-item asset-item">
+                    <a href="/Temple-run-VIP-item?id=74386997" class="badge-link" title="Temple run VIP">
+                        <img src="http://t5.rbxcdn.com/2f2a4b0131ef4ac9ece5e657e4621618" alt="Temple run VIP" thumbnail='{"Final":true,"Url":"http://t5.rbxcdn.com/2f2a4b0131ef4ac9ece5e657e4621618","RetryUrl":null}' image-retry>
+                        <span class="item-name rbx-text-overflow" ng-non-bindable>Temple run VIP</span>
+                    </a>
+                </li>
+        </ul>
+
+</div>
+
+
+<div class="section profile-statistics">
+    <h3>STATISTICS</h3>
+
+    <table class="profile-table">
+        <tr>
+            <th>Join Date</th>
+            <th>Place Visits</th>
+            <th>Forum Posts</th>
+        </tr>
+        <tr>
+            <td class="rbx-lead profile-statistics-knockouts">2/27/2006</td>
+            <td class="rbx-lead profile-statistics-place-visits">27,148,732</td>
+            <td class="rbx-lead profile-statistics-forum-posts">289</td>
+        </tr>
+    </table>
+</div>
+
+            </div>
+            <div class="tab-pane" id="creations">
+                
+    <div class="profile-game" ng-controller="profileGamesController">
+        <div class="container-header">
+            <h3 ng-non-bindable>Games</h3>
+            <div class="container-buttons">
+                <button class="profile-games-selector" title="Slideshow View" type="button" ng-click="updateDisplay(false)" ng-class="{'rbx-btn-secondary-xs': !isGrid, 'rbx-btn-control-xs': isGrid}">
+                    <span class="rbx-icon-slideshow" ng-class="{'selected': !isGrid}"></span>
+                </button>
+                <button class="profile-games-selector" title="Grid View" type="button" ng-click="updateDisplay(true)" ng-class="{'rbx-btn-secondary-xs': isGrid, 'rbx-btn-control-xs': !isGrid}">
+                    <span class="rbx-icon-grid" ng-class="{'selected': isGrid}"></span>
+                </button>
+            </div>
+        </div>
+        <div ng-show="isGrid" class="game-grid">
+            <ul class="hlist game-list" style="max-height: {{(Display *232)+(8* (Display -1))}}px">
+                        <div class="game-container" ng-class="{'shown': 0 < visibleItems}">
+
+
+<li class="list-item game">
+    <a href="/Welcome-to-ROBLOX-Building-place?id=41324860" class="game-item">
+        <span class="game-thumb-content">
+            <span class="game-thumb-wrapper"
+                >
+                <img class="game-thumb" src="http://t6.rbxcdn.com/25bad54bf67dd4afaff0e79360bab998" alt="Welcome to ROBLOX Building"
+                     thumbnail='{"Final":true,"Url":"http://t6.rbxcdn.com/25bad54bf67dd4afaff0e79360bab998","RetryUrl":null}' image-retry />
+            </span>
+        </span>
+        <span class="rbx-game-title rbx-text-overflow" title="Welcome to ROBLOX Building" ng-non-bindable>
+            Welcome to ROBLOX Building
+        </span>
+        <span class="rbx-game-text-notes rbx-font-xs">
+            113 Players Online
+        </span>
+        <span class="rbx-votes">
+            <div class="vote-bar">
+                <div class="thumbs-up">
+                    <span class="rbx-icon-thumbs-up"></span>
+                </div>
+                <div class="voting-container"
+                     data-upvotes="10071"
+                     data-downvotes="2384"
+                     data-voting-processed="false">
+                    <div class="background "></div>
+                    <div class="votes"></div>
+                    <div class="mask">
+                        <div class="segment seg-one"></div>
+                        <div class="segment seg-two"></div>
+                        <div class="segment seg-three"></div>
+                        <div class="segment seg-four"></div>
+                    </div>
+                </div>
+                <div class="thumbs-down">
+                    <span class="rbx-icon-thumbs-down"></span>
+                </div>
+            </div>
+            <div class="vote-counts">
+                <div class="down-votes-count rbx-font-xs">2,384</div>
+                <div class="up-votes-count rbx-font-xs">10,071</div>
+
+            </div>
+        </span>
+        <span class="rbx-developer rbx-font-xs">
+            by <cite class="rbx-link-sm" data-href="/User.aspx?ID=1">ROBLOX</cite>
+        </span>
+    </a>
+</li>
+
+
+                        </div>
+                        <div class="game-container" ng-class="{'shown': 1 < visibleItems}">
+
+
+<li class="list-item game">
+    <a href="/Building-With-Friends-place?id=16184658" class="game-item">
+        <span class="game-thumb-content">
+            <span class="game-thumb-wrapper"
+                >
+                <img class="game-thumb" src="http://t3.rbxcdn.com/7f4bb3b99a45ba97b4d5f35f3ae382e7" alt="Building With Friends"
+                     thumbnail='{"Final":true,"Url":"http://t3.rbxcdn.com/7f4bb3b99a45ba97b4d5f35f3ae382e7","RetryUrl":null}' image-retry />
+            </span>
+        </span>
+        <span class="rbx-game-title rbx-text-overflow" title="Building With Friends" ng-non-bindable>
+            Building With Friends
+        </span>
+        <span class="rbx-game-text-notes rbx-font-xs">
+            0 Players Online
+        </span>
+        <span class="rbx-votes">
+            <div class="vote-bar">
+                <div class="thumbs-up">
+                    <span class="rbx-icon-thumbs-up"></span>
+                </div>
+                <div class="voting-container"
+                     data-upvotes="103"
+                     data-downvotes="223"
+                     data-voting-processed="false">
+                    <div class="background "></div>
+                    <div class="votes"></div>
+                    <div class="mask">
+                        <div class="segment seg-one"></div>
+                        <div class="segment seg-two"></div>
+                        <div class="segment seg-three"></div>
+                        <div class="segment seg-four"></div>
+                    </div>
+                </div>
+                <div class="thumbs-down">
+                    <span class="rbx-icon-thumbs-down"></span>
+                </div>
+            </div>
+            <div class="vote-counts">
+                <div class="down-votes-count rbx-font-xs">223</div>
+                <div class="up-votes-count rbx-font-xs">103</div>
+
+            </div>
+        </span>
+        <span class="rbx-developer rbx-font-xs">
+            by <cite class="rbx-link-sm" data-href="/User.aspx?ID=1">ROBLOX</cite>
+        </span>
+    </a>
+</li>
+
+
+                        </div>
+                        <div class="game-container" ng-class="{'shown': 2 < visibleItems}">
+
+
+<li class="list-item game">
+    <a href="/Happy-Home-in-Robloxia-place?id=65033" class="game-item">
+        <span class="game-thumb-content">
+            <span class="game-thumb-wrapper"
+                >
+                <img class="game-thumb" src="http://t2.rbxcdn.com/4fd113bf338ac86854048a38bc0c9936" alt="Happy Home in Robloxia"
+                     thumbnail='{"Final":true,"Url":"http://t2.rbxcdn.com/4fd113bf338ac86854048a38bc0c9936","RetryUrl":null}' image-retry />
+            </span>
+        </span>
+        <span class="rbx-game-title rbx-text-overflow" title="Happy Home in Robloxia" ng-non-bindable>
+            Happy Home in Robloxia
+        </span>
+        <span class="rbx-game-text-notes rbx-font-xs">
+            0 Players Online
+        </span>
+        <span class="rbx-votes">
+            <div class="vote-bar">
+                <div class="thumbs-up">
+                    <span class="rbx-icon-thumbs-up"></span>
+                </div>
+                <div class="voting-container"
+                     data-upvotes="378"
+                     data-downvotes="241"
+                     data-voting-processed="false">
+                    <div class="background "></div>
+                    <div class="votes"></div>
+                    <div class="mask">
+                        <div class="segment seg-one"></div>
+                        <div class="segment seg-two"></div>
+                        <div class="segment seg-three"></div>
+                        <div class="segment seg-four"></div>
+                    </div>
+                </div>
+                <div class="thumbs-down">
+                    <span class="rbx-icon-thumbs-down"></span>
+                </div>
+            </div>
+            <div class="vote-counts">
+                <div class="down-votes-count rbx-font-xs">241</div>
+                <div class="up-votes-count rbx-font-xs">378</div>
+
+            </div>
+        </span>
+        <span class="rbx-developer rbx-font-xs">
+            by <cite class="rbx-link-sm" data-href="/User.aspx?ID=1">ROBLOX</cite>
+        </span>
+    </a>
+</li>
+
+
+                        </div>
+                        <div class="game-container" ng-class="{'shown': 3 < visibleItems}">
+
+
+<li class="list-item game">
+    <a href="/Glass-Houses-place?id=33913" class="game-item">
+        <span class="game-thumb-content">
+            <span class="game-thumb-wrapper"
+                >
+                <img class="game-thumb" src="http://t4.rbxcdn.com/d46db47d634fe326d31a2c854a165e1a" alt="Glass Houses"
+                     thumbnail='{"Final":true,"Url":"http://t4.rbxcdn.com/d46db47d634fe326d31a2c854a165e1a","RetryUrl":null}' image-retry />
+            </span>
+        </span>
+        <span class="rbx-game-title rbx-text-overflow" title="Glass Houses" ng-non-bindable>
+            Glass Houses
+        </span>
+        <span class="rbx-game-text-notes rbx-font-xs">
+            1 player online
+        </span>
+        <span class="rbx-votes">
+            <div class="vote-bar">
+                <div class="thumbs-up">
+                    <span class="rbx-icon-thumbs-up"></span>
+                </div>
+                <div class="voting-container"
+                     data-upvotes="306"
+                     data-downvotes="48"
+                     data-voting-processed="false">
+                    <div class="background "></div>
+                    <div class="votes"></div>
+                    <div class="mask">
+                        <div class="segment seg-one"></div>
+                        <div class="segment seg-two"></div>
+                        <div class="segment seg-three"></div>
+                        <div class="segment seg-four"></div>
+                    </div>
+                </div>
+                <div class="thumbs-down">
+                    <span class="rbx-icon-thumbs-down"></span>
+                </div>
+            </div>
+            <div class="vote-counts">
+                <div class="down-votes-count rbx-font-xs">48</div>
+                <div class="up-votes-count rbx-font-xs">306</div>
+
+            </div>
+        </span>
+        <span class="rbx-developer rbx-font-xs">
+            by <cite class="rbx-link-sm" data-href="/User.aspx?ID=1">ROBLOX</cite>
+        </span>
+    </a>
+</li>
+
+
+                        </div>
+                        <div class="game-container" ng-class="{'shown': 4 < visibleItems}">
+
+
+<li class="list-item game">
+    <a href="/Rocket-Arena-place?id=25415" class="game-item">
+        <span class="game-thumb-content">
+            <span class="game-thumb-wrapper"
+                >
+                <img class="game-thumb" src="http://t6.rbxcdn.com/0f3c991ed3d5e9d73e33be4b79bc12bc" alt="Rocket Arena"
+                     thumbnail='{"Final":true,"Url":"http://t6.rbxcdn.com/0f3c991ed3d5e9d73e33be4b79bc12bc","RetryUrl":null}' image-retry />
+            </span>
+        </span>
+        <span class="rbx-game-title rbx-text-overflow" title="Rocket Arena" ng-non-bindable>
+            Rocket Arena
+        </span>
+        <span class="rbx-game-text-notes rbx-font-xs">
+            0 Players Online
+        </span>
+        <span class="rbx-votes">
+            <div class="vote-bar">
+                <div class="thumbs-up">
+                    <span class="rbx-icon-thumbs-up"></span>
+                </div>
+                <div class="voting-container"
+                     data-upvotes="479"
+                     data-downvotes="168"
+                     data-voting-processed="false">
+                    <div class="background "></div>
+                    <div class="votes"></div>
+                    <div class="mask">
+                        <div class="segment seg-one"></div>
+                        <div class="segment seg-two"></div>
+                        <div class="segment seg-three"></div>
+                        <div class="segment seg-four"></div>
+                    </div>
+                </div>
+                <div class="thumbs-down">
+                    <span class="rbx-icon-thumbs-down"></span>
+                </div>
+            </div>
+            <div class="vote-counts">
+                <div class="down-votes-count rbx-font-xs">168</div>
+                <div class="up-votes-count rbx-font-xs">479</div>
+
+            </div>
+        </span>
+        <span class="rbx-developer rbx-font-xs">
+            by <cite class="rbx-link-sm" data-href="/User.aspx?ID=1">ROBLOX</cite>
+        </span>
+    </a>
+</li>
+
+
+                        </div>
+                        <div class="game-container" ng-class="{'shown': 5 < visibleItems}">
+
+
+<li class="list-item game">
+    <a href="/Community-Construction-place?id=3271" class="game-item">
+        <span class="game-thumb-content">
+            <span class="game-thumb-wrapper"
+                >
+                <img class="game-thumb" src="http://t5.rbxcdn.com/1309918fec79ee8f8282a97e7626f822" alt="Community Construction"
+                     thumbnail='{"Final":true,"Url":"http://t5.rbxcdn.com/1309918fec79ee8f8282a97e7626f822","RetryUrl":null}' image-retry />
+            </span>
+        </span>
+        <span class="rbx-game-title rbx-text-overflow" title="Community Construction" ng-non-bindable>
+            Community Construction
+        </span>
+        <span class="rbx-game-text-notes rbx-font-xs">
+            0 Players Online
+        </span>
+        <span class="rbx-votes">
+            <div class="vote-bar">
+                <div class="thumbs-up">
+                    <span class="rbx-icon-thumbs-up"></span>
+                </div>
+                <div class="voting-container"
+                     data-upvotes="42"
+                     data-downvotes="59"
+                     data-voting-processed="false">
+                    <div class="background "></div>
+                    <div class="votes"></div>
+                    <div class="mask">
+                        <div class="segment seg-one"></div>
+                        <div class="segment seg-two"></div>
+                        <div class="segment seg-three"></div>
+                        <div class="segment seg-four"></div>
+                    </div>
+                </div>
+                <div class="thumbs-down">
+                    <span class="rbx-icon-thumbs-down"></span>
+                </div>
+            </div>
+            <div class="vote-counts">
+                <div class="down-votes-count rbx-font-xs">59</div>
+                <div class="up-votes-count rbx-font-xs">42</div>
+
+            </div>
+        </span>
+        <span class="rbx-developer rbx-font-xs">
+            by <cite class="rbx-link-sm" data-href="/User.aspx?ID=1">ROBLOX</cite>
+        </span>
+    </a>
+</li>
+
+
+                        </div>
+                        <div class="game-container" ng-class="{'shown': 6 < visibleItems}">
+
+
+<li class="list-item game">
+    <a href="/Temple-of-the-Ninja-Masters-place?id=45778683" class="game-item">
+        <span class="game-thumb-content">
+            <span class="game-thumb-wrapper"
+                >
+                <img class="game-thumb" src="http://t0.rbxcdn.com/15915a372b8e94725e4ddbfda159ef63" alt="Temple of the Ninja Masters!"
+                     thumbnail='{"Final":true,"Url":"http://t0.rbxcdn.com/15915a372b8e94725e4ddbfda159ef63","RetryUrl":null}' image-retry />
+            </span>
+        </span>
+        <span class="rbx-game-title rbx-text-overflow" title="Temple of the Ninja Masters!" ng-non-bindable>
+            Temple of the Ninja Masters!
+        </span>
+        <span class="rbx-game-text-notes rbx-font-xs">
+            0 Players Online
+        </span>
+        <span class="rbx-votes">
+            <div class="vote-bar">
+                <div class="thumbs-up">
+                    <span class="rbx-icon-thumbs-up"></span>
+                </div>
+                <div class="voting-container"
+                     data-upvotes="366"
+                     data-downvotes="187"
+                     data-voting-processed="false">
+                    <div class="background "></div>
+                    <div class="votes"></div>
+                    <div class="mask">
+                        <div class="segment seg-one"></div>
+                        <div class="segment seg-two"></div>
+                        <div class="segment seg-three"></div>
+                        <div class="segment seg-four"></div>
+                    </div>
+                </div>
+                <div class="thumbs-down">
+                    <span class="rbx-icon-thumbs-down"></span>
+                </div>
+            </div>
+            <div class="vote-counts">
+                <div class="down-votes-count rbx-font-xs">187</div>
+                <div class="up-votes-count rbx-font-xs">366</div>
+
+            </div>
+        </span>
+        <span class="rbx-developer rbx-font-xs">
+            by <cite class="rbx-link-sm" data-href="/User.aspx?ID=1">ROBLOX</cite>
+        </span>
+    </a>
+</li>
+
+
+                        </div>
+                        <div class="game-container" ng-class="{'shown': 7 < visibleItems}">
+
+
+<li class="list-item game">
+    <a href="/Temple-of-the-Ninja-Masters-Challenge-Mode-place?id=45778718" class="game-item">
+        <span class="game-thumb-content">
+            <span class="game-thumb-wrapper"
+                >
+                <img class="game-thumb" src="http://t5.rbxcdn.com/2d009ec719475d7fe1359e728b767a32" alt="Temple of the Ninja Masters!  [Challenge Mode]"
+                     thumbnail='{"Final":true,"Url":"http://t5.rbxcdn.com/2d009ec719475d7fe1359e728b767a32","RetryUrl":null}' image-retry />
+            </span>
+        </span>
+        <span class="rbx-game-title rbx-text-overflow" title="Temple of the Ninja Masters!  [Challenge Mode]" ng-non-bindable>
+            Temple of the Ninja Masters!  [Challenge
+        </span>
+        <span class="rbx-game-text-notes rbx-font-xs">
+            0 Players Online
+        </span>
+        <span class="rbx-votes">
+            <div class="vote-bar">
+                <div class="thumbs-up">
+                    <span class="rbx-icon-thumbs-up"></span>
+                </div>
+                <div class="voting-container"
+                     data-upvotes="115"
+                     data-downvotes="134"
+                     data-voting-processed="false">
+                    <div class="background "></div>
+                    <div class="votes"></div>
+                    <div class="mask">
+                        <div class="segment seg-one"></div>
+                        <div class="segment seg-two"></div>
+                        <div class="segment seg-three"></div>
+                        <div class="segment seg-four"></div>
+                    </div>
+                </div>
+                <div class="thumbs-down">
+                    <span class="rbx-icon-thumbs-down"></span>
+                </div>
+            </div>
+            <div class="vote-counts">
+                <div class="down-votes-count rbx-font-xs">134</div>
+                <div class="up-votes-count rbx-font-xs">115</div>
+
+            </div>
+        </span>
+        <span class="rbx-developer rbx-font-xs">
+            by <cite class="rbx-link-sm" data-href="/User.aspx?ID=1">ROBLOX</cite>
+        </span>
+    </a>
+</li>
+
+
+                        </div>
+                        <div class="game-container" ng-class="{'shown': 8 < visibleItems}">
+
+
+<li class="list-item game">
+    <a href="/Crossroads-place?id=1818" class="game-item">
+        <span class="game-thumb-content">
+            <span class="game-thumb-wrapper"
+                >
+                <img class="game-thumb" src="http://t6.rbxcdn.com/5f90e26bcd68fae355b981b3fa94a56c" alt="Crossroads"
+                     thumbnail='{"Final":true,"Url":"http://t6.rbxcdn.com/5f90e26bcd68fae355b981b3fa94a56c","RetryUrl":null}' image-retry />
+            </span>
+        </span>
+        <span class="rbx-game-title rbx-text-overflow" title="Crossroads" ng-non-bindable>
+            Crossroads
+        </span>
+        <span class="rbx-game-text-notes rbx-font-xs">
+            9 Players Online
+        </span>
+        <span class="rbx-votes">
+            <div class="vote-bar">
+                <div class="thumbs-up">
+                    <span class="rbx-icon-thumbs-up"></span>
+                </div>
+                <div class="voting-container"
+                     data-upvotes="1654"
+                     data-downvotes="159"
+                     data-voting-processed="false">
+                    <div class="background "></div>
+                    <div class="votes"></div>
+                    <div class="mask">
+                        <div class="segment seg-one"></div>
+                        <div class="segment seg-two"></div>
+                        <div class="segment seg-three"></div>
+                        <div class="segment seg-four"></div>
+                    </div>
+                </div>
+                <div class="thumbs-down">
+                    <span class="rbx-icon-thumbs-down"></span>
+                </div>
+            </div>
+            <div class="vote-counts">
+                <div class="down-votes-count rbx-font-xs">159</div>
+                <div class="up-votes-count rbx-font-xs">1,654</div>
+
+            </div>
+        </span>
+        <span class="rbx-developer rbx-font-xs">
+            by <cite class="rbx-link-sm" data-href="/User.aspx?ID=1">ROBLOX</cite>
+        </span>
+    </a>
+</li>
+
+
+                        </div>
+                        <div class="game-container" ng-class="{'shown': 9 < visibleItems}">
+
+
+<li class="list-item game">
+    <a href="/Chaos-Canyon-place?id=14403" class="game-item">
+        <span class="game-thumb-content">
+            <span class="game-thumb-wrapper"
+                >
+                <img class="game-thumb" src="http://t6.rbxcdn.com/713ab6694a0b49b5a36a85c67113ac4d" alt="Chaos Canyon"
+                     thumbnail='{"Final":true,"Url":"http://t6.rbxcdn.com/713ab6694a0b49b5a36a85c67113ac4d","RetryUrl":null}' image-retry />
+            </span>
+        </span>
+        <span class="rbx-game-title rbx-text-overflow" title="Chaos Canyon" ng-non-bindable>
+            Chaos Canyon
+        </span>
+        <span class="rbx-game-text-notes rbx-font-xs">
+            0 Players Online
+        </span>
+        <span class="rbx-votes">
+            <div class="vote-bar">
+                <div class="thumbs-up">
+                    <span class="rbx-icon-thumbs-up"></span>
+                </div>
+                <div class="voting-container"
+                     data-upvotes="290"
+                     data-downvotes="84"
+                     data-voting-processed="false">
+                    <div class="background "></div>
+                    <div class="votes"></div>
+                    <div class="mask">
+                        <div class="segment seg-one"></div>
+                        <div class="segment seg-two"></div>
+                        <div class="segment seg-three"></div>
+                        <div class="segment seg-four"></div>
+                    </div>
+                </div>
+                <div class="thumbs-down">
+                    <span class="rbx-icon-thumbs-down"></span>
+                </div>
+            </div>
+            <div class="vote-counts">
+                <div class="down-votes-count rbx-font-xs">84</div>
+                <div class="up-votes-count rbx-font-xs">290</div>
+
+            </div>
+        </span>
+        <span class="rbx-developer rbx-font-xs">
+            by <cite class="rbx-link-sm" data-href="/User.aspx?ID=1">ROBLOX</cite>
+        </span>
+    </a>
+</li>
+
+
+                        </div>
+                        <div class="game-container" ng-class="{'shown': 10 < visibleItems}">
+
+
+<li class="list-item game">
+    <a href="/Testing-Grounds-place?id=45778499" class="game-item">
+        <span class="game-thumb-content">
+            <span class="game-thumb-wrapper"
+                >
+                <img class="game-thumb" src="http://t7.rbxcdn.com/90c4534d92d4e0865880f3b76d88ff78" alt="Testing Grounds"
+                     thumbnail='{"Final":true,"Url":"http://t7.rbxcdn.com/90c4534d92d4e0865880f3b76d88ff78","RetryUrl":null}' image-retry />
+            </span>
+        </span>
+        <span class="rbx-game-title rbx-text-overflow" title="Testing Grounds" ng-non-bindable>
+            Testing Grounds
+        </span>
+        <span class="rbx-game-text-notes rbx-font-xs">
+            0 Players Online
+        </span>
+        <span class="rbx-votes">
+            <div class="vote-bar">
+                <div class="thumbs-up">
+                    <span class="rbx-icon-thumbs-up"></span>
+                </div>
+                <div class="voting-container"
+                     data-upvotes="0"
+                     data-downvotes="0"
+                     data-voting-processed="false">
+                    <div class="background no-votes"></div>
+                    <div class="votes"></div>
+                    <div class="mask">
+                        <div class="segment seg-one"></div>
+                        <div class="segment seg-two"></div>
+                        <div class="segment seg-three"></div>
+                        <div class="segment seg-four"></div>
+                    </div>
+                </div>
+                <div class="thumbs-down">
+                    <span class="rbx-icon-thumbs-down"></span>
+                </div>
+            </div>
+            <div class="vote-counts">
+                <div class="down-votes-count rbx-font-xs">0</div>
+                <div class="up-votes-count rbx-font-xs">0</div>
+
+            </div>
+        </span>
+        <span class="rbx-developer rbx-font-xs">
+            by <cite class="rbx-link-sm" data-href="/User.aspx?ID=1">ROBLOX</cite>
+        </span>
+    </a>
+</li>
+
+
+                        </div>
+                        <div class="game-container" ng-class="{'shown': 11 < visibleItems}">
+
+
+<li class="list-item game">
+    <a href="/ROBLOX-Game-Conference-July-14th-Santa-Clara-CA-place?id=55653576" class="game-item">
+        <span class="game-thumb-content">
+            <span class="game-thumb-wrapper"
+                >
+                <img class="game-thumb" src="http://t3.rbxcdn.com/db40852bd18d933dc426944417ef323f" alt="ROBLOX Game Conference - July 14th, Santa Clara CA"
+                     thumbnail='{"Final":true,"Url":"http://t3.rbxcdn.com/db40852bd18d933dc426944417ef323f","RetryUrl":null}' image-retry />
+            </span>
+        </span>
+        <span class="rbx-game-title rbx-text-overflow" title="ROBLOX Game Conference - July 14th, Santa Clara CA" ng-non-bindable>
+            ROBLOX Game Conference - July 14th, Sant
+        </span>
+        <span class="rbx-game-text-notes rbx-font-xs">
+            0 Players Online
+        </span>
+        <span class="rbx-votes">
+            <div class="vote-bar">
+                <div class="thumbs-up">
+                    <span class="rbx-icon-thumbs-up"></span>
+                </div>
+                <div class="voting-container"
+                     data-upvotes="234"
+                     data-downvotes="92"
+                     data-voting-processed="false">
+                    <div class="background "></div>
+                    <div class="votes"></div>
+                    <div class="mask">
+                        <div class="segment seg-one"></div>
+                        <div class="segment seg-two"></div>
+                        <div class="segment seg-three"></div>
+                        <div class="segment seg-four"></div>
+                    </div>
+                </div>
+                <div class="thumbs-down">
+                    <span class="rbx-icon-thumbs-down"></span>
+                </div>
+            </div>
+            <div class="vote-counts">
+                <div class="down-votes-count rbx-font-xs">92</div>
+                <div class="up-votes-count rbx-font-xs">234</div>
+
+            </div>
+        </span>
+        <span class="rbx-developer rbx-font-xs">
+            by <cite class="rbx-link-sm" data-href="/User.aspx?ID=1">ROBLOX</cite>
+        </span>
+    </a>
+</li>
+
+
+                        </div>
+
+            </ul>
+
+            <a ng-click="loadMore()" class="btn rbx-btn-control-xs load-more-button" ng-show="12 > 6 * Display">Load More</a>
+        </div>
+        <div id="games-switcher" class="rbx-switcher slide-switcher games" ng-hide="isGrid" switcher itemscount="switcher.games.itemsCount" currpage="switcher.games.currPage">
+                        <ul class="slide-items-container rbx-switcher-items hlist">
+                    <li class="rbx-switcher-item profile-slide-item active" ng-class="{'active': switcher.games.currPage == 0}" data-index="0">
+                        <div class="col-sm-6 profile-slide-item-left">
+                            <div class="slide-item-emblem-container">
+                                <a href="/Welcome-to-ROBLOX-Building-place?id=41324860">
+                            <img class="game-item-image"
+                                 src="http://t6.rbxcdn.com/25bad54bf67dd4afaff0e79360bab998"
+                                 data-src="http://t6.rbxcdn.com/25bad54bf67dd4afaff0e79360bab998"
+                                 data-emblem-id="41324860" thumbnail='{"Final":true,"Url":"http://t6.rbxcdn.com/25bad54bf67dd4afaff0e79360bab998","RetryUrl":null}' image-retry />
+
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 profile-slide-item-right games">
+                            <div class="slide-item-info">
+                                <h2 class="slide-item-name games" ng-non-bindable>Welcome to ROBLOX Building</h2>
+                                <p class="slide-item-description games" ng-non-bindable>What will you build?</p>
+                            </div>
+                            <div class="slide-item-stats">
+                                <ul class="hlist">
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Online</p>
+                                        <p class="slide-item-members-count rbx-font-bold">113</p>
+                                    </li>
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Visits</p>
+                                        <p class="slide-item-my-rank rbx-font-bold games">19M+</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.games.currPage == 1}" data-index="1">
+                        <div class="col-sm-6 profile-slide-item-left">
+                            <div class="slide-item-emblem-container">
+                                <a href="/Building-With-Friends-place?id=16184658">
+                            <img class="game-item-image"
+                                 data-src="http://t3.rbxcdn.com/7f4bb3b99a45ba97b4d5f35f3ae382e7"
+                                 data-emblem-id="16184658" thumbnail='{"Final":true,"Url":"http://t3.rbxcdn.com/7f4bb3b99a45ba97b4d5f35f3ae382e7","RetryUrl":null}' image-retry />
+
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 profile-slide-item-right games">
+                            <div class="slide-item-info">
+                                <h2 class="slide-item-name games" ng-non-bindable>Building With Friends</h2>
+                                <p class="slide-item-description games" ng-non-bindable></p>
+                            </div>
+                            <div class="slide-item-stats">
+                                <ul class="hlist">
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Online</p>
+                                        <p class="slide-item-members-count rbx-font-bold">0</p>
+                                    </li>
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Visits</p>
+                                        <p class="slide-item-my-rank rbx-font-bold games">124K+</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.games.currPage == 2}" data-index="2">
+                        <div class="col-sm-6 profile-slide-item-left">
+                            <div class="slide-item-emblem-container">
+                                <a href="/Happy-Home-in-Robloxia-place?id=65033">
+                            <img class="game-item-image"
+                                 data-src="http://t2.rbxcdn.com/4fd113bf338ac86854048a38bc0c9936"
+                                 data-emblem-id="65033" thumbnail='{"Final":true,"Url":"http://t2.rbxcdn.com/4fd113bf338ac86854048a38bc0c9936","RetryUrl":null}' image-retry />
+
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 profile-slide-item-right games">
+                            <div class="slide-item-info">
+                                <h2 class="slide-item-name games" ng-non-bindable>Happy Home in Robloxia</h2>
+                                <p class="slide-item-description games" ng-non-bindable>A nice peaceful level with a starting house and a car. Hop in your car and explore the world! Insert furniture into your house! Start a garden! Add houses for friends! Grow your starting level into a huge city! Spice your game up with some hilarious weapons! A police station! A bank! A mountain lair for a criminal mastermind! Your imagination is the limit! Welcome to ROBLOX!</p>
+                            </div>
+                            <div class="slide-item-stats">
+                                <ul class="hlist">
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Online</p>
+                                        <p class="slide-item-members-count rbx-font-bold">0</p>
+                                    </li>
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Visits</p>
+                                        <p class="slide-item-my-rank rbx-font-bold games">257K+</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.games.currPage == 3}" data-index="3">
+                        <div class="col-sm-6 profile-slide-item-left">
+                            <div class="slide-item-emblem-container">
+                                <a href="/Glass-Houses-place?id=33913">
+                            <img class="game-item-image"
+                                 data-src="http://t4.rbxcdn.com/d46db47d634fe326d31a2c854a165e1a"
+                                 data-emblem-id="33913" thumbnail='{"Final":true,"Url":"http://t4.rbxcdn.com/d46db47d634fe326d31a2c854a165e1a","RetryUrl":null}' image-retry />
+
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 profile-slide-item-right games">
+                            <div class="slide-item-info">
+                                <h2 class="slide-item-name games" ng-non-bindable>Glass Houses</h2>
+                                <p class="slide-item-description games" ng-non-bindable></p>
+                            </div>
+                            <div class="slide-item-stats">
+                                <ul class="hlist">
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Online</p>
+                                        <p class="slide-item-members-count rbx-font-bold">1</p>
+                                    </li>
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Visits</p>
+                                        <p class="slide-item-my-rank rbx-font-bold games">308K+</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.games.currPage == 4}" data-index="4">
+                        <div class="col-sm-6 profile-slide-item-left">
+                            <div class="slide-item-emblem-container">
+                                <a href="/Rocket-Arena-place?id=25415">
+                            <img class="game-item-image"
+                                 data-src="http://t6.rbxcdn.com/0f3c991ed3d5e9d73e33be4b79bc12bc"
+                                 data-emblem-id="25415" thumbnail='{"Final":true,"Url":"http://t6.rbxcdn.com/0f3c991ed3d5e9d73e33be4b79bc12bc","RetryUrl":null}' image-retry />
+
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 profile-slide-item-right games">
+                            <div class="slide-item-info">
+                                <h2 class="slide-item-name games" ng-non-bindable>Rocket Arena</h2>
+                                <p class="slide-item-description games" ng-non-bindable>This map goes back to the basics: rockets, jetboots, and blowing up bridges. Out-maneuver your foes using your jetboots, cut off their escape by nuking the bridges, and rain doom down upon them using a rapid-fire rocket launcher. But don&#39;t fall in the lava - ouch!</p>
+                            </div>
+                            <div class="slide-item-stats">
+                                <ul class="hlist">
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Online</p>
+                                        <p class="slide-item-members-count rbx-font-bold">0</p>
+                                    </li>
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Visits</p>
+                                        <p class="slide-item-my-rank rbx-font-bold games">1M+</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.games.currPage == 5}" data-index="5">
+                        <div class="col-sm-6 profile-slide-item-left">
+                            <div class="slide-item-emblem-container">
+                                <a href="/Community-Construction-place?id=3271">
+                            <img class="game-item-image"
+                                 data-src="http://t5.rbxcdn.com/1309918fec79ee8f8282a97e7626f822"
+                                 data-emblem-id="3271" thumbnail='{"Final":true,"Url":"http://t5.rbxcdn.com/1309918fec79ee8f8282a97e7626f822","RetryUrl":null}' image-retry />
+
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 profile-slide-item-right games">
+                            <div class="slide-item-info">
+                                <h2 class="slide-item-name games" ng-non-bindable>Community Construction</h2>
+                                <p class="slide-item-description games" ng-non-bindable></p>
+                            </div>
+                            <div class="slide-item-stats">
+                                <ul class="hlist">
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Online</p>
+                                        <p class="slide-item-members-count rbx-font-bold">0</p>
+                                    </li>
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Visits</p>
+                                        <p class="slide-item-my-rank rbx-font-bold games">70K+</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.games.currPage == 6}" data-index="6">
+                        <div class="col-sm-6 profile-slide-item-left">
+                            <div class="slide-item-emblem-container">
+                                <a href="/Temple-of-the-Ninja-Masters-place?id=45778683">
+                            <img class="game-item-image"
+                                 data-src="http://t0.rbxcdn.com/15915a372b8e94725e4ddbfda159ef63"
+                                 data-emblem-id="45778683" thumbnail='{"Final":true,"Url":"http://t0.rbxcdn.com/15915a372b8e94725e4ddbfda159ef63","RetryUrl":null}' image-retry />
+
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 profile-slide-item-right games">
+                            <div class="slide-item-info">
+                                <h2 class="slide-item-name games" ng-non-bindable>Temple of the Ninja Masters!</h2>
+                                <p class="slide-item-description games" ng-non-bindable>[Challenge Mode: http://www.roblox.com/Temple-of-the-Ninja-Masters-Challenge-Mode-item?id=45778718]
+
+Alone at the edge of the world sits a sacred temple, guarded by 4 powerful Ninja Masters, each given control of one of the elements.  Many brave and powerful warriors have attempted to plunder the treasures of this temple, but all who have attempted it have failed.  Until nao.  Can you and your crew of the world&#39;s most resourceful pirates stand against the might of the Ninja Masters?  Only time will tell.</p>
+                            </div>
+                            <div class="slide-item-stats">
+                                <ul class="hlist">
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Online</p>
+                                        <p class="slide-item-members-count rbx-font-bold">0</p>
+                                    </li>
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Visits</p>
+                                        <p class="slide-item-my-rank rbx-font-bold games">457K+</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.games.currPage == 7}" data-index="7">
+                        <div class="col-sm-6 profile-slide-item-left">
+                            <div class="slide-item-emblem-container">
+                                <a href="/Temple-of-the-Ninja-Masters-Challenge-Mode-place?id=45778718">
+                            <img class="game-item-image"
+                                 data-src="http://t5.rbxcdn.com/2d009ec719475d7fe1359e728b767a32"
+                                 data-emblem-id="45778718" thumbnail='{"Final":true,"Url":"http://t5.rbxcdn.com/2d009ec719475d7fe1359e728b767a32","RetryUrl":null}' image-retry />
+
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 profile-slide-item-right games">
+                            <div class="slide-item-info">
+                                <h2 class="slide-item-name games" ng-non-bindable>Temple of the Ninja Masters!  [Challenge Mode]</h2>
+                                <p class="slide-item-description games" ng-non-bindable>[Normal Mode:  http://www.roblox.com/Temple-of-the-Ninja-Masters-item?id=45778683]
+Alone at the edge of the world sits a sacred temple, guarded by 4 powerful Ninja Masters, each given control of one of the elements.  Many brave and powerful warriors have attempted to plunder the treasures of this temple, but all who have attempted it have failed.  Until nao.  Can you and your crew of the world&#39;s most resourceful pirates stand against the might of the Ninja Masters at their strongest?  Only time will tell.</p>
+                            </div>
+                            <div class="slide-item-stats">
+                                <ul class="hlist">
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Online</p>
+                                        <p class="slide-item-members-count rbx-font-bold">0</p>
+                                    </li>
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Visits</p>
+                                        <p class="slide-item-my-rank rbx-font-bold games">251K+</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.games.currPage == 8}" data-index="8">
+                        <div class="col-sm-6 profile-slide-item-left">
+                            <div class="slide-item-emblem-container">
+                                <a href="/Crossroads-place?id=1818">
+                            <img class="game-item-image"
+                                 data-src="http://t6.rbxcdn.com/5f90e26bcd68fae355b981b3fa94a56c"
+                                 data-emblem-id="1818" thumbnail='{"Final":true,"Url":"http://t6.rbxcdn.com/5f90e26bcd68fae355b981b3fa94a56c","RetryUrl":null}' image-retry />
+
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 profile-slide-item-right games">
+                            <div class="slide-item-info">
+                                <h2 class="slide-item-name games" ng-non-bindable>Crossroads</h2>
+                                <p class="slide-item-description games" ng-non-bindable>The classic ROBLOX level is back!</p>
+                            </div>
+                            <div class="slide-item-stats">
+                                <ul class="hlist">
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Online</p>
+                                        <p class="slide-item-members-count rbx-font-bold">9</p>
+                                    </li>
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Visits</p>
+                                        <p class="slide-item-my-rank rbx-font-bold games">2M+</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.games.currPage == 9}" data-index="9">
+                        <div class="col-sm-6 profile-slide-item-left">
+                            <div class="slide-item-emblem-container">
+                                <a href="/Chaos-Canyon-place?id=14403">
+                            <img class="game-item-image"
+                                 data-src="http://t6.rbxcdn.com/713ab6694a0b49b5a36a85c67113ac4d"
+                                 data-emblem-id="14403" thumbnail='{"Final":true,"Url":"http://t6.rbxcdn.com/713ab6694a0b49b5a36a85c67113ac4d","RetryUrl":null}' image-retry />
+
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 profile-slide-item-right games">
+                            <div class="slide-item-info">
+                                <h2 class="slide-item-name games" ng-non-bindable>Chaos Canyon</h2>
+                                <p class="slide-item-description games" ng-non-bindable>Experience Chaos Canyon - Escape from Desolation Valley, explore the ruins on the cliffs, walk on the Sky Bridge and hold the Battle Cube from invaders! This map features models created by the community, including: PilotLuke, tingc222, and Yahoo. </p>
+                            </div>
+                            <div class="slide-item-stats">
+                                <ul class="hlist">
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Online</p>
+                                        <p class="slide-item-members-count rbx-font-bold">0</p>
+                                    </li>
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Visits</p>
+                                        <p class="slide-item-my-rank rbx-font-bold games">888K+</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.games.currPage == 10}" data-index="10">
+                        <div class="col-sm-6 profile-slide-item-left">
+                            <div class="slide-item-emblem-container">
+                                <a href="/Testing-Grounds-place?id=45778499">
+                            <img class="game-item-image"
+                                 data-src="http://t7.rbxcdn.com/90c4534d92d4e0865880f3b76d88ff78"
+                                 data-emblem-id="45778499" thumbnail='{"Final":true,"Url":"http://t7.rbxcdn.com/90c4534d92d4e0865880f3b76d88ff78","RetryUrl":null}' image-retry />
+
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 profile-slide-item-right games">
+                            <div class="slide-item-info">
+                                <h2 class="slide-item-name games" ng-non-bindable>Testing Grounds</h2>
+                                <p class="slide-item-description games" ng-non-bindable>Testing, testing... 1, 2, 3...</p>
+                            </div>
+                            <div class="slide-item-stats">
+                                <ul class="hlist">
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Online</p>
+                                        <p class="slide-item-members-count rbx-font-bold">0</p>
+                                    </li>
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Visits</p>
+                                        <p class="slide-item-my-rank rbx-font-bold games">2</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="rbx-switcher-item profile-slide-item " ng-class="{'active': switcher.games.currPage == 11}" data-index="11">
+                        <div class="col-sm-6 profile-slide-item-left">
+                            <div class="slide-item-emblem-container">
+                                <a href="/ROBLOX-Game-Conference-July-14th-Santa-Clara-CA-place?id=55653576">
+                            <img class="game-item-image"
+                                 data-src="http://t3.rbxcdn.com/db40852bd18d933dc426944417ef323f"
+                                 data-emblem-id="55653576" thumbnail='{"Final":true,"Url":"http://t3.rbxcdn.com/db40852bd18d933dc426944417ef323f","RetryUrl":null}' image-retry />
+
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 profile-slide-item-right games">
+                            <div class="slide-item-info">
+                                <h2 class="slide-item-name games" ng-non-bindable>ROBLOX Game Conference - July 14th, Santa Clara CA</h2>
+                                <p class="slide-item-description games" ng-non-bindable>See blog for details and ticket purchase info.</p>
+                            </div>
+                            <div class="slide-item-stats">
+                                <ul class="hlist">
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Online</p>
+                                        <p class="slide-item-members-count rbx-font-bold">0</p>
+                                    </li>
+                                    <li class="list-item">
+                                        <p class="slide-item-stat-title rbx-font-bold">Visits</p>
+                                        <p class="slide-item-my-rank rbx-font-bold games">118K+</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                        </ul>
+
+                    <a class="rbx-switcher-control left" data-switch="prev"><span class="glyphicon glyphicon-chevron-left rbx-icon-carousel-left"></span></a>
+                    <a class="rbx-switcher-control right" data-switch="next"><span class="glyphicon glyphicon-chevron-left rbx-icon-carousel-right"></span></a>
+
+        </div>
+    </div>
+
+
+
+
+
+
+            </div>
+        </div>
+    </div>
+</div>
+<div>
+    <div class="profile-ads-container">
+        <div id="ProfilePageAdDiv1" class="profile-ad">
+
+
+<div style="width: 300px; " class="abp adp-gpt-container">
+    <span id='3331393534353839' class="GPTAd rectangle" data-js-adtype="gptAd">
+    </span>
+        <div class="ad-annotations " style="width: 300px">
+            <span class="ad-identification">
+                Advertisement
+                    <span> - </span>
+                    <a href="" class="UpsellAdButton" title="Click to learn how to remove ads!">Why am I seeing ads?</a>
+            </span>
+                <a class="BadAdButton" href="/Ads/ReportAd.aspx" title="click to report an offensive ad">Report</a>
+        </div>
+    <script type="text/javascript">
+        googletag.cmd.push(function () {
+            if (typeof Roblox.AdsHelper !== "undefined" && typeof Roblox.AdsHelper.toggleAdsSlot !== "undefined") {
+                Roblox.AdsHelper.toggleAdsSlot("ProfilePageAdDiv1", "3331393534353839");
+            } else {
+                googletag.display("3331393534353839");
+            }
+        });
+    </script>
+</div>
+
+
+        </div>
+        <div id="ProfilePageAdDiv2" class="profile-ad">
+
+
+<div style="width: 300px; " class="abp adp-gpt-container">
+    <span id='3331313039343931' class="GPTAd rectangle" data-js-adtype="gptAd">
+    </span>
+        <div class="ad-annotations " style="width: 300px">
+            <span class="ad-identification">
+                Advertisement
+                    <span> - </span>
+                    <a href="" class="UpsellAdButton" title="Click to learn how to remove ads!">Why am I seeing ads?</a>
+            </span>
+                <a class="BadAdButton" href="/Ads/ReportAd.aspx" title="click to report an offensive ad">Report</a>
+        </div>
+    <script type="text/javascript">
+        googletag.cmd.push(function () {
+            if (typeof Roblox.AdsHelper !== "undefined" && typeof Roblox.AdsHelper.toggleAdsSlot !== "undefined") {
+                Roblox.AdsHelper.toggleAdsSlot("ProfilePageAdDiv2", "3331313039343931");
+            } else {
+                googletag.display("3331313039343931");
+            }
+        });
+    </script>
+</div>
+
+
+        </div>
+    </div>
+</div>
+
+            
+        </div>
+            </div> 
+
+
+<div id="fb-root"></div>
+<script>
+(function(d, s, id) {
+    var js, fjs = d.getElementsByTagName(s)[0];
+    if (d.getElementById(id)) return;
+    js = d.createElement(s); js.id = id;
+    js.src = "//connect.facebook.net/en_US/sdk.js#xfbml=1&version=v2.0&appId=e58f2110adf82c2c00e6ae41c665510c";
+    fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>
+<footer class="container-footer">
+    <div class="footer">
+        <ul class="row footer-links">
+            <li class="col-xs-4 col-sm-2 footer-link"><a href="//corp.roblox.com" class="roblox-interstitial" target="_blank"><h2>About Us</h2></a></li>
+            <li class="col-xs-4 col-sm-2 footer-link"><a href="//corp.roblox.com/jobs" class="roblox-interstitial" target="_blank"><h2>Jobs</h2></a></li>
+            <li class="col-xs-4 col-sm-2 footer-link"><a href="//blog.roblox.com" class="roblox-interstitial" target="_blank"><h2>Blog</h2></a></li>
+            <li class="col-xs-4 col-sm-2 footer-link"><a href="/Info/Privacy.aspx" target="_blank"><h2>Privacy</h2></a></li>
+            <li class="col-xs-4 col-sm-2 footer-link"><a href="//corp.roblox.com/parents" class="roblox-interstitial" target="_blank"><h2>Parents</h2></a></li>
+            <li class="col-xs-4 col-sm-2 footer-link"><a href="//en.help.roblox.com/" class="roblox-interstitial" target="_blank"><h2>Help</h2></a></li>
+        </ul>
+        <p class="footer-note">
+            ROBLOX, "Online Building Toy", characters, logos, names, and all related indicia are trademarks of <a target="_blank" href="//corp.roblox.com" class="rbx-link roblox-interstitial">ROBLOX Corporation</a>, ©2015. Patents pending. ROBLOX is not sponsored, authorized or endorsed by any producer of plastic building bricks, including The LEGO Group, MEGA Brands, and K'Nex, and no resemblance to the products of these companies is intended. Use of this site signifies your acceptance of the <a href="/info/terms-of-service" target="_blank" class="rbx-link">Terms and Conditions</a>.
+        </p>
+        
+    </div>
+</footer>
+
+
+<script src="https://apis.google.com/js/platform.js"></script></div> 
+
+
+
+    <script type="text/javascript">function urchinTracker() {}</script>
+
+
+<div id="PlaceLauncherStatusPanel" style="display:none;width:300px"
+     data-new-plugin-events-enabled="True"
+     data-event-stream-for-plugin-enabled="True"
+     data-event-stream-for-protocol-enabled="True"
+     data-is-protocol-handler-launch-enabled="False"
+     data-is-user-logged-in="False"
+     data-os-name="Unknown"
+     data-protocol-name-for-client="roblox-player"
+     data-protocol-name-for-studio="roblox-studio"
+     data-protocol-url-includes-launchtime="true"
+     data-protocol-detection-enabled="true">
+    <div class="modalPopup blueAndWhite PlaceLauncherModal" style="min-height: 160px">
+        <div id="Spinner" class="Spinner" style="padding:20px 0;">
+            <img src="http://images.rbxcdn.com/e998fb4c03e8c2e30792f2f3436e9416.gif" height="32" width="32" alt="Progress" />
+        </div>
+        <div id="status" style="min-height:40px;text-align:center;margin:5px 20px">
+            <div id="Starting" class="PlaceLauncherStatus MadStatusStarting" style="display:block">
+                Starting Roblox...
+            </div>
+            <div id="Waiting" class="PlaceLauncherStatus MadStatusField">Connecting to Players...</div>
+            <div id="StatusBackBuffer" class="PlaceLauncherStatus PlaceLauncherStatusBackBuffer MadStatusBackBuffer"></div>
+        </div>
+        <div style="text-align:center;margin-top:1em">
+            <input type="button" class="Button CancelPlaceLauncherButton translate" value="Cancel" />
+        </div>
+    </div>
+</div>
+<div id="ProtocolHandlerStartingDialog" style="display:none;">
+    <div class="modalPopup ph-modal-popup">
+        <div class="ph-modal-header">
+
+        </div>
+        <div class="ph-logo-row">
+            <img src="/images/Logo/logo_meatball.svg" width="90" height="90" alt="R" />
+        </div>
+        <div class="ph-areyouinstalleddialog-content">
+            <p class="larger-font-size">
+                ROBLOX is now loading. Get ready to play!
+            </p>
+            <div class="ph-startingdialog-spinner-row">
+                <img src="http://images.rbxcdn.com/4bed93c91f909002b1f17f05c0ce13d1.gif" width="82" height="24" />
+            </div>
+        </div>
+    </div>
+</div>
+<div id="ProtocolHandlerAreYouInstalled" style="display:none;">
+    <div class="modalPopup ph-modal-popup">
+        <div class="ph-modal-header">
+            <span class="rbx-icon-close simplemodal-close"></span>
+        </div>
+        <div class="ph-logo-row">
+            <img src="/images/Logo/logo_meatball.svg" width="90" height="90" alt="R" />
+        </div>
+        <div class="ph-areyouinstalleddialog-content">
+            <p class="larger-font-size">
+                You're moments away from getting into the game!
+            </p>
+            <div>
+                <button type="button" class="btn rbx-btn-primary-sm" id="ProtocolHandlerInstallButton">
+                    Download and Install ROBLOX
+                </button>
+            </div>
+            <div class="rbx-small rbx-text-notes">
+                <a href="https://en.help.roblox.com/hc/en-us/articles/204473560" class="rbx-link" target="_blank">Click here for help</a>
+            </div>
+
+        </div>
+    </div>
+</div>
+<div id="ProtocolHandlerClickAlwaysAllowed" class="ph-clickalwaysallowed" style="display:none;">
+    <p class="larger-font-size">
+        <span class="rbx-icon-moreinfo"></span>
+        Check <b>Remember my choice</b> and click <img src="http://images.rbxcdn.com/7c8d7a39b4335931221857cca2b5430b.png" alt="Launch Application" />  in the dialog box above to join games faster in the future!
+    </p>
+</div>
+
+
+    <div id="videoPrerollPanel" style="display:none">
+        <div id="videoPrerollTitleDiv">
+            Gameplay sponsored by:
+        </div>
+        <div id="videoPrerollMainDiv"></div>
+        <div id="videoPrerollCompanionAd"></div>
+        <div id="videoPrerollLoadingDiv">
+            Loading <span id="videoPrerollLoadingPercent">0%</span> - <span id="videoPrerollMadStatus" class="MadStatusField">Starting game...</span><span id="videoPrerollMadStatusBackBuffer" class="MadStatusBackBuffer"></span>
+            <div id="videoPrerollLoadingBar">
+                <div id="videoPrerollLoadingBarCompleted">
+                </div>
+            </div>
+        </div>
+        <div id="videoPrerollJoinBC">
+            <span>Get more with Builders Club!</span>
+            <a href="/Upgrades/BuildersClubMemberships.aspx?ctx=preroll" target="_blank" class="btn-medium btn-primary" id="videoPrerollJoinBCButton">Join Builders Club</a>
+        </div>
+    </div>
+    <script type="text/javascript">
+        $(function () {
+            if (Roblox.VideoPreRoll) {
+                Roblox.VideoPreRoll.showVideoPreRoll = false;
+                Roblox.VideoPreRoll.isPrerollShownEveryXMinutesEnabled = true;
+                Roblox.VideoPreRoll.loadingBarMaxTime = 33000;
+                Roblox.VideoPreRoll.videoOptions.key = "robloxcorporation"; 
+                    Roblox.VideoPreRoll.videoOptions.categories = "AgeUnknown,GenderUnknown";
+                                     Roblox.VideoPreRoll.videoOptions.id = "games";
+                Roblox.VideoPreRoll.videoLoadingTimeout = 11000;
+                Roblox.VideoPreRoll.videoPlayingTimeout = 41000;
+                Roblox.VideoPreRoll.videoLogNote = "NotWindows";
+                Roblox.VideoPreRoll.logsEnabled = true;
+                Roblox.VideoPreRoll.excludedPlaceIds = "32373412";
+                Roblox.VideoPreRoll.adTime = 15;
+                    
+                Roblox.VideoPreRoll.specificAdOnPlacePageEnabled = true;
+                Roblox.VideoPreRoll.specificAdOnPlacePageId = 192800;
+                Roblox.VideoPreRoll.specificAdOnPlacePageCategory = "stooges";
+                
+                                    
+                Roblox.VideoPreRoll.specificAdOnPlacePage2Enabled = true;
+                Roblox.VideoPreRoll.specificAdOnPlacePage2Id = 2370766;
+                Roblox.VideoPreRoll.specificAdOnPlacePage2Category = "lego";
+                
+                $(Roblox.VideoPreRoll.checkEligibility);
+            }
+        });
+    </script>
+
+
+<div id="GuestModePrompt_BoyGirl" class="Revised GuestModePromptModal" style="display:none;">
+    <div class="simplemodal-close">
+        <a class="ImageButton closeBtnCircle_20h" style="cursor: pointer; margin-left:455px;top:7px; position:absolute;"></a>
+    </div>
+    <div class="Title">
+        Choose Your Character
+    </div>
+    <div style="min-height: 275px; background-color: white;">
+        <div style="clear:both; height:25px;"></div>
+
+        <div style="text-align: center;">
+            <div class="VisitButtonsGuestCharacter VisitButtonBoyGuest" style="float:left; margin-left:45px;"></div>
+            <div class="VisitButtonsGuestCharacter VisitButtonGirlGuest" style="float:right; margin-right:45px;"></div>
+        </div>
+        <div style="clear:both; height:25px;"></div>
+        <div class="RevisedFooter" >
+            <div style="width:200px;margin:10px auto 0 auto;">
+                <a href="/?returnUrl=%2Fusers%2F1%2Fprofile"><div class="RevisedCharacterSelectSignup"></div></a>
+                <a class="HaveAccount" href="/newlogin?returnUrl=%2Fusers%2F1%2Fprofile">I have an account</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script type="text/javascript">
+    function checkRobloxInstall() {
+                 window.location = '/install/unsupported.aspx'; return false;
+    }
+
+</script>
+
+<style>
+    #win_firefox_install_img .activation {
+    }
+
+    #win_firefox_install_img .installation {
+        width: 869px;
+        height: 331px;
+    }
+
+    #mac_firefox_install_img .activation {
+    }
+
+    #mac_firefox_install_img .installation {
+        width: 250px;
+    }
+
+    #win_chrome_install_img .activation {
+    }
+
+    #win_chrome_install_img .installation {
+    }
+
+    #mac_chrome_install_img .activation {
+        width: 250px;
+    }
+    
+    #mac_chrome_install_img .installation {
+    }
+</style>
+<div id="InstallationInstructions" class="modalPopup blueAndWhite" style="display:none;overflow:hidden">
+    <a id="CancelButton2" onclick="return Roblox.Client._onCancel();" class="ImageButton closeBtnCircle_35h ABCloseCircle"></a>
+    <div style="padding-bottom:10px;text-align:center">
+        <br /><br />
+    </div>
+</div>
+
+
+
+<div id="pluginObjDiv" style="height:1px;width:1px;visibility:hidden;position: absolute;top: 0;"></div>
+<iframe id="downloadInstallerIFrame" style="visibility:hidden;height:0;width:1px;position:absolute"></iframe>
+
+<script type='text/javascript' src='http://js.rbxcdn.com/453a3526187103f27673584103a84bc7.js'></script>
+
+<script type="text/javascript">
+    Roblox.Client._skip = '/install/unsupported.aspx';
+    Roblox.Client._CLSID = '';
+    Roblox.Client._installHost = '';
+    Roblox.Client.ImplementsProxy = false;
+    Roblox.Client._silentModeEnabled = false;
+    Roblox.Client._bringAppToFrontEnabled = false;
+    Roblox.Client._currentPluginVersion = '';
+    Roblox.Client._eventStreamLoggingEnabled = false;
+
+        
+        Roblox.Client._installSuccess = function() {
+            if(GoogleAnalyticsEvents){
+                GoogleAnalyticsEvents.ViewVirtual('InstallSuccess');
+                GoogleAnalyticsEvents.FireEvent(['Plugin','Install Success']);
+                if (Roblox.Client._eventStreamLoggingEnabled && typeof Roblox.GamePlayEvents != "undefined") {
+                    Roblox.GamePlayEvents.SendInstallSuccess(Roblox.Client._launchMode, play_placeId);
+                }
+            }
+        }
+        
+    </script>
+
+
+<div class="ConfirmationModal modalPopup unifiedModal smallModal" data-modal-handle="confirmation" style="display:none;">
+    <a class="genericmodal-close ImageButton closeBtnCircle_20h"></a>
+    <div class="Title"></div>
+    <div class="GenericModalBody">
+        <div class="TopBody">
+            <div class="ImageContainer roblox-item-image" data-image-size="small" data-no-overlays data-no-click>
+                <img class="GenericModalImage" alt="generic image" />
+            </div>
+            <div class="Message"></div>
+        </div>
+        <div class="ConfirmationModalButtonContainer GenericModalButtonContainer">
+            <a href id="roblox-confirm-btn"><span></span></a>
+            <a href id="roblox-decline-btn"><span></span></a>
+        </div>
+        <div class="ConfirmationModalFooter">
+        
+        </div>  
+    </div>  
+    <script type="text/javascript">
+        Roblox = Roblox || {};
+        Roblox.Resources = Roblox.Resources || {};
+        
+        //<sl:translate>
+        Roblox.Resources.GenericConfirmation = {
+            yes: "Yes",
+            No: "No",
+            Confirm: "Confirm",
+            Cancel: "Cancel"
+        };
+        //</sl:translate>
+    </script>
+</div>
+
+
+
+<script type="text/javascript">
+    var Roblox = Roblox || {};
+    Roblox.jsConsoleEnabled = false;
+</script>
+
+
+
+
+
+    
+    <script type='text/javascript' src='http://js.rbxcdn.com/245cdcdd8e9ad3c0de0e4c3dd7c335b8.js'></script>
+
+
+    
+<script type='text/javascript' src='http://js.rbxcdn.com/10cc00d9523cce67f7bdbbb8805d84e5.js'></script>
+            <script type='text/javascript' src='http://js.rbxcdn.com/822491cace41a2d39fd76db6cfd17800.js'></script>
+
+    
+    
+    <script type='text/javascript'>Roblox.config.externalResources = [];Roblox.config.paths['Pages.Catalog'] = 'http://js.rbxcdn.com/1612c57544c7977e19cd15c824f7ecc3.js';Roblox.config.paths['Pages.CatalogShared'] = 'http://js.rbxcdn.com/209f2b781ea84e8d0332648ddf547d57.js';Roblox.config.paths['Pages.Messages'] = 'http://js.rbxcdn.com/e8cbac58ab4f0d8d4c707700c9f97630.js';Roblox.config.paths['Resources.Messages'] = 'http://js.rbxcdn.com/fb9cb43a34372a004b06425a1c69c9c4.js';Roblox.config.paths['Widgets.AvatarImage'] = 'http://js.rbxcdn.com/bbaeb48f3312bad4626e00c90746ffc0.js';Roblox.config.paths['Widgets.DropdownMenu'] = 'http://js.rbxcdn.com/7b436bae917789c0b84f40fdebd25d97.js';Roblox.config.paths['Widgets.GroupImage'] = 'http://js.rbxcdn.com/33d82b98045d49ec5a1f635d14cc7010.js';Roblox.config.paths['Widgets.HierarchicalDropdown'] = 'http://js.rbxcdn.com/fbb86cf0752d23f389f983419d3085b4.js';Roblox.config.paths['Widgets.ItemImage'] = 'http://js.rbxcdn.com/8babd891cf420dfe3999b3824a0154cb.js';Roblox.config.paths['Widgets.PlaceImage'] = 'http://js.rbxcdn.com/f2697119678d0851cfaa6c2270a727ed.js';Roblox.config.paths['Widgets.SurveyModal'] = 'http://js.rbxcdn.com/d6e979598c460090eafb6d38231159f6.js';</script>
+
+    
+    <script>
+        Roblox.XsrfToken.setToken('FyRKImw8esFp');
+    </script>
+    
+        <script>
+            $(function () {
+                Roblox.DeveloperConsoleWarning.showWarning();
+            });
+        </script>
+    <script type="text/javascript">
+    $(function () {
+        Roblox.JSErrorTracker.initialize({ 'suppressConsoleError': true});
+    });
+</script>
+    
+
+<script type="text/javascript">
+    $(function(){
+        function trackReturns() {
+            function dayDiff(d1, d2) {
+                return Math.floor((d1-d2)/86400000);
+            }
+            if (!localStorage) {
+                return false;
+            }
+
+            var cookieName = 'RBXReturn';
+            var cookieOptions = {expires:9001};
+            var cookieStr = localStorage.getItem(cookieName) || "";
+            var cookie = {};
+
+            try {
+                cookie = JSON.parse(cookieStr);
+            } catch (ex) {
+                // busted cookie string from old previous version of the code
+            }
+
+            try {
+                if (typeof cookie.ts === "undefined" || isNaN(new Date(cookie.ts))) {
+                    localStorage.setItem(cookieName, JSON.stringify({ ts: new Date().toDateString() }));
+                    return false;
+                }
+            } catch (ex) {
+                return false;
+            }
+
+            var daysSinceFirstVisit = dayDiff(new Date(), new Date(cookie.ts));
+            if (daysSinceFirstVisit == 1 && typeof cookie.odr === "undefined") {
+                RobloxEventManager.triggerEvent('rbx_evt_odr', {});
+                cookie.odr = 1;
+            }
+            if (daysSinceFirstVisit >= 1 && daysSinceFirstVisit <= 7 && typeof cookie.sdr === "undefined") {
+                RobloxEventManager.triggerEvent('rbx_evt_sdr', {});
+                cookie.sdr = 1;
+            }
+            try {
+                localStorage.setItem(cookieName, JSON.stringify(cookie));
+            } catch (ex) {
+                return false;
+            }
+        }
+
+        GoogleListener.init();
+
+
+    
+        RobloxEventManager.initialize(true);
+        RobloxEventManager.triggerEvent('rbx_evt_pageview');
+        trackReturns();
+        
+
+    
+        RobloxEventManager._idleInterval = 450000;
+        RobloxEventManager.registerCookieStoreEvent('rbx_evt_initial_install_start');
+        RobloxEventManager.registerCookieStoreEvent('rbx_evt_ftp');
+        RobloxEventManager.registerCookieStoreEvent('rbx_evt_initial_install_success');
+        RobloxEventManager.registerCookieStoreEvent('rbx_evt_fmp');
+        RobloxEventManager.startMonitor();
+        
+
+    });
+
+</script>
+
+
+    
+    
+
+<script type="text/javascript">
+    var Roblox = Roblox || {};
+    Roblox.UpsellAdModal = Roblox.UpsellAdModal || {};
+
+    Roblox.UpsellAdModal.Resources = {
+        //<sl:translate>
+        title: "Remove Ads Like This",
+        body: "Builders Club members do not see external ads like these.",
+        accept: "Upgrade Now",
+        decline: "No, thanks"
+        //</sl:translate>
+    };
+</script>
+
+    
+    <script type='text/javascript' src='http://js.rbxcdn.com/64b4ab32d6418214371ffe72eee9941f.js'></script>
+
+</body>
+</html>

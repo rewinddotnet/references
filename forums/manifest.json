@@ -1,0 +1,1370 @@
+{
+  "2015-preview-myforums-video": {
+    "purpose": "The forum composer's Preview state, which no December 2014–February 2015 source shows: the Preview Message page reached by pressing Preview on /Forum/AddPost.aspx, from an April 9, 2015 recording by the channel that made the February 21, 2015 New Post video (references/forums/2015F-editor-video). Measured for the 2015 forum composer. Evidence only; user names, ads and the post text are not served.",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=1cLVTm5nDUA",
+      "title": "ROBLOX- How to post a thread on forums (voice)",
+      "channel": "iiGetShrektRBLX",
+      "publicationUtc": "2015-04-09T20:05:55Z",
+      "dateClassification": "April 9, 2015: a disclosed post-window donor, 40 days after February 28, 2015; the recorded Windows taskbar and an on-screen clock read 3:49 PM 4/9/2015. Chrome recorded at 1152x720 with the page at 1:1.",
+      "stream": {
+        "format": "136 (H.264 1152x720, 30 fps, video only, web_embedded player client)",
+        "retrieved": "2026-10-25"
+      },
+      "frames": "Decoded from the start of the stream without seeking; each file name carries the frame's pts."
+    },
+    "records": [
+      {
+        "file": "1cLVTm5nDUA-58.0s.png",
+        "shows": "Scale reference. After Preview, still at /Forum/AddPost.aspx?ForumID=46: the 728x90 leaderboard over the content box; ROBLOX Forum » ROBLOX » All Things ROBLOX at the left and Home | Search | MyForums at the right; the heading Preview Message; the subject in bold on its own line and the message under it in regular weight, with no author, date, avatar, table or panel around them; two plain buttons Edit and Post; the lower breadcrumb; the 160x600 skyscraper at the right. The Subject and Message fields are gone from the page."
+      },
+      {
+        "file": "1cLVTm5nDUA-56.0s.png",
+        "shows": "The composer (scrolled) as Preview is pressed: the Do not allow replies to this post. checkbox at the left and Cancel, Preview (hovered, light blue), Post at the right, all plain browser buttons. The (64c) prefix on Subject: and the Signature: row with Type forum signature here, and press enter to save. are added by the ROBLOX+ browser extension (advertised on the same page) and are not ROBLOX's markup; the February 21, 2015 recording without the extension has neither."
+      }
+    ],
+    "scale": "The 160px skyscraper spans 160 recorded px and the content box 969-970 px (x 85-1053), so 1 recorded px = 1 CSS px. Edges are read from colour profiles; compression leaves about ±1 px.",
+    "measurements": {
+      "previewPage": [
+        "Content box starts at y 197. Upper breadcrumb: bold blue links (about #095cad), cap 9 px (about 13px), cap top 31 px under the box top, 10 px inside the box's left edge. Home | Search | MyForums in dark grey (#3a3a3a) at x 700-868 on the same line.",
+        "Preview Message: Source Sans Pro regular about 30px (cap 20 px, x-height 15 px), cap top 44 px under the breadcrumb's cap top, at the breadcrumb's left edge.",
+        "Subject: bold, near-black (#000-#222), cap 10 px; message: regular, near-black, cap 10 px, 20 px line pitch under the subject. Both start 3-4 px right of the breadcrumb's left edge (x 98-99 against 95). The subject's cap top is 56 px under the heading's cap top. Size about 14-15px: 'l' rises about 0.7 px above 'H', which points to Source Sans Pro (about 15px) over 14px Arial, but the resolution cannot settle it.",
+        "Edit (41 x 21, left edge x 97) and Post (44 x 21), 6 px apart: unstyled Chrome/Windows buttons (gradient #f2f2f2 to #e6e6e6, border #a1a1a1/#989898, about 13px Arial). Both are grey at 58.0 s; a button turns light blue only under or just after the pointer (Windows hover fade). Their top is 36 px under the message's baseline.",
+        "Lower breadcrumb: same style as the upper one, cap top 35 px under the buttons' bottom.",
+        "Skyscraper 160 x 600 at x 885-1044 (800 px from the box's left edge, 9 px inside its right edge), top at y 322, level with the subject line."
+      ],
+      "composerButtons": [
+        "Cancel 57 x 21, Preview 62 x 21, Post 38 x 21, 6 px apart; Post's right edge within 2 px of the message box's right border."
+      ]
+    },
+    "limits": [
+      "April 9, 2015 is 40 days after the window; no December 2014–February 2015 source shows the Preview state, and none of the 2014 recordings examined pressed Preview.",
+      "Edit was not pressed (the user posted from the preview), so the round trip back to the filled composer is not shown.",
+      "No source shows My Forums (/Forum/User/MyForums.aspx); the recordings only show its MyForums link. references/forums/myforums-2015-january-guide and references/forums/myforums-2015-june remain the evidence for that page.",
+      "Only a short one-line message was previewed: line wrapping, quotes and long subjects in the preview are not shown."
+    ]
+  },
+  "2015F": {
+    "label": "Early-2015 (February 28, 2015) sources",
+    "sources": [
+      {
+        "key": "forum-board",
+        "original": "http://www.roblox.com:80/Forum/ShowForum.aspx?ForumID=33",
+        "requested": "https://web.archive.org/web/20150228005508id_/http://www.roblox.com:80/Forum/ShowForum.aspx?ForumID=33",
+        "resolved": "https://web.archive.org/web/20150228005508id_/http://www.roblox.com:80/Forum/ShowForum.aspx?ForumID=33",
+        "stamp": "20150228005508",
+        "file": "forum-board-20150228005508.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "styles": [
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "requested": "https://web.archive.org/web/20150228005508id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolved": "https://web.archive.org/web/20150228024842id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolvedTimestamp": "20150228024842",
+            "file": "forum-board-style-0.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b020e2e0e723aff431cc1c9d2a2941bf_m.css",
+            "requested": "https://web.archive.org/web/20150228005508id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b020e2e0e723aff431cc1c9d2a2941bf_m.css",
+            "resolved": "https://web.archive.org/web/20150228060832id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b020e2e0e723aff431cc1c9d2a2941bf_m.css",
+            "resolvedTimestamp": "20150228060832",
+            "file": "forum-board-style-1.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "http://www.roblox.com/Forum/skins/default/style/default.css",
+            "requested": "https://web.archive.org/web/20150228005503id_/http://www.roblox.com/Forum/skins/default/style/default.css",
+            "resolved": "https://web.archive.org/web/20150228060832id_/http://www.roblox.com/Forum/skins/default/style/default.css",
+            "resolvedTimestamp": "20150228060832",
+            "file": "forum-default.source.css",
+            "contentType": "text/css"
+          }
+        ]
+      },
+      {
+        "key": "forum-index",
+        "original": "http://www.roblox.com:80/Forum/Default.aspx",
+        "requested": "https://web.archive.org/web/20150228005503id_/http://www.roblox.com:80/Forum/Default.aspx",
+        "resolved": "https://web.archive.org/web/20150228005503id_/http://www.roblox.com:80/Forum/Default.aspx",
+        "stamp": "20150228005503",
+        "file": "forum-index-20150228005503.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "styles": [
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "requested": "https://web.archive.org/web/20150228005503id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolved": "https://web.archive.org/web/20150228024842id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolvedTimestamp": "20150228024842",
+            "file": "forum-index-style-0.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b020e2e0e723aff431cc1c9d2a2941bf_m.css",
+            "requested": "https://web.archive.org/web/20150228005503id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b020e2e0e723aff431cc1c9d2a2941bf_m.css",
+            "resolved": "https://web.archive.org/web/20150228060832id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b020e2e0e723aff431cc1c9d2a2941bf_m.css",
+            "resolvedTimestamp": "20150228060832",
+            "file": "forum-index-style-1.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "http://www.roblox.com/Forum/skins/default/style/default.css",
+            "requested": "https://web.archive.org/web/20150228005503id_/http://www.roblox.com/Forum/skins/default/style/default.css",
+            "resolved": "https://web.archive.org/web/20150228060832id_/http://www.roblox.com/Forum/skins/default/style/default.css",
+            "resolvedTimestamp": "20150228060832",
+            "file": "forum-default.source.css",
+            "contentType": "text/css"
+          }
+        ]
+      },
+      {
+        "key": "forum-search",
+        "original": "http://www.roblox.com:80/Forum/Search/default.aspx",
+        "requested": "https://web.archive.org/web/20150227190447id_/http://www.roblox.com:80/Forum/Search/default.aspx",
+        "resolved": "https://web.archive.org/web/20150227190447id_/http://www.roblox.com:80/Forum/Search/default.aspx",
+        "stamp": "20150227190447",
+        "file": "forum-search-20150227190447.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "styles": [
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "requested": "https://web.archive.org/web/20150227190447id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolved": "https://web.archive.org/web/20150227183312id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolvedTimestamp": "20150227183312",
+            "file": "forum-search-style-0.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b020e2e0e723aff431cc1c9d2a2941bf_m.css",
+            "requested": "https://web.archive.org/web/20150227190447id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b020e2e0e723aff431cc1c9d2a2941bf_m.css",
+            "resolved": "https://web.archive.org/web/20150228060832id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b020e2e0e723aff431cc1c9d2a2941bf_m.css",
+            "resolvedTimestamp": "20150228060832",
+            "file": "forum-search-style-1.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "http://www.roblox.com/Forum/skins/default/style/default.css",
+            "requested": "https://web.archive.org/web/20150228005503id_/http://www.roblox.com/Forum/skins/default/style/default.css",
+            "resolved": "https://web.archive.org/web/20150228060832id_/http://www.roblox.com/Forum/skins/default/style/default.css",
+            "resolvedTimestamp": "20150228060832",
+            "file": "forum-default.source.css",
+            "contentType": "text/css"
+          }
+        ]
+      },
+      {
+        "key": "forum-thread",
+        "original": "http://www.roblox.com/Forum/ShowPost.aspx?PostID=37595639",
+        "requested": "https://web.archive.org/web/20150227215829id_/http://www.roblox.com/Forum/ShowPost.aspx?PostID=37595639",
+        "resolved": "https://web.archive.org/web/20150227215829id_/http://www.roblox.com/Forum/ShowPost.aspx?PostID=37595639",
+        "stamp": "20150227215829",
+        "file": "forum-thread-20150227215829.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "styles": [
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "requested": "https://web.archive.org/web/20150227215829id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolved": "https://web.archive.org/web/20150227223559id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolvedTimestamp": "20150227223559",
+            "file": "forum-thread-style-0.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b020e2e0e723aff431cc1c9d2a2941bf_m.css",
+            "requested": "https://web.archive.org/web/20150227215829id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b020e2e0e723aff431cc1c9d2a2941bf_m.css",
+            "resolved": "https://web.archive.org/web/20150228060832id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b020e2e0e723aff431cc1c9d2a2941bf_m.css",
+            "resolvedTimestamp": "20150228060832",
+            "file": "forum-thread-style-1.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "http://www.roblox.com/Forum/skins/default/style/default.css",
+            "requested": "https://web.archive.org/web/20150228005503id_/http://www.roblox.com/Forum/skins/default/style/default.css",
+            "resolved": "https://web.archive.org/web/20150228060832id_/http://www.roblox.com/Forum/skins/default/style/default.css",
+            "resolvedTimestamp": "20150228060832",
+            "file": "forum-default.source.css",
+            "contentType": "text/css"
+          }
+        ]
+      },
+      {
+        "key": "forum-search-results",
+        "original": "http://www.roblox.com:80/Forum/Search/default.aspx?searchText=REMOVED&forum=REMOVED",
+        "requested": "https://web.archive.org/web/20150118173945id_/http://www.roblox.com:80/Forum/Search/default.aspx?searchText=REMOVED&forum=REMOVED",
+        "resolved": "https://web.archive.org/web/20150118173945id_/http://www.roblox.com:80/Forum/Search/default.aspx?searchText=REMOVED&forum=REMOVED",
+        "stamp": "20150118173945",
+        "file": "search-2026-10-07/sources/search-20150118.html",
+        "contentType": "text/html; charset=utf-8",
+        "styles": [
+          {
+            "file": "search-2026-10-07/sources/search-style-0.css",
+            "requested": "https://web.archive.org/web/20150118173945id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___a165a7fbfb9076a62a4b1b7c20adbe00_m.css",
+            "resolved": "https://web.archive.org/web/20150118172515id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___a165a7fbfb9076a62a4b1b7c20adbe00_m.css",
+            "resolvedTimestamp": "20150118172515",
+            "status": 200,
+            "contentType": "text/css",
+            "retrievedAt": "2026-10-08T04:09:33.800Z",
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___a165a7fbfb9076a62a4b1b7c20adbe00_m.css"
+          },
+          {
+            "file": "search-2026-10-07/sources/search-style-1.css",
+            "requested": "https://web.archive.org/web/20150118173945id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___01e4d24dc7a2b402a9418a67f3150e59_m.css",
+            "resolved": "https://web.archive.org/web/20150118210032id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___01e4d24dc7a2b402a9418a67f3150e59_m.css",
+            "resolvedTimestamp": "20150118210032",
+            "status": 200,
+            "contentType": "text/css",
+            "retrievedAt": "2026-10-08T04:09:34.031Z",
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___01e4d24dc7a2b402a9418a67f3150e59_m.css"
+          },
+          {
+            "file": "search-2026-10-07/sources/search-style-2.css",
+            "requested": "https://web.archive.org/web/20150118173945id_/http://www.roblox.com/Forum/skins/default/style/default.css",
+            "resolved": "https://web.archive.org/web/20150118210032id_/http://www.roblox.com/Forum/skins/default/style/default.css",
+            "resolvedTimestamp": "20150118210032",
+            "status": 200,
+            "contentType": "text/css",
+            "retrievedAt": "2026-10-08T04:09:33.485Z",
+            "original": "http://www.roblox.com/Forum/skins/default/style/default.css"
+          }
+        ],
+        "note": "January 18, 2015 populated search panel; replaces July 24, 2015 donor."
+      }
+    ],
+    "media": [
+      {
+        "original": "http://www.roblox.com/Forum/skins/default/images/user_IsOnline.gif",
+        "requested": "https://web.archive.org/web/20150228005503id_/http://www.roblox.com/Forum/skins/default/images/user_IsOnline.gif",
+        "resolvedArchive": "https://web.archive.org/web/20150228060837id_/http://www.roblox.com/Forum/skins/default/images/user_IsOnline.gif",
+        "resolvedTimestamp": "20150228060837",
+        "file": "media/user_IsOnline.gif"
+      },
+      {
+        "original": "http://www.roblox.com/Forum/skins/default/images/user_IsOffline.gif",
+        "requested": "https://web.archive.org/web/20150228005503id_/http://www.roblox.com/Forum/skins/default/images/user_IsOffline.gif",
+        "resolvedArchive": "https://web.archive.org/web/20150228060834id_/http://www.roblox.com/Forum/skins/default/images/user_IsOffline.gif",
+        "resolvedTimestamp": "20150228060834",
+        "file": "media/user_IsOffline.gif"
+      },
+      {
+        "original": "http://www.roblox.com/images/Forums/popular-unread.png",
+        "requested": "https://web.archive.org/web/20150228005503id_/http://www.roblox.com/images/Forums/popular-unread.png",
+        "resolvedArchive": "https://web.archive.org/web/20150321002853id_/http://www.roblox.com/images/Forums/popular-unread.png",
+        "resolvedTimestamp": "20150321002853",
+        "file": "media/popular-unread.png"
+      },
+      {
+        "original": "http://www.roblox.com/images/Forums/thread-unread.png",
+        "requested": "https://web.archive.org/web/20150228005503id_/http://www.roblox.com/images/Forums/thread-unread.png",
+        "resolvedArchive": "https://web.archive.org/web/20150310232145id_/http://www.roblox.com/images/Forums/thread-unread.png",
+        "resolvedTimestamp": "20150310232145",
+        "file": "media/thread-unread.png"
+      },
+      {
+        "original": "http://www.roblox.com/images/Forums/popular-read.png",
+        "requested": "https://web.archive.org/web/20150228005503im_/http://www.roblox.com/images/Forums/popular-read.png",
+        "resolvedArchive": "https://web.archive.org/web/20141104013000im_/http://www.roblox.com/images/Forums/popular-read.png",
+        "resolvedTimestamp": "20141104013000",
+        "file": "icons-research-2026-10-07/sources/popular-read.png",
+        "note": "November 4, 2014 older same-family image donor."
+      },
+      {
+        "original": "http://www.roblox.com/images/Forums/thread-read.png",
+        "requested": "https://web.archive.org/web/20150228im_/http://www.roblox.com/images/Forums/thread-read.png",
+        "resolvedArchive": "https://web.archive.org/web/20160806122705im_/http://www.roblox.com/images/Forums/thread-read.png",
+        "resolvedTimestamp": "20160806122705",
+        "file": "icons-research-2026-10-07/sources/thread-read.png",
+        "note": "August 6, 2016 later same-family image donor; no earlier capture recovered."
+      },
+      {
+        "original": "http://www.roblox.com/images/Forums/locked-unread.png",
+        "requested": "https://web.archive.org/web/20150228005503im_/http://www.roblox.com/images/Forums/locked-unread.png",
+        "resolvedArchive": "https://web.archive.org/web/20150321001758im_/http://www.roblox.com/images/Forums/locked-unread.png",
+        "resolvedTimestamp": "20150321001758",
+        "file": "icons-research-2026-10-07/sources/locked-unread.png",
+        "note": "March 21, 2015 image donor; exact path and tooltip present in seven January/February 2015 rows."
+      },
+      {
+        "original": "http://www.roblox.com/images/Forums/locked-read.png",
+        "requested": "https://web.archive.org/web/20150228im_/http://www.roblox.com/images/Forums/locked-read.png",
+        "resolvedArchive": "https://web.archive.org/web/20160806123037im_/http://www.roblox.com/images/Forums/locked-read.png",
+        "resolvedTimestamp": "20160806123037",
+        "file": "icons-research-2026-10-07/sources/locked-read.png",
+        "note": "August 6, 2016 later same-family image donor; no earlier capture recovered."
+      }
+    ]
+  },
+  "2015F-editor-video": {
+    "scope": "Authenticated New Post composer on February 21, 2015; video evidence, not original endpoint HTML or CSS",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=4qKNwJJ-LT0",
+      "title": "ROBLOX- How to post a thread/forum",
+      "publishedAt": "2015-02-21T08:58:49-08:00",
+      "uploadDate": "2015-02-21T08:58:49-08:00",
+      "recordingDate": "2015-02-21 visible in the recorded Windows taskbar",
+      "watchRetrievedAt": "2026-10-13T06:51:34.537Z"
+    },
+    "records": [
+      {
+        "file": "4qKNwJJ-LT0-35.png"
+      },
+      {
+        "file": "4qKNwJJ-LT0-43.png"
+      },
+      {
+        "file": "4qKNwJJ-LT0-lower-cua.jpg"
+      }
+    ],
+    "observations": [
+      {
+        "files": [
+          "4qKNwJJ-LT0-35.png",
+          "4qKNwJJ-LT0-43.png"
+        ],
+        "supports": [
+          "ROBLOX Forum / group / board breadcrumb shares the upper line with Home, Search, MyForums.",
+          "Plain New Post heading, followed by Subject and Message fields; no Author row or blue composition table header.",
+          "Subject and message controls share the same left and right edges."
+        ],
+        "telemetry": "Actual decoded mediaTime 35.8 and 43.2 seconds, with readyState 4 and seeking false."
+      },
+      {
+        "files": [
+          "4qKNwJJ-LT0-lower-cua.jpg"
+        ],
+        "supports": [
+          "Below the message, Do not allow replies to this post. checkbox at left and Cancel, Preview, Post buttons on a single line at right.",
+          "Preview button has no chevron; lower breadcrumb below the control row."
+        ],
+        "telemetry": "CUA currentTime 68.189794 seconds, readyState 4, paused true, 1172 x 720 media; mediaTime unavailable. Playback was resumed after seek and the changed form pixels inspected before capture."
+      }
+    ],
+    "limits": [
+      "The new lower viewport capture lacks requestVideoFrameCallback mediaTime because CUA exposes a read-only DOM scope without that video method. It is visual corroboration with player telemetry, not an exact decoded-frame timestamp proof.",
+      "Current YouTube overlays are visible in the preserved screenshots; they are outside or below the supported form regions. No source pixels were edited.",
+      "Chrome extension icons, hubicon project ads and advertising artwork are recorder/third-party content; they do not support Rewind global chrome, ads, or toolbar decisions.",
+      "Only New Post is shown. Reply heading and its overall input layout remain an inference; Original Post uses the separate February 4 crop with its existing upload-date limit. Open Preview remains a local reconstruction.",
+      "Video scales and browser font rendering prevent exact CSS geometry claims. Form dimensions are a close reconstruction, with validation limits and submission behavior supplied locally.",
+      "The video does not submit the checkbox. Its effect follows the January 1, 2015 board and the February 2015 readers in ../2015F/no-replies/manifest.json: the thread allows no replies."
+    ]
+  },
+  "2015F-moderator": {
+    "label": "The forum thread's Forum Moderator image, December 2014-February 2015",
+    "retrievedAt": "2026-11-02",
+    "viewer": "Signed out (Wayback captures). The row depends on the poster, not the viewer.",
+    "observed": [
+      {
+        "file": "../2015F/no-replies/thread-86032448-20150208070808.source.html",
+        "capture": "20150208070808",
+        "shows": "Under chiefjustus's avatar, before Joined: <tr><td><img src=\"/Forum/skins/default/images/users_moderator.gif\" alt=\"Forum Moderator\" style=\"border-width:0px;\" /></td></tr>."
+      },
+      {
+        "file": "../2015F/no-replies/thread-112076995-20150212011859.source.html",
+        "capture": "20150212011859",
+        "shows": "The same row under MajorTom4321's avatar."
+      }
+    ],
+    "media": {
+      "file": "users_moderator-20141207173201.gif",
+      "requested": "https://web.archive.org/web/20141207173201id_/http://www.roblox.com/Forum/skins/default/images/users_moderator.gif",
+      "capture": "20141207173201",
+      "dimensions": "77x15 GIF89a",
+      "search": "Wayback CDX for roblox.com/Forum/skins/default/images/users_moderator.gif: captures from 2006 to 2016 all carry the digest KIQV5KKB6C3NUXZTEHDYI72PTTWLMQJN; the December 7, 2014 capture is the in-window 200 response used here."
+    },
+    "adopted": "Rewind draws the row for posts by its administrators, who moderate the forums (pinning and removing posts). Which ROBLOX accounts carried the image in 2015 is ROBLOX's own moderator list, which Rewind doesn't have."
+  },
+  "2015F-whitespace": {
+    "scope": "Forum message indentation in the February 2015 served generation; behavior and CSS, not original write-endpoint code or whole-page geometry",
+    "topic": {
+      "url": "https://devforum.roblox.com/t/implemented-show-leading-whitespace-in-forum-post-bodies/12321",
+      "requested": "https://devforum.roblox.com/t/12321.json",
+      "resolved": "https://devforum.roblox.com/t/12321.json",
+      "status": 200,
+      "retrievedAt": "2026-10-13T04:03:40.623Z",
+      "file": "topic-12321.json"
+    },
+    "posts": [
+      {
+        "number": 1,
+        "createdAt": "2015-01-24T08:41:14.000Z",
+        "updatedAt": "2024-10-30T07:29:41.645Z",
+        "username": "Seranok"
+      },
+      {
+        "number": 2,
+        "createdAt": "2015-01-28T01:35:51.000Z",
+        "updatedAt": "2015-10-25T22:03:48.775Z",
+        "username": "MerelyDupe"
+      },
+      {
+        "number": 3,
+        "createdAt": "2015-02-04T10:35:50.000Z",
+        "updatedAt": "2015-10-25T22:06:36.240Z",
+        "username": "Seranok"
+      },
+      {
+        "number": 4,
+        "createdAt": "2015-02-04T20:46:02.000Z",
+        "updatedAt": "2024-10-29T20:24:55.969Z",
+        "username": "digpoe"
+      },
+      {
+        "number": 5,
+        "createdAt": "2015-02-04T22:33:00.000Z",
+        "updatedAt": "2015-10-25T22:06:48.351Z",
+        "username": "x_o"
+      },
+      {
+        "number": 6,
+        "createdAt": "2015-02-05T17:49:48.000Z",
+        "updatedAt": "2015-10-25T22:07:08.418Z",
+        "username": "digpoe"
+      },
+      {
+        "number": 7,
+        "createdAt": "2015-02-05T18:15:13.000Z",
+        "updatedAt": "2024-10-29T19:23:49.546Z",
+        "username": "woot3"
+      },
+      {
+        "number": 8,
+        "createdAt": "2015-02-05T18:18:47.000Z",
+        "updatedAt": "2024-10-29T19:23:49.211Z",
+        "username": "Ripull"
+      },
+      {
+        "number": 9,
+        "createdAt": "2015-02-05T18:19:26.000Z",
+        "updatedAt": "2024-10-29T19:23:35.996Z",
+        "username": "digpoe"
+      }
+    ],
+    "stylesheet": {
+      "file": "../2015F/forum-default.source.css",
+      "original": "http://www.roblox.com/Forum/skins/default/style/default.css",
+      "resolved": "https://web.archive.org/web/20150228060832id_/http://www.roblox.com/Forum/skins/default/style/default.css",
+      "capture": "2015-02-28T06:08:32Z",
+      "rule": ".forum-post .normalTextSmall { white-space: pre-wrap; }",
+      "manifest": "../2015F/manifest.json"
+    },
+    "observations": [
+      "January 24, 2015 proposal requests leading tabs and spaces for code readability; its image demonstrates a proposed CSS change, not proof that the live page had already changed.",
+      "January 28, 2015 reply announces check-in approval; February 4, 2015 staff reply states that the change is live.",
+      "February 4–5, 2015 replies report missing formatting on some browsers and in the response window. These contradict a universal rollout claim; the current post/image copies also have later edits.",
+      "The independently preserved February 28, 2015 default.css supplies the actual forum-post-scoped pre-wrap declaration. Rewind already compiles it. Trimming new thread/reply bodies before storage removes leading indentation before that CSS can display it."
+    ],
+    "adaptation": [
+      "Store submitted thread and reply bodies unchanged after validating their type, raw size and minimum meaningful text. Keep title/subject trimming and the existing application content limits. No original Roblox server validator or exact historical size limit is claimed.",
+      "The served February CSS retains spaces and tabs in reader bodies. This change does not broaden styling to the editor/response window or infer full original editor HTML."
+    ],
+    "limits": [
+      "The topic JSON is the current primary response, not an archived 2015 forum response. Its creation dates and later update dates are recorded separately; copied images and the proposal are not pixel baselines.",
+      "The CSS pin independently supports the selected late-February reader behavior despite earlier rollout failures. This does not establish exactly how Roblox stored messages or prove January reader formatting.",
+      "No proposal screenshot, third-party extension layout or current forum layout is served. Local test text is a fixture and is not copied historical user content."
+    ]
+  },
+  "2015F/membership": {
+    "checkedAt": "2026-10-06T07:50:27.237Z",
+    "source": {
+      "file": "references/forums/2015F/forum-thread-20150227215829.source.html",
+      "stamp": "20150227215829",
+      "url": "https://web.archive.org/web/20150227215829id_/http://www.roblox.com/Forum/ShowPost.aspx?PostID=37595639"
+    },
+    "originalAvatarCell": "<tr>\n\t\t\t\t<td><a href=\"../User.aspx?username=punkydexman\" style=\"width:100px;height:100px;position:relative;\"><img src=\"../Thumbs/Avatar.ashx?x=100&amp;y=100&amp;Format=Png&amp;username=punkydexman\" style=\"border-width:0px;width:100px;height:100px;\"><img src=\"../Thumbs/BCOverlay.ashx?username=punkydexman\" style=\"border-width:0px;position:absolute;left:0px;bottom:0px;\"></a></td>\n\t\t\t</tr>",
+    "media": [
+      {
+        "tier": "bc",
+        "file": "references/forums/2015F/membership/bc.png",
+        "stamp": "20150228234259",
+        "original": "http://www.roblox.com/images/icons/overlay_bcOnly.png",
+        "local": "/archive/2015/profile-media/avatar-overlay-bc.png",
+        "resolved": "https://web.archive.org/web/20150228234259id_/http://www.roblox.com/images/icons/overlay_bcOnly.png",
+        "width": 66,
+        "height": 19
+      },
+      {
+        "tier": "tbc",
+        "file": "references/forums/2015F/membership/tbc.png",
+        "stamp": "20150102012352",
+        "original": "http://www.roblox.com/images/icons/overlay_tbcOnly.png",
+        "local": "/archive/2015/profile-media/ea46a6fc3bbcf49a-avatar-overlay.png",
+        "resolved": "https://web.archive.org/web/20150102012352id_/http://www.roblox.com/images/icons/overlay_tbcOnly.png",
+        "width": 66,
+        "height": 19
+      },
+      {
+        "tier": "obc",
+        "file": "references/forums/2015F/membership/obc.png",
+        "stamp": "20150102012309",
+        "original": "http://www.roblox.com/images/icons/overlay_obcOnly.png",
+        "local": "/archive/2015/profile-media/avatar-overlay-obc.png",
+        "resolved": "https://web.archive.org/web/20150102012309id_/http://www.roblox.com/images/icons/overlay_obcOnly.png",
+        "width": 66,
+        "height": 19
+      },
+      {
+        "tier": "none",
+        "file": "references/forums/2015F/membership/none.png",
+        "stamp": "20150228210029",
+        "original": "http://www.roblox.com/images/empty.png",
+        "local": null,
+        "resolved": "https://web.archive.org/web/20150228210029id_/http://www.roblox.com/images/empty.png",
+        "width": 1,
+        "height": 1
+      }
+    ],
+    "emptyRedirect": {
+      "name": "punk",
+      "hops": [
+        {
+          "url": "https://web.archive.org/web/20150227215829id_/http://www.roblox.com/Thumbs/BCOverlay.ashx?username=punkydexman",
+          "status": 302,
+          "location": "https://web.archive.org/web/20150228210029id_/http://www.roblox.com/Thumbs/BCOverlay.ashx?username=punkydexman",
+          "type": "text/plain; charset=utf-8"
+        },
+        {
+          "url": "https://web.archive.org/web/20150228210029id_/http://www.roblox.com/Thumbs/BCOverlay.ashx?username=punkydexman",
+          "status": 302,
+          "location": "/web/20150228210029id_/http://www.roblox.com/images/empty.png",
+          "type": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://web.archive.org/web/20150228210029id_/http://www.roblox.com/images/empty.png",
+          "status": 200,
+          "location": null,
+          "type": "image/png"
+        }
+      ]
+    },
+    "tbcRedirect": {
+      "name": "roblox",
+      "hops": [
+        {
+          "url": "https://web.archive.org/web/20150228010111id_/http://www.roblox.com/Thumbs/BCOverlay.ashx?username=ROBLOX",
+          "status": 302,
+          "location": "https://web.archive.org/web/20150523171736id_/http://www.roblox.com/Thumbs/BCOverlay.ashx?username=ROBLOX",
+          "type": "text/plain; charset=utf-8"
+        },
+        {
+          "url": "https://web.archive.org/web/20150523171736id_/http://www.roblox.com/Thumbs/BCOverlay.ashx?username=ROBLOX",
+          "status": 302,
+          "location": "/web/20150523171736id_/http://www.roblox.com/images/icons/overlay_tbcOnly.png",
+          "type": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://web.archive.org/web/20150523171736id_/http://www.roblox.com/images/icons/overlay_tbcOnly.png",
+          "status": 302,
+          "location": "https://web.archive.org/web/20150523171737id_/http://www.roblox.com/images/icons/overlay_tbcOnly.png",
+          "type": "text/plain; charset=utf-8"
+        },
+        {
+          "url": "https://web.archive.org/web/20150523171737id_/http://www.roblox.com/images/icons/overlay_tbcOnly.png",
+          "status": 200,
+          "location": null,
+          "type": "image/png"
+        }
+      ]
+    },
+    "notes": [
+      "All three ribbon PNGs are now recovered in-window and byte-identical to the existing shared overlay images. BC: February 28, 2015; TBC and OBC: January 2, 2015.",
+      "Captured forum markup uses BCOverlay.ashx in a relative 100x100 avatar anchor, absolutely positioned at left:0 bottom:0. The February 28, 2015 no-membership endpoint redirects to a transparent 1px image.",
+      "The May 23, 2015 ROBLOX endpoint redirect to overlay_tbcOnly.png is supplemental endpoint-mapping evidence outside the target window; the same TBC artwork is linked by the February 28, 2015 ROBLOX profile and was captured January 2, 2015.",
+      "Current membership tiers/expiration follow Rewind service policy. The reference omits the transparent nonmembership image and uses synthetic accounts and placeholder avatars to compare visible layout."
+    ],
+    "profileCorroboration": [
+      {
+        "file": "references/profiles/2015F/favorites/empty-favorites.source.html",
+        "url": "https://web.archive.org/web/20150106194159id_/http://www.roblox.com/User.aspx?ID=40008162&ForcePublicView=true",
+        "tier": "bc",
+        "src": "http://images.rbxcdn.com/53e3c888e8953ce69ff43e6ba12237dc.png",
+        "md5": "53e3c888e8953ce69ff43e6ba12237dc"
+      },
+      {
+        "file": "references/profiles/2015F/profile-1-20150228010111.source.html",
+        "url": "https://web.archive.org/web/20150228010111id_/http://www.roblox.com:80/User.aspx?ID=1",
+        "tier": "tbc",
+        "src": "http://images.rbxcdn.com/bf448d2ee7f7c482b345427936c128a3.png",
+        "md5": "bf448d2ee7f7c482b345427936c128a3"
+      }
+    ],
+    "emptyPixel": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "2015F/no-replies": {
+    "label": "February 8 and February 12, 2015 Forum readers of threads that allow no replies",
+    "scope": "Signed-out in-window ShowPost.aspx responses of pinned staff threads that allow no replies. Every row keeps Report Abuse without a Reply control, and the centered cell below the pager that holds Add a Reply on an open thread is empty. No other reader control, notice or icon differs from an open thread's reader.",
+    "records": [
+      {
+        "file": "thread-112076995-20150212011859.source.html",
+        "original": "http://www.roblox.com/Forum/ShowPost.aspx?PostID=112076995",
+        "requested": "https://web.archive.org/web/20150212011859id_/http://www.roblox.com/Forum/ShowPost.aspx?PostID=112076995",
+        "capturedAt": "2015-02-12T01:18:59Z",
+        "observations": {
+          "title": "READ THIS FIRST: Getting Technical Help",
+          "page": 1,
+          "pages": 2,
+          "visiblePostRows": 25,
+          "rowReplyLinks": 0,
+          "rowsWithReportAbuseOnly": 25,
+          "addReply": false
+        },
+        "sourceLocations": {
+          "title": 389,
+          "firstRow": 414,
+          "pager": 1124,
+          "emptyAddReplyCell": 1133
+        }
+      },
+      {
+        "file": "thread-86032448-20150208070808.source.html",
+        "original": "http://www.roblox.com/Forum/ShowPost.aspx?PostID=86032448",
+        "requested": "https://web.archive.org/web/20150208070808id_/http://www.roblox.com/Forum/ShowPost.aspx?PostID=86032448",
+        "capturedAt": "2015-02-08T07:08:08Z",
+        "observations": {
+          "title": "We're listening! (So please keep talking...)",
+          "page": 1,
+          "pages": 1,
+          "visiblePostRows": 1,
+          "rowReplyLinks": 0,
+          "rowsWithReportAbuseOnly": 1,
+          "addReply": false
+        },
+        "sourceLocations": {
+          "title": 383,
+          "firstRow": 408,
+          "pager": 446,
+          "emptyAddReplyCell": 455
+        }
+      }
+    ],
+    "comparators": [
+      {
+        "original": "http://www.roblox.com/Forum/ShowPost.aspx?PostID=155056197",
+        "requested": "https://web.archive.org/web/20150212011910id_/http://www.roblox.com/Forum/ShowPost.aspx?PostID=155056197",
+        "capturedAt": "2015-02-12T01:19:10Z",
+        "role": "Not preserved. An open thread captured eleven seconds after 112076995 by the same signed-out crawl: 25 rows with Reply and the Add a Reply control. Its reader control IDs match 112076995's, so the absent replies follow the thread's state, not the viewer or the crawl."
+      },
+      {
+        "file": "../reply-targets/manifest.json",
+        "role": "February 27, 2015 open reader: 24 of 25 rows have Reply and Add a Reply targets the opening post."
+      },
+      {
+        "file": "../icons-research-2026-10-07/sources/board-20150101012223.html",
+        "line": 717,
+        "role": "January 1, 2015 board: a regular member's thread with no replies carries the Post allows no replies icon, so the state was not limited to staff."
+      },
+      {
+        "file": "../../2015F-editor-video/manifest.json",
+        "role": "February 21, 2015 New Post composer shows the Do not allow replies to this post. checkbox to a regular member."
+      }
+    ],
+    "replyComposer": {
+      "donor": "src/lib/archives/archive-forum-editor-2011.json#variants.reply",
+      "member": "February-May 2011/http roblox.com/AddPost[1].aspx",
+      "role": "The only recovered Reply to an Existing Message composer (February-May 2011 cache) has the same Do not allow replies to this post. checkbox as New Post. No December 2014-February 2015 Reply composer survives (AddPost.aspx captures are redirects), so the checkbox stays on the 2015 Reply composer from this disclosed 2011 donor. What it did to a reply is unrecovered, so there it remains disabled."
+    },
+    "localAdaptation": "A thread posted with Do not allow replies to this post. is stored as Rewind's locked thread, the same state a moderator's lock sets and the board draws with the Post allows no replies icon. Its reader removes every row Reply and the Add a Reply control and leaves their cells as captured.",
+    "limits": [
+      "Both preserved threads are pinned staff threads. Whether they were posted with the checkbox or locked later by staff is not visible; the January 1 board row is the evidence that a member's own thread could allow no replies.",
+      "The captures are signed out. Open signed-out readers still show Reply, so the absence is not attributed to the viewer, but no signed-in reader of such a thread is preserved.",
+      "Whether staff could still reply, and what the server answered to a direct reply request, are unrecovered."
+    ]
+  },
+  "2015F/presence": {
+    "checkedAt": "2026-10-06T07:37:43.619Z",
+    "sources": [
+      {
+        "stamp": "20150216202251",
+        "original": "http://www.roblox.com:80/Forum/ShowPost.aspx?PostID=112076995&PageIndex=1",
+        "requested": "https://web.archive.org/web/20150216202251id_/http://www.roblox.com:80/Forum/ShowPost.aspx?PostID=112076995&PageIndex=1",
+        "resolved": "https://web.archive.org/web/20150216202251id_/http://www.roblox.com:80/Forum/ShowPost.aspx?PostID=112076995&PageIndex=1",
+        "status": 200,
+        "file": "references/forums/2015F/presence/forum-thread-20150216202251.source.html",
+        "states": [
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "MajorTom4321 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"MajorTom4321 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "54Stephen is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"54Stephen is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "DoctorTempest is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"DoctorTempest is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOnline.gif",
+            "alt": "harleybog6 is online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOnline.gif\" alt=\"harleybog6 is online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "EPICMONKEY27 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"EPICMONKEY27 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "pythor10652 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"pythor10652 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "foreverpower is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"foreverpower is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "Beybladegoshoot is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"Beybladegoshoot is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "megamanX127 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"megamanX127 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "TheNobleSurvivor is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"TheNobleSurvivor is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "ozzzyt is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"ozzzyt is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "paintingz is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"paintingz is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "AccessDeclined is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"AccessDeclined is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "TrentDoesGaming is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"TrentDoesGaming is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "bauabaalt is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"bauabaalt is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "LEGGOBOY480 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"LEGGOBOY480 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "Zeium is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"Zeium is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOnline.gif",
+            "alt": "Collin201 is online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOnline.gif\" alt=\"Collin201 is online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "bemwa is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"bemwa is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOnline.gif",
+            "alt": "Slingblade97 is online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOnline.gif\" alt=\"Slingblade97 is online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "foreverpower is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"foreverpower is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOnline.gif",
+            "alt": "Slingblade97 is online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOnline.gif\" alt=\"Slingblade97 is online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "KSMImDaBest is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"KSMImDaBest is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "ozzzyt is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"ozzzyt is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "LegendaryBladeKiller is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"LegendaryBladeKiller is not online.\" style=\"border-width:0px;\">"
+          }
+        ]
+      },
+      {
+        "stamp": "20150228211926",
+        "original": "http://www.roblox.com:80/Forum/ShowPost.aspx?PostID=113850873&PageIndex=1",
+        "requested": "https://web.archive.org/web/20150228211926id_/http://www.roblox.com:80/Forum/ShowPost.aspx?PostID=113850873&PageIndex=1",
+        "resolved": "https://web.archive.org/web/20150228211926id_/http://www.roblox.com:80/Forum/ShowPost.aspx?PostID=113850873&PageIndex=1",
+        "status": 200,
+        "file": "references/forums/2015F/presence/forum-thread-20150228211926.source.html",
+        "states": [
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "weirdcrazygirl99 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"weirdcrazygirl99 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "sunshinestar123 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"sunshinestar123 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "weirdcrazygirl99 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"weirdcrazygirl99 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "jtrespeces is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"jtrespeces is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "taliamommy is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"taliamommy is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "emmett310 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"emmett310 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "Sinspirational is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"Sinspirational is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "weirdcrazygirl99 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"weirdcrazygirl99 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "epikassasin1234 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"epikassasin1234 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOnline.gif",
+            "alt": "LagginDragon is online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOnline.gif\" alt=\"LagginDragon is online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "protectivemanegg is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"protectivemanegg is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "dragonsword98 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"dragonsword98 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOnline.gif",
+            "alt": "luna6781 is online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOnline.gif\" alt=\"luna6781 is online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "afjkloltalker is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"afjkloltalker is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "DrDestructo64 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"DrDestructo64 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "Sinspirational is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"Sinspirational is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "scout953 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"scout953 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "flyinglolcats99 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"flyinglolcats99 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "holly251111 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"holly251111 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "DogBaby is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"DogBaby is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "Ipcgamer1 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"Ipcgamer1 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "ShallowSoulX is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"ShallowSoulX is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "peach1fan5000 is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"peach1fan5000 is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "TravisGamer is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"TravisGamer is not online.\" style=\"border-width:0px;\">"
+          },
+          {
+            "src": "/Forum/skins/default/images/user_IsOffline.gif",
+            "alt": "protectivemanegg is not online.",
+            "html": "<img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"protectivemanegg is not online.\" style=\"border-width:0px;\">"
+          }
+        ]
+      }
+    ],
+    "media": [
+      {
+        "original": "http://www.roblox.com/Forum/skins/default/images/user_IsOnline.gif",
+        "requested": "https://web.archive.org/web/20150228005503id_/http://www.roblox.com/Forum/skins/default/images/user_IsOnline.gif",
+        "resolvedArchive": "https://web.archive.org/web/20150228060837id_/http://www.roblox.com/Forum/skins/default/images/user_IsOnline.gif",
+        "resolvedTimestamp": "20150228060837",
+        "file": "references/forums/2015F/media/user_IsOnline.gif"
+      },
+      {
+        "original": "http://www.roblox.com/Forum/skins/default/images/user_IsOffline.gif",
+        "requested": "https://web.archive.org/web/20150228005503id_/http://www.roblox.com/Forum/skins/default/images/user_IsOffline.gif",
+        "resolvedArchive": "https://web.archive.org/web/20150228060834id_/http://www.roblox.com/Forum/skins/default/images/user_IsOffline.gif",
+        "resolvedTimestamp": "20150228060834",
+        "file": "references/forums/2015F/media/user_IsOffline.gif"
+      }
+    ],
+    "states": [
+      {
+        "state": "Online",
+        "name": "ForumShort",
+        "originalCell": "<td><img src=\"/Forum/skins/default/images/user_IsOnline.gif\" alt=\"LagginDragon is online.\" style=\"border-width:0px;\">&nbsp;<a class=\"normalTextSmallBold notranslate\" href=\"../User.aspx?username=LagginDragon\">LagginDragon</a><br></td>"
+      },
+      {
+        "state": "Offline",
+        "name": "ForumLong",
+        "originalCell": "<td><img src=\"/Forum/skins/default/images/user_IsOffline.gif\" alt=\"weirdcrazygirl99 is not online.\" style=\"border-width:0px;\">&nbsp;<a class=\"normalTextSmallBold notranslate\" href=\"../User.aspx?username=weirdcrazygirl99\">weirdcrazygirl99</a><br></td>"
+      }
+    ],
+    "notes": [
+      "Both newly recovered threads include online and offline authors. February 28 links the same main/page CSS content hashes as the existing February 27 thread.",
+      "Only the displayed status cells are compared. Synthetic account activity uses the existing onWebsite service; original expiry and game-only semantics are not established.",
+      "Raw source documents are evidence and remain inert. The reference removes scripts, event handlers and unrelated media."
+    ]
+  },
+  "2015F/primary-groups": {
+    "generatedBy": "scripts/compile/prepare-forum-primary-groups-reference-2015.mjs",
+    "threadCapture": "20150227215829",
+    "threadUrl": "https://web.archive.org/web/20150227215829id_/http://www.roblox.com/Forum/ShowPost.aspx?PostID=37595639",
+    "baseCapture": "20150228053518",
+    "baseOriginal": "http://js.rbxcdn.com/01b640fcb9302928e9759d0f12db15bc.js",
+    "sources": [
+      {
+        "file": "references/forums/2015F/forum-thread-20150227215829.source.html"
+      },
+      {
+        "file": "references/friends/2015F/base.source.js"
+      },
+      {
+        "file": "references/forums/2015F/forum-thread-style-0.source.css"
+      },
+      {
+        "file": "references/forums/2015F/forum-thread-style-1.source.css"
+      },
+      {
+        "file": "references/forums/2015F/forum-default.source.css"
+      }
+    ],
+    "evidence": "The thread requests primary group data by unique username. A non-null response appends a linked group name/title under Total Posts and shows the existing span. Group names are fitted to 120 pixels using the base bundle helper. A null response leaves the span hidden. The parent cell declares 20px with 1px top and bottom padding, measuring 22px in both populated and empty states.",
+    "fittedNames": [
+      "Builders",
+      "The Creative B…",
+      null
+    ],
+    "referenceRows": [
+      {
+        "height": 22,
+        "paddingTop": "1px",
+        "paddingBottom": "1px",
+        "declaredHeight": "20px",
+        "text": "Builders"
+      },
+      {
+        "height": 22,
+        "paddingTop": "1px",
+        "paddingBottom": "1px",
+        "declaredHeight": "20px",
+        "text": "The Creative B…"
+      },
+      {
+        "height": 22,
+        "paddingTop": "1px",
+        "paddingBottom": "1px",
+        "declaredHeight": "20px",
+        "text": null
+      }
+    ],
+    "onlineRecheck": "The web tool could not reopen the thread or the separately requested CDN bundle; existing pinned source bytes were used.",
+    "limits": "Synthetic author data; this region comparison does not certify unrelated forum states or the original API visibility policy. Rewind uses its existing active-membership and visible-group rules."
+  },
+  "2015F/reply-targets": {
+    "label": "February 27, 2015 Forum reader Reply destinations",
+    "scope": "In-window public reader HTML distinguishes the common row Reply target from the bottom Add a Reply target on the captured first page. Other page/sort target selection and server handling remain unproved.",
+    "source": {
+      "manifest": "../manifest.json",
+      "key": "forum-thread",
+      "file": "../forum-thread-20150227215829.source.html",
+      "original": "http://www.roblox.com/Forum/ShowPost.aspx?PostID=37595639",
+      "requested": "https://web.archive.org/web/20150227215829id_/http://www.roblox.com/Forum/ShowPost.aspx?PostID=37595639",
+      "resolved": "https://web.archive.org/web/20150227215829id_/http://www.roblox.com/Forum/ShowPost.aspx?PostID=37595639",
+      "capturedAt": "2015-02-27T21:58:29Z"
+    },
+    "observations": {
+      "selectedSort": "Oldest to newest",
+      "page": 1,
+      "pages": 4,
+      "visiblePostRows": 25,
+      "rowReplyLinks": 24,
+      "distinctRowReplyTargets": [
+        "/Forum/AddPost.aspx?PostID=37653877&mode=flat"
+      ],
+      "lastVisiblePostId": 37653877,
+      "openingPostId": 37595639,
+      "bottomAddReplyTarget": "/Forum/AddPost.aspx?PostID=37595639&mode=flat",
+      "rowWithoutReply": {
+        "visibleRow": 16,
+        "postId": 37632350,
+        "body": "[ Content Deleted ]",
+        "observedControls": [
+          "Report Abuse"
+        ],
+        "limit": "This single deleted-content row does not establish a universal Reply eligibility or moderation predicate."
+      }
+    },
+    "sourceLocations": {
+      "selectedSort": 364,
+      "firstRowReply": 402,
+      "rowWithoutReply": 822,
+      "lastVisiblePost": 1066,
+      "lastRowReply": 1074,
+      "pager": 1087,
+      "bottomAddReply": 1099
+    },
+    "localAdaptation": "Rewind generalizes the captured common row target to the final visible post of the current local page, while keeping bottom Add a Reply associated with the opening post. Final-visible-post selection for other sorts/pages is a local generalization from this one observed page, not recovered original behavior.",
+    "limits": [
+      "All 24 captured row Reply anchors point to the same last visible post; they do not target their own individual row posts. The 25-row page includes one deleted-content row without a Reply anchor.",
+      "The February 2015 capture date describes the HTTP archive record, not post creation. The visible thread posts date to November 2010 and its captured identities, bodies and IDs are evidence only.",
+      "The source preserves links but not their activation, server interpretation, composer target semantics, submission, persistence, errors or authenticated eligibility.",
+      "No other reader page or reversed-sort response is supplied by this package. The captured oldest-first page cannot establish a universal final-visible-post algorithm or prove that page order alone determines the historical target.",
+      "This manifest points to the existing unchanged source and does not duplicate or rewrite its bytes. No exact whole-page or unwitnessed interaction claim follows."
+    ]
+  },
+  "editor-2015": {
+    "retrievedAt": "2026-09-21",
+    "records": [
+      {
+        "file": "topic-12321.json",
+        "url": "https://devforum.roblox.com/t/12321.json",
+        "role": "January-February leading-whitespace discussion; distinguish proposal, rollout and bug reports"
+      },
+      {
+        "file": "reply-lightshot.source.html",
+        "url": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/c/e/1/9/ce19e51c19994b7fa9c04effb7e8806b722ee734.html",
+        "role": "Retained Lightshot wrapper from February 4 reply links the Original Post screenshot at i.imgur.com/NZADYha.png"
+      },
+      {
+        "file": "reply-original-post.png",
+        "url": "https://i.imgur.com/NZADYha.png",
+        "postedAt": "2015-02-04T20:46:02.000Z",
+        "post": "https://devforum.roblox.com/t/12321/4",
+        "updatedAt": "2024-10-29T20:24:55.969Z",
+        "role": "Cropped reply context: Original Post, linked subject, Posted by author/date, pale body and blue heading. Not a full editor capture."
+      },
+      {
+        "file": "reader-feb5.png",
+        "url": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/optimized/5X/3/9/d/5/39d576231dfad23d7096c203f6c7f47c05e5062b_2_690x386.png",
+        "postedAt": "2015-02-05T18:15:13.000Z",
+        "post": "https://devforum.roblox.com/t/12321/7",
+        "updatedAt": "2024-10-29T19:23:49.546Z",
+        "role": "Downscaled reader bug-report screenshot; collapsed indentation is a reported defect, not a target behavior."
+      }
+    ],
+    "limits": [
+      "Image-bearing DevForum posts were edited in October 2024; original image upload dates are unverified.",
+      "The January 24 before/after image is a proposed change, not a production screenshot. The February 4 staff reply says it is live; later replies report browser/editor defects.",
+      "The Original Post crop establishes only that panel. Complete input/button placement and the open Preview state remain legacy/local reconstructions.",
+      "December topic 10914 discusses Kunena on RBXDev; it is rejected as evidence for the public Roblox forum editor.",
+      "Wayback AddPost.aspx status-200 CDX query for December-March returned HTTP 503 on this pass; no absence claim follows.",
+      "April 17/18 search query captures contain no results. Populated search panel remains a disclosed July 24 donor inside the February form and CSS."
+    ]
+  },
+  "myforums-2014-script": {
+    "label": "November 17, 2014 authenticated MyForums scraper evidence",
+    "role": "Disclosed supporting donor for MyForums section anatomy; not a page capture",
+    "retrievedDate": "2026-10-13",
+    "sources": [
+      {
+        "url": "https://gist.github.com/stravant/f4c9eaca263ee5c84d54",
+        "author": "stravant",
+        "createdAt": "2014-11-17T21:27:55Z",
+        "revision": "61a99480f43f9d73e67b9017adc08bab024120c2",
+        "committedAt": "2014-11-17T21:27:55Z",
+        "api": {
+          "url": "https://api.github.com/gists/f4c9eaca263ee5c84d54"
+        },
+        "raw": {
+          "url": "https://gist.githubusercontent.com/stravant/f4c9eaca263ee5c84d54/raw/84c0ff22bae71d979beefa4536bf3abb52389840/grab_tracked.lua",
+          "file": "grab_tracked.lua"
+        }
+      },
+      {
+        "url": "https://gist.github.com/stravant/ba430d4cb4e20faa26ca",
+        "author": "stravant",
+        "createdAt": "2014-11-17T21:55:33Z",
+        "revision": "523a92d40057032bef184db3f84d97041564f77d",
+        "committedAt": "2014-11-17T21:55:33Z",
+        "api": {
+          "url": "https://api.github.com/gists/ba430d4cb4e20faa26ca"
+        },
+        "raw": {
+          "url": "https://gist.githubusercontent.com/stravant/ba430d4cb4e20faa26ca/raw/0725fe54fc87befe90bffbb3e5088ec898fa6bf8/thread_fetch.lua",
+          "file": "thread_fetch.lua"
+        }
+      }
+    ],
+    "evidence": [
+      "Both scripts request the authenticated /Forum/User/MyForums.aspx page.",
+      "Both describe the upper section as tracked threads and the lower section as recent threads.",
+      "Both split the page at the literal substring <h2>Your Last . This independently documents a recent-threads h2 and its initial words by November 17, 2014.",
+      "Both extract upper-section thread IDs from a ShowPost.aspx link immediately followed by a div. This supports the modern thread-link wrapper generation rather than the 2011 donor's plain text link.",
+      "GitHub API history contains one source revision for each gist, committed November 17, 2014. The separately reported updated_at value is August 29, 2015 and is not used as the source date."
+    ],
+    "boundaries": [
+      "November 2014 is outside the December 2014–February 2015 product window. These are supporting source scripts, not in-window HTML, CSS, screenshots or video.",
+      "The scripts do not supply the remainder of the recent-threads heading, the upper heading, table dimensions, complete row markup, footer controls, empty states or tracking-checkbox presentation.",
+      "The scripts show partial heading anatomy that differs from the 2011M structure donor. They do not justify inventing complete replacement copy or certifying the current reconstructed page as exact.",
+      "Downloaded raw and API bytes are preserved unchanged. These historical scripts are evidence only and are never executed or served."
+    ]
+  },
+  "myforums-2015-january-guide": {
+    "label": "January 28, 2015 archived MyForums community guide",
+    "role": "First-party-hosted community documentation; supporting behavior and section anatomy, not native authenticated page markup",
+    "source": {
+      "url": "http://wiki.roblox.com:80/index.php?title=Forums",
+      "capture": "2015-01-28T09:30:57Z",
+      "canonicalTitle": "Forum",
+      "redirectedFrom": "Forums",
+      "revisionId": 75630,
+      "file": "forum-guide.html",
+      "retrieval": {
+        "file": "retrieval.json"
+      }
+    },
+    "evidence": [
+      "The guide describes a list of 25 threads in which the user participated and watched threads.",
+      "It independently describes tracked threads in a separate upper box.",
+      "It describes newer threads first without specifying creation time, latest activity or tie-break rules."
+    ],
+    "boundaries": [
+      "The archive capture dates this displayed guide revision, not its original creation or editing. Contributor identity and staff authorship remain unknown.",
+      "No complete authenticated MyForums page, native heading, footer, empty state or exact geometry is captured. Upper wording/footer/layout retain the named 2011M donor; the recent heading remains the disclosed November 2014 prefix plus June 2015 wording inference.",
+      "The guide does not establish the exact sorting field. Rewind orders by latest visible activity with a local thread-id tie-break.",
+      "Linked tutorial images identify January 18, 2014 file timestamps. Those older images are not promoted as January 2015 visual proof, and their original bytes, screenshot scale and extension effects remain unverified.",
+      "Guide prose is not native control copy. It supplies no full Reply editor or opened Preview evidence and does not override directly captured reader controls.",
+      "Original HTML and retrieval-record bytes are preserved unchanged. The guide is evidence only and is never executed or served."
+    ]
+  },
+  "myforums-2015-june": {
+    "label": "June 28, 2015 MyForums recent-threads wording donor",
+    "role": "Disclosed later supporting donor outside December 2014–February 2015; contemporary user text and a thread-row crop, not an authenticated page capture",
+    "retrievedDate": "2026-10-13",
+    "topic": {
+      "url": "https://devforum.roblox.com/t/auto-lock-threads-that-havent-had-activity-in-6-months/16214",
+      "createdAt": "2015-06-28T05:21:25.000Z",
+      "api": {
+        "url": "https://devforum.roblox.com/t/16214.json",
+        "file": "devforum-16214.json"
+      }
+    },
+    "posts": [
+      {
+        "id": 174524,
+        "number": 2,
+        "author": "EchoReaper",
+        "url": "https://devforum.roblox.com/t/auto-lock-threads-that-havent-had-activity-in-6-months/16214/2",
+        "createdAt": "2015-06-28T05:23:36.000Z",
+        "updatedAt": "2024-10-25T02:09:34.945Z",
+        "version": 2,
+        "editReason": "downloaded local copies of images",
+        "quotedLabel": "Last 25 Active Threads"
+      },
+      {
+        "id": 174526,
+        "number": 3,
+        "author": "Adelli",
+        "url": "https://devforum.roblox.com/t/auto-lock-threads-that-havent-had-activity-in-6-months/16214/3",
+        "createdAt": "2015-06-28T05:27:09.000Z",
+        "updatedAt": "2024-10-25T02:09:34.974Z",
+        "version": 2,
+        "editReason": "downloaded local copies of images",
+        "quotedLabel": "Last 25 Active Threads"
+      }
+    ],
+    "image": {
+      "url": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/7/8/9/b/789bfb9fb79ebb0fc70f81ec33370ec740744a4f.png",
+      "file": "june28-2015-row.png",
+      "width": 909,
+      "height": 49,
+      "role": "Thread-row crop attached to post 2; no heading is visible"
+    },
+    "reconstruction": {
+      "copy": "Your Last 25 Active Threads",
+      "element": "h2",
+      "status": "Disclosed inference; the complete native heading has not been recovered",
+      "prefixSource": "references/forums/myforums-2014-script/manifest.json",
+      "basis": "November 17, 2014 authenticated MyForums scraper scripts split at <h2>Your Last . June 28, 2015 users quote Last 25 Active Threads. Combining those pieces is closer to the period than the 2011M span.menuTitle wording, but does not prove the complete December 2014–February 2015 heading.",
+      "donorChoice": "The November 17, 2014 scripts are the closest earlier same-page evidence and establish the h2 prefix. The June 28, 2015 text supplies only the missing wording; it does not replace the February 2015 forum presentation or the disclosed 2011M upper-heading/footer donors."
+    },
+    "boundaries": [
+      "June 28, 2015 is outside the accepted window and about four months after its end. This is a named later wording donor, not an in-window capture.",
+      "The quotation is text evidence. The 909×49 image is only a row crop with no heading, address bar, column labels, upper tracked heading, footer, empty state or complete page layout. It does not independently establish the MyForums route.",
+      "The crop's browser and extensions are unknown; its row appearance is not used to replace native February 2015 markup, artwork or typography.",
+      "The preserved current API reports both quoting posts as version 2, updated October 25, 2024 with the reason downloaded local copies of images. The upload URLs are rehosted images; the original image host and pre-edit bytes were not recovered. Post creation dates are retained as June 28, 2015, not claimed as capture dates for current API bytes.",
+      "Adelli repeats the label in a quote and in their own prose in post 3. No historical edit diff was recovered, so the current text is supporting evidence rather than an immutable June 2015 transcript.",
+      "Downloaded JSON and PNG bytes are preserved unchanged. No revival implementation is used as native source evidence. The source API and crop are never served or executed."
+    ]
+  },
+  "archive-notes/archive-forums-2015": {
+    "archive": "src/lib/archives/archive-forums-2015.json, removed after commit 13dc011fa",
+    "notes": [
+      {
+        "field": "label",
+        "text": "2015F · February public forums; January populated search results"
+      },
+      {
+        "field": "sources.index.file",
+        "text": "references/forums/2015F/forum-index-20150228005503.source.html"
+      },
+      {
+        "field": "sources.board.file",
+        "text": "references/forums/2015F/forum-board-20150228005508.source.html"
+      },
+      {
+        "field": "sources.searchForm.file",
+        "text": "references/forums/2015F/forum-search-20150227190447.source.html"
+      },
+      {
+        "field": "sources.searchResults.file",
+        "text": "references/forums/2015F/search-2026-10-07/sources/search-20150118.html"
+      },
+      {
+        "field": "gaps[0]",
+        "text": "The February 28, 2015 board page-1 pager renders its first number as a link without brackets; this correction is limited to page 1 because later-page board states remain unrecovered. The February 27, 2015 reader instead marks its current page with brackets and includes enabled Previous Thread / Next Thread postback controls. Rewind connects those controls to existing visible same-category neighbors ordered by creation time and ID, disabling only missing destinations; the original neighbor-ordering and edge behavior remain unverified local rules."
+      },
+      {
+        "field": "gaps[1]",
+        "text": "The direct February 2015 documents are signed out, so their comparison fixtures retain only Home and Search. February 21, 2015 New Post footage independently shows Home/Search/MyForums navigation. The complete authenticated MyForums lists and thread tracking still use the disclosed 2011M structural donor."
+      },
+      {
+        "field": "gaps[2]",
+        "text": "February 21, 2015 footage supplies the plain New Post heading, Subject/Message fields, no Author row, and same-row Cancel/Preview/Post without chevrons. Original endpoint HTML/CSS, exact geometry, Reply layout and opened Preview remain reconstructed. The lower screenshot has currentTime but no decoded mediaTime; browser extensions and unrelated ads are excluded. The February 4 reply-context crop constrains Original Post only; that post was edited in 2024 and its original image upload date is unverified."
+      },
+      {
+        "field": "gaps[3]",
+        "text": "Populated search rows and pager use the July 24, 2015 panel inside the February 27, 2015 form and stylesheet. Search ranking and empty-result presentation remain unverified."
+      },
+      {
+        "field": "gaps[4]",
+        "text": "Signed-out December 2014–February 2015 boards establish ordinary/popular/locked unread icons. Popular-read uses a November 4, 2014 donor; thread-read and locked-read use August 6, 2016 same-family donors. Authenticated in-window icon HTML is missing. The >200 view threshold and popular-before-locked precedence use a disclosed 2002 upstream forum donor, consistent with every recovered in-window row. Low-activity pinned icons remain unresolved and retain the previous popular-icon treatment."
+      },
+      {
+        "field": "gaps[5]",
+        "text": "The February 28, 2015 board supplies the date options and Mark all threads as read anchor. Change/reset-pagination, mark-all and calendar-month/year behavior use the disclosed 2002 upstream ThreadView.cs donor; the 2015 server implementation and timezone are unverified. Rewind uses UTC."
+      },
+      {
+        "field": "gaps[6]",
+        "text": "The thread post avatars came from per-user Thumbs/Avatar.ashx responses that are not preserved; local avatars render from approved database artwork instead."
+      },
+      {
+        "field": "gaps[7]",
+        "text": "Scoped CSS urls with no preserved local media: /images/NextStyleGuide/generic.svg, /images/NextStyleGuide/labels.svg"
+      }
+    ]
+  },
+  "2014L-editor-video": {
+    "label": "2014L · signed-in New Post editor (Forum/AddPost.aspx) in a July 6, 2014 recording: disclosed newer donor for the 2014 theme's forum editor",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=20PD6FwDZnc",
+      "title": "Roblox How to Post on Forum",
+      "channel": "IPodTouch2487",
+      "uploadDate": "20140707",
+      "uploadTimestampUtc": "2014-07-07T00:51:02Z",
+      "dateClassification": "Observed (named donor, July 6, 2014): the post made in the video is dated 07-06-2014 05:52 PM in the thread view (122 s). Six days after the April-June 2014 window.",
+      "stream": "1280x720 (itag 136 with audio 251), 18547219 bytes as merged, sha256 7d9e78b176271d8b4728a4d13ba752989884c3fb686c4ad407b353c0fcc0d671, fetched November 14, 2026. The stream itself is not preserved."
+    },
+    "viewer": "Signed in as XxHaterTraderXx (Turbo Builders Club badge on the post, joined 05 Jun 2014), posting to Club Houses > Let's Make a Deal. The page is filmed with a handheld camera pointed at the monitor, not screen-captured: the frames are blurred, keystoned and moire-striped, so sizes and colours cannot be measured; no browser chrome or extension is legible. A camera rules out a capture tool restyling the page but not browser zoom.",
+    "frames": [
+      {
+        "file": "20PD6FwDZnc-63.png",
+        "seconds": 63,
+        "shows": "Upper breadcrumb ROBLOX Forum » Club Houses » Let's Make a Deal in bold blue, the plain New Post heading, bold right-aligned Subject: and Message: labels beside an empty text box and textarea."
+      },
+      {
+        "file": "20PD6FwDZnc-79.png",
+        "seconds": 79,
+        "shows": "The same with the Advertisement label above the breadcrumb; the textarea's text is in a monospace face (\"this is where you will post\")."
+      },
+      {
+        "file": "20PD6FwDZnc-111.png",
+        "seconds": 111,
+        "shows": "Below the message: grey Cancel, Preview and Post buttons in one row at the right, Preview without a chevron."
+      },
+      {
+        "file": "20PD6FwDZnc-122.png",
+        "seconds": 122,
+        "shows": "The thread after posting: breadcrumb with Home | Search | MyForums at right, Track Thread, Sort: Oldest to newest, blue bars with Previous Thread / Next Thread, the post dated 07-06-2014 05:52 PM, Page 1 of 1, Add a Reply."
+      }
+    ],
+    "observations": [
+      "Contact sheet (one frame every 6 s): the \"Do not allow replies to this post.\" checkbox at left under the message and the lower breadcrumb under the button row, as February 21, 2015's recording (2015F-editor-video) shows them.",
+      "Field order, labels, heading, button labels and order match the February 2015 editor the 2014 theme draws; nothing in the frames differs from it. Fonts and spacing are not measurable from a filmed screen."
+    ],
+    "why": "No April-June 2014 capture or recording of Forum/AddPost.aspx was found (references/forums/2014-search-log.md). This is the nearest dated witness after the window and corroborates that the February 2015 editor is the same page generation.",
+    "limits": [
+      "Filmed with a camera: no pixel measurements, colours or font sizes can be read.",
+      "Only the New Post state; Reply and Preview are not shown."
+    ],
+    "decisions": [
+      "The 2014 theme's editor, which June's skin had left with a bold indented heading, a narrower Subject and the buttons beside the checkbox, takes this layout in /2014/forum-june.css: plain-weight heading, Subject as wide as Message, buttons at the right, and the browser's own field faces (monospace message, as at 79 s)."
+    ]
+  }
+}

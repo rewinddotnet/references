@@ -1,0 +1,47 @@
+{
+  "label": "The envelope 0.154.0.47383 accepts on a CoreScript asset",
+  "searchedAt": "2026-11-03",
+  "finding": "observed (Rewind's own probe, November 3, 2026): a CoreScript added with ScriptContext:AddCoreScript runs only when its first signed line is --rbxassetid%<id>%. The signature covers everything after the closing % of the signature (CRLF line endings), as for join scripts.",
+  "binaryEvidence": {
+    "file": "work/rcc-research/clients/2014-0.154/player/RobloxPlayerBeta.exe",
+    "strings": {
+      "0x89f4a0": "--rbxassetid%",
+      "0x89f4b0": "--rbxsig%",
+      "0x89f4bc": "No sig"
+    },
+    "publicKeys": "One RSA public key blob (base64 BgIAAACkAABSU0Ex...) at file offset 0x971928, the slot Rewind patches; no second key for CoreScripts."
+  },
+  "probe": {
+    "script": "scripts/native/rcc-2014-site-proof.mts --probe-addcore",
+    "player": "0.154.0.47383 patched for rew1nd.net with the run's throwaway key",
+    "method": "Twelve envelopes of a one-line script (it adds a StringValue named Ran<id> to CoreGui), each fetched through ScriptInformationProvider's asset URL spelled Asset/ (studio.ashx's) and asset/.",
+    "ran": [
+      "--rbxsig%SIG%\\r\\n--rbxassetid%ID%\\r\\n<script>, signing \\r\\n--rbxassetid%ID%\\r\\n<script>",
+      "%SIG%\\r\\n--rbxassetid%ID%\\r\\n<script>, the same signed text",
+      "--rbxsig%SIG%--rbxassetid%ID%\\r\\n<script>, signing the text after the signature"
+    ],
+    "didNotRun": [
+      "--rbxsig%SIG%\\r\\n<script> (the join-script envelope)",
+      "%SIG%\\r\\n<script> and %SIG%<script>",
+      "--rbxsig%SIG%<script>",
+      "unsigned <script>",
+      "--rbxsig%SIG%\\r\\n--rbxassetid%ID%\\r\\n<script> with the id line outside the signed text",
+      "--rbxassetid%ID%\\r\\n--rbxsig%SIG%\\r\\n<script>",
+      "--rbxsig%SIG%\\r\\n--rbxassetid%ID%\\r\\n<script> signing --rbxassetid%ID%\\r\\n<script> (without the leading CRLF)",
+      "--rbxassetid%ID%\\r\\n<script>, unsigned"
+    ],
+    "urlSpelling": "Asset/ and asset/ behaved the same."
+  },
+  "waybackSearch": {
+    "queriedAt": "2026-11-03",
+    "cdx": [
+      "www.roblox.com/asset/?id=37801172 (prefix): 302s only, 2016-07-27 and 2019 (with &version=15..50); the 2016 capture redirects to www.roblox.com/request-error",
+      "www.roblox.com/Asset/?id=37801172: the same records",
+      "www.roblox.com/asset/?id=48488235 (prefix): 302s only, 2016-2019; the 2016 capture redirects to RobloxDefaultErrorPage.aspx",
+      "www.roblox.com/asset/?id=60595695 (prefix): no records",
+      "www.roblox.com/asset/?id=97188756: CDX timed out",
+      "roblox.com/asset/?id=37801172, assetgame.roblox.com/asset/?id=37801172, api.roblox.com/asset/?id=37801172: CDX answered 503"
+    ],
+    "result": "No capture of a CoreScript's body as ROBLOX served it, in or out of 2014. The envelope above rests on the 0.154 binary's behaviour alone."
+  }
+}

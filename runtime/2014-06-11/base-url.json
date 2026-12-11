@@ -1,0 +1,59 @@
+{
+  "purpose": "Why the June 2014 engines' AppSettings.xml (Player, Studio, RCCService 2014) names the bare origin as BaseUrl, with no trailing slash, while the scripts that set ContentProvider.BaseUrl keep one. Evidence only.",
+  "recorded": "2026-11-17",
+  "appSettings": {
+    "finding": "ROBLOX's own 2014 Player and Studio installations carried `<BaseUrl>http://www.roblox.com</BaseUrl>`, without a trailing slash. No version package (the -RobloxApp.zip and -RobloxStudio.zip ROBLOX served) contains AppSettings.xml; the installer wrote it into the version folder, so these files are installed folders, not packages.",
+    "label": "observed (same generation, May 15 to September 17, 2014); no AppSettings.xml of the June 11, 2014 build (0.154.0.47383) itself survives",
+    "where": "archive.roblonium.com, every AppSettings.xml under /Client/Windows/RobloxPlayer/, /Client/Windows/RobloxStudio/main (roblox.com)/, /Client/Windows/RobloxApp/ and /Client/Windows/RCCService/, listed on November 17, 2026 by walking the h5ai indexes (content, shader and plugin folders skipped).",
+    "nearest": [
+      {
+        "file": "https://archive.roblonium.com/Client/Windows/RobloxStudio/main%20(roblox.com)/2014/5.2014/May%2021%20(0.151.0.46786)/version-3049de7b7f1548f0/AppSettings.xml",
+        "baseUrl": "http://www.roblox.com",
+        "note": "Studio 0.151.0.46786, three weeks before the build"
+      },
+      {
+        "file": "https://archive.roblonium.com/Client/Windows/RobloxStudio/main%20(roblox.com)/2014/7.2014/July%2016%20(0.159.0.48929)/version-0ef48630f24d41cb/AppSettings.xml",
+        "baseUrl": "http://www.roblox.com",
+        "note": "Studio 0.159.0.48929, five weeks after the build"
+      },
+      {
+        "file": "https://archive.roblonium.com/Client/Windows/RobloxPlayer/main%20(roblox.com)/2014/5.2014/May%2015%20(0.150.1.46627)/AppSettings.xml",
+        "baseUrl": "http://www.roblox.com",
+        "note": "Player 0.150.1.46627, four weeks before the build"
+      },
+      {
+        "file": "https://archive.roblonium.com/Client/Windows/RobloxPlayer/main%20(roblox.com)/2014/9.2014/September%202%20(0.166.0.50996)/AppSettings.xml",
+        "baseUrl": "http://www.roblox.com",
+        "note": "Player 0.166.0.50996"
+      }
+    ],
+    "others": "Every other ROBLOX-domain Player and Studio installation listed there, January 2013 to May 2018 (Studio 2014: January 15, February 13, March 12, April 23, May 21, July 16, August 20, September 17, October 15, November 20, December 10; Player 2014: May 15, September 2, December 3), names http://www.roblox.com without a slash. Two 2014 Player folders name other hosts (May 28: http://www.hexine.ga; July 9: http://www.roblox.comk), edits by whoever installed them. The RCCService folders (sitetest1-3, gametest2, unlisted 0.206.0.62042) name http://www.roblox.com/ with a slash: ROBLOX's servers were configured separately, and Rewind's RCCService 2014 runs a Player copy, not one of those builds."
+  },
+  "contentProviderBaseUrl": {
+    "finding": "ContentProvider.BaseUrl did end in a slash: the scripts ROBLOX served set it so, and the June CoreScripts depend on it.",
+    "sources": [
+      {
+        "what": "Join.ashx's join data, `\"BaseUrl\":\"http://www.roblox.com/\"`",
+        "file": "references/runtime/2014-06-11/join/join-20140913145424.txt",
+        "label": "observed (same generation, September 13, 2014)"
+      },
+      {
+        "what": "gameserver.ashx, `game:GetService(\"ContentProvider\"):SetBaseUrl(url .. \"/\")` with `url` the bare origin",
+        "file": "references/runtime/2014-06-11/gameserver/gameserver-20150410185255.lua (line 100); gameserver-20120921003035.lua (line 106)",
+        "label": "observed (named donors, September 21, 2012 and April 10, 2015)"
+      },
+      {
+        "what": "June CoreScripts and build tools join ContentProvider.BaseUrl to paths without a leading slash (`BaseUrl .. \"Game/Tools/ThumbnailAsset.ashx?...\"`, `baseUrl .. \"thumbs/asset.ashx?...\"`, `BaseUrl:lower()..'asset/?id='`)",
+        "file": "runtime/2014-06-11/corescripts/45284430-RbxGui-v36.lua (line 2405), 107893730-PurchasePromptScript-v28.lua (line 165), runtime/2014-06-11/build-tools/73089166",
+        "label": "observed (in the June 2014 runtime)"
+      }
+    ]
+  },
+  "observedInTheBuild": {
+    "who": "Disassembly of the June 11, 2014 Studio (RobloxStudioBeta.exe 0.154.0.47383, SHA-256 26161535d95f5721aa6a104377e5ebe2184a0cb07d463c78e56bec655358381b) with capstone, November 17, 2026. The Player's code that builds the same URLs is virtualized (VMProtect).",
+    "setBaseUrl": "ContentProvider's SetBaseUrl (VA 0x866b00) stores its argument unchanged; nothing in the build appends a slash to it. Its one direct caller (VA 0x89f1a0) first stores `<base>/asset/` beside it, a join that expects no trailing slash.",
+    "joinsWithASlash": "The Qt editor joins the AppSettings value as `%1/My/Places.aspx`, `%1/Game/Upload.aspx`, `%1/IDE/Upload.aspx`, `%1/IDE/ClientToolbox.aspx`, `/login/RequestAuth.ashx`, `/game/GetCurrentUser.ashx`, `/game/logout.aspx`; the engine has `%s/Game/...`, `%s/game/studio.ashx` and `%s/asset/?id=%d&serverplaceid=%d` forms.",
+    "joinsWithoutASlash": "Five engine call sites append to ContentProvider's BaseUrl with no slash: the rbxassetid resolver (VA 0x7b53d0) adds one when the base lacks it; DataModel loading by ID (VA 0x7e8040, 'DataModel loading from: %s'), KeyframeSequenceProvider:GetKeyframeSequenceById (VA 0xa7aa20, `asset/?id=%d`), game:SavePlace's `ide/publish/UploadExistingAsset` (VA 0xa58d96, 0x7eebce) and GetAnimations' API base (`ownership/assets?...`, VA 0xa7a719) do not. They run after a join, edit or game script has set the slash-ended base, as on ROBLOX."
+  },
+  "nativeRun": "November 17, 2026: the patched June Studio with `<BaseUrl>http://www.localho.st</BaseUrl>`, against a disposable site at http://www.localho.st, opened its Start Page at http://www.localho.st/My/Places.aspx and asked for every editor path with one slash. `//game/studio.ashx` is still asked for with two after the edit script sets ContentProvider's slash-ended base, as ROBLOX's own Player and Studio did after Join.ashx."
+}

@@ -1,0 +1,1599 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<!-- Meta Tags -->
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+	<meta name="generator" content="Voolium 1.0.3.1" />
+<meta name="generator" content="Wolf Framework 1.4.2.5" />
+	<!-- Favicons -->
+	<link rel="shortcut icon" href="http://blog.roblox.com/wp-content/themes/voolium/images/favicons/favicon.ico">
+	<link rel="apple-touch-icon" href="http://blog.roblox.com/wp-content/themes/voolium/images/favicons/touch-icon-57x57.png">
+	<link rel="apple-touch-icon" sizes="72x72" href="http://blog.roblox.com/wp-content/themes/voolium/images/favicons/touch-icon-72x72.png">
+	<link rel="apple-touch-icon" sizes="114x114" href="http://blog.roblox.com/wp-content/themes/voolium/images/favicons/touch-icon-114x114.png">
+		
+	<!-- Title -->
+	<title>Tech Demo: Video Thumbnails | ROBLOX Blog</title>
+	<link rel="profile" href="http://gmpg.org/xfn/11" />
+	
+	<!-- RSS & Pingbacks -->
+	<link rel="alternate" type="application/rss+xml" title="ROBLOX Blog RSS Feed" href="http://blog.roblox.com/feed/" />
+	<link rel="pingback" href="http://blog.roblox.com/xmlrpc.php" />
+	<!--[if lt IE 9]>
+		<script src="http://blog.roblox.com/wp-content/themes/voolium/js/lib/html5shiv.js" type="text/javascript"></script>
+	<![endif]-->
+		<link rel="alternate" type="application/rss+xml" title="ROBLOX Blog &raquo; Feed" href="http://blog.roblox.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="ROBLOX Blog &raquo; Comments Feed" href="http://blog.roblox.com/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="ROBLOX Blog &raquo; Tech Demo: Video Thumbnails Comments Feed" href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/feed/" />
+<link rel='stylesheet' id='wolf-shortcodes-css'  href='http://blog.roblox.com/wp-content/plugins/wolf-shortcodes/assets/css/shortcodes.min.css?ver=1.5.1' type='text/css' media='all' />
+<link rel='stylesheet' id='googlefonts-css'  href='http://fonts.googleapis.com/css?family=Source+Sans+Pro:300&subset=latin' type='text/css' media='all' />
+<link rel='stylesheet' id='normalize-css'  href='http://blog.roblox.com/wp-content/themes/voolium/css/lib/normalize.css?ver=3.0.0' type='text/css' media='all' />
+<link rel='stylesheet' id='bagpakk-css'  href='http://blog.roblox.com/wp-content/themes/voolium/css/lib/bagpakk-wordpress.min.css?ver=1.0.0' type='text/css' media='all' />
+<link rel='stylesheet' id='dashicons-css'  href='http://blog.roblox.com/wp-includes/css/dashicons.min.css?ver=4.0.1' type='text/css' media='all' />
+<link rel='stylesheet' id='swipebox-css'  href='http://blog.roblox.com/wp-content/themes/voolium/css/lib/swipebox.min.css?ver=1.2.8' type='text/css' media='all' />
+<link rel='stylesheet' id='flexslider-css'  href='http://blog.roblox.com/wp-content/themes/voolium/css/lib/flexslider.css?ver=2.2.0' type='text/css' media='all' />
+<link rel='stylesheet' id='mediaelement-css'  href='http://blog.roblox.com/wp-includes/js/mediaelement/mediaelementplayer.min.css?ver=2.15.0' type='text/css' media='all' />
+<link rel='stylesheet' id='wp-mediaelement-css'  href='http://blog.roblox.com/wp-includes/js/mediaelement/wp-mediaelement.css?ver=4.0.1' type='text/css' media='all' />
+<link rel='stylesheet' id='voolium-style-css'  href='http://blog.roblox.com/wp-content/themes/voolium-roblox/style.css?ver=1.0.3.1' type='text/css' media='all' />
+<!--[if lte IE 8]>
+<link rel='stylesheet' id='voolium-ie8-style-css'  href='http://blog.roblox.com/wp-content/themes/voolium/css/ie8.css?ver=4.0.1' type='text/css' media='all' />
+<![endif]-->
+<link rel='stylesheet' id='wolf-theme-google-fonts-css'  href='http://fonts.googleapis.com/css?family=PT+Serif:400,700,400italic,700italic|Source+Sans+Pro:400,700,900|Lato:400,700|Montserrat:400,700|Noto+Serif:400,700,400italic,700italic|Lato:100,300,400,700&#038;subset=latin,latin-ext' type='text/css' media='all' />
+<link rel='stylesheet' id='redux-google-fonts-css'  href='http://fonts.googleapis.com/css?family=Open+Sans%3A700%2C400&#038;ver=1413845923' type='text/css' media='all' />
+<link rel='stylesheet' id='wolf-icon-font-css'  href='http://blog.roblox.com/wp-content/plugins/wolf-icons/assets/css/icon-font.min.css?ver=1.1.3' type='text/css' media='all' />
+<link rel='stylesheet' id='lightboxStyle-css'  href='http://blog.roblox.com/wp-content/plugins/lightbox-plus/css/shadowfax/colorbox.css?ver=2.7' type='text/css' media='screen' />
+<!-- This site uses the Yoast Google Analytics plugin v5.1.2 - Universal disabled - https://yoast.com/wordpress/plugins/google-analytics/ -->
+<script type="text/javascript">
+
+	var _gaq = _gaq || [];
+	_gaq.push(['_setAccount', 'UA-486632-6']);
+	_gaq.push(['_gat._forceSSL']);
+	_gaq.push(['_trackPageview']);
+
+	(function () {
+		var ga = document.createElement('script');
+		ga.type = 'text/javascript';
+		ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		var s = document.getElementsByTagName('script')[0];
+		s.parentNode.insertBefore(ga, s);
+	})();
+
+</script>
+<!-- / Yoast Google Analytics -->
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/jquery/jquery.js?ver=1.11.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.2.1'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://blog.roblox.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://blog.roblox.com/wp-includes/wlwmanifest.xml" /> 
+<link rel='prev' title='Expanded Browser Compatibility' href='http://blog.roblox.com/2012/01/expanded-browser-compatibility/' />
+<link rel='next' title='The dream of LEGO Universe and its subsequent shutdown' href='http://blog.roblox.com/2012/01/the-dream-of-lego-universe-and-its-subsequent-shutdown/' />
+<meta name="generator" content="WordPress 4.0.1" />
+<link rel='shortlink' href='http://blog.roblox.com/?p=6921' />
+<link rel="stylesheet" type="text/css" href="http://blog.roblox.com/wp-content/plugins/picatcha/picatchaWP.css" /><style type='text/css' media='screen'>
+	body{ font-family:"Source Sans Pro", arial, sans-serif;}
+	h1{ font-family:"Source Sans Pro", arial, sans-serif;}
+	h2{ font-family:"Source Sans Pro", arial, sans-serif;}
+	h3{ font-family:"Source Sans Pro", arial, sans-serif;}
+	h4{ font-family:"Source Sans Pro", arial, sans-serif;}
+	h5{ font-family:"Source Sans Pro", arial, sans-serif;}
+	h6{ font-family:"Source Sans Pro", arial, sans-serif;}
+	blockquote{ font-family:"Source Sans Pro", arial, sans-serif;}
+	p{ font-family:"Source Sans Pro", arial, sans-serif;}
+	li{ font-family:"Source Sans Pro", arial, sans-serif;}
+</style>
+<!-- fonts delivered by Wordpress Google Fonts, a plugin by Adrian3.com --><style type="text/css">
+/* Customizer CSS */
+ a, .footer-socials a:hover, .site-footer a:hover{ color:#2885eb; } .entry-link:hover{ color:#2885eb!important; } #secondary .widget_text a:hover, #secondary .widget_recent_entries a:hover, #secondary .widget_recent_comments a:hover, #secondary .widget_meta a:hover, #secondary .widget_categories a:hover, #secondary .widget_archive a:hover, #secondary .widget_rss a:hover, #secondary .widget_pages a:hover, #secondary .widget_nav_menu a:hover, .entry-content a:not(img):hover, .comment-content a:not(img):hover{ color:#2885eb; border-bottom: 1px dotted #2885eb; } .button-alt:hover, .button-alt-light:hover, .button-alt-big:hover, .button-alt-light-big:hover{ background-color:#2885eb!important; border-color : #2885eb!important; } .button, .button-big, input[type='submit']{ background-color:#2885eb!important; } .button, input[type='submit']{ box-shadow: 0 4px 0 #0049af!important; } .button-big{ box-shadow: 0 6px 0 #0049af!important; } .button:hover, input[type='submit']:hover{ box-shadow: 0 2px 0 #0049af!important; } .button-big:hover{ box-shadow: 0 4px 0 #0049af!important; } .button:active, .button:focus, input[type='submit']:active, input[type='submit']:focus, .button-big:active, .button-big:focus{ box-shadow: 0 0 0 #0049af!important; } .entry-content a:hover, .comment-content a:hover, .wolf-section-light-font a:hover, .wolf-section-dark-font a:hover{ color: #2885eb; border-color: #2885eb; } .comment-reply-link, .album-thumb p, .wolf-bigtweet-content a{ color: #2885eb; } .bypostauthor .avatar{ border-color:#2885eb; } .entry-meta a:hover, .edit-link a:hover{ color: #2885eb!important; } #work-filter li a:hover, #videos-filter li a:hover, #albums-filter li a:hover, #work-filter li a.active, #videos-filter li a.active, #albums-filter li a.active{ background-color:#2885eb!important; border-color : #2885eb!important; } #infscr-loading, .footer-socials a:hover{ background-color:#2885eb; } #infscr-loading{ background-color:#2885eb!important; } h1 a:hover, h2 a:hover, h3 a:hover, h4 a:hover{ color: #2885eb; } .nav-previous:hover, .nav-links a[rel='prev']:hover, .previous:hover, .nav-next:hover, .nav-links a[rel='next']:hover, .next:hover, .pagination ul.page-numbers li .page-numbers.current, .woocommerce-pagination ul.page-numbers li .page-numbers.current {background-color: #2885eb!important;} .pagination ul.page-numbers li .page-numbers.current, .woocommerce-pagination ul.page-numbers li .page-numbers.current {border-color:#2885eb} .woocommerce .widget_price_filter .ui-slider .ui-slider-handle, .woocommerce-page .widget_price_filter .ui-slider .ui-slider-handle{ background:#1471d7; } .woocommerce .widget_price_filter .ui-slider .ui-slider-range, .woocommerce-page .widget_price_filter .ui-slider .ui-slider-range, .woocommerce span.onsale, .woocommerce-page span.onsale, .woocommerce .woocommerce-tabs .panel, .woocommerce-page .woocommerce-tabs .panel, .woocommerce .woocommerce-tabs ul.tabs li.active, .woocommerce-page .woocommerce-tabs ul.tabs li.active{ background:#2885eb; } .wolf-mailchimp .site-footer .widget_mailchimpsf_widget #mc_signup_submit:active, .wolf-mailchimp .site-footer .widget_mailchimpsf_widget #mc_signup_submit:hover, .wolf-mailchimp .site-footer .widget_mailchimpsf_widget #mc_signup_submit:focus{ background-color:#2885eb!important; border-color : #2885eb!important; } #bottom-holder {background-color:#28549d;background-color:rgba(40,84,157, 1);}#social-icons-container {background : url("http://blog.roblox.com/wp-content/uploads/2014/10/city3.jpg") center center repeat scroll}</style>
+<style type="text/css">
+/* Single Post Custom Styles CSS */
+#masthead {background : #0a0a0a url("http://blog.roblox.com/wp-content/uploads/2014/10/blog_header_texture.png") center center no-repeat scroll}#masthead { -webkit-background-size: 100%; -o-background-size: 100%; -moz-background-size: 100%; background-size: 100%; -webkit-background-size: cover; -o-background-size: cover; background-size: cover; }
+/* Custom Options CSS */
+ #navbar-container .nav-menu li a{ color:white; } #menu-toggle, #search-toggle{ color:white; } #masthead{ color:white; text-shadow: 0 0 2px rgba(0,0,0,0.8); } #masthead h1, #masthead h2, #masthead h3, #masthead h4, #masthead h5, #masthead h6, #masthead p{ color:white; text-shadow: 0 0 2px rgba(0,0,0,0.8); } .site-header, .site-header h1, .site-header h2, .site-header h3, .site-header h4, .site-header h1 a, .site-header h2 a, .site-header h3 a, .site-header h4 a, .site-header h5 a, .site-header .category-description{ color:#fff; } .site-header .theme-button-2, .site-header .button-alt, .site-header .button-alt-big{ color:#fff!important; border-color:#fff; } .site-header .entry-title a, .site-header .widget-entry .widget-entry-title a{ color:#fff; } .site-header hr{ background: rgba(255,255,255,0.05); } .site-header td{ border-bottom: 4px solid rgba(255,255,255,0.05); } .site-header .wolf-tweet-time_big a, .site-header .wolf-tweet-time_big a:hover{ color:#f7f7f7; } .site-header .wolf-last-post-summary a.more-link:hover{ color:#fff!important; } .site-header .widget_calendar #prev a:hover, .site-header .widget_calendar #next a:hover{ color:#fff!important; } .site-header .wolf-show-entry-link{ color:#fff; } h1, h2, h3, h4, h5, h2.entry-title, .widget-title{font-weight:300}.nav-menu li a{font-weight:700}.custom-font{font-weight:300}</style>
+<script type="text/javascript">jQuery(document).ready(function($) {
+
+});</script>
+<!-- All in one Favicon 4.3 --><link rel="shortcut icon" href="http://blog.roblox.com/wp-content/uploads/2014/10/favicon.ico" />
+
+<!-- All in One SEO Pack 2.2.3.1 by Michael Torbert of Semper Fi Web Design[887,974] -->
+<meta name="description"  content="Demo of upcoming feature: Video thumbnails are 30-second YouTube clips that ROBLOX creators can integrate into their game's page on ROBLOX.com." />
+
+<meta name="keywords"  content="roblox, preroll, video, game, preview, video capture, youtube, thumbnail,game trailers,deep alpha,news,tech" />
+
+<link rel="canonical" href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/" />
+<!-- /all in one seo pack -->
+<meta name="generator" content="Powered by Visual Composer - drag and drop page builder for WordPress."/>
+<link href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet"></head>
+<body class="single single-post postid-6921 single-format-standard wolf voolium wolf-woocommerce wolf-mailchimp menu-transform has-hero hide-sidebar-phone fullwidth is-multi-author home-header-no-revslider wpb-js-composer js-comp-ver-4.1.2 vc_responsive">
+		<div id="top"></div><a id="top-arrow" class="scroll" href="#top"></a>
+		<div id="navbar-mobile-container">
+	<div id="navbar-mobile" class="navbar clearfix">
+		<span id="close-menu">&times;</span>
+		<nav id="site-navigation-primary-mobile" class="navigation main-navigation clearfix" role="navigation">
+			<div class="menu-main-navigation-container"><ul id="mobile-menu" class="nav-menu"><li id="menu-item-37921" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37921"><a href="http://corp.roblox.com" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com', 'Home']);" >Home</a></li>
+<li id="menu-item-37725" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37725"><a href="http://corp.roblox.com/about" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/about', 'About Us']);" >About Us</a></li>
+<li id="menu-item-37726" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37726"><a href="http://corp.roblox.com/fueled-by-roblox" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/fueled-by-roblox', 'You Make The Game']);" >You Make The Game</a></li>
+<li id="menu-item-37727" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37727"><a href="http://corp.roblox.com/careers" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/careers', 'Careers']);" >Careers</a></li>
+<li id="menu-item-37728" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-37728"><a href="http://corp.roblox.com/press" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/press', 'Press']);" >Press</a>
+<ul class="sub-menu">
+	<li id="menu-item-37729" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37729"><a href="http://corp.roblox.com/press" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/press', 'Recent News']);" >Recent News</a></li>
+	<li id="menu-item-37730" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37730"><a href="http://corp.roblox.com/metrics" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/metrics', 'Metrics']);" >Metrics</a></li>
+	<li id="menu-item-37731" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37731"><a href="http://corp.roblox.com/press-releases" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/press-releases', 'Releases']);" >Releases</a></li>
+	<li id="menu-item-37732" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37732"><a href="http://corp.roblox.com/press-kit" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/press-kit', 'Press Kit']);" >Press Kit</a></li>
+	<li id="menu-item-37733" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37733"><a href="http://corp.roblox.com/roblox-ios" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/roblox-ios', 'ROBLOX on iOS']);" >ROBLOX on iOS</a></li>
+	<li id="menu-item-37734" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37734"><a href="http://corp.roblox.com/roblox-android" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/roblox-android', 'ROBLOX on Android']);" >ROBLOX on Android</a></li>
+</ul>
+</li>
+<li id="menu-item-37735" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37735"><a href="http://corp.roblox.com/events-tours" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/events-tours', 'Events &amp; Tours']);" >Events &#038; Tours</a></li>
+<li id="menu-item-37922" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-37922"><a href="http://blog.roblox.com" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://blog.roblox.com', 'Blog']);" >Blog</a></li>
+<li id="menu-item-37736" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37736"><a href="http://corp.roblox.com/advertise" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/advertise', 'Advertise']);" >Advertise</a></li>
+<li id="menu-item-37737" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37737"><a href="http://corp.roblox.com/parents" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/parents', 'Parents']);" >Parents</a></li>
+<li id="menu-item-37738" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37738"><a href="http://corp.roblox.com/contact-us-3" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/contact-us-3', 'Contact Us']);" >Contact Us</a></li>
+<li id="menu-item-37953" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37953"><a href="http://www.roblox.com" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://www.roblox.com', 'ROBLOX.COM']);" >ROBLOX.COM</a></li>
+</ul></div>		</nav><!-- #site-navigation-primary -->
+	</div><!-- #navbar -->
+</div>
+<div id="page" class="hfeed site">
+
+			<div id="overlay"><div id="loader"><span class="theme-icon-spin theme-icon-spinner5"></span></div></div>
+		<div id="top-search-form"><form method="get" id="searchform" class="searchform" action="http://blog.roblox.com/" role="search">
+	<input type="search" class="field" autofocus name="s" value="" id="s" placeholder="Search &hellip;" />
+	<input type="submit" class="submit" id="searchsubmit" value="Search" />
+</form></div>	<header id="masthead" class="site-header clearfix" role="banner">
+				<div id="hello-bar">
+			<div class="wrap">
+				<div id="logo-container"><div id="logo">
+			<a href="http://blog.roblox.com/" rel="home">
+				<img src="http://blog.roblox.com/wp-content/uploads/2014/10/rblx3.png" alt="ROBLOX Blog">
+			</a>
+			</div></div>				
+				<h3 id="menu-toggle"></h3>
+									<h3 id="search-toggle"></h3>
+								<div id="navbar-container">
+	<div id="navbar" class="navbar clearfix">
+		<nav id="site-navigation-primary" class="navigation main-navigation clearfix" role="navigation">
+			<div class="menu-main-navigation-container"><ul id="main-menu" class="nav-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37921"><a href="http://corp.roblox.com" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com', 'Home']);" >Home</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37725"><a href="http://corp.roblox.com/about" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/about', 'About Us']);" >About Us</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37726"><a href="http://corp.roblox.com/fueled-by-roblox" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/fueled-by-roblox', 'You Make The Game']);" >You Make The Game</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37727"><a href="http://corp.roblox.com/careers" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/careers', 'Careers']);" >Careers</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-37728"><a href="http://corp.roblox.com/press" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/press', 'Press']);" >Press</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37729"><a href="http://corp.roblox.com/press" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/press', 'Recent News']);" >Recent News</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37730"><a href="http://corp.roblox.com/metrics" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/metrics', 'Metrics']);" >Metrics</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37731"><a href="http://corp.roblox.com/press-releases" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/press-releases', 'Releases']);" >Releases</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37732"><a href="http://corp.roblox.com/press-kit" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/press-kit', 'Press Kit']);" >Press Kit</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37733"><a href="http://corp.roblox.com/roblox-ios" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/roblox-ios', 'ROBLOX on iOS']);" >ROBLOX on iOS</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37734"><a href="http://corp.roblox.com/roblox-android" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/roblox-android', 'ROBLOX on Android']);" >ROBLOX on Android</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37735"><a href="http://corp.roblox.com/events-tours" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/events-tours', 'Events &amp; Tours']);" >Events &#038; Tours</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-37922"><a href="http://blog.roblox.com" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://blog.roblox.com', 'Blog']);" >Blog</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37736"><a href="http://corp.roblox.com/advertise" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/advertise', 'Advertise']);" >Advertise</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37737"><a href="http://corp.roblox.com/parents" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/parents', 'Parents']);" >Parents</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37738"><a href="http://corp.roblox.com/contact-us-3" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://corp.roblox.com/contact-us-3', 'Contact Us']);" >Contact Us</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37953"><a href="http://www.roblox.com" onclick="_gaq.push(['_trackEvent', 'outbound-widget-int', 'http://www.roblox.com', 'ROBLOX.COM']);" >ROBLOX.COM</a></li>
+</ul></div>		</nav><!-- #site-navigation-primary -->
+	</div><!-- #navbar -->
+</div><!-- #navbar-container -->			</div>
+		</div>
+		<a href="#main" id="scroll-down" class="scroll"></a>
+				
+		
+
+<header class="page-header"><h1 class='page-title'>Tech Demo: Video Thumbnails</h1></header>	</header><!-- #masthead -->
+	
+		<section id="main" class="site-main clearfix">
+		<div class="site-wrapper wrap">
+			<div id="primary" class="content-area">
+		<main id="content" class="site-content clearfix" role="main">
+									<article id="post-6921" class="post-6921 post type-post status-publish format-standard has-post-thumbnail hentry category-deep-alpha category-news category-tech tag-game-trailers has-media has-thumbnail">
+				
+				<header class="entry-header">
+					
+					<img width="719" height="462" src="http://blog.roblox.com/wp-content/uploads/2012/01/gamePageWithVideo.jpg" class="attachment-full wp-post-image" alt="Video and Image Gallery on Game Page" />					
+					<h1>Tech Demo: Video Thumbnails</h1>
+				
+					<div class="entry-meta">
+						<span class="date"><a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/" title="Permalink to Tech Demo: Video Thumbnails" rel="bookmark"><time class="entry-date" datetime="2012-01-26T17:16:54+00:00">January 26, 2012</time></a></span><span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/roblotim/" title="View all posts by Tim Brown" rel="author">Tim Brown</a></span><span class="categories-links"><a href="http://blog.roblox.com/category/news/deep-alpha/" rel="category tag">Deep Alpha</a>, <a href="http://blog.roblox.com/category/news/" rel="category tag">News</a>, <a href="http://blog.roblox.com/category/tech/" rel="category tag">Tech</a></span><span class="tags-links"><a href="http://blog.roblox.com/tag/game-trailers/" rel="tag">game trailers</a></span>																	</div>
+				</header>
+
+				<div class="entry-content">
+					<p><em><a href="http://community.roblox.com/wp-content/uploads/2012/01/gamePageWithVideo.jpg" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://community.roblox.com/wp-content/uploads/2012/01/gamePageWithVideo.jpg', '']);"  rel="lightbox[6921]" title="Video and Image Gallery on Game Page"><img class="alignleft size-medium wp-image-6929" style="margin-left: 3px; margin-right: 8px;" title="Video and Image Gallery on Game Page" src="http://community.roblox.com/wp-content/uploads/2012/01/gamePageWithVideo-300x192.jpg" alt="Video and Image Gallery on Game Page" width="243" height="156" /></a>Tim Brown&#8217;s <a href="http://community.roblox.com/archives/6751" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://community.roblox.com/archives/6751', 'Hack Week']);" >Hack Week</a> project would give ROBLOX developers a powerful tool for engaging players. </em></p>
+<p>ROBLOX is about user-created content, and our users have created a lot of content &#8212; so much that you’d be hard-pressed to experience all of it in a lifetime. ROBLOX players need to be able to get to the good stuff, <em>fast</em>.<span id="more-6921"></span></p>
+<p>Video thumbnails are 30-second YouTube clips that ROBLOX creators can integrate into their game&#8217;s page on ROBLOX.com. They serve two key purposes: Let creators better showcase their content using video clips, and let players preview content with a minimal time investment. Video thumbnails encourage play and make ROBLOX.com’s game pages richer &#8212; like those of some other digital distribution platforms (e.g., <a href="http://store.steampowered.com/" onclick="_gaq.push(['_trackEvent', 'outbound-article', 'http://store.steampowered.com/', 'Steam']);"  target="_blank">Steam</a> or <a href="http://www.gamefly.com/download-games/?fromd2d=1" onclick="_gaq.push(['_trackEvent', 'outbound-article', 'http://www.gamefly.com/download-games/?fromd2d=1', 'Direct2Drive/GameFly']);"  target="_blank">Direct2Drive/GameFly</a>).</p>
+<p style="text-align: center;"><img class="aligncenter size-full wp-image-6927" title="Gallery Upload Interface" src="http://community.roblox.com/wp-content/uploads/2012/01/video_upload-sized.png" alt="Gallery Upload Interface" width="471" height="734" /></p>
+<p style="text-align: left;">Users would simply record a video using ROBLOX’s built-in capture tool, upload it straight to YouTube and provide the YouTube URL. Video thumbnails would need to be moderated (and moderation takes manpower), so video thumbnails would require a small chunk of ROBUX to post.</p>
+<p>Video thumbnails would open the door to more video integration on ROBLOX.com. Stay tuned because this potential feature barely scratches the surface of what’s possible with video.</p>
+														</div>
+				
+						<div class="share-box clearfix">
+			<div class="share-box-inner clearfix">
+				<div class="share-box-title">
+					<span class="share-title">Share</span>
+				</div>
+				<div class="share-box-icons">
+										<a data-popup="true" data-width="580" data-height="320" href="http://www.facebook.com/sharer.php?u=http%3A%2F%2Fblog.roblox.com%2F2012%2F01%2Ftech-demo-video-thumbnails%2F&amp;t=Tech+Demo%3A+Video+Thumbnails" class="theme-icon-facebook share-link" title="Share on Facebook"></a>
+															<a data-popup="true" href="http://twitter.com/home?status=Tech+Demo%3A+Video+Thumbnails - http%3A%2F%2Fblog.roblox.com%2F2012%2F01%2Ftech-demo-video-thumbnails%2F" class="theme-icon-twitter share-link" title="Share on Twitter"></a>
+																				<a data-popup="true" data-height="500" href="https://plus.google.com/share?url=http%3A%2F%2Fblog.roblox.com%2F2012%2F01%2Ftech-demo-video-thumbnails%2F" class="theme-icon-googleplus share-link" title="Share on Google plus"></a>
+																									<a data-popup="true" data-height="380" href="http://www.linkedin.com/shareArticle?mini=true&amp;url=http%3A%2F%2Fblog.roblox.com%2F2012%2F01%2Ftech-demo-video-thumbnails%2F&amp;title=Tech+Demo%3A+Video+Thumbnails" class="theme-icon-linkedin share-link" title="Share on Linkedin"></a>
+														</div>
+			</div>
+		</div>
+		<div class="author-info clearfix">
+	<div class="author-avatar col-2 alpha">
+		<img alt='' src='http://0.gravatar.com/avatar/2327ac8824e94fc92cba072c27d6140b?s=80&amp;d=http%3A%2F%2F0.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D80&amp;r=G' class='avatar avatar-80 photo' height='80' width='80' />			</div><!-- .author-avatar -->
+	<div class="author-description col-10 omega">
+		<h5>About Tim Brown</h5>
+		<p>
+			Web Team Lead at ROBLOX. @timothybrownsf			<a class="author-link" href="http://blog.roblox.com/author/roblotim/" rel="author">
+				View all posts by Tim Brown <span class="meta-nav">&rarr;</span>			</a>
+		</p>
+	</div><!-- .author-description -->
+</div><!-- .author-info -->						<nav class="navigation post-navigation" role="navigation">
+			<div class="nav-links clearfix">
+
+				<a href="http://blog.roblox.com/2012/01/expanded-browser-compatibility/" rel="prev"></a>				<a href="http://blog.roblox.com/2012/01/the-dream-of-lego-universe-and-its-subsequent-shutdown/" rel="next"></a>
+			</div><!-- .nav-links -->
+		</nav><!-- .navigation -->
+						
+				
+<div id="comments" class="comments-area">
+
+			<h2 class="comments-title">
+			171 thoughts on &ldquo;<span>Tech Demo: Video Thumbnails</span>&rdquo;		</h2>
+
+		<ol class="comment-list">
+						<li id="li-comment-67723">
+				<article id="comment-67723" class="comment even thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">MTB56</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-67723"><time datetime="2012-03-28T16:03:02+00:00">March 28, 2012 at 4:03 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Guys, i know this is ultra-epic,but that has a price tag. One video costs 1000 robux $_$</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-65595">
+				<article id="comment-65595" class="comment odd alt thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">pchoo1006</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-65595"><time datetime="2012-03-23T21:15:49+00:00">March 23, 2012 at 9:15 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>:O?</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-65229">
+				<article id="comment-65229" class="comment even thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Prehistoricman</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-65229"><time datetime="2012-03-23T13:29:40+00:00">March 23, 2012 at 1:29 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>That screenshot from Roblox is back in the old days! It was with the old style menu, old style tools and old style hints. Oh the good old days :D New days are good though. I almost left Roblox because of growing problems but now you guys are really making this awesome!</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-64065">
+				<article id="comment-64065" class="comment odd alt thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Jbug55</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-64065"><time datetime="2012-03-21T20:49:36+00:00">March 21, 2012 at 8:49 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Jaredvaldez4 is using it&#8230;</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-64064">
+				<article id="comment-64064" class="comment even thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">mollyman910</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-64064"><time datetime="2012-03-21T20:41:43+00:00">March 21, 2012 at 8:41 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Awesome!</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-64062">
+				<article id="comment-64062" class="comment odd alt thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Jbug55</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-64062"><time datetime="2012-03-21T20:39:31+00:00">March 21, 2012 at 8:39 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Umm&#8230;. People are using it. How do you use it&#8230;?<br />
+It looks like it is out if Player are already Using it.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-64059">
+				<article id="comment-64059" class="comment even thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Blackopstycoon</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-64059"><time datetime="2012-03-21T20:18:57+00:00">March 21, 2012 at 8:18 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Do you need a certain bc to do?</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-64058">
+				<article id="comment-64058" class="comment odd alt thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Blackopstycoon</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-64058"><time datetime="2012-03-21T20:16:37+00:00">March 21, 2012 at 8:16 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>How do you do the picture part?</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-61796">
+				<article id="comment-61796" class="comment even thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">rattyash</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-61796"><time datetime="2012-03-01T01:31:09+00:00">March 1, 2012 at 1:31 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>It will also help me show my base to others<br />
+While in edit mode So i can get an over view</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-61794">
+				<article id="comment-61794" class="comment odd alt thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">rattyash</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-61794"><time datetime="2012-03-01T01:26:05+00:00">March 1, 2012 at 1:26 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Too brilliant&#8230;But what if some one puts in a diffrent vid?</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			<ol class="children">
+			<li id="li-comment-62054">
+				<article id="comment-62054" class="comment even depth-2">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">currydude</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-62054"><time datetime="2012-03-04T00:01:04+00:00">March 4, 2012 at 12:01 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>That&#8217;s the reason behind the video moderation&#8230;</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+			<li id="li-comment-60812">
+				<article id="comment-60812" class="comment odd alt thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/e86519d06cd57f390c535b5c34f04062?s=80&amp;d=http%3A%2F%2F0.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D80&amp;r=G' class='avatar avatar-80 photo' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn"><a href='http://sportslifemagazine.com/nascar%e2%80%99s-kerry-tharp-wins' rel='external nofollow' class='url'>Sabina</a></cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-60812"><time datetime="2012-02-18T19:32:37+00:00">February 18, 2012 at 7:32 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Thanks for making the effort to explain the terminlogy to the starters!</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-60473">
+				<article id="comment-60473" class="comment even thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">dayday246</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-60473"><time datetime="2012-02-15T12:41:12+00:00">February 15, 2012 at 12:41 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>AWESOME</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-60451">
+				<article id="comment-60451" class="comment odd alt thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Overlord3605988</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-60451"><time datetime="2012-02-15T01:59:51+00:00">February 15, 2012 at 1:59 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>When is this out?</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-59987">
+				<article id="comment-59987" class="comment even thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://1.gravatar.com/avatar/3f8a6e950fe25bd3d3c2adbd373f7d82?s=80&amp;d=http%3A%2F%2F1.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D80&amp;r=G' class='avatar avatar-80 photo' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn"><a href='http://www.roblox.com' rel='external nofollow' class='url'>halocammando</a></cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59987"><time datetime="2012-02-09T23:17:50+00:00">February 9, 2012 at 11:17 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>I support entirely.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			<ol class="children">
+			<li id="li-comment-60410">
+				<article id="comment-60410" class="comment odd alt depth-2">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Anonymous</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-60410"><time datetime="2012-02-14T14:38:26+00:00">February 14, 2012 at 2:38 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Me too, seems like a great idea.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			<ol class="children">
+			<li id="li-comment-60447">
+				<article id="comment-60447" class="comment even depth-3">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">halocammando</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-60447"><time datetime="2012-02-15T00:04:55+00:00">February 15, 2012 at 12:04 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>If this doesn&#8217;t happen, the Trade System should come out.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+			<li id="li-comment-59665">
+				<article id="comment-59665" class="comment odd alt thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">shadownova62</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59665"><time datetime="2012-02-07T13:07:22+00:00">February 7, 2012 at 1:07 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>I can&#8217;t wait until it&#8217;s released! I could really use this to make my places more attracting.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			<ol class="children">
+			<li id="li-comment-59861">
+				<article id="comment-59861" class="comment even depth-2">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">AgentJazzyJ</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59861"><time datetime="2012-02-08T14:45:22+00:00">February 8, 2012 at 2:45 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Agreed. Lets see how this can be used with Clans and Guilds.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			<ol class="children">
+			<li id="li-comment-60256">
+				<article id="comment-60256" class="comment odd alt depth-3">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/a9631a10916d648e9ab2b561e72bd78d?s=80&amp;d=http%3A%2F%2F0.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D80&amp;r=G' class='avatar avatar-80 photo' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">eTitanic</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-60256"><time datetime="2012-02-13T10:20:54+00:00">February 13, 2012 at 10:20 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Yeah&#8230;</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+			<li id="li-comment-59658">
+				<article id="comment-59658" class="comment even thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">pinkmetro32~~hockeykid32</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59658"><time datetime="2012-02-07T11:35:22+00:00">February 7, 2012 at 11:35 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Epic!</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-59520">
+				<article id="comment-59520" class="comment odd alt thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Mythic</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59520"><time datetime="2012-02-06T06:36:24+00:00">February 6, 2012 at 6:36 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>I&#8217;m quite excited to try this!</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-59519">
+				<article id="comment-59519" class="comment even thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Mythic</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59519"><time datetime="2012-02-06T06:35:23+00:00">February 6, 2012 at 6:35 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>This will be a great addition to the ROBLOX Community.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-59475">
+				<article id="comment-59475" class="comment odd alt thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">tootyman3</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59475"><time datetime="2012-02-05T16:53:36+00:00">February 5, 2012 at 4:53 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>I can use this for one of my horror games, in which your in a black room, and suddenly a spectre comes and goes.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-59474">
+				<article id="comment-59474" class="comment even thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">ROBLOX Name: RCTgo</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59474"><time datetime="2012-02-05T16:50:31+00:00">February 5, 2012 at 4:50 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>I definitely agree with this. For this is a great way for me to show a brief look-over of my creations in the group RAA. I would really enjoy having this update on ROBLOX.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-59423">
+				<article id="comment-59423" class="comment odd alt thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">ArtOfSing</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59423"><time datetime="2012-02-05T11:37:53+00:00">February 5, 2012 at 11:37 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Well, I think it&#8217;s great but it should make more sense if it could be a vid that you take while playing it so you don&#8217;t need to put it on youtube and all that stuff.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-59381">
+				<article id="comment-59381" class="comment even thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">SayThatAgain</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59381"><time datetime="2012-02-05T07:29:40+00:00">February 5, 2012 at 7:29 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Yes!!!! :D</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-59300">
+				<article id="comment-59300" class="comment odd alt thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Candymaniac</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59300"><time datetime="2012-02-04T19:01:57+00:00">February 4, 2012 at 7:01 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Amazing Idea, then we could showcase sneak peaks of the game! This could be more effective in luring the players in, lol.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-59250">
+				<article id="comment-59250" class="comment even thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Yourfavoriteuser</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59250"><time datetime="2012-02-04T13:32:12+00:00">February 4, 2012 at 1:32 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Good idea though.</p>
+<p>But I have a concern; what if somebody can edit the video into something that is totally false than the actual place or something that is not Roblox?</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			<ol class="children">
+			<li id="li-comment-59566">
+				<article id="comment-59566" class="comment odd alt depth-2">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Qwertygiy</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59566"><time datetime="2012-02-06T14:50:10+00:00">February 6, 2012 at 2:50 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Moderation. Read the bottom of the post. They will be moderating them.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+			<li id="li-comment-59189">
+				<article id="comment-59189" class="comment even thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Aero426</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59189"><time datetime="2012-02-04T07:00:35+00:00">February 4, 2012 at 7:00 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Awesome.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-59164">
+				<article id="comment-59164" class="comment odd alt thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">DOOMILES</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59164"><time datetime="2012-02-04T04:30:15+00:00">February 4, 2012 at 4:30 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Awesome! But how do we get videos of our places?</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			<ol class="children">
+			<li id="li-comment-59521">
+				<article id="comment-59521" class="comment even depth-2">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">UrbanMadness</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59521"><time datetime="2012-02-06T07:04:15+00:00">February 6, 2012 at 7:04 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>There&#8217;s an in-game camera.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+			<li id="li-comment-59089">
+				<article id="comment-59089" class="comment odd alt thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">charleypuppy</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59089"><time datetime="2012-02-03T18:00:59+00:00">February 3, 2012 at 6:00 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>I really like this idea. I support.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-58923">
+				<article id="comment-58923" class="comment even thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">OboeDude1999</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-58923"><time datetime="2012-02-02T19:50:12+00:00">February 2, 2012 at 7:50 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>But isn&#8217;t anyone worried that someone might post a false advertisement? Even if someone commented this, the creator could just shut off comments!</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			<ol class="children">
+			<li id="li-comment-59051">
+				<article id="comment-59051" class="comment odd alt depth-2">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">AnthonyJF</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-59051"><time datetime="2012-02-03T15:07:02+00:00">February 3, 2012 at 3:07 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Agreed, but its a really good thing thou.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+			<li id="li-comment-57153">
+				<article id="comment-57153" class="comment even thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Strike10555</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-57153"><time datetime="2012-02-02T09:07:04+00:00">February 2, 2012 at 9:07 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Teaser trailers! :3</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-57136">
+				<article id="comment-57136" class="comment odd alt thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">OpalCheez</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-57136"><time datetime="2012-02-02T04:11:43+00:00">February 2, 2012 at 4:11 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>This idea and the others will set the robloxians to work, and I love to see when great places are built.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-57076">
+				<article id="comment-57076" class="comment even thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">AlexS08</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-57076"><time datetime="2012-02-01T16:46:19+00:00">February 1, 2012 at 4:46 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>I can&#8217;t wait for this feature!</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56992">
+				<article id="comment-56992" class="comment odd alt thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">guy2307</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56992"><time datetime="2012-02-01T09:58:29+00:00">February 1, 2012 at 9:58 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Dude this is EPIC</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56969">
+				<article id="comment-56969" class="comment even thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Notunknown</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56969"><time datetime="2012-02-01T07:53:03+00:00">February 1, 2012 at 7:53 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>It looks OK but it may not be something I will want to use. I would like edited videos, where parts can be deleted/changed around and otherwise modified (text added, fading, screen effects, etc)</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56931">
+				<article id="comment-56931" class="comment odd alt thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Mordredus</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56931"><time datetime="2012-02-01T03:29:16+00:00">February 1, 2012 at 3:29 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Yes, this is a great idea!</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56895">
+				<article id="comment-56895" class="comment even thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">1dev2</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56895"><time datetime="2012-01-31T20:36:50+00:00">January 31, 2012 at 8:36 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Sorry I don&#8217;t think it posted but yeah Pieperson50 I&#8217;m asking cloner3684 for a video for my game for 100,000 R$ he&#8217;s the best at his effects, gotta love that guy!</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			<ol class="children">
+			<li id="li-comment-57092">
+				<article id="comment-57092" class="comment odd alt depth-2">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">cloner3684</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-57092"><time datetime="2012-02-01T17:58:11+00:00">February 1, 2012 at 5:58 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Thanks man for the 100K :3 i&#8217;ll keep making the videos.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+			<li id="li-comment-56874">
+				<article id="comment-56874" class="comment even thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">TheGamer101</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56874"><time datetime="2012-01-31T19:22:47+00:00">January 31, 2012 at 7:22 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>I think it&#8217;s a great idea!  I think it will set other people&#8217;s places (and my own :P) to the next level!  I cannot wait until people can get a sneak-peek on my new game: Ages of Roblox.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56848">
+				<article id="comment-56848" class="comment odd alt thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">anon</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56848"><time datetime="2012-01-31T18:23:03+00:00">January 31, 2012 at 6:23 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Longer the video = more you have to pay<br />
+gewd?</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56840">
+				<article id="comment-56840" class="comment even thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">captain199</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56840"><time datetime="2012-01-31T18:06:47+00:00">January 31, 2012 at 6:06 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>THIS IS COOL!!!</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56786">
+				<article id="comment-56786" class="comment odd alt thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">SecretAgentWolf</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56786"><time datetime="2012-01-31T16:39:48+00:00">January 31, 2012 at 4:39 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Who else sees some clan propaganda coming out of his?</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56723">
+				<article id="comment-56723" class="comment even thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">shrimpoop</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56723"><time datetime="2012-01-31T15:30:41+00:00">January 31, 2012 at 3:30 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>I agree with iResentment.  Roblox need to hire!  Still, the idea intrigues me.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56713">
+				<article id="comment-56713" class="comment odd alt thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">TheEpicGum</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56713"><time datetime="2012-01-31T13:53:43+00:00">January 31, 2012 at 1:53 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Well, Hack Week is making me wanna play ROBLOX more and more! Rating: 10/10 stars. THUMBS UP, ROBLOX!</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56697">
+				<article id="comment-56697" class="comment even thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">SackOpotatoes</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56697"><time datetime="2012-01-31T08:09:30+00:00">January 31, 2012 at 8:09 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Good idea, too much time usage. Think about it, 200+ people are editing their places even as this was typed, and when they are all finished, they&#8217;ll all send video requests, this would cause cha0s.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56692">
+				<article id="comment-56692" class="comment odd alt thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Dog456pop248</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56692"><time datetime="2012-01-31T06:15:49+00:00">January 31, 2012 at 6:15 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Do we have to capture it with the ROBLOX video capture? Becuase it doesn&#8217;t have an ajuastable resolution.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56676">
+				<article id="comment-56676" class="comment even thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">kirby4759</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56676"><time datetime="2012-01-31T03:11:22+00:00">January 31, 2012 at 3:11 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>This is a great idea!!!!!! Can&#8217;t wait until it&#8217;s there!!! It gives The visitor a Sneak Peak!! :D</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56667">
+				<article id="comment-56667" class="comment odd alt thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Goopop1</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56667"><time datetime="2012-01-30T19:05:06+00:00">January 30, 2012 at 7:05 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Amazing! when will this be put in?</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56665">
+				<article id="comment-56665" class="comment even thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Eternalfireeater</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56665"><time datetime="2012-01-30T17:50:53+00:00">January 30, 2012 at 5:50 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Epic idea. But how much would it cost?</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56657">
+				<article id="comment-56657" class="comment odd alt thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">toon2</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56657"><time datetime="2012-01-30T17:26:15+00:00">January 30, 2012 at 5:26 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Everything in Hack Week could really help me with RoWorld. This helps me by allowing me to show players what is in RoWorld by allowing them to explore without going to RoWorld itself. In response to all of the comments against this idea, I think that there should be either A) A large Robux payment of R$100-200 for a video to be uploaded and/or B) BC only. That&#8217;d make moderation much easier.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			<ol class="children">
+			<li id="li-comment-56696">
+				<article id="comment-56696" class="comment even depth-2">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Jacobarnold</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56696"><time datetime="2012-01-31T08:06:03+00:00">January 31, 2012 at 8:06 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>They Have not made an update for everybody in a while, this feature, just like decals, T-shirt uploading, and fourm posting, should be for everyone. Besides it would really boost a player&#8217;s ability to to play higher quality places!</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+			<li id="li-comment-56652">
+				<article id="comment-56652" class="comment odd alt thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Pieperson50</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56652"><time datetime="2012-01-30T16:06:55+00:00">January 30, 2012 at 4:06 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>The thing is, ROBLOX will be filtering the videos you put on on your game page for example: If you don&#8217;t have a video related to your game you will be filtered and possibly banned from ROBLOX. My best friend and I &#8220;cloner3684&#8243; have been working on making the idea of being the first to create a creative video with animations and special effects! might be on one of my games so keep checking my games out so when they do release this feature to the website I will be uploading them.</p>
+<p>Thanks,<br />
+cloner3684!</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			<ol class="children">
+			<li id="li-comment-56834">
+				<article id="comment-56834" class="comment even depth-2">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">AlexS08</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56834"><time datetime="2012-01-31T17:48:11+00:00">January 31, 2012 at 5:48 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Good point! I like you, I even like your games!</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			<ol class="children">
+			<li id="li-comment-56891">
+				<article id="comment-56891" class="comment odd alt depth-3">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Pieperson50</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56891"><time datetime="2012-01-31T20:27:52+00:00">January 31, 2012 at 8:27 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Thank you Alex :)</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-57075">
+				<article id="comment-57075" class="comment even depth-3">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">AlexS08</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-57075"><time datetime="2012-02-01T16:45:45+00:00">February 1, 2012 at 4:45 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Your welcome! I hope I can see you on a game sometime</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+			<li id="li-comment-56650">
+				<article id="comment-56650" class="comment odd alt thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Dashingplayers808</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56650"><time datetime="2012-01-30T15:41:06+00:00">January 30, 2012 at 3:41 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Awesome idea, Can&#8217;t wait for it to come out. The only thing is, What if we don&#8217;t have UTube Accounts?</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			<ol class="children">
+			<li id="li-comment-56659">
+				<article id="comment-56659" class="comment even depth-2">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">VideoGameScientist</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56659"><time datetime="2012-01-30T17:38:02+00:00">January 30, 2012 at 5:38 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>It says Choose File&#8230; I think you can upload pictures.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+</ol><!-- .children -->
+</li><!-- #comment-## -->
+			<li id="li-comment-56636">
+				<article id="comment-56636" class="comment odd alt thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">superswordkirby</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56636"><time datetime="2012-01-30T11:15:49+00:00">January 30, 2012 at 11:15 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Great Idea!!</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56628">
+				<article id="comment-56628" class="comment even thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Sparttan</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56628"><time datetime="2012-01-30T08:44:02+00:00">January 30, 2012 at 8:44 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>With this new opportunity I&#8217;ll no longer need to find the &#8220;perfect&#8221; caption for each place. :D</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56626">
+				<article id="comment-56626" class="comment odd alt thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Does it have to be a YouTube URL?</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56626"><time datetime="2012-01-30T08:15:25+00:00">January 30, 2012 at 8:15 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Does the URLs have to be YouTube? Or can we share it directly from ROBLOX?</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56614">
+				<article id="comment-56614" class="comment even thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Darkjedi252</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56614"><time datetime="2012-01-30T04:53:12+00:00">January 30, 2012 at 4:53 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>This will be a great update. It will be able to have a main idea of the place without joining it. The only discouraging thing is that you need to pay robux for it, but again, they&#8217;re a sort of a new feature and BC Members should be able to test them first.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56606">
+				<article id="comment-56606" class="comment odd alt thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">cullenliam333</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56606"><time datetime="2012-01-30T00:15:48+00:00">January 30, 2012 at 12:15 am</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>If you don&#8217;t have to do a direct upload, then it would be great for making intros for non-scripters like me. </p>
+<p>But y&#8217;know, intros with like a story?</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56582">
+				<article id="comment-56582" class="comment even thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">Markedzantaclaws</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56582"><time datetime="2012-01-29T16:29:53+00:00">January 29, 2012 at 4:29 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Great Idea</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56576">
+				<article id="comment-56576" class="comment odd alt thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">ObsoleteCoolGuy</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56576"><time datetime="2012-01-29T15:31:26+00:00">January 29, 2012 at 3:31 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Great idea!</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56571">
+				<article id="comment-56571" class="comment even thread-even depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">TheGamerTest</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56571"><time datetime="2012-01-29T14:25:00+00:00">January 29, 2012 at 2:25 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Wow, this would be a really good update. I hope you are gonna check this out ROBLOX team.</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+			<li id="li-comment-56558">
+				<article id="comment-56558" class="comment odd alt thread-odd thread-alt depth-1">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=80' class='avatar avatar-80 photo avatar-default' height='80' width='80' />					</div><!-- .comment-author -->
+
+					<header class="comment-meta">
+						<cite class="fn">atomic200sheep</cite>
+							<a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-2/#comment-56558"><time datetime="2012-01-29T12:11:43+00:00">January 29, 2012 at 12:11 pm</time></a>					</header><!-- .comment-meta -->
+
+					<div class="comment-content">
+												<p>Genuinely fantastic idea! I&#8217;m hoping adding pictures and video&#8217;s to your general character profile is the next thing; then advertising; then the forums! I&#8217;m getting a little carried away&#8230;</p>
+					</div><!-- .comment-content -->
+
+					<div class="reply">
+											</div><!-- .reply -->
+				</article><!-- #comment-## -->
+			</li><!-- #comment-## -->
+		</ol><!-- .comment-list -->
+
+				<nav class="navigation comment-navigation clearfix" role="navigation">
+			<div class="previous"><a href="http://blog.roblox.com/2012/01/tech-demo-video-thumbnails/comment-page-1/#comments" >&larr; Older Comments</a></div>
+			<div class="next"></div>
+		</nav>
+		
+				<p class="no-comments">Comments are closed.</p>
+		
+	
+			
+</div><!-- #comments -->				
+			</article><!-- article.post -->
+				</main><!-- main#content .site-content-->
+	</div><!-- #primary .content-area -->
+				</div><!-- .site-wrapper -->
+	</section><!-- section#main -->
+			<section id="bottom-holder" class="container">
+			<div class="wrap"><div class="wpb_row vc_row-fluid">
+	<div class="vc_span3 wpb_column column_container">
+		<div class="wpb_wrapper">
+			
+	<div class="wpb_text_column wpb_content_element">
+		<div class="wpb_wrapper">
+			<p><a href="http://blog.roblox.com/2014/02/how-to-stream-your-roblox-gameplay-to-twitch/" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/2014/02/how-to-stream-your-roblox-gameplay-to-twitch/', '']);" ><img class="aligncenter size-full wp-image-4917" src="http://blog.roblox.com/wp-content/uploads/2014/10/stream.png" alt="" width="305" height="132" /></a></p>
+
+		</div> 
+	</div> 
+		</div> 
+	</div> 
+
+	<div class="vc_span3 wpb_column column_container">
+		<div class="wpb_wrapper">
+			
+	<div class="wpb_text_column wpb_content_element">
+		<div class="wpb_wrapper">
+			<p><a href="http://www.zazzle.com/ROBLOXshop?rf=238242093693973513" onclick="_gaq.push(['_trackEvent', 'outbound-article', 'http://www.zazzle.com/ROBLOXshop?rf=238242093693973513', '']);"  target="blank"><img class="aligncenter size-full wp-image-4918" src="http://blog.roblox.com/wp-content/uploads/2014/11/roblox_zazzle_store.png" alt="" width="305" height="132" /></a></p>
+
+		</div> 
+	</div> 
+		</div> 
+	</div> 
+
+	<div class="vc_span3 wpb_column column_container">
+		<div class="wpb_wrapper">
+			
+	<div class="wpb_text_column wpb_content_element">
+		<div class="wpb_wrapper">
+			<p><a href="http://blog.roblox.com/blog-mailing-list-signup-form/" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/blog-mailing-list-signup-form/', '']);" ><img class="aligncenter size-full wp-image-4919" src="http://blog.roblox.com/wp-content/uploads/2014/10/email.png" alt="" width="305" height="132" /></a></p>
+
+		</div> 
+	</div> 
+		</div> 
+	</div> 
+
+	<div class="vc_span3 wpb_column column_container">
+		<div class="wpb_wrapper">
+			
+	<div class="wpb_text_column wpb_content_element">
+		<div class="wpb_wrapper">
+			<p><a href="http://blog.roblox.com/fanart/" onclick="_gaq.push(['_trackEvent', 'outbound-article-int', 'http://blog.roblox.com/fanart/', '']);" ><img class="aligncenter size-full wp-image-4916" src="http://blog.roblox.com/wp-content/uploads/2014/10/fanart.png" alt="" width="305" height="132" /></a></p>
+
+		</div> 
+	</div> 
+		</div> 
+	</div> 
+</div>
+</div>
+		</section>
+			
+	<section class="container" id="social-icons-container"><div class="footer-socials wrap"><a href="https://www.facebook.com/ROBLOX" class="theme-icon-facebook" title="Facebook" target="_blank"></a><a href="https://twitter.com/ROBLOX" class="theme-icon-twitter" title="Twitter" target="_blank"></a><a href="https://www.linkedin.com/company/147977" class="theme-icon-linkedin" title="Linkedin" target="_blank"></a><a href="http://instagram.com/ROBLOX" class="theme-icon-instagram" title="Instagram" target="_blank"></a><a href="https://www.youtube.com/user/roblox" class="theme-icon-youtube" title="Youtube" target="_blank"></a><a href="https://plus.google.com/+roblox/posts" class="theme-icon-googleplus" title="Googleplus" target="_blank"></a><a href="http://www.twitch.tv/roblox" class="theme-icon-feed" title="Feed" target="_blank"></a></div></section>	<footer id="colophon" class="site-footer" role="contentinfo">
+		
+				
+				
+		<div class="site-infos">ROBLOX.com | Copyright © 2015 ROBLOX Corporation | All Rights Reserved</div>	</footer><!-- footer#colophon .site-footer -->
+	</div><!-- #page .hfeed .site -->
+
+<!-- Lightbox Plus Colorbox v2.7/1.5.9 - 2013.01.24 - Message: 0-->
+<script type="text/javascript">
+jQuery(document).ready(function($){
+  $("a[rel*=lightbox]").colorbox({speed:200,initialWidth:"300",initialHeight:"100",maxWidth:"100%",maxHeight:"100%",opacity:0.8,current:"(current) {current} (total) {total}",previous:"",next:"",close:"",scrolling:false,top:false,right:false});
+});
+</script>
+<link rel='stylesheet' id='js_composer_front-css'  href='http://blog.roblox.com/wp-content/plugins/js_composer/assets/css/js_composer_front.css?ver=4.1.2' type='text/css' media='all' />
+<link rel='stylesheet' id='js_composer_custom_css-css'  href='http://blog.roblox.com/wp-content/uploads/js_composer/custom.css?ver=4.1.2' type='text/css' media='screen' />
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/voolium/js/lib/jquery.parallax.min.js?ver=1.1.3'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/voolium/js/lib/jquery.flexslider.min.js?ver=2.2.2'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/voolium/js/lib/jquery.swipebox.min.js?ver=1.2.9'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var WolfThemeParams = {"headerPercent":"20","lightbox":"swipebox","videoLightbox":null,"breakPoint":"2800","ajaxUrl":"http:\/\/blog.roblox.com\/wp-admin\/admin-ajax.php","infiniteScrollMsg":"Loading more posts...","infiniteScrollEndMsg":"No more post to load","infiniteScrollEmptyLoad":"http:\/\/blog.roblox.com\/wp-content\/themes\/voolium\/images\/empty.gif","newsletterPlaceholder":"Your email"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/voolium/js/min/jquery.functions.min.js?ver=1.0.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/lightbox-plus/js/jquery.colorbox.1.5.9.js?ver=1.5.9'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/js_composer/assets/js/js_composer_front.js?ver=4.1.2'></script>
+</body>
+</html>

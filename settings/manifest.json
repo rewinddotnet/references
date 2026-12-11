@@ -1,0 +1,1174 @@
+{
+  "2014L-email-verification": {
+    "label": "December 4, 2014 My Account email-verification control witness",
+    "purpose": "Resolve visible Credentials controls for the unverified-email account variant. Source controls/copy only; no new application behavior or pixel claims.",
+    "preservedAt": "2026-10-13T11:09:40.892Z",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=4aEkQ8WjZr0",
+      "id": "4aEkQ8WjZr0",
+      "title": "Swetsoso Roblox's: I am how to verify email look and help me?",
+      "channel": "iiiSwet and Swetsoso Roblox",
+      "published": "2014-12-04T06:23:14-08:00",
+      "uploaded": "2014-12-04T06:23:14-08:00",
+      "publicationUtc": "2014-12-04T14:23:14.000Z",
+      "lengthSeconds": 190,
+      "nativeUrl": "https://web.roblox.com/my/account",
+      "dating": "December 4, 2014 watch publication/upload timestamps are inside the accepted December 2014–February 2015 product window. Recording date and original title/video edit history are unknown. This is earlier than the newly requested January–March research slice."
+    },
+    "observations": [
+      "The native page visibly shows Account Info and Credentials headings. At current83.906558 Notepad covers most Account Info; it does not cover Verify Email or the parent-email note.",
+      "At current98.906558 the lower Credentials section visibly shows Password: with masked value and Change Password, then Email address: with a masked address and Verify Email beside it. A blue Update control is below.",
+      "The email note reads: To update or add your parent's email address, please have your parent contact our Customer Service Department at info@roblox.com. It is an explicit parent-email account variant; it does not establish all-account eligibility.",
+      "The recording attempts to verify email but no native successful verification response is established by the preserved frames. A later desktop application window is unrelated and excluded."
+    ],
+    "mismatch": {
+      "file": "src/lib/eras/2015/generated/SettingsBody2015.svelte",
+      "lines": "579–581 (reviewed October 13, 2026)",
+      "description": "Current Settings Email address row renders only the masked UserEmail span; the visible native Verify Email control is absent. The maintained Settings template (references/settings/manifest.json#archive-notes/archive-settings-2015) likewise omits it.",
+      "recommendation": "Preserve the visible Verify Email control when representing the unverified-email variant. Rewind already stores emailVerified and has a local verification-mail service; wiring the control to the current signed-in account is a disclosed local adaptation, not recovery of the original handler. Keep it disabled with an explanatory title when local mail delivery is unavailable. Do not infer verified-account/13+ controls or repeat the parent-email note universally from this source. See the independent February 14, 2015 verified-account witness in ../2015F-credentials-video/manifest.json."
+    },
+    "limits": [
+      "The two frames show a parent-email/unverified account variant. No verified-email badge, Update Email button, 13+ editing flow, original verification tooltip/modal or native verification response is proven.",
+      "The source is a public user recording on web.roblox.com, not recovered server HTML/CSS or immutable December 2014 response bytes. Captured identity, address domain, values and balances are evidence, not fixtures.",
+      "Original browser extension inventory/effects and zoom are unknown. No obvious injected email control is apparent, but extension absence is not certified.",
+      "HyperCam watermark, Notepad overlays, desktop chrome, YouTube controls/recommendations and scaling are capture artifacts. Screenshot dimensions do not establish website CSS pixels, fonts, spacing, colors, hover or focus states.",
+      "Playback currentTime is observed rather than decoded mediaTime; no frame-exact seeking claim is made. Storyboards are original JPEG responses with approximate 2-second intervals and unreadable fine text.",
+      "No Profile Theme eligibility/menu or Billing control evidence is supplied. All archived HTML is inert; no original archived script is executed by Rewind."
+    ],
+    "records": [
+      {
+        "file": "4aEkQ8WjZr0-current98.png",
+        "role": "Paused full-browser video screenshot at observed currentTime 98.906558; unobscured native lower Credentials controls and parent-email note"
+      }
+    ]
+  },
+  "2014L-theme-extension": {
+    "purpose": "Preserve a period-linked third-party theme userscript to distinguish extension styling from original Roblox Settings presentation. This source is inert and is never executed by Rewind.",
+    "retrievedAt": "2026-10-13T08:19:09.305Z",
+    "source": {
+      "discussion": "https://devforum.roblox.com/t/10910.json",
+      "title": "[NEW-THEME] Change Colour Scheme [Navbar, Buttons, Links etc]",
+      "linkedPost": {
+        "id": 118807,
+        "number": 16,
+        "postedAt": "2014-12-05T15:59:01.000Z",
+        "updatedAt": "2015-10-25T21:44:44.351Z",
+        "version": 1,
+        "editReason": null,
+        "url": "https://devforum.roblox.com/t/10910/16",
+        "link": "https://pastebin.com/SbkxuxR2"
+      },
+      "creator": "FiniteReality (Tristan), as stated in the userscript header; forum attribution: digpoe",
+      "paste": "https://pastebin.com/SbkxuxR2",
+      "raw": "https://pastebin.com/raw/SbkxuxR2",
+      "reportedCreationDate": "December 4, 2014",
+      "reportedCreationDateMarkup": "Thursday 4th of December 2014 01:36:20 PM CDT",
+      "retrievedVersion": "1.3",
+      "revisionDate": null
+    },
+    "observations": [
+      "The December 5, 2014 post links a Tampermonkey userscript. Post 19 explains installing Tampermonkey, adding a script and pasting its code. These are third-party modifications, not shipped native theme controls.",
+      "Retrieved code overrides .tab-content, .tab-content-container, .tab-container+div>div and active-tab backgrounds; it also restyles shared primary/neutral/control/negative buttons and hover states.",
+      "Retrieved code changes .GrayDropdown button padding/menu placement, shared .content margins to 185px, page centering, navigation colors and geometry, profile content, advertisements and other shared layout.",
+      "No native Settings ProfileTheme eligibility, dropdown options, Billing membership states or cancellation flow are implemented by this retrieved script."
+    ],
+    "limitations": [
+      "The December 2014 link and Pastebin creation label establish period availability of this named script. They do not establish that the currently retrieved v1.3 bytes are identical to the December 2014 revision; Pastebin provides no modification timestamp here.",
+      "A targeted Wayback availability request returned HTTP 429; no in-window revision was recovered or claimed.",
+      "This source does not establish that any particular recording, including the January 11, 2015 Settings recording, installed or executed it. Extension effects in that recording remain unverified.",
+      "The .content margin value is not a Settings label width. Do not apply any of this third-party CSS to reconstruct native Roblox Settings.",
+      "The discussion contains proposals and custom mockups. Those images are not accepted as native controls; only the preserved link and installation explanation are used here."
+    ]
+  },
+  "2014M": {
+    "scope": "references/settings/2014M/",
+    "label": "2014M · authenticated account page acquisition donor from the Hamblox June 2014 cache",
+    "records": [
+      {
+        "key": "account-page",
+        "role": "Authenticated account settings page from the Hamblox June 2014 browser-cache export (labelled acquisition donor, not 2015 evidence)",
+        "requested": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/account.htm",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/account.htm",
+        "capture": "2014-06-20 (Chrome cache file timestamp)",
+        "file": "account.source.html",
+        "notes": [
+          "The page data attributes carry data-currentdateyear=\"2014\", month=\"6\", day=\"20\". The capture is a signed-in Chrome cache copy, not a Wayback capture.",
+          "Authenticated markers: #AuthenticatedUserName, UpdateAccountForm action /my/account/update and the account submenu."
+        ],
+        "status": "existing"
+      },
+      {
+        "key": "base-css",
+        "role": "Base stylesheet linked by the June 2014 account page",
+        "requested": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/main___82a9fabb05cc2b36f0de0796ac7c5066_m.css",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/main___82a9fabb05cc2b36f0de0796ac7c5066_m.css",
+        "capture": "2014-06-20 (Chrome cache file timestamp)",
+        "file": "main.source.css",
+        "notes": [
+          "The 2015 profile work already preserves the July 2015 base stylesheet (main___1d6124fe776f26313f033b6a2fc355a0_m.css) with verified hashes and mapped media. The composition uses that dated 2015 base, not these bytes; this record documents the donor page original pair."
+        ],
+        "status": "existing"
+      },
+      {
+        "key": "account-page-css",
+        "role": "Account-page stylesheet linked by the June 2014 account page (AccountPage.css content)",
+        "requested": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/page___162be3cbc8ff8a5afe3377c2bd101d17_m.css",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/page___162be3cbc8ff8a5afe3377c2bd101d17_m.css",
+        "capture": "2014-06-20 (Chrome cache file timestamp)",
+        "file": "account-page.source.css",
+        "notes": [
+          "No 2015 capture of this stylesheet was recovered; the account page body and its page stylesheet are used only as an explicitly disclosed cross-date donor. The redesign boundary between this page and the Angular 2017 My Settings page is undocumented, so this must not be presented as same-day 2015 parity."
+        ],
+        "status": "existing"
+      },
+      {
+        "key": "account-behavior",
+        "role": "Recovered account controller with unknown historical JavaScript revision (inert evidence; never executed)",
+        "requested": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/AccountMVC.js",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/AccountMVC.js",
+        "historicalLink": "/js/My/AccountMVC.js",
+        "historicalLinkType": "Unversioned URL in account.source.html; no immutable controller revision link is established",
+        "capture": "Unknown historical JavaScript revision; June 2014 controller identity is not established",
+        "retrievedAt": "2026-10-13T06:51:05.740Z",
+        "mirrorLastModified": "Tue, 10 Aug 2021 02:32:57 GMT",
+        "httpStatus": 200,
+        "contentType": "text/javascript",
+        "contentEncoding": "br",
+        "file": "AccountMVC.source.js",
+        "notes": [
+          "Restored unchanged from the October 2026 response retained in work/settings-theme-billing-next/account-mvc.source. Its hash matches the previously listed bytes; this establishes byte identity, not original revision or deployment date.",
+          "The mirror folder's June 2014 label, the donor HTML's June 20, 2014 date attributes and the mirror's August 2021 Last-Modified header do not establish when this unversioned controller was served. Last-Modified is mirror metadata, not an original Roblox response header or a known script edit date.",
+          "The donor HTML independently supplies the blurb title and classes; its linked stylesheet supplies gray italic hint styling. The recovered controller's focus/blur handlers, tab switching, validation and username-change behavior cannot be attributed to June 2014 or the December 2014-February 2015 window from these records.",
+          "The application reimplements tab switching and never executes this file. No UI correction follows from the recovered handler timing.",
+          "October 2026: its Roblox.ChangeUsername flow (form, verify, Buy Now confirmation, success and error dialogs) with the donor page's resources is the Change My Username reconstruction; the January 25, 2015 recording (../2015J-account-video) witnesses its Verified Email Required dialog in the window."
+        ],
+        "status": "existing"
+      },
+      {
+        "key": "add-email-behavior",
+        "role": "Change Email dialog controller loaded by the June 2014 account page (/js/AddEmail.js); inert evidence, never executed",
+        "requested": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/AddEmail.js",
+        "resolved": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/AddEmail.js",
+        "historicalLink": "/js/AddEmail.js",
+        "retrievedAt": "2026-10-16",
+        "httpStatus": 200,
+        "mirrorLastModified": "Tue, 10 Aug 2021 (mirror upload, not a historical date)",
+        "file": "AddEmail.source.js",
+        "notes": [
+          "Opens Change Email Address through GenericConfirmation: four validation messages, an Email Address: / Verify Password: table, blue Update and gray Cancel, not dismissable; success shows Email Address Changed / An email has been sent for verification. with OK only. Rewind's dialog follows it.",
+          "Its Processing image /images/Accounts/ProgressIndicator.gif (Wayback December 13, 2013) is byte-identical (sha256 31ad867f…) to the processing GIF already served, which is reused.",
+          "January 25 and February 14, 2015 recordings show the Change Email button that opens it; the open dialog is not recorded in the window. The parent-email mode is not used."
+        ]
+      },
+      {
+        "key": "change-username-reference",
+        "classification": "Generated independent reference; not an original capture",
+        "file": "change-username.reference.html",
+        "inputs": "The February 28, 2015 GenericConfirmation shell (references/badges/2015F/badges-20150228184340.source.html) filled as its controller does (btn-large classes, noImage, visible close link, shown footer) with AccountMVC.source.js's Change Username body markup and this page's Roblox.ChangeUsername resources.",
+        "usedBy": "tests/compare/specs/2015/settings-change-username.json"
+      }
+    ],
+    "gaps": [
+      "The HTML/CSS donor dates use cache timestamps and the HTML date attributes, not verified original server-response dates. The recovered controller mirror Last-Modified is recorded separately and does not date its original revision.",
+      "The donor page is the under-13 account variant (#Under13Birthday, parent-email block, data-userabove13=\"false\"), so older-account variants are not captured.",
+      "The 2014 page submenu, header, advertising iframe and hidden modals are 2014 chrome and are removed before composition; the 2015 frame supplies chrome."
+    ]
+  },
+  "2014M-change-password-video": {
+    "label": "2014M · Change Password and My Account in a recording made May 2, 2014 (uploaded July 9, 2014)",
+    "sources": [
+      {
+        "key": "account",
+        "video": "https://www.youtube.com/watch?v=0SsyemNOQlI",
+        "uploaded": "2014-07-09",
+        "file": "0SsyemNOQlI-70.png",
+        "at": "1:10",
+        "shows": "web.roblox.com/My/Account.aspx: Password ******** with a Change Password button."
+      },
+      {
+        "key": "change-password",
+        "video": "https://www.youtube.com/watch?v=0SsyemNOQlI",
+        "uploaded": "2014-07-09",
+        "file": "0SsyemNOQlI-125.png",
+        "at": "2:05",
+        "shows": "web.roblox.com/Login/ChangePassword.aspx, a page of its own: bold Change Your Password, red rule (6-20 characters, 2 digits, 4 letters, no spaces), right-aligned Password / New Password / Confirm New Password labels, Change Password and Cancel buttons."
+      },
+      {
+        "key": "mismatch",
+        "video": "https://www.youtube.com/watch?v=0SsyemNOQlI",
+        "uploaded": "2014-07-09",
+        "file": "0SsyemNOQlI-160.png",
+        "at": "2:40",
+        "shows": "The red message The Confirm New Password must match the New Password entry. under the fields, and red asterisks for empty fields."
+      }
+    ],
+    "notes": [
+      "Viewer: a signed-in free (non-Builders Club) account with an under-13 birthday, in Chrome; the green note is a Windows Sticky Note outside the browser. The taskbar clock reads 2/05/2014 (day-first locale). 594x360 is the highest stream YouTube serves.",
+      "Built into the 2014 theme (src/lib/components/ChangePassword.svelte); the red rule states Rewind's 12-128 character rule instead of 2014's. No success state is recorded.",
+      "November 16, 2026: 0SsyemNOQlI-70.png also shows My/Account.aspx as one page (Billing Settings above Account Settings, no tabs) on May 2, 2014, the page generation before the June 20, 2014 tabs (2013-2014-username-videos)."
+    ]
+  },
+  "2013-2014-username-videos": {
+    "label": "October 2013-May 2014 username-change and My Account recordings: the Change Username dialog's one generation and the My Account redesign between May 14 and June 20, 2014",
+    "preservedAt": "2026-11-16",
+    "method": "yt-dlp 2026.10.26 downloaded each video's best stream; ffmpeg 8.0 decoded one frame at the named second (-ss before -i, so the frame is the nearest decodable one at or after it). Frames are saved unchanged. Search: the owner's YouTube query 'how to change username roblox before:2015', then the task-phrased queries logged in references/site-pages/2015-search-log.md (November 16, 2026).",
+    "sources": [
+      {
+        "key": "blog-video",
+        "video": "https://www.youtube.com/watch?v=9B6cqDX1OUI",
+        "title": "ROBLOX - You Can Now Change Your Username!",
+        "channel": "draconfruit",
+        "uploaded": "2013-10-23T21:14:47Z",
+        "visibleDate": "The blog post's byline reads October 22, 2013; no clock is in frame.",
+        "viewer": "iipartyhat: 13+, R$ 3,064, an Outrageous Builders Club member ('Your membership expires in 103 days', Profile theme: Outrageous 2.0, the dark tiled Outrageous page background). Chrome-style status bar; the 854x442 stream shows no toolbar, so extensions and zoom cannot be read; no translation bar.",
+        "records": [
+          {
+            "file": "9B6cqDX1OUI-5.png",
+            "at": "0:05",
+            "shows": "ROBLOX's own blog post 'Tired of Your Username? Change It!' (blog.roblox.com, October 22, 2013): 'Each username change costs 1,000 ROBUX', the Account link, the green 'Change My Username' button, 'The menu will not let you go any further if your desired username is already taken', and its screenshot blog.roblox.com/wp-content/uploads/2013/10/ChangeUserName.png: Change Username with the round close button, 'Desired Username:' followed by a check mark once ABrandNewName is typed, '3-20 letters & numbers', Password:, blue 'Buy for R$ 1,000' and gray Cancel."
+          },
+          {
+            "file": "9B6cqDX1OUI-15.png",
+            "at": "0:15",
+            "shows": "www.roblox.com/My/Account.aspx as one page with no tabs: Billing Settings (membership days, Upgrade BC, billing questions line), then Account Settings with Username: and Change My Username."
+          }
+        ]
+      },
+      {
+        "key": "original-video",
+        "video": "https://www.youtube.com/watch?v=RTkp62ZhnEU",
+        "title": "[ORIGINAL] ROBLOX | Change Your Username",
+        "channel": "ROBLOX Reviews",
+        "uploaded": "2013-10-24T10:54:52Z",
+        "visibleDate": "None on screen.",
+        "viewer": "sillyboy09: 13+, R$ 484, Builders Club ('Your membership expires in 52 days'), verified aol.co.uk address. Chrome at 100% (no zoom icon), no extension icons beside the star, no translation bar. Screencast-O-Matic watermark.",
+        "records": [
+          {
+            "file": "RTkp62ZhnEU-11.png",
+            "at": "0:11",
+            "shows": "The same one-page My/Account.aspx: Billing Settings, Account Settings, Username: sillyboy09 with Change My Username, Birthday selects and the Privacy Mode note, Gender, Profile theme: ROBLOX 3.0, Password with Change Password, Email address with the green check Verified mark and Change Email, the newsletter checkbox, Account Connect with Connect with Facebook."
+          }
+        ]
+      },
+      {
+        "key": "owner-video",
+        "video": "https://www.youtube.com/watch?v=Z2E06Y2bSSc",
+        "title": "( Roblox ) How To Change Username",
+        "channel": "Kawaii Bunny",
+        "uploaded": "2014-03-02T00:58:21Z (March 1, 2014 Pacific)",
+        "visibleDate": "None: the Screencast-O-Matic region crops the taskbar and browser chrome.",
+        "viewer": "xXBunnyForeverXx: 13+, R$ 1,000 exactly (so the form opens rather than Insufficient Funds), a free account (Join Builders Club in the rail), renamed once (xXGlizXx). The page is zoomed about 160% and cropped at its left edge; the browser, its extensions and translation cannot be read. A Notepad window and cursor rings are overlays.",
+        "records": [
+          {
+            "file": "Z2E06Y2bSSc-26.png",
+            "at": "0:26",
+            "shows": "The billing questions line above a rule, then the account name with the green Change My Username and the previous name xXGlizXx on the row below, Birthday with 'Updating age to under 13 will enable Privacy Mode.', Gender. No tab strip above: the one-page generation. The left crop hides any Username: or Previous usernames: label; the name sits where the labels are, which is unverified."
+          },
+          {
+            "file": "Z2E06Y2bSSc-30.png",
+            "at": "0:30",
+            "shows": "The Change Username dialog over the dimmed page: title, round close button, Desired Username: and its box, '3-20 letters & numbers', Password:, blue 'Buy for R$ 1,000', gray Cancel, then IMPORTANT: with two bullets, 'Original account creation date and forum post count will carry over to your new username.' and 'Previous forum posts will appear under your old username and will N[OT] carry over to your new username.' (cut by Notepad)."
+          }
+        ]
+      },
+      {
+        "key": "may-video",
+        "video": "https://www.youtube.com/watch?v=af0hdter2z0",
+        "title": "Roblox how to change your name",
+        "channel": "Melcrick Avanderm",
+        "uploaded": "2014-05-14T11:04:32Z",
+        "visibleDate": "The Windows 7 taskbar clock reads 6:56 PM, 5/14/2014.",
+        "viewer": "MELCRICK23: 13+, R$ 4, a free account (Join Builders Club), an unverified address, Facebook connected. Chrome at 100% (no zoom icon), no extension icons, no translation bar. 'My Screen Recorder Trial Version' watermark.",
+        "records": [
+          {
+            "file": "af0hdter2z0-12.png",
+            "at": "0:12",
+            "shows": "www.roblox.com/My/Account.aspx still one page with no tabs on May 14, 2014: Billing Settings, Account Settings, Username: with Change My Username, Birthday, Gender, Profile theme, Password, Email address, Account Connect, Personal blurb."
+          },
+          {
+            "file": "af0hdter2z0-44.png",
+            "at": "0:44",
+            "shows": "*******@GMAIL.COM followed by Verify Email and Change Email for the unverified address; 'You are connected with Facebook' with Disconnect; Language and Country; a Privacy section of four rows on the same page. At 0:50 (not preserved) Update and a Moderation History link close the page."
+          }
+        ]
+      }
+    ],
+    "generations": [
+      "My Account page: one page with Billing Settings above Account Settings and Privacy on October 23-24, 2013 (RTkp62ZhnEU, 9B6cqDX1OUI), March 1, 2014 (Z2E06Y2bSSc), May 2, 2014 (../2014M-change-password-video, 0SsyemNOQlI-70.png) and May 14, 2014 (af0hdter2z0). The June 20, 2014 cached page (../2014M/account.source.html) has the Settings, Privacy and Billing tab strip, as every December 2014-March 2015 recording does. The redesign falls between May 14 and June 20, 2014, inside the 2014 target. No announcement of it was found: the search covered only YouTube (2015-search-log.md).",
+      "The 2014 theme keeps the June 20 tabbed generation, the served in-window page that matches the June 2014 frame. The one-page recordings are another generation of the page: they are named donors only for controls the June 20 viewer would not have seen.",
+      "Change Username dialog: one generation from October 22, 2013 to March 2015. The blog screenshot, the October 23 and March 1 recordings and the June 20, 2014 page's Roblox.ChangeUsername resources agree on title, labels, hint, button text and the two IMPORTANT bullets; the January 25 and March 21, 2015 recordings (../2015J-account-video, ../2015M-username-video) show its Verified Email Required and Insufficient Funds steps with the same resource strings. Footage of it from any of these dates is observed (same generation) for both themes."
+    ],
+    "adopted": [
+      "Change Username checks the desired name when the box loses focus, as AccountMVC's $('#UserName').blur(Roblox.SignupFormValidator.checkUsername) does: a check mark beside Desired Username: for a free name (the October 22, 2013 blog screenshot: observed, same generation), otherwise the red tooltip with the June 20, 2014 page's SignupFormValidator resources Too short, Too long, Contains invalid characters or Already taken. Which condition draws which message follows SignupFormValidator.js (#roblonium-signup-validator, November 16, 2026; Wayback CDX for roblox.com/js/SignupFormValidator.js holds only a 2023 404). The allowed characters are the script's letters and numbers (#roblonium-signup-validator).",
+      "2014 theme: a renamed account gets the Previous usernames row under Username, with the February 14, 2015 label and comma list (observed, named donors: March 1, 2014 one-page generation and February 14, 2015 recording). The June 20 viewer had never been renamed, so its page could not show the row.",
+      "2014 theme: an unverified address gets Verify Email before Change Email (observed, named donors: May 14, 2014 one-page generation and the December 4, 2014 and January 25, 2015 recordings). The June 20 address was verified, so its page could not show the button."
+    ],
+    "notAdopted": [
+      "The second IMPORTANT bullet stays omitted although March 1, 2014 footage and the June 20, 2014 resources show it: Rewind shows old forum posts under the current name (../2015-help-username, excluded).",
+      "The one-page layout, its Billing Settings and Account Settings headings, Profile theme row, Account Connect row, Language list and on-page Privacy section belong to the generation before June 20, 2014, and the 2014 theme does not draw them.",
+      "The missing Username: label in the March 1, 2014 crop is unverified: the October 2013 and May 2014 frames of the same generation show the label."
+    ],
+    "limits": [
+      "None of these recordings shows Buy Now confirmation, success or error steps; those stay with the June 20, 2014 resources.",
+      "Recording zoom, cropping, watermarks, Notepad windows and cursor rings are capture artifacts; frame pixels are not CSS pixels, and no font, size or colour is certified from them.",
+      "Account names, balances, birthdays and addresses are the recorders' values, never defaults."
+    ]
+  },
+  "2015-help-username": {
+    "label": "October 6, 2015 donor: ROBLOX Support 'Can I Change My Name On ROBLOX?'",
+    "records": [
+      {
+        "file": "help-203313130-20151006.source.html",
+        "original": "http://en.help.roblox.com/hc/en-us/articles/203313130-Can-I-Change-My-Name-On-ROBLOX-",
+        "requested": "https://web.archive.org/web/20151006090141id_/http://en.help.roblox.com/hc/en-us/articles/203313130-Can-I-Change-My-Name-On-ROBLOX-",
+        "retrievedAt": "2026-10-16",
+        "status": 200,
+        "capture": "2015-10-06T09:01:41Z",
+        "role": "Support article on the 1,000 ROBUX name change. The Zendesk API reports the article was created October 24, 2013; this capture is the nearest preserved copy and a disclosed donor."
+      }
+    ],
+    "adopted": [
+      "A change costs 1,000 ROBUX, including a change back to a previous name and a change of capitalization only.",
+      "A name another account holds, banned or inactive accounts included, cannot be taken; nothing reserves a released name.",
+      "Original account creation date and forum post count carry over."
+    ],
+    "excluded": [
+      "The automatic sign-out and confirmation email after a change, and 'Previous forum posts will appear under your old username': Rewind keeps the session and shows posts under the current name, so the dialog omits that second warning bullet.",
+      "Moderation of usernames beyond the sign-up rules."
+    ],
+    "limits": [
+      "Captured eight months after the window; it describes the flow in words and establishes no presentation."
+    ]
+  },
+  "2015-profile-theme-devforum": {
+    "purpose": "The Profile theme's values, who had it and what it was for, which the December 16, 2014 and January 11, 2015 recordings (references/settings/2015-profile-theme-video) leave open. Evidence for the Outrageous Builders Club Profile theme select on My Account and the Outrageous 3.0 profile style (owner, October 30, 2026).",
+    "retrievedAt": "2026-10-30",
+    "method": "Topic JSON from https://devforum.roblox.com/t/<id>.json, found with the forum search for \"Outrageous 3.0\" and \"obc theme\"; screenshots from the posts' devforum-uploads originals. Saved unchanged.",
+    "records": [
+      {
+        "file": "topic-8324.json",
+        "url": "https://devforum.roblox.com/t/8324",
+        "dating": "August 27-30, 2014, three months before the window.",
+        "shows": "'Error page coloring issue': 'Turn on Outrageous 3.0 theme for your account' ... 'This does not happen when using the ROBLOX 3.0 theme.' A reply calls it 'OBC theme'. The two values, both spelt as the select shows them in December 2014 and January 2015, and the theme as an opt-in account setting."
+      },
+      {
+        "file": "5c3ac4854c98c70e649de3f54a3e908a3d1c0367.png",
+        "url": "https://devforum.roblox.com/t/8324/3",
+        "dating": "August 27, 2014 (post 3), 2014 header and rail.",
+        "shows": "The theme on the 2014 chrome: a #393939 header and Upgrade Now button over a grey error page, the footer's legal text white. Its header rules have nothing to style on the 2015 header."
+      },
+      {
+        "file": "topic-15179.json",
+        "url": "https://devforum.roblox.com/t/15179",
+        "dating": "May 21-22, 2015, about three months after the window.",
+        "shows": "'OBC Theme Only Active on Parts of the Website': 'you have to go to your account settings to change the theme'; 'Isn't a selling point of OBC that you get an exclusive theme?'; 'For a year or so I spent $8 a month more to get OBC to have a dark theme.'; 'The OBC theme is being removed entirely.' The setting is on account settings and exclusive to Outrageous Builders Club."
+      },
+      {
+        "file": "4a3b10987aca0d009aa180e7249edf1b2260406f.png",
+        "url": "https://devforum.roblox.com/t/15179/1",
+        "dating": "May 21, 2015.",
+        "shows": "The redesigned Games page with the blue 2015 header and white ground for an OBC-theme account: the newer leanbase pages no longer took the theme."
+      },
+      {
+        "file": "topic-9656.json",
+        "url": "https://devforum.roblox.com/t/9656",
+        "dating": "October 13, 2014.",
+        "shows": "'This goes for Robloxian 3.0 and Outrageous 3.0': the two themes named as a pair (the poster's 'Robloxian' for the select's ROBLOX 3.0)."
+      },
+      {
+        "file": "topic-8039.json",
+        "url": "https://devforum.roblox.com/t/8039",
+        "dating": "August 18-19, 2014.",
+        "shows": "'Also new OBC theme.': the dark theme arrived with the August 2014 header."
+      }
+    ],
+    "conclusions": [
+      "Values: ROBLOX 3.0 and Outrageous 3.0, in that order as the posts name them; ROBLOX 3.0 is the default, since Outrageous 3.0 was turned on.",
+      "Eligibility: Outrageous Builders Club only. The January 25, 2015 Classic Builders Club account has no row, matching an OBC-exclusive theme; non-members get no row.",
+      "Effect on a profile: the January 20, 2015 anonymous captures of OBC member 21242913's profile (references/profiles/2015M/siblings) carry <body class=\"obc-theme\"> and the style block, so a member's theme dressed their profile for every visitor."
+    ],
+    "limits": [
+      "No in-window post lists the options or opens the select; the label 'Profile theme:' and its row come from the recordings.",
+      "The image the style block lays on .nav-content-inner (images.rbxcdn.com/7b740ce2fe1bb189612252b3b93c5b83.jpg) was not recovered; its #222222 fallback is drawn.",
+      "Whether the theme also restyled other pages for the member themself in the window is not settled; Rewind applies it to the member's profile only."
+    ]
+  },
+  "2015-profile-theme-video": {
+    "purpose": "The Profile theme row on My Account (Settings tab, Account Info) in January 2015: its label, control, values, position and who had it, from the January 11, 2015 recording whose Settings frame was not preserved before, compared with the preserved December 16, 2014 and January 25, 2015 frames. Evidence only; the recorded account values are not served.",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=jVa5PKbOlgE",
+      "title": "How to turn off your party",
+      "channel": "Gigazic",
+      "publicationUtc": "2015-01-11T22:28:16Z",
+      "dateClassification": "January 11, 2015 (14:28:16 PST); the recorded taskbar reads 4:24 PM 1/11/2015. Inside the December 2014–February 2015 window. Production https://www.roblox.com/my/account in Chrome on Windows 7; Roblox-related extension icons are in the toolbar. Its Privacy frame is preserved in references/settings/2015F-video/privacy-2026-10-06 and its header frames in references/frame/2015-navbar-balance-video.",
+      "stream": {
+        "format": "136",
+        "codec": "h264",
+        "width": 1280,
+        "height": 720,
+        "retrieved": "2026-10-25"
+      }
+    },
+    "method": "Stream downloaded with yt-dlp; the frame decoded with ffmpeg (-ss 11, one frame) and saved unchanged. Edges are read from grey-level row and column profiles.",
+    "records": [
+      {
+        "file": "jVa5PKbOlgE-11.png",
+        "time": 11,
+        "shows": "My Account, Settings tab (tabs Settings, Privacy, Billing, Security, Moderation History): Account Info with Username and Change My Username, Previous usernames, Birthday selects with the Privacy Mode note, Gender, Language, Country, Profile theme: [ROBLOX 3.0], Personal blurb with its note; Upgrade Account with Buy Robux at right."
+      }
+    ],
+    "comparedFrames": [
+      {
+        "file": "references/settings/2015F-account-connect-video/-2l_f9C0c6g-97.png",
+        "date": "December 16, 2014",
+        "shows": "Profile theme: [Outrageous 3.0], same position and control."
+      },
+      {
+        "file": "references/settings/2015J-account-video/XAlIe1wZA08-58.png and XAlIe1wZA08-86.png",
+        "date": "January 25, 2015",
+        "shows": "Country is followed directly by Personal blurb, with no Profile theme row, for an account whose Billing tab (86 seconds, same recording) reads 'Your Monthly Classic Builders Club membership will automatically renew on 2/22/2015'."
+      }
+    ],
+    "scale": "0.80 recorded px per CSS px on January 11 (the Windows taskbar's 40px spans 32 rows; the 40px header 32.5 rows). The December 16, 2014 frame is 0.937 (references/settings/2015F-account-connect-video). About ±1.5 CSS px.",
+    "measurements": {
+      "row": [
+        "Label 'Profile theme:' with a lower-case t, in the label column with Language: and Country:, ink 67 recorded px wide (84 CSS px; December 16: 78 at 0.937, 83 CSS px).",
+        "Control: a native single-line select showing the current value, 'ROBLOX 3.0' on January 11 and 'Outrageous 3.0' on December 16. Columns 437.5–538 (126 CSS px), the same columns and width as the Language select; Country's select is 437.5–557 (149 CSS px). December 16: 320.5–438 (125 CSS px). All three selects are 16 rows (20 CSS px) tall.",
+        "Position: between Country and Personal blurb. Select tops at rows 477 (Language), 506 (Country) and 535.5 (Profile theme), a 29.25 recorded px pitch (36.6 CSS px), the same pitch as the rows above it."
+      ],
+      "eligibility": [
+        "Present: December 16, 2014 (Outrageous 3.0) and January 11, 2015 (ROBLOX 3.0). Absent: December 9, 2014, January 25, 2015, February 14 and February 17, 2015.",
+        "Builders Club alone does not produce the row: the January 25, 2015 account is a Monthly Classic Builders Club member and has none.",
+        "The membership of the January 11 and December 16 accounts is not shown in any frame; 'Outrageous 3.0' suggests theme names tied to membership tiers, but the option list was never opened on screen, so the values and the rule remain unrecovered.",
+        "No February 2015 frame shows the row."
+      ]
+    },
+    "limits": [
+      "The dropdown's options, its default, the profile appearance each theme produced and the eligibility rule are not shown.",
+      "Five accounts are too few to tell a membership tier, a per-account setting or a test group apart.",
+      "Browser zoom, extensions and font rendering are the recorder's; colours are not measured."
+    ]
+  },
+  "2015E": {
+    "retrievedAt": "2026-09-21",
+    "records": [
+      {
+        "file": "topic-11732.json",
+        "url": "https://devforum.roblox.com/t/11732.json",
+        "role": "January session-control discussion; only posts before April 1, 2015 are evidence"
+      },
+      {
+        "file": "sessions-beta.png",
+        "url": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/5/b/e/7/5be78c16bd407a6fad346ec181c2d29aa29a529c.png",
+        "postedAt": "2015-01-08T07:34:47.000Z",
+        "post": "https://devforum.roblox.com/t/11732/12",
+        "updatedAt": "2024-10-31T00:44:03.548Z",
+        "role": "Partial beta Security-tab screenshot. Label, blue button and body typography only; do not expose staff tabs"
+      },
+      {
+        "file": "sessions-unavailable.png",
+        "url": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/5/a/5/15a53bbe5b0124dd146078134d6bc40684298afe.png",
+        "postedAt": "2015-01-08T07:57:19.000Z",
+        "post": "https://devforum.roblox.com/t/11732/13",
+        "updatedAt": "2024-10-31T00:43:59.353Z",
+        "role": "Image in the quoted reply. Currently resolves to bytes identical to sessions-beta.png; not an independent visual witness."
+      },
+      {
+        "url": "https://devforum.roblox.com/t/12803.json",
+        "retrievedAt": "2026-10-13T21:38:59.0279827Z",
+        "role": "Unchanged current primary topic response; dated February account-field report and same-day saving/Social rollout discussion, not original website HTML/CSS"
+      },
+      {
+        "file": "post-139201.json",
+        "url": "https://devforum.roblox.com/posts/139201.json",
+        "retrievedAt": "2026-10-13T21:38:59.1842080Z",
+        "postedAt": "2015-02-09T20:24:48Z",
+        "updatedAt": "2015-10-25T22:08:22.574Z",
+        "version": 1,
+        "role": "Unchanged current primary post response naming account fields and describing a blue Update control; metadata does not prove historically unchanged content"
+      }
+    ],
+    "limits": [
+      "The post is dated January 8, 2015; both image-bearing posts were edited in 2024. Original image upload dates are unverified.",
+      "The screenshot is cropped and shows beta/staff Security and Moderation History tabs. It cannot establish ordinary-account tab order, field layout or full-page pixel fidelity.",
+      "Post 15, January 8, confirms beta rollout and planned wider release. Sign-out control remains in the local Settings section.",
+      "The image URLs in posts 12 and 13 currently return identical SHA-256 bytes. The quoted reply is not an independent screenshot."
+    ],
+    "accountFieldsReport": {
+      "url": "https://devforum.roblox.com/t/account-settings-page-not-updating/12803",
+      "post": "https://devforum.roblox.com/t/12803/1",
+      "postedAt": "2015-02-09T20:24:48Z",
+      "updatedAt": "2015-10-25T22:08:22.574Z",
+      "version": 1,
+      "reportedFields": [
+        "Personal Blurb",
+        "Profile Theme",
+        "Gender",
+        "Country",
+        "Language",
+        "Birthday"
+      ],
+      "submitAppearance": "The report describes a blue Update button at the bottom of the account page.",
+      "scope": "This supplies an in-window dated report for the named fields and Update color. Profile Theme is reported as present, but its options, defaults and native behavior remain unproved. The listed fields are report content, not a recovered DOM order.",
+      "implementation": "The current Account Update control already uses btn-neutral and the compiled blue #0852b7 presentation. No UI change follows. Existing Profile Theme availability and local account-saving rules remain unchanged.",
+      "limits": [
+        "Current primary forum responses preserve reported observations and metadata, not original February 2015 website response bytes. Version 1 and the October 25, 2015 update or migration metadata do not independently prove historically unchanged content.",
+        "No screenshot, authenticated HTML/CSS, field order, geometry, defaults, Theme choices or handler behavior, universal account eligibility, or absence of browser extensions is established.",
+        "Replies report the temporary saving problem fixed the same hour and associate Social-tab rollout. Rewind does not reproduce that bug or the separate capital-T Twitch rejection."
+      ]
+    },
+    "passwordResearch": {
+      "acceptedBody": false,
+      "datedLinkDonor": "../2014M/account.source.html",
+      "checks": [
+        {
+          "service": "Wayback",
+          "query": "www.roblox.com/Login/ChangePassword.aspx; 2014-2015 status 200",
+          "result": "CDX timeout; not evidence of absence"
+        },
+        {
+          "service": "Wayback",
+          "query": "web.roblox.com/Login/ChangePassword.aspx; 20141201-20150331",
+          "result": "503 temporarily offline; not evidence of absence"
+        },
+        {
+          "service": "Wayback nearest",
+          "query": "20150228000000id_/http://www.roblox.com/Login/ChangePassword.aspx",
+          "result": "Resolved to April 2, 2023 NewLogin gate; rejected"
+        },
+        {
+          "service": "Common Crawl",
+          "query": "CC-MAIN-2015-11 and CC-MAIN-2015-14; exact www.roblox.com/Login/ChangePassword.aspx",
+          "result": "404 No Captures found for both exact queries"
+        },
+        {
+          "service": "Common Crawl",
+          "query": "CC-MAIN-2014-52 and CC-MAIN-2015-06; wildcard host query",
+          "result": "Returned unrelated homepage records; unusable for password body"
+        },
+        {
+          "service": "Community cache",
+          "query": "Hamblox June 2014 directory filenames",
+          "result": "Account donor links ChangePassword.aspx; no password child filename recovered"
+        }
+      ]
+    }
+  },
+  "2015F-account-connect-video": {
+    "purpose": "The Credentials rows below the email address on My Account in December 2014-February 2015: the newsletter checkbox and Account Connect with Connect with Facebook, plus the Profile theme row and tab strip seen on December 16, 2014. Evidence only; the recorded account values are not served.",
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=pMaZwFYwXxc",
+        "title": "How to change your blurb/bio on ROBLOX. | ROBLOX Classic Tutorials",
+        "channel": "Lucarr",
+        "channelId": "UCPizbSZMkuohzXiWUKgqIWw",
+        "publicationUtc": "2015-02-17T03:16:00Z",
+        "dateClassification": "Published February 16, 2015 at 19:16 PST, inside the December 2014-February 2015 window; original recording date unknown. Current watch metadata, retrieved October 17, 2026."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=-2l_f9C0c6g",
+        "title": "ROBLOX: LoneRapper is a scammer.",
+        "channel": "Scammer Hunters",
+        "publicationUtc": "2014-12-17T04:13:46Z",
+        "dateClassification": "Published December 16, 2014 at 20:13 PST; the recorded taskbar reads 12/16/2014 at 11:09 PM. Inside the window. Current watch metadata, retrieved October 17, 2026."
+      }
+    ],
+    "method": "Headless Edge loads the watch page a few seconds before each time, lets the largest stream play into the buffer, pauses, seeks and draws the decoded frame to a canvas; PNGs are saved unchanged.",
+    "records": [
+      {
+        "file": "pMaZwFYwXxc-126.png",
+        "currentTime": 126,
+        "classification": "640x360 decoded frame (the largest stream offered). Screencast-O-Matic recording in Chrome on Windows 7 at roblox.com/my/account.",
+        "shows": "Gender, Language, Country, Personal blurb with its note, then Credentials: Password with Change Password; Email address with a masked address, the green Verified mark and Change Email; a checked checkbox, I want to receive newsletters and updates from ROBLOX at this email address!; Account Connect: with a blue Connect with Facebook button; and the blue Update. No Profile theme row."
+      },
+      {
+        "file": "-2l_f9C0c6g-97.png",
+        "currentTime": 97,
+        "classification": "1280x720 decoded frame (itag 136) of a Screencast-O-Matic recording in Chrome on Windows 8 at https://www.roblox.com/my/account.",
+        "shows": "My Account with only four tabs, Settings, Privacy, Billing and Moderation History (no Security yet); Account Info with Change My Username, a wrapped Previous usernames list, Birthday with the Privacy Mode note, Gender, Language, Country, Profile theme: [Outrageous 3.0] and Personal blurb."
+      },
+      {
+        "file": "-2l_f9C0c6g-102.png",
+        "currentTime": 102,
+        "classification": "1280x720 decoded frame (itag 136), same recording, scrolled down.",
+        "shows": "Credentials: Password with Change Password; Email address with a masked address, Verified and Change Email; an unchecked newsletter checkbox; Account Connect: with Connect with Facebook; and Update."
+      }
+    ],
+    "corroboration": [
+      "references/settings/2015J-account-video/XAlIe1wZA08-58.png (January 25, 2015, unverified address): Verify Email and Change Email are followed directly by the Account Connect: label and the top of the Facebook button, with no newsletter row between them."
+    ],
+    "scale": "The December 16 recording is 1366px wide shown at 1280 (0.937 recorded px per CSS px; Update measures 31 recorded px for its 33px). The February 17 frame is about 0.47 per CSS px. Edges are read from grey-level profiles; about +-1.5 CSS px on December 16, +-3 on February 17.",
+    "measurements": [
+      "Email row to newsletter row about 23.5 px; the 25px Facebook button's top is 65 px above Update's top, and the Account Connect label 69 px above Update's text (February 17 agrees at 69). Rewind had 71 and 74 px with the June 2014 #FacebookConnectSetting 25px bottom margin.",
+      "The checkbox and the Facebook button start in the value column; the button is about 161 x 25 px, the February 2015 shared CSS's a.facebook-login sprite button."
+    ],
+    "adopted": [
+      "A verified address shows the June 2014 #NewsletterConfirm checkbox and label; it is visibly disabled and unchecked because Rewind sends no newsletters (checked on February 17 and unchecked on December 16: an account value).",
+      "Every account shows Account Connect: with Connect with Facebook below the email row, built from the February 8, 2015 login page's facebook-login markup and styled by the June 2014 #FacebookConnectSetting/#AccountConnectLabel and February 2015 a.facebook-login rules; visibly disabled because Rewind has no Facebook connection.",
+      "#FacebookConnectSetting's bottom margin is 20px (was 25) so Update sits where both recordings put it."
+    ],
+    "unresolved": [
+      "Profile theme: December 16, 2014 shows Profile theme: [Outrageous 3.0] and January 11, 2015 Profile theme: ROBLOX 3.0 between Country and Personal blurb, while December 9, 2014, February 14 and February 17, 2015 omit the row. Membership eligibility is the likely predicate but is unproven, the choice list is unrecovered and Rewind has no profile themes, so the row stays out.",
+      "The tab strip: December 16, 2014 has no Security tab; January 8 (beta crop) and January 25, 2015 have it with the sessions row. Rewind keeps the later in-window strip, with Social from February 9, 2015."
+    ],
+    "limits": [
+      "The original authenticated markup is unrecovered; the Account Connect markup is a reconstruction and the bg-fblogin sprites are the archived media Settings' stylesheet already maps (references/settings/manifest.json#archive-notes/archive-settings-2015; the map itself is tests/compare/media/settings-2015.json).",
+      "Whether the newsletter row depended on verification or on age is inferred from three accounts only.",
+      "Colors are not measured from the compressed frames."
+    ]
+  },
+  "2015F-credentials-video": {
+    "label": "February 14, 2015 ordinary-account Credentials verification-state witness",
+    "purpose": "Newly preserved focused Credentials evidence from an in-window Social tutorial. Social hierarchy is already independently preserved and is not the adoption scope here.",
+    "preservedAt": "2026-10-13T11:16:43.711Z",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=9Y7DozSdOno",
+      "id": "9Y7DozSdOno",
+      "title": "[Flominus Tutorials] How to Add Social Media Icons on ROBLOX",
+      "channel": "YourPiece",
+      "published": "2015-02-14T10:11:07-08:00",
+      "uploaded": "2015-02-14T10:11:07-08:00",
+      "publicationUtc": "2015-02-14T18:11:07.000Z",
+      "lengthSeconds": 113,
+      "taskbarDate": "2/14/2015",
+      "nativeUrl": "www.roblox.com/my/account (scheme not established by preserved frame)",
+      "dating": "Current watch publication/upload timestamps and visible taskbar date both identify February 14, 2015. Original recording time, browser zoom and original title/video edit history remain unavailable."
+    },
+    "observations": [
+      "At current12.430939 Settings displays Birthday Jan 8, 1997, making the recorded account 13+ on the visible February 14, 2015 taskbar date. That is recorded account data, not a default or evidence that Rewind stores birth dates.",
+      "The Credentials heading and Password: row with masked password and Change Password are visible.",
+      "The lower email row visibly has a green Verified marker and a Change Email control. Verify Email is not displayed in this verified account state. The email-row lower edge is at the recorded desktop taskbar, so no newsletter/defaults/full-row geometry are inferred.",
+      "The source does not activate Change Email or show its dialog. The later Social interactions are outside this focused evidence scope."
+    ],
+    "mismatches": [
+      {
+        "file": "src/lib/eras/2015/generated/SettingsBody2015.svelte",
+        "lines": "579–581 (reviewed October 13, 2026)",
+        "description": "Current Email address row renders only masked UserEmail stars. The verified-state marker and Change Email visible in this recording are absent.",
+        "recommendation": "Expose actual current-account emailVerified state only to Settings; show the preserved verifiedEmail span/class when true, and retain Change Email visibly disabled with an explanatory title if editing remains unavailable. This combines witnessed controls with local account-state mapping, not a claim of exact original HTML or universal visibility."
+      }
+    ],
+    "crossSource": {
+      "manifest": "../2014L-email-verification/manifest.json",
+      "scope": "The December 4, 2014 unverified parent-email variant shows Verify Email. This February 2015 verified 13+ variant independently shows Verified and Change Email. Together they support distinct verification states; they do not directly establish the unverified 13+ layout or parent-email eligibility predicate."
+    },
+    "limits": [
+      "This is a public user recording, not recovered authenticated page HTML/CSS. No original Change Email dialog, handler, validation, verification-send success response or email-change flow is recovered.",
+      "Browser toolbar icons are present but their identities/effects and the original zoom are unresolved. No obvious injected Credentials control is visible; extension absence is not certified. The separate April 3, 2015 candidate contains an obvious ROBQUERY overlay and is not adopted here.",
+      "The native email-row lower edge is partially limited by the recorded taskbar; YouTube captions, controls, recommendations and screenshot viewport are modern capture artifacts. No exact CSS pixels, font/color measurements, focus/hover states or whole-page pixel claims are made.",
+      "Playback currentTime is observed rather than decoded mediaTime; no frame-exact seeking claim is made. Storyboards are original JPEG responses with approximate 1-second intervals and unreadable fine text.",
+      "Recorded birthday, account identity, blurb, URLs, email and balances remain evidence only. No parent-email copy is justified for local accounts without birth-date/age data.",
+      "Current source text and publication metadata were retrieved in October 2026, not immutable February 2015 server response bytes. All archived HTML remains inert."
+    ],
+    "records": [
+      {
+        "file": "9Y7DozSdOno-current12.png",
+        "role": "Paused full-browser video screenshot at observed currentTime 12.430939; native recorded 13+ Settings/Credentials with Verified and Change Email visible"
+      }
+    ]
+  },
+  "2015F-social-tutorial": {
+    "scope": "February 14, 2015 My Account Social tutorial; tab order, four network rows, expanded visibility choices and blue Update control. The retained YouTube example reads e.g. youtube.com/user/roblox, without www; the Settings compiler corrects that caption only. Article publication/update dates do not establish original image upload or screenshot capture dates, and browser extensions, scale and geometry remain unproved.",
+    "article": {
+      "url": "https://unofficialroblox.blogspot.com/2015/02/how-to-put-social-network-links-on-your.html",
+      "title": "Unofficial Roblox: How to put Social Network Links on your Roblox Profile!",
+      "author": "Bobstar500 (article signature and linked Roblox profile)",
+      "publishedAt": "2015-02-14T08:32:00.000-08:00",
+      "updatedAt": "2015-02-14T08:32:46.859-08:00",
+      "dating": "Published and updated fields in the preserved Blogger entry both name February 14, 2015. The page shows the same publication timestamp. These are article dates; original image upload and screenshot capture dates remain unavailable."
+    },
+    "observations": {
+      "tabs": [
+        "Settings",
+        "Social",
+        "Privacy",
+        "Billing",
+        "Security",
+        "Moderation History"
+      ],
+      "networkRows": [
+        "Facebook",
+        "Twitter",
+        "YouTube",
+        "Twitch"
+      ],
+      "visibilityChoices": [
+        "All Users",
+        "Friends, Users I Follow, and Followers",
+        "Friends and Users I Follow",
+        "Friends",
+        "No one"
+      ],
+      "visibilityCaption": "Visible to:",
+      "submitCaption": "Update",
+      "submitAppearance": "Blue button below the social fields"
+    },
+    "decisions": [
+      "Restore all five visibility choices in the existing disabled Social select, preserving the selected All Users policy and explanatory title. The screenshot does not authorize implementing audience filtering or changing stored social-link behavior.",
+      "The six ordinary-account tab names/order, network fields/examples and Update control independently corroborate the current reconstructed content. Preserve the original screenshot bytes; no new geometry or full-page identity is inferred.",
+      "The profile screenshots corroborate the Facebook/Twitter/YouTube/Twitch icon row below account action buttons, already independently recovered from February 2015 first-party profile HTML."
+    ],
+    "limits": [
+      "The source HTML and Blogger feed are responses retrieved in October 2026, not archived February 2015 response bytes. The feed supplies the publication/update date claim.",
+      "The screenshots are cropped JPEGs; browser chrome, extension inventory, original viewport, screenshot scale and Settings page HTML/CSS are unavailable. Extension absence is not established.",
+      "The red ellipse in the profile image is tutorial annotation. Captured identities, URLs, follow state and account values are evidence, not product fixtures.",
+      "This source does not show the Privacy form, save response, error states or hover/focus appearance."
+    ],
+    "sources": [
+      {
+        "role": "Currently retrieved article HTML; original historic response bytes unavailable",
+        "original": "https://unofficialroblox.blogspot.com/2015/02/how-to-put-social-network-links-on-your.html",
+        "resolved": "https://unofficialroblox.blogspot.com/2015/02/how-to-put-social-network-links-on-your.html",
+        "retrievedAt": "2026-10-13T02:02:58.318Z",
+        "status": 200
+      },
+      {
+        "role": "Blogger entry metadata preserves publication and updated times on February 14, 2015",
+        "original": "https://unofficialroblox.blogspot.com/feeds/posts/default/3430132988424072763?alt=json",
+        "resolved": "https://unofficialroblox.blogspot.com/feeds/posts/default/3430132988424072763?alt=json",
+        "retrievedAt": "2026-10-13T02:05:40.771Z",
+        "status": 200
+      },
+      {
+        "role": "Unchanged full image response linked by the tutorial",
+        "original": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhw1eicZUindN7TF2CDv3Av9OQB6xXHhOHxbGXrasDiCoLMp9aavY3qXbNG5DDe0IjY8IWTsvq4LAW1X8QVTKMfMUv5cWuqeFBav2MyZY-3REFXM8LQBXZkE1Hpfsg0vx2vqs3ikfoeLllC/s1600/Social+networks+on+roblox.JPG",
+        "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhw1eicZUindN7TF2CDv3Av9OQB6xXHhOHxbGXrasDiCoLMp9aavY3qXbNG5DDe0IjY8IWTsvq4LAW1X8QVTKMfMUv5cWuqeFBav2MyZY-3REFXM8LQBXZkE1Hpfsg0vx2vqs3ikfoeLllC/s1600/Social+networks+on+roblox.JPG",
+        "retrievedAt": "2026-10-13T02:02:58.897Z",
+        "status": 200,
+        "width": 482,
+        "height": 815
+      },
+      {
+        "role": "Unchanged full image response linked by the tutorial",
+        "original": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXuegtuhav3MFKJbzk1KvmPtAsZrY0FVZLl_ltzDsSOkpqCJ89IJ8ufKqyCJ_Vi9DNQlHMlpYTWtBNws8YfUkKJ4V_uQHHz05iD5jCORiFEb0iyo79KNEJsSgBnD6lpjRWDhCXel0-lnDR/s1600/settings+option.JPG",
+        "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXuegtuhav3MFKJbzk1KvmPtAsZrY0FVZLl_ltzDsSOkpqCJ89IJ8ufKqyCJ_Vi9DNQlHMlpYTWtBNws8YfUkKJ4V_uQHHz05iD5jCORiFEb0iyo79KNEJsSgBnD6lpjRWDhCXel0-lnDR/s1600/settings+option.JPG",
+        "retrievedAt": "2026-10-13T02:02:59.438Z",
+        "status": 200,
+        "width": 133,
+        "height": 205
+      },
+      {
+        "role": "Unchanged full image response linked by the tutorial",
+        "original": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjs4u_IY8qc3Doenz6gdSnaUBHChBexOobe7KzaCDPJoajmwehjT5aI4tNjHziTdmiFBxFCSuZicTdbkG0ivJ5GCJxoxTxVBgLjn1QEaRHigzelg4TodIHaqMpInPYUgmfzi6gyaHFJBPE7/s1600/my+account+social.JPG",
+        "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjs4u_IY8qc3Doenz6gdSnaUBHChBexOobe7KzaCDPJoajmwehjT5aI4tNjHziTdmiFBxFCSuZicTdbkG0ivJ5GCJxoxTxVBgLjn1QEaRHigzelg4TodIHaqMpInPYUgmfzi6gyaHFJBPE7/s1600/my+account+social.JPG",
+        "retrievedAt": "2026-10-13T02:03:00.032Z",
+        "status": 200,
+        "width": 527,
+        "height": 121
+      },
+      {
+        "file": "social-settings-expanded.jpg",
+        "role": "Unchanged full image response linked by the tutorial",
+        "original": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgm7nzg8qSsBuVbiHL0DcBPW0216kS98_fz19fHybLvbGCyelladSzy8Eeq8IWsPx_peZsO1-7stUWSg64A-TVsdWdCtH_ac8_JE3BLewbHfL40Tz3jTFasmFQD61_R_8PPI7NXBWm_JPWq/s1600/social+settings.JPG",
+        "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgm7nzg8qSsBuVbiHL0DcBPW0216kS98_fz19fHybLvbGCyelladSzy8Eeq8IWsPx_peZsO1-7stUWSg64A-TVsdWdCtH_ac8_JE3BLewbHfL40Tz3jTFasmFQD61_R_8PPI7NXBWm_JPWq/s1600/social+settings.JPG",
+        "retrievedAt": "2026-10-13T02:03:00.674Z",
+        "status": 200,
+        "width": 569,
+        "height": 539
+      },
+      {
+        "role": "Unchanged full image response linked by the tutorial",
+        "original": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjI4tePVVB8vwlG7QsRm-jho649X4Ta9DUdltEKb1QteWO9bU8By5jIH3uPty0x2LdlwqUCUHaxJjb7BkDNVsdCebLDrGJtNgy-do_9p2J_19jMrR0ZVCekN8nfs1NVvubTLztFEJCDavLo/s1600/view+public.JPG",
+        "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjI4tePVVB8vwlG7QsRm-jho649X4Ta9DUdltEKb1QteWO9bU8By5jIH3uPty0x2LdlwqUCUHaxJjb7BkDNVsdCebLDrGJtNgy-do_9p2J_19jMrR0ZVCekN8nfs1NVvubTLztFEJCDavLo/s1600/view+public.JPG",
+        "retrievedAt": "2026-10-13T02:03:01.352Z",
+        "status": 200,
+        "width": 496,
+        "height": 107
+      },
+      {
+        "role": "Unchanged full image response linked by the tutorial",
+        "original": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4wY6IQ4m4nCAJKRTZ-u9Uvlf6SG8pBGU5c0ORxxOqyjhi8VmjH6P3Jp6olOhZItsqIA8qUPuVvRIK5wqpzgr4FgoZb663gALzI3LT5TPvArBKQx8H73Z4asdxOkLOeaCcfhbG5nMe3ZS5/s1600/roblox+youtube+link.JPG",
+        "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4wY6IQ4m4nCAJKRTZ-u9Uvlf6SG8pBGU5c0ORxxOqyjhi8VmjH6P3Jp6olOhZItsqIA8qUPuVvRIK5wqpzgr4FgoZb663gALzI3LT5TPvArBKQx8H73Z4asdxOkLOeaCcfhbG5nMe3ZS5/s1600/roblox+youtube+link.JPG",
+        "retrievedAt": "2026-10-13T02:03:01.835Z",
+        "status": 200,
+        "width": 423,
+        "height": 112
+      }
+    ]
+  },
+  "2015F-video/privacy-2026-10-06": {
+    "purpose": "January 11, 2015 authenticated My Account and Privacy body. Research recording viewed using a fresh headless browser; original archived scripts never execute in Rewind.",
+    "retrievedAt": "2026-10-06T18:03:49.561Z",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=jVa5PKbOlgE",
+      "title": "How to turn off your party",
+      "channel": "Gigazic",
+      "published": "2015-01-11T14:28:16-08:00",
+      "taskbarDate": "1/11/2015"
+    },
+    "playback": [
+      {
+        "url": "https://www.youtube.com/watch?v=jVa5PKbOlgE&t=11s",
+        "requestedTime": 11,
+        "decodedTime": 11.233333,
+        "time": 11.230295,
+        "readyState": 4,
+        "seeking": false,
+        "width": 1280,
+        "height": 720,
+        "duration": 31.401,
+        "error": null,
+        "file": "jVa5PKbOlgE-11.png"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=jVa5PKbOlgE&t=18s",
+        "requestedTime": 18,
+        "decodedTime": 18.233333,
+        "time": 18.230996,
+        "readyState": 4,
+        "seeking": false,
+        "width": 1280,
+        "height": 720,
+        "duration": 31.401,
+        "error": null,
+        "file": "jVa5PKbOlgE-18.png"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=jVa5PKbOlgE&t=24s",
+        "requestedTime": 24,
+        "decodedTime": 24.233333,
+        "time": 24.231738,
+        "readyState": 4,
+        "seeking": false,
+        "width": 1280,
+        "height": 720,
+        "duration": 31.401,
+        "error": null,
+        "file": "jVa5PKbOlgE-24.png"
+      }
+    ],
+    "adopted": [
+      "Privacy has seven rows in order: Who can chat with me; Who can message me; Who can invite me to parties; Who can follow me; Who can trade with me; Trade quality filter; Users I've blocked.",
+      "Remove the later June 2015 donor's VIP Servers invitation row, restore the short follow label and the selected trade-quality word None.",
+      "Align the local blocked-list placeholder with the selects using the donor form-select's existing 5px left gap; the recording shows the controls sharing a column."
+    ],
+    "limitations": [
+      "The full in-window HTML and CSS remain unavailable; June 2014 markup/page CSS and July 2015 base CSS remain disclosed layout donors.",
+      "The recorded user has All Users selected in the first five rows; these are account values, not evidence of defaults. The blocked control reads 1/50 (Click to expand); expanded contents and the zero-blocked state are not shown.",
+      "The recording shows Profile theme: ROBLOX 3.0 between Country and Personal blurb. December 9, 2014 and February 14, 2015 recordings omit that row. Eligibility remains unknown, so the existing February Settings body stays unchanged.",
+      "No website private-chat history, Recent population rule, or private-chat timestamp format is visible.",
+      "The local disabled controls, blocked-list View placeholder and exact sizing remain reconstructions; this does not certify pixel-complete Privacy or all Settings states.",
+      "Roblox-related browser extension icons are visible in the recording. Their effect on the Settings body is unverified. Rounded measurements suggesting a 185px label column, 125px dropdowns and 30px Update gap are withheld from the served layout until independently corroborated; labels and recorded account values are not proof of unmodified page styling."
+    ],
+    "records": [
+      {
+        "file": "jVa5PKbOlgE.metadata.json"
+      },
+      {
+        "file": "jVa5PKbOlgE-capture.json"
+      },
+      {
+        "file": "capture-jv.log"
+      },
+      {
+        "file": "jVa5PKbOlgE-11.png"
+      },
+      {
+        "file": "jVa5PKbOlgE-18.png"
+      },
+      {
+        "file": "jVa5PKbOlgE-24.png"
+      }
+    ]
+  },
+  "2015J-account-video": {
+    "label": "January 25, 2015 ordinary-account My Account recording: Settings, Billing, Security, Moderation History and Verified Email Required",
+    "preservedAt": "2026-10-16T17:30:00Z",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=XAlIe1wZA08",
+      "id": "XAlIe1wZA08",
+      "title": "how to change your name on roblox",
+      "channel": "XXPCGamer BrosXX",
+      "published": "2015-01-25T22:33:27-08:00",
+      "uploaded": "2015-01-25T22:33:27-08:00",
+      "lengthSeconds": 202,
+      "nativeUrl": "https://www.roblox.com/my/account",
+      "watchPage": {
+        "retrievedAt": "2026-10-16",
+        "status": 200
+      },
+      "dating": "Current watch publish/upload metadata dates the source January 25, 2015 Pacific. The Moderation History line is dated December 13, 2014. Original recording time and edit history remain unavailable."
+    },
+    "method": "Headless Edge seeks the YouTube video element and screenshots the decoded frame; currentTime is recorded, not decoded mediaTime. Frames are saved unchanged.",
+    "records": [
+      {
+        "file": "XAlIe1wZA08-58.png",
+        "currentTime": 58.792531,
+        "shows": "Settings, Privacy, Billing, Security and Moderation History tabs (no Social tab before the February 9 rollout). Account Info: Username with the green Change My Username, no Previous usernames row, editable Birthday selects (Oct 23 2001) with the under-13 Privacy Mode note, Gender radios, Language, Country. Credentials: masked email with Verify Email and Change Email side by side."
+      },
+      {
+        "file": "XAlIe1wZA08-86.png",
+        "currentTime": 86.36992,
+        "shows": "Billing for a Builders Club member: 'Your Monthly Classic Builders Club membership will automatically renew on 2/22/2015' with 'automatically renew' in dark red, a green Upgrade Membership and gray Cancel Renewal, then 'For billing and payment questions: info@roblox.com'."
+      },
+      {
+        "file": "XAlIe1wZA08-88.png",
+        "currentTime": 88.687267,
+        "shows": "Security for an ordinary account: only 'Sign out of all other Sessions:' and a small blue Sign Out."
+      },
+      {
+        "file": "XAlIe1wZA08-90.png",
+        "currentTime": 90.609085,
+        "shows": "Moderation History: a bold 'Moderation History' heading and one indented line without a visible bullet: 'Warn on 12/13/2014 12:02:46 AM to 12/13/2014 12:02:46 AM - Don't talk about inappropriate topics on ROBLOX.'"
+      },
+      {
+        "file": "XAlIe1wZA08-96.png",
+        "currentTime": 96.643129,
+        "shows": "Verified Email Required dialog over the dimmed page: 'You must verify your email before you can change your username.', blue Verify and gray Cancel."
+      }
+    ],
+    "adopted": [
+      "Change My Username works; an unverified account where verification mail exists first gets this Verified Email Required dialog, whose Verify sends the verification email.",
+      "Previous usernames appears only for renamed accounts.",
+      "Birthday, Gender and Country are editable; Change Email sits beside Verify Email for unverified accounts.",
+      "Billing's renewal line, Upgrade Membership and Cancel Renewal for renewing free memberships; Upgrade Membership opens the local Builders Club page.",
+      "Moderation History lists '<Action> on <start> to <end> - <reason>' under a bold heading; Rewind's action is Ban, from suspension to unban, times in UTC.",
+      "Both frames show this Classic Builders Club member a user ad (Advertisement, Report) under Buy Robux alone: Builders Club's Ad Free did not hide user ads, which Rewind shows to members too, and members get no Join Builders Club button."
+    ],
+    "limits": [
+      "This is a user recording at an unknown zoom; no exact CSS pixels, fonts or colors are certified. Screencast-O-Matic overlays, cursor highlights, browser chrome and advertisements are recording artifacts.",
+      "The empty Moderation History state is not shown. An April 3, 2015 account shows no Moderation History tab at all, so whether the tab appeared only with history is unresolved; Rewind keeps the tab and shows only the heading when empty.",
+      "Account values (balance, username, birthday, renewal date, warning) are evidence only, never defaults.",
+      "The account recorded here predates the February 9, 2015 Social tab, and its Privacy tab (74 seconds, not preserved) has a VIP Servers row absent from the January 11, 2015 recording; neither changes the served page."
+    ]
+  },
+  "2015M-privacy": {
+    "scope": "March 13, 2015 Privacy body screenshot; supporting donor outside Rewind’s December 2014–February 2015 website window",
+    "classification": "March 2015 supporting donor",
+    "article": {
+      "url": "https://devforum.roblox.com/t/studio-location-does-not-abide-by-follow-settings/13607/1",
+      "title": "Studio location does not abide by follow settings",
+      "author": "EchoReaper",
+      "postId": 147904,
+      "publishedAt": "2015-03-13T12:33:39.000Z",
+      "updatedAt": "2024-10-28T12:53:47.744Z",
+      "version": 2,
+      "editReason": "downloaded local copies of images",
+      "dating": "Publication is the first-post timestamp. The image capture and original upload dates are unavailable. Current post metadata records a later edit to download local image copies; it does not establish original screenshot byte identity."
+    },
+    "observations": {
+      "tabs": [
+        "Settings",
+        "Social",
+        "Privacy",
+        "Billing",
+        "Security",
+        "Moderation History"
+      ],
+      "privacyRows": [
+        "Who can chat with me:",
+        "Who can message me:",
+        "Who can invite me to parties:",
+        "Who can invite me to VIP Servers:",
+        "Who can follow me:",
+        "Users I've blocked:"
+      ],
+      "selectedValues": [
+        "Off",
+        "All Users",
+        "Off",
+        "All Users",
+        "No one"
+      ],
+      "blockedCaption": "1/50 (Click to expand)",
+      "submitCaption": "Update",
+      "submitAppearance": "Blue button below the blocked-list control",
+      "comparisonWithJanuary2015": "Unlike the preserved January 11, 2015 recording, this screenshot includes a VIP Servers row, omits trade controls and displays wider selects. Account tier, deployment variation and page-generation differences are unresolved."
+    },
+    "decisions": [
+      "Preserve this cropped screenshot as an independent March 2015 supporting donor for Privacy content and ordinary-account tabs.",
+      "Do not infer January–February 2015 layout geometry or introduce the March-specific row, blocked-list behavior or account-tier-dependent controls from this source. No local markup or CSS change is made from this donor."
+    ],
+    "limits": [
+      "The public topic and post JSON are responses retrieved in October 2026, not archived March 2015 response bytes.",
+      "The source first post was updated on October 28, 2024 with edit reason “downloaded local copies of images”. The original revision endpoint returned HTTP 403; original external image URL, original upload date and byte identity remain unavailable.",
+      "The screenshot is a 533×434 crop. Browser chrome, extension inventory, original viewport and screenshot scale are absent, so extension absence cannot be established.",
+      "Captured selection values and blocked-user count describe the source account; they are not local default values or product fixtures.",
+      "The image does not recover original page HTML/CSS, hover/focus states, expanded menus, save behavior or full-page positioning.",
+      "March 2015 lies outside the served December 2014–February 2015 window. This donor cannot certify exact in-window Privacy geometry."
+    ],
+    "sources": [
+      {
+        "role": "Unchanged public topic response; first post supplies March 13, 2015 publication and October 28, 2024 edit metadata",
+        "original": "https://devforum.roblox.com/t/13607.json",
+        "resolved": "https://devforum.roblox.com/t/13607.json",
+        "retrievedAt": "2026-10-13T02:29:26.870Z",
+        "status": 200
+      },
+      {
+        "role": "Unchanged public first-post response; raw markup and explicit image-copy edit reason",
+        "original": "https://devforum.roblox.com/posts/147904.json",
+        "resolved": "https://devforum.roblox.com/posts/147904.json",
+        "retrievedAt": "2026-10-13T02:30:33.904Z",
+        "status": 200
+      },
+      {
+        "file": "privacy.png",
+        "role": "Unchanged full original-sized image response currently linked by the March 13, 2015 first post",
+        "original": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/f/1/b/4/f1b4af03b28b3b3d42e5586e435635b7e4858e79.png",
+        "resolved": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/f/1/b/4/f1b4af03b28b3b3d42e5586e435635b7e4858e79.png",
+        "retrievedAt": "2026-10-13T02:29:48.173Z",
+        "status": 200,
+        "width": 533,
+        "height": 434
+      }
+    ]
+  },
+  "2015M-username-video": {
+    "label": "March 21, 2015 donor: Previous usernames and the username-change Insufficient Funds dialog",
+    "preservedAt": "2026-10-16T17:30:00Z",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=i-unvJzgXBs",
+      "id": "i-unvJzgXBs",
+      "title": "How to change your username on ROBLOX!",
+      "channel": "Mayiah",
+      "published": "2015-03-21T19:15:17-07:00",
+      "lengthSeconds": 175,
+      "nativeUrl": "https://www.roblox.com/my/account",
+      "dating": "Published three weeks after the window; a disclosed donor of the same Settings generation as the January 25 and February 14, 2015 recordings."
+    },
+    "method": "Headless Edge seeks the YouTube video element and screenshots the decoded frame; currentTime is recorded, not decoded mediaTime. Frames are saved unchanged.",
+    "records": [
+      {
+        "file": "i-unvJzgXBs-102.png",
+        "currentTime": 102.014586,
+        "shows": "Previous usernames: a comma-and-space list under Username."
+      },
+      {
+        "file": "i-unvJzgXBs-112.png",
+        "currentTime": 112.011948,
+        "shows": "Insufficient Funds: alert triangle, 'You need [R$]954 more to change your username.' with a balance of R$46 (so the price is R$1,000), green Buy Robux, gray Cancel and the 'or Trade Currency' footer link."
+      }
+    ],
+    "adopted": [
+      "Previous usernames are joined with a comma and a space.",
+      "The Insufficient Funds dialog follows the June 2014 Roblox.ChangeUsername resources and this donor; the alert image is the February 2015 img-alert already served."
+    ],
+    "limits": [
+      "Outside the window; it corroborates June 2014 controller strings rather than establishing in-window markup. Recording zoom, overlays and account values are not evidence of CSS pixels or defaults. The list's order (newest first in Rewind) is not established."
+    ]
+  },
+  "archive-notes/archive-settings-2015": {
+    "archive": "src/lib/archives/archive-settings-2015.json, removed after commit 13dc011fa",
+    "notes": [
+      {
+        "field": "label",
+        "text": "Early-2015 Settings · December 2014–February 2015 recordings over June 2014 controls"
+      },
+      {
+        "field": "source.file",
+        "text": "references/settings/2014M/account.source.html"
+      },
+      {
+        "field": "styles[http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1d6124fe776f26313f033b6a2fc355a0_m.css].role",
+        "text": "base"
+      },
+      {
+        "field": "styles[http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1d6124fe776f26313f033b6a2fc355a0_m.css].capture",
+        "text": "20150701043900"
+      },
+      {
+        "field": "styles[http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1d6124fe776f26313f033b6a2fc355a0_m.css].note",
+        "text": "July 2015 base stylesheet used by the preserved 2015 profile; it supplied the shared legacy form, button and alert styles for this page until November 15, 2026."
+      },
+      {
+        "field": "styles.base (November 15, 2026)",
+        "text": "static/2015/settings.css now takes its main bundle from the February 27, 2015 response of main___7634deb09c3bdd97711664ae7c70ca3a_m.css (references/forums/manifest.json#2015F, forum-thread-style-0.source.css), linked by the February 27-28, 2015 forum pages: observed (in window). It replaces the July 1, 2015 donor above; the two differ in the ad rules (February Ads.css against July Abp.css), #ItemContainer h1, inventory hover heights, Trade window margins and pager display."
+      },
+      {
+        "field": "styles[1].note",
+        "text": "June 2014 account page stylesheet. No 2015 copy was captured; this is the cross-date donor."
+      },
+      {
+        "field": "adaptations[0]",
+        "text": "The June 2014 account page has no accepted complete authenticated 2015 capture in this collection, so the page body and its account-page stylesheet are an explicitly disclosed donor, not same-day 2015 evidence."
+      },
+      {
+        "field": "adaptations[1]",
+        "text": "The February 14, 2015 recording (references/settings/2015F-video) supplies the six-tab strip (Settings, Social, Privacy, Billing, Security, Moderation History), the Account Info / Credentials hierarchy, Change My Username, Previous usernames, the under-13 Privacy Mode note and the Social Networks form; the December 9, 2014 recording shows the same Settings body before the February 9 Social rollout. The July 29, 2015 Account Settings / Other Settings hierarchy is retired. The January 11, 2015 recording now supplies the seven Privacy rows and short follow wording, replacing the June 12, 2015 vocabulary donor. Video evidence constrains structure and wording, not exact pixels."
+      },
+      {
+        "field": "adaptations[2]",
+        "text": "The 2014 header, account submenu, footer, hidden modals, scripts and advertising iframes are removed. The exact 2015 frame supplies the header, sidebar and footer; advertisement reservations are passive empty boxes."
+      },
+      {
+        "field": "adaptations[3]",
+        "text": "Archived identity, birth date, email, gender and country values are replaced by the local account's: sign-up keeps the birthday (13 or older) and gender, and Birthday, Gender and Country are editable as in the January 25 and February 14, 2015 13+ recordings. Accounts made before that start with blank birthday selects. Language is retained disabled: the February 9, 2015 firsthand report lists it; English-only presentation is a local limitation."
+      },
+      {
+        "field": "adaptations[4]",
+        "text": "Billing shows the January 25, 2015 renewal line, Upgrade Membership and Cancel Renewal for renewing free plans, and the local tier/days rows otherwise. Moderation History lists the account's suspensions as January 25, 2015 '<Action> on <start> to <end> - <reason>' lines; the empty tab shows only its heading. Social Networks fields, the five-choice visibility control and Update work. Change My Username runs the June 2014 Roblox.ChangeUsername flow for R$ 1,000 and Change Email the June 2014 AddEmail.js dialog. The under-13 parent-email flow and newsletter checkbox are removed. Buy Robux opens the local purchase page, where real-money purchases remain disabled."
+      },
+      {
+        "field": "adaptations[5]",
+        "text": "Personal blurb, message policy and website era are wired to the existing settings action. The website era row is a local feature using the captured label structure; status is set on Home and the profile, as in 2015, so Settings has no Status row. The blurb limit restores the preserved account donor’s 1000-character limit."
+      },
+      {
+        "field": "adaptations[6]",
+        "text": "Rewind's optional two-step verification sits on the Security tab below the period sessions row (the former /security page redirects there). This owner-retained TOTP/recovery-code feature is a local adaptation, not an early-2015 Roblox control."
+      },
+      {
+        "field": "adaptations[7]",
+        "text": "Tab switching and update submission are reimplemented locally; archived JavaScript is never executed."
+      },
+      {
+        "field": "adaptations[8]",
+        "text": "February 9 topic 12803 confirms Personal Blurb, Profile Theme, Gender, Country, Language, Birthday, blue Update and the Social-tab rollout. The missing external Social screenshot could not be recovered. Best Friends options are omitted following the February 5 transition; no unproven friend-request privacy setting is added. The January 11, 2015 recording shows Profile Theme; December 9, 2014 and February 14, 2015 recordings omit it. Its eligibility and exact tab-body hierarchy remain gaps."
+      },
+      {
+        "field": "adaptations[9]",
+        "text": "Session control label and blue Sign Out button follow the screenshot retained in the January 8, 2015 DevForum post 11732/12, a Security tab; the February 14, 2015 recording shows Security to an ordinary account, so the control now sits there."
+      },
+      {
+        "field": "adaptations[10]",
+        "text": "Change Password now opens the captured /Login/ChangePassword.aspx destination. Its body is a disclosed local reconstruction; current 12-128-character policy and other-session revocation are local behavior."
+      },
+      {
+        "field": "adaptations[11]",
+        "text": "Tab roles/keyboard navigation, response tab and draft retention, and removal of unused email-modal donor identifiers are local interaction adaptations."
+      },
+      {
+        "field": "adaptations[12]",
+        "text": "October 6, 2026: January 11, 2015 decoded frames restore seven Privacy rows, Who can follow me, and Trade quality filter: None. No defaults are inferred from the recorded account. Blocked-list expansion, exact in-window CSS/HTML and the Profile Theme visibility predicate remain unrecovered. See references/settings/manifest.json#2015F-video/privacy-2026-10-06."
+      },
+      {
+        "field": "adaptations[13]",
+        "text": "October 30, 2026: Profile theme: sits between Country and Personal blurb for active Outrageous Builders Club members only, a 125px select of ROBLOX 3.0 (default) and Outrageous 3.0, the values and OBC exclusivity DevForum posts of August 2014-May 2015 give (references/settings/2015-profile-theme-devforum); Update saves it. Outrageous 3.0 dresses the member's profile with the January 20, 2015 obc-theme style block."
+      },
+      {
+        "field": "gaps[0]",
+        "text": "No HTML of the Dec 2014-Feb 2015 account page was recovered. The December 9, 2014 and February 14, 2015 recordings fix the structure, labels and order; June 2014 controls and stylesheets fill markup, and offsets are measured from 1366-wide recordings rather than captured."
+      },
+      {
+        "field": "gaps[1]",
+        "text": "The January 25, 2015 recording opens Billing, Security and Moderation History for one ordinary account; their exact geometry, the empty Moderation History state, cancelled-renewal wording and the open Change Username and Change Email dialogs remain unrecorded in the window. The trade quality filter keeps its disabled None because its other choices and thresholds are unrecovered, and the recorded Social values do not establish defaults."
+      },
+      {
+        "field": "videoEvidence.capture",
+        "text": "2015-01-11"
+      }
+    ]
+  },
+  "roblonium-signup-validator": {
+    "label": "Undated SignupFormValidator.js from the Roblonium archive: the script the June 20, 2014 account page loads, same generation",
+    "preservedAt": "2026-11-16",
+    "archive": "The archive's file timestamps are 2020 collection dates, so each file is undated; it is dated here by what it shares with dated captures. Three of its files are byte-identical to served copies Rewind already holds (js/My/AccountMVC.js and js/AddEmail.js to references/settings/2014M, June 20, 2014; js/Modules/Pages/Messages.js to references/messages/2015L/messages-pages.source.js), so it holds served bytes, of more than one year.",
+    "records": [
+      {
+        "file": "SignupFormValidator.source.js",
+        "source": "https://archive.roblonium.com/Web/JS.rar",
+        "pathInArchive": "js/SignupFormValidator.js",
+        "label": "observed (same generation, undated)",
+        "dating": "The June 20, 2014 account page (2014M/account.source.html) loads /js/SignupFormValidator.js between GenericModal.js and My/AccountMVC.js and defines Roblox.SignupFormValidator.Resources with thirteen keys; the script reads all thirteen and one more, invalidEmail, which only the sign-up form's email check uses. It writes #usernameErrorMessage, #UsernameError and #usernameGood and exports checkUsername, the elements and function that 2014M/AccountMVC.source.js (byte-identical to this archive's copy) binds to Desired Username:'s blur. The June 2014 stylesheet's .validator-tooltip-main p{margin:0} styles the paragraphs it writes. Wayback holds only a 2023 404 for the script itself (#2013-2014-username-videos), so its bytes are not dated directly. SignupFormValidatorGeneric.js in the same archive is a later generation (underscores allowed, Roblox in mixed case, translated resources) and is not used."
+      }
+    ],
+    "adopted": [
+      "checkUsername writes one paragraph per failed rule, in this order: Too long (over 20 characters), Too short (under 3), Contains invalid characters (anything but a-z, A-Z and 0-9). Rewind had shown only the first; it now shows every one that applies, each its own paragraph.",
+      "Only a name that passes all three is sent to the server (/UserCheck/checkifinvalidusernameforsignup): 1 is Already taken, 2 (automoderated) Can't be used, 0 the check mark. This settles the mapping #2013-2014-username-videos had left unverified.",
+      "Underscores: a new name takes letters and digits only, at sign-up and Change Username, on the page and the server alike (hasNewUsernameCharacters), as this script and the February 28, 2015 sign-up (\"Spaces and special characters are not allowed in usernames.\", references/auth-2015/2015F/register-20150228005402.source.html) refuse anything else. Accounts named before November 16, 2026 keep their underscores and still sign in with them."
+    ],
+    "notAdopted": [
+      "Can't be used: Rewind has no automatic username moderation, so its availability check has no such answer."
+    ]
+  }
+}

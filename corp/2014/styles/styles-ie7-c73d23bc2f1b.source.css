@@ -1,0 +1,17 @@
+#main {
+	background-image:none;
+}
+
+
+.page-template-sidebar-page-php #primary {
+	border-right:1px solid #ccc;
+	width: 699px;
+}
+
+.page-template-sidebar-page-php .entry-content h2 {
+	position:relative;
+}
+
+#secondary ul.children {
+	margin:5px 0 0;
+}

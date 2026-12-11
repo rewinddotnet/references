@@ -1,0 +1,77 @@
+{
+  "query": "Fidelity Search",
+  "groups": [
+    {
+      "name": "Fidelity Search 01 Long Group Name",
+      "description": "A preserved search snippet must keep its complete description in the tooltip.\nLiteral <tag> & text with a long description. Literal <tag> & text with a long description. Literal <tag> & text with a long description. Literal <tag> & text with a long description. Literal <tag> & text with a long description. Literal <tag> & text with a long description. ",
+      "members": 1001,
+      "join_policy": "open"
+    },
+    {
+      "name": "Fidelity Search 02",
+      "description": "Synthetic group 2.",
+      "members": 1,
+      "join_policy": "approval"
+    },
+    {
+      "name": "Fidelity Search 03",
+      "description": "Synthetic group 3.",
+      "members": 1,
+      "join_policy": "open"
+    },
+    {
+      "name": "Fidelity Search 04",
+      "description": "Synthetic group 4.",
+      "members": 1,
+      "join_policy": "approval"
+    },
+    {
+      "name": "Fidelity Search 05",
+      "description": "Synthetic group 5.",
+      "members": 1,
+      "join_policy": "open"
+    },
+    {
+      "name": "Fidelity Search 06",
+      "description": "Synthetic group 6.",
+      "members": 1,
+      "join_policy": "approval"
+    },
+    {
+      "name": "Fidelity Search 07",
+      "description": "Synthetic group 7.",
+      "members": 1,
+      "join_policy": "open"
+    },
+    {
+      "name": "Fidelity Search 08",
+      "description": "Synthetic group 8.",
+      "members": 1,
+      "join_policy": "approval"
+    },
+    {
+      "name": "Fidelity Search 09",
+      "description": "Synthetic group 9.",
+      "members": 1,
+      "join_policy": "open"
+    },
+    {
+      "name": "Fidelity Search 10",
+      "description": "Synthetic group 10.",
+      "members": 1,
+      "join_policy": "approval"
+    },
+    {
+      "name": "Fidelity Search 11",
+      "description": "Synthetic group 11.",
+      "members": 1,
+      "join_policy": "open"
+    },
+    {
+      "name": "Fidelity Search 12",
+      "description": "Synthetic group 12.",
+      "members": 1,
+      "join_policy": "approval"
+    }
+  ]
+}

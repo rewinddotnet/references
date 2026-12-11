@@ -1,0 +1,84 @@
+{
+  "2014-post-screenshot": {
+    "label": "June and August 2014 donors: what the Player showed after a screenshot",
+    "preservedAt": "2026-10-31",
+    "purpose": "Evidence for the Player's post-screenshot dialog (UploadMedia/PostImage.aspx in the Player's modal Internet Explorer window) and its native 'Screenshot saved' notice. No capture inside the December 2014-February 2015 window was found; both sources are disclosed earlier donors with their real dates. Usernames, places and the game GUIs behind the dialog are evidence only.",
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=rELsIL7WwHw",
+        "id": "rELsIL7WwHw",
+        "title": "How to Take Screenshots In Roblox",
+        "channel": "The Ramone Family Support",
+        "published": "2014-06-03",
+        "taskbarDate": "not legible (a phone camera filming a Windows 8 laptop screen)",
+        "dating": "June 3, 2014 donor, six months before the window: the upload date is the latest the footage can be.",
+        "stream": {
+          "format": "136 (H.264 1280x720, video only)",
+          "client": "yt-dlp web_embedded",
+          "retrieved": "2026-10-31"
+        }
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=56L9oGnuHyQ",
+        "id": "56L9oGnuHyQ",
+        "title": "How to take a screenshot on roblox",
+        "channel": "MaddyAGDLover",
+        "published": "2014-08-24",
+        "taskbarDate": "none: recorded with the Player's own F12 recorder (the game menu shows Stop Recording), so only the 3D view and CoreGui are in frame",
+        "dating": "August 24, 2014 donor, about three months before the window; its description links web.roblox.com, the host of that period.",
+        "stream": {
+          "format": "135 (H.264 854x480, video only; the highest offered)",
+          "client": "yt-dlp web_embedded",
+          "retrieved": "2026-10-31"
+        }
+      }
+    ],
+    "method": "ffmpeg -ss <seconds> decodes the first frame at or after that time; frames are saved unchanged.",
+    "records": [
+      {
+        "file": "rELsIL7WwHw-48.png",
+        "shows": "Right after Print Screen: the dialog fading in over the game (Windows 8 window animation)."
+      },
+      {
+        "file": "rELsIL7WwHw-50.png",
+        "shows": "The whole dialog over the Player: a Windows 8 window titled ROBLOX with the IE page icon at the left and a red close button, no menu or address bar, about 70% of the Player's width, centered. Inside, a white page whose content block is indented from the left; under it a dark slate band fills the rest of the window."
+      },
+      {
+        "file": "rELsIL7WwHw-94.png",
+        "shows": "Close-up (blurred): same text; a light rule spans the content width; the band starts right under 'Never show this again'."
+      },
+      {
+        "file": "rELsIL7WwHw-101.png",
+        "shows": "Clearest frame. Heading 'ROBLOX Screenshot' (large, regular weight, dark gray, sans-serif); 'Hey, you just took a screenshot in ROBLOX! You could:'; a bulleted list 'Go to My Pictures folder to check it out!' (My Pictures a blue link) and 'Paste it to your favorite painting software'; a 1px gray rule; 'The image uploading feature is disabled.'; a blue link 'Never show this again'; then the dark slate band. A vertical scrollbar arrow shows at the top right. No buttons."
+      },
+      {
+        "file": "56L9oGnuHyQ-75.png",
+        "shows": "Just after Screenshot was clicked in the game menu, before the notice appears (comparison frame)."
+      },
+      {
+        "file": "56L9oGnuHyQ-77.png",
+        "shows": "The native notice: 'Screenshot saved' in white sans-serif on a translucent black box flush with the right edge of the 3D view, just above the bottom chat bar ('To chat click here or press \"/\" key'). Visible in frames 76.5-77.5 s and gone by 78 s. No dialog appears in this recording (the in-engine recorder does not capture other windows, or the dialog was turned off)."
+      }
+    ],
+    "native": {
+      "binary": "Player 0.202.0.61121 (artifacts/native/player-source-2015-0.202.0.61121.zip, 0.202.0.61121.exe)",
+      "findings": [
+        "'Screenshot saved' is a C++ string (file offset 0xb32544, VA 0xf33744), pushed at VA 0x460883 in the Screenshot verb with a 2.0-second duration (double at VA 0xf339d0) and message slot 0; the call reaches VA 0x6ce5e0, which takes (slot < 3, text, seconds). None of the July 2015 CoreScripts contain the text: the notice is drawn by the engine, not Lua.",
+        "Neighbouring strings use the same path: 'Image uploaded to Facebook', 'Failed to upload image', 'Uploading image ...', 'Video recording started' (pushed at VA 0x48ce12 with slot 1), 'Video recording stopped', 'Video uploaded to YouTube'.",
+        "The dialog URL is '%s/UploadMedia/PostImage.aspx?seostr=%s&filename=%s&screenshotdir=%s&from=client&rand=' and for recordings '%s/UploadMedia/UploadVideo.aspx?from=client&videodir=%s&rand='; the always-post path is '%s/UploadMedia/DoPostImage.ashx?from=client'."
+      ]
+    },
+    "searched": [
+      "Wayback CDX for roblox.com/UploadMedia/* and www.roblox.com/UploadMedia/*: only 302 login redirects (PostImage.aspx 2012-02-13 and 2023-04-02, UploadVideo.aspx 2013-01-24 and 2023-04-02, DoPostImage.ashx 2023-05-14). Nothing under web.roblox.com, /CSS/Pages/UploadMedia/ or /js/UploadMedia/. m.roblox.com could not be queried (the archive was briefly offline).",
+      "wiki.roblox.com: only a 2007 'Screenshots' page.",
+      "YouTube: about 250 results across 14 queries; dated candidates from 2013-12-27 (jXE5KUAYexc, F12-recorded, no dialog in frame) through 2015-12-03 were checked. None inside the window shows the dialog."
+    ],
+    "limits": [
+      "The dialog's HTML, CSS and exact sizes are not recovered; the June 2014 footage is a phone filming a screen at an angle, so only text, order, colors and rough proportions can be read.",
+      "'The image uploading feature is disabled.' is what that member saw in June 2014; what the page showed when uploading was available (Facebook connected or not) was not filmed.",
+      "The dark band under the content is probably the period site's footer area rendered empty; that is an inference.",
+      "The UploadVideo.aspx dialog after a recording was not found on film.",
+      "The notice's exact font, size and box padding cannot be measured from the 854x480 stream."
+    ]
+  }
+}

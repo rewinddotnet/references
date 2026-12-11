@@ -1,0 +1,11 @@
+{
+  "original": "https://js.rbxcdn.com/37423dc52fe3c2f046470ac1f67ab541.js",
+  "linkedBy": "group-20150228005640.source.html",
+  "retrieved": "2026-10-04",
+  "file": "group-controller.source.js",
+  "used": [
+    "updateRolesetCount: appends selected role member count after response; no imported script is executed.",
+    "Clan invitation and leave dialog behavior; see clan-dialogs/manifest.json for source and wording dates.",
+    "My Groups description threshold, shortened text and More/Less behavior; see descriptions/manifest.json. The public group route remains full length."
+  ]
+}

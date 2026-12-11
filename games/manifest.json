@@ -1,0 +1,285 @@
+{
+  "2015A-teleport-guide": {
+    "label": "April 3, 2015 donor: ROBLOX Wiki 'TeleportService guide'",
+    "records": [
+      {
+        "file": "wiki-teleportservice-guide-20150403035045.source.html",
+        "original": "http://wiki.roblox.com:80/index.php/TeleportService_Guide",
+        "requested": "http://web.archive.org/web/20150403035045id_/http://wiki.roblox.com:80/index.php/TeleportService_Guide",
+        "capture": "2015-04-03T03:50:45Z",
+        "retrievedAt": "2026-10-28",
+        "status": 200,
+        "classification": "April 2015 donor, about five weeks after the window; CDX holds no in-window capture of this article (the February 17, 2015 'Teleportation' capture covers CFrame movement, not TeleportService)."
+      }
+    ],
+    "statements": [
+      "TeleportService teleports a player from one place to another 'without the use of the website' and 'can be used to advertise someone else's place by providing a teleport inside a GUI in your game': cross-game destinations were allowed.",
+      "Methods documented: Teleport(placeId [, player]), TeleportToSpawnByName, TeleportToPlaceInstance, GetPlayerPlaceInstanceAsync.",
+      "Teleports also bring players to places created in game with AssetService."
+    ],
+    "limits": [
+      "Wiki prose; it establishes behavior, not presentation or the exact error paths of refused teleports."
+    ]
+  },
+  "2015F": {
+    "label": "Early-2015 (February 28, 2015) sources",
+    "sources": [
+      {
+        "key": "games",
+        "original": "http://www.roblox.com:80/games",
+        "requested": "https://web.archive.org/web/20150228010335id_/http://www.roblox.com:80/games",
+        "resolved": "https://web.archive.org/web/20150228010335id_/http://www.roblox.com:80/games",
+        "stamp": "20150228010335",
+        "file": "games-20150228010335.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "styles": [
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "requested": "https://web.archive.org/web/20150228010335id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolved": "https://web.archive.org/web/20150228024842id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___7634deb09c3bdd97711664ae7c70ca3a_m.css",
+            "resolvedTimestamp": "20150228024842",
+            "file": "games-style-0.source.css",
+            "contentType": "text/css"
+          },
+          {
+            "original": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___87ae6334f6a4bc39cf6ef1bf3c8e05a3_m.css",
+            "requested": "https://web.archive.org/web/20150228010335id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___87ae6334f6a4bc39cf6ef1bf3c8e05a3_m.css",
+            "resolved": "https://web.archive.org/web/20150227225611id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___87ae6334f6a4bc39cf6ef1bf3c8e05a3_m.css",
+            "resolvedTimestamp": "20150227225611",
+            "file": "games-style-1.source.css",
+            "contentType": "text/css"
+          }
+        ]
+      },
+      {
+        "key": "games-cards",
+        "original": "http://www.roblox.com/games/moreresultscached?SortFilter=0&TimeFilter=0&GenreID=1&GameFilter=1&MinBCLevel=0&StartRows=0&MaxRows=12&IsUserLoggedIn=false&NumberOfRowsToOccupy=1&NumberOfColumns=4&IsInHorizontalScrollMode=true&DeviceTypeId=1&AdSpan=0&AdAlignment=0",
+        "requested": "https://web.archive.org/web/20150218204654id_/http://www.roblox.com/games/moreresultscached?SortFilter=0&TimeFilter=0&GenreID=1&GameFilter=1&MinBCLevel=0&StartRows=0&MaxRows=12&IsUserLoggedIn=false&NumberOfRowsToOccupy=1&NumberOfColumns=4&IsInHorizontalScrollMode=true&DeviceTypeId=1&AdSpan=0&AdAlignment=0",
+        "resolved": "https://web.archive.org/web/20150218204654id_/http://www.roblox.com/games/moreresultscached?SortFilter=0&TimeFilter=0&GenreID=1&GameFilter=1&MinBCLevel=0&StartRows=0&MaxRows=12&IsUserLoggedIn=false&NumberOfRowsToOccupy=1&NumberOfColumns=4&IsInHorizontalScrollMode=true&DeviceTypeId=1&AdSpan=0&AdAlignment=0",
+        "stamp": "20150218204654",
+        "file": "games-cards-20150218204654.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "note": "Popular list cards the February Games page appended (February 18, 2015).",
+        "styles": []
+      },
+      {
+        "key": "games-paid-cards",
+        "original": "http://www.roblox.com/games/moreresultscached?SortFilter=9&TimeFilter=2&GenreID=1&GameFilter=1&MinBCLevel=0&StartRows=0&MaxRows=12&IsUserLoggedIn=false&NumberOfRowsToOccupy=1&NumberOfColumns=4&IsInHorizontalScrollMode=true&DeviceTypeId=1&AdSpan=0&AdAlignment=0",
+        "requested": "https://web.archive.org/web/20150218204654id_/http://www.roblox.com/games/moreresultscached?SortFilter=9&TimeFilter=2&GenreID=1&GameFilter=1&MinBCLevel=0&StartRows=0&MaxRows=12&IsUserLoggedIn=false&NumberOfRowsToOccupy=1&NumberOfColumns=4&IsInHorizontalScrollMode=true&DeviceTypeId=1&AdSpan=0&AdAlignment=0",
+        "resolved": "https://web.archive.org/web/20150218204654id_/http://www.roblox.com/games/moreresultscached?SortFilter=9&TimeFilter=2&GenreID=1&GameFilter=1&MinBCLevel=0&StartRows=0&MaxRows=12&IsUserLoggedIn=false&NumberOfRowsToOccupy=1&NumberOfColumns=4&IsInHorizontalScrollMode=true&DeviceTypeId=1&AdSpan=0&AdAlignment=0",
+        "stamp": "20150218204654",
+        "file": "games-paid-cards-20150218204654.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "note": "Top Paid (SortFilter=9) cards from the same February 18, 2015 Games page load: each paid card fills the hover snap-right with its price and copies bought.",
+        "styles": []
+      },
+      {
+        "key": "games-search-cards",
+        "original": "https://www.roblox.com/games/moreresultscached?StartRows=0&MaxRows=40&IsUserLoggedIn=false&NumberOfColumns=0&IsInHorizontalScrollMode=false&DeviceTypeId=1&Keyword=Who+Killed+Baymax%3F+%5BObby%5D&adSpan=-8&adAlignment=0",
+        "requested": "https://web.archive.org/web/20150209161437id_/https://www.roblox.com/games/moreresultscached?StartRows=0&MaxRows=40&IsUserLoggedIn=false&NumberOfColumns=0&IsInHorizontalScrollMode=false&DeviceTypeId=1&Keyword=Who+Killed+Baymax%3F+%5BObby%5D&adSpan=-8&adAlignment=0",
+        "resolved": "https://web.archive.org/web/20150209161437id_/https://www.roblox.com/games/moreresultscached?StartRows=0&MaxRows=40&IsUserLoggedIn=false&NumberOfColumns=0&IsInHorizontalScrollMode=false&DeviceTypeId=1&Keyword=Who+Killed+Baymax%3F+%5BObby%5D&adSpan=-8&adAlignment=0",
+        "stamp": "20150209161437",
+        "file": "games-search-cards-20150209161437.source.html",
+        "contentType": "text/html; charset=utf-8",
+        "note": "Search results cards (February 9, 2015): the same card in the single-list view.",
+        "styles": []
+      }
+    ]
+  },
+  "2015F-behavior": {
+    "purpose": "The Games page script bundle linked by the February 28, 2015 Games capture, for how the Filter By, Time and Genre menus behaved. Evidence only; retained inert and never served or executed.",
+    "primaryLinkage": {
+      "file": "references/games/2015F/games-20150228010335.source.html",
+      "capture": "2015-02-28T01:03:35Z",
+      "line": 78,
+      "shows": "<script src='http://js.rbxcdn.com/20614bae703c441aaaf5611ac8370ffd.js'>, the bundle page___06fa72a057928685e4dc25a32de32b12_m (history.js, AdsHelper.js, Games/GamesDisplayShared.js, Games/GamesPageContainerBehavior.js, Games/GamesListBehavior.js, Accounts/EmailEntryModal.js, GenericConfirmation.js)."
+    },
+    "records": [
+      {
+        "file": "games-page-bundle.source.js",
+        "requested": "https://js.rbxcdn.com/20614bae703c441aaaf5611ac8370ffd.js",
+        "status": 200,
+        "retrieved": "2026-10-29",
+        "classification": "Current response of the hash-addressed URL named by the in-window capture (decoded from transfer compression). The Wayback Machine was offline at retrieval, so no archived copy was compared."
+      }
+    ],
+    "observations": [
+      "On a SortFilter change, nf() disables Time for options marked data-hidetimefilter and calls ti('disabled'), leaving one Now option with value 0; otherwise ti('enabled') rebuilds Past Day, Past Week and All Time and selects fi=2 (Past Week), on every sort change, whatever Time showed before.",
+      "wi() builds the pushed address from the enabled selects only (SortFilter=..&TimeFilter=..&GenreFilter=..), so a disabled Time is left out and a time-enabled sort carries TimeFilter=2.",
+      "getDefaultTimeFilterForSortFilter() also forces TimeFilter=2 for Top Rated (data-defaultweeklyratings), Top Paid (data-defaulttoppaidtoweekly) and Recommended in the horizontal Default lists; the same capture's Top Paid row request is moreresultscached?SortFilter=9&TimeFilter=2 (references/games/2015F/manifest.json)."
+    ]
+  },
+  "archive-notes/archive-modern-games": {
+    "archive": "src/lib/archives/archive-modern-games.json, removed after commit 750d4886f",
+    "notes": [
+      {
+        "field": "2014.source",
+        "text": "references/frame/2014-june/games.source.html"
+      },
+      {
+        "field": "2014.cardSource",
+        "text": "references/frame/2014-june (Hamblox 2014 cache/june SortFilter=0 list response; identical to the September 6, 2014 card)"
+      },
+      {
+        "field": "2015.cardFile",
+        "text": "references/games/2015F/games-cards-20150218204654.source.html"
+      },
+      {
+        "field": "2015.generation",
+        "text": "classic"
+      },
+      {
+        "field": "2015.css",
+        "text": "/2015/games-classic.css"
+      },
+      {
+        "field": "2015.scope",
+        "text": "games-classic-2015"
+      },
+      {
+        "field": "2015.media[http://images.rbxcdn.com/bf9c0660cdeb6283b71aa9237716519e.png].original",
+        "text": "http://images.rbxcdn.com/bf9c0660cdeb6283b71aa9237716519e.png"
+      },
+      {
+        "field": "2015.media[http://images.rbxcdn.com/bf9c0660cdeb6283b71aa9237716519e.png].path",
+        "text": "/2015/games-classic/bf9c0660cdeb6283b71aa9237716519e.png"
+      },
+      {
+        "field": "2015.media[http://images.rbxcdn.com/bf9c0660cdeb6283b71aa9237716519e.png].resolvedTimestamp",
+        "text": "20150227225612"
+      },
+      {
+        "field": "2015.media[http://images.rbxcdn.com/ab6e44a9d9ebfde2244da961275acd06.png].original",
+        "text": "http://images.rbxcdn.com/ab6e44a9d9ebfde2244da961275acd06.png"
+      },
+      {
+        "field": "2015.media[http://images.rbxcdn.com/ab6e44a9d9ebfde2244da961275acd06.png].path",
+        "text": "/2015/games-classic/ab6e44a9d9ebfde2244da961275acd06.png"
+      },
+      {
+        "field": "2015.media[http://images.rbxcdn.com/ab6e44a9d9ebfde2244da961275acd06.png].resolvedTimestamp",
+        "text": "20150227225612"
+      },
+      {
+        "field": "2015.media[http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue.png].original",
+        "text": "http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue.png"
+      },
+      {
+        "field": "2015.media[http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue.png].path",
+        "text": "/2015/games-classic/bg-btn-blue.png"
+      },
+      {
+        "field": "2015.media[http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue.png].resolvedTimestamp",
+        "text": "20150228053523"
+      },
+      {
+        "field": "2015.media[http://www.roblox.com/images/Icons/img-robux.png].original",
+        "text": "http://www.roblox.com/images/Icons/img-robux.png"
+      },
+      {
+        "field": "2015.media[http://www.roblox.com/images/Icons/img-robux.png].path",
+        "text": "/2015/games-classic/img-robux.png"
+      },
+      {
+        "field": "2015.media[http://www.roblox.com/images/Icons/img-robux.png].resolvedTimestamp",
+        "text": "20150226211031"
+      },
+      {
+        "field": "2015.media[http://www.roblox.com/images/searchIcon.png].original",
+        "text": "http://www.roblox.com/images/searchIcon.png"
+      },
+      {
+        "field": "2015.media[http://www.roblox.com/images/searchIcon.png].path",
+        "text": "/2015/games-classic/searchIcon.png"
+      },
+      {
+        "field": "2015.media[http://www.roblox.com/images/searchIcon.png].resolvedTimestamp",
+        "text": "20150227225617"
+      },
+      {
+        "field": "2015.media[http://www.roblox.com/images/Icons/thumbsup.png?1].original",
+        "text": "http://www.roblox.com/images/Icons/thumbsup.png?1"
+      },
+      {
+        "field": "2015.media[http://www.roblox.com/images/Icons/thumbsup.png?1].path",
+        "text": "/2015/games-classic/thumbsup.png"
+      },
+      {
+        "field": "2015.media[http://www.roblox.com/images/Icons/thumbsup.png?1].resolvedTimestamp",
+        "text": "20150301023811"
+      },
+      {
+        "field": "2015.gaps[0]",
+        "text": "Game cards follow the archived February 9 and 18, 2015 moreresultscached responses; local thumbnails fill the source image box."
+      },
+      {
+        "field": "2015.gaps[1]",
+        "text": "The right-column rectangles are local ad reservations filled by the site ad runtime."
+      },
+      {
+        "field": "2014-september.source",
+        "text": "https://web.archive.org/web/20140906062348id_/http://www.roblox.com/games"
+      },
+      {
+        "field": "2014-september.cardSource",
+        "text": "https://pastebin.com/90tV13JT"
+      }
+    ]
+  },
+  "2015-search-filters-video": {
+    "purpose": "What the Games page filters looked like while search results showed: Filter By, Time and Genre all disabled and faded. Used for src/lib/games/modern-games.ts, src/lib/eras/2015/period/Games2015.svelte and static/2015/games-classic.css. Evidence only; recorded games, users and ads are not served.",
+    "retrievedOn": "2026-11-15",
+    "method": "yt-dlp 2026.10.26 in work/ytvenv; native frames decoded with ffmpeg (-ss after -i), no crop or resize.",
+    "servedBehavior": {
+      "script": "references/games/manifest.json#2015F-behavior (February 28, 2015 bundle): Roblox.GamesDisplayShared.toggleSearch(\"on\") sets #SortFilter, #TimeFilter and #GenreFilter disabled and adds class disabled to #FiltersAndSort; \"off\"/\"reset\" undo both.",
+      "stylesheet": "references/games/2015F/games-style-1.source.css (February 28, 2015) carries #FiltersAndSort.disabled .filter{opacity:.5;}, which fades the labels as well as the menus."
+    },
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=EmjwpesJ5Xo",
+        "title": "ROBLOX: How to get 31 pages of badges in minutes! - MADMINERS1's Tutorials",
+        "channel": "MADMINER s",
+        "uploadDate": "2015-02-17",
+        "publicationUtc": "2015-02-17T15:42:23Z",
+        "dateClassification": "Observed (in window): February 17, 2015.",
+        "stream": {
+          "codec": "h264",
+          "width": 1280,
+          "height": 720
+        },
+        "viewer": "MADMINERS1, signed in, no Builders Club (0 ROBUX, 10 Tickets), Internet Explorer on www.roblox.com, recorded with Screencast-O-Matic. No toolbar or page overlay other than a Notepad window; nothing on the page differs from the served markup cited.",
+        "records": [
+          {
+            "file": "EmjwpesJ5Xo-115.png",
+            "videoTimeSeconds": 115,
+            "shows": "Search Results - \"Badge Walk\": Filter By (Recommended), Time (Now) and Genre (All) all greyed with pale labels; Cancel beside the search box."
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=W2oG7T_HJDU",
+        "title": "How To Get Free Robux! 2015 JANUARY 17",
+        "channel": "naaziha games",
+        "uploadDate": "2015-01-17",
+        "publicationUtc": "2015-01-17T21:55:45Z",
+        "dateClassification": "Observed (in window): January 17, 2015 (taskbar 17/01/2015).",
+        "stream": {
+          "codec": "h264",
+          "width": 1280,
+          "height": 720
+        },
+        "viewer": "A signed-in member (364 ROBUX, 3 Tickets) in Chrome on web.roblox.com; no extension draws on the page.",
+        "records": [
+          {
+            "file": "W2oG7T_HJDU-121.png",
+            "videoTimeSeconds": 121,
+            "shows": "Search Results - \"test roblox gear\": Filter By (Default), Time (Now) and Genre (All) all greyed with pale labels."
+          }
+        ]
+      }
+    ],
+    "conclusions": [
+      "Observed (in window): two recordings in different browsers agree with the served script and stylesheet. Rewind now disables all three filters and fades the bar while a 2015 search shows; Rewind had disabled only Time."
+    ]
+  }
+}

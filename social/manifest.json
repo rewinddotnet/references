@@ -1,0 +1,60 @@
+{
+  "2015F": {
+    "label": "February 2015 authenticated social UI crops",
+    "records": [
+      {
+        "file": "clan-topic.json",
+        "url": "https://devforum.roblox.com/t/12622.json",
+        "role": "dated-firsthand-report",
+        "postedAt": "2015-02-03T18:14:07Z",
+        "retrieved": "2026-09-20"
+      },
+      {
+        "file": "clan.png",
+        "url": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/a/5/c/1/a5c17782f0d89b41fd7d0353b9bec1851a172467.png",
+        "role": "attached-screenshot",
+        "postedAt": "2015-02-03T18:14:07Z",
+        "retrieved": "2026-09-20"
+      },
+      {
+        "file": "home-feed-topic.json",
+        "url": "https://devforum.roblox.com/t/13307.json",
+        "role": "dated-firsthand-report",
+        "postedAt": "2015-02-28T15:22:37Z",
+        "retrieved": "2026-09-20"
+      },
+      {
+        "file": "home-feed.png",
+        "url": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/5/f/2/2/5f22c10192e7ca0d47e2ee5446cca9f7bcc35396.png",
+        "role": "attached-screenshot",
+        "postedAt": "2015-02-28T15:22:37Z",
+        "retrieved": "2026-09-20"
+      }
+    ],
+    "scope": [
+      "Clan: February 3 firsthand screenshot shows red/green presence dots and a Page 3 of 7 input with previous/next controls. It corroborates the shared captured group pager. The reported long-name overflow is a defect, not a desired layout.",
+      "Home: February 28 firsthand screenshot shows two created-a-new-place entries, linked creator/place names, avatar and timestamp. It proves this row type only, not the entire Home dashboard.",
+      "These are dated posts with attached screenshots; the precise screenshot exposure time is not independently recorded. Archived identities and content are evidence only, never live application data."
+    ],
+    "homeFeedReport": {
+      "post": {
+        "id": 144553,
+        "number": 1,
+        "createdAt": "2015-02-28T15:22:37Z",
+        "updatedAt": "2024-10-28T23:24:29.495Z",
+        "version": 2,
+        "editReason": "downloaded local copies of images"
+      },
+      "observations": [
+        "The report describes place-creation feed entries from a friend whom the author is not following. This is bounded in-window textual support for using friendship without a following prerequisite, matching Rewind’s existing Home query; the author’s requested unfollowed-friend exclusion is a proposal, not observed shipped behavior.",
+        "The attachment shows February 24, 2015 row dates and the already-rendered creator, created a new place wording, linked place and timestamp hierarchy. Its dimensions and visible dates do not certify original website CSS geometry or original image upload time.",
+        "The March 4, 2015 staff reply describes programmatic-place notification spam as a bug. It is outside the product window and neither establishes a shipped fix nor justifies reproducing the spam in Rewind."
+      ],
+      "limits": [
+        "The first post was edited in October 2024; the stated image-localization edit reason does not independently prove that its historical text and image bytes were unchanged.",
+        "The post is a firsthand account, not preserved original feed-handler or server-response bytes. It does not prove universal friendship eligibility, ordering, group membership policy, author inclusion or mute controls.",
+        "Original authenticated Home HTML/CSS, screenshot exposure, zoom and extension effects remain unknown. Account identities, place names and row timestamps remain source content only."
+      ]
+    }
+  }
+}

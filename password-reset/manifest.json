@@ -1,0 +1,55 @@
+{
+  "2015G-reset-video": {
+    "label": "Observed (same generation, July 4 and August 25, 2015): the emailed password-reset link's page, /Login/ResetPassword.aspx?Ticket=…, and the request page's submitted reply",
+    "scope": "Evidence for the emailed link's form in both themes (src/lib/eras/common/period/AccountRecoveryForm.svelte) and the Reset Password reply (src/lib/server/auth/account-recovery.ts). No Wayback capture of the page survives (references/site-pages/2015-search-log.md, second pass).",
+    "generation": "Same Login/ folder generation as the target pages: the August 25 recording's request page (0:43-0:47) has the February 28, 2015 form (references/early-2015-authenticated/2015-11-Login-ResetPasswordRequest.aspx.html) and the July 24, 2014 donor's (references/auth-2014/manifest.json#2014L-reset-request) heading, copy, red email line, Username field and Reset Password / Usernames Reminder links, element for element as far as the frame shows. The signed-out header around both pages changed between the recordings (dark Games/Catalog/Develop/Forums on August 25, blue with ROBUX on July 4), and the August 25 signed-in pages already show the mid-2015 home ('Hello, CodproWTF!'), but the two recordings' reset bodies agree with each other. When the reset page itself was introduced is not documented; no earlier copy was found.",
+    "videos": [
+      {
+        "id": "JLIxf3MliaA",
+        "url": "https://www.youtube.com/watch?v=JLIxf3MliaA",
+        "title": "How to get your roblox account back if you forget password",
+        "uploadDate": "2015-08-25",
+        "found": "YouTube results page, query 'forgot password roblox after:2014-07-01 before:2015-09-30' (November 15, 2026)",
+        "stream": "1280x720 H.264, video only, yt-dlp 2026.10.26 web_embedded client; frames decoded with ffmpeg (-ss before -i), no crop or resize",
+        "viewer": "Signed out, the account CodproWTF's owner holding the emailed link; Chrome on Windows 10 at 100% zoom (the 970px page column and default control sizes); a Screencast-O-Matic watermark and a Notepad overlay at other times. No extension or user style touches the page body.",
+        "records": [
+          {
+            "file": "JLIxf3MliaA-46.png",
+            "time": "46 s",
+            "shows": "/Login/ResetPasswordRequest.aspx after Reset Password: beside the link, 'An email with instructions has been sent to you. Please check your spam or bulk email if you do not receive your email.'"
+          },
+          {
+            "file": "JLIxf3MliaA-214.5.png",
+            "time": "214.5 s",
+            "shows": "https://www.roblox.com/Login/ResetPassword.aspx?Ticket=<guid>: the leaderboard ad, then 'Reset Password' in the request page's heading style; the red line 'Create a new password. Do not use your old password.'; bold labels Username:, New Password:, Confirm New Password: beside the fields, the username in a greyed (disabled) field; an unstyled 'Set Password' button under the fields."
+          },
+          {
+            "file": "JLIxf3MliaA-230.5.png",
+            "time": "230.5 s",
+            "shows": "After Set Password the tab is titled 'CodproWTF - ROBLOX' at www.roblox.com/User.aspx: the account is signed in and lands on its own profile."
+          }
+        ]
+      },
+      {
+        "id": "dKZxIdc9DzQ",
+        "url": "https://www.youtube.com/watch?v=dKZxIdc9DzQ",
+        "title": "roblox how to reset pssword",
+        "uploadDate": "2015-07-04",
+        "found": "YouTube results page, query 'how to reset password roblox after:2014-07-01 before:2015-09-30' (November 15, 2026)",
+        "stream": "1278x720 H.264, video only, yt-dlp 2026.10.26 web_embedded client",
+        "viewer": "Signed out, a different account holder (Notepad menus in French, its steps in English); Chrome, zoom not measured.",
+        "records": [
+          {
+            "file": "dKZxIdc9DzQ-300.png",
+            "time": "300 s",
+            "shows": "The same Reset Password page at /Login/ResetPassword.aspx?Ticket=…: heading, red instruction, Username (greyed), New Password, Confirm New Password and Set Password, in the blue July 2015 header. A second, independent recording of the body."
+          }
+        ]
+      }
+    ],
+    "notBuilt": [
+      "The page's address: Rewind's emailed link still opens /Login/ResetPasswordRequest.aspx?token=…; the period link was /Login/ResetPassword.aspx?Ticket=….",
+      "The reply to an unknown username, a mismatched confirmation, an expired or used ticket, and the Usernames Reminder reply: not recorded. Rewind gives the recorded reply for every Reset Password request so the page never reveals which accounts exist, and keeps its own lines for the rest."
+    ]
+  }
+}

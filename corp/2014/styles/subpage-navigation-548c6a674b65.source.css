@@ -1,0 +1,128 @@
+.widget_subpages_navigation h3.widget-title {
+	display:none;
+}
+#secondary ul.subpages-navi-widget,
+#secondary .subpaegs-navi-widget ul{
+	width:183px;
+}
+
+#secondary ul.subpages-navi .hitarea{
+	background-image: url(_images/subpages-navigation-hitarea.gif)!important;
+	background-repeat: no-repeat;
+	cursor:pointer;
+	height:25px;
+	left:0px;
+	position:absolute;
+	top:0px;
+	width:140px!important;
+	z-index: 101;
+}
+* html .hitarea{
+	display:inline;
+	float:none;
+	position: absolute;
+}
+#secondary ul.subpages-navi li.expandable {
+	min-height:18px;
+}
+#secondary ul.subpages-navi li.collapsible {
+	height:auto;
+}
+
+#secondary ul.subpages-navi li.expandable>.hitarea {
+	background-position:3px -2px;
+	margin-left:0px!important;
+	margin-right:10px;
+}
+#secondary ul.subpages-navi li.collapsible>.hitarea {
+	background-position:-16px -3px;
+	margin-left:0px!important;
+	margin-right:10px;
+}
+#secondary ul.subpages-navi li {
+	margin-top:1px;
+}
+#secondary ul.subpages-navi-widget a {
+	display:block;
+	font-weight:bold;
+	padding:0 0 0 4px;
+}
+#secondary ul.subpages-navi a:hover{
+	text-decoration:underline;
+}
+#secondary li.subpages-navi-level-0.parent a{
+	pointer-events: none;cursor: default;
+}
+
+#secondary li.subpages-navi-level-0.parent a {
+	left: 24px;
+	padding: 3px 10px 3px 0;
+	position: absolute;
+	top: 0px;
+	z-index: 50;
+}
+#secondary li.subpages-navi-node.subpages-navi-level-1 {
+	margin: 10px 0 0px 35px;
+	padding-bottom:5px;
+	position:relative;
+}
+#secondary li.subpages-navi-level-1 a {
+	pointer-events:auto!important;
+	cursor:pointer!important;
+	height:auto;
+	list-type:circle!important;
+}
+#secondary ul.children {
+	list-style-type:none;
+	margin:25px 0 0;
+	padding:0;
+	position:relative;
+	min-width: 0;
+}
+
+#secondary li.subpages-navi-level-0.parent ul.children li {
+	position:relative;
+	min-width: 0;
+}
+#secondary li.subpages-navi-level-0.parent ul.children li a {
+	font-weight:normal;
+	top: 0px;
+	left: 0px;
+	margin-bottom: 0;
+	padding: 0px;
+	position:relative;
+	min-width: 0;
+}
+
+
+#secondary ul.subpages-navi li.collapsible > .hitarea {
+	background-position: -138px -3px;
+}
+#secondary li.subpages-navi-node.subpages-navi-level-1 a {
+	line-height: 15px;
+}
+#secondary li.subpages-navi-node.subpages-navi-level-1.subpages-navi-current-level a {
+	color:#000!important;
+}
+#secondary li.subpages-navi-node.subpages-navi-level-0.parent {
+	background:url(_images/collapse_bg.jpg) repeat-x bottom;
+	border:solid 1px #d9d9d9;
+	height:auto;
+	padding:3px 10px 3px 0;
+	position:relative;
+}
+#secondary li.subpages-navi-node.subpages-navi-level-1 a {
+	font-size:13px!important;
+}
+#secondary ul.subpages-navi li a {
+
+}
+#secondary ul.subpages-navi li a:hover {
+	text-decoration:underline;
+}
+#secondary ul.subpages-navi li.subpages-navi-current-level a {
+	color:#000!important;
+}
+#secondary ul.subpages-navi li.subpages-navi-current-level ul li.subpages-navi-node a {
+	color:#095FB5!important;
+}

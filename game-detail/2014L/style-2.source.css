@@ -1,0 +1,24 @@
+﻿/* default layout */
+.ajax__tab_default .ajax__tab_header {white-space:nowrap;}
+.ajax__tab_default .ajax__tab_outer {display:-moz-inline-box;display:inline-block}
+.ajax__tab_default .ajax__tab_inner {display:-moz-inline-box;display:inline-block}
+.ajax__tab_default .ajax__tab_tab {margin-right:4px;overflow:hidden;text-align:center;cursor:pointer;display:-moz-inline-box;display:inline-block}
+
+/* xp theme */
+.ajax__tab_xp .ajax__tab_header {font-family:verdana,tahoma,helvetica;font-size:11px;background:url(WebResource.axd?d=lPRYSEUL68N5aF-tchccJlpDqf1SDWtwKR2pJ-PzUDp4laS9zj3mvbPwI9S7fZ2_14X0NHCpLwP8FVVOaT5VnDdTlMLb9JbFj-IYKAIjdLB5WF-wFv-3Cx8hxwrYRcRcSkuNYQ2&t=635531140100000000) repeat-x bottom;}
+.ajax__tab_xp .ajax__tab_outer {padding-right:4px;background:url(WebResource.axd?d=Sfe967NToY0P_vCVxv2kg_bKBpOruHSsZJgAtka7XTi7drKUqYA2RffpoK9UpXykgEg781fV5BjECjPT0IzoETDuwxifJTi6jskVwIBl_WedQZbfJms0b21aSTjsAfTvn5tx9w2&t=635531140100000000) no-repeat right;height:21px;}
+.ajax__tab_xp .ajax__tab_inner {padding-left:3px;background:url(WebResource.axd?d=BZBlMdipHcJZ_DxJ1vBzHZ44uaxKfAxl2jXPqYJeHVqOXZoTlAmpCb2eVOppQX26IbSoXZnARKqcizl4rKJ50MB4DVuDTiyUAVAXzYRXWm_Wl25EeKJQ_McNCATbZTOqC0IVBg2&t=635531140100000000) no-repeat;}
+.ajax__tab_xp .ajax__tab_tab {height:13px;padding:4px;margin:0;background:url(WebResource.axd?d=RTYJbYS4JHOV0mk8-IKFF7x8EtCvyQ1RTZfy2-gdGAx6QFXyFVM24s8oI9hW8faADhjceBp4dGGICMhKuE3J_MR6dr_YjHG4zxp7CtA6iBnKkTkrstX6Go6jr6m3FCGYIhY1Xw2&t=635531140100000000) repeat-x;}
+.ajax__tab_xp .ajax__tab_hover .ajax__tab_outer {background:url(WebResource.axd?d=axgz9QDg-pbUyvWCV-JscPBTmnpjMIq5QuwclSFaUZhdJ7CfbmWoxMCer0kVkfy7MA_kCen7Tn4g2hGezJ881_M2TARZl96IY90Ht8QRkEVTPxP7RoHi3AIXANozPXkybLDTMw2&t=635531140100000000) no-repeat right;}
+.ajax__tab_xp .ajax__tab_hover .ajax__tab_inner {background:url(WebResource.axd?d=p8VGmZXYGBPajpN9h-3qQ6pKqm6Apmd5D_t5rYXOLLNw0lImVg2PPoP5asrRW5G51DvRbmhazlsgv6mjwxXdOlv3efgazFcoQf00sV_ugOzdhpYS4Cy2NC0th7hMyacV0VsJGg2&t=635531140100000000) no-repeat;}
+.ajax__tab_xp .ajax__tab_hover .ajax__tab_tab {background:url(WebResource.axd?d=fKeIFrlx0xdjLUGOoGGxfpGuMCC4u5-_rfmQ0WRtGoAK2SdrN6iqCFPqKd6IWB0iCSRgXD2nLhAg-e5jXUtuQUG4586525PtJwVWCpDzaNhVELmIMOlHK4M4HhUmcpj0JsEMIA2&t=635531140100000000) repeat-x;}
+.ajax__tab_xp .ajax__tab_active .ajax__tab_outer {background:url(WebResource.axd?d=PEtyrMtwQuDYf3B8LWAI4hKVfKy-Qj-ebAGMfqfRyLd_d0eUwxmdx4cG5mWAtKlJ-Pw5Q8tNyKeH_hCtXP3KjAn9MUTJue0yr1BiUuZ6I0xNaMs_Y-KiADsm8iHh_8zMOQwXF8o2UotoXLMOnx9CgDi8SEk1&t=635531140100000000) no-repeat right;}
+.ajax__tab_xp .ajax__tab_active .ajax__tab_inner {background:url(WebResource.axd?d=3mIYZUHP5aakODSZkLs-do5fMw1LwNZGBGr1hcnGtBHxViEs0qAf-45eTUY5QcZMaMlsadgT6R57-o2QpZTAyhd_oChQ2sIAj2gb0x3fOWmMYvhRBMV9vTHgFwyp-NFRtg2nZQ2&t=635531140100000000) no-repeat;}
+.ajax__tab_xp .ajax__tab_active .ajax__tab_tab {background:url(WebResource.axd?d=iLgRz4Fm8cj4OxfkwV15--lQSkgzBx_ehERmURK-SWPdjS9QELt0J4sj-1pC-OaeuDTojXTtNjUAD62Gz1ZlIAqZT6j2HRpS7KIjcU561cyi4CbTPcidSBWP--J3GlY7W6CCtg2&t=635531140100000000) repeat-x;}
+.ajax__tab_xp .ajax__tab_body {font-family:verdana,tahoma,helvetica;font-size:10pt;border:1px solid #999999;border-top:0;padding:8px;background-color:#ffffff;}
+
+/* scrolling */
+.ajax__scroll_horiz {overflow-x:scroll;}
+.ajax__scroll_vert {overflow-y:scroll;}
+.ajax__scroll_both {overflow:scroll}
+.ajax__scroll_auto {overflow:auto}

@@ -1,0 +1,79 @@
+{
+  "2014D-not-approved": {
+    "purpose": "Anatomy of the signed-in moderation page /Membership/NotApproved.aspx?ID=<userId> (tab title \"ROBLOX | Disabled Account\") shown to banned or warned users. One December 1, 2014 in-window recording establishes the timed-ban state; April, May and August 2015 donors fill the Warning reactivation controls and corroborate the copy. Account names, offensive content and moderator text are evidence only.",
+    "pageUrl": "http://www.roblox.com/Membership/NotApproved.aspx?ID=<userId>",
+    "waybackSummary": "CDX for roblox.com/Membership/NotApproved*, www./web. hosts and lowercase variants (2007-2017) holds no 200 capture: every entry is a signed-out 302 to /Login/Default.aspx (2007-2015), a 404 for the extensionless path (2013-09-13) or a 301 (2016-2017). The page HTML and CSS were never archived.",
+    "ownerTestimony": "Owner, October 28, 2026: when a timed ban ran out, the page offered the same I Agree and Reactivate My Account step as a Warning. Rewind's Account Deleted heading for a ban without an end is not witnessed in these sources.",
+    "records": [
+      {
+        "file": "BZUcFnqGcTk-t6-banned-1-day.png",
+        "source": "https://www.youtube.com/watch?v=BZUcFnqGcTk",
+        "title": "banned for a day. roblox",
+        "channel": "Lottery248 (@lottery248)",
+        "publicationUtc": "2014-12-01T10:53:44Z",
+        "classification": "in-window (December 1, 2014): page reads Reviewed: 12/1/2014 4:47:20 AM",
+        "method": "yt-dlp format 18 (640x360) of the public video, ffmpeg single frame at 6.0 s, unscaled PNG",
+        "shows": "Banned for 1 Day inside the normal signed-in 2015 frame (blue top bar with Games / Catalog / Develop / ROBUX and search; left rail with username, Upgrade Now, Home ... Blog, event and Merchandise links). Centered white panel with 1px dark border: heading, intro paragraph, Reviewed:, Moderator Note:, bordered box with Reason: Adult Content and Offensive Item: (forum post Subject | Body, indented), guidelines line, disabled-for-1-day line with re-activate date 12/2/2014 4:47:20 AM, appeals email line, Logout button."
+      },
+      {
+        "file": "9qCWgYBoxNo-t3-warning.png",
+        "source": "https://www.youtube.com/watch?v=9qCWgYBoxNo",
+        "title": "ROBLOX Warning!!! xD",
+        "channel": "greenlegocats123 (@greenlegocats123)",
+        "publicationUtc": "2015-04-23T04:02:44Z",
+        "classification": "April 2015 donor (Reviewed: 4/22/2015 4:29:45 AM), about eight weeks after the window; only witness of the Warning state and reactivation controls",
+        "method": "yt-dlp format 18 (640x360), ffmpeg single frame at 3.0 s, unscaled PNG. Recording is cropped to the panel; site chrome not visible.",
+        "shows": "Warning heading; same intro, Reviewed:, Moderator Note: and Reason/Offensive Item box; then 'You may re-activate your account by agreeing to our Terms of Service.' (Terms of Service underlined link), an unchecked checkbox labelled I Agree, a grayed (disabled) Reactivate My Account button, and a Logout button. No appeals line, no disabled-for line."
+      },
+      {
+        "file": "i7ye_xYDKHY-t1-banned-1-day.png",
+        "source": "https://www.youtube.com/watch?v=i7ye_xYDKHY",
+        "title": "ROBLOX - Banned for moderators slacking",
+        "channel": "81 Cheney (@81cheney92)",
+        "publicationUtc": "2015-05-26T19:24:37Z",
+        "classification": "May 2015 donor (Reviewed: 5/25/2015 8:39:29 PM); corroborates the December copy word for word",
+        "method": "yt-dlp format 18 (640x302, the best served), ffmpeg single frame at 1.0 s, unscaled PNG. Panel-only screenshot shown in an image viewer.",
+        "shows": "Banned for 1 Day with Reason: Inappropriate and a multi-line Offensive Item (Subject: ... | Body: ...), re-activate after 5/26/2015 8:39:29 PM, appeals line, Logout."
+      },
+      {
+        "file": "xeFtsDJRVhc-t10-banned-7-days.png",
+        "source": "https://www.youtube.com/watch?v=xeFtsDJRVhc",
+        "title": "Roblox: Banned for 7 Days For A Ridiculous Reason",
+        "channel": "Xarkos (@xarkos8675)",
+        "publicationUtc": "2015-08-30T06:05:41Z",
+        "classification": "August 2015 donor (Reviewed: 8/29/2015 2:15:56 PM); sharpest frame (1280x720) for typography and geometry, but its chrome is the later mid-2015 frame",
+        "method": "yt-dlp 720p mp4, ffmpeg single frame at 10.0 s, unscaled PNG. Screencast-O-Matic recording of Chrome; part of the text is selected (blue highlight).",
+        "shows": "URL www.roblox.com/Membership/NotApproved.aspx?ID=89156720, tab ROBLOX | Disabled Ac..., Banned for 7 Days, no Reason/Offensive Item box when the moderation targeted an image (Moderator Note: This image is inappropriate for ROBLOX.), 'Your account has been disabled for 7 days. You may re-activate it after 9/5/2015 2:15:56 PM.', appeals line, Logout. Earlier frames show the page loading first as a bare panel before the site chrome appears."
+      },
+      {
+        "file": "wayback-20150118172506-NotApproved-ID-13167439.body.html",
+        "source": "https://web.archive.org/web/20150118172506id_/http://www.roblox.com/Membership/NotApproved.aspx?ID=13167439",
+        "classification": "in-window (January 18, 2015) raw Wayback response body",
+        "shows": "Signed-out request: ASP.NET 'Object moved' 302 body pointing to /Login/Default.aspx. Proves the page required sign-in; contains no page anatomy."
+      },
+      {
+        "file": "wayback-20150118172506-NotApproved-ID-13167439.headers.txt",
+        "source": "same request",
+        "classification": "in-window (January 18, 2015) Wayback response headers as received on 2026-10-28",
+        "shows": "302 with location /Login/Default.aspx and original RBXSource/RBXViralAcquisition cookies."
+      }
+    ],
+    "observations": [
+      "Heading is the moderation outcome: 'Banned for 1 Day', 'Banned for 3 Days' (June 2015 video tg_2XwGd_rg, not preserved), 'Banned for 7 Days', 'Warning'. Body copy for every state: 'Our content monitors have determined that your behavior at ROBLOX has been in violation of our Terms of Service. We will terminate your account if you do not abide by the rules.'",
+      "'Reviewed:' label normal weight, value bold in M/D/YYYY h:mm:ss AM/PM. 'Moderator Note:' label normal weight, note bold.",
+      "Optional 1px bordered box: 'Reason:' (bold) value normal (Adult Content, Inappropriate, Scamming); 'Offensive Item:' (bold) then the offending text indented in normal weight; forum posts render as 'Subject: ... | Body: ...'. Absent when the note concerns an image.",
+      "'Please abide by the ROBLOX Community Guidelines so that ROBLOX can be fun for users of all ages.' with ROBLOX Community Guidelines as a blue link.",
+      "Timed ban: 'Your account has been disabled for 1 day. You may re-activate it after 12/2/2014 4:47:20 AM.' (7 days: 'for 7 days'), then 'If you wish to appeal, please send an email to appeals@roblox.com.' with the address as a blue link, then a centered gray system 'Logout' button.",
+      "Warning: 'You may re-activate your account by agreeing to our Terms of Service.', centered checkbox 'I Agree', gray 'Reactivate My Account' button (disabled until checked), 'Logout' button.",
+      "Typography is the 2015 site sans (Source Sans Pro look) in dark gray; heading roughly twice body size, normal weight. Panel is white with a thin dark border, centered in the content column, inside the normal signed-in header and left rail.",
+      "Browser tab title: 'ROBLOX | Disabled Account'."
+    ],
+    "limits": [
+      "No archived HTML or CSS; dimensions, colors, font sizes and button styles are read from video frames only.",
+      "The screen after a timed ban expires (expected to show the agree/reactivate controls, as the Warning does) was not filmed; nor was 'Account Deleted', any ban longer than 7 days, or what URLs redirect to this page.",
+      "Whether the header/rail links stayed usable while banned is not shown; videos only show the page itself.",
+      "December 2014 and May 2015 frames are 640px wide; small text was read with zoom and is reliable for wording, not pixel geometry.",
+      "Publication dates are from YouTube metadata retrieved 2026-10-28; the Reviewed timestamps inside each page corroborate them."
+    ]
+  }
+}

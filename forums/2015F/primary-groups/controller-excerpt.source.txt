@@ -1,0 +1,25 @@
+
+        var users = [];
+
+        $(".primaryGroupInfo").each(function (index, element) {
+            var name = $(element).attr("username");
+            if ($.inArray(name, users) == -1)
+                users.push(name);
+        });
+
+        $.getJSON("/Groups/GetPrimaryGroupInfo.ashx", { "users": users.toString() }, function (data) {
+            if (data != null) {
+                for (var i = 0; i < users.length; i++) {
+                    var username = users[i];
+                    var groupInfo = data[username];
+                    if (groupInfo != null) {
+                        $("span[username='" + username + "']").each(function (i, e) {
+                            var groupLink = $("<a href='/Groups/Group.aspx?gid=" + groupInfo.GroupId + "' title='" + groupInfo.GroupName + "'>" + fitStringToWidthSafe(groupInfo.GroupName, 120) + "</a>");
+                            $(e).append(groupLink);
+                            $(e).show();
+                        });
+                    }
+                }
+            }
+        });
+    

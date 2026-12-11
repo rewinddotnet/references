@@ -1,0 +1,1839 @@
+{
+  "layout": {
+    "purpose": "Wayback harvest of the 2013-2015 mobile website m.roblox.com, for a phone surface of the 2014 theme (target April 1 - June 30, 2014) and the 2015 theme (target December 1, 2014 - February 28, 2015). Harvested December 3, 2026; see search-log.md.",
+    "folders": {
+      "cdx/": "Raw CDX output for host m.roblox.com, per year: *.cdx.txt collapsed by urlkey (fl=timestamp,original,mimetype,statuscode,length), *.all.cdx.txt every row (adds digest).",
+      "2014/": "Pages closest to April-June 2014. All link CSS page___b4a0b5e0 and JS baa6f72e.",
+      "2015/": "Pages closest to December 2014 - February 2015 (Nov 25, 2014 - Feb 28, 2015). Two builds: b4a0b5e0 CSS + a714284d JS until Feb 8, then a5167ea1 CSS + 18c150fc/c5ba8eaa/ba00b3ed JS.",
+      "donors/": "Other dates: 2013 captures, the only examples of some page states, and post-window 2015 generations (two-step login, app bar, app interstitial, Sign Up 2015, search-result fragments).",
+      "assets/css/": "FetchCSS bundles, one file per distinct digest.",
+      "assets/js/": "Mobile JS bundles plus jQuery 1.7.2 and jQuery Mobile 1.1.1 from ajax.aspnetcdn.com.",
+      "assets/images/": "Images, mirrored by host and original path (m.roblox.com/Images/..., m.roblox.com/CSS/images/..., images.rbxcdn.com/<md5>.png, s3.amazonaws.com/images.roblox.com/<md5>.png). Windows merges /images and /Images.",
+      "assets/thumbnails/": "Avatar, item and group thumbnails (t0-t7.rbxcdn.com/<hash>) referenced by the 2014/ and 2015/ pages, at the nearest Wayback capture."
+    },
+    "byteExact": "Every file is the raw id_ payload. Each page/asset fetched from its listed timestamp was checked against its CDX SHA-1 digest (527 of 527 m.roblox.com 200 captures and 22 of 22 assets matched); cdxDigest is that SHA-1 in base32.",
+    "viewer": "Every captured page is signed out. Signed-in paths have only 302 captures (to /Login?ReturnUrl=...)."
+  },
+  "2014": {
+    "scope": "references/mobile/2014/",
+    "label": "2014 theme window (April 1 - June 30, 2014): signed-out m.roblox.com pages",
+    "capture": "In window: signup 20140411205915, login 20140517092851, group-search 20140627053418, user 20140604034239. Others are the nearest captures before (Feb-Mar 2014) or after (Jul-Aug 2014); the same CSS (b4a0b5e0, revisits on 20140501 and 20140517) and JS (baa6f72e, s3 captures 20140501 and 20140517) served from Oct 2013 to Nov 2014.",
+    "notes": [
+      "No in-window capture of catalog, people, groups or items: nearest are listed. Markup of these page types is identical in structure from Aug 2013 to Nov 2014 (only content and the footer year differ).",
+      "Menu (all pages): ul.menu-first Home(/login); h3 Explore: People, Groups (/my-groups), Catalog; h3 &nbsp;: Full Site (http://www.roblox.com/Default.aspx?mobile=false), Blog; li.menu-footer \"ROBLOX (c) 2014\". No ToS/Privacy entries until March 11, 2015.",
+      "Header: div[data-role=header] with .header-icons-left a.header-icons-menu (hamburger) and h1.header-logo-only (RobloxLogo.png) or h1 page title (Catalog). No right-side icons on any signed-out capture.",
+      "Head: viewport width=device-width, maximum-scale=1.0, user-scalable=no; shortcut icon /favicon.ico; apple-touch-icon-precomposed 114x114 /Images/Icon114x114v3.png; jQuery 1.7.2 and jQuery Mobile 1.1.1 from //ajax.aspnetcdn.com; body data-ga-key=UA-486632-9.",
+      "Titles: \"ROBLOX - <page>\" (Login, Sign Up, Catalog, User Search, Group Search, Cannot Login) and \"ROBLOX - <name>\" for items, users and groups."
+    ],
+    "records": [
+      {
+        "file": "signup-20140411205915.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Sign Up form (/Account/SignUp): Birthday date input, Gender radio controlgroup, Desired Username, Password, Confirm Password, Email, ToS sentence, Sign Up button. In window. Only pre-September-2015 Sign Up capture, so it also stands for the 2015 window.",
+        "requested": "https://web.archive.org/web/20140411205915id_/https://m.roblox.com/Account/SignUp",
+        "capture": "20140411205915",
+        "cdxDigest": "PDW2F3N3SXMQB4UNBBKH4DAOYIBAVNES"
+      },
+      {
+        "file": "login-20140517092851.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Login (/Login?ReturnUrl=%2f). In window. Variant without the iTunes app promo row (the server omits it for non-iOS user agents).",
+        "requested": "https://web.archive.org/web/20140517092851id_/https://m.roblox.com/Login?ReturnUrl=%2f",
+        "capture": "20140517092851",
+        "cdxDigest": "AVGHSHRLJFQXQX2VHJKX6WAPRJZFX2NG"
+      },
+      {
+        "file": "login-20140218013039.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Login, same build, variant with the \"ROBLOX Mobile App\" iTunes promo listview row (image s3.amazonaws.com/images.roblox.com/b96936273b9939d5ef008021fda53d7f.png) above the form; shown to iOS user agents.",
+        "requested": "https://web.archive.org/web/20140218013039id_/https://m.roblox.com/Login?ReturnUrl=%2f",
+        "capture": "20140218013039",
+        "cdxDigest": "ABLWL36NEFOFKXVKPKZMZQKAECSH74JP"
+      },
+      {
+        "file": "login-20140727213638.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Login, iOS promo variant, just after the window (same bundles); its Sign Up button already has data-ajax=\"false\", which the Feb and May 2014 captures lack.",
+        "requested": "https://web.archive.org/web/20140727213638id_/https://m.roblox.com/Login?ReturnUrl=%2f",
+        "capture": "20140727213638",
+        "cdxDigest": "UTVAAH73OKXJ6RDADUAITNABTWVFXS7M"
+      },
+      {
+        "file": "catalog-20140218003936.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Catalog (/catalog): category select (All Categories, Featured, Collectibles, Clothing, Body Parts, Gear, Decals, Models), search input, ul[data-results-list] of catalog-list-item rows (thumb, name, description, price, overlays). Nearest capture before the window; next capture is 20150212.",
+        "requested": "https://web.archive.org/web/20140218003936id_/http://m.roblox.com:80/catalog",
+        "capture": "20140218003936",
+        "cdxDigest": "4V77E4O2DGE56LOIXTT2PBMHEC6P7TVZ"
+      },
+      {
+        "file": "people-20140217030013.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "People / user search (/people): search form and empty ul[data-results-list] posting to /User/DoSearch. Nearest before the window.",
+        "requested": "https://web.archive.org/web/20140217030013id_/http://m.roblox.com:80/people",
+        "capture": "20140217030013",
+        "cdxDigest": "I2R632MFLN77FS735INAKA44Z2U3TIZG"
+      },
+      {
+        "file": "group-search-20140627053418.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Group search (/group-search). In window.",
+        "requested": "https://web.archive.org/web/20140627053418id_/http://m.roblox.com:80/group-search",
+        "capture": "20140627053418",
+        "cdxDigest": "PFY7YMGWEKY47L25TOXEW766O4RVLNQQ"
+      },
+      {
+        "file": "group-12842-20140310130938.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Group profile with a Shout: title, owner subheader, emblem, description, h4 Shout + .wall-thumb/.wall-content entry (owner OBC overlay). Only group capture 2013-2015 that shows a shout.",
+        "requested": "https://web.archive.org/web/20140310130938id_/http://m.roblox.com:80/groups/12842",
+        "capture": "20140310130938",
+        "cdxDigest": "GWP7KZBCYR4KIZSE3QRVPWEEVJAV4YD5"
+      },
+      {
+        "file": "group-10248-20140310160015.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Group profile, description only (no shout).",
+        "requested": "https://web.archive.org/web/20140310160015id_/http://m.roblox.com:80/groups/10248",
+        "capture": "20140310160015",
+        "cdxDigest": "TDZQ5CZQL7YX6WMQV4IKMNP7TFJGKT3E"
+      },
+      {
+        "file": "group-1061227-20140318003858.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Group profile, short description (no shout).",
+        "requested": "https://web.archive.org/web/20140318003858id_/http://m.roblox.com:80/groups/1061227",
+        "capture": "20140318003858",
+        "cdxDigest": "MCJHRRAF237ULELVJJXAJLNGSGVDA5HT"
+      },
+      {
+        "file": "item-146083183-20140310192355.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Item page: on sale for ROBUX (VerifyPurchase type=robux), with Genres row.",
+        "requested": "https://web.archive.org/web/20140310192355id_/http://m.roblox.com:80/items/146083183",
+        "capture": "20140310192355",
+        "cdxDigest": "UJVBX2YV7JGMQFV3P4CBEXAQMCKPAZYU"
+      },
+      {
+        "file": "item-63043890-20140221193815.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Item page: Limited U (overlay-limited-unique), Buy for ROBUX from the lowest reseller via /Catalog/VerifyTransfer?userAssetOptionId=...",
+        "requested": "https://web.archive.org/web/20140221193815id_/http://m.roblox.com:80/items/63043890",
+        "capture": "20140221193815",
+        "cdxDigest": "R3KF4WPPPYGDVAB2BQTEVJYNVOT6T6A7"
+      },
+      {
+        "file": "item-137714574-20140227125925.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Item page: on sale for ROBUX, no genre row.",
+        "requested": "https://web.archive.org/web/20140227125925id_/http://m.roblox.com:80/items/137714574",
+        "capture": "20140227125925",
+        "cdxDigest": "QQHFQKXM4XGYB6AXAAAFF7DACROPTUO4"
+      },
+      {
+        "file": "item-105177917-20140802002939.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Item page: off sale (disabled \"No longer for sale\" button, class ui-disabled). Just after the window.",
+        "requested": "https://web.archive.org/web/20140802002939id_/http://m.roblox.com:80/items/105177917",
+        "capture": "20140802002939",
+        "cdxDigest": "X2CKCH3ZPIUZD7GJC6G64SX3FPPBQSAL"
+      },
+      {
+        "file": "user-41515265-20140604034239.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Profile (/users/<id>): name, 352px avatar in .item-thumb, hidden data-info div with data-follow-start-url. In window. Free member.",
+        "requested": "https://web.archive.org/web/20140604034239id_/http://m.roblox.com:80/users/41515265",
+        "capture": "20140604034239",
+        "cdxDigest": "CXEN7QP777N47POT7E3FJFR27RL6LS6Q"
+      },
+      {
+        "file": "user-44824970-20140706212231.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Profile of a Builders Club member (overlay overlay-bc on the avatar). Just after the window.",
+        "requested": "https://web.archive.org/web/20140706212231id_/http://m.roblox.com:80/users/44824970",
+        "capture": "20140706212231",
+        "cdxDigest": "QO5V2W5PGQ4V4A6BVXB4U7CRLD4PDQ5Q"
+      },
+      {
+        "file": "user-48487733-20140319121734.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Profile, Builders Club overlay.",
+        "requested": "https://web.archive.org/web/20140319121734id_/http://m.roblox.com:80/users/48487733",
+        "capture": "20140319121734",
+        "cdxDigest": "H67HYZUH54NXXWTX7FMDIS5I7RUO3ELT"
+      },
+      {
+        "file": "user-1-20140219152153.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Profile of ROBLOX (users/1): Turbo Builders Club overlay (overlay-tbc).",
+        "requested": "https://web.archive.org/web/20140219152153id_/http://m.roblox.com:80/users/1",
+        "capture": "20140219152153",
+        "cdxDigest": "45V3D4LRR7HHMJRUVTAG2BHXRG7RMBBV"
+      },
+      {
+        "file": "account-not-approved-20140217130732.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "\"Cannot Login to ROBLOX Mobile\" page (/Home/AccountNotApproved) with a Full Site listview link.",
+        "requested": "https://web.archive.org/web/20140217130732id_/http://m.roblox.com:80/Home/AccountNotApproved",
+        "capture": "20140217130732",
+        "cdxDigest": "55YZ3GLLMQYLUM3FRX2H7YUKCYS3WWZL"
+      },
+      {
+        "file": "verify-purchase-166468985-20140724094115.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Fragment returned for /Catalog/VerifyPurchase when signed out: jQuery Mobile dialog #verify-purchase-modal \"Please Log In\" / \"You need to be logged in to continue.\" / OK. No <html> wrapper.",
+        "requested": "https://web.archive.org/web/20140724094115id_/http://m.roblox.com/Catalog/VerifyPurchase?assetid=166468985&type=tickets&expectedPrice=421000",
+        "capture": "20140724094115",
+        "cdxDigest": "FMDTTM4NSPD54V5DSTY4SXE5HUJ33VPF"
+      },
+      {
+        "file": "verify-transfer-691356-20140122110349.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Same \"Please Log In\" dialog fragment for /Catalog/VerifyTransfer (Limited resale purchase).",
+        "requested": "https://web.archive.org/web/20140122110349id_/http://m.roblox.com:80/Catalog/VerifyTransfer?userAssetOptionId=691356&expectedPrice=270000",
+        "capture": "20140122110349",
+        "cdxDigest": "FMDTTM4NSPD54V5DSTY4SXE5HUJ33VPF"
+      }
+    ]
+  },
+  "2015": {
+    "scope": "references/mobile/2015/",
+    "label": "2015 theme window (December 1, 2014 - February 28, 2015): signed-out m.roblox.com pages",
+    "capture": "Nov 25, 2014 - Feb 28, 2015.",
+    "notes": [
+      "Two builds inside the window. Through Feb 8, 2015: CSS b4a0b5e0 (same file as 2014; Wayback revisit 20141212142604 has the same digest) + JS a714284d (Last-Modified Dec 8, 2014) + cdn.gigya.com gigya.js. From Feb 10, 2015: CSS a5167ea1 (adds only .inline-list) + JS 18c150fc (Feb 5-10), c5ba8eaa (Feb 11-12), ba00b3ed (from Feb 16).",
+      "Visible differences from 2014: item pages gain the Gigya .SocialMediaBar share bar (first seen 20150120; absent 20141115); footer year 2015. Menu, header, colours and page layouts are unchanged.",
+      "Sign Up has no capture between April 2014 and September 2015; use 2014/signup-20140411205915 for both windows.",
+      "Login markup is the one served since Jul 27, 2014 (Sign Up button data-ajax=false); the two-step LogOnForm appears March 12, 2015 (donors)."
+    ],
+    "records": [
+      {
+        "file": "login-20141212142603.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Login. In window (Dec 12, 2014). Non-iOS variant; head adds cdn.gigya.com gigya.js; Sign Up button has data-ajax=\"false\" (since Jul 27, 2014). Footer still \"ROBLOX (c) 2014\".",
+        "requested": "https://web.archive.org/web/20141212142603id_/https://m.roblox.com/Login?ReturnUrl=%2f",
+        "capture": "20141212142603",
+        "cdxDigest": "D4UA7ILQNWM7YYT43R3NE56HOZ7LYBGY"
+      },
+      {
+        "file": "catalog-20150212022824.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Catalog. In window. First capture on the a5167ea1 stylesheet.",
+        "requested": "https://web.archive.org/web/20150212022824id_/http://m.roblox.com:80/catalog",
+        "capture": "20150212022824",
+        "cdxDigest": "7W2PCANQ3RRG7ITXFKNO7LL5LXB63DX2"
+      },
+      {
+        "file": "catalog-20150228144314.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Catalog. In window (last day), ba00b3ed JS.",
+        "requested": "https://web.archive.org/web/20150228144314id_/http://m.roblox.com:80/catalog",
+        "capture": "20150228144314",
+        "cdxDigest": "U65AJNSSDE7EYUUO4NN7R6QTFFUA5AZ6"
+      },
+      {
+        "file": "people-20141217061147.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "People search. In window, b4a0b5e0 CSS + a714284d JS + gigya.",
+        "requested": "https://web.archive.org/web/20141217061147id_/http://m.roblox.com:80/people",
+        "capture": "20141217061147",
+        "cdxDigest": "JWKPKNVVRWAD5HAZGMU5WPEHWT3VJ3XO"
+      },
+      {
+        "file": "people-20150210004744.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "People search. In window, a5167ea1 CSS + 18c150fc JS.",
+        "requested": "https://web.archive.org/web/20150210004744id_/http://m.roblox.com:80/people",
+        "capture": "20150210004744",
+        "cdxDigest": "OSKZTQMIBVQPHXGDQUPUA4NK36CIO7IJ"
+      },
+      {
+        "file": "group-search-20150212022833.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Group search. In window.",
+        "requested": "https://web.archive.org/web/20150212022833id_/http://m.roblox.com:80/group-search",
+        "capture": "20150212022833",
+        "cdxDigest": "ZLLAURBFAES4YMBY5KV5ZHVFWKXW6FZ3"
+      },
+      {
+        "file": "group-search-20150217064918.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Group search. In window.",
+        "requested": "https://web.archive.org/web/20150217064918id_/http://m.roblox.com:80/group-search",
+        "capture": "20150217064918",
+        "cdxDigest": "W6GZGVO3NVHKCLR6SPBTHFMFLUBHGZNH"
+      },
+      {
+        "file": "group-1223025-20150107064924.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Group profile, description only. In window.",
+        "requested": "https://web.archive.org/web/20150107064924id_/http://m.roblox.com:80/groups/1223025",
+        "capture": "20150107064924",
+        "cdxDigest": "CHKXQSENXNJB4M2ISCG6O3BNNZMSLVGL"
+      },
+      {
+        "file": "item-162067148-20150120120318.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Item page: Limited U, VerifyTransfer Buy button, plus the Gigya .SocialMediaBar share bar (facebook-like, twitter-tweet, share) script block. In window; earliest capture with the share bar.",
+        "requested": "https://web.archive.org/web/20150120120318id_/http://m.roblox.com:80/items/162067148",
+        "capture": "20150120120318",
+        "cdxDigest": "BR4ZXXKBW3GFZABC4YSEPXGG4FWVRAGG"
+      },
+      {
+        "file": "item-63690008-20150131045445.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Item page: on sale for ROBUX, share bar. In window.",
+        "requested": "https://web.archive.org/web/20150131045445id_/http://m.roblox.com:80/items/63690008",
+        "capture": "20150131045445",
+        "cdxDigest": "Z2LZFUIJUBSICMMTXIJBGVQG7C7CFCLY"
+      },
+      {
+        "file": "item-209983860-20150223181003.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Item page: Limited U with Genres row, share bar. In window, a5167ea1 CSS.",
+        "requested": "https://web.archive.org/web/20150223181003id_/http://m.roblox.com:80/items/209983860",
+        "capture": "20150223181003",
+        "cdxDigest": "DZSSOLUUVQBX3VAZKABRS5AUX4BM3DVB"
+      },
+      {
+        "file": "user-43342598-20141125090916.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Profile. Nov 25, 2014 (six days before the window): first capture on JS a714284d with gigya.js.",
+        "requested": "https://web.archive.org/web/20141125090916id_/http://m.roblox.com:80/users/43342598",
+        "capture": "20141125090916",
+        "cdxDigest": "2DCME4JDCUH6ZKUGRZD5YTPGKELSYUAE"
+      },
+      {
+        "file": "user-39933454-20150109060458.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Profile, free member. In window.",
+        "requested": "https://web.archive.org/web/20150109060458id_/http://m.roblox.com:80/users/39933454",
+        "capture": "20150109060458",
+        "cdxDigest": "6BS7OBK73AVCPPXYXAWRI47HHCDVNTXO"
+      },
+      {
+        "file": "user-68843445-20150114083526.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Profile, Builders Club overlay. In window.",
+        "requested": "https://web.archive.org/web/20150114083526id_/http://m.roblox.com:80/users/68843445",
+        "capture": "20150114083526",
+        "cdxDigest": "V4C6VAT5ARNAMDX6HR6XOMOUKHKC7JKB"
+      },
+      {
+        "file": "user-76373053-20150216125823.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Profile whose avatar was not yet rendered: img src images.rbxcdn.com/4d68cc534f68eb0ed583f4f7dc9e6e36.png with class spinner and data-retry-url=/avatar-thumbnail?ID=...&Width=352&Height=352&format=Png (RbxThumbs polling). In window.",
+        "requested": "https://web.archive.org/web/20150216125823id_/http://m.roblox.com:80/users/76373053",
+        "capture": "20150216125823",
+        "cdxDigest": "DFA5Y36IMWRBNMT32SYLZJ4UQDD6Q4XM"
+      },
+      {
+        "file": "user-16563295-20150228144324.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Profile, Outrageous Builders Club overlay (overlay-obc). In window.",
+        "requested": "https://web.archive.org/web/20150228144324id_/http://m.roblox.com:80/users/16563295",
+        "capture": "20150228144324",
+        "cdxDigest": "5TKCAS6ZIQENZOCPUG4O23EXSHRD25LO"
+      },
+      {
+        "file": "user-77924094-20150210070012.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Profile on a5167ea1 CSS + 18c150fc JS. In window.",
+        "requested": "https://web.archive.org/web/20150210070012id_/http://m.roblox.com:80/users/77924094",
+        "capture": "20150210070012",
+        "cdxDigest": "ZO45FUVUJ4XCF2LJIXGF5BWKE2KVLOVM"
+      },
+      {
+        "file": "fullfill-constraint-20150219064223.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "\"Site Offline\" maintenance page (/Account/FullfillConstraint): password field and R-O-B-L-O-X buttons; no menu. In window.",
+        "requested": "https://web.archive.org/web/20150219064223id_/http://m.roblox.com:80/Account/FullfillConstraint",
+        "capture": "20150219064223",
+        "cdxDigest": "OAXFTSZTYMFJCN3RY7LVD3QSW44Y5EDR"
+      }
+    ]
+  },
+  "donors": {
+    "scope": "references/mobile/donors/",
+    "label": "Labelled donors from outside both windows",
+    "notes": [
+      "Use only for page states that the windows lack (countdown, Take One, private sales, both-currency buy) or to document later generations. Each record states its date."
+    ],
+    "records": [
+      {
+        "file": "catalog-20130628010128.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Catalog, June 2013 (JS 0badf40d on jsak.roblox.com).",
+        "requested": "https://web.archive.org/web/20130628010128id_/http://m.roblox.com:80/catalog",
+        "capture": "20130628010128",
+        "cdxDigest": "KEAJKTWMYFZKWNKW7EI7SD7QE42KV3S2"
+      },
+      {
+        "file": "login-20130817234254.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Login, Aug 2013, earliest Login capture.",
+        "requested": "https://web.archive.org/web/20130817234254id_/https://m.roblox.com/Login?ReturnUrl=%2f",
+        "capture": "20130817234254",
+        "cdxDigest": "JCDITKCRU773KDXTJTRLJE63MJXJV3UR"
+      },
+      {
+        "file": "login-20140909113739.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Login, Sept 2014 (non-iOS): same markup as the Dec 2014 capture minus the gigya script.",
+        "requested": "https://web.archive.org/web/20140909113739id_/https://m.roblox.com/Login?ReturnUrl=/",
+        "capture": "20140909113739",
+        "cdxDigest": "77DCL4NO54Y5HNEJK2N4D2C6ZYVDZ4ZD"
+      },
+      {
+        "file": "login-20150320025657.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Login, Mar 20, 2015, iOS promo variant of the two-step login.",
+        "requested": "https://web.archive.org/web/20150320025657id_/https://m.roblox.com/Login?ReturnUrl=%2f",
+        "capture": "20150320025657",
+        "cdxDigest": "KRNHZSVARSVOH7UMP2TVXDLYGEJVRLHR"
+      },
+      {
+        "file": "login-20150312214416.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Login, Mar 12, 2015 (non-iOS): new LogOnForm with #CredentialsSection, #TwoStepVerificationSection, data-sign-on-api-path https://api.roblox.com/login/v1, and the \"By clicking Log In, you agree...\" sentence. After the 2015 window.",
+        "requested": "https://web.archive.org/web/20150312214416id_/https://m.roblox.com/Login?ReturnUrl=%20",
+        "capture": "20150312214416",
+        "cdxDigest": "OD6VD6CLKQKJFANH3GOU3YYJAPRLWF6M"
+      },
+      {
+        "file": "login-20150927082207.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Login, Sept 2015 (/login).",
+        "requested": "https://web.archive.org/web/20150927082207id_/https://m.roblox.com/login",
+        "capture": "20150927082207",
+        "cdxDigest": "MNGS4M26CRU5OPBWHWTYYEPWMRA4FDIE"
+      },
+      {
+        "file": "signup-20150927082214.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Sign Up, Sept 2015 (new Signup.css bundle 7d8d4f05).",
+        "requested": "https://web.archive.org/web/20150927082214id_/https://m.roblox.com/Account/SignUp",
+        "capture": "20150927082214",
+        "cdxDigest": "V3HIVXHVV4PLZV6WU2D7QNHHKLSDLEJA"
+      },
+      {
+        "file": "item-119802195-20130629013857.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Item page with \"Off sale in\" countdown row (span[data-countdown] data-seconds-from-now) and tickets price. Only countdown example.",
+        "requested": "https://web.archive.org/web/20130629013857id_/http://m.roblox.com:80/items/119802195",
+        "capture": "20130629013857",
+        "cdxDigest": "EZDAG2E2GLCWBMJYQIFQZDAQGQW7HBJB"
+      },
+      {
+        "file": "item-79948374-20130601231436.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Free item: button text \"Take One\" (VerifyPurchase expectedPrice=0).",
+        "requested": "https://web.archive.org/web/20130601231436id_/http://m.roblox.com:80/items/79948374",
+        "capture": "20130601231436",
+        "cdxDigest": "UCH6GOETX2224EUIIFJHJOWJUKVQCA3E"
+      },
+      {
+        "file": "item-73151293-20130601220407.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Limited U item with a private-sales link (/items/<id>/privatesales).",
+        "requested": "https://web.archive.org/web/20130601220407id_/http://m.roblox.com:80/items/73151293",
+        "capture": "20130601220407",
+        "cdxDigest": "RKWFFYD6VK4GW3COPKL2J5QTCQJGMXNS"
+      },
+      {
+        "file": "item-136758455-20131202061515.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Limited U item that also shows overlay-new-big / overlay-top-right (New).",
+        "requested": "https://web.archive.org/web/20131202061515id_/http://m.roblox.com:80/items/136758455",
+        "capture": "20131202061515",
+        "cdxDigest": "L6FI5KERVG2FXM4WJJJDLV7AZVPE4AEI"
+      },
+      {
+        "file": "item-184758255-20141115074957.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Item on sale for Tickets (currency-ticket), Nov 2014, no share bar yet.",
+        "requested": "https://web.archive.org/web/20141115074957id_/http://m.roblox.com:80/items/184758255",
+        "capture": "20141115074957",
+        "cdxDigest": "NYZU67S6H36EADXIRCWTG2DLL7BPFH76"
+      },
+      {
+        "file": "item-94305623-20141020042650.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Off-sale item with Genre row, Oct 2014.",
+        "requested": "https://web.archive.org/web/20141020042650id_/http://m.roblox.com:80/items/94305623",
+        "capture": "20141020042650",
+        "cdxDigest": "S2DBJJH2YTHCVO2XTB6SDRB6M7MOFNRP"
+      },
+      {
+        "file": "item-24419811-20150316014452.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Off-sale item with share bar, Mar 2015.",
+        "requested": "https://web.archive.org/web/20150316014452id_/http://m.roblox.com:80/items/24419811",
+        "capture": "20150316014452",
+        "cdxDigest": "LF56YZYQV2N5PT7ZBSX2J24222IEWNWI"
+      },
+      {
+        "file": "item-112492515-20150403180338.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Free item (\"Take One\") with share bar, Apr 2015.",
+        "requested": "https://web.archive.org/web/20150403180338id_/http://m.roblox.com:80/items/112492515",
+        "capture": "20150403180338",
+        "cdxDigest": "2DDQH7GEEJBI4BG3UH7XJMEEQ7XBIXWX"
+      },
+      {
+        "file": "item-255073356-20150624182714.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Item buyable with both ROBUX and Tickets (two buttons, currency-or), June 2015.",
+        "requested": "https://web.archive.org/web/20150624182714id_/http://m.roblox.com:80/items/255073356",
+        "capture": "20150624182714",
+        "cdxDigest": "V4HTTIXVVZSRNRC5FNB663UATURS7LAP"
+      },
+      {
+        "file": "item-privatesales-73151293-20130602065414.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Private Sales list page (#private-sales-page) for a Limited U, June 2013; later captures of this path are 302.",
+        "requested": "https://web.archive.org/web/20130602065414id_/http://m.roblox.com:80/items/73151293/privatesales",
+        "capture": "20130602065414",
+        "cdxDigest": "J27Q3BEQ2QWPSQI6ASYFVCQOWCQTP675"
+      },
+      {
+        "file": "user-76817528-20150205052225.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Profile on b4a0b5e0 CSS + 18c150fc JS (Feb 5, 2015).",
+        "requested": "https://web.archive.org/web/20150205052225id_/http://m.roblox.com:80/users/76817528",
+        "capture": "20150205052225",
+        "cdxDigest": "RDVB53YKFCQ2NCL6KTX6OCS5M4AJOPR2"
+      },
+      {
+        "file": "user-70846395-20150729012605.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Profile with the July 2015 #downloadTheAppBar footer bar.",
+        "requested": "https://web.archive.org/web/20150729012605id_/http://m.roblox.com:80/users/70846395",
+        "capture": "20150729012605",
+        "cdxDigest": "QSRZT4VKVVQTR63UJBDWWNMHF2YNQVXI"
+      },
+      {
+        "file": "group-770089-20131008043645.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Group profile, Oct 2013 (first capture on JS baa6f72e).",
+        "requested": "https://web.archive.org/web/20131008043645id_/http://m.roblox.com/groups/770089",
+        "capture": "20131008043645",
+        "cdxDigest": "XKU2PQDL23OGTKY4UWKNOS3MRDBJZKEC"
+      },
+      {
+        "file": "group-766074-20141102045642.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Group profile, Nov 2014.",
+        "requested": "https://web.archive.org/web/20141102045642id_/http://m.roblox.com:80/groups/766074",
+        "capture": "20141102045642",
+        "cdxDigest": "2RX2ZYB7WV3TLTI6GFPD3WS52NMQ6PCE"
+      },
+      {
+        "file": "group-644369-20150823092217.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Group profile with #downloadTheAppBar, Aug 2015.",
+        "requested": "https://web.archive.org/web/20150823092217id_/http://m.roblox.com:80/groups/644369",
+        "capture": "20150823092217",
+        "cdxDigest": "GCQSERYDM5NT3GWEGWW3TWKXW3S6XZW2"
+      },
+      {
+        "file": "people-20150730174552.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "People search with #downloadTheAppBar, July 2015.",
+        "requested": "https://web.archive.org/web/20150730174552id_/http://m.roblox.com:80/people",
+        "capture": "20150730174552",
+        "cdxDigest": "LILDNQYPSCWQ3S2XN2XFYXHGZXVIW5H2"
+      },
+      {
+        "file": "fullfill-constraint-20150328203110.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Site Offline page, Mar 2015.",
+        "requested": "https://web.archive.org/web/20150328203110id_/http://m.roblox.com:80/Account/FullfillConstraint",
+        "capture": "20150328203110",
+        "cdxDigest": "RSAXK3U5Z3URZSXKDJF5LWXQM76NVYLY"
+      },
+      {
+        "file": "account-not-approved-20131212084030.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Cannot Login page, Dec 2013.",
+        "requested": "https://web.archive.org/web/20131212084030id_/http://m.roblox.com:80/Home/AccountNotApproved",
+        "capture": "20131212084030",
+        "cdxDigest": "N6Q5LJH2G6PQLW5YWHHSBMAXJFDCCLNW"
+      },
+      {
+        "file": "home-interstitial-20150730174537.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "\"Download the ROBLOX app!\" interstitial served at / (DownloadTheApp.css bundle ca8f3b5a, JS 4fba4f9b). First 200 capture of /; earlier / captures are 302 to /Login.",
+        "requested": "https://web.archive.org/web/20150730174537id_/http://m.roblox.com:80/",
+        "capture": "20150730174537",
+        "cdxDigest": "J6RJ5SMOIZLWKTZ3KN6N5JO42IGJBNNW"
+      },
+      {
+        "file": "home-interstitial-20151106063044.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Interstitial at /, Nov 2015 (bundle 3755f216, star-rating sprite).",
+        "requested": "https://web.archive.org/web/20151106063044id_/http://m.roblox.com/",
+        "capture": "20151106063044",
+        "cdxDigest": "G3IEM343QWFEYHPVSCQQP5ZV6BKGEPK3"
+      },
+      {
+        "file": "catalog-search-startrow-15-20151008123122.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "Catalog search results fragment (/Catalog/CatalogSearch?startRow=15): bare <li> rows appended by ListPage.js, Oct 2015. No earlier capture.",
+        "requested": "https://web.archive.org/web/20151008123122id_/http://m.roblox.com/Catalog/CatalogSearch?startRow=15",
+        "capture": "20151008123122",
+        "cdxDigest": "7MDRYGSB6LXODKSF3YCWA2YBHYZLBQ3P"
+      },
+      {
+        "file": "user-dosearch-misterobvious-20151212104525.source.html",
+        "viewer": "signed out (every m.roblox.com capture is signed out)",
+        "role": "People search results fragment (/User/DoSearch?startRow=0&keyword=misterobvious): bare <li> rows, Dec 2015. No earlier capture.",
+        "requested": "https://web.archive.org/web/20151212104525id_/http://m.roblox.com/User/DoSearch?startRow=0&keyword=misterobvious",
+        "capture": "20151212104525",
+        "cdxDigest": "DW7NJTXG557K4K7U35VKQ2SSYA6MT5EM"
+      }
+    ]
+  },
+  "assets/css": {
+    "scope": "references/mobile/assets/css/",
+    "label": "m.roblox.com FetchCSS bundles",
+    "notes": [
+      "Not archived: page___166ac8ed193de24a9de4ad7fc0e1b30a_m.css (linked by users/79524118 and users/74734030, Mar 2-3, 2015; CDX has no capture in any year)."
+    ],
+    "records": [
+      {
+        "file": "page___b4a0b5e0af5adabc83fbf3b573670eee_m-20140517092852.source.css",
+        "requested": "https://web.archive.org/web/20140517092852id_/https://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b4a0b5e0af5adabc83fbf3b573670eee_m.css",
+        "capture": "20140517092852",
+        "cdxDigest": "3Z3LPMOOGQJ2CX24FIIADRGARUQGH4CS",
+        "role": "Main mobile stylesheet linked by every page from June 2013 to February 8, 2015: both windows (2014 entirely; 2015 until Feb 8). One digest (3Z3LPMOO...) for every capture: 200s 20130811185040 and 20140909114100, revisits 20140501002652, 20140517092852, 20141212142604. Sections: roblox.theme.css (jQuery Mobile swatches a-f), Site.css, Menu.css, Header.css, Overlay.css, Catalog.css, Validation.css, Wall.css, 2x.css, BuyBuildersClubPage.css, GamesPage.css, jquery.mobile.structure-1.1.1.min.css. Best representative of both windows."
+      },
+      {
+        "file": "page___a5167ea14c580bb49be08285eea069da_m-20151008123109.source.css",
+        "requested": "https://web.archive.org/web/20151008123109id_/http://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___a5167ea14c580bb49be08285eea069da_m.css",
+        "capture": "20151008123109",
+        "cdxDigest": "ITYLE7USWOYTQ76UUXEHOPXP52D6QQ36",
+        "role": "Linked Feb 10 - Mar 2, 2015 (2015 window, last three weeks). Only capture is Oct 8, 2015 (same path; FetchCSS paths are versioned by hash, so taken as the Feb 2015 file). Adds only .inline-list rules to b4a0b5e0."
+      },
+      {
+        "file": "page___c1f266fd667554c60776af47cca6a8ab_m-20150312214339.source.css",
+        "requested": "https://web.archive.org/web/20150312214339id_/https://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___c1f266fd667554c60776af47cca6a8ab_m.css",
+        "capture": "20150312214339",
+        "cdxDigest": "E2NIG37CBQIXIXUF23ZK5THSZLUVDOWZ",
+        "role": "Linked Mar 6-19, 2015. Adds .SocialMediaBar .catchy-title and .header-alert-info (orange header banner)."
+      },
+      {
+        "file": "page___02808b5376aef1bbb5fa17f239df8f3b_m-20150320025658.source.css",
+        "requested": "https://web.archive.org/web/20150320025658id_/https://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___02808b5376aef1bbb5fa17f239df8f3b_m.css",
+        "capture": "20150320025658",
+        "cdxDigest": "FBFZX2L5LFZDNKLCQDV73VQQ6A6GTTRR",
+        "role": "Linked Mar 20 - Apr 8, 2015. Adds .SocialNetworkIcon sprite (SocialNetworkIcons.svg)."
+      },
+      {
+        "file": "page___3631d87374f17fa51da0d04722289adc_m-20150415025047.source.css",
+        "requested": "https://web.archive.org/web/20150415025047id_/https://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___3631d87374f17fa51da0d04722289adc_m.css",
+        "capture": "20150415025047",
+        "cdxDigest": "CMZ2UIEF5XSAZ5UDLQJ3U6NKYTAVDRLA",
+        "role": "Linked Apr 11 - Jun 3, 2015. Adds .social-button-template rules."
+      },
+      {
+        "file": "page___f571edd1c0ffacf0b386ddf93715f840_m-20150611014935.source.css",
+        "requested": "https://web.archive.org/web/20150611014935id_/http://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___f571edd1c0ffacf0b386ddf93715f840_m.css",
+        "capture": "20150611014935",
+        "cdxDigest": "QU2ID4BZU5V7773WSNLMUMAHNINPRH4H",
+        "role": "Linked Jun 9 - Jul 24, 2015. Hides .social-button-counter."
+      },
+      {
+        "file": "page___e58fe365ff1540cd0ddc28d38aa70cdb_m-20150927082319.source.css",
+        "requested": "https://web.archive.org/web/20150927082319id_/https://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___e58fe365ff1540cd0ddc28d38aa70cdb_m.css",
+        "capture": "20150927082319",
+        "cdxDigest": "OW2BQMPJTGSXMJGYP23EPMQLYYFXUP23",
+        "role": "Linked Jul 29 - Nov 14, 2015. Adds #downloadTheAppBar."
+      },
+      {
+        "file": "page___7d8d4f05841ba52088a13fe1570e505d_m-20150927082215.source.css",
+        "requested": "https://web.archive.org/web/20150927082215id_/https://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___7d8d4f05841ba52088a13fe1570e505d_m.css",
+        "capture": "20150927082215",
+        "cdxDigest": "MBLLVHWIZR5P4PXUDOZ4AKNW6NX3J2Q5",
+        "role": "Sign Up page bundle, Sept 2015: e58fe365 plus Signup.css (#birthdayInput)."
+      },
+      {
+        "file": "page___996936f6d386af6daa46c4539ace37c2_m-20160826131641.source.css",
+        "requested": "https://web.archive.org/web/20160826131641id_/http://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___996936f6d386af6daa46c4539ace37c2_m.css",
+        "capture": "20160826131641",
+        "cdxDigest": "FZUJJFS5N2I5GAE7BRL4AMFELCRYHPFE",
+        "role": "Linked Nov 22 - Dec 22, 2015 (captured Aug 2016). Swaps the header logo to /Images/roblox_logo_188x47.png."
+      },
+      {
+        "file": "page___ca8f3b5a11f134024580f19ac95811fa_m-20150809203028.source.css",
+        "requested": "https://web.archive.org/web/20150809203028id_/http://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___ca8f3b5a11f134024580f19ac95811fa_m.css",
+        "capture": "20150809203028",
+        "cdxDigest": "5OTDTLVBQKXNKAS5WUQI36C2WQPIPADD",
+        "role": "DownloadTheApp.css for the / interstitial, Jul 30 - Aug 9, 2015."
+      },
+      {
+        "file": "page___3755f216c862bdc7459eef7d5d01813d_m-20150903205816.source.css",
+        "requested": "https://web.archive.org/web/20150903205816id_/http://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___3755f216c862bdc7459eef7d5d01813d_m.css",
+        "capture": "20150903205816",
+        "cdxDigest": "NYPDT2TWSPL7RNYLXXPIW57DLYFESO3R",
+        "role": "DownloadTheApp.css, Sept - Nov 2015 (same digest 20151106063044)."
+      },
+      {
+        "file": "page___4591e32d4265bc3920f21a39e54b5616_m-20161017000109.source.css",
+        "requested": "https://web.archive.org/web/20161017000109id_/https://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___4591e32d4265bc3920f21a39e54b5616_m.css",
+        "capture": "20161017000109",
+        "cdxDigest": "GZ37ZBZHNRHKDR6ZYXRFLNMX6JFHMBXI",
+        "role": "DownloadTheApp.css linked Nov 21, 2015 (captured Oct 2016); uses /Images/logo_R_512x512.png (not archived)."
+      },
+      {
+        "file": "page___b5680a22a81c1a53d76c1f3bb87cd4b6_m-20141002171938.source.css",
+        "requested": "https://web.archive.org/web/20141002171938id_/http://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b5680a22a81c1a53d76c1f3bb87cd4b6_m.css",
+        "capture": "20141002171938",
+        "cdxDigest": "OCH5SXMGMCLSDEIJIVAN42WSLDCBY5SR",
+        "role": "Not linked by any captured page. Same sections as b4a0b5e0 but an older BuyBuildersClubPage.css (pastel TBC/OBC boxes, 96x50 buttons) and no catalog callout / iOS-only overlay rules: an older or parallel build. Do not use for either window."
+      },
+      {
+        "file": "page___437e39626b6f9583495cabad529d6ed1_m-20150720180435.source.css",
+        "requested": "https://web.archive.org/web/20150720180435id_/http://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___437e39626b6f9583495cabad529d6ed1_m.css",
+        "capture": "20150720180435",
+        "cdxDigest": "DJIR37PA6DIYBBWWXTVCUAYTINMXWYZF",
+        "role": "Not linked by any captured page; same rule set as b5680a22 (older BC page styling, none of the 2015 additions)."
+      }
+    ]
+  },
+  "assets/js": {
+    "scope": "references/mobile/assets/js/",
+    "label": "Mobile JS bundles and the jQuery / jQuery Mobile CDN files",
+    "notes": [
+      "Every js.rbxcdn.com / s3 js.roblox.com filename is the MD5 of its bytes (verified for all nine), so a capture from any date is the file the pages loaded.",
+      "Bundles start with \";// bundle:\" and \";// files:\" lines; each source file follows a \";// <path>\" line.",
+      "cdn.gigya.com/js/gigya.js?apiKey=3_OsvmtBbTg6S_... (linked from Nov 25, 2014) was not harvested: a third-party loader, out of scope."
+    ],
+    "records": [
+      {
+        "file": "0badf40d8d4518da5bb7a4307c4f3f63-20130811185040.source.js",
+        "requested": "https://web.archive.org/web/20130811185040id_/http://js.rbxcdn.com/0badf40d8d4518da5bb7a4307c4f3f63.js",
+        "capture": "20130811185040",
+        "cdxDigest": "JUKDUWVJIZ7FITYLQUVSXPQGOXXMCTPW",
+        "role": "Mobile bundle linked Jun - Aug 2013 (from http://jsak.roblox.com/). Group join was a form[data-join-group]."
+      },
+      {
+        "file": "baa6f72eff2d14fc4d4ca704369f0220-20140517092852.source.js",
+        "requested": "https://web.archive.org/web/20140517092852id_/https://s3.amazonaws.com/js.roblox.com/baa6f72eff2d14fc4d4ca704369f0220.js",
+        "capture": "20140517092852",
+        "cdxDigest": "JZIEFI2HEKES6HBI3QSNT7WEMI44UT6M",
+        "role": "Mobile bundle linked Aug 17, 2013 - Nov 15, 2014 (js.rbxcdn.com and s3). In-window capture (May 17, 2014). Representative of the 2014 window. Last-Modified Oct 18, 2013."
+      },
+      {
+        "file": "a714284d52cd31294a85705aaec43dc9-20141212142604.source.js",
+        "requested": "https://web.archive.org/web/20141212142604id_/https://s3.amazonaws.com/js.roblox.com/a714284d52cd31294a85705aaec43dc9.js",
+        "capture": "20141212142604",
+        "cdxDigest": "EAPH4XIVWXZPXKIMHFRHN7UIAHTDFYQ5",
+        "role": "Linked Nov 25, 2014 - Jan 31, 2015; in-window capture. Same code as baa6f72e (minifier renames) except Profile.js, which also handles div[data-follow] select[data-name=status]. Representative of the 2015 window until Feb 8."
+      },
+      {
+        "file": "18c150fcde8d3e01f4756778141a1186-20230108151734.source.js",
+        "requested": "https://web.archive.org/web/20230108151734id_/http://js.rbxcdn.com/18c150fcde8d3e01f4756778141a1186.js",
+        "capture": "20230108151734",
+        "cdxDigest": "7KU3DY7V2IYHJZFNZ3HZTQSDX2HA6TNI",
+        "role": "Linked Feb 5-10, 2015 (only capture is 2023; the filename is the MD5 of the bytes, verified). BasicListPages.js adds #followers-page, #followings-page."
+      },
+      {
+        "file": "c5ba8eaacc1ccd1eb585ff4ef2f5b75d-20160717155527.source.js",
+        "requested": "https://web.archive.org/web/20160717155527id_/http://js.rbxcdn.com/c5ba8eaacc1ccd1eb585ff4ef2f5b75d.js",
+        "capture": "20160717155527",
+        "cdxDigest": "O24PRD4O5IK73HWFDMQIXXPARECHNFJL",
+        "role": "Linked Feb 11-12, 2015 (captured 2016; MD5 = filename). Adds pages/LogOn.js and pages/TwoStepVerification.js."
+      },
+      {
+        "file": "ba00b3edd1e67e9348a47a67a08fa69e-20150312214339.source.js",
+        "requested": "https://web.archive.org/web/20150312214339id_/https://s3.amazonaws.com/js.roblox.com/ba00b3edd1e67e9348a47a67a08fa69e.js",
+        "capture": "20150312214339",
+        "cdxDigest": "BS7PKBOUARFF7NVHGFUMI4GMOU7TMWCZ",
+        "role": "Linked Feb 16 - May 26, 2015. LogOn.js tweak only."
+      },
+      {
+        "file": "0f9ac3dc5fa4642994f830aef68e9a4c-20150611014936.source.js",
+        "requested": "https://web.archive.org/web/20150611014936id_/http://js.rbxcdn.com/0f9ac3dc5fa4642994f830aef68e9a4c.js",
+        "capture": "20150611014936",
+        "cdxDigest": "IIJVUOLTNUS7K7OM5ZX5XE7OU4UVPCS5",
+        "role": "Linked May 28 - Jul 24, 2015; jquery.validate 1.13.1."
+      },
+      {
+        "file": "5ea8ef99bf4e445bb7e993c2d5d18fe5-20150927082215.source.js",
+        "requested": "https://web.archive.org/web/20150927082215id_/https://s3.amazonaws.com/js.roblox.com/5ea8ef99bf4e445bb7e993c2d5d18fe5.js",
+        "capture": "20150927082215",
+        "cdxDigest": "MG6KCGCEJAKZRM3QIWT55PD45U7AML45",
+        "role": "Linked Jul 29 - Dec 22, 2015; adds DownloadTheApp.js."
+      },
+      {
+        "file": "4fba4f9b16ae1d3d6bbf27e69be5dcd3-20150809203041.source.js",
+        "requested": "https://web.archive.org/web/20150809203041id_/http://js.rbxcdn.com/4fba4f9b16ae1d3d6bbf27e69be5dcd3.js",
+        "capture": "20150809203041",
+        "cdxDigest": "Z4CE56JWIHWPMYEYFLQ3MT3IJEKXPQS4",
+        "role": "PageScripts bundle (DownloadTheApp.js) for the / interstitial, Jul - Nov 2015."
+      },
+      {
+        "file": "jquery-1.7.2.min-20120610010319.source.js",
+        "requested": "https://web.archive.org/web/20120610010319id_/http://ajax.aspnetcdn.com/ajax/jQuery/jquery-1.7.2.min.js",
+        "capture": "20120610010319",
+        "cdxDigest": "VPGSXIJTJDYXRMLRIG2ELPEZ6GIX2R5P",
+        "role": "//ajax.aspnetcdn.com/ajax/jQuery/jquery-1.7.2.min.js, linked by every page. CDX queries limited to 2014-2015 timed out or returned nothing; every 2012 capture has this one digest (static CDN file)."
+      },
+      {
+        "file": "jquery.mobile-1.1.1.min-20140518103953.source.js",
+        "requested": "https://web.archive.org/web/20140518103953id_/http://ajax.aspnetcdn.com/ajax/jquery.mobile/1.1.1/jquery.mobile-1.1.1.min.js",
+        "capture": "20140518103953",
+        "cdxDigest": "STMHZVCBW3H7NFF5GRTSFV3YORKH6TTD",
+        "role": "//ajax.aspnetcdn.com/ajax/jquery.mobile/1.1.1/jquery.mobile-1.1.1.min.js, linked by every page. In-window capture; 20141127063853 has the same digest. (Captures 20140726-20140801 have digest K25ZNPLY..., 37 KB: a different, larger response; not used.) The jQuery Mobile CSS is not linked: its structure CSS and the ROBLOX swatches are inside the FetchCSS bundle, and its icon sprites load from m.roblox.com/CSS/images/."
+      }
+    ]
+  },
+  "assets/images": {
+    "scope": "references/mobile/assets/images/",
+    "label": "Site images referenced by the pages and by url() in the bundles",
+    "notes": [
+      "Every m.roblox.com image captured in Dec 2013, Sept 2014 and June 2015 has a single CDX digest across those dates, so the Sept 9, 2014 copy kept here is what both windows served.",
+      "Header icons for signed-in UI are archived even though no signed-in page is: Images/Icons/friendreqs-white(.png,@2x), inbox-white(.png,@2x), currency-robux(-white), currency-ticket(-white), online18/offline18.",
+      "Not archived: /Images/logo_R_512x512.png (Nov 2015 interstitial only)."
+    ],
+    "records": [
+      {
+        "file": "m.roblox.com/CSS/images/ajax-loader.gif",
+        "requested": "https://web.archive.org/web/20140909114407id_/https://m.roblox.com/CSS/images/ajax-loader.gif",
+        "capture": "20140909114407",
+        "cdxDigest": "V622RVIV5R5SYTS5RP6MWSIPWW3AGEOD"
+      },
+      {
+        "file": "m.roblox.com/CSS/images/icons-18-black.png",
+        "requested": "https://web.archive.org/web/20140909114405id_/https://m.roblox.com/CSS/images/icons-18-black.png",
+        "capture": "20140909114405",
+        "cdxDigest": "3MZZIRTIA3WTMITQ4GT4L5FOOEFDULYY"
+      },
+      {
+        "file": "m.roblox.com/CSS/images/icons-18-white.png",
+        "requested": "https://web.archive.org/web/20140909114401id_/https://m.roblox.com/CSS/images/icons-18-white.png",
+        "capture": "20140909114401",
+        "cdxDigest": "JIH7K63REC3IXMJ2FQ5R73RXZ6N27ZL2"
+      },
+      {
+        "file": "m.roblox.com/CSS/images/icons-36-black.png",
+        "requested": "https://web.archive.org/web/20140909114405id_/https://m.roblox.com/CSS/images/icons-36-black.png",
+        "capture": "20140909114405",
+        "cdxDigest": "BRVJXNYPR7SPQSFYPDZAJRCH2NXT4EYJ"
+      },
+      {
+        "file": "m.roblox.com/CSS/images/icons-36-white.png",
+        "requested": "https://web.archive.org/web/20140909114404id_/https://m.roblox.com/CSS/images/icons-36-white.png",
+        "capture": "20140909114404",
+        "cdxDigest": "XSCZKJCCVWGCZWE5QP4NBLXIYKLZS3LA"
+      },
+      {
+        "file": "m.roblox.com/favicon.ico",
+        "requested": "https://web.archive.org/web/20140909114100id_/https://m.roblox.com/favicon.ico",
+        "capture": "20140909114100",
+        "cdxDigest": "RBFBXRV5OJD2HRUJWVMPTNNLA4W36MQZ"
+      },
+      {
+        "file": "m.roblox.com/Images/Icon114x114v3.png",
+        "requested": "https://web.archive.org/web/20140909114100id_/https://m.roblox.com/Images/Icon114x114v3.png",
+        "capture": "20140909114100",
+        "cdxDigest": "I3UDQN3CWPZFWLMY6U5K4OGUOYQAWFN3"
+      },
+      {
+        "file": "m.roblox.com/Images/icon_star.svg",
+        "requested": "https://web.archive.org/web/20151106063045id_/http://m.roblox.com/Images/icon_star.svg",
+        "capture": "20151106063045",
+        "cdxDigest": "3MZCJGKSDSLIYCG3N4V3P3FP2SVJSJOF"
+      },
+      {
+        "file": "m.roblox.com/Images/Icons/currency-robux-white.png",
+        "requested": "https://web.archive.org/web/20140909114406id_/https://m.roblox.com/Images/Icons/currency-robux-white.png",
+        "capture": "20140909114406",
+        "cdxDigest": "J6IYYICR6BMGIFHHSVJPIBD25NY27NJF"
+      },
+      {
+        "file": "m.roblox.com/Images/Icons/currency-robux-white@2x.png",
+        "requested": "https://web.archive.org/web/20140909114406id_/https://m.roblox.com/Images/Icons/currency-robux-white@2x.png",
+        "capture": "20140909114406",
+        "cdxDigest": "3ECPDKR4ZJYKM2WQNWB7PFNOBGHFBNUN"
+      },
+      {
+        "file": "m.roblox.com/Images/Icons/currency-robux.png",
+        "requested": "https://web.archive.org/web/20140909114407id_/https://m.roblox.com/Images/Icons/currency-robux.png",
+        "capture": "20140909114407",
+        "cdxDigest": "O2RRE5US3A3BRWLLBJQALQMMSMN4V7YJ"
+      },
+      {
+        "file": "m.roblox.com/Images/Icons/currency-robux@2x.png",
+        "requested": "https://web.archive.org/web/20140909114406id_/https://m.roblox.com/Images/Icons/currency-robux@2x.png",
+        "capture": "20140909114406",
+        "cdxDigest": "MRPYTBYRCQ7YFN7LPG4OJLHOHLVBVY2N"
+      },
+      {
+        "file": "m.roblox.com/Images/Icons/currency-ticket-white.png",
+        "requested": "https://web.archive.org/web/20140909161808id_/https://m.roblox.com/Images/Icons/currency-ticket-white.png",
+        "capture": "20140909161808",
+        "cdxDigest": "Q2YVHTNKVYZ7RVHZRRR2MCMZDJB6IGR3"
+      },
+      {
+        "file": "m.roblox.com/Images/Icons/currency-ticket-white@2x.png",
+        "requested": "https://web.archive.org/web/20140909114400id_/https://m.roblox.com/Images/Icons/currency-ticket-white@2x.png",
+        "capture": "20140909114400",
+        "cdxDigest": "2F2YEOZQSVZYBOMPDCKPIA5ONWW2XC7K"
+      },
+      {
+        "file": "m.roblox.com/Images/Icons/currency-ticket.png",
+        "requested": "https://web.archive.org/web/20140909114404id_/https://m.roblox.com/Images/Icons/currency-ticket.png",
+        "capture": "20140909114404",
+        "cdxDigest": "KTHIDOSMEVPEQUZ56HO6AKRJW2UWA3YK"
+      },
+      {
+        "file": "m.roblox.com/Images/Icons/currency-ticket@2x.png",
+        "requested": "https://web.archive.org/web/20140909114401id_/https://m.roblox.com/Images/Icons/currency-ticket@2x.png",
+        "capture": "20140909114401",
+        "cdxDigest": "6ZZSKU6ZFHSHXA62DDLQMYI4GJRQACPD"
+      },
+      {
+        "file": "m.roblox.com/Images/Icons/friendreqs-white.png",
+        "requested": "https://web.archive.org/web/20140909114402id_/https://m.roblox.com/Images/Icons/friendreqs-white.png",
+        "capture": "20140909114402",
+        "cdxDigest": "SBO67OPAGMVYTYI22Z7J7XH3SLTQH3YM"
+      },
+      {
+        "file": "m.roblox.com/Images/Icons/friendreqs-white@2x.png",
+        "requested": "https://web.archive.org/web/20140909114407id_/https://m.roblox.com/Images/Icons/friendreqs-white@2x.png",
+        "capture": "20140909114407",
+        "cdxDigest": "4GJTWU66BW34HZ2GMD3SSE2FSE664HKI"
+      },
+      {
+        "file": "m.roblox.com/Images/Icons/inbox-white.png",
+        "requested": "https://web.archive.org/web/20140909114405id_/https://m.roblox.com/Images/Icons/inbox-white.png",
+        "capture": "20140909114405",
+        "cdxDigest": "V7TNB3W2YWIQ26OL54ZX26G6RWSZ3WLX"
+      },
+      {
+        "file": "m.roblox.com/Images/Icons/inbox-white@2x.png",
+        "requested": "https://web.archive.org/web/20140909114404id_/https://m.roblox.com/Images/Icons/inbox-white@2x.png",
+        "capture": "20140909114404",
+        "cdxDigest": "3LT2L56PO2CHOWRFKENSU7DSNNSISMCT"
+      },
+      {
+        "file": "m.roblox.com/Images/Icons/menu-white.png",
+        "requested": "https://web.archive.org/web/20140909114401id_/https://m.roblox.com/Images/Icons/menu-white.png",
+        "capture": "20140909114401",
+        "cdxDigest": "LS5QIVEXHSO2YL7QJDQMWD6KMFLJOYLV"
+      },
+      {
+        "file": "m.roblox.com/Images/Icons/menu-white@2x.png",
+        "requested": "https://web.archive.org/web/20140909114407id_/https://m.roblox.com/Images/Icons/menu-white@2x.png",
+        "capture": "20140909114407",
+        "cdxDigest": "BVBUKV7AEJN4B2QLRVY2SGFCINXWIYFX"
+      },
+      {
+        "file": "m.roblox.com/Images/Icons/offline18.png",
+        "requested": "https://web.archive.org/web/20140909114403id_/https://m.roblox.com/Images/Icons/offline18.png",
+        "capture": "20140909114403",
+        "cdxDigest": "KLZ7ZCMCGXWTK2HQYRUA7TKTKA3C6ZYY"
+      },
+      {
+        "file": "m.roblox.com/Images/Icons/online18.png",
+        "requested": "https://web.archive.org/web/20140909114402id_/https://m.roblox.com/Images/Icons/online18.png",
+        "capture": "20140909114402",
+        "cdxDigest": "4KGWBK5GPIIKXFOY4O3HQBW6WYOFPFPB"
+      },
+      {
+        "file": "m.roblox.com/images/Icons/SocialNetworkIcons.svg",
+        "requested": "https://web.archive.org/web/20150512214126id_/http://m.roblox.com/images/Icons/SocialNetworkIcons.svg",
+        "capture": "20150512214126",
+        "cdxDigest": "I6IZIUWQL3FCWW2SMAMIAQ4FXIIBGAMS"
+      },
+      {
+        "file": "m.roblox.com/Images/img_games-tile.png",
+        "requested": "https://web.archive.org/web/20150809203043id_/http://m.roblox.com/Images/img_games-tile.png",
+        "capture": "20150809203043",
+        "cdxDigest": "QIXS6GOWNIARL65QKTBETILIUMRR3BX3"
+      },
+      {
+        "file": "m.roblox.com/Images/img_pattern_gray.png",
+        "requested": "https://web.archive.org/web/20150927082219id_/https://m.roblox.com/Images/img_pattern_gray.png",
+        "capture": "20150927082219",
+        "cdxDigest": "GDRAUD4ZIGNRZSRWCJIHYYT475UMEL57"
+      },
+      {
+        "file": "m.roblox.com/Images/LoadSpinner.gif",
+        "requested": "https://web.archive.org/web/20140909114400id_/https://m.roblox.com/Images/LoadSpinner.gif",
+        "capture": "20140909114400",
+        "cdxDigest": "IEHBOBV2GO4Y2FCFNTE7KOMP4HTDPN7R"
+      },
+      {
+        "file": "m.roblox.com/Images/LoadSpinner@2x.gif",
+        "requested": "https://web.archive.org/web/20140909114405id_/https://m.roblox.com/Images/LoadSpinner@2x.gif",
+        "capture": "20140909114405",
+        "cdxDigest": "VPI7CSPZBN7NIQVKG43LGHI6KAAKNAUH"
+      },
+      {
+        "file": "m.roblox.com/Images/logo-ROBLOX-shadow.png",
+        "requested": "https://web.archive.org/web/20150809203029id_/http://m.roblox.com/Images/logo-ROBLOX-shadow.png",
+        "capture": "20150809203029",
+        "cdxDigest": "JSA7HYWPQNIBBAYJ2U2ELOLXKHZ2K5G5"
+      },
+      {
+        "file": "m.roblox.com/Images/logo_R.png",
+        "requested": "https://web.archive.org/web/20150809203043id_/http://m.roblox.com/Images/logo_R.png",
+        "capture": "20150809203043",
+        "cdxDigest": "AVDKGLMJ2X3QRWFHTJBCZANZMQFSUIYA"
+      },
+      {
+        "file": "m.roblox.com/Images/logo_R@2x.png",
+        "requested": "https://web.archive.org/web/20150927082216id_/https://m.roblox.com/Images/logo_R@2x.png",
+        "capture": "20150927082216",
+        "cdxDigest": "OJ3A3CROGTKJ6MZSFYDZVRTNWM5HQXXI"
+      },
+      {
+        "file": "m.roblox.com/Images/Overlays/catalog_new_54.png",
+        "requested": "https://web.archive.org/web/20140909114400id_/https://m.roblox.com/Images/Overlays/catalog_new_54.png",
+        "capture": "20140909114400",
+        "cdxDigest": "B2SCA6MGK3M5Y3DNMY67JR4AAOBCZMAZ"
+      },
+      {
+        "file": "m.roblox.com/Images/Overlays/iOSonly.png",
+        "requested": "https://web.archive.org/web/20140909114401id_/https://m.roblox.com/Images/Overlays/iOSonly.png",
+        "capture": "20140909114401",
+        "cdxDigest": "WUXL5CKIHQZUZPA4AWIXCPL236UPFO56"
+      },
+      {
+        "file": "m.roblox.com/Images/Overlays/overlay_bcOnly_big.png",
+        "requested": "https://web.archive.org/web/20140909114406id_/https://m.roblox.com/Images/Overlays/overlay_bcOnly_big.png",
+        "capture": "20140909114406",
+        "cdxDigest": "JNNOQCAWTUQMUFWCAILS7E4XPUT64ZH2"
+      },
+      {
+        "file": "m.roblox.com/Images/Overlays/overlay_deadline.png",
+        "requested": "https://web.archive.org/web/20140909114402id_/https://m.roblox.com/Images/Overlays/overlay_deadline.png",
+        "capture": "20140909114402",
+        "cdxDigest": "3ZSEISGOSBP2ALDEKET4ERHJKGVKPOJI"
+      },
+      {
+        "file": "m.roblox.com/Images/Overlays/overlay_limited_big.png",
+        "requested": "https://web.archive.org/web/20140909114402id_/https://m.roblox.com/Images/Overlays/overlay_limited_big.png",
+        "capture": "20140909114402",
+        "cdxDigest": "QIX7GPSUMDFWODBRHTKWTCIXTXZ5T3W4"
+      },
+      {
+        "file": "m.roblox.com/Images/Overlays/overlay_limitedUnique_big.png",
+        "requested": "https://web.archive.org/web/20140909114406id_/https://m.roblox.com/Images/Overlays/overlay_limitedUnique_big.png",
+        "capture": "20140909114406",
+        "cdxDigest": "SALFOY4J6INZYBNPIUGXCWMJWHYZG3PH"
+      },
+      {
+        "file": "m.roblox.com/Images/Overlays/overlay_new_200x200.png",
+        "requested": "https://web.archive.org/web/20140909114404id_/https://m.roblox.com/Images/Overlays/overlay_new_200x200.png",
+        "capture": "20140909114404",
+        "cdxDigest": "6QJ4XWZDEIVMV42DHDH3ZOEAESFD3TPY"
+      },
+      {
+        "file": "m.roblox.com/Images/Overlays/overlay_obcOnly_big.png",
+        "requested": "https://web.archive.org/web/20140909114403id_/https://m.roblox.com/Images/Overlays/overlay_obcOnly_big.png",
+        "capture": "20140909114403",
+        "cdxDigest": "VZRUHHQGSYYYN7R3X7KSLXXR6UHHI4TE"
+      },
+      {
+        "file": "m.roblox.com/Images/Overlays/overlay_tbcOnly_big.png",
+        "requested": "https://web.archive.org/web/20140909114404id_/https://m.roblox.com/Images/Overlays/overlay_tbcOnly_big.png",
+        "capture": "20140909114404",
+        "cdxDigest": "BMXNTSXTQKJCUEMLHTNPNJPH23J6UXJE"
+      },
+      {
+        "file": "m.roblox.com/Images/RobloxLogo.png",
+        "requested": "https://web.archive.org/web/20140909114407id_/https://m.roblox.com/Images/RobloxLogo.png",
+        "capture": "20140909114407",
+        "cdxDigest": "LFDBM7CIXDEORMHW2773QV7I4WYT4M46"
+      },
+      {
+        "file": "m.roblox.com/Images/RobloxLogo@2x.png",
+        "requested": "https://web.archive.org/web/20140909114402id_/https://m.roblox.com/Images/RobloxLogo@2x.png",
+        "capture": "20140909114402",
+        "cdxDigest": "NV4G2HT4ACQYS4VYD4WOZN3YYH2GQO4L"
+      },
+      {
+        "file": "m.roblox.com/Images/Upgrades/img-bc.png",
+        "requested": "https://web.archive.org/web/20140909114405id_/https://m.roblox.com/Images/Upgrades/img-bc.png",
+        "capture": "20140909114405",
+        "cdxDigest": "362ENXF4ZUB5UT2GLGNYL6KGBW6C3ATV"
+      },
+      {
+        "file": "m.roblox.com/Images/Upgrades/img-check.png",
+        "requested": "https://web.archive.org/web/20140909114401id_/https://m.roblox.com/Images/Upgrades/img-check.png",
+        "capture": "20140909114401",
+        "cdxDigest": "LSXXZD7NK5P3KA7XW33XTXVQRS5TR4O4"
+      },
+      {
+        "file": "m.roblox.com/Images/Upgrades/img-obc.png",
+        "requested": "https://web.archive.org/web/20140909114403id_/https://m.roblox.com/Images/Upgrades/img-obc.png",
+        "capture": "20140909114403",
+        "cdxDigest": "NA3A5BDXIMLDU44TY7WDDGLPIAJXZHEB"
+      },
+      {
+        "file": "m.roblox.com/images/Upgrades/img-robux.png",
+        "requested": "https://web.archive.org/web/20140909114404id_/https://m.roblox.com/images/Upgrades/img-robux.png",
+        "capture": "20140909114404",
+        "cdxDigest": "VE67YFJMX6EKBB7AKD2EQOXM4RWCTIRI"
+      },
+      {
+        "file": "m.roblox.com/Images/Upgrades/img-tbc.png",
+        "requested": "https://web.archive.org/web/20140909114403id_/https://m.roblox.com/Images/Upgrades/img-tbc.png",
+        "capture": "20140909114403",
+        "cdxDigest": "J33QIURKM2QGO3LTASEX4XUQIF6QB5X5"
+      },
+      {
+        "file": "images.rbxcdn.com/4d68cc534f68eb0ed583f4f7dc9e6e36.png",
+        "requested": "https://web.archive.org/web/20160717155449id_/http://images.rbxcdn.com/4d68cc534f68eb0ed583f4f7dc9e6e36.png",
+        "capture": "20160717155449",
+        "cdxDigest": "WGRQUX6YBW6AK3R5JR3RCXSX4SWX46XQ",
+        "role": "Thumbnail-pending spinner image used as img.spinner src (2015 profiles); captured 2016, MD5 = filename."
+      },
+      {
+        "file": "images.rbxcdn.com/ca76b1a8060b85c27327d5dc30cc9ae3.png",
+        "requested": "https://web.archive.org/web/20151106063044id_/http://images.rbxcdn.com/ca76b1a8060b85c27327d5dc30cc9ae3.png",
+        "capture": "20151106063044",
+        "cdxDigest": "PLZ4KKP7JRB7IDCAIW6WROH3WHBVEPSQ",
+        "role": "Referenced by the Nov 2015 / interstitial and app bar (out of window)."
+      },
+      {
+        "file": "images.rbxcdn.com/4a56edca315365f927f908215d75f7da.png",
+        "requested": "https://web.archive.org/web/20151106063045id_/http://images.rbxcdn.com/4a56edca315365f927f908215d75f7da.png",
+        "capture": "20151106063045",
+        "cdxDigest": "PUXPI3E4JSMFDWL3POQ23DHRRO4IEY7O",
+        "role": "Referenced by the Nov 2015 / interstitial (out of window)."
+      },
+      {
+        "file": "s3.amazonaws.com/images.roblox.com/b96936273b9939d5ef008021fda53d7f.png",
+        "requested": "https://web.archive.org/web/20140501002657id_/https://s3.amazonaws.com/images.roblox.com/b96936273b9939d5ef008021fda53d7f.png",
+        "capture": "20140501002657",
+        "cdxDigest": "IGK5IJUOTLZQDTHA7A4ANQQ5EAZORABB",
+        "role": "ROBLOX Mobile App icon in the iOS login promo row (2014-2015)."
+      },
+      {
+        "file": "m.roblox.com/Images/logo_R_72x72.png",
+        "requested": "https://web.archive.org/web/20160114185209id_/http://m.roblox.com/Images/logo_R_72x72.png",
+        "capture": "20160114185209",
+        "cdxDigest": "6P62OBDTOEXTUGD3SZVSZ4KZZMBZQDPV",
+        "role": "App icon in #downloadTheAppBar (2015 template, captured Jan 2016)."
+      },
+      {
+        "file": "m.roblox.com/Images/roblox_logo_188x47.png",
+        "requested": "https://web.archive.org/web/20160114185210id_/http://m.roblox.com/Images/roblox_logo_188x47.png",
+        "capture": "20160114185210",
+        "cdxDigest": "H3XFNMV7PA3JGFP2BWEESOUA427CASEL",
+        "role": "Header logo of the Nov-Dec 2015 bundle 996936f6 (captured Jan 2016). Not for either window."
+      }
+    ]
+  },
+  "assets/thumbnails": {
+    "scope": "references/mobile/assets/thumbnails/",
+    "label": "Content thumbnails referenced by the 2014/ and 2015/ pages",
+    "notes": [
+      "Fetched through the Wayback id_ redirect to the nearest capture of the same content-addressed URL; capture is the timestamp actually served. Thumbnails of donors/ pages were not fetched.",
+      "Evidence only: these are real players' avatars and items."
+    ],
+    "records": [
+      {
+        "file": "t0.rbxcdn.com/1200258939866f61b0d729b6671a13e1",
+        "url": "http://t0.rbxcdn.com/1200258939866f61b0d729b6671a13e1",
+        "referencedBy": "20140218003936",
+        "capture": "20140311071713",
+        "status": "saved"
+      },
+      {
+        "file": "t0.rbxcdn.com/19d1464791ca3925cd76b70fbebf9c11",
+        "url": "http://t0.rbxcdn.com/19d1464791ca3925cd76b70fbebf9c11",
+        "referencedBy": "20140218003936",
+        "capture": "20140307214544",
+        "status": "saved"
+      },
+      {
+        "file": "t0.rbxcdn.com/25523d223831b023209a0be644e2f514",
+        "url": "http://t0.rbxcdn.com/25523d223831b023209a0be644e2f514",
+        "referencedBy": "20150228144314",
+        "capture": "20150225225646",
+        "status": "saved"
+      },
+      {
+        "file": "t0.rbxcdn.com/2b86935b567119aceb245081e0850619",
+        "url": "http://t0.rbxcdn.com/2b86935b567119aceb245081e0850619",
+        "referencedBy": "20150228144314",
+        "capture": "20150303190332",
+        "status": "saved"
+      },
+      {
+        "file": "t0.rbxcdn.com/4ff060007f64539849e70df91c19028e",
+        "url": "http://t0.rbxcdn.com/4ff060007f64539849e70df91c19028e",
+        "referencedBy": "20150228144314",
+        "capture": "20150218231348",
+        "status": "saved"
+      },
+      {
+        "file": null,
+        "url": "http://t0.rbxcdn.com/651bda595f77ee46ab09abb676c28570",
+        "referencedBy": "20140310192355",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": "t0.rbxcdn.com/6888cd8967105c10505a392fdc38ce50",
+        "url": "http://t0.rbxcdn.com/6888cd8967105c10505a392fdc38ce50",
+        "referencedBy": "20150228144314",
+        "capture": "20150301215723",
+        "status": "saved"
+      },
+      {
+        "file": null,
+        "url": "http://t0.rbxcdn.com/eace505d07ce508eaf2c9a3eb8a001c9",
+        "referencedBy": "20140227125925",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": "t1.rbxcdn.com/17074965ef111094ce3dfb0fd39aac5e",
+        "url": "http://t1.rbxcdn.com/17074965ef111094ce3dfb0fd39aac5e",
+        "referencedBy": "20150212022824",
+        "capture": "20150213073038",
+        "status": "saved"
+      },
+      {
+        "file": null,
+        "url": "http://t1.rbxcdn.com/713a7cdc96775e6b0ed0bfbac4d1bb3e",
+        "referencedBy": "20150114083526",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": null,
+        "url": "http://t1.rbxcdn.com/94beceac2b1116ea8a3d092cfad843ed",
+        "referencedBy": "20150131045445",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": "t1.rbxcdn.com/ab5d8f6abd8b371819111787f33f51d5",
+        "url": "http://t1.rbxcdn.com/ab5d8f6abd8b371819111787f33f51d5",
+        "referencedBy": "20140218003936",
+        "capture": "20140202164555",
+        "status": "saved"
+      },
+      {
+        "file": null,
+        "url": "http://t1.rbxcdn.com/b2dee7579cc5b168c6db0f5dd0db1e62",
+        "referencedBy": "20140310160015",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": "t1.rbxcdn.com/b38150f82fb47be22a80ff821d218b55",
+        "url": "http://t1.rbxcdn.com/b38150f82fb47be22a80ff821d218b55",
+        "referencedBy": "20150228144314",
+        "capture": "20150301215723",
+        "status": "saved"
+      },
+      {
+        "file": "t2.rbxcdn.com/4ea25a157ab021711ae0b41db8bdddae",
+        "url": "http://t2.rbxcdn.com/4ea25a157ab021711ae0b41db8bdddae",
+        "referencedBy": "20150212022824",
+        "capture": "20150209130740",
+        "status": "saved"
+      },
+      {
+        "file": "t2.rbxcdn.com/51dfc76f24bccfe761597c1ad57aefe1",
+        "url": "http://t2.rbxcdn.com/51dfc76f24bccfe761597c1ad57aefe1",
+        "referencedBy": "20150212022824",
+        "capture": "20150209130740",
+        "status": "saved"
+      },
+      {
+        "file": "t2.rbxcdn.com/5f5c1ba305d8cdc1e70bb20ff3ff8d6d",
+        "url": "http://t2.rbxcdn.com/5f5c1ba305d8cdc1e70bb20ff3ff8d6d",
+        "referencedBy": "20140218003936",
+        "capture": "20140202164520",
+        "status": "saved"
+      },
+      {
+        "file": "t2.rbxcdn.com/6f53b54573e231fe552c643304188f25",
+        "url": "http://t2.rbxcdn.com/6f53b54573e231fe552c643304188f25",
+        "referencedBy": "20140218003936",
+        "capture": "20140228143942",
+        "status": "saved"
+      },
+      {
+        "file": "t2.rbxcdn.com/6ff62cd3157983347f079384c38d2542",
+        "url": "http://t2.rbxcdn.com/6ff62cd3157983347f079384c38d2542",
+        "referencedBy": "20150212022824",
+        "capture": "20150209130740",
+        "status": "saved"
+      },
+      {
+        "file": "t2.rbxcdn.com/8ef676bb3230234524bbfb87381a76ea",
+        "url": "http://t2.rbxcdn.com/8ef676bb3230234524bbfb87381a76ea",
+        "referencedBy": "20140221193815",
+        "capture": "20140207005840",
+        "status": "saved"
+      },
+      {
+        "file": "t2.rbxcdn.com/9d20f61f9c5f4da1436bc8ff5e5cdae2",
+        "url": "http://t2.rbxcdn.com/9d20f61f9c5f4da1436bc8ff5e5cdae2",
+        "referencedBy": "20150228144314",
+        "capture": "20150303202333",
+        "status": "saved"
+      },
+      {
+        "file": null,
+        "url": "http://t2.rbxcdn.com/c35b5506d3e72f779bbb771202a53a98",
+        "referencedBy": "20140604034239",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": null,
+        "url": "http://t2.rbxcdn.com/cc613e41d2d8f0bfe3aa6a09a1e3363a",
+        "referencedBy": "20150223181003",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": "t2.rbxcdn.com/ce71522550716ac00826aa182feed71a",
+        "url": "http://t2.rbxcdn.com/ce71522550716ac00826aa182feed71a",
+        "referencedBy": "20150228144314",
+        "capture": "20150301204452",
+        "status": "saved"
+      },
+      {
+        "file": null,
+        "url": "http://t2.rbxcdn.com/fe6a90da0022d08e9bf754245daafd75",
+        "referencedBy": "20140310130938",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": "t3.rbxcdn.com/363cadf3fdd793dfda917d9be4986658",
+        "url": "http://t3.rbxcdn.com/363cadf3fdd793dfda917d9be4986658",
+        "referencedBy": "20150228144314",
+        "capture": "20150226211031",
+        "status": "saved"
+      },
+      {
+        "file": null,
+        "url": "http://t3.rbxcdn.com/482de86a0e4571e5c0cb7dde7c421c53",
+        "referencedBy": "20140706212231",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": "t3.rbxcdn.com/8f20b0ce25e474b536fa43589a7ee2b9",
+        "url": "http://t3.rbxcdn.com/8f20b0ce25e474b536fa43589a7ee2b9",
+        "referencedBy": "20150212022824",
+        "capture": "20150225001302",
+        "status": "saved"
+      },
+      {
+        "file": null,
+        "url": "http://t3.rbxcdn.com/a0059bfaf897393228fd7ed2ef2051f8",
+        "referencedBy": "20140218003936",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": "t3.rbxcdn.com/a09bf72eee4fbc24345563e12649b585",
+        "url": "http://t3.rbxcdn.com/a09bf72eee4fbc24345563e12649b585",
+        "referencedBy": "20150212022824",
+        "capture": "20150213073038",
+        "status": "saved"
+      },
+      {
+        "file": null,
+        "url": "http://t3.rbxcdn.com/b37b2bf657f624b3cb721bcd4f90fc56",
+        "referencedBy": "20150228144324",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": "t3.rbxcdn.com/d3eaf01e5bf13e3ed83dc04a83c00abc",
+        "url": "http://t3.rbxcdn.com/d3eaf01e5bf13e3ed83dc04a83c00abc",
+        "referencedBy": "20150212022824",
+        "capture": "20150213090522",
+        "status": "saved"
+      },
+      {
+        "file": "t3.rbxcdn.com/e963af260cedbe505e66fbd6bcc54627",
+        "url": "http://t3.rbxcdn.com/e963af260cedbe505e66fbd6bcc54627",
+        "referencedBy": "20140218003936",
+        "capture": "20140202165229",
+        "status": "saved"
+      },
+      {
+        "file": null,
+        "url": "http://t3.rbxcdn.com/f91d41a2c646b18ba58e39d6dcc39b92",
+        "referencedBy": "20150109060458",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": "t4.rbxcdn.com/0934f019db298c4ba89b9d4df0dabeee",
+        "url": "http://t4.rbxcdn.com/0934f019db298c4ba89b9d4df0dabeee",
+        "referencedBy": "20150212022824",
+        "capture": "20150213090522",
+        "status": "saved"
+      },
+      {
+        "file": "t4.rbxcdn.com/0e1d7910223b43a16bccafefe8c96f63",
+        "url": "http://t4.rbxcdn.com/0e1d7910223b43a16bccafefe8c96f63",
+        "referencedBy": "20150228144314",
+        "capture": "20150301215723",
+        "status": "saved"
+      },
+      {
+        "file": "t4.rbxcdn.com/67df9775f4332a3413962cfe71e460e1",
+        "url": "http://t4.rbxcdn.com/67df9775f4332a3413962cfe71e460e1",
+        "referencedBy": "20150228144314",
+        "capture": "20150309192520",
+        "status": "saved"
+      },
+      {
+        "file": "t4.rbxcdn.com/6cf0adb20dff314556a836611834c2cf",
+        "url": "http://t4.rbxcdn.com/6cf0adb20dff314556a836611834c2cf",
+        "referencedBy": "20150212022824",
+        "capture": "20141130222335",
+        "status": "saved"
+      },
+      {
+        "file": "t4.rbxcdn.com/9bf2b592ca8a5833fd53486dffbec03c",
+        "url": "http://t4.rbxcdn.com/9bf2b592ca8a5833fd53486dffbec03c",
+        "referencedBy": "20140218003936",
+        "capture": "20140202164428",
+        "status": "saved"
+      },
+      {
+        "file": "t4.rbxcdn.com/a41b2d7b1c35d79226dd332f98a21a88",
+        "url": "http://t4.rbxcdn.com/a41b2d7b1c35d79226dd332f98a21a88",
+        "referencedBy": "20140219152153",
+        "capture": "20140208230950",
+        "status": "saved"
+      },
+      {
+        "file": "t4.rbxcdn.com/cccaac2b242f16e291408678048b4b51",
+        "url": "http://t4.rbxcdn.com/cccaac2b242f16e291408678048b4b51",
+        "referencedBy": "20150228144314",
+        "capture": "20150301005739",
+        "status": "saved"
+      },
+      {
+        "file": null,
+        "url": "http://t4.rbxcdn.com/dfb0c7d47e77ae6feb40c1f4c8a10977",
+        "referencedBy": "20140218003936",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": "t4.rbxcdn.com/e671f15912215bf9c26a1528a5a10771",
+        "url": "http://t4.rbxcdn.com/e671f15912215bf9c26a1528a5a10771",
+        "referencedBy": "20140218003936",
+        "capture": "20140106053932",
+        "status": "saved"
+      },
+      {
+        "file": "t4.rbxcdn.com/f629032b3ffd998f9daa97d75c03b159",
+        "url": "http://t4.rbxcdn.com/f629032b3ffd998f9daa97d75c03b159",
+        "referencedBy": "20150212022824",
+        "capture": "20150209130740",
+        "status": "saved"
+      },
+      {
+        "file": "t5.rbxcdn.com/0e1ba0e88d5ee1ec098a1042d9d18d58",
+        "url": "http://t5.rbxcdn.com/0e1ba0e88d5ee1ec098a1042d9d18d58",
+        "referencedBy": "20150212022824",
+        "capture": "20150102011037",
+        "status": "saved"
+      },
+      {
+        "file": null,
+        "url": "http://t5.rbxcdn.com/120beeaa12ca441baa55b7527f71ca17",
+        "referencedBy": "20141125090916",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": null,
+        "url": "http://t5.rbxcdn.com/51f19b6ebf05d0de5efedd33a2d9c586",
+        "referencedBy": "20140218003936",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": "t5.rbxcdn.com/783d91028ad873dbaf1c3508b0eabc56",
+        "url": "http://t5.rbxcdn.com/783d91028ad873dbaf1c3508b0eabc56",
+        "referencedBy": "20150212022824",
+        "capture": "20150213090522",
+        "status": "saved"
+      },
+      {
+        "file": "t5.rbxcdn.com/8c8e23a7ff9f69854550fc873c50cc85",
+        "url": "http://t5.rbxcdn.com/8c8e23a7ff9f69854550fc873c50cc85",
+        "referencedBy": "20150228144314",
+        "capture": "20150301005739",
+        "status": "saved"
+      },
+      {
+        "file": "t5.rbxcdn.com/a1782036a8d636ab5d23511e6205d165",
+        "url": "http://t5.rbxcdn.com/a1782036a8d636ab5d23511e6205d165",
+        "referencedBy": "20150228144314",
+        "capture": "20150102011038",
+        "status": "saved"
+      },
+      {
+        "file": "t5.rbxcdn.com/eab8965e7bc1ace1e7cdce10af0925de",
+        "url": "http://t5.rbxcdn.com/eab8965e7bc1ace1e7cdce10af0925de",
+        "referencedBy": "20150120120318",
+        "capture": "20150618123246",
+        "status": "saved"
+      },
+      {
+        "file": "t5.rbxcdn.com/f25a539f530df503ef9588e6c5123847",
+        "url": "http://t5.rbxcdn.com/f25a539f530df503ef9588e6c5123847",
+        "referencedBy": "20150212022824",
+        "capture": "20150225225645",
+        "status": "saved"
+      },
+      {
+        "file": "t6.rbxcdn.com/0e4f6c941ff814ee0264d6a575364708",
+        "url": "http://t6.rbxcdn.com/0e4f6c941ff814ee0264d6a575364708",
+        "referencedBy": "20150212022824",
+        "capture": "20150213073038",
+        "status": "saved"
+      },
+      {
+        "file": null,
+        "url": "http://t6.rbxcdn.com/2ba57f1538e9d6410f20b1466bf0e525",
+        "referencedBy": "20140318003858",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": "t6.rbxcdn.com/6a11aa75dac0be791da771d7841309ac",
+        "url": "http://t6.rbxcdn.com/6a11aa75dac0be791da771d7841309ac",
+        "referencedBy": "20140218003936",
+        "capture": "20140202164428",
+        "status": "saved"
+      },
+      {
+        "file": null,
+        "url": "http://t6.rbxcdn.com/7d841589590fb83c2a0897ba9ac7a347",
+        "referencedBy": "20150210070012",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": null,
+        "url": "http://t6.rbxcdn.com/c517481adafc421f728fca54790aa3d5",
+        "referencedBy": "20140310130938",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": "t6.rbxcdn.com/ce238626c8b22a058bcd8cc01efcc1a6",
+        "url": "http://t6.rbxcdn.com/ce238626c8b22a058bcd8cc01efcc1a6",
+        "referencedBy": "20150212022824",
+        "capture": "20150209130740",
+        "status": "saved"
+      },
+      {
+        "file": null,
+        "url": "http://t7.rbxcdn.com/10d831cddf59e33807c61631cba5c208",
+        "referencedBy": "20140802002939",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": null,
+        "url": "http://t7.rbxcdn.com/1a91dfe8005d2d2aeea0e10642a540ce",
+        "referencedBy": "20140319121734",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      },
+      {
+        "file": "t7.rbxcdn.com/746f2dc02ddb5093c044cf47f719e514",
+        "url": "http://t7.rbxcdn.com/746f2dc02ddb5093c044cf47f719e514",
+        "referencedBy": "20140218003936",
+        "capture": "20140202164520",
+        "status": "saved"
+      },
+      {
+        "file": "t7.rbxcdn.com/b2ed5f78dc06d8e68127b86dad556523",
+        "url": "http://t7.rbxcdn.com/b2ed5f78dc06d8e68127b86dad556523",
+        "referencedBy": "20140218003936",
+        "capture": "20140225185734",
+        "status": "saved"
+      },
+      {
+        "file": "t7.rbxcdn.com/b5583eabc7832f9264ffa0c33f856b77",
+        "url": "http://t7.rbxcdn.com/b5583eabc7832f9264ffa0c33f856b77",
+        "referencedBy": "20140218003936",
+        "capture": "20140212215910",
+        "status": "saved"
+      },
+      {
+        "file": "t7.rbxcdn.com/d81a04ddd4914865b1c427946ba2da09",
+        "url": "http://t7.rbxcdn.com/d81a04ddd4914865b1c427946ba2da09",
+        "referencedBy": "20150228144314",
+        "capture": "20150301215723",
+        "status": "saved"
+      },
+      {
+        "file": null,
+        "url": "http://t7.rbxcdn.com/e8cc984223fbcdb3699dd768c1813b84",
+        "referencedBy": "20150107064924",
+        "capture": null,
+        "status": "no Wayback capture (404)"
+      }
+    ]
+  },
+  "generations": {
+    "conclusion": "The mobile site kept one look from mid-2013 to late 2015: the same jQuery Mobile 1.1.1 theme (roblox.theme.css), slide-out #menu, header and page layouts. The stylesheet b4a0b5e0 served unchanged (one digest) from June 2013 to Feb 8, 2015, so it represents the 2014 window and most of the 2015 window. Later bundles only add rules (a5167ea1 Feb 10, 2015: .inline-list; c1f266fd Mar 6: header alert banner, share-bar title; 02808b53 Mar 20: social icons; 3631d873 Apr 11; f571edd1 Jun 9; e58fe365 Jul 29: app bar; 996936f6 Nov 22, 2015: new header logo).",
+    "timeline": [
+      {
+        "from": "2013-06-01",
+        "to": "2013-08-11",
+        "css": "b4a0b5e0",
+        "js": "0badf40d (jsak.roblox.com)",
+        "change": "Earliest captures."
+      },
+      {
+        "from": "2013-08-17",
+        "to": "2014-11-15",
+        "css": "b4a0b5e0",
+        "js": "baa6f72e",
+        "change": "Group join becomes a link (a[data-join-group]); no visible change. Covers the whole 2014 window."
+      },
+      {
+        "from": "2014-07-27",
+        "to": "2014-07-27",
+        "css": "b4a0b5e0",
+        "js": "baa6f72e",
+        "change": "Login Sign Up button gains data-ajax=false (absent Feb 18 and May 17, 2014; present Jul 27, 2014 onward)."
+      },
+      {
+        "from": "2014-11-25",
+        "to": "2015-02-08",
+        "css": "b4a0b5e0",
+        "js": "a714284d, then 18c150fc from Feb 5",
+        "change": "Every page loads cdn.gigya.com gigya.js; items show the Gigya share bar by Jan 20, 2015 (absent Nov 15, 2014). 18c150fc adds followers/followings list pages."
+      },
+      {
+        "from": "2015-02-10",
+        "to": "2015-03-02",
+        "css": "a5167ea1",
+        "js": "18c150fc / c5ba8eaa / ba00b3ed",
+        "change": "CSS adds .inline-list; JS adds LogOn.js, TwoStepVerification.js (Feb 11)."
+      },
+      {
+        "from": "2015-03-06",
+        "to": "2015-07-24",
+        "css": "c1f266fd, 02808b53, 3631d873, f571edd1",
+        "js": "ba00b3ed, 0f9ac3dc",
+        "change": "Menu gains Terms of Service and Privacy Policy (first 20150311204655); Login becomes the two-step LogOnForm (Mar 12)."
+      },
+      {
+        "from": "2015-07-29",
+        "to": "2015-12-22",
+        "css": "e58fe365, 7d8d4f05, 996936f6",
+        "js": "5ea8ef99",
+        "change": "#downloadTheAppBar footer; / becomes the \"Download the ROBLOX app!\" interstitial (Jul 30); menu Home gets data-ajax=false; new logo Nov 22."
+      }
+    ],
+    "byWindow": {
+      "2014": "CSS b4a0b5e0 + JS baa6f72e (both captured in window on May 17, 2014).",
+      "2015": "CSS b4a0b5e0 + JS a714284d (Dec 2014 - early Feb 2015); a5167ea1 is the same look plus .inline-list. Use b4a0b5e0 for both themes."
+    }
+  },
+  "signedInEvidence": {
+    "pages": "None. Every signed-in path in CDX 2013-2015 is 302-only (counts in search-log.md). The only 200s on member-only actions are the \"Please Log In\" dialog fragments for /Catalog/VerifyPurchase and /Catalog/VerifyTransfer.",
+    "css": [
+      {
+        "file": "assets/css/page___b4a0b5e0af5adabc83fbf3b573670eee_m-20140517092852.source.css",
+        "line": 8,
+        "source": "Header.css",
+        "quote": ".header-icons a .count{display:inline-block;padding:0 3px;position:absolute;z-index:999;bottom:3px;right:3px;font-size:10px;line-height:10px;font-weight:bold;color:#000;background-color:#fff;border:1px solid #000;...border-radius:3px;}",
+        "means": "Count badges on header icons."
+      },
+      {
+        "file": "assets/css/page___b4a0b5e0af5adabc83fbf3b573670eee_m-20140517092852.source.css",
+        "line": 8,
+        "source": "Header.css",
+        "quote": "a.header-icons-friend-requests{background-image:url(\"/Images/Icons/friendreqs-white.png\");} a.header-icons-inbox{background-image:url(\"/Images/Icons/inbox-white.png\");} .header-icons.ui-btn-right{margin-right:0;right:2px!important;} .header-icons a.dim{opacity:.65;}",
+        "means": "Right-side header icons for friend requests and inbox, dimmed at zero."
+      },
+      {
+        "file": "assets/css/page___b4a0b5e0af5adabc83fbf3b573670eee_m-20140517092852.source.css",
+        "line": 18,
+        "source": "2x.css",
+        "quote": "a.header-icons-friend-requests{background-image:url(\"/Images/Icons/friendreqs-white@2x.png\");background-size:24px 24px;} a.header-icons-inbox{background-image:url(\"/Images/Icons/inbox-white@2x.png\");background-size:24px 24px;}",
+        "means": "Retina versions of the same icons."
+      },
+      {
+        "file": "assets/css/page___b4a0b5e0af5adabc83fbf3b573670eee_m-20140517092852.source.css",
+        "line": 6,
+        "source": "Menu.css",
+        "quote": "#menu .menu-first a{padding-top:12px;padding-bottom:12px;}",
+        "means": "Styles the ul.menu-first block, which on signed-out pages holds only Home (/login); the whitespace around it in the HTML suggests a server-side branch, but no signed-in menu entries are attested (unverified)."
+      },
+      {
+        "file": "assets/css/page___b4a0b5e0af5adabc83fbf3b573670eee_m-20140517092852.source.css",
+        "line": 4,
+        "source": "Site.css",
+        "quote": ".unread-message h3.ui-li-heading{color:#c01a1a;} .ui-btn-active a .ui-li-heading,.ui-btn-active .unread-message h3{color:inherit;}",
+        "means": "Inbox list: unread message headings red."
+      },
+      {
+        "file": "assets/css/page___b4a0b5e0af5adabc83fbf3b573670eee_m-20140517092852.source.css",
+        "line": 4,
+        "source": "Site.css",
+        "quote": ".user-online:after{...background-image:url(\"/Images/Icons/online18.png\");background-size:9px 9px;content:\"\";} .user-offline:after{...offline18.png...}",
+        "means": "Online/offline dots after names (friends lists)."
+      },
+      {
+        "file": "assets/css/page___b4a0b5e0af5adabc83fbf3b573670eee_m-20140517092852.source.css",
+        "line": 4,
+        "source": "Site.css",
+        "quote": ".list-toggle-left{float:left;font-size:16px;padding-top:3px;} .list-toggle-right{float:right;} .list-toggle-right .list-toggle-caption{...color:#999;} .list-toggle-right .ui-slider{margin:-5px -7px -5px;} .list-button-readonly{margin:2px 0;font-size:16px;}",
+        "means": "Listview rows with a jQuery Mobile flip switch on the right (used with select[data-name=status] / select[data-name=wearing] in the JS)."
+      },
+      {
+        "file": "assets/css/page___b4a0b5e0af5adabc83fbf3b573670eee_m-20140517092852.source.css",
+        "line": 4,
+        "source": "Site.css",
+        "quote": ".user-header-narrow{min-height:0!important;padding-left:80px!important;} .user-header-narrow img{max-height:60px;max-width:60px;} #item-purchase-confirmation .ui-dialog-contain .ui-header .ui-btn,#message-sent .ui-dialog-contain .ui-header .ui-btn{display:none;} .captcha-img{margin:0 auto;display:block;width:200px;height:70px;}",
+        "means": "Compact user header row; purchase-confirmation and message-sent dialogs; captcha image."
+      },
+      {
+        "file": "assets/css/page___b4a0b5e0af5adabc83fbf3b573670eee_m-20140517092852.source.css",
+        "line": 12,
+        "source": "Catalog.css",
+        "quote": ".catalog-item-buy{margin-top:20px;padding-top:20px;border-top:1px solid #ccc;text-align:center;} .catalog-item-buy .currency-or{margin:8px 0;} .catalog-item-balance{text-align:center;margin-top:10px;font-size:12px;} .catalog-modal-image{float:left;margin-right:20px;} .catalog-modal-image img{width:70px;}",
+        "means": "Item buy area with a balance line and purchase modal image (signed-in purchase flow; not seen in captures)."
+      },
+      {
+        "file": "assets/css/page___b4a0b5e0af5adabc83fbf3b573670eee_m-20140517092852.source.css",
+        "line": 16,
+        "source": "Wall.css",
+        "quote": ".wall-thumb{position:relative;width:48px;height:48px;float:left;margin-left:-5px;} .wall-content{margin-left:58px;margin-top:-1px;} .wall-datetime{font-size:70%;font-weight:normal;color:#999;padding:0;} .wall-report{color:red!important;font-weight:normal!important;text-decoration:none;float:right;}",
+        "means": "Group wall/shout entries (seen signed out in 2014/group-12842) plus a Report link."
+      },
+      {
+        "file": "assets/css/page___b4a0b5e0af5adabc83fbf3b573670eee_m-20140517092852.source.css",
+        "line": 20,
+        "source": "BuyBuildersClubPage.css",
+        "quote": "#upgrades-page .ui-content{padding:4px!important;} .bc-box ... .tbc-box ... .obc-box ... .upgrade-button ... table.compare-options ... .robux-box ...",
+        "means": "A Builders Club / ROBUX upgrades page (#upgrades-page); no capture."
+      },
+      {
+        "file": "assets/css/page___b4a0b5e0af5adabc83fbf3b573670eee_m-20140517092852.source.css",
+        "line": 22,
+        "source": "GamesPage.css",
+        "quote": "#games-page a.game{float:left;width:152px;margin-bottom:6px;display:block;} #games-page .game-pic{display:block;width:152px;height:83px;background-size:152px 83px;} #games-page .game-title{background-color:#dfdfdf;border:1px solid #afafaf;...height:30px;line-height:30px;text-align:center;font-size:12px;...}",
+        "means": "A two-column Games page (#games-page); no capture, not in the menu."
+      }
+    ],
+    "js": [
+      {
+        "file": "assets/js/baa6f72eff2d14fc4d4ca704369f0220-20140517092852.source.js",
+        "line": 43,
+        "source": "UpdateHeaderAlerts.js",
+        "quote": "updateHeaderAlertsHelper:function(n){var t=$(document.body).find(\"div[data-role=header]\").find(\"div.header-icons\"),r=t.find(\"a[data-alerts-friend-requests]\"),i=t.find(\"a[data-alerts-messages-unread]\");RbxAlerts.updateCounts(r,n.friendRequests),RbxAlerts.updateCounts(i,n.messagesUnread)} ... parseInt(f.find(\"span.count\").text())",
+        "means": "Signed-in header: a[data-alerts-friend-requests] and a[data-alerts-messages-unread], each with span.count; count<=0 hides the badge and adds .dim. No ROBUX/Tickets header count exists in CSS or JS."
+      },
+      {
+        "file": "assets/js/baa6f72eff2d14fc4d4ca704369f0220-20140517092852.source.js",
+        "line": 46,
+        "source": "pages/BasicListPages.js",
+        "quote": "$(document).on(\"pageinit\",\"#friends-page, #friend-requests-page, #inbox-page, #group-profile-page, #private-sales-page\",function(){configureListPage(this)});",
+        "means": "Friends, Friend Requests and Inbox pages are infinite-scroll lists (ListPage.js line 34: ul[data-results-list] data-action-url, li[data-load-more], a[data-load-more-link])."
+      },
+      {
+        "file": "assets/js/18c150fcde8d3e01f4756778141a1186-20230108151734.source.js",
+        "line": 46,
+        "source": "pages/BasicListPages.js",
+        "quote": "\"#friends-page, #friend-requests-page, #followers-page, #followings-page, #inbox-page, #group-profile-page, #private-sales-page\"",
+        "means": "Followers and Followings list pages from Feb 5, 2015 (2015 window)."
+      },
+      {
+        "file": "assets/js/baa6f72eff2d14fc4d4ca704369f0220-20140517092852.source.js",
+        "line": 58,
+        "source": "pages/Home.js",
+        "quote": "$(document).on(\"pageinit\",\"#my-home-page\",function(){var n=$(this).find(\"form\");n.submit(function(){... $.mobile.showPageLoadingMsg(\"b\",\"Updating Status...\",!0),$.post(t,i,function(){$.mobile.showPageLoadingMsg(\"b\",\"Status Updated\",!0) ...",
+        "means": "Signed-in home (#my-home-page) has a status-update form."
+      },
+      {
+        "file": "assets/js/baa6f72eff2d14fc4d4ca704369f0220-20140517092852.source.js",
+        "line": 61,
+        "source": "pages/Inventory.js",
+        "quote": "$(document).on(\"pageinit\",\"#inventory-page\",function(){var n=$(\"#inventory-page-asset-id\"),i={assetTypeId:function(){return n.val()}},t=configureListPage(this,i,!0);n.change(function(){t(!0)})});",
+        "means": "Inventory list filtered by an asset-type select #inventory-page-asset-id."
+      },
+      {
+        "file": "assets/js/baa6f72eff2d14fc4d4ca704369f0220-20140517092852.source.js",
+        "line": 64,
+        "source": "pages/ItemPage.js",
+        "quote": "u=i.find(\"div[data-character-customization]\"),f=i.find(\"select[data-name=wearing]\") ... f.change(function(){var t=u.children().serialize(),n=u.data(\"url\");$.post(n,t,null)})",
+        "means": "Owned items show a Wearing flip switch that posts to a data-url."
+      },
+      {
+        "file": "assets/js/baa6f72eff2d14fc4d4ca704369f0220-20140517092852.source.js",
+        "line": 67,
+        "source": "pages/Profile.js",
+        "quote": "n=i.find(\"div[data-best-friends]\"),r=n.find(\"select[data-name=status]\") ... t=$(\"#SendFriendRequest\"),t.click(function(){$(\"#SendFriendRequestForm\").submit()})",
+        "means": "Signed-in profile: Best Friend switch and Send Friend Request button/form."
+      },
+      {
+        "file": "assets/js/a714284d52cd31294a85705aaec43dc9-20141212142604.source.js",
+        "line": 67,
+        "source": "pages/Profile.js",
+        "quote": "t=i.find(\"div[data-best-friends] select[data-name=status], div[data-follow] select[data-name=status]\") ... var n=$(this).closest(\".actionForm\")",
+        "means": "From Nov 25, 2014: a Follow switch (div[data-follow]) beside Best Friend, each in an .actionForm."
+      },
+      {
+        "file": "assets/js/baa6f72eff2d14fc4d4ca704369f0220-20140517092852.source.js",
+        "line": 73,
+        "source": "pages/RemoveFriendModal.js",
+        "quote": "$(document).on(\"pageshow\",\"#remove-friend-modal\",function(){var n=$(this);n.find(\"a[data-remove-friend-yes]\").on(\"click\",function(){... \"Working...\" ... \"Removed\" ...",
+        "means": "Remove Friend confirmation dialog."
+      },
+      {
+        "file": "assets/js/baa6f72eff2d14fc4d4ca704369f0220-20140517092852.source.js",
+        "line": 52,
+        "source": "pages/GroupProfile.js",
+        "quote": "t=r.find(\"a[data-join-group]\"),u=t.data(\"action-url\") ... n==\"joined\"? ... \"Joined\" ... n==\"sent\"&&(... \"Join request sent\" ...) ... n=r.find(\"form[data-post-on-wall]\") ... \"Posting...\" ... \"Couldn't post\" ... \"Posted\"",
+        "means": "Group page: Join Group button and Post-on-wall form for members."
+      },
+      {
+        "file": "assets/js/baa6f72eff2d14fc4d4ca704369f0220-20140517092852.source.js",
+        "line": 70,
+        "source": "pages/PurchaseConfirmationModal.js",
+        "quote": "$(document).on(\"pageshow\",\"#item-purchase-confirmation\",function(){... n=f.find(\"div[data-purchase-info]\") ... data(\"private-sale\") ... \"UserSale\" ... \"TakeFreeItem\" ... \"PurchaseWith\"+u",
+        "means": "Purchase confirmation dialog with data-asset-id, data-price, data-currency-type (1 = Robux), data-private-sale."
+      }
+    ],
+    "notFound": [
+      "No markup or CSS for a header ROBUX/Tickets balance; .currency-white / currency-*-white icons are used on the white-on-blue Buy buttons (see 2014/item-*).",
+      "No HTML of any signed-in page, menu entry, friends list row, inbox row, inventory row, trade page or home feed.",
+      "No trade UI in CSS or JS (/inventory/trade is one 302)."
+    ]
+  },
+  "gaps": [
+    "Sign Up: no capture Apr 2014 - Sept 2015 (2014 capture serves both windows).",
+    "Catalog, people, groups, items: no capture inside Apr-Jun 2014 (nearest Feb-Mar and Jul-Aug 2014).",
+    "Catalog search results (/Catalog/CatalogSearch) and people search results (/User/DoSearch): only Oct-Dec 2015 fragments; /User/DoSearch?...PanjiGamingXD 20151212104933 is listed 200 in CDX but returns 404 from Wayback.",
+    "Private sales page: only June 2013.",
+    "Group shout: one capture (Mar 2014). Group members list: none.",
+    "CSS page___166ac8ed193de24a9de4ad7fc0e1b30a_m.css (Mar 2015) never archived; /Images/logo_R_512x512.png never archived.",
+    "21 of 65 thumbnails referenced by 2014/ and 2015/ pages have no Wayback capture (see assets/thumbnails records).",
+    "All signed-in pages: 302 only."
+  ]
+}

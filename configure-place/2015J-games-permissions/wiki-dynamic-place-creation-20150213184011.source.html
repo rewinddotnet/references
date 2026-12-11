@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="client-nojs">
+<head>
+<title>Dynamic place creation and saving - Roblox Wiki</title>
+<meta charset="UTF-8" />
+<meta name="generator" content="MediaWiki 1.21.3" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="search" type="application/opensearchdescription+xml" href="/opensearch_desc.php" title="Roblox Wiki (en)" />
+<link rel="EditURI" type="application/rsd+xml" href="http://wiki.roblox.com/api.php?action=rsd" />
+<link rel="alternate" type="application/atom+xml" title="Roblox Wiki Atom feed" href="/index.php?title=Special:RecentChanges&amp;feed=atom" />
+<link rel="canonical" href="/index.php?title=Dynamic_place_creation_and_saving" />
+<link rel="stylesheet" href="http://wiki.roblox.com/load.php?debug=false&amp;lang=en&amp;modules=ext.flaggedRevs.basic%7Cmediawiki.legacy.commonPrint%2Cshared%7Cskins.vector&amp;only=styles&amp;skin=xblock&amp;*" />
+<link rel="stylesheet" href="/skins/xblock/bootstrap/css/bootstrap.min.css?303" />
+<link rel="stylesheet" href="/skins/xblock/css/main.css?303" media="screen" /><meta name="ResourceLoaderDynamicStyles" content="" />
+<link rel="stylesheet" href="http://wiki.roblox.com/load.php?debug=false&amp;lang=en&amp;modules=site&amp;only=styles&amp;skin=xblock&amp;*" />
+<style>a:lang(ar),a:lang(ckb),a:lang(fa),a:lang(kk-arab),a:lang(mzn),a:lang(ps),a:lang(ur){text-decoration:none}
+/* cache key: wikidb:resourceloader:filter:minify-css:7:7a3748d34e6456ae8d0f053363f745f7 */</style>
+
+<script src="http://wiki.roblox.com/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=xblock&amp;*"></script>
+<script>if(window.mw){
+mw.config.set({"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Dynamic_place_creation_and_saving","wgTitle":"Dynamic place creation and saving","wgCurRevisionId":76289,"wgArticleId":15090,"wgIsArticle":true,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["New Tutorials"],"wgBreakFrames":false,"wgPageContentLanguage":"en","wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgMonthNamesShort":["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"wgRelevantPageName":"Dynamic_place_creation_and_saving","wgRestrictionEdit":[],"wgRestrictionMove":[],"wgRedirectedFrom":"CreatePlace_and_SavePlace","wgWikiEditorEnabledModules":{"toolbar":true,"dialogs":true,"hidesig":true,"templateEditor":false,"templates":false,"preview":true,"previewDialog":false,"publish":false,"toc":false},"wgFlaggedRevsParams":{"tags":{"accuracy":{"levels":4,"quality":2,"pristine":4},"depth":{"levels":4,"quality":1,"pristine":4},"style":{"levels":4,"quality":1,"pristine":4}}},"wgStableRevisionId":76289});
+}</script><script>if(window.mw){
+mw.loader.implement("user.options",function(){mw.user.options.set({"ccmeonemails":0,"cols":80,"date":"default","diffonly":0,"disablemail":0,"disablesuggest":0,"editfont":"default","editondblclick":0,"editsection":1,"editsectiononrightclick":0,"enotifminoredits":0,"enotifrevealaddr":0,"enotifusertalkpages":1,"enotifwatchlistpages":0,"extendwatchlist":0,"externaldiff":0,"externaleditor":0,"fancysig":0,"forceeditsummary":0,"gender":"unknown","hideminor":0,"hidepatrolled":0,"imagesize":2,"justify":0,"math":1,"minordefault":0,"newpageshidepatrolled":0,"nocache":0,"noconvertlink":0,"norollbackdiff":0,"numberheadings":0,"previewonfirst":0,"previewontop":1,"quickbar":5,"rcdays":7,"rclimit":50,"rememberpassword":0,"rows":25,"searchlimit":20,"showhiddencats":0,"showjumplinks":1,"shownumberswatching":1,"showtoc":1,"showtoolbar":1,"skin":"xblock","stubthreshold":0,"thumbsize":2,"underline":2,"uselivepreview":0,"usenewrc":0,"watchcreations":0,"watchdefault":0,"watchdeletion":0,"watchlistdays":3,
+"watchlisthideanons":0,"watchlisthidebots":0,"watchlisthideliu":0,"watchlisthideminor":0,"watchlisthideown":0,"watchlisthidepatrolled":0,"watchmoves":0,"wllimit":250,"flaggedrevssimpleui":1,"flaggedrevsstable":0,"flaggedrevseditdiffs":true,"flaggedrevsviewdiffs":false,"usebetatoolbar":1,"usebetatoolbar-cgd":1,"wikieditor-preview":1,"variant":"en","language":"en","searchNs0":true,"searchNs1":false,"searchNs2":false,"searchNs3":false,"searchNs4":false,"searchNs5":false,"searchNs6":false,"searchNs7":false,"searchNs8":false,"searchNs9":false,"searchNs10":false,"searchNs11":false,"searchNs12":false,"searchNs13":false,"searchNs14":false,"searchNs15":false,"searchNs200":true,"searchNs201":false,"searchNs202":false,"searchNs203":false,"searchNs274":false,"searchNs275":false,"searchNs828":false,"searchNs829":false});;},{},{});mw.loader.implement("user.tokens",function(){mw.user.tokens.set({"editToken":"+\\","patrolToken":false,"watchToken":false});;},{},{});
+/* cache key: wikidb:resourceloader:filter:minify-js:7:1e41ff1ebc5eed760f1b3bff217e90b5 */
+}</script>
+<script>if(window.mw){
+mw.loader.load(["mediawiki.page.startup","mediawiki.legacy.wikibits","mediawiki.legacy.ajax"]);
+}</script>
+<style type="text/css">/*<![CDATA[*/
+.source-lua {line-height: normal;}
+.source-lua li, .source-lua pre {
+	line-height: normal; border: 0px none white;
+}
+/**
+ * GeSHi Dynamically Generated Stylesheet
+ * --------------------------------------
+ * Dynamically generated stylesheet for lua
+ * CSS class: source-lua, CSS id: 
+ * GeSHi (C) 2004 - 2007 Nigel McNie, 2007 - 2008 Benny Baumann
+ * (http://qbnz.com/highlighter/ and http://geshi.org/)
+ * --------------------------------------
+ */
+.lua.source-lua .de1, .lua.source-lua .de2 {font: normal normal 1em/1.2em monospace; margin:0; padding:0; background:none; vertical-align:top;font-family: monospace, monospace;}
+.lua.source-lua  {font-family:monospace;}
+.lua.source-lua .imp {font-weight: bold; color: red;}
+.lua.source-lua li, .lua.source-lua .li1 {font-weight: normal; vertical-align:top;}
+.lua.source-lua .ln {width:1px;text-align:right;margin:0;padding:0 2px;vertical-align:top;}
+.lua.source-lua .li2 {font-weight: bold; vertical-align:top;}
+.lua.source-lua .kw1 {color: #aa9900; font-weight: bold;}
+.lua.source-lua .kw2 {color: #aa9900; font-weight: bold;}
+.lua.source-lua .kw3 {color: #0000aa;}
+.lua.source-lua .kw4 {color: #aa9900;}
+.lua.source-lua .kw5 {color: #aa9900;}
+.lua.source-lua .co1 {color: #808080; font-style: italic;}
+.lua.source-lua .co2 {color: #ff0000;}
+.lua.source-lua .coMULTI {color: #808080; font-style: italic;}
+.lua.source-lua .es0 {color: #000099; font-weight: bold;}
+.lua.source-lua .es1 {color: #000099; font-weight: bold;}
+.lua.source-lua .es2 {color: #000099; font-weight: bold;}
+.lua.source-lua .br0 {color: #66cc66;}
+.lua.source-lua .sy0 {color: #66cc66;}
+.lua.source-lua .st0 {color: #ff6666;}
+.lua.source-lua .nu0 {color: #cc66cc;}
+.lua.source-lua .me0 {color: #aa9900;}
+.lua.source-lua .ln-xtra, .lua.source-lua li.ln-xtra, .lua.source-lua div.ln-xtra {background-color: #ffc;}
+.lua.source-lua span.xtra { display:block; }
+
+/*]]>*/
+</style><!--[if lt IE 7]><style type="text/css">body{behavior:url("/skins/xblock/csshover.min.htc")}</style><![endif]--></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Dynamic_place_creation_and_saving skin-xblock action-view vector-animateLayout">
+<div class="page-wrap">
+
+      <div class="navbar navbar-default p-navbar" role="navigation"
+    >
+    <div class="container">
+      <ul class="nav navbar-nav" style="font-size: 18px;font-family: News Cycle, Arial Narrow Bold, sans-serif;font-weight: 700;">
+                <li  >
+          <a   style="padding-top:0px;" class="main-icon-link" accesskey="z" title="Visit the main page [z]" href="
+            /index.php?title=Special:RobloxLandingPage"><img src="/images/1/13/RobloxWikiLogo.png" class="main-icon-image">
+          </a>
+        </li>
+
+
+
+                <li class="dropdown" id="p-navigation">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+            Tools <b class="caret"></b>
+          </a>
+          <ul class="dropdown-menu">
+                                    <li  id="ca-nstab-main" class="selected">
+                <a href="/index.php?title=Dynamic_place_creation_and_saving"  title="View the content page [c]" accesskey="c">Page                </a>
+              
+            </li>
+                        <li  id="ca-talk">
+                <a href="/index.php?title=Talk:Dynamic_place_creation_and_saving"  title="Discussion about the content page [t]" accesskey="t">Discussion                </a>
+              
+            </li>
+                        <li class="divider"></li>
+                                                <li
+               id="ca-view" class="selected"><a href="
+                /index.php?title=Dynamic_place_creation_and_saving" ">view              </a>
+            </li>
+                        <li
+               id="ca-viewsource"><a href="
+                /index.php?title=Dynamic_place_creation_and_saving&amp;action=edit"  title="This page is protected.&#10;You can view its source [e]" accesskey="e"">View source              </a>
+            </li>
+                        <li
+               id="ca-history" class="collapsible"><a href="
+                /index.php?title=Dynamic_place_creation_and_saving&amp;action=history"  title="Past revisions of this page [h]" accesskey="h"">History              </a>
+            </li>
+                                    <li class="divider"></li>
+                        
+            <li id="t-whatlinkshere"><a href="/index.php?title=Special:WhatLinksHere/Dynamic_place_creation_and_saving" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li><li id="t-recentchangeslinked"><a href="/index.php?title=Special:RecentChangesLinked/Dynamic_place_creation_and_saving" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li><li id="t-specialpages"><a href="/index.php?title=Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li><li id="t-print"><a href="/index.php?title=Dynamic_place_creation_and_saving&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li><li id="t-permalink"><a href="/index.php?title=Dynamic_place_creation_and_saving&amp;oldid=76289" title="Permanent link to this revision of the page">Permanent link</a></li><li id="t-info"><a href="/index.php?title=Dynamic_place_creation_and_saving&amp;action=info">Page information</a></li>                        <li class="divider"></li>
+            <li>
+              <a href="/index.php?title=Special:RecentChanges" accesskey="r" title="A list of recent changes in the wiki [r]">Recent Changes</a>
+            </li>
+          </ul>
+        </li>
+        
+
+                                <li  >
+          <a   href="
+            /index.php?title=API:Class_Reference">API
+          </a>
+        </li>
+                        <li  >
+          <a   href="
+            /index.php?title=AllTutorials">Tutorials
+          </a>
+        </li>
+              </ul>
+                <ul class="nav navbar-nav navbar-right" >
+                <li>
+          <a href="/index.php?title=Special:UserLogin&returnto=Dynamic+place+creation+and+saving" accesskey="o" title="Log if you are an editor or writer.">Log in
+          </a>
+        </li>
+                <li>
+          <!--form action="/index.php?title=Special:Search" role="search">
+					<div class="form-group search-bar-box">
+						<div class="input-group input-group-sm">
+							<input type="text" value="Search" class="form-control">
+					<!span class="input-group-btn">
+						<button class="btn btn-default" type="button">Search</button>
+					</span>			
+					</div>
+					</div>
+					</form-->
+
+          <form class="search-bar-box" id="searchform" action=""
+            /index.php">
+            <div class="input-group input-group-sm">
+              <input type='hidden' name="title" value=""Special:Search" />
+              <input class="form-control input-sm" style="border-top-left-radius:4px;border-bottom-left-radius:4px;" id="searchInput" type="search" name="search"></input><span class="input-group-btn">
+                <button id="searchButton" class="btn btn-default" type="submit" name="button">Search</button>
+              </span>
+            </div>
+          </form>
+        </li>
+      </ul>
+          </div>
+  </div>
+        <div class="container">
+            <h1 id="firstHeading" class="firstHeading">
+        <span dir="auto">
+          Dynamic place creation and saving        </span>
+      </h1>
+      
+            <div id="contentSub"
+        >(Redirected from <a href="/index.php?title=CreatePlace_and_SavePlace&amp;redirect=no" title="CreatePlace and SavePlace">CreatePlace and SavePlace</a>)<br />
+				      </div>
+                        <div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><table id="toc" class="toc"><tr><td><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Overview"><span class="tocnumber">1</span> <span class="toctext">Overview</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Usage"><span class="tocnumber">2</span> <span class="toctext">Usage</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Enabling_place_creation_and_saving"><span class="tocnumber">3</span> <span class="toctext">Enabling place creation and saving</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Adding_a_template_place"><span class="tocnumber">4</span> <span class="toctext">Adding a template place</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Limitations"><span class="tocnumber">5</span> <span class="toctext">Limitations</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#Key_API"><span class="tocnumber">6</span> <span class="toctext">Key API</span></a>
+<ul>
+<li class="toclevel-2 tocsection-7"><a href="#Methods"><span class="tocnumber">6.1</span> <span class="toctext">Methods</span></a>
+<ul>
+<li class="toclevel-3 tocsection-8"><a href="#CreatePlaceAsync.28name.2C_templatePlaceId.2C_description.29"><span class="tocnumber">6.1.1</span> <span class="toctext">CreatePlaceAsync(name, templatePlaceId, description)</span></a></li>
+<li class="toclevel-3 tocsection-9"><a href="#CreatePlaceInPlayerInventoryAsync.28owningPlayer.2C_name.2C_templatePlaceId.2C_description.29"><span class="tocnumber">6.1.2</span> <span class="toctext">CreatePlaceInPlayerInventoryAsync(owningPlayer, name, templatePlaceId, description)</span></a></li>
+<li class="toclevel-3 tocsection-10"><a href="#SavePlaceAsync.28.29"><span class="tocnumber">6.1.3</span> <span class="toctext">SavePlaceAsync()</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-11"><a href="#Sample_Place"><span class="tocnumber">7</span> <span class="toctext">Sample Place</span></a>
+<ul>
+<li class="toclevel-2 tocsection-12"><a href="#Lobby:_Create.2FTeleport_To_Personal_Place_Pad"><span class="tocnumber">7.1</span> <span class="toctext">Lobby: Create/Teleport To Personal Place Pad</span></a></li>
+<li class="toclevel-2 tocsection-13"><a href="#Player_Zone:_SavePlace_Pad"><span class="tocnumber">7.2</span> <span class="toctext">Player Zone: SavePlace Pad</span></a></li>
+<li class="toclevel-2 tocsection-14"><a href="#Player_Zone:_Return_to_Lobby_Pad"><span class="tocnumber">7.3</span> <span class="toctext">Player Zone: Return to Lobby Pad</span></a></li>
+</ul>
+</li>
+</ul>
+</td></tr></table>
+<h2><span class="editsection">[<a href="/index.php?title=Dynamic_place_creation_and_saving&amp;action=edit&amp;section=1" title="Edit section: Overview">edit</a>]</span> <span class="mw-headline" id="Overview"> Overview </span></h2>
+<p>ROBLOX is introducing a new API allowing users to create and save places through game scripts. With the introduction of data persistence features, builders will now be able to make games that automatically create places that belong to the builder's game. This opens up possibilities to custom building games, and even MMORPG-style player housing.
+</p>
+<h2><span class="editsection">[<a href="/index.php?title=Dynamic_place_creation_and_saving&amp;action=edit&amp;section=2" title="Edit section: Usage">edit</a>]</span> <span class="mw-headline" id="Usage"> Usage </span></h2>
+<p>Using the create place calls in <a href="/index.php?title=AssetService" title="AssetService" class="mw-redirect">AssetService</a> copies an existing place in game and saves it into either the developer's inventory or the player's inventory. This new place is still part of the original game, so it has access to the same <a href="/index.php?title=Data_store" title="Data store">data stores</a>.
+</p>
+<h2><span class="editsection">[<a href="/index.php?title=Dynamic_place_creation_and_saving&amp;action=edit&amp;section=3" title="Edit section: Enabling place creation and saving">edit</a>]</span> <span class="mw-headline" id="Enabling_place_creation_and_saving"> Enabling place creation and saving </span></h2>
+<p>Before a place can be used as a template with <i>CreatePlace</i> or saved with <i>SavePlace</i>, these features need to be enabled for your place. To do this, log into ROBLOX and click on the Develop tab. Then, select Places from the list on the left. This will open a list of all the places in your inventory. Click on the Configure <a href="/index.php?title=File:PluginEditButton.png&amp;filetimestamp=20140210225442" class="image"><img alt="PluginEditButton.png" src="/images/1/1f/PluginEditButton.png" width="42" height="29" /></a> button to the right of the place you want to use as a template and then select Games on the left. You can then set whether the place can be used as a template and if the place can be saved.
+<a href="/index.php?title=File:CreatePlaceConfigure.png&amp;filetimestamp=20140320213942" class="image"><img alt="CreatePlaceConfigure.png" src="/images/c/c0/CreatePlaceConfigure.png" width="720" height="312" /></a>
+</p>
+<h2><span class="editsection">[<a href="/index.php?title=Dynamic_place_creation_and_saving&amp;action=edit&amp;section=4" title="Edit section: Adding a template place">edit</a>]</span> <span class="mw-headline" id="Adding_a_template_place"> Adding a template place </span></h2>
+<p>To add a place as a template for a game, log into the ROBLOX site, click on the Develop tab and then select "Games". Next to the Start Place for your game, select the configure <a href="/index.php?title=File:PluginEditButton.png&amp;filetimestamp=20140210225442" class="image"><img alt="PluginEditButton.png" src="/images/1/1f/PluginEditButton.png" width="42" height="29" /></a> button. From there, select Places and then click Add Place. This will allow you to add any of your other places into the game, which will allow it to be used as a template for CreatePlace. Note that the place must be <a href="#Enabling_place_creation_and_saving">enabled</a> before it can be created in your game.
+<a href="/index.php?title=File:Game-and-a-Place.png&amp;filetimestamp=20140304002126" class="image"><img alt="Game-and-a-Place.png" src="/images/1/1e/Game-and-a-Place.png" width="604" height="355" /></a>
+</p>
+<h2><span class="editsection">[<a href="/index.php?title=Dynamic_place_creation_and_saving&amp;action=edit&amp;section=5" title="Edit section: Limitations">edit</a>]</span> <span class="mw-headline" id="Limitations"> Limitations </span></h2>
+<p>Both SavePlace and CreatePlace are throttled mechanics. To use these events properly you must have something that catches exceptions and acts accordingly. The exceptions are as follows:
+</p><p><i>Game:CreatePlace requests limit reached</i>
+</p>
+<ul><li> Create Place has a limit of (5 + #ofPlayers)/minute requests and you will receive this exception if you exceed this amount.
+</li></ul>
+<div class="floatleft"><a href="/index.php?title=File:GameCreatePlaceLimit.PNG&amp;filetimestamp=20140116201312" class="image"><img alt="GameCreatePlaceLimit.PNG" src="/images/1/1d/GameCreatePlaceLimit.PNG" width="1098" height="40" /></a></div>
+<div class="visualClear" style="height: 0;"></div>
+<p><i>Game:SavePlace requests limit reached</i>
+</p>
+<ul><li> Save Place has a limit of 10/minute requests and you will receive this exception if you exceed this amount.
+</li></ul>
+<div class="floatleft"><a href="/index.php?title=File:GameSavePlaceLimit.PNG&amp;filetimestamp=20140116201334" class="image"><img alt="GameSavePlaceLimit.PNG" src="/images/d/d7/GameSavePlaceLimit.PNG" width="1295" height="43" /></a></div>
+<div class="visualClear" style="height: 0;"></div>
+<h2><span class="editsection">[<a href="/index.php?title=Dynamic_place_creation_and_saving&amp;action=edit&amp;section=6" title="Edit section: Key API">edit</a>]</span> <span class="mw-headline" id="Key_API"> Key API </span></h2>
+<h3><span class="editsection">[<a href="/index.php?title=Dynamic_place_creation_and_saving&amp;action=edit&amp;section=7" title="Edit section: Methods">edit</a>]</span> <span class="mw-headline" id="Methods"> Methods </span></h3>
+<h4><span class="editsection">[<a href="/index.php?title=Dynamic_place_creation_and_saving&amp;action=edit&amp;section=8" title="Edit section: CreatePlaceAsync(name, templatePlaceId, description)">edit</a>]</span> <span class="mw-headline" id="CreatePlaceAsync.28name.2C_templatePlaceId.2C_description.29"> CreatePlaceAsync(name, templatePlaceId, description) </span></h4>
+<p>Creates a new place as a copy of the place with place Id of templatePlaceId and applies the provided name and description to the new place. Returns place Id of new place (which can be used with <a href="/index.php?title=TeleportService_Guide" title="TeleportService Guide" class="mw-redirect"> Teleport Service</a>). This place is stored in the inventory of the developer.
+</p>
+<h4><span class="editsection">[<a href="/index.php?title=Dynamic_place_creation_and_saving&amp;action=edit&amp;section=9" title="Edit section: CreatePlaceInPlayerInventoryAsync(owningPlayer, name, templatePlaceId, description)">edit</a>]</span> <span class="mw-headline" id="CreatePlaceInPlayerInventoryAsync.28owningPlayer.2C_name.2C_templatePlaceId.2C_description.29"> CreatePlaceInPlayerInventoryAsync(owningPlayer, name, templatePlaceId, description) </span></h4>
+<div class="box shrink" style="background-color: #F2CECE; border-color: #AC2F2F;"><b>Note:</b> Places created using this method can be edited by the user whose inventory it's added to, allowing them to copy the place regardless of the copylocked setting on the template place used.That player can open the place in studio, but not actually save it online. (You can't publish it to the same place)</div>
+<p>Creates a new place as a copy of the place with place Id of templatePlaceId and applies the provided name and description to the new place. Returns place ID of new place, which can be used with teleport service. This place is stored in the inventory of the <a href="/index.php?title=Player" title="Player" class="mw-redirect">Player</a> designated by owningPlayer, assuming that the specified player gives permission for a place to be put in their inventory when prompted.
+</p>
+<h4><span class="editsection">[<a href="/index.php?title=Dynamic_place_creation_and_saving&amp;action=edit&amp;section=10" title="Edit section: SavePlaceAsync()">edit</a>]</span> <span class="mw-headline" id="SavePlaceAsync.28.29"> SavePlaceAsync() </span></h4>
+<p>Saves the state of the current place. This only works for places created with CreatePlaceAsync() and CreatePlaceInPlayerInventoryAsync().
+</p>
+<h2><span class="editsection">[<a href="/index.php?title=Dynamic_place_creation_and_saving&amp;action=edit&amp;section=11" title="Edit section: Sample Place">edit</a>]</span> <span class="mw-headline" id="Sample_Place"> Sample Place </span></h2>
+<p><b>Note</b>: This example assumes you are familiar with how to connect Lua functions to Roblox events, along with general Lua Scripting. 
+</p><p>A simple example of implementing these services could be a building game where there is a common lobby for all players to meet, but every player has an individual building zone where they have freedom to build whatever they want without interruption from other players. A way to implement such a game on a basic level would leverage the use of the <i>CreatePlace</i> and <i>SavePlace</i> functions. A game like this would require the Developer to create a lobby for all users to join at the beginning of the game, but also have a system where a new player zone is created for every new user that wants to participate in building. In order to implement this properly the Developer would need two places: A Lobby, and a Template Player Zone. 
+</p><p>The lobby would be in charge of creating a new zone for every new player that wants to have their own building zone. With the use of DataStores and CreatePlace, a Developer could create a system where because of a certain event a user triggers a DataStore check of whether they played this game before and either creates a new place to build in, or fetches the one they already started playing on before. This type of Lobby would utilize the new DataStore, CreatePlace, and TeleportService features.
+</p><p>This whole sample is available on ROBLOX. Here is the <a rel="nofollow" class="external text" href="http://www.roblox.com/Create-Place-Lobby-place?id=146051778">Lobby Zone</a>, and here is the <a rel="nofollow" class="external text" href="http://www.roblox.com/Create-Place-Zone-place?id=146059799">Player Zone</a>. Neither are code locked, so feel free to edit the samples to see how they work.
+</p>
+<h3><span class="editsection">[<a href="/index.php?title=Dynamic_place_creation_and_saving&amp;action=edit&amp;section=12" title="Edit section: Lobby: Create/Teleport To Personal Place Pad">edit</a>]</span> <span class="mw-headline" id="Lobby:_Create.2FTeleport_To_Personal_Place_Pad"> Lobby: Create/Teleport To Personal Place Pad </span></h3>
+<div class="thumb tright"><div class="thumbinner" style="width:402px;"><a href="/index.php?title=File:BasicBuildingLoby.png&amp;filetimestamp=20140116030448" class="image"><img alt="" src="/images/thumb/f/fd/BasicBuildingLoby.png/400px-BasicBuildingLoby.png" width="400" height="220" class="thumbimage" srcset="/images/thumb/f/fd/BasicBuildingLoby.png/600px-BasicBuildingLoby.png 1.5x, /images/thumb/f/fd/BasicBuildingLoby.png/800px-BasicBuildingLoby.png 2x" /></a>  <div class="thumbcaption"><div class="magnify"><a href="/index.php?title=File:BasicBuildingLoby.png&amp;filetimestamp=20140116030448" class="internal" title="Enlarge"><img src="/skins/common/images/magnify-clip.png" width="15" height="11" alt="" /></a></div>Basic example of a lobby, including: a blue spawn pad, and a red CreatePlace/Teleport pad.</div></div></div>
+<p>This Lobby could have a red teleportation Pad with the following script as its child.
+</p>
+<div style="overflow: hidden"><div style="-moz-tab-size: 4;-o-tab-size: 4;-webkit-tab-size: 4; tab-size: 4;">
+<div dir="ltr" class="mw-geshi mw-code mw-content-ltr"><div class="lua source-lua"><pre class="de1">game<span class="sy0">:</span>GetService<span class="br0">&#40;</span><span class="st0">'TeleportService'</span><span class="br0">&#41;</span><span class="sy0">.</span>CustomizedTeleportUI <span class="sy0">=</span> <span class="kw4">true</span>
+&#160;
+ds <span class="sy0">=</span> game<span class="sy0">:</span>GetService<span class="br0">&#40;</span><span class="st0">&quot;DataStoreService&quot;</span><span class="br0">&#41;</span><span class="sy0">:</span>GetGlobalDataStore<span class="br0">&#40;</span><span class="br0">&#41;</span>
+&#160;
+<span class="kw1">local</span> Trigger <span class="sy0">=</span> script<span class="sy0">.</span>Parent
+&#160;
+<span class="co1">-- debouncer that prevents multiple trigger events by the player who is standing nearby.</span>
+<span class="kw1">function</span> debounce<span class="br0">&#40;</span>func<span class="br0">&#41;</span>
+    <span class="kw1">local</span> isRunning <span class="sy0">=</span> <span class="kw4">false</span>
+    <span class="kw1">return</span> <span class="kw1">function</span><span class="br0">&#40;</span><span class="sy0">...</span><span class="br0">&#41;</span>
+        <span class="kw1">if</span> <span class="kw2">not</span> isRunning <span class="kw1">then</span>
+            isRunning <span class="sy0">=</span> <span class="kw4">true</span>
+            func<span class="br0">&#40;</span><span class="sy0">...</span><span class="br0">&#41;</span>
+            isRunning <span class="sy0">=</span> <span class="kw4">false</span>
+        <span class="kw1">end</span>
+    <span class="kw1">end</span>
+<span class="kw1">end</span>
+&#160;
+<span class="kw1">function</span> getPlayer<span class="br0">&#40;</span>Part<span class="br0">&#41;</span>
+	<span class="kw1">local</span> Humanoid <span class="sy0">=</span> Part<span class="sy0">.</span>Parent<span class="sy0">:</span>FindFirstChild<span class="br0">&#40;</span><span class="st0">'Humanoid'</span><span class="br0">&#41;</span>
+	<span class="kw1">if</span> <span class="br0">&#40;</span>Humanoid <span class="sy0">~=</span> <span class="kw4">nil</span><span class="br0">&#41;</span> <span class="kw1">then</span>
+		<span class="kw1">local</span> Character <span class="sy0">=</span> Humanoid<span class="sy0">.</span>Parent
+		<span class="kw1">if</span> <span class="br0">&#40;</span>Character <span class="sy0">~=</span> <span class="kw4">nil</span><span class="br0">&#41;</span> <span class="kw1">then</span>
+			<span class="kw1">return</span> game<span class="sy0">:</span>GetService<span class="br0">&#40;</span><span class="st0">'Players'</span><span class="br0">&#41;</span><span class="sy0">:</span>GetPlayerFromCharacter<span class="br0">&#40;</span>Character<span class="br0">&#41;</span>		
+		<span class="kw1">end</span>
+	<span class="kw1">end</span>
+<span class="kw1">end</span>
+&#160;
+<span class="kw1">function</span> _sendPlayerToBuildZone<span class="br0">&#40;</span>player<span class="br0">&#41;</span>
+	<span class="kw1">local</span> playerIdentity <span class="sy0">=</span> player<span class="sy0">.</span>Name <span class="sy0">..</span> <span class="st0">'('</span> <span class="sy0">..</span> player<span class="sy0">.</span>userId <span class="sy0">..</span> <span class="st0">')'</span>
+&#160;
+	<span class="kw1">local</span> playerKey <span class="sy0">=</span> <span class="st0">'player_'</span> <span class="sy0">..</span> player<span class="sy0">.</span>userId
+	<span class="kw1">local</span> playerData <span class="sy0">=</span> ds<span class="sy0">:</span>GetAsync<span class="br0">&#40;</span>playerKey<span class="br0">&#41;</span>
+&#160;
+	<span class="kw1">if</span> playerData <span class="kw1">then</span>
+		<span class="kw1">if</span> playerData<span class="sy0">.</span>personalPlaceId <span class="sy0">&lt;=</span> <span class="nu0">0</span> <span class="kw1">then</span>
+			playerData <span class="sy0">=</span> <span class="kw4">nil</span>
+		<span class="kw1">end</span>	
+	<span class="kw1">end</span>
+&#160;
+	<span class="kw1">if</span> <span class="kw2">not</span> playerData <span class="kw1">then</span>				
+		newPlaceId <span class="sy0">=</span> game<span class="sy0">:</span>GetService<span class="br0">&#40;</span>“AssetService”<span class="br0">&#41;</span><span class="sy0">:</span>CreatePlaceAsync<span class="br0">&#40;</span><span class="st0">'Building zone for '</span> <span class="sy0">..</span> playerIdentity<span class="sy0">,</span> <span class="nu0">92697995</span><span class="br0">&#41;</span>
+&#160;
+		playerData <span class="sy0">=</span> <span class="br0">&#123;</span>
+			personalPlaceId <span class="sy0">=</span> newPlaceId					
+		<span class="br0">&#125;</span>
+&#160;
+		ds<span class="sy0">:</span>SetAsync<span class="br0">&#40;</span>playerKey<span class="sy0">,</span> playerData<span class="br0">&#41;</span>	
+	<span class="kw1">end</span>			
+&#160;
+	<span class="kw1">if</span> playerData <span class="kw2">and</span> playerData<span class="sy0">.</span>personalPlaceId <span class="kw1">then</span>	
+		game<span class="sy0">:</span>GetService<span class="br0">&#40;</span><span class="st0">'TeleportService'</span><span class="br0">&#41;</span><span class="sy0">:</span>Teleport<span class="br0">&#40;</span>playerData<span class="sy0">.</span>personalPlaceId<span class="sy0">,</span> player<span class="br0">&#41;</span>			
+	<span class="kw1">end</span>	
+<span class="kw1">end</span>
+<span class="kw1">local</span> sendPlayerToBuildZone <span class="sy0">=</span> debounce<span class="br0">&#40;</span>_sendPlayerToBuildZone<span class="br0">&#41;</span>
+&#160;
+<span class="co1">-- Touch event function</span>
+<span class="kw1">function</span> onTouch<span class="br0">&#40;</span>Source<span class="br0">&#41;</span>
+	<span class="kw1">local</span> player <span class="sy0">=</span> getPlayer<span class="br0">&#40;</span>Source<span class="br0">&#41;</span>	
+	<span class="kw1">if</span> player <span class="kw1">then</span>
+		<span class="kw1">if</span> player<span class="sy0">.</span>userId <span class="sy0">&gt;</span> <span class="nu0">0</span> <span class="kw1">then</span>		
+			sendPlayerToBuildZone<span class="br0">&#40;</span>player<span class="br0">&#41;</span>
+		<span class="kw1">end</span>		
+	<span class="kw1">end</span>	
+<span class="kw1">end</span>
+&#160;
+Trigger<span class="sy0">.</span>Touched<span class="sy0">:</span>connect<span class="br0">&#40;</span>onTouch<span class="br0">&#41;</span></pre></div></div></div></div>
+<p>Now the problem with this code alone is that it doesn't do very much without a template to create a Player Zone from. If you look at the line <i>newPlaceId = game:CreatePlace('Building zone for ' .. playerIdentity, 92697995)</i>, you will notice that this lobby uses the place with ID 92697995 to create personal player zones. This means that either 92697995 is the ID of our Player Zone template, or that we should create a template zone and change the ID in the above script to our new place's ID. Since we haven't created a template zone yet, we have to go with option number two.
+</p>
+<h3><span class="editsection">[<a href="/index.php?title=Dynamic_place_creation_and_saving&amp;action=edit&amp;section=13" title="Edit section: Player Zone: SavePlace Pad">edit</a>]</span> <span class="mw-headline" id="Player_Zone:_SavePlace_Pad"> Player Zone: SavePlace Pad </span></h3>
+<div class="thumb tright"><div class="thumbinner" style="width:402px;"><a href="/index.php?title=File:BasicBuildingZone.png&amp;filetimestamp=20140116030514" class="image"><img alt="" src="/images/thumb/c/cc/BasicBuildingZone.png/400px-BasicBuildingZone.png" width="400" height="207" class="thumbimage" srcset="/images/thumb/c/cc/BasicBuildingZone.png/600px-BasicBuildingZone.png 1.5x, /images/thumb/c/cc/BasicBuildingZone.png/800px-BasicBuildingZone.png 2x" /></a>  <div class="thumbcaption"><div class="magnify"><a href="/index.php?title=File:BasicBuildingZone.png&amp;filetimestamp=20140116030514" class="internal" title="Enlarge"><img src="/skins/common/images/magnify-clip.png" width="15" height="11" alt="" /></a></div>Basic example of a Player Zone, including: A green SavePlace pad, a red spawn pad, and a blue Return to Lobby Pad</div></div></div>
+<p>The template zone has to serve three basic functions: Allowing the user to build, letting the user then save what they have built, and then also having a way to return to the lobby. To make our example work we can create a template place that has a Blue Pad that takes you back to the Lobby, a Green Pad that saves the place, and also a Red Pad that serves as the Teleporter target for when you first Teleport into the place from the lobby.
+</p><p>The save place pad can be an arbitrary part with a child script that has three primary functions: Debouncing (prevent multiple touch events), asserting that the parent of the touch event is a player, and finally the saver. You can imagine with a few extra features added, the script could look like this.
+</p>
+<div style="overflow: hidden"><div style="-moz-tab-size: 4;-o-tab-size: 4;-webkit-tab-size: 4; tab-size: 4;">
+<div dir="ltr" class="mw-geshi mw-code mw-content-ltr"><div class="lua source-lua"><pre class="de1"><span class="kw1">local</span> Trigger <span class="sy0">=</span> script<span class="sy0">.</span>Parent
+&#160;
+<span class="kw1">function</span> debounce<span class="br0">&#40;</span>func<span class="br0">&#41;</span>
+    <span class="kw1">local</span> isRunning <span class="sy0">=</span> <span class="kw4">false</span>
+    <span class="kw1">return</span> <span class="kw1">function</span><span class="br0">&#40;</span><span class="sy0">...</span><span class="br0">&#41;</span>
+        <span class="kw1">if</span> <span class="kw2">not</span> isRunning <span class="kw1">then</span>
+            isRunning <span class="sy0">=</span> <span class="kw4">true</span>
+            func<span class="br0">&#40;</span><span class="sy0">...</span><span class="br0">&#41;</span>
+            isRunning <span class="sy0">=</span> <span class="kw4">false</span>
+        <span class="kw1">end</span>
+    <span class="kw1">end</span>
+<span class="kw1">end</span>
+&#160;
+<span class="kw1">function</span> getPlayer<span class="br0">&#40;</span>Part<span class="br0">&#41;</span>
+	<span class="kw1">local</span> Humanoid <span class="sy0">=</span> Part<span class="sy0">.</span>Parent<span class="sy0">:</span>FindFirstChild<span class="br0">&#40;</span><span class="st0">'Humanoid'</span><span class="br0">&#41;</span>
+	<span class="kw1">if</span> <span class="br0">&#40;</span>Humanoid <span class="sy0">~=</span> <span class="kw4">nil</span><span class="br0">&#41;</span> <span class="kw1">then</span>
+		<span class="kw1">local</span> Character <span class="sy0">=</span> Humanoid<span class="sy0">.</span>Parent
+		<span class="kw1">if</span> <span class="br0">&#40;</span>Character <span class="sy0">~=</span> <span class="kw4">nil</span><span class="br0">&#41;</span> <span class="kw1">then</span>
+			<span class="kw1">return</span> game<span class="sy0">:</span>GetService<span class="br0">&#40;</span><span class="st0">'Players'</span><span class="br0">&#41;</span><span class="sy0">:</span>GetPlayerFromCharacter<span class="br0">&#40;</span>Character<span class="br0">&#41;</span>		
+		<span class="kw1">end</span>
+	<span class="kw1">end</span>
+<span class="kw1">end</span>
+&#160;
+<span class="kw1">function</span> _savePlace<span class="br0">&#40;</span>player<span class="br0">&#41;</span>
+	game<span class="sy0">:</span>GetService<span class="br0">&#40;</span>“AssetService”<span class="br0">&#41;</span><span class="sy0">:</span>SavePlaceAsync<span class="br0">&#40;</span><span class="br0">&#41;</span>
+<span class="kw1">end</span>
+<span class="kw1">local</span> savePlace <span class="sy0">=</span> debounce<span class="br0">&#40;</span>_savePlace<span class="br0">&#41;</span>
+&#160;
+<span class="kw1">function</span> onTouch<span class="br0">&#40;</span>Source<span class="br0">&#41;</span>
+	<span class="kw1">local</span> player <span class="sy0">=</span> getPlayer<span class="br0">&#40;</span>Source<span class="br0">&#41;</span>	
+	<span class="kw1">if</span> player <span class="kw1">then</span>
+		<span class="kw1">if</span> player<span class="sy0">.</span>userId <span class="sy0">&gt;</span> <span class="nu0">0</span> <span class="kw1">then</span>	
+			<span class="kw1">local</span> success<span class="sy0">,</span> <span class="kw3">error</span> <span class="sy0">=</span> ypcall<span class="br0">&#40;</span><span class="kw1">function</span><span class="br0">&#40;</span><span class="br0">&#41;</span> savePlace<span class="br0">&#40;</span>player<span class="br0">&#41;</span> <span class="kw1">end</span><span class="br0">&#41;</span>
+		<span class="kw1">end</span>		
+	<span class="kw1">end</span>	
+<span class="kw1">end</span>
+&#160;
+Trigger<span class="sy0">.</span>Touched<span class="sy0">:</span>connect<span class="br0">&#40;</span>onTouch<span class="br0">&#41;</span></pre></div></div></div></div>
+<h3><span class="editsection">[<a href="/index.php?title=Dynamic_place_creation_and_saving&amp;action=edit&amp;section=14" title="Edit section: Player Zone: Return to Lobby Pad">edit</a>]</span> <span class="mw-headline" id="Player_Zone:_Return_to_Lobby_Pad"> Player Zone: Return to Lobby Pad </span></h3>
+<p>This pad is a bit simpler than the red pad that brings the user to the building zone. This pad never has to query DataStore in order to know where to direct the place, it only ever points to one place, the lobby. With some basic debouncing and asserting that the parent of the touch event is a player, the script can look something like this.
+</p>
+<div style="overflow: hidden"><div style="-moz-tab-size: 4;-o-tab-size: 4;-webkit-tab-size: 4; tab-size: 4;">
+<div dir="ltr" class="mw-geshi mw-code mw-content-ltr"><div class="lua source-lua"><pre class="de1">game<span class="sy0">:</span>GetService<span class="br0">&#40;</span><span class="st0">'TeleportService'</span><span class="br0">&#41;</span><span class="sy0">.</span>CustomizedTeleportUI <span class="sy0">=</span> <span class="kw4">true</span>
+&#160;
+<span class="kw1">local</span> Trigger <span class="sy0">=</span> script<span class="sy0">.</span>Parent
+&#160;
+<span class="kw1">function</span> debounce<span class="br0">&#40;</span>func<span class="br0">&#41;</span>
+    <span class="kw1">local</span> isRunning <span class="sy0">=</span> <span class="kw4">false</span>
+    <span class="kw1">return</span> <span class="kw1">function</span><span class="br0">&#40;</span><span class="sy0">...</span><span class="br0">&#41;</span>
+        <span class="kw1">if</span> <span class="kw2">not</span> isRunning <span class="kw1">then</span>
+            isRunning <span class="sy0">=</span> <span class="kw4">true</span>
+            func<span class="br0">&#40;</span><span class="sy0">...</span><span class="br0">&#41;</span>
+            isRunning <span class="sy0">=</span> <span class="kw4">false</span>
+        <span class="kw1">end</span>
+    <span class="kw1">end</span>
+<span class="kw1">end</span>
+&#160;
+<span class="kw1">function</span> getPlayer<span class="br0">&#40;</span>Part<span class="br0">&#41;</span>
+	<span class="kw1">local</span> Humanoid <span class="sy0">=</span> Part<span class="sy0">.</span>Parent<span class="sy0">:</span>FindFirstChild<span class="br0">&#40;</span><span class="st0">'Humanoid'</span><span class="br0">&#41;</span>
+	<span class="kw1">if</span> <span class="br0">&#40;</span>Humanoid <span class="sy0">~=</span> <span class="kw4">nil</span><span class="br0">&#41;</span> <span class="kw1">then</span>
+		<span class="kw1">local</span> Character <span class="sy0">=</span> Humanoid<span class="sy0">.</span>Parent
+		<span class="kw1">if</span> <span class="br0">&#40;</span>Character <span class="sy0">~=</span> <span class="kw4">nil</span><span class="br0">&#41;</span> <span class="kw1">then</span>
+			<span class="kw1">return</span> game<span class="sy0">:</span>GetService<span class="br0">&#40;</span><span class="st0">'Players'</span><span class="br0">&#41;</span><span class="sy0">:</span>GetPlayerFromCharacter<span class="br0">&#40;</span>Character<span class="br0">&#41;</span>		
+		<span class="kw1">end</span>
+	<span class="kw1">end</span>
+<span class="kw1">end</span>
+&#160;
+<span class="kw1">function</span> _sendPlayerToLobby<span class="br0">&#40;</span>player<span class="br0">&#41;</span>
+	<span class="kw1">local</span> playerIdentity <span class="sy0">=</span> player<span class="sy0">.</span>Name <span class="sy0">..</span> <span class="st0">'('</span> <span class="sy0">..</span> player<span class="sy0">.</span>userId <span class="sy0">..</span> <span class="st0">')'</span>
+	game<span class="sy0">:</span>GetService<span class="br0">&#40;</span><span class="st0">'TeleportService'</span><span class="br0">&#41;</span><span class="sy0">:</span>Teleport<span class="br0">&#40;</span><span class="nu0">92697964</span><span class="sy0">,</span> player<span class="br0">&#41;</span>	
+<span class="kw1">end</span>
+<span class="kw1">local</span> sendPlayerToLobby <span class="sy0">=</span> debounce<span class="br0">&#40;</span>_sendPlayerToLobby<span class="br0">&#41;</span>
+&#160;
+<span class="kw1">function</span> onTouch<span class="br0">&#40;</span>Source<span class="br0">&#41;</span>
+	<span class="kw1">local</span> player <span class="sy0">=</span> getPlayer<span class="br0">&#40;</span>Source<span class="br0">&#41;</span>	
+	<span class="kw1">if</span> player <span class="kw1">then</span>
+		<span class="kw1">if</span> player<span class="sy0">.</span>userId <span class="sy0">&gt;</span> <span class="nu0">0</span> <span class="kw1">then</span>	
+			sendPlayerToLobby<span class="br0">&#40;</span>player<span class="br0">&#41;</span>
+		<span class="kw1">end</span>		
+	<span class="kw1">end</span>	
+<span class="kw1">end</span>
+&#160;
+Trigger<span class="sy0">.</span>Touched<span class="sy0">:</span>connect<span class="br0">&#40;</span>onTouch<span class="br0">&#41;</span></pre></div></div></div></div>
+<p>Just like we had to make sure that the templateID was pointing to the right place, with this teleport pad we have to make sure that the teleporter points back to the lobby. Since we can assume you have already uploaded a lobby, you must replace the ID in <i>game:GetService('TeleportService'):Teleport(92697964, player)</i> with your lobby's ID.
+</p>
+<!-- 
+NewPP limit report
+Preprocessor visited node count: 354/1000000
+Preprocessor generated node count: 1570/1000000
+Post‐expand include size: 2349/2097152 bytes
+Template argument size: 7732/2097152 bytes
+Highest expansion depth: 14/40
+Expensive parser function count: 0/100
+-->
+
+<!-- Saved in parser cache with key wikidb:stable-pcache:idhash:15090-0!*!0!!en!2!* and timestamp 20150213144249 -->
+</div>            <div id='catlinks' class='catlinks'><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/index.php?title=Special:Categories" title="Special:Categories">Category</a>: <ul><li><a href="/index.php?title=Category:New_Tutorials&amp;action=edit&amp;redlink=1" class="new" title="Category:New Tutorials (page does not exist)">New Tutorials</a></li></ul></div></div>            <div class="visualClear"></div>
+                </div>
+  </div>
+    <footer class="site-footer navbar navbar-default" style="margin-bottom:0;">
+    <div class="container" style="clear:both;display:table;height:100%">
+      <span style="display:table-cell;vertical-align:middle;font-size:12px;padding-top:10px;">
+        ROBLOX logos, names, and all related indicia are trademarks of ROBLOX Corporation, &#169;2014.
+                <ul class="footer-links"> 
+          <li style="margin:20px;display:inline;">
+            <a href="/index.php?title=Privacy_policy" title="Privacy policy">Privacy Policy</a>
+          </li>
+          <li style="margin:20px;display:inline;">
+            <a href="/index.php?title=About" title="About">About ROBLOX Wiki</a>
+          </li>
+          <li style="margin:20px;display:inline;">
+            <a href="/index.php?title=General_disclaimer" title="General disclamer">Disclaimers</a>
+          </li>
+        </ul>
+              </span>
+    </div>
+  </footer>
+    <!--script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script-->
+  <!--script type="text/javascript" src="/roblox.wiki/skins/xblock/bootstrap/js/bootstrap.min.js"></script-->
+  </body>
+  </html>
+  <script>if(window.mw){
+mw.loader.state({"site":"loading","user":"missing","user.groups":"ready"});
+}</script>
+<script>if(window.mw){
+mw.loader.load(["mediawiki.action.view.postEdit","mediawiki.user","mediawiki.page.ready","mediawiki.searchSuggest","mediawiki.hidpi","ext.flaggedRevs.advanced","skins.vector.js","skins.xblock.js","skins.xblock.bootstrap.js"], null, true);
+}</script>
+<script src="http://wiki.roblox.com/load.php?debug=false&amp;lang=en&amp;modules=site&amp;only=scripts&amp;skin=xblock&amp;*"></script>
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+var pageTracker = _gat._getTracker("UA-486632-7");
+pageTracker._trackPageview();
+</script><!-- Served in 0.155 secs. -->  

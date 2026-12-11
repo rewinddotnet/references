@@ -1,0 +1,121 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" id="www-roblox-com">
+    <head>
+        <title></title>
+        <script type='text/javascript' src='//ajax.aspnetcdn.com/ajax/jQuery/jquery-1.11.1.min.js'></script>
+<script type='text/javascript'>window.jQuery || document.write("<script type='text/javascript' src='/js/jquery/jquery-1.11.1.js'><\/script>")</script>
+<script type='text/javascript' src='//ajax.aspnetcdn.com/ajax/jquery.migrate/jquery-migrate-1.2.1.min.js'></script>
+<script type='text/javascript'>window.jQuery || document.write("<script type='text/javascript' src='/js/jquery/jquery-migrate-1.2.1.js'><\/script>")</script>
+
+        <script type='text/javascript' src='http://js.rbxcdn.com/e84d2ced7afd7fcfa3f3ca1e3f19ffbb.js'></script>
+
+        <style>
+        #uploader-style
+        {
+            position:absolute;
+            top:0;
+            left:0;
+            z-index:1;
+            background-color:#000;
+            color:#fff;
+            width:100%;
+            font-size:11px;
+            text-align:center;
+            opacity: .75;
+            cursor:pointer;
+        }
+        #uploader-style.hover
+        {
+            opacity: 1;
+            cursor:pointer;
+        }
+        input:hover
+        {
+            cursor:pointer;
+        }
+        .Uploader
+        {
+            position:relative;
+            left:-158px;    
+        }
+        @-moz-document url-prefix() {
+            .Uploader
+            {
+                position:relative;
+                left:-140px;
+            }
+        }
+        </style>
+    </head>
+    <body style="margin:0;padding:0;font-family:Arial,Helvetica,sans-serif;">
+        <form name="Sets_UpdateImage" method="post" action="/Sets/EditImage.aspx" id="Sets_UpdateImage" onsubmit="Upload_Click" style="margin:0;padding:0;" enctype="multipart/form-data">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="UUP6jGD6C6gKtuscvXB2CQj+cGzkUd3Ewh+lVPGexL0vlVaftTYgy1eiWMHqS1NzYrHCu9gqYGxVQfJNTP8fCasxgL5C8mSTk6B1n+WULhX2vvTgo+i2EHeK7/onxmmbb9hJfuEQr06VLa1MDYvyOQL4x2qAXGM7tGQ8ZSi0i2+6SY5A" />
+</div>
+
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="24164F64" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="9DTsmEjUnolp1W3giYQdkMweYBsq0lWM+pwl0SMjcAFV3BV1leJLR4Y0v5lDk6lP28boUlLD3fs2293w9nXiZKYR73qvODFUWNY0DZb3rQKb/38vSuMJSC7LR5dTT112U7705A==" />
+</div>
+            <div style="position:relative;height:75px;width:75px;overflow:hidden;">
+                <input type="file" name="Uploader" id="Uploader" class="Uploader" style="cursor:pointer;position:relative;z-index:2;opacity: 0;filter: alpha(opacity=0);-ms-filter: 'progid:DXImageTransform.Microsoft.Alpha(Opacity=0)';-khtml-opacity: 0;" />
+                <div id="uploader-style" >Choose Image</div>
+                <img id="SetIcon" src="http://images.rbxcdn.com/7622437727bfe45aff684632abc2f3be.jpg" width="75px" height="75px" style="position:absolute;top:0;left:0;" />
+            </div>
+            
+            <input name="Name" type="hidden" id="Name" />
+            <input name="newAssetID" type="hidden" id="newAssetID" />
+        
+        <script type="text/javascript">
+            if(typeof Roblox === "undefined"){
+            Roblox = {};
+            }
+            if(typeof Roblox.FileUploadUnsupported === "undefined"){
+                Roblox.FileUploadUnsupported = {};
+            }
+            Roblox.FileUploadUnsupported.Resources = {
+                //<sl:translate>
+                notSupported: " This device does not support file upload."
+                //</sl:translate>
+            };
+                
+            $(function (){
+                var assetID = -1;
+
+                    function GetSetAssetImageThumbnail(assetId, elementID){
+                        $.get(
+                            "/Thumbs/RawAsset.ashx?AssetID=" + assetId + "&Width=75&Height=75&ImageFormat=png",
+                            function (data) {
+                                if (data !== null) {
+                                    if (data == "PENDING") {
+                                        $('#'+elementID).attr("src", '/images/spinners/spinner16x16.gif');
+                                        window.setTimeout(function () { GetSetAssetImageThumbnail(assetId, elementID); }, 2000);
+                                        return;
+                                    }
+                                    $('#'+elementID).attr('src', data);
+                                }
+                            });
+                    }
+                    GetSetAssetImageThumbnail(assetID, 'SetIcon');
+
+                    $('#Name').val($('#editSetContainerDiv #SetNameEditable', top.document).val());
+
+                    $('.Uploader').hover(function(event){
+                        if(event.type == 'mouseenter'){
+                            $('#uploader-style').addClass('hover');
+                        } else {
+                            $('#uploader-style').removeClass('hover');
+                        }
+                    });
+                    $('.Uploader').change(function(){
+                        document.getElementById('Sets_UpdateImage').submit();
+                    });
+                });
+
+            </script>
+        </form>
+    </body>
+</html>

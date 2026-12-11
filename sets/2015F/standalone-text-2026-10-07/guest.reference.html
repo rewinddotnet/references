@@ -1,0 +1,152 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"></head><body><div id="Body" style="width:970px;">
+                    
+    
+    <link rel="stylesheet" href="//ajax.googleapis.com/ajax/libs/jqueryui/1.10.4/themes/smoothness/jquery-ui.css">
+    <div id="SetsContainer" class="text">
+        <div class="WhiteSquareTabsContainer">
+        <div id="MySets_Tab" class="SquareTabGray selected">
+            <span><a>My Sets</a></span>
+        </div>
+        <div id="SubscribedSets_Tab" class="SquareTabGray">
+            <span><a>Subscribed Sets</a></span>
+        </div>
+        </div>
+        <div id="SetsPane" class="StandardPanelWhite">
+            <div id="SetsListContainer">
+                <div id="SetsList" class="CarouselPager"><div class="SetList-Set selected"><div class="SetList-SetContainer"><div class="image"><img src="/archive/thumbs/unavail-48x48.png" width="30" height="30"></div><div class="name"><a>An exceptionally detailed castle collection of tools for builders &amp; creators &lt;props&gt;</a></div></div><div class="clear"></div></div></div>
+            </div>
+            <div>
+                <div id="SetInfoPane">
+                    <div class="DisplaySetInfo">
+                        <div class="SetIcon"><img id="SetIconIMG">
+                            <div id="EditDeleteSubscribe_Container">
+                                <div id="PrivateSetText" style="display:none;">
+                                    This set does not exist.
+                                </div>
+                                <div class="button-container">
+                                    
+                                    <a id="DeleteUnsubscribe_delete" class="btn-control btn-control-small" onclick="DeleteSetModal();return false;">Delete</a>
+                                    <a id="DeleteUnsubscribe_unsubscribe" class="btn-control btn-control-small" onclick="UnsubscribeSet();return false;">Unsubscribe</a>
+                                        
+                                </div>
+                            </div>
+                        </div>
+                        <div class="SetInfo">
+                            <h3 id="SetNameLong" class="SetNameLong">An exceptionally detailed castle collection of tools for builders &amp; c…</h3>
+                            <div id="SetSubscribersOwner">
+                                <span class="stat-label">Owner: </span>
+                                <span class="stat">SetsTextCreator</span>
+                            </div>
+                            <div id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_AbuseReportButton_AbuseReportPanel" class="ReportAbuse">
+	
+    <span class="AbuseIcon"><a id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_AbuseReportButton_ReportAbuseIconHyperLink" href="../abusereport/assetset?id=1450426&amp;RedirectUrl=http%3a%2f%2fwww.roblox.com%2fMy%2fSets.aspx%3fid%3d1450426"><img src="../images/abuse.PNG?v=2" alt="Report Abuse" style="border-width:0px;"></a></span>
+    <span class="AbuseButton"><a id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_AbuseReportButton_ReportAbuseTextHyperLink" href="../abusereport/assetset?id=1450426&amp;RedirectUrl=http%3a%2f%2fwww.roblox.com%2fMy%2fSets.aspx%3fid%3d1450426">Report Abuse</a></span>
+
+</div>
+                            <div id="SelectedSetDescription"></div>
+                            <div style="clear:both;"></div>
+                        </div>
+                    </div>
+                    <div id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_EditSetPanelDiv" class="EditSetInfo" style="float: left; display: none;width:100%;">
+	
+                        <div id="editSetContainerDiv" class="container">
+                            <div class="content left">
+                                
+                                <div class="ButtonDiv">
+                                    <a onclick="UpdateSetHandler();return false;" class="btn-control btn-control-small translate">Save</a>
+                                    <a onclick="toggleEditView(true);return false;" class="btn-control btn-control-small translate">Cancel</a>
+                                </div>
+                            </div>
+                            <div class="content right">
+                                <span id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_SetName" style="display: none;"></span>
+                                
+                                <span class="form-label">Name:</span><br>
+                                
+                                
+                            </div>
+                            <div class="sort-msg hint-text">Click and drag items into your preferred order.</div>
+                        </div>
+                    
+</div>
+                    <div id="CreateFind_Button" roblox-create-find="" class="btn-large btn-primary">Create New <span class="btn-text">Create New</span></div>
+                    <div class="clear"></div>
+                </div>
+                
+                <div class="clear"></div>
+                <div id="AssetSetItemsContainer">
+                    <div id="HasNoSubscribedSetsPanel" style="display: none">
+                        You are not subscribed to any sets. Find some <a href="/Catalog/Lists.aspx?m=AssetSets&amp;q=">
+                            here</a>.
+                    </div>
+                    <div id="HasNoOwnedSetsPanel" style="display: none">
+                        You do not own any sets. 
+                    </div>
+                    <div id="PagingContainerDivTop" style="display:none;">
+                        <div class="pager previous" onclick=""></div>
+                        <div class="page text">
+                            Page <input class="Paging_Input" type="text"> of 
+                            <span class="paging_pagenums_container"></span>
+                        </div>
+                        <div class="pager next" onclick=""></div>
+                    </div>
+                    <div id="AssetSetItems">
+                        <div style="clear:both;"></div>
+                    </div>
+                    <div id="PagingContainerDivBottom" style="display:none;">
+                        <div class="pager previous" onclick=""></div>
+                        <div class="page text">
+                            Page <input class="Paging_Input" type="text"> of 
+                            <span class="paging_pagenums_container"></span>
+                        </div>
+                        <div class="pager next" onclick=""></div>
+                    </div>
+                    <div id="SetUrlDiv" class="footnote clear text"></div>
+                    <div class="clear"></div>
+                </div>
+            <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+
+            <div id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_CreateSetPanelDiv" class="createSetPanelPopup" style="width: 400px; height: 100%;padding: 0px; float: left; display: none;">
+	
+                
+            
+</div>
+
+            <div id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_Div1" class="ConfirmationModal moveItemContainerDiv SetsPagePopupContainer smallModal" style="display: none;">
+
+                        <div class="Title">Move Item</div>
+                        
+                        <div class="GenericModalBody">
+                            <div class="set-body">
+                                <div class="set-section">
+                                    <img>
+                                    <span class="itemName"></span>
+                                </div>
+                                <div class="set-section">
+                                    <label class="set-label">Select Set:</label>
+                                    <select class="dropdown"></select>
+                                    <input type="hidden" id="assetItemIDHidden" value="">
+                                </div>
+                            </div>
+                            <div class="ConfirmationModalButtonContainer">
+                                <div id="roblox-move-btn" class="btn-large btn-primary">
+                                    Move Item
+                                </div>
+                                <div id="roblox-cancel-btn" class="btn-large btn-negative">
+                                    Cancel
+                                </div>
+                            </div>
+                        </div>
+            </div>
+        </div>
+    </div>
+    
+
+    
+    
+    
+
+
+                    <div style="clear:both"></div>
+                </div></body></html>

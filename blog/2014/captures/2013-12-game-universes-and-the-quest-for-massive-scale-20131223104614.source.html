@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html lang="en-US">
+<!--<![endif]-->
+<head>
+<script charset="utf-8" src="http://widgets.twimg.com/j/2/widget.js"></script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width" />
+<title>Game Universes and the Quest for Massive Scale | ROBLOX Blog</title>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style.css" />
+<link rel="pingback" href="http://blog.roblox.com/xmlrpc.php" />
+<!--[if lt IE 9]>
+<script src="http://blog.roblox.com/wp-content/themes/twentyeleven/js/html5.js" type="text/javascript"></script>
+<![endif]-->
+<link rel="alternate" type="application/rss+xml" title="ROBLOX Blog &raquo; Feed" href="http://blog.roblox.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="ROBLOX Blog &raquo; Comments Feed" href="http://blog.roblox.com/comments/feed/" />
+
+            <script type="text/javascript">//<![CDATA[
+            // Google Analytics for WordPress by Yoast v4.3.3 | http://yoast.com/wordpress/google-analytics/
+            var _gaq = _gaq || [];
+            _gaq.push(['_setAccount', 'UA-486632-6']);
+				            _gaq.push(['_trackPageview']);
+            (function () {
+                var ga = document.createElement('script');
+                ga.type = 'text/javascript';
+                ga.async = true;
+                ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+
+                var s = document.getElementsByTagName('script')[0];
+                s.parentNode.insertBefore(ga, s);
+            })();
+            //]]></script>
+			<link rel="alternate" type="application/rss+xml" title="ROBLOX Blog &raquo; Game Universes and the Quest for Massive Scale Comments Feed" href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/feed/" />
+<link rel='stylesheet' id='twiget-widget-css-css'  href='http://blog.roblox.com/wp-content/plugins/twiget/css/twiget.css?ver=3.5.1' type='text/css' media='' />
+<link rel='stylesheet' id='slider-ui-css'  href='http://blog.roblox.com/wp-content/plugins/thethe-image-slider/style/css/thethe-image-slider.css?ver=3.5.1' type='text/css' media='screen' />
+<link rel='stylesheet' id='social-widget-css'  href='http://blog.roblox.com/wp-content/plugins/social-media-widget/social_widget.css?ver=3.5.1' type='text/css' media='all' />
+<link rel='stylesheet' id='lightboxStyle-css'  href='http://blog.roblox.com/wp-content/plugins/lightbox-plus/css/shadowfax/colorbox.css?ver=2.6' type='text/css' media='screen' />
+<script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.6.4/jquery.min.js?ver=1.6.4'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/waypoints.min.js?ver=3.5.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/roblox-global.js?ver=3.5.1'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var TwigetArgs = {"via":"via twigetTweetClient","LessThanMin":"less than a minute ago","AboutAMin":"about a minute ago","MinutesAgo":"twigetRelTime minutes ago","AnHourAgo":"about an hour ago","HoursAgo":"about twigetRelTime hours ago","OneDayAgo":"1 day ago","DaysAgo":"twigetRelTime days ago","isSSL":""};
+/* ]]> */
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/twiget/js/twiget.js?ver=3.5.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/comment-reply.min.js?ver=3.5.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/thethe-image-slider/style/js/thethe-image-slider.js?ver=3.5.1'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://blog.roblox.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://blog.roblox.com/wp-includes/wlwmanifest.xml" /> 
+<link rel='prev' title='Presenting the Siege of Quebec by Team Rudimentality' href='http://blog.roblox.com/2013/12/presenting-the-siege-of-quebec-by-team-rudimentality/' />
+<link rel='next' title='The Aftermath of the Giftsplosion' href='http://blog.roblox.com/2013/12/the-aftermath-of-the-giftsplosion/' />
+<meta name="generator" content="WordPress 3.5.1" />
+<link rel='shortlink' href='http://blog.roblox.com/?p=30981' />
+<link rel="stylesheet" type="text/css" href="http://blog.roblox.com/wp-content/plugins/picatcha/picatchaWP.css" /><script charset="utf-8" type="text/javascript">var switchTo5x=true;</script><script charset="utf-8" type="text/javascript" src="http://w.sharethis.com/button/buttons.js"></script><script type="text/javascript">stLight.options({publisher:'2f124f11-5f14-44c5-84ad-6c6a11bec982'});var st_type='wordpress3.3.1';</script>
+<!-- All in One SEO Pack 2.0.2 by Michael Torbert of Semper Fi Web Design[451,518] -->
+<meta name="description" content="Imagine this: there’s a ROBLOX game that’s built out of 10 levels. Thousands of people are playing it and teleporting between environments at the drop of a" />
+
+<meta name="keywords" content="game development,game universes,news" />
+
+<link rel="canonical" href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/" />
+<!-- /all in one seo pack -->
+<style type="text/css" id="custom-background-css">
+body.custom-background { background-color: #fff; }
+</style>
+<!--[if lte IE 7]>
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style_ie7.css" />
+<![endif]-->
+</head>
+
+<!-- Makes the nav bar fixed when it reaches the top of the page -->
+<script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js'></script>
+<script type='text/javascript'>
+$(window).load(function(){
+    $(window).scroll(function(){
+        if($(window).scrollTop()>44){
+            $('#top_nav').css('position', 'fixed');
+            $('#top_nav').css('top', 0);
+        } else {
+            $('#top_nav').css('position', 'absolute');
+            $('#top_nav').css('top', 45);
+        }
+    });
+});
+</script>
+
+<!-- Hides thick header if javascript is disabled -->
+<noscript>
+  <style>
+  #header, .header_content {background:none;height:31px;}
+  #top_nav {position:fixed !important;top:0px;}
+  .big_logo {display:none;}
+  </style>
+</noscript>
+
+<body class="single single-post postid-30981 single-format-standard custom-background singular two-column right-sidebar">
+<header id="branding" role="banner">
+
+<div id="header">
+  <div class="header_content">
+    <a href="http://www.roblox.com" class="big_logo"><img src="http://blog.roblox.com/wp-content/uploads/2013/03/img-logo-big-stacked188.png"/></a>
+    <div id="top_nav">
+      <div class="top_nav-content">
+        <a href="http://roblox.com/" style="float:left"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-small.png"/></a>
+    	<div id="menuMain">
+	  <nav id="access" role="navigation">
+	    <h3 class="assistive-text">Main menu</h3>
+	    	    <div class="skip-link"><a class="assistive-text" href="#content" title="Skip to primary content">Skip to primary content</a></div>
+	    <div class="skip-link"><a class="assistive-text" href="#secondary" title="Skip to secondary content">Skip to secondary content</a></div>
+	    	    <div class="menu-utilities-container"><ul id="menu-utilities" class="menu"><li id="menu-item-7056" class="active menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-7056"><a href="http://blog.roblox.com" >Blog</a></li>
+<li id="menu-item-6648" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6648"><a href="http://corp.roblox.com/" >About Us</a></li>
+<li id="menu-item-6649" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6649"><a href="http://corp.roblox.com/leadership" >Leadership</a></li>
+<li id="menu-item-6650" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6650"><a href="http://corp.roblox.com/jobs" >Jobs</a></li>
+<li id="menu-item-6509" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6509"><a href="http://corp.roblox.com/roblox-press" >Press</a></li>
+<li id="menu-item-21385" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-21385"><a href="http://corp.roblox.com/visit-roblox" >Tour</a></li>
+<li id="menu-item-29861" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-29861"><a href="http://corp.roblox.com/parents" >Parents</a></li>
+<li id="menu-item-8783" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8783"><a href="http://corp.roblox.com/contact-us" >Contact</a></li>
+</ul></div>	  </nav><!-- #access -->	
+	</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</header><!-- #branding -->
+
+<div id="page" class="hfeed">
+	<div id="main">
+		<div id="primary">
+			<div id="content" role="main">
+
+				
+					<nav id="nav-single">
+						<h3 class="assistive-text">Post navigation</h3>
+						<span class="nav-previous"><a href="http://blog.roblox.com/2013/12/presenting-the-siege-of-quebec-by-team-rudimentality/" rel="prev"><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Previous</a></span>
+						<span class="nav-next"><a href="http://blog.roblox.com/2013/12/the-aftermath-of-the-giftsplosion/" rel="next">Next <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a></span>
+					</nav><!-- #nav-single -->
+
+					
+<article id="post-30981" class="post-30981 post type-post status-publish format-standard hentry category-news tag-game-development tag-game-universes">
+	<div class="article">
+		<header class="entry-header">
+			<h1 class="entry-title">Game Universes and the Quest for Massive Scale</h1>
+	
+						<div class="entry-meta">
+				<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/ahaak/" title="View all posts by Andrew Haak" rel="author">Andrew Haak</a></span></span> - <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/" title="4:38 pm" rel="bookmark"><time class="entry-date" datetime="2013-12-18T16:38:14+00:00" pubdate>December 18, 2013</time></a>			</div><!-- .entry-meta -->
+					</header><!-- .entry-header -->
+	
+		<div class="entry-content">
+			<p><a href="http://blog.roblox.com/wp-content/uploads/2013/12/Multiple-Universes.jpg"  rel="lightbox[30981]" title="Game Universes and the Quest for Massive Scale"><img class="wp-image-30990 alignleft" alt="Multiple Universes" src="http://blog.roblox.com/wp-content/uploads/2013/12/Multiple-Universes.jpg" width="437" height="246" /></a>Imagine this: there’s a ROBLOX game that’s built out of 10 levels. Thousands of people are playing it and teleporting between environments at the drop of a hat. As they move from place to place, their character statistics and ever-growing in-game inventory move with them. They’re all exploring a cohesive world with impressive scale and interacting with one another as they make chance encounters on their journeys. They’re in an immersive <i>world</i>.</p>
+<p>This is the impending future of ROBLOX games. Our Client, Networking, Services and Web teams are making it happen by building a robust framework of teleports, game universes and data persistence.<span id="more-30981"></span></p>
+<h2>Background</h2>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/12/Cloud-Movement.jpg"  rel="lightbox[30981]" title="Game Universes and the Quest for Massive Scale"><img class="wp-image-30996 alignright" alt="Cloud-Movement" src="http://blog.roblox.com/wp-content/uploads/2013/12/Cloud-Movement.jpg" width="353" height="205" /></a>Scalability is important to us. Part of our vision for ROBLOX involves thousands of people playing games at the same time in physically simulated environments – made by a community of builders and developers, of course. We’ve done considerable work to expand ROBLOX’s scale in the last year or so. We’ve launched <a title="Featherweight Parts: One Million Parts, One ROBLOX World" href="http://blog.roblox.com/2012/12/featherweight-parts-one-million-parts-one-roblox-world/"  target="_blank">featherweight parts</a>, which allow the ROBLOX client to draw more objects on screen at less of a performance cost. We’ve enabled <a title="Impulse Solver Gives ROBLOX’s Physics a Serious Speed Boost" href="http://blog.roblox.com/2013/02/impulse-solver-gives-robloxs-physics-a-serious-speed-boost/"  target="_blank">impulse solver</a> physics, making part collisions more efficient. We’ve turned on <a title="Lightning Fast Loads: Streaming Is Enabled!" href="http://blog.roblox.com/2013/10/lighting-fast-loads-streaming-is-enabled/"  target="_blank">part streaming</a>, which means you join games faster and, if you’re short on memory, only load nearby parts so you can still play large-scale games. Just two weeks ago, we greatly expanded the possibilities of <a title="Build Bigger Than Ever Before" href="http://blog.roblox.com/2013/12/expanding-terrain-build-bigger-than-ever-before/"  target="_blank">voxel building</a>.</p>
+<p>More people are playing. Things are getting bigger. Games are performing better. And everything is about to scale up even more via a trio of key features.</p>
+<h2>Teleports</h2>
+<p>Teleports have existed on ROBLOX for a while and serve to let players jump from place to place without having to go back to ROBLOX.com. We have already upgraded the teleport feature so that the transfers from one place to another are more intuitive and almost instantaneous. The biggest change to the new teleports is that they are not powered by LocalScripts (which are challenging to build because they must coordinate with the server), but by code that is run straight from the game server. We have also removed the confirmation message (i.e., allowing the player to confirm/cancel the teleport) and let developers customize a “now-teleporting” message. Additionally, we’ve added events to the teleports API so developers can get information about the teleportation process and make things happen at various stages.</p>
+<div id="attachment_30982" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/12/Equinox-Station.jpg"  rel="lightbox[30981]" title="Game Universes and the Quest for Massive Scale"><img class="wp-image-30982" alt="Equinox Station" src="http://blog.roblox.com/wp-content/uploads/2013/12/Equinox-Station.jpg" width="614" height="307" /></a><p class="wp-caption-text">asimo3089 uses teleports in his <a href="http://www.roblox.com/Equinox-Station-Teleportation-Hub-place?id=135455510"  target="_blank">Equinox Station</a>, which lets you take trains between a few of his popular places.</p></div>
+<p>We’ve released a new API for teleport development, opening the doors to more possibilities. While teleports don’t provide scale in the sense of size, they let players jump from place to place, creating a cohesive world. For more information on the TeleportService, <a href="http://wiki.roblox.com/index.php/TeleportService_Guide" >see this ROBLOX Wiki entry</a>.</p>
+<h2>Universes</h2>
+<p>Game universes represent a rethinking of what a ROBLOX game can be. Instead of it being a single isolated entity, game universes are a collection of places.</p>
+<p>One of the best ways to understand the concept of a game universe is to think about an RPG. Let’s say there’s a hub world that’s a town. The game also has dungeons, a desert, a mountain range, a haunted forest and two smaller villages. At this very moment, all this content probably won’t fit in a single ROBLOX game – it’ll either push the limits of performance (resulting in a poor player experience) or have to be simplified so much that it loses its appeal. With the advent of game universes, all those environments become places in a greater world and players seamlessly teleport between them, never losing sight of the game experience.</p>
+<div id="attachment_30983" class="wp-caption aligncenter" style="width: 182px"><a href="http://blog.roblox.com/wp-content/uploads/2013/12/Game-Current.png"  rel="lightbox[30981]" title="Game Universes and the Quest for Massive Scale"><img class="size-full wp-image-30983" alt="Game-Current" src="http://blog.roblox.com/wp-content/uploads/2013/12/Game-Current.png" width="172" height="221" /></a><p class="wp-caption-text">What currently looks like this…</p></div>
+<div id="attachment_30984" class="wp-caption aligncenter" style="width: 504px"><a href="http://blog.roblox.com/wp-content/uploads/2013/12/Game-Future.png"  rel="lightbox[30981]" title="Game Universes and the Quest for Massive Scale"><img class="wp-image-30984" alt="Game-Future" src="http://blog.roblox.com/wp-content/uploads/2013/12/Game-Future.png" width="494" height="176" /></a><p class="wp-caption-text">… Will end up looking like this.</p></div>
+<p>If a game universe has 1,000 players, they can be spread across the different places that comprise it, all contributing to the total player count. This model knocks down technological boundaries and barriers that ROBLOX game developers may have faced in the past, leaving a new opening to expansive games.</p>
+<h2>Data Persistence</h2>
+<p>Data is what lets players jump between the places of a game universe in a meaningful way. Without persistent data, players would move around seamlessly, but the universe wouldn’t remember much. Like teleports, we have offered data persistence for a while; however, we’re going to be introducing a new API for storing data that is far more powerful and robust than the old data persistence system. It adds another layer to your game universe.</p>
+<div id="attachment_30985" class="wp-caption aligncenter" style="width: 492px"><a href="http://blog.roblox.com/wp-content/uploads/2013/12/Game-Future-DataStore.png"  rel="lightbox[30981]" title="Game Universes and the Quest for Massive Scale"><img class="wp-image-30985" alt="Game-Future-DataStore" src="http://blog.roblox.com/wp-content/uploads/2013/12/Game-Future-DataStore.png" width="482" height="207" /></a><p class="wp-caption-text">A game universe with a layer of data persistence.</p></div>
+<p>One of the most significant advantages of the new data persistence is data is saved <i>immediately</i> – as soon as a call returns in a Lua script. The old data persistence had no guarantees of saving when a server went down or a client disconnected unexpectedly. The new data persistence features global game universe data, which enables developers to read/write information simultaneously at multiple places across their game universe. Combined, teleports and data persistence let players move between the places of a RPG universe, for example, and carry their character data with them. Developers can also create any key they want, and save/load the values associated with it in the future.</p>
+<p>Our developers paid meticulous attention to the new DataStore API so it’s easy for game creators to realize the power of data persistence. As you likely know, many top ROBLOX games have thousands of people playing them at peak times. This creates a lot of concurrent data saving. We specifically elevated the DataStore API for developers facing this situation – for example, the Update function handles concurrent data updates automatically. We built in the logic so developers don’t have to worry about it and can focus on making a great game with a seamless player experience for millions of people.</p>
+<p>The DataStore is currently in testing with some of our top developers. We’re also building out the <a href="http://wiki.roblox.com/index.php/Data_store" >DataStore Wiki entry</a> – if you’re looking for more of the technical details, we recommend you start there.</p>
+<h2>What to expect next</h2>
+<p>When this framework releases in full, we will provide more detailed documentation describing how to implement and work with it. One of the first examples you’ll see will be the <a title="This January, Be a Winter Games Champion" href="http://blog.roblox.com/2013/12/this-january-be-a-winter-games-champion/"  target="_blank">2013 Winter Games</a>, which will feature a game universe consisting of a social hub and event places – all connected by teleports – and leaderboards powered by the new data persistence system. Exciting times are ahead. Large-scale, exciting times.</p>
+<p><i>If you have questions about game universes and the many features they entail, please post them in the comments. We’ll be picking several questions and answering them live on the <a href="http://www.youtube.com/roblox" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://www.youtube.com']);" target="_blank">ROBLOX YouTube channel</a> tomorrow at 3 p.m. Pacific Time. Plus, you&#8217;ll get a shout-out. Subscribe to our channel today and tune in tomorrow!</i></p>
+<p style="text-align: center;"><iframe src="http://www.youtube.com/embed/kgyagCJKfFQ?rel=0" frameborder="0" width="530" height="350" allowfullscreen></iframe></p>
+<p><em>Kabriel Robichaux (aka inventx), who has spearheaded this development effort, contributed his great knowledge to this article.</em></p>
+			
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='Game Universes and the Quest for Massive Scale' st_url='http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='Game Universes and the Quest for Massive Scale @ROBLOX' st_url='http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='Game Universes and the Quest for Massive Scale' st_url='http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='Game Universes and the Quest for Massive Scale' st_url='http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/' displayText='share'></span>
+		</div>					</div><!-- .entry-content -->
+	
+		<footer class="entry-meta">
+			Posted in <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a> and tagged <a href="http://blog.roblox.com/tag/game-development/" rel="tag">game development</a>, <a href="http://blog.roblox.com/tag/game-universes/" rel="tag">game universes</a> by <a href="http://blog.roblox.com/author/ahaak/">Andrew Haak</a>. Bookmark the <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/" title="Permalink to Game Universes and the Quest for Massive Scale" rel="bookmark">permalink</a>.				
+						<div id="author-info">
+				<div id="author-avatar">
+					<img alt='' src='http://1.gravatar.com/avatar/9004ed844d26c4848fa76382b8a9d9a9?s=68&amp;d=http%3A%2F%2F1.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D68&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' />				</div><!-- #author-avatar -->
+				<div id="author-description">
+					<h2>About Andrew Haak</h2>
+					Communications Manager at ROBLOX. <a href="http://www.roblox.com/User.aspx?ID=29667843">blockhaak</a> on ROBLOX; <a href="http://twitter.com/andrewjhaak">@andrewjhaak</a> on Twitter.					<div id="author-link">
+						<a href="http://blog.roblox.com/author/ahaak/" rel="author">
+							View all posts by Andrew Haak <span class="meta-nav">&rarr;</span>						</a>
+					</div><!-- #author-link	-->
+				</div><!-- #author-description -->
+			</div><!-- #entry-author-info -->
+					</footer><!-- .entry-meta -->
+	</div><!-- .article-30981 -->
+</article><!-- #post-30981 -->
+
+						<div id="comments">
+	
+	
+			<h2 id="comments-title">
+			270 thoughts on &ldquo;<span>Game Universes and the Quest for Massive Scale</span>&rdquo;		</h2>
+
+				<nav id="comment-nav-above">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-2/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+		<ol class="commentlist">
+				<li class="comment even thread-even depth-1" id="li-comment-330056">
+		<article id="comment-330056" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Altfacefacecops</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-330056"><time pubdate datetime="2013-12-21T19:36:05+00:00">December 21, 2013 at 7:36 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>thanks for not leaving old machines behind! :)</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=330056#respond' onclick='return addComment.moveForm("comment-330056", "330056", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-329859">
+		<article id="comment-329859" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">douglas</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-329859"><time pubdate datetime="2013-12-21T12:06:03+00:00">December 21, 2013 at 12:06 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>this new update is so cool</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=329859#respond' onclick='return addComment.moveForm("comment-329859", "329859", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-329752">
+		<article id="comment-329752" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Mario from MTVB</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-329752"><time pubdate datetime="2013-12-21T08:13:26+00:00">December 21, 2013 at 8:13 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This will be cool.</p>
+<p>-MarioDude0123</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=329752#respond' onclick='return addComment.moveForm("comment-329752", "329752", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-329389">
+		<article id="comment-329389" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">The Changer</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-329389"><time pubdate datetime="2013-12-20T16:53:30+00:00">December 20, 2013 at 4:53 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Inter-game ships are possible now.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=329389#respond' onclick='return addComment.moveForm("comment-329389", "329389", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-329288">
+		<article id="comment-329288" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">XtReMeInSaNiTy</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-329288"><time pubdate datetime="2013-12-20T13:55:11+00:00">December 20, 2013 at 1:55 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>You could make sectors from Star Trek this way, sweet</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=329288#respond' onclick='return addComment.moveForm("comment-329288", "329288", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-329273">
+		<article id="comment-329273" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">elihill</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-329273"><time pubdate datetime="2013-12-20T13:15:59+00:00">December 20, 2013 at 1:15 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Smart, amazing and epic! I look forward to this update.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=329273#respond' onclick='return addComment.moveForm("comment-329273", "329273", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-329253">
+		<article id="comment-329253" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Profile: Baronofcheck</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-329253"><time pubdate datetime="2013-12-20T11:59:42+00:00">December 20, 2013 at 11:59 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is epic.  I am not a good programmer but this sounds like it would increase everything.  Not just space game.  How about a game with a 2 hour campaign, multiplayer slayer, and firefight world.<br />
+I APROVE!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=329253#respond' onclick='return addComment.moveForm("comment-329253", "329253", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-329204">
+		<article id="comment-329204" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">benymin</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-329204"><time pubdate datetime="2013-12-20T08:35:52+00:00">December 20, 2013 at 8:35 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>YOU GUYS ARE BRILLIANT! I have a slow computer, but now I can play regular ROBLOX games! thanks for not leaving the low-tech behind!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=329204#respond' onclick='return addComment.moveForm("comment-329204", "329204", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-329194">
+		<article id="comment-329194" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Rencious</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-329194"><time pubdate datetime="2013-12-20T08:12:57+00:00">December 20, 2013 at 8:12 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Very good. I approve this update!!! :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=329194#respond' onclick='return addComment.moveForm("comment-329194", "329194", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-329159">
+		<article id="comment-329159" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">derp</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-329159"><time pubdate datetime="2013-12-20T06:54:13+00:00">December 20, 2013 at 6:54 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is a perfect opportunity for war groups 500,players each side</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=329159#respond' onclick='return addComment.moveForm("comment-329159", "329159", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-329100">
+		<article id="comment-329100" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">tabboskull123</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-329100"><time pubdate datetime="2013-12-20T01:59:45+00:00">December 20, 2013 at 1:59 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Great idea guys!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=329100#respond' onclick='return addComment.moveForm("comment-329100", "329100", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-329088">
+		<article id="comment-329088" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">stormchasers101</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-329088"><time pubdate datetime="2013-12-20T00:57:11+00:00">December 20, 2013 at 12:57 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>You finally added on to 2011&#8242;s Teleporting update. Well done, I love this feature.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=329088#respond' onclick='return addComment.moveForm("comment-329088", "329088", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-329087">
+		<article id="comment-329087" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">VonStalhein</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-329087"><time pubdate datetime="2013-12-20T00:55:15+00:00">December 20, 2013 at 12:55 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Wow!! Sounds like great stuff here! </p>
+<p>Will we be able to create a game such that someone can only teleport into the next &#8220;level&#8221; from the previous stage? And not allowing them to go strait into the last level from Roblox.com?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=329087#respond' onclick='return addComment.moveForm("comment-329087", "329087", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-329031">
+		<article id="comment-329031" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">geckohero17</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-329031"><time pubdate datetime="2013-12-19T20:59:09+00:00">December 19, 2013 at 8:59 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Something tells me that if your game uses a Inventory GUI, and it loads items from Lighting. You still need the same items in Lighting, where as a game where you have tools in you backpack wouldn&#8217;t. (Kind of like when you buy a gear and that auto loads in different places)</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=329031#respond' onclick='return addComment.moveForm("comment-329031", "329031", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-329025">
+		<article id="comment-329025" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">geckohero17</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-329025"><time pubdate datetime="2013-12-19T20:48:40+00:00">December 19, 2013 at 8:48 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Say like you have a game which works in stages.<br />
+You beat Stage 1, and you go to Stage 2. (Being Place 1, Place 2)<br />
+Will we be able to lock off Stage 2 from the website, but people who have beaten Stage 1 can access it at any time?</p>
+<p>Just wondering, otherwise it would be pointless to most RPG games.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=329025#respond' onclick='return addComment.moveForm("comment-329025", "329025", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-329024">
+		<article id="comment-329024" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">caramelwaffles</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-329024"><time pubdate datetime="2013-12-19T20:48:16+00:00">December 19, 2013 at 8:48 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>gusmanak could use this for his game &#8211; hopping between countries by using some type of car or walking to the edge and you could lose hunger along the way</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=329024#respond' onclick='return addComment.moveForm("comment-329024", "329024", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-328921">
+		<article id="comment-328921" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/42e1596795d014cd5995c58c741e9597?s=68&amp;d=http%3A%2F%2F0.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D68&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' /><span class="fn"><a href="http://..." onclick="javascript:_gaq.push(['_trackEvent','outbound-commentauthor','']);"  rel='external nofollow' class='url'>Eioonsplodge</a></span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-328921"><time pubdate datetime="2013-12-19T16:51:33+00:00">December 19, 2013 at 4:51 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Wow, this is awesome, I have big plans for this. I have the building aspect, I just need to find a scripter,<br />
+Hmmmm.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=328921#respond' onclick='return addComment.moveForm("comment-328921", "328921", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-328915">
+		<article id="comment-328915" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Builderdude1100</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-328915"><time pubdate datetime="2013-12-19T16:39:17+00:00">December 19, 2013 at 4:39 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Are the levels in the same server, or not? Are they in the same ROBLOX game? Could a simulated spherical world, such as Earth, be simulated with its real-life scale and size (considering this Earth we live on is HUGE) , but not with the game actually being huge (I don&#8217;t mean the levels) and spherical?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=328915#respond' onclick='return addComment.moveForm("comment-328915", "328915", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-328913">
+		<article id="comment-328913" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">BRIKHEAD</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-328913"><time pubdate datetime="2013-12-19T16:27:58+00:00">December 19, 2013 at 4:27 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is a great idea, I can use to try to re-create one of my favorite other games with different worlds!!!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=328913#respond' onclick='return addComment.moveForm("comment-328913", "328913", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-328904">
+		<article id="comment-328904" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">AX94</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-328904"><time pubdate datetime="2013-12-19T16:01:48+00:00">December 19, 2013 at 4:01 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I hope they allow a limitless amount of Places to be added to a universe, my plans are big with this update.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=328904#respond' onclick='return addComment.moveForm("comment-328904", "328904", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-329023">
+		<article id="comment-329023" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=39' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Supermario5602</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-329023"><time pubdate datetime="2013-12-19T20:38:43+00:00">December 19, 2013 at 8:38 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Mine too!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=329023#respond' onclick='return addComment.moveForm("comment-329023", "329023", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-329223">
+		<article id="comment-329223" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=39' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">badcc</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-329223"><time pubdate datetime="2013-12-20T09:18:49+00:00">December 20, 2013 at 9:18 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It is limitless! Go for it :)</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=329223#respond' onclick='return addComment.moveForm("comment-329223", "329223", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-328902">
+		<article id="comment-328902" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Larrythetomato</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-328902"><time pubdate datetime="2013-12-19T15:56:30+00:00">December 19, 2013 at 3:56 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>So, basically, you won&#8217;t lag if you have low RAM, or video card tech, because it only loads the area you&#8217;re in? Great idea!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=328902#respond' onclick='return addComment.moveForm("comment-328902", "328902", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-328896">
+		<article id="comment-328896" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Supermario5602</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-328896"><time pubdate datetime="2013-12-19T15:45:05+00:00">December 19, 2013 at 3:45 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I&#8217;m going to use this for my adventure map when it is out!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=328896#respond' onclick='return addComment.moveForm("comment-328896", "328896", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-328893">
+		<article id="comment-328893" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">g2468g</span> on <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-3/#comment-328893"><time pubdate datetime="2013-12-19T15:43:06+00:00">December 19, 2013 at 3:43 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>What are the 2013 winter games going to be like?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/12/game-universes-and-the-quest-for-massive-scale/?replytocom=328893#respond' onclick='return addComment.moveForm("comment-328893", "328893", "respond", "30981")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+		</ol>
+
+				<nav id="comment-nav-below">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/comment-page-2/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+	
+											<div id="respond">
+				<h3 id="reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="/2013/12/game-universes-and-the-quest-for-massive-scale/#respond" style="display:none;">Cancel reply</a></small></h3>
+									<form action="http://blog.roblox.com/wp-comments-post.php" method="post" id="commentform">
+																										<p class="comment-form-author"><label for="author">Name</label> <input id="author" name="author" type="text" value="" size="30" /></p>
+
+
+
+												<p class="comment-form-comment"><label for="comment">Comment</label><textarea id="comment" name="comment" cols="45" rows="8" aria-required="true"></textarea></p>						<p class="form-allowed-tags">You may use these <abbr title="HyperText Markup Language">HTML</abbr> tags and attributes:  <code>&lt;a href=&quot;&quot; title=&quot;&quot;&gt; &lt;abbr title=&quot;&quot;&gt; &lt;acronym title=&quot;&quot;&gt; &lt;b&gt; &lt;blockquote cite=&quot;&quot;&gt; &lt;cite&gt; &lt;code&gt; &lt;del datetime=&quot;&quot;&gt; &lt;em&gt; &lt;i&gt; &lt;q cite=&quot;&quot;&gt; &lt;strike&gt; &lt;strong&gt; </code></p>						<p class="form-submit">
+							<input name="submit" type="submit" id="submit" value="Post Comment" />
+							<input type='hidden' name='comment_post_ID' value='30981' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+						</p>
+						<p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="4c91461b99" /></p>					</form>
+							</div><!-- #respond -->
+			        <script type="text/javascript">
+            jQuery(document).ready(function () {
+                jQuery('#commentform').submit(function () {
+                    _gaq.push(
+                            ['_setAccount', 'UA-486632-6'],
+                            ['_trackEvent', 'comment', 'submit']
+                    );
+                });
+            });
+        </script>
+					
+
+</div><!-- #comments -->
+
+				
+			</div><!-- #content -->
+		</div><!-- #primary -->
+		<div id="secondary" class="widget-area" role="complementary">
+			<aside id="search-3" class="widget widget_search"><div class="aside widget_search"><h3 class="widget-title">Search</h3>	<form method="get" id="searchform" action="http://blog.roblox.com/">
+		<label for="s" class="assistive-text">Search</label>
+		<input type="text" class="field" name="s" id="s" placeholder="Search" />
+		<input type="submit" class="submit" name="submit" id="searchsubmit" value="Search" />
+	</form>
+</div></aside><aside id="social-widget-2" class="widget Social_Widget"><div class="aside Social_Widget"><h3 class="widget-title">Connect with ROBLOX</h3><div class="socialmedia-buttons smw_left"><a href="http://bit.ly/UzrZFu" rel="nofollow" target="_blank"><img width="30" height="30" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/youtube.png" 
+				alt="ROBLOX on YouTube" 
+				title="ROBLOX on YouTube" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://bit.ly/PS8gw8" rel="nofollow" target="_blank"><img width="30" height="30" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/twitter.png" 
+				alt="ROBLOX on Twitter" 
+				title="ROBLOX on Twitter" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://on.fb.me/Qep9Dq" rel="nofollow" target="_blank"><img width="30" height="30" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/facebook.png" 
+				alt="ROBLOX on Facebook" 
+				title="ROBLOX on Facebook" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://bit.ly/S2aR68" rel="publisher" target="_blank"><img width="30" height="30" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/googleplus.png" 
+				alt="ROBLOX on Google+" 
+				title="ROBLOX on Google+" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://instagram.com/ROBLOX" rel="nofollow" target="_blank"><img width="30" height="30" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/instagram.png" 
+				alt="ROBLOX on Instagram" 
+				title="ROBLOX on Instagram" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://www.linkedin.com/company/roblox" rel="nofollow" target="_blank"><img width="30" height="30" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/linkedin.png" 
+				alt="ROBLOX on LinkedIn" 
+				title="ROBLOX on LinkedIn" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://blog.roblox.com/feed/" rel="nofollow" target="_blank"><img width="30" height="30" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/rss.png" 
+				alt="Blog RSS Feed" 
+				title="Blog RSS Feed" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a></div></div></aside><aside id="advancedrecentposts-2" class="widget widget_advancedrecentposts"><div class="aside widget_advancedrecentposts"><h3 class="widget-title"><a href="http://blog.roblox.com/blog/">Recent Articles</a></h3><ul class="advanced-recent-posts"><li><span class="date"></span> <a href="http://blog.roblox.com/2013/12/weekly-roundup-december-22nd-2013-bonus-contest-winners/" title="Weekly Roundup: December 22nd, 2013 [Bonus: Contest Winners]" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/01/Weekly-ROBLOX-Roundup-V2.jpg" title="Weekly Roundup: December 22nd, 2013 [Bonus: Contest Winners]" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/12/weekly-roundup-december-22nd-2013-bonus-contest-winners/" title="Weekly Roundup: December 22nd, 2013 [Bonus: Contest Winners]" >Weekly Roundup: December 22nd, 2013 [Bonus: Contest Winners]</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/12/surviving-roblox-survivor-2-0/" title="Surviving ROBLOX Survivor 2.0" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/12/Surviving3.png" title="Surviving ROBLOX Survivor 2.0" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/12/surviving-roblox-survivor-2-0/" title="Surviving ROBLOX Survivor 2.0" >Surviving ROBLOX Survivor 2.0</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/12/hack-week-sneak-peek-a-few-fascinating-projects/" title="Hack Week Sneak Peek: A Few Fascinating Projects " class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/12/HackWeek20131.png" title="Hack Week Sneak Peek: A Few Fascinating Projects " class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/12/hack-week-sneak-peek-a-few-fascinating-projects/" title="Hack Week Sneak Peek: A Few Fascinating Projects " >Hack Week Sneak Peek: A Few Fascinating Projects </a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/12/the-aftermath-of-the-giftsplosion/" title="The Aftermath of the Giftsplosion" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/12/Giftsplosion-2013.png" title="The Aftermath of the Giftsplosion" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/12/the-aftermath-of-the-giftsplosion/" title="The Aftermath of the Giftsplosion" >The Aftermath of the Giftsplosion</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/" title="Game Universes and the Quest for Massive Scale" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/12/Multiple-Universes.jpg" title="Game Universes and the Quest for Massive Scale" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/12/game-universes-and-the-quest-for-massive-scale/" title="Game Universes and the Quest for Massive Scale" >Game Universes and the Quest for Massive Scale</a></li></ul></div></aside><aside id="text-5" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><h2"><a href="http://blog.roblox.com/blog-mailing-list-signup-form/" ><img style="margin-right:6px;" src="http://blog.roblox.com/wp-content/uploads/2013/11/Email-Subscribe-Ad-F.png" width="117" height="75"></a><a href="http://blog.roblox.com/2013/11/calling-all-artists-fan-art-contest-2-starts-today/" ><img src="http://blog.roblox.com/wp-content/uploads/2013/11/Fan-Art-Ad-F.png" width="117" height="75"></a> </h2>
+
+<h2 style="padding-top:5px;"><a href="http://blog.roblox.com/roblox-hall-of-fame-2013/" ><img src="http://blog.roblox.com/wp-content/uploads/2013/11/HOF2013-Ad-F.png" width="240" height="75"></a> </h2>
+
+</div>
+		</div></aside><aside id="twiget-widget-2" class="widget twiget-widget"><div class="aside twiget-widget"><h3 class="widget-title">ROBLOX Twitter</h3>		<div class="twiget-feed">
+			
+            <ul id="tweet-wrap-twiget-widget-2" class="tweet-wrap">
+            	<li><img src="http://blog.roblox.com/wp-content/plugins/twiget/images/ajax-loader.gif" width="16" height="16" alt="" /> Loading tweets...</li>
+            </ul>
+            
+            <p id="tweet-bio-twiget-widget-2" class="tweet-bio"></p>
+            <p class="twigetfollow">
+            	<a href="https://twitter.com/ROBLOX" class="twitter-follow-button" data-show-count="true" data-width="100%" data-align="right">Follow @ROBLOX</a>
+				<script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if( !d.getElementById(id) ){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+            </p>
+            
+			<script type="text/javascript">
+                jQuery(document).ready(function($) {
+                    var tweetOptions = {
+                            screen_name: 		'ROBLOX',
+                            count: 				8,
+                            include_rts: 		true,
+							exclude_replies: 	true,
+							widget_id:			'twiget-widget-2'
+                    };
+                    $.post( 'http://blog.roblox.com/?twiget-get-tweets=1', tweetOptions, function(data){
+                        TwigetTwitter( data, 'tweet-wrap-twiget-widget-2', 'tweet-bio-twiget-widget-2', {
+						   newwindow:true,profilepic:true,						});
+                    }, 'json');
+                });
+            </script>
+            		</div><!-- .twiget-feed -->
+        </div></aside>        <aside id="categories-3" class="widget widget_categories"><div class="aside widget_categories"><h3 class="widget-title">Categories</h3>		<ul>
+	<li class="cat-item cat-item-28"><a href="http://blog.roblox.com/category/announcements/" title="View all posts filed under Announcements">Announcements</a>
+</li>
+	<li class="cat-item cat-item-2"><a href="http://blog.roblox.com/category/news/tales-from-the-pixel-mines/" title="Discussion of technical issues related to the development of Roblox">Bits and Bytes</a>
+</li>
+	<li class="cat-item cat-item-8"><a href="http://blog.roblox.com/category/news/contests/" title="Announcements, updates, and results of official ROBLOX contests.">Contests</a>
+</li>
+	<li class="cat-item cat-item-5"><a href="http://blog.roblox.com/category/news/deep-alpha/" title="Discussion of features so new they haven&#039;t even made it to alpha status">Deep Alpha</a>
+</li>
+	<li class="cat-item cat-item-3"><a href="http://blog.roblox.com/category/news/design-docs/" title="Discussion relating to Roblox design decisions">Design Docs</a>
+</li>
+	<li class="cat-item cat-item-35"><a href="http://blog.roblox.com/category/education/" title="View all posts filed under Education">Education</a>
+</li>
+	<li class="cat-item cat-item-36"><a href="http://blog.roblox.com/category/gaming/" title="View all posts filed under Gaming">Gaming</a>
+</li>
+	<li class="cat-item cat-item-1"><a href="http://blog.roblox.com/category/news/" title="General Roblox news">News</a>
+</li>
+	<li class="cat-item cat-item-4"><a href="http://blog.roblox.com/category/news/release-notes/" title="Find out what is new in the current release of Roblox">Release Notes</a>
+</li>
+	<li class="cat-item cat-item-6"><a href="http://blog.roblox.com/category/news/reports-from-robloxia/" title="Articles about our players and staff members.">Reports From Robloxia</a>
+</li>
+	<li class="cat-item cat-item-33"><a href="http://blog.roblox.com/category/news/reviews/" title="View all posts filed under Reviews">Reviews</a>
+</li>
+	<li class="cat-item cat-item-34"><a href="http://blog.roblox.com/category/tech/" title="View all posts filed under Tech">Tech</a>
+</li>
+	<li class="cat-item cat-item-14"><a href="http://blog.roblox.com/category/news/tutorials/" title="Videos and articles about how to do almost everything on ROBLOX.">Tutorials</a>
+</li>
+	<li class="cat-item cat-item-21"><a href="http://blog.roblox.com/category/uncategorized/" title="View all posts filed under Uncategorized">Uncategorized</a>
+</li>
+		</ul>
+</div></aside><aside id="linkcat-9" class="widget widget_links"><div class="aside widget_links"><h3 class="widget-title">ROBLOX</h3>
+	<ul class='xoxo blogroll'>
+<li><a href="http://wiki.roblox.com" title="Articles for Lua scripting and building in ROBLOX Studio." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com']);">Building/Scripting Wiki</a></li>
+<li><a href="http://www.facebook.com/roblox" rel="me" title="ROBLOX Facebook Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.facebook.com']);">Facebook</a></li>
+<li><a href="http://google.com/+roblox" rel="me" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://google.com']);">Google+</a></li>
+<li><a href="http://www.roblox.com/Parents.aspx" rel="me" title="The Parent&#8217;s section of the ROBLOX website." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.roblox.com']);">Parents</a></li>
+<li><a href="http://wiki.roblox.com/index.php/Change_Log" rel="me" title="A list of changes in each update of ROBLOX." target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com']);">Product Change Log</a></li>
+<li><a href="http://blog.roblox.com/?feed=rss" rel="me" title="RSS feed of this blog.">RSS Feed</a></li>
+<li><a href="http://www.twitter.com/roblox" rel="me" title="ROBLOX Twitter Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.twitter.com']);">Twitter</a></li>
+<li><a href="http://community.roblox.com/wallpapers" title="ROBLOX wallpapers for your computer desktop." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://community.roblox.com']);">Wallpapers</a></li>
+<li><a href="http://www.youtube.com/roblox" rel="me" title="ROBLOX YouTube Channel" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.youtube.com']);">YouTube</a></li>
+
+	</ul>
+</div></aside>
+<aside id="archives-3" class="widget widget_archive"><div class="aside widget_archive"><h3 class="widget-title">Archives</h3>		<select name="archive-dropdown" onchange='document.location.href=this.options[this.selectedIndex].value;'> <option value="">Select Month</option> 	<option value='http://blog.roblox.com/2013/12/'> December 2013 </option>
+	<option value='http://blog.roblox.com/2013/11/'> November 2013 </option>
+	<option value='http://blog.roblox.com/2013/10/'> October 2013 </option>
+	<option value='http://blog.roblox.com/2013/09/'> September 2013 </option>
+	<option value='http://blog.roblox.com/2013/08/'> August 2013 </option>
+	<option value='http://blog.roblox.com/2013/07/'> July 2013 </option>
+	<option value='http://blog.roblox.com/2013/06/'> June 2013 </option>
+	<option value='http://blog.roblox.com/2013/05/'> May 2013 </option>
+	<option value='http://blog.roblox.com/2013/04/'> April 2013 </option>
+	<option value='http://blog.roblox.com/2013/03/'> March 2013 </option>
+	<option value='http://blog.roblox.com/2013/02/'> February 2013 </option>
+	<option value='http://blog.roblox.com/2013/01/'> January 2013 </option>
+	<option value='http://blog.roblox.com/2012/12/'> December 2012 </option>
+	<option value='http://blog.roblox.com/2012/11/'> November 2012 </option>
+	<option value='http://blog.roblox.com/2012/10/'> October 2012 </option>
+	<option value='http://blog.roblox.com/2012/09/'> September 2012 </option>
+	<option value='http://blog.roblox.com/2012/08/'> August 2012 </option>
+	<option value='http://blog.roblox.com/2012/07/'> July 2012 </option>
+	<option value='http://blog.roblox.com/2012/06/'> June 2012 </option>
+	<option value='http://blog.roblox.com/2012/05/'> May 2012 </option>
+	<option value='http://blog.roblox.com/2012/04/'> April 2012 </option>
+	<option value='http://blog.roblox.com/2012/03/'> March 2012 </option>
+	<option value='http://blog.roblox.com/2012/02/'> February 2012 </option>
+	<option value='http://blog.roblox.com/2012/01/'> January 2012 </option>
+	<option value='http://blog.roblox.com/2011/12/'> December 2011 </option>
+	<option value='http://blog.roblox.com/2011/11/'> November 2011 </option>
+	<option value='http://blog.roblox.com/2011/10/'> October 2011 </option>
+	<option value='http://blog.roblox.com/2011/09/'> September 2011 </option>
+	<option value='http://blog.roblox.com/2011/08/'> August 2011 </option>
+	<option value='http://blog.roblox.com/2011/07/'> July 2011 </option>
+	<option value='http://blog.roblox.com/2011/06/'> June 2011 </option>
+	<option value='http://blog.roblox.com/2011/05/'> May 2011 </option>
+	<option value='http://blog.roblox.com/2011/04/'> April 2011 </option>
+	<option value='http://blog.roblox.com/2011/03/'> March 2011 </option>
+	<option value='http://blog.roblox.com/2011/02/'> February 2011 </option>
+	<option value='http://blog.roblox.com/2011/01/'> January 2011 </option>
+	<option value='http://blog.roblox.com/2010/12/'> December 2010 </option>
+	<option value='http://blog.roblox.com/2010/11/'> November 2010 </option>
+	<option value='http://blog.roblox.com/2010/10/'> October 2010 </option>
+	<option value='http://blog.roblox.com/2010/09/'> September 2010 </option>
+	<option value='http://blog.roblox.com/2010/08/'> August 2010 </option>
+	<option value='http://blog.roblox.com/2010/07/'> July 2010 </option>
+	<option value='http://blog.roblox.com/2010/06/'> June 2010 </option>
+	<option value='http://blog.roblox.com/2010/05/'> May 2010 </option>
+	<option value='http://blog.roblox.com/2010/04/'> April 2010 </option>
+	<option value='http://blog.roblox.com/2010/03/'> March 2010 </option>
+	<option value='http://blog.roblox.com/2010/02/'> February 2010 </option>
+	<option value='http://blog.roblox.com/2010/01/'> January 2010 </option>
+	<option value='http://blog.roblox.com/2009/12/'> December 2009 </option>
+	<option value='http://blog.roblox.com/2009/11/'> November 2009 </option>
+	<option value='http://blog.roblox.com/2009/10/'> October 2009 </option>
+	<option value='http://blog.roblox.com/2009/09/'> September 2009 </option>
+	<option value='http://blog.roblox.com/2009/08/'> August 2009 </option>
+	<option value='http://blog.roblox.com/2009/07/'> July 2009 </option>
+	<option value='http://blog.roblox.com/2009/06/'> June 2009 </option>
+	<option value='http://blog.roblox.com/2009/05/'> May 2009 </option>
+	<option value='http://blog.roblox.com/2009/04/'> April 2009 </option>
+	<option value='http://blog.roblox.com/2009/03/'> March 2009 </option>
+	<option value='http://blog.roblox.com/2009/02/'> February 2009 </option>
+	<option value='http://blog.roblox.com/2009/01/'> January 2009 </option>
+	<option value='http://blog.roblox.com/2008/12/'> December 2008 </option>
+	<option value='http://blog.roblox.com/2008/11/'> November 2008 </option>
+	<option value='http://blog.roblox.com/2008/10/'> October 2008 </option>
+	<option value='http://blog.roblox.com/2008/09/'> September 2008 </option>
+	<option value='http://blog.roblox.com/2008/08/'> August 2008 </option>
+	<option value='http://blog.roblox.com/2008/07/'> July 2008 </option>
+	<option value='http://blog.roblox.com/2008/06/'> June 2008 </option>
+	<option value='http://blog.roblox.com/2008/05/'> May 2008 </option>
+	<option value='http://blog.roblox.com/2008/04/'> April 2008 </option>
+	<option value='http://blog.roblox.com/2008/03/'> March 2008 </option>
+	<option value='http://blog.roblox.com/2008/02/'> February 2008 </option>
+	<option value='http://blog.roblox.com/2008/01/'> January 2008 </option>
+	<option value='http://blog.roblox.com/2007/12/'> December 2007 </option>
+	<option value='http://blog.roblox.com/2007/11/'> November 2007 </option>
+	<option value='http://blog.roblox.com/2007/10/'> October 2007 </option>
+	<option value='http://blog.roblox.com/2007/09/'> September 2007 </option>
+	<option value='http://blog.roblox.com/2007/08/'> August 2007 </option>
+	<option value='http://blog.roblox.com/2007/07/'> July 2007 </option>
+	<option value='http://blog.roblox.com/2007/06/'> June 2007 </option>
+	<option value='http://blog.roblox.com/2007/05/'> May 2007 </option>
+	<option value='http://blog.roblox.com/2007/04/'> April 2007 </option>
+	<option value='http://blog.roblox.com/2007/03/'> March 2007 </option>
+	<option value='http://blog.roblox.com/2007/02/'> February 2007 </option>
+	<option value='http://blog.roblox.com/2007/01/'> January 2007 </option>
+	<option value='http://blog.roblox.com/2006/12/'> December 2006 </option>
+ </select>
+</div></aside>		</div><!-- #secondary .widget-area -->
+		<div class="clearBreak"></div>
+	</div><!-- #main -->
+	<div class="clearBreak"></div>
+</div><!-- #page -->
+	<footer id="colophon" role="contentinfo">
+		<div id="bottomFooter">
+			<div class="inner">
+				
+				
+<div id="supplementary" class="two">
+		<div id="first" class="widget-area" role="complementary">
+		<aside id="text-8" class="widget widget_text">			<div class="textwidget"><p class="logo">
+    	<a href="http://roblox.com">
+      	<span style="font-weight:900;">ROBLOX</span>
+        <span style="font-family:Arial, Helvetica, sans-serif">.com</span>
+      </a>
+    </p></div>
+		</aside>	</div><!-- #first .widget-area -->
+	
+		<div id="second" class="widget-area" role="complementary">
+		<aside id="nav_menu-3" class="widget widget_nav_menu"><div class="menu-main-footer-container"><ul id="menu-main-footer" class="menu"><li id="menu-item-6513" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6513"><a href="http://blog.roblox.com" >Blog Home</a></li>
+<li id="menu-item-8138" class="copyright menu-item menu-item-type-custom menu-item-object-custom menu-item-8138"><a href="http://corp.roblox.com" >©2013 ROBLOX Corporation</a></li>
+</ul></div></aside>	</div><!-- #second .widget-area -->
+	
+	</div><!-- #supplementary -->	
+				<div id="site-generator">
+										
+				</div>
+			</div>
+		</div>
+	</footer><!-- #colophon -->
+
+
+<!-- Lightbox Plus ColorBox v2.6/1.3.32 - 2013.01.24 - Message: 0-->
+<script type="text/javascript">
+jQuery(document).ready(function($){
+  $("a[rel*=lightbox]").colorbox({speed:200,initialWidth:"300",initialHeight:"100",maxWidth:"100%",maxHeight:"100%",opacity:0.8,current:"(current) {current} (total) {total}",previous:"",next:"",close:"",scrolling:false,top:false,right:false});
+});
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/lightbox-plus/js/jquery.colorbox.1.3.32.js?ver=1.3.32'></script>
+
+</body>
+</html>

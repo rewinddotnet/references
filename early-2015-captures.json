@@ -1,0 +1,216 @@
+{
+  "label": "Early-2015 (February 28, 2015) source set",
+  "anchor": "2015-02-28",
+  "window": {
+    "from": "2015-01-01",
+    "through": "2015-03-05"
+  },
+  "captures": [
+    {
+      "family": "games",
+      "key": "games",
+      "stamp": "20150228010335",
+      "url": "http://www.roblox.com:80/games"
+    },
+    {
+      "family": "catalog",
+      "key": "catalog-landing",
+      "stamp": "20150228010237",
+      "url": "http://www.roblox.com:80/catalog/"
+    },
+    {
+      "family": "catalog",
+      "key": "catalog-browse",
+      "stamp": "20150228010242",
+      "url": "http://www.roblox.com:80/catalog/browse.aspx?CatalogContext=1&CurrencyType=0&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&PageNumber=10&IncludeNotForSale=false&LegendExpanded=true&Category=0"
+    },
+    {
+      "family": "catalog-item",
+      "key": "catalog-item-fedora",
+      "stamp": "20150226211119",
+      "url": "http://www.roblox.com/The-Classic-ROBLOX-Fedora-item?id=1029025"
+    },
+    {
+      "family": "catalog-item",
+      "key": "catalog-item-any",
+      "stamp": "20150228005959",
+      "url": "http://www.roblox.com:80/Robloxian-2-0-item?id=27112438"
+    },
+    {
+      "family": "game-detail",
+      "key": "game-pizza",
+      "stamp": "20150228101148",
+      "url": "http://www.roblox.com:80/Work-at-a-Pizza-Place-place?id=192800"
+    },
+    {
+      "family": "profiles",
+      "key": "profile-1",
+      "stamp": "20150228010111",
+      "url": "http://www.roblox.com:80/User.aspx?ID=1"
+    },
+    {
+      "family": "groups",
+      "key": "group",
+      "stamp": "20150228005640",
+      "url": "http://www.roblox.com:80/Groups/group.aspx?gid=1137607"
+    },
+    {
+      "family": "groups",
+      "key": "group-search",
+      "stamp": "20150228042806",
+      "url": "http://www.roblox.com:80/Groups/Search.aspx"
+    },
+    {
+      "family": "forums",
+      "key": "forum-index",
+      "stamp": "20150228005503",
+      "url": "http://www.roblox.com:80/Forum/Default.aspx"
+    },
+    {
+      "family": "forums",
+      "key": "forum-board",
+      "stamp": "20150228005508",
+      "url": "http://www.roblox.com:80/Forum/ShowForum.aspx?ForumID=33"
+    },
+    {
+      "family": "forums",
+      "key": "forum-thread",
+      "stamp": "20150227215829",
+      "url": "http://www.roblox.com/Forum/ShowPost.aspx?PostID=37595639"
+    },
+    {
+      "family": "forums",
+      "key": "forum-search",
+      "stamp": "20150227190447",
+      "url": "http://www.roblox.com:80/Forum/Search/default.aspx"
+    },
+    {
+      "family": "badges",
+      "key": "badges",
+      "stamp": "20150228184340",
+      "url": "http://www.roblox.com:80/Badges.aspx"
+    },
+    {
+      "family": "friends",
+      "key": "friends",
+      "stamp": "20150228044918",
+      "url": "http://www.roblox.com:80/Friends.aspx?UserID=54023534"
+    },
+    {
+      "family": "auth-2015",
+      "key": "login",
+      "stamp": "20150303015140",
+      "url": "https://www.roblox.com/NewLogin"
+    },
+    {
+      "family": "auth-2015",
+      "key": "register",
+      "stamp": "20150228005402",
+      "url": "http://www.roblox.com:80/"
+    },
+    {
+      "family": "membership",
+      "key": "builders-club",
+      "stamp": "20150124014725",
+      "url": "https://www.roblox.com/Upgrades/BuildersClubMemberships.aspx"
+    },
+    {
+      "family": "site-pages",
+      "key": "terms",
+      "stamp": "20150302005614",
+      "url": "http://www.roblox.com:80/info/terms-of-service"
+    },
+    {
+      "family": "site-pages",
+      "key": "privacy",
+      "stamp": "20150227011046",
+      "url": "http://www.roblox.com:80/Info/Privacy.aspx"
+    },
+    {
+      "family": "contests",
+      "key": "contests",
+      "stamp": "20150205041053",
+      "url": "http://www.roblox.com:80/Contests/History.aspx"
+    },
+    {
+      "family": "site-pages",
+      "key": "corp-about",
+      "stamp": "20150226105900",
+      "url": "http://corp.roblox.com:80/"
+    },
+    {
+      "family": "site-pages",
+      "key": "blog",
+      "stamp": "20150228005352",
+      "url": "http://blog.roblox.com:80/"
+    },
+    {
+      "family": "develop",
+      "key": "develop",
+      "stamp": "20150228010302",
+      "url": "http://www.roblox.com:80/develop"
+    },
+    {
+      "family": "people",
+      "key": "people-search",
+      "stamp": "20150207063233",
+      "url": "http://www.roblox.com:80/users/search?"
+    },
+    {
+      "family": "money",
+      "key": "buy-robux",
+      "stamp": "20150418182321",
+      "url": "https://www.roblox.com/upgrades/robux",
+      "note": "Nearest older-style Buy ROBUX page: the February 7 request is a 301 to an uncaptured page, and the page stays older-style until June."
+    },
+    {
+      "family": "game-detail",
+      "key": "leaderboard-players",
+      "stamp": "20150115001750",
+      "url": "http://www.roblox.com/leaderboards/get-game-entries?targetType=0&timeFilter=1&start=0&max=20&currentRank=1&previousPoints=-1&distributorTargetId=47545",
+      "note": "Work at a Pizza Place Players/Past Week rows the February page requested (universe 47545)."
+    },
+    {
+      "family": "game-detail",
+      "key": "leaderboard-clans",
+      "stamp": "20150303205818",
+      "url": "http://www.roblox.com/leaderboards/get-game-entries?targetType=1&timeFilter=3&start=0&max=20&currentRank=1&previousPoints=-1&distributorTargetId=47545",
+      "note": "Clans/All Time rows for the same universe."
+    },
+    {
+      "family": "game-detail",
+      "key": "leaderboard-empty",
+      "stamp": "20150303205705",
+      "url": "http://www.roblox.com/leaderboards/get-game-entries?targetType=0&timeFilter=0&start=0&max=20&currentRank=1&previousPoints=-1&distributorTargetId=47545",
+      "note": "An empty (page-size 0) response."
+    },
+    {
+      "family": "game-detail",
+      "key": "leaderboard-thousands",
+      "stamp": "20150224202718",
+      "url": "http://www.roblox.com/leaderboards/get-game-entries?targetType=0&timeFilter=1&start=0&max=20&currentRank=1&previousPoints=-1&distributorTargetId=16600266",
+      "note": "Point formatting below and above 10,000."
+    },
+    {
+      "family": "games",
+      "key": "games-cards",
+      "stamp": "20150218204654",
+      "url": "http://www.roblox.com/games/moreresultscached?SortFilter=0&TimeFilter=0&GenreID=1&GameFilter=1&MinBCLevel=0&StartRows=0&MaxRows=12&IsUserLoggedIn=false&NumberOfRowsToOccupy=1&NumberOfColumns=4&IsInHorizontalScrollMode=true&DeviceTypeId=1&AdSpan=0&AdAlignment=0",
+      "note": "Popular list cards the February Games page appended (February 18, 2015)."
+    },
+    {
+      "family": "games",
+      "key": "games-search-cards",
+      "stamp": "20150209161437",
+      "url": "https://www.roblox.com/games/moreresultscached?StartRows=0&MaxRows=40&IsUserLoggedIn=false&NumberOfColumns=0&IsInHorizontalScrollMode=false&DeviceTypeId=1&Keyword=Who+Killed+Baymax%3F+%5BObby%5D&adSpan=-8&adAlignment=0",
+      "note": "Search results cards (February 9, 2015): the same card in the single-list view."
+    },
+    {
+      "family": "money",
+      "key": "buy-robux-october",
+      "stamp": "20141017150728",
+      "url": "https://www.roblox.com/upgrades/robux",
+      "note": "October 17, 2014 capture of the same older Buy ROBUX page, bracketing February with the April 18 donor."
+    }
+  ]
+}

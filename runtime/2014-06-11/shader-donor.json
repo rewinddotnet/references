@@ -1,0 +1,24 @@
+{
+  "purpose": "Why the 0.154.0.47383 Player (June 11, 2014) runs with the June 4, 2014 Studio package's shader pack instead of its May 7, 2014 Player donor's. Evidence only.",
+  "recorded": "2026-11-02",
+  "finding": "With the May 7, 2014 Player package's shaders (0.149.0.46203, version-187659e292024b9d-shaders.zip) the 0.154 Player draws its sky and GUIs but no parts or characters, as host and as joining client. With the June 4, 2014 Studio package's shaders (0.153.0.47177, version-4b4538e707444292-shaders.zip) the same Player, scene and camera draw the baseplate, parts and characters. 0.154 renders with ROBLOX's own GfxCore D3D9 renderer from the precompiled shaders_d3d9.pack and shaders.json; the May 7 pack predates the part shaders 0.154 expects. Both packages are disclosed donors with their real dates; the June 4 one is a week before 0.154 and of the same renderer generation, the nearer and only working choice. No June 11 shader pack survives.",
+  "test": "A hooked 0.154 Player (tools/host-2014) ran a -j script that builds a baseplate and two parts and points a scriptable camera at them; the back buffer was read with the hook. Only the shaders directory differed between the runs.",
+  "packs": {
+    "may7Player": {
+      "package": "version-187659e292024b9d-shaders.zip",
+      "shaders.json": "e701f4495e13a128f87c34f37b681e12daf2d203c9db9530a9ba016c37e768ba",
+      "shaders_d3d9.pack": "9e2778ef9fde67e1fa85c72ce0aae85d65469cefe66387934523eaf6d288d611",
+      "result": "sky and GUIs only"
+    },
+    "june4Studio": {
+      "package": "version-4b4538e707444292-shaders.zip",
+      "shaders.json": "42ee446976dce8115c7a514c77dca1094abc4a3feb69b548cf7a36637c89436f",
+      "shaders_d3d9.pack": "df7c5cb3888c6313d29ca66493e52de0be6a0fe89b8d20552e53d9845120dea4",
+      "shaders_glsl.pack": "e5ec1e8c6d6c81bb1ead19326cc409c8b4b7122f6b7b066bbf81debc6ad79b1e",
+      "shaders_glsles.pack": "209bef813571f630e77f6af027b59fe57189f92e8a7f52a1623f5a0fe11910da",
+      "result": "baseplate, parts and characters drawn"
+    }
+  },
+  "screenshots": "work/proof-2014/shaders-may7-player-pack.png and shaders-june4-studio-pack.png (not committed)",
+  "startup": "The 38 s start was not shader compilation: the pack is precompiled. Sampling the busy thread showed pdh.dll and perfproc.dll collecting performance counters for every process on the machine (about 30 s with this machine's process count), the cost tools/pdh-filter already removes for RCC 0.206. With that shim beside the Player, a start takes 3 to 7 s."
+}

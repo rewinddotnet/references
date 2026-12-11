@@ -1,0 +1,35 @@
+/* Composed reference, not a recovered stylesheet. The January 30, 2015
+   recording (2Y2VpdDCGto-582.png, manifest.json here) measures the empty
+   Trade Items header at 95, 96, 174, 333 and 92 CSS px (0.941 recorded px per
+   CSS px, about +-1.5px). These widths reproduce those columns with the
+   2013 donor's padding and borders; layered after the 2013 donor CSS. */
+#TradeItems_tab .Date {
+  width: 85px;
+}
+#TradeItems_tab th.Date {
+  width: 84px;
+}
+#TradeItems_tab .Expires {
+  width: 86px;
+}
+#TradeItems_tab th.Expires {
+  width: 85px;
+}
+#TradeItems_tab .TradePartner {
+  width: 164px;
+}
+#TradeItems_tab th.TradePartner {
+  width: 163px;
+}
+#TradeItems_tab .Status {
+  width: 323px;
+}
+#TradeItems_tab th.Status {
+  width: 322px;
+}
+#TradeItems_tab .Action {
+  width: 82px;
+}
+#TradeItems_tab th.Action {
+  width: 81px;
+}

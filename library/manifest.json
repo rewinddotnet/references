@@ -1,0 +1,106 @@
+{
+  "2015F-upper-video": {
+    "scope": "Unobscured authenticated Models and Audio Library upper controls from a video published February 2, 2015 Pacific / February 3 UTC; in-window anatomy and visible-copy evidence, not exact CSS geometry",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=t_hKusaAxoE",
+      "id": "t_hKusaAxoE",
+      "title": "How To Get An Audio On Roblox",
+      "publishedAt": "2015-02-02T19:56:36-08:00",
+      "publishedAtUtc": "2015-02-03T03:56:36Z",
+      "uploadDate": "2015-02-02T19:56:36-08:00",
+      "watchRetrievedAt": "2026-10-13T06:52:16.055Z",
+      "watchStatus": 200,
+      "metadataDurationSeconds": 139,
+      "dateBasis": "The preserved current original watch response supplies matching microformat.playerMicroformatRenderer.publishDate and uploadDate. Both accepted frames show Windows taskbar date 2/2/2015, corroborating the publication day. The original system clock, timezone, exposure time and subsequent video edit history are not independently certified."
+    },
+    "frames": [
+      {
+        "file": "t_hKusaAxoE-78.png",
+        "requestedTime": 78,
+        "currentTime": 78.225333,
+        "mediaTime": 78.233333,
+        "videoWidth": 1280,
+        "videoHeight": 708,
+        "duration": 138.621,
+        "readyState": 4,
+        "seeking": false,
+        "error": null,
+        "capturedAt": "2026-10-13T06:58:49.880Z",
+        "source": "https://www.youtube.com/watch?v=t_hKusaAxoE&t=78s",
+        "viewport": [
+          1600,
+          900
+        ],
+        "nativeDecodedDimensions": [
+          1280,
+          708
+        ],
+        "displayedPngDimensions": [
+          1112,
+          615
+        ]
+      },
+      {
+        "file": "t_hKusaAxoE-106.png",
+        "requestedTime": 106,
+        "currentTime": 106.230345,
+        "mediaTime": 106.233333,
+        "videoWidth": 1280,
+        "videoHeight": 708,
+        "duration": 138.621,
+        "readyState": 4,
+        "seeking": false,
+        "error": null,
+        "capturedAt": "2026-10-13T07:04:09.543Z",
+        "source": "https://www.youtube.com/watch?v=t_hKusaAxoE&t=106s",
+        "viewport": [
+          1600,
+          900
+        ],
+        "nativeDecodedDimensions": [
+          1280,
+          708
+        ],
+        "displayedPngDimensions": [
+          1112,
+          615
+        ]
+      }
+    ],
+    "captureMethod": "Disposable headless Edge through Puppeteer loads the public YouTube source, verifies the expected video id and approximately 139-second duration, seeks if startup playback passes the requested window, and waits for requestVideoFrameCallback before pausing. Its actual currentTime and mediaTime are recorded separately from the requested 78- and 106-second starts. Screenshots capture the video element at its displayed player size; they are derived PNGs, not original video files or original browser screenshots.",
+    "observations": [
+      "At decoded mediaTime 78.233333 seconds, the original Chrome address visibly starts www.roblox.com/develop/library?CatalogContext=Develop…. My Creations, Library and Developer Exchange tabs precede a search textbox, Models category dropdown and Search button.",
+      "The Models view has a left list in the order Models, Decals, Audio, Plugins. Its MODELS breadcrumb, Showing 1 - 42 of 5,586,419 results caption, Sort by: Relevance control and six cards per row are visible.",
+      "Filters begins directly with Genre, All Genres and the checklist, including Building, Horror, Town and City, Military, Comedy, Medieval, Adventure, Sci-Fi, Naval and FPS in that visible order. No additional Category filter is visible between Filters and Genre.",
+      "At decoded mediaTime 106.233333 seconds, the original address visibly includes CatalogContext=2 and Category=9. The selected Audio view still shows the three Develop tabs, upper search/category dropdown/Search controls and left category list. Its breadcrumb is AUDIO, results caption is Showing 1 - 42 of 39,636 results, and sort remains Relevance.",
+      "The Audio frame follows category navigation from the Develop Library tab. It witnesses that transition’s retained shell even though the URL now says CatalogContext=2; it does not establish the layout of a fresh header-search request or a manual reload of that URL.",
+      "The accepted frames are unobscured. Most other intervals have an external Notepad window covering the website; those intervals are excluded from anatomy and copy claims. A separate capture at 108 seconds is covered and is not preserved here."
+    ],
+    "comparisonWithImplementation": [
+      "The maintained Library’s DevelopOnly presentation agrees with the witnessed tab names, search/category/Search ordering, four category labels/order, 42-result count format, Relevance default, six-card rows and visible genre sequence.",
+      "The current presentation assumes every CatalogContext=2 request omits Develop tabs and the upper search bar and adds a separate Category filter. The Audio transition is an explicit counterexample to treating that assumption as universal historical behavior. The fresh-request versus retained-client-shell distinction remains unresolved; no UI change is made from this evidence alone."
+    ],
+    "limits": [
+      "No original authenticated Library HTML/CSS response is recovered. Publication date and matching visible taskbar date do not independently certify an unedited original recording.",
+      "The video includes original Chrome browser chrome, Windows taskbar and a Bandicam watermark. Browser zoom, original viewport and extension absence are unknown. Only the depicted Library regions and captions are accepted; unrelated frame/navigation differences are excluded.",
+      "The delivered decoded stream is 1280 × 708. The displayed PNG dimensions describe the current player image, including scaling and clipping, not a mapping to original website CSS pixels. Exact font, color, dimensions, spacing, hover and responsive behavior are not established.",
+      "No empty-result message, unavailable-result query state, complete sort-menu options, aggregation or currency menu, lower creator/currency filters, pager behavior, fresh CatalogContext=2 response or reload behavior is established.",
+      "User identity, balances, asset names, thumbnail artwork, result counts, the Content Deleted card, advertisements and captured system information are source content only, never application fixtures or target render failures.",
+      "The preserved raw watch response includes scripts for provenance only. It remains inert and is not executed or served as application content."
+    ],
+    "sources": [
+      {
+        "file": "t_hKusaAxoE-78.png",
+        "width": 1112,
+        "height": 615,
+        "role": "Derived screenshot of a paused decoded video frame at displayed player size; unchanged after capture"
+      },
+      {
+        "file": "t_hKusaAxoE-106.png",
+        "width": 1112,
+        "height": 615,
+        "role": "Derived screenshot of a paused decoded video frame at displayed player size; unchanged after capture"
+      }
+    ]
+  }
+}

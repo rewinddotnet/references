@@ -1,0 +1,40 @@
+{
+  "purpose": "Whether the June 4, 2014 Studio shader pack that the 0.154.0.47383 Player (June 11, 2014) runs with matches what ROBLOX shipped around June 11. Compares it with the next surviving pack, Studio 0.155.0.47629 (June 19, 2014). Evidence only.",
+  "recorded": "2026-11-02",
+  "source": {
+    "item": "https://archive.org/details/roblox_studio_version-dbffb174c8c64119_completeclientarchive",
+    "file": "version-dbffb174c8c64119.zip",
+    "md5": "e3534f046a254135681b42ab1d686f13",
+    "deployed": "6/19/2014 12:01:45 AM, Studio version-dbffb174c8c64119 (setup.roblox.com DeployHistory)",
+    "studioExecutable": {
+      "file": "RobloxStudioBeta.exe",
+      "fileVersion": "0, 155, 0, 47629",
+      "authenticode": "Valid: CN=ROBLOX Corporation (VeriSign Class 3 Code Signing 2010 CA), timestamped by Symantec Time Stamping Services Signer - G4. Checked with Get-AuthenticodeSignature; not run."
+    },
+    "note": "Downloaded only to read its shader pack and check the executable's signature; nothing in it was run, and the copy was deleted afterwards."
+  },
+  "packs": {
+    "shaders.json": {
+      "june4": "42ee446976dce8115c7a514c77dca1094abc4a3feb69b548cf7a36637c89436f",
+      "june19": "42ee446976dce8115c7a514c77dca1094abc4a3feb69b548cf7a36637c89436f",
+      "same": true
+    },
+    "shaders_d3d9.pack": {
+      "june4": "df7c5cb3888c6313d29ca66493e52de0be6a0fe89b8d20552e53d9845120dea4",
+      "june19": "5e0d9bd3b1591a13239e996577cf18671c0da632c6dd1832d32f32cc9ca20ea6",
+      "differingEntries": ["SkyFS", "SkyVS"]
+    },
+    "shaders_glsl.pack": {
+      "june4": "e5ec1e8c6d6c81bb1ead19326cc409c8b4b7122f6b7b066bbf81debc6ad79b1e",
+      "june19": "bd98b02e439024eec256bc16c05befdc4e323d948ac3ef070105ab6fdf2a815f",
+      "differingEntries": ["SkyFS", "SkyVS"]
+    },
+    "shaders_glsles.pack": {
+      "june4": "209bef813571f630e77f6af027b59fe57189f92e8a7f52a1623f5a0fe11910da",
+      "june19": "0acecc72bc143fb5a6749009718dd0a8f348d9c442fe461c2ce9a4db931ea24",
+      "differingEntries": ["SkyFS", "SkyVS"]
+    }
+  },
+  "finding": "Not byte-identical. Each pack has the same size and entry table (100 D3D9, 100 GLSL, 69 GLSL ES entries); 98 of the 100 D3D9 shaders are byte-identical between June 4 and June 19. Only the sky shaders differ: SkyFS and SkyVS carry new content hashes, and in the D3D9 pack the only changed shader bytes are one 4-byte constant in SkyVS at file offset 0x2b5e8 (0x39c22e45, about 0.000370, on June 4; 0x3a1a33cd, about 0.000588, on June 19). So every part, character, lighting and GUI shader 0.154 uses was the same on June 4 and June 19 and therefore, very probably, on June 11; for the sky, June 11 had one of the two constants and which one is unknown.",
+  "decision": "Rewind keeps the June 4 pack (the older donor of the same generation). It differs from June 19's only in the sky shaders; transparent renders draw the sky only as their white and black matte backdrops."
+}

@@ -1,0 +1,7 @@
+/* The October 2013 donor's final unqualified a rule colors non-links blue.
+   February 28, 2015 main CSS uses a:link,a:visited,a:active {color:#0055B3}
+   and leaves anchors without href at inherited text color. Restore that
+   in-window behavior only in the measured currency controls. Original source:
+   references/profiles/2015F/profile-1-style-0.source.css. */
+.FooterPager a:not([href]) { color: inherit; }
+.FooterPager a[href], .action a[href] { color: #0055b3; }

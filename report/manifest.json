@@ -1,0 +1,47 @@
+{
+  "2014D-abuse-report": {
+    "purpose": "The signed-in AbuseReport page (www.roblox.com/AbuseReport/message?ID=...&RedirectUrl=...) as reached from a private message, measured for src/lib/eras/2015/pages/report.svelte, static/archive/2015/report-reconstruction.css and the shared Subject list in src/lib/moderation/report-reasons.ts. Evidence only; usernames and the recorded message and comment are not served.",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=-2l_f9C0c6g",
+      "title": "ROBLOX: LoneRapper is a scammer.",
+      "channel": "Scammer Hunters",
+      "publicationUtc": "2014-12-17T04:13:46Z",
+      "dateClassification": "Inside the window: the recorded taskbar reads 11:08 PM 12/16/2014 and the video was published December 16, 2014 Pacific. Screencast-O-Matic recording of Chrome on Windows 7, a 1366px screen delivered at 1280x720.",
+      "stream": {
+        "format": "136 (H.264 1280x720)",
+        "retrieved": "2026-10-21"
+      },
+      "foundBy": "Pointed out by the round-6 My Groups agent."
+    },
+    "records": [
+      {
+        "file": "abuse-report-84.png",
+        "classification": "Frame decoded with ffmpeg at 84 s.",
+        "shows": "Report Abuse; Tell us how you think <sender> is breaking the rules of ROBLOX. over a light rule; Subject: Account Theft - Phishing, Hacking, Trading; Comment: with a textarea; a green Report Abuse button; bold Not sure if the thing you are trying to report is really against the rules? / Some of the basic rules of ROBLOX include the following:, four gray bullets and See all rules. No Cancel control and no copy of the reported message."
+      },
+      {
+        "file": "abuse-report-subjects-79.5.png",
+        "classification": "Frame decoded at 79.5 s.",
+        "shows": "The opened Subject list: Please select a category, Inappropriate Language - Profanity & Adult Content, Asking for or Giving Private Information, Bullying, Harassment, Hate Speech, Dating, Exploiting, Cheating, Scamming, Account Theft - Phishing, Hacking, Trading, Inappropriate Content - Place, Image, Model, Real Life Threats & Suicide Threats, Other rule violation."
+      }
+    ],
+    "scale": "1280 recorded px for a 1366px screen: 0.937 per CSS px; the 40px header measures 37.5 recorded px and the 970px column 908. Compression leaves about ±1.5 CSS px.",
+    "measurements": [
+      "Report Abuse: 173 CSS px of ink (Source Sans Pro 700 32px with -1px letter-spacing: 177), 24px into the column, its ink top 27px under the header.",
+      "The question: 566px first line (400 30px, -1px: 564) on a 39.5px pitch, 190px into the column; the rule 600px wide (#dfdfdf, compression-approximate) 33px under the second line's ink top.",
+      "Labels Subject: and Comment: (600 14px, 49.6px for Subject:) end 290px into the column; the select (420 x 20) and the textarea (427 x 81) start at 300px; the select's top 27px under the rule, the textarea 39px under the select's top.",
+      "Report Abuse button: 140 x 33 CSS px, the style guide's green .btn-medium (20px text), 16px under the textarea.",
+      "Rules: bold 14px lines (433.8px for the first) on a 24.5px pitch, 50px under the button, at the question's left edge; gray 14px bullets on a 23.5px pitch, text 60px in; See all rules. 35px under the last bullet."
+    ],
+    "decisions": [
+      "Rewind's 2015 report page follows this layout and copy: the reported content's copy and the Cancel link are removed; Reason/Comments become Subject/Comment; Submit becomes Report Abuse.",
+      "The Subject list replaces Rewind's four reasons in every era, and the report action accepts only its keys; a missing category answers Please select a category. (Rewind wording).",
+      "The heading names the subject's author or creator (a group's name for what a group owns, the person for a profile or chat). The recording only shows a message sender; other subjects follow the same template. A party chat, which has no single owner, reads Tell us how this is breaking the rules of ROBLOX. (Rewind wording).",
+      "See all rules. opens Rewind's Terms page; the original destination is not visible. The sent state keeps Rewind's confirmation, which no recording shows."
+    ],
+    "limits": [
+      "No server HTML or CSS of AbuseReport survives in the window; the gray textured page background around the white column belongs to the site frame and is not changed here.",
+      "Fonts and positions are measured from one compressed recording; colors are approximate."
+    ]
+  }
+}

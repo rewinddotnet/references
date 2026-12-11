@@ -1,0 +1,36 @@
+HTTP/1.1 302 Found
+Server: nginx
+Date: Wed, 28 Oct 2026 23:18:57 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 136
+Connection: keep-alive
+x-archive-orig-cache-control: private
+location: /web/20150118172506id_/http://www.roblox.com/Login/Default.aspx
+x-archive-orig-set-cookie: RBXSource=rbx_acquisition_time=1/18/2015 11:25:07 AM&rbx_acquisition_referrer=&rbx_medium=Direct&rbx_source=&rbx_campaign=&rbx_adgroup=&rbx_keyword=&rbx_matchtype=&rbx_send_info=0; expires=Tue, 17-Feb-2015 17:25:07 GMT; path=/
+x-archive-orig-set-cookie: RBXViralAcquisition=time=1/18/2015 11:25:07 AM&referrer=&originatingsite=; expires=Tue, 17-Feb-2015 17:25:07 GMT; path=/
+x-archive-orig-p3p: CP="CAO DSP COR CURa ADMa DEVa OUR IND PHY ONL UNI COM NAV INT DEM PRE"
+x-archive-orig-date: Sun, 18 Jan 2015 17:25:07 GMT
+x-archive-orig-connection: close
+x-archive-orig-content-length: 136
+cache-control: max-age=1800
+memento-datetime: Sun, 18 Jan 2015 17:25:06 GMT
+link: <http://www.roblox.com/Membership/NotApproved.aspx?ID=13167439>; rel="original", <https://web.archive.org/web/timemap/link/http://www.roblox.com/Membership/NotApproved.aspx?ID=13167439>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/http://www.roblox.com/Membership/NotApproved.aspx?ID=13167439>; rel="timegate"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: liveweb-20150118191836/live-20150118164140-wwwb-app2.us.archive.org.warc.gz
+server-timing: captures_list;dur=0.552642, exclusion.robots;dur=0.051962, exclusion.robots.policy;dur=0.042523, esindex;dur=0.007749, cdx.remote;dur=18.824920, LoadShardBlock;dur=204.938321, PetaboxLoader3.resolve;dur=768.895541, PetaboxLoader3.datanode;dur=147.917972, load_resource;dur=770.661499
+x-app-server: wwwb-app246-dc8
+x-ts: 302
+x-tr: 1015
+server-timing: TR;dur=0,Tw;dur=0,Tc;dur=0
+set-cookie: wb-p-SERVER=wwwb-app246; path=/
+X-location: All
+X-AS: 5650
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+Server-Timing: MISS
+X-NID: FRONTIER-FRTR
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 0
+

@@ -1,0 +1,122 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head><title>
+	ROBLOX Login
+</title>
+<link rel='stylesheet' href='/CSS/Base/CSS/FetchCSS?path=reset___90041b2af2fb6b9b7864ee66001ba812_m.css' />
+
+<link rel='stylesheet' href='/CSS/Base/CSS/FetchCSS?path=main___67b87d83dbbb8c15045b82cb59da6d20_m.css' />
+<script type='text/javascript' src='//ajax.aspnetcdn.com/ajax/jQuery/jquery-1.7.2.min.js'></script>
+<script type='text/javascript'>window.jQuery || document.write("<script type='text/javascript' src='/js/jquery/jquery-1.7.2.min.js'><\/script>")</script>
+<script type='text/javascript' src='//ajax.aspnetcdn.com/ajax/4.0/1/MicrosoftAjax.js'></script>
+<script type='text/javascript'>window.Sys || document.write("<script type='text/javascript' src='/js/Microsoft/MicrosoftAjax.js'><\/script>")</script>
+
+<script type='text/javascript' src='https://s3.amazonaws.com/js.roblox.com/a72480a0d71fe1d44796dea8d7a29b7f.js'></script>
+
+    <style>
+        html 
+        {
+            background-color: #E1E1E1;
+        }
+    </style>
+</head>
+<body style="background: #E1E1E1;" data-parent-url="" data-captchaon="false" data-clientipaddress="207.241.226.219" data-redirecttohttp ="true">
+ <div id="NotLoggedInPanel">
+	<form name="FacebookLoginForm" method="post" action="/Login/iFrameLogin.aspx?loginRedirect=True&amp;amp;parentUrl=http%3a%2f%2fwww.roblox.com%2fGroups%2fgroup.aspx%3fgid%3d1059487" id="FacebookLoginForm">
+<div>
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMjA5OTM1NzI4OQ9kFgICAQ9kFgICARAWAh4GYWN0aW9uBXovTG9naW4vaUZyYW1lTG9naW4uYXNweD9sb2dpblJlZGlyZWN0PVRydWUmYW1wO3BhcmVudFVybD1odHRwJTNhJTJmJTJmd3d3LnJvYmxveC5jb20lMmZHcm91cHMlMmZncm91cC5hc3B4JTNmZ2lkJTNkMTA1OTQ4N2RkZB9JjZN4EO5MrfywYVhK7yUaFkfS" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['FacebookLoginForm'];
+if (!theForm) {
+    theForm = document.FacebookLoginForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+
+<script src="/ScriptResource.axd?d=7Y4kqeyfuATTZTtgPEk__NYjKeIFaAJAe6lQasunkOM_4hgEY2DM3G4gL67J1vT1jXHdAVaUrWO4TtLeAQM0U6D23tP59mcdyNa-o12aKMPNRs_aG7xzrV-3zVnnh6S4uvh-kOPqHyfC_zXbsJPvNDDWFlwj1qonZuSuhHrc1UpCnRSmlWud3NIH8AGCdff-XrB2RiV8_MzImfk6bH8hkoLOAcP1iw8FEXnjaFpWgN2E7pApYO8HGyJJ99x0Y3C8Dq_OnQ-ALFIz4g6rCuk9-kSUawc1" type="text/javascript"></script>
+<script src="../Services/Secure/LoginService.asmx/js" type="text/javascript"></script>
+<div>
+
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEWAwLGi/z8BwKvruq2CALSxeCRD6OHlEjImOqJdCQRpji7afdEmWLO" />
+</div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ScriptManager', 'FacebookLoginForm', [], [], [], 90, '');
+//]]>
+</script>
+
+        <div id="LoginForm">
+            <div class="newLogin" id="newLoginContainer">                
+                <div class="UserNameDiv">
+                    <label class="form-label"  for="UserName">Username</label>
+                    <br /><input name="UserName" type="text" id="UserName" class="text-box text-box-medium LoginFormInput" name="UserName" style="width: 144px;" />
+                </div>
+                <div class="PasswordDiv">
+                    <label class="form-label" for="Password">Password</label>
+                    <br /><input name="Password" type="password" id="Password" class="text-box text-box-medium LoginFormInput" style="width:152px;" />
+                </div>
+				<div style="clear:both"></div>
+                <div id="iFrameCaptchaControl">
+                    
+                </div>
+				<div id="ErrorMessage" style="color:Red"></div>
+                <div class="LoginFormFieldSet">
+					<span id="NotAMemberLink" class="footnote" style="position: absolute;top: 50%;margin-top: -8px;">
+						Not a member?
+						<a href="/Login/Signup.aspx" target="_top">Sign up!</a>
+					</span>
+                    <span id="ForgotPasswordLink" class="footnote" style="display: none;position: absolute;top: 50%;margin-top: -8px;">
+					    <a href="ResetPasswordRequest.aspx" target="_top">Forgot your password?</a>
+                    </span>
+                    <a class="btn-small btn-neutral" id="LoginButton" tabindex="4" style="float:right; margin-top:8px;">Login</a>
+					
+					<span id="LoggingInStatus" style="display: none; position: absolute; right: 8px;margin-top: -11px;top: 50%;">
+						<img src="https://s3.amazonaws.com/images.roblox.com/6ec6fa292c1dcdb130dcf316ac050719.gif" style="margin-right: 5px;width: 20px;height: 20px;" alt="" />
+						<span style="top: -5px;position: absolute;position: relative;">Logging in...</span>
+					</span>
+                </div>
+				<div id="SocialNetworkSignIn">
+					<div id="fb-root"></div>
+					 
+					<div id="facebookSignIn">
+						<a class="facebook-login"  href="/Facebook/SignIn?returnTo=" target="_top" ref="form-facebook">
+  	                        <span class="left"></span>
+                            <span class="middle">Login with Facebook<span>Login with Facebook</span></span>
+                            <span class="right"></span>
+	                    </a>
+					</div>
+					
+				</div>
+            </div>
+        </div>
+    </form>
+  </div>
+	<script type="text/javascript">
+	    $(function () {
+	        Roblox.iFrameLogin.Resources = {
+	            //<sl:translate>
+	            invalidCaptchaEntry: 'Invalid Captcha entry'
+	            //</sl:translate>
+	        };
+	        Roblox.iFrameLogin.init();
+	    });
+	</script>
+</body>
+</html>

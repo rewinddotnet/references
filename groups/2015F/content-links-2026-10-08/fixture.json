@@ -1,0 +1,22 @@
+{
+  "name": "Content Links Reference",
+  "text": "Guide: https://www.roblox.com/Forum/ShowPost.aspx?PostID=155533557\nWiki: wiki.roblox.com/Help\nLiteral <b>notes</b> & https://example.invalid/no javascript:alert(1)",
+  "description": "Guide: https://www.roblox.com/Forum/ShowPost.aspx?PostID=155533557\nWiki: wiki.roblox.com/Help\nLiteral <b>notes</b> & https://example.invalid/no javascript:alert(1) More plain description words continue beyond the search result cutoff.",
+  "links": [
+    [
+      "https://www.roblox.com/Forum/ShowPost.aspx?PostID=155533557",
+      "https://www.roblox.com/Forum/ShowPost.aspx?PostID=155533557"
+    ],
+    [
+      "wiki.roblox.com/Help",
+      "http://wiki.roblox.com/Help"
+    ]
+  ],
+  "replacement": "Update: https://blog.roblox.com/2015/02/friends-and-followers?day=1&mode=2 Literal <img src=x onerror=alert(1)>",
+  "replacementLinks": [
+    [
+      "https://blog.roblox.com/2015/02/friends-and-followers?day=1&mode=2",
+      "https://blog.roblox.com/2015/02/friends-and-followers?day=1&mode=2"
+    ]
+  ]
+}

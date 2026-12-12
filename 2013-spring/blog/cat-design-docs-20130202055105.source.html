@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html dir="ltr" lang="en-US">
+<!--<![endif]-->
+<head>
+<script charset="utf-8" src="http://widgets.twimg.com/j/2/widget.js"></script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width" />
+<title>Design Docs | Roblox Blog</title>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style.css" />
+<link rel="pingback" href="http://blog.roblox.com/xmlrpc.php" />
+<!--[if lt IE 9]>
+<script src="http://blog.roblox.com/wp-content/themes/twentyeleven/js/html5.js" type="text/javascript"></script>
+<![endif]-->
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Feed" href="http://blog.roblox.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Comments Feed" href="http://blog.roblox.com/comments/feed/" />
+				
+	<script type="text/javascript">//<![CDATA[
+	// Google Analytics for WordPress by Yoast v4.2.3 | http://yoast.com/wordpress/google-analytics/
+	var _gaq = _gaq || [];
+	_gaq.push(['_setAccount','UA-486632-6']);
+	_gaq.push(['_trackPageview']);
+	(function() {
+		var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+	})();
+	//]]></script>
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Design Docs Category Feed" href="http://blog.roblox.com/category/news/design-docs/feed/" />
+<link rel='stylesheet' id='roblox-tweet-picker-css'  href='http://blog.roblox.com/wp-content/plugins/roblox-tweet-picker/style.css?ver=3.3.1' type='text/css' media='all' />
+<link rel='stylesheet' id='slider-ui-css'  href='http://blog.roblox.com/wp-content/plugins/thethe-image-slider/style/css/thethe-image-slider.css?ver=3.3.1' type='text/css' media='screen' />
+<link rel='stylesheet' id='lightboxStyle-css'  href='http://blog.roblox.com/wp-content/plugins/lightbox-plus/css/shadowed/colorbox.css?ver=2.0.2' type='text/css' media='screen' />
+<script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.6.4/jquery.min.js?ver=1.6.4'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/waypoints.min.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/roblox-global.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/thethe-image-slider/style/js/thethe-image-slider.js?ver=3.3.1'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://blog.roblox.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://blog.roblox.com/wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 3.3.1" />
+
+<!-- All in One SEO Pack 1.6.13.8 by Michael Torbert of Semper Fi Web Design[491,523] -->
+<meta name="description" content="Discussion relating to Roblox design decisions" />
+<link rel="canonical" href="http://blog.roblox.com/category/news/design-docs/" />
+<!-- /all in one seo pack -->
+<script charset="utf-8" type="text/javascript">var switchTo5x=true;</script><script charset="utf-8" type="text/javascript" src="http://w.sharethis.com/button/buttons.js"></script><script type="text/javascript">stLight.options({publisher:'2f124f11-5f14-44c5-84ad-6c6a11bec982'});var st_type='wordpress3.3.1';</script><link rel="stylesheet" type="text/css" href="http://blog.roblox.com/wp-content/plugins/social-media-widget/social_widget.css" />
+<style type="text/css">
+body.custom-background { background-color: #fff; }
+</style>
+<meta property="og:title" content="Teleportation: The Art &amp; The Science" />
+<meta property="og:image" content="http://community.roblox.com/wp-content/uploads/2012/01/circleR_128px.png" />
+<meta property="fb:app_id" content="138850326224710" />
+<meta property="og:description" content="Free Games at Roblox.com" />
+<!--[if lte IE 7]>
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style_ie7.css" />
+<![endif]-->
+</head>
+
+<!-- Makes the nav bar fixed when it reaches the top of the page -->
+<script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js'></script>
+<script type='text/javascript'>
+$(window).load(function(){
+    $(window).scroll(function(){
+        if($(window).scrollTop()>44){
+            $('#top_nav').css('position', 'fixed');
+            $('#top_nav').css('top', 0);
+        } else {
+            $('#top_nav').css('position', 'absolute');
+            $('#top_nav').css('top', 45);
+        }
+    });
+});
+</script>
+
+<!-- Hides thick header if javascript is disabled -->
+<noscript>
+  <style>
+  #header, .header_content {background:none;height:31px;}
+  #top_nav {position:fixed !important;top:0px;}
+  .big_logo {display:none;}
+  </style>
+</noscript>
+
+<body class="archive category category-design-docs category-3 custom-background two-column right-sidebar">
+<header id="branding" role="banner">
+
+<div id="header">
+  <div class="header_content">
+    <a href="http://www.roblox.com" class="big_logo"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-big.png"/></a>
+    <div id="top_nav">
+      <div class="top_nav-content">
+        <a href="http://roblox.com/" style="float:left"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-small.png"/></a>
+    	<div id="menuMain">
+	  <nav id="access" role="navigation">
+	    <h3 class="assistive-text">Main menu</h3>
+	    	    <div class="skip-link"><a class="assistive-text" href="#content" title="Skip to primary content">Skip to primary content</a></div>
+	    <div class="skip-link"><a class="assistive-text" href="#secondary" title="Skip to secondary content">Skip to secondary content</a></div>
+	    	    <div class="menu-utilities-container"><ul id="menu-utilities" class="menu"><li id="menu-item-7056" class="active menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-7056"><a href="http://blog.roblox.com" >Blog</a></li>
+<li id="menu-item-6648" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6648"><a href="http://corp.roblox.com/" >About Us</a></li>
+<li id="menu-item-6649" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6649"><a href="http://corp.roblox.com/leadership" >Leadership</a></li>
+<li id="menu-item-6650" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6650"><a href="http://corp.roblox.com/jobs" >Jobs</a></li>
+<li id="menu-item-6509" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6509"><a href="http://corp.roblox.com/roblox-press" >Press</a></li>
+<li id="menu-item-8783" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8783"><a href="http://corp.roblox.com/contact-us" >Contact</a></li>
+</ul></div>	  </nav><!-- #access -->	
+	</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</header><!-- #branding -->
+
+<div id="page" class="hfeed">
+	<div id="main">
+		<section id="primary">
+			<div id="content" role="main">
+
+			
+				<header class="page-header">
+					<h1 class="page-title">Category Archives: <span>Design Docs</span></h1>
+
+					<div class="category-archive-meta"><p>Discussion relating to Roblox design decisions</p>
+</div>				</header>
+
+						<nav id="nav-above">
+			<h3 class="assistive-text">Post navigation</h3>
+			<div class="nav-previous"><a href="http://blog.roblox.com/category/news/design-docs/page/2/" ><span class="meta-nav">&larr;</span> Older posts</a></div>
+			<div class="nav-next"></div>
+		</nav><!-- #nav-above -->
+	
+								<div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					
+					
+	<article id="post-5349" class="post-5349 post type-post status-publish format-standard hentry category-tales-from-the-pixel-mines category-deep-alpha category-design-docs category-news category-tutorials">
+		<div class="article">
+			<header class="entry-header">
+								<h1 class="entry-title"><a href="http://blog.roblox.com/2011/07/teleportation-the-art-the-science/" title="Permalink to Teleportation: The Art &amp; The Science" rel="bookmark">Teleportation: The Art &amp; The Science</a></h1>
+					
+								<div class="entry-meta">
+					<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/Telamon/" title="View all posts by John Shedletsky" rel="author">John Shedletsky</a></span></span> - <a href="http://blog.roblox.com/2011/07/teleportation-the-art-the-science/" title="11:06 am" rel="bookmark"><time class="entry-date" datetime="2011-07-22T11:06:20+00:00" pubdate>July 22, 2011</time></a>				</div><!-- .entry-meta -->
+					<!--
+				-->
+			</header><!-- .entry-header -->
+	
+						<div class="entry-content">
+								<p><img style="margin: 8px 12px 8px 0px; display: inline;" title="TeleportScience" src="http://community.roblox.com/wp-content/uploads/2011/07/TeleportScience.png" alt="TeleportScience" width="500" height="412" /></p>
+<p>It has been a long journey, people. A long journey.</p>
+<p>In the beginning, there was no notion of space (or spaces) in ROBLOX. When I joined the company in June 2006, the only playable place there was was <a href="http://www.roblox.com/Crossroads-item?id=1818" >Crossroads</a>. Then we allowed the users to host their own multiplayer instances: independent worlds of their own design; shards of a larger reality. This momentous decision lead to the creation of universe that is, in a very real way, infinite. New games are being uploaded to ROBLOX.com faster than you can load them. You will never see them all.</p>
+<p>Ladies and gentlemen, I present to you, Teleportation: an ethereal link between two distant locales, ignorant of the base substrate of the ROBLOX website. The fractured infinity of the ROBLOX universe will be made whole again. The space between our worlds has been annihilated.</p>
+<p><img style="margin: 8px 12px 8px 0px; display: inline;" title="TeleportOk" src="http://community.roblox.com/wp-content/uploads/2011/07/TeleportOk.png" alt="TeleportOk" width="500" height="704" /></p>
+<p><strong>Teleportation for Beginners</strong></p>
+<p><a href="http://community.roblox.com/wp-content/uploads/2011/07/TeleporterTakeOne.png"  rel="lightbox[5349]" title="TeleporterTakeOne"><img style="background-image: none; margin: 8px 12px 8px 0px; padding-left: 0px; padding-right: 0px; display: inline; float: right; padding-top: 0px; border: 0px;" title="TeleporterTakeOne" src="http://community.roblox.com/wp-content/uploads/2011/07/TeleporterTakeOne_thumb.png" alt="TeleporterTakeOne" width="244" height="194" align="right" border="0" /></a></p>
+<ol>
+<li>First, grab a copy of the <a href="http://www.roblox.com/Teleporter-item?id=57134443" >Teleporter</a> model.</li>
+<li>This will make it appear in the “My Models” section of the Insert Panel in ROBLOX Studio</li>
+<li>Insert a teleporter wherever you want in your level</li>
+<li>By default, this teleporter goes nowhere. You need to configure it so it knows where to send people! See directions for this step below…</li>
+<li>Congratulations! You have a teleporter that will send people from level A to level B.</li>
+<li>For best results, place a second teleporter in level B that allows your players to return to level A. Without bidirectional teleporters, ROBLOXians can easily get lost!</li>
+</ol>
+<p><strong>Configuring the Teleporters</strong></p>
+<p><img style="display: inline; float: right;" title="image" src="http://community.roblox.com/wp-content/uploads/2011/07/image.png" alt="image" width="213" height="173" align="right" />There are three settings inside the teleporter model for you to play around with. These allow you to modify the behavior of your teleporter with no scripting knowledge!</p>
+<p><strong>PlaceId</strong> – This is the ID of the ROBLOX place you want the teleporter to send people to. This is the only setting you <em>must</em> change to make it work. You can find the ID for a place in the URL for that place’s page. For instance, <a href="http://www.roblox.com/Crossroads-item?id=1818" >Crossroads</a> is PlaceId 1818.</p>
+<p><strong>DestinationSpawnName</strong> – You can program your teleporter to send a player is a <em>specific</em> spawn location in the destination level. For instance, the teleporter pad in Crossroads has a spawnpoint in it named “CrossRoadsSpawn”. If you set PlaceId to 1818 and DestinationSpawnName to “CrossRoadsSpawn”, players traveling through your teleporter will spawn on top of the teleporter Sorcus placed in Crossroads (instead of at a random spawn point).</p>
+<p><strong>ThisSpawnName</strong> – This is basically the address of the teleporter. You can set this to something like “TeleporterInSecretBase” and then teleport people there from another level by using this as your DestinationSpawnName.</p>
+<p><strong>Teleportation for Scripters</strong></p>
+<p>If you are a scripter, you don’t have to use our teleporter models. You can build your own! Here are the two function calls that you can make:</p>
+<blockquote><p>game:GetService(&#8220;TeleportService&#8221;):TeleportToSpawnByName(placeId, spawnName)</p>
+<p>game:GetService(&#8220;TeleportService&#8221;):Teleport(placeId)</p></blockquote>
+<p><strong>Important: these calls will only work from inside a LocalScript</strong>. Take a look at the code in our teleporter to see how it’s done!</p>
+<p><strong>Personal Note</strong></p>
+<p>It has been my extreme pleasure to present this particular feature to you guys today. Back when there were only 4 of us working at ROBLOX, sometimes Dave and Erik (the guys in charge) would leave Matt and I alone for the day and we would secretly work on teleportation! I’m psyched that it is now part of ROBLOX! Have fun experimenting!</p>
+<p align="right">- Telamon</p>
+				
+				<a href="http://blog.roblox.com/2011/07/teleportation-the-art-the-science/" class="more-link">Continue reading <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a>
+				<div class='wpfblike' ><fb:like href='http://blog.roblox.com/2011/07/teleportation-the-art-the-science/' layout='default' show_faces='false' width='400' action='like' colorscheme='light' send='false' /></div>								
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='Teleportation: The Art &amp; The Science' st_url='http://blog.roblox.com/2011/07/teleportation-the-art-the-science/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='Teleportation: The Art &amp; The Science @ROBLOX' st_url='http://blog.roblox.com/2011/07/teleportation-the-art-the-science/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='Teleportation: The Art &amp; The Science' st_url='http://blog.roblox.com/2011/07/teleportation-the-art-the-science/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='Teleportation: The Art &amp; The Science' st_url='http://blog.roblox.com/2011/07/teleportation-the-art-the-science/' displayText='share'></span>
+		</div>			</div><!-- .entry-content -->
+				
+			<footer class="entry-meta">
+																<span class="cat-links">
+					<span class="entry-utility-prep entry-utility-prep-cat-links">Posted in</span> <a href="http://blog.roblox.com/category/news/tales-from-the-pixel-mines/" title="View all posts in Bits and Bytes" rel="category tag">Bits and Bytes</a>, <a href="http://blog.roblox.com/category/news/deep-alpha/" title="View all posts in Deep Alpha" rel="category tag">Deep Alpha</a>, <a href="http://blog.roblox.com/category/news/design-docs/" title="View all posts in Design Docs" rel="category tag">Design Docs</a>, <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a>, <a href="http://blog.roblox.com/category/news/tutorials/" title="View all posts in Tutorials" rel="category tag">Tutorials</a>				</span>
+													
+					
+							</footer><!-- #entry-meta -->
+		</div><!-- .article-5349 -->
+	</article><!-- #post-5349 -->
+
+				
+					
+	<article id="post-4894" class="post-4894 post type-post status-publish format-standard hentry category-design-docs category-news">
+		<div class="article">
+			<header class="entry-header">
+								<h1 class="entry-title"><a href="http://blog.roblox.com/2011/05/ideas-and-suggestions-for-roblox/" title="Permalink to Ideas and Suggestions for ROBLOX" rel="bookmark">Ideas and Suggestions for ROBLOX</a></h1>
+					
+								<div class="entry-meta">
+					<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/reesemcblox/" title="View all posts by Becky Lee Herndon" rel="author">Becky Lee Herndon</a></span></span> - <a href="http://blog.roblox.com/2011/05/ideas-and-suggestions-for-roblox/" title="11:19 am" rel="bookmark"><time class="entry-date" datetime="2011-05-13T11:19:14+00:00" pubdate>May 13, 2011</time></a>				</div><!-- .entry-meta -->
+					<!--
+				-->
+			</header><!-- .entry-header -->
+	
+						<div class="entry-content">
+								<p><a href="http://roblox.uservoice.com/" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://roblox.uservoice.com']);" target="_blank"><img style="background-image: none; border-bottom: 0px; border-left: 0px; margin: 8px 12px 8px 0px; padding-left: 0px; padding-right: 0px; display: inline; float: left; border-top: 0px; border-right: 0px; padding-top: 0px" title="Tell us what you want" border="0" alt="Tell us what you want" align="left" src="http://community.roblox.com/wp-content/uploads/2011/05/34fd2cc7b27232e5e903203bbad8a294.png" width="252" height="255" /></a></p>
+<p>We&#8217;re taking another step towards 100% player satisfaction! This time we are testing out an <a href="http://roblox.uservoice.com/" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://roblox.uservoice.com']);" target="_blank">ideas and suggestions system</a>. We&#8217;d like you to test it out with us. Let us know how you feel about the ideas that are already there and maybe post a new idea or suggestion. </p>
+<p>In general it&#8217;s better to search and add your voice to an existing idea than to make a duplicate idea. The goal is to build power behind the most desired ideas! </p>
+<p>Here is the link again &#8211; <a href="http://roblox.uservoice.com/" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://roblox.uservoice.com']);" target="_blank">Ideas and Suggestions for ROBLOX</a>.</p>
+<p align="right">-ReeseMcBlox</p>
+				
+				<a href="http://blog.roblox.com/2011/05/ideas-and-suggestions-for-roblox/" class="more-link">Continue reading <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a>
+				<div class='wpfblike' ><fb:like href='http://blog.roblox.com/2011/05/ideas-and-suggestions-for-roblox/' layout='default' show_faces='false' width='400' action='like' colorscheme='light' send='false' /></div>								
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='Ideas and Suggestions for ROBLOX' st_url='http://blog.roblox.com/2011/05/ideas-and-suggestions-for-roblox/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='Ideas and Suggestions for ROBLOX @ROBLOX' st_url='http://blog.roblox.com/2011/05/ideas-and-suggestions-for-roblox/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='Ideas and Suggestions for ROBLOX' st_url='http://blog.roblox.com/2011/05/ideas-and-suggestions-for-roblox/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='Ideas and Suggestions for ROBLOX' st_url='http://blog.roblox.com/2011/05/ideas-and-suggestions-for-roblox/' displayText='share'></span>
+		</div>			</div><!-- .entry-content -->
+				
+			<footer class="entry-meta">
+																<span class="cat-links">
+					<span class="entry-utility-prep entry-utility-prep-cat-links">Posted in</span> <a href="http://blog.roblox.com/category/news/design-docs/" title="View all posts in Design Docs" rel="category tag">Design Docs</a>, <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a>				</span>
+													
+					
+							</footer><!-- #entry-meta -->
+		</div><!-- .article-4894 -->
+	</article><!-- #post-4894 -->
+
+				
+					
+	<article id="post-3786" class="post-3786 post type-post status-publish format-standard hentry category-design-docs category-news">
+		<div class="article">
+			<header class="entry-header">
+								<h1 class="entry-title"><a href="http://blog.roblox.com/2010/12/roblox-features-survey-2/" title="Permalink to ROBLOX Features Survey" rel="bookmark">ROBLOX Features Survey</a></h1>
+					
+								<div class="entry-meta">
+					<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/reesemcblox/" title="View all posts by Becky Lee Herndon" rel="author">Becky Lee Herndon</a></span></span> - <a href="http://blog.roblox.com/2010/12/roblox-features-survey-2/" title="2:04 pm" rel="bookmark"><time class="entry-date" datetime="2010-12-31T14:04:49+00:00" pubdate>December 31, 2010</time></a>				</div><!-- .entry-meta -->
+					<!--
+				-->
+			</header><!-- .entry-header -->
+	
+						<div class="entry-content">
+								<p>A lot of you gave us great feedback by taking our 2009 survey. Please <a href="http://polldaddy.com/s/2972839AEB9276CB" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://polldaddy.com']);" target="_blank">take our 2011 survey</a> to help ROBLOX get to 100% player satisfaction! </p>
+<p><a href="http://polldaddy.com/s/2972839AEB9276CB" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://polldaddy.com']);" target="_blank"><img style="background-image: none; border-right-width: 0px; margin: 8px auto; padding-left: 0px; padding-right: 0px; display: block; float: none; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="Take the Survey" border="0" alt="Take the Survey" src="http://community.roblox.com/wp-content/uploads/2010/12/2011survey.png" width="366" height="188" /></a></p>
+<p>We are following up on a survey we did in January of 2009 to compare with what the players are interested in now. Check out the results of the 2009 survey below. We have completed a lot of the popular features requested back then!<a href="http://community.roblox.com/wp-content/uploads/2010/12/surveyJan2009-results1.png"  target="_blank" rel="lightbox[3786]" title="2009 Survey"><img style="margin: 8px 12px 8px 0px; display: inline" title="2009 Survey" alt="2009 Survey" src="http://community.roblox.com/wp-content/uploads/2010/12/surveyJan2009-results_thumb.png" width="500" height="461" /></a></p>
+<p>&#160;</p>
+<p>We are looking forward to a great new year for ROBLOX and our players! You can talk more about the surveys and fun features on <a href="http://www.roblox.com/Forum/ShowPost.aspx?PostID=40024150"  target="_blank">our forum</a>!</p>
+<p align="right">-ReeseMcBlox</p>
+				
+				<a href="http://blog.roblox.com/2010/12/roblox-features-survey-2/" class="more-link">Continue reading <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a>
+				<div class='wpfblike' ><fb:like href='http://blog.roblox.com/2010/12/roblox-features-survey-2/' layout='default' show_faces='false' width='400' action='like' colorscheme='light' send='false' /></div>								
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='ROBLOX Features Survey' st_url='http://blog.roblox.com/2010/12/roblox-features-survey-2/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='ROBLOX Features Survey @ROBLOX' st_url='http://blog.roblox.com/2010/12/roblox-features-survey-2/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='ROBLOX Features Survey' st_url='http://blog.roblox.com/2010/12/roblox-features-survey-2/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='ROBLOX Features Survey' st_url='http://blog.roblox.com/2010/12/roblox-features-survey-2/' displayText='share'></span>
+		</div>			</div><!-- .entry-content -->
+				
+			<footer class="entry-meta">
+																<span class="cat-links">
+					<span class="entry-utility-prep entry-utility-prep-cat-links">Posted in</span> <a href="http://blog.roblox.com/category/news/design-docs/" title="View all posts in Design Docs" rel="category tag">Design Docs</a>, <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a>				</span>
+													
+					
+							</footer><!-- #entry-meta -->
+		</div><!-- .article-3786 -->
+	</article><!-- #post-3786 -->
+
+				
+					
+	<article id="post-3376" class="post-3376 post type-post status-publish format-standard hentry category-deep-alpha category-design-docs category-news">
+		<div class="article">
+			<header class="entry-header">
+								<h1 class="entry-title"><a href="http://blog.roblox.com/2010/11/builderman-ponders-the-future-of-social-gaming/" title="Permalink to Builderman Ponders the Future of Social Gaming" rel="bookmark">Builderman Ponders the Future of Social Gaming</a></h1>
+					
+								<div class="entry-meta">
+					<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/reesemcblox/" title="View all posts by Becky Lee Herndon" rel="author">Becky Lee Herndon</a></span></span> - <a href="http://blog.roblox.com/2010/11/builderman-ponders-the-future-of-social-gaming/" title="4:22 pm" rel="bookmark"><time class="entry-date" datetime="2010-11-04T16:22:21+00:00" pubdate>November 4, 2010</time></a>				</div><!-- .entry-meta -->
+					<!--
+				-->
+			</header><!-- .entry-header -->
+	
+						<div class="entry-content">
+								<p><img style="background-image: none; border-right-width: 0px; padding-left: 0px; padding-right: 0px; display: inline; float: right; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="moon" border="0" alt="Mancala" align="right" src="http://community.roblox.com/wp-content/uploads/2010/11/moon.jpg" width="240" height="189" /></p>
+<p>Gaming has always been a social activity. Recent excavations of an ancient house in Jordan uncovered an 8,000 year old limestone Mancala board. For more information on the history of games check out some even earlier <a href="http://bit.ly/cYHfjy" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);" target="_blank">Hunter / Gatherer games</a>.</p>
+<p>There is nothing fundamentally &quot;new&quot; about the trend today in online social networking and gaming. Prior to the PC and gaming consoles, pretty much every game you could buy at a toy store was a social game &#8211; it required &quot;2 or more players&quot;.</p>
+<p><img style="background-image: none; border-right-width: 0px; margin: 5px 5px 5px 0px; padding-left: 0px; padding-right: 0px; display: inline; float: left; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="monopoly" border="0" alt="monopoly" align="left" src="http://community.roblox.com/wp-content/uploads/2010/11/monopoly.jpg" width="100" height="115" /></p>
+<p>Today we are seeing computers and networks catch up with what naturally occurs in real life: Most people want to be &quot;connected&quot; with their friends! Not just statically, but actively communicating, playing, chatting, you name it. This is validated by the <a href="http://bit.ly/bj49AZ " onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);" target="_blank">growth of social networking sites and online communities</a>.</p>
+<p>Where is all of this going? In the not too distant future, I believe devices will be available that provide for &quot;continuous&quot; connection with ones friends in real life! One example will be a pair of glasses with a heads up display that provides a continuous chat capability with your closest friends. At any time of the day you will simply point to your friend, say something (or type on a virtual keyboard), and they will receive a real-time text-to speech bubble of what you have said.</p>
+<p>You may recognize people who are doing continuous friend communication because they will be wearing glasses that look like this:</p>
+<table border="0" cellspacing="0" cellpadding="2" width="250">
+<tbody>
+<tr>
+<td valign="top" width="125"><img style="background-image: none; border-right-width: 0px; padding-left: 0px; padding-right: 0px; display: inline; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="glasses1" border="0" alt="glasses1" src="http://community.roblox.com/wp-content/uploads/2010/11/glasses11.jpg" width="116" height="101" /></td>
+<td valign="top" width="125"><img style="background-image: none; border-right-width: 0px; margin: 0px 5px 0px 0px; padding-left: 0px; padding-right: 0px; display: inline; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="glasses2" border="0" alt="glasses2" src="http://community.roblox.com/wp-content/uploads/2010/11/glasses21.jpg" width="104" height="96" /></td>
+</tr>
+</tbody>
+</table>
+<p>This is what a person will look like who is using a virtual keyboard to chat with their &quot;continuous&quot; online friends:</p>
+<table border="0" cellspacing="0" cellpadding="2" width="250">
+<tbody>
+<tr>
+<td valign="top" width="250"><img style="background-image: none; border-right-width: 0px; padding-left: 0px; padding-right: 0px; display: inline; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="glasses3" border="0" alt="glasses3" src="http://community.roblox.com/wp-content/uploads/2010/11/glasses31.jpg" width="87" height="130" /></td>
+</tr>
+</tbody>
+</table>
+<p>Here is what these &quot;continuously connected&quot; people will be seeing through their glasses &#8211; the real world plus an overlay of their friends (hopefully these glasses will not be allowed in school!). Maybe this will be called FaceSpace or RobloVision!:</p>
+<p><a href="http://community.roblox.com/wp-content/uploads/2010/11/facespace1.jpg"  target="_blank" rel="lightbox[3376]" title="facespace"><img style="background-image: none; border-right-width: 0px; padding-left: 0px; padding-right: 0px; display: inline; border-top-width: 0px; border-bottom-width: 0px; border-left-width: 0px; padding-top: 0px" title="facespace" border="0" alt="facespace" src="http://community.roblox.com/wp-content/uploads/2010/11/facespace_thumb1.jpg" width="500" height="333" /></a></p>
+<p>Will this be a good thing? Maybe not! Just as many parents limit the time their children spend in front of a screen today, I can see future parents limiting how much time their kids can spend &quot;plugged into the grid&quot;. And we&#8217;ll really have some issues to deal with when products migrate beyond HUD glasses towards <a href="http://bit.ly/9IFtJ6 " onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);" target="_blank">retinal displays</a> and neural taps!</p>
+<p>You can talk more about this post on <a href="http://bit.ly/adSgdU " onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);" target="_blank">our forums</a>! </p>
+<p align="right">- David Baszucki / Builderman</p>
+				
+				<a href="http://blog.roblox.com/2010/11/builderman-ponders-the-future-of-social-gaming/" class="more-link">Continue reading <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a>
+				<div class='wpfblike' ><fb:like href='http://blog.roblox.com/2010/11/builderman-ponders-the-future-of-social-gaming/' layout='default' show_faces='false' width='400' action='like' colorscheme='light' send='false' /></div>								
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='Builderman Ponders the Future of Social Gaming' st_url='http://blog.roblox.com/2010/11/builderman-ponders-the-future-of-social-gaming/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='Builderman Ponders the Future of Social Gaming @ROBLOX' st_url='http://blog.roblox.com/2010/11/builderman-ponders-the-future-of-social-gaming/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='Builderman Ponders the Future of Social Gaming' st_url='http://blog.roblox.com/2010/11/builderman-ponders-the-future-of-social-gaming/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='Builderman Ponders the Future of Social Gaming' st_url='http://blog.roblox.com/2010/11/builderman-ponders-the-future-of-social-gaming/' displayText='share'></span>
+		</div>			</div><!-- .entry-content -->
+				
+			<footer class="entry-meta">
+																<span class="cat-links">
+					<span class="entry-utility-prep entry-utility-prep-cat-links">Posted in</span> <a href="http://blog.roblox.com/category/news/deep-alpha/" title="View all posts in Deep Alpha" rel="category tag">Deep Alpha</a>, <a href="http://blog.roblox.com/category/news/design-docs/" title="View all posts in Design Docs" rel="category tag">Design Docs</a>, <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a>				</span>
+													
+					
+							</footer><!-- #entry-meta -->
+		</div><!-- .article-3376 -->
+	</article><!-- #post-3376 -->
+
+				
+					
+	<article id="post-3208" class="post-3208 post type-post status-publish format-standard hentry category-design-docs category-news category-reports-from-robloxia">
+		<div class="article">
+			<header class="entry-header">
+								<h1 class="entry-title"><a href="http://blog.roblox.com/2010/10/the-next-generation-of-indie-game-developers/" title="Permalink to The Next Generation of Indie Game Developers" rel="bookmark">The Next Generation of Indie Game Developers</a></h1>
+					
+								<div class="entry-meta">
+					<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/Telamon/" title="View all posts by John Shedletsky" rel="author">John Shedletsky</a></span></span> - <a href="http://blog.roblox.com/2010/10/the-next-generation-of-indie-game-developers/" title="10:35 am" rel="bookmark"><time class="entry-date" datetime="2010-10-18T10:35:35+00:00" pubdate>October 18, 2010</time></a>				</div><!-- .entry-meta -->
+					<!--
+				-->
+			</header><!-- .entry-header -->
+	
+						<div class="entry-content">
+								<p>&#160;<img style="display: inline" title="image" alt="image" src="http://community.roblox.com/wp-content/uploads/2010/10/image.png" width="498" height="148" /> </p>
+<p><a href="http://bit.ly/b5SeWo" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);">Darwinia</a>, <a href="http://bit.ly/aDJKSN" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);">World of Goo</a>, <a href="http://bit.ly/9mw1fV" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);">Cave Story</a>. Not all the best games come out of giant studios with tons of cash to back them up. In fact, arguably some of the best computer games ever made were created by small handfuls of passionate people, on a shoestring budget, relentlessly pursuing an <a href="http://bit.ly/c5d2iM" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);">artistic vision</a>.</p>
+<p>I recently attended <a href="http://bit.ly/9igXKs" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);">Indiecade</a> in Los Angeles with some of my friends from the Copenhagen Game Collective (they won the festival’s “Wildcard” award for their frenetic social button-masher, <a href="http://bit.ly/d89IZj" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);">B.U.T.T.O.N.</a>). The most interesting part of Indiecade is browsing the work of the 32 finalist game makers that they invite to LA. However, you don’t need to travel to LA to see some refreshingly creative indie games. There’s actually a ton of innovation happening on ROBLOX right now. The next generation of indie developers are honing their skills here.</p>
+<p>I interviewed 151 ROBLOX game developers; here is a small taste of some of the amazing projects people are building on ROBLOX.</p>
+<p><strong>Briguy9876: Point and Click Adventure</strong><a href="http://bit.ly/aYzqnN" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);"><img style="display: inline" title="image" alt="image" src="http://community.roblox.com/wp-content/uploads/2010/10/image1.png" width="500" height="328" /></a> </p>
+<p><a href="http://bit.ly/aYzqnN" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);">Briguy’s Point and Click Adventure</a> is a retro-styled adventure game that imports the canonical player verbs “Examine”, “Grab”, and “Use”. Combined with sardonic narration in the grand tradition of such classics as <a href="http://bit.ly/cnwgqX" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);">Quest for Glory</a> or <a href="http://bit.ly/9BlEij" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);">Full Throttle</a>, the result is a game with a very unique feel. The premise of the game is simple: escape the room that you start in. Winning? Not so simple. </p>
+<p>On ROBLOX, this game pushed the envelope in several ways. It was one of the first point and click adventures created in ROBLOX – and a leader in the genre. To date, the game has been played more than than 25,000 times.</p>
+<p>Briguy has been playing ROBLOX for three years. He runs the popular fansite, <a href="http://bit.ly/cADMO8" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);">Briguy’s ROBLOX</a>.</p>
+<p>I asked Briguy what one feature he thought we should add to ROBLOX, and his answer conveyed a certain can-do attitude typical of our best game makers:</p>
+<blockquote><p>Rarely do I run into a problem that I say &quot;Man, I want a tool to do this&quot; because I know that with enough time, creativity, and LUA, you can make anything.</p>
+</blockquote>
+<p><strong>SuperMarioWorld24: The Adventures of Noob Boy</strong></p>
+<p><a href="http://bit.ly/9dS2WE" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);"><img style="display: inline" title="image" alt="image" src="http://community.roblox.com/wp-content/uploads/2010/10/image2.png" width="500" height="383" /></a></p>
+<p>We have met Noob Boy and he is us. <a href="http://bit.ly/9dS2WE" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);">The Adventures of Noob Boy</a> is a fiendish obstacle course that we in the office here found very challenging (the rate at which I was dying is comparable to when I was playing Terry Cavanagh’s brutal platformer <a href="http://bit.ly/akDcCy" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);">VVVVV</a>, at Indiecade). </p>
+<p>A lot of people get on ROBLOX and just start dragging bricks around. I was particularly impressed by the amount of thought and deliberation that goes into SuperMario24’s development process:</p>
+<blockquote><p>It&#8217;s an obstacle course, sure, but I&#8217;ve made it stand out. What&#8217;s the point of making a game if you can&#8217;t make it as good as you can? The level isn&#8217;t just walking across a bunch of lava strips in thin air; you&#8217;re actually in a setting. You can see the cliff walls. You can admire the trees. You can walk across an abyss that just gets dark onto forever when you fall into it.</p>
+</blockquote>
+<p> Our conversation also touched upon another perennial topic in the indie gaming scene &#8211; make art or make money: the eternal dilemma of the indie developer.&#160;<br />
+<blockquote>
+<p>Obstacle course games, if advertised, can bring in tons of money, whether or not its quality. I didn&#8217;t just make such a place for a profit, though. I make it look nice and pretty because I want the entire mass of the population to like it. As I was creating it, I tried keeping it as original as possible.</p>
+</blockquote>
+<p>If you beat it, make a victory post on the forums (maybe even use ROBLOX’s secret screenshot feature to prove it happened).</p>
+<p><strong>Playrobot: Robloxaville</strong></p>
+<p><a href="http://bit.ly/9JvuJl" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);"><img style="display: inline" title="image" alt="image" src="http://community.roblox.com/wp-content/uploads/2010/10/image3.png" width="500" height="366" /></a></p>
+<p><a href="http://bit.ly/9JvuJl" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://bit.ly']);">Robloxaville</a> is basically an institution on ROBLOX. It’s been under constant development for 3 years and has been visited 3.2 <em>million</em> times. Playrobot, Robloxaville’s creator explains her iterative process:</p>
+<blockquote><p>It&#8217;s [my] best game because it was designed using ideas from people who are really love to play there. It&#8217;s kind of like ROBLOX itself in that way. Players come up with ideas for it and I try to figure out how to make stuff for them. After 3 years of building on it, I think it&#8217;s become a really fun game for players.</p>
+</blockquote>
+<p>What is the point of Robloxaville? Robloxaville is actually a freeform virtual town sandbox game. You can hang out in the local restaurants, turn criminal, become the sheriff, or (for a limited time only, one would assume), explore the new haunted house on the edge of town.</p>
+<p>For fun – trying chatting the word “alien”</p>
+<p><strong>Until Next Time – Keep Building!</strong></p>
+<p align="right">- Telamon</p>
+				
+				<a href="http://blog.roblox.com/2010/10/the-next-generation-of-indie-game-developers/" class="more-link">Continue reading <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a>
+				<div class='wpfblike' ><fb:like href='http://blog.roblox.com/2010/10/the-next-generation-of-indie-game-developers/' layout='default' show_faces='false' width='400' action='like' colorscheme='light' send='false' /></div>								
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='The Next Generation of Indie Game Developers' st_url='http://blog.roblox.com/2010/10/the-next-generation-of-indie-game-developers/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='The Next Generation of Indie Game Developers @ROBLOX' st_url='http://blog.roblox.com/2010/10/the-next-generation-of-indie-game-developers/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='The Next Generation of Indie Game Developers' st_url='http://blog.roblox.com/2010/10/the-next-generation-of-indie-game-developers/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='The Next Generation of Indie Game Developers' st_url='http://blog.roblox.com/2010/10/the-next-generation-of-indie-game-developers/' displayText='share'></span>
+		</div>			</div><!-- .entry-content -->
+				
+			<footer class="entry-meta">
+																<span class="cat-links">
+					<span class="entry-utility-prep entry-utility-prep-cat-links">Posted in</span> <a href="http://blog.roblox.com/category/news/design-docs/" title="View all posts in Design Docs" rel="category tag">Design Docs</a>, <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a>, <a href="http://blog.roblox.com/category/news/reports-from-robloxia/" title="View all posts in Reports From Robloxia" rel="category tag">Reports From Robloxia</a>				</span>
+													
+					
+							</footer><!-- #entry-meta -->
+		</div><!-- .article-3208 -->
+	</article><!-- #post-3208 -->
+
+				
+					
+	<article id="post-2339" class="post-2339 post type-post status-publish format-standard hentry category-design-docs category-news category-release-notes">
+		<div class="article">
+			<header class="entry-header">
+								<h1 class="entry-title"><a href="http://blog.roblox.com/2010/05/do-you-need-any-body/" title="Permalink to Do You Need Any Body?" rel="bookmark">Do You Need Any Body?</a></h1>
+					
+								<div class="entry-meta">
+					<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/Telamon/" title="View all posts by John Shedletsky" rel="author">John Shedletsky</a></span></span> - <a href="http://blog.roblox.com/2010/05/do-you-need-any-body/" title="8:25 am" rel="bookmark"><time class="entry-date" datetime="2010-05-14T08:25:53+00:00" pubdate>May 14, 2010</time></a>				</div><!-- .entry-meta -->
+					<!--
+				-->
+			</header><!-- .entry-header -->
+	
+						<div class="entry-content">
+								<p><a href="http://www.roblox.com/Robloxian-2-0-item?id=27112438" >Body parts</a> are a BC Beta feature that we are testing right now.</p>
+<ol>
+<li>A selection of body parts *will* be available to <strong>all members</strong> at a future date (not just BC members).</li>
+<li>There *will* be a much <strong>bigger selection</strong> of body parts in the future. Our artists are cranking away on them as you read this.</li>
+</ol>
+<p><em><img style="display: inline" title="NewBody" alt="NewBody" src="http://community.roblox.com/wp-content/uploads/2010/05/NewBody.png" width="500" height="269" /> </em></p>
+<p><em>“The ROBLOXian is an action figure.”</em></p>
+<p>That’s something I scrawled in one of my notebooks awhile ago when I first started working at ROBLOX. The ROBLOX Team plans for some features months or even years in advance, and our current body part release has roots that go back to the very beginning. In fact, if you look closely in the background of <a href="http://www.ustream.tv/recorded/6230322" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://www.ustream.tv']);">OBC Cast 10</a>, you can see a concept rendering of thirty or so proto-ROBLOXians that Builderman commissioned an artist to draw before the current boxy ROBLOXians became canon. Today, the ROBLOXian becomes a customizable action figure. You choose the limbs, torso, and head. You can keep the classic boxy look, go futuristic, or mix and match. ROBLOX is all about allowing users the freedom to control how their game looks and feels. Power to the players!</p>
+<p><strong>Packages</strong></p>
+<p><a href="http://community.roblox.com/wp-content/uploads/2010/05/Packages.png"  rel="lightbox[2339]" title="Packages"><img style="display: inline" title="Packages" alt="Packages" src="http://community.roblox.com/wp-content/uploads/2010/05/Packages_thumb.png" width="112" height="122" /></a> At least initially, bodies are going to be sold together in packages. A package is a collection of items that you get for one price. This means that when you buy a body as a package, you actually are going to be getting 5 items for the price of one: a left and right arm, a left and right leg, and a torso. In the future, we may create other sorts of packages. A package of wizard hats, for example, or a package of ninja gear.</p>
+<p><strong>Body Parts are a BC Beta Feature</strong></p>
+<p><a href="http://community.roblox.com/wp-content/uploads/2010/05/BConly2.png"  rel="lightbox[2339]" title="BConly2"><img style="display: inline" title="BConly2" alt="BConly2" src="http://community.roblox.com/wp-content/uploads/2010/05/BConly2_thumb.png" width="126" height="218" /></a>This release is our first large-scale public test of the new body parts. </p>
+<p>We’re going to be monitoring game performance to make sure that body parts don’t create framerate issues or lag. For this reason, initially there will not be too many different bodies to choose from. We’ve also decided to make body parts a <strong>BC Beta</strong> feature. </p>
+<p>A “BC Beta Feature” is a feature that isn’t quite ready for use by everyone, so we ask our BC members to give it a whirl and help us to work out the kinks.</p>
+<p><a href="http://www.roblox.com/Robloxian-2-0-item?id=27112438" >Get your ROBLOXian 2.0 today</a>!</p>
+<p align="right">- Builderman &amp; Telamon</p>
+				
+				<a href="http://blog.roblox.com/2010/05/do-you-need-any-body/" class="more-link">Continue reading <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a>
+				<div class='wpfblike' ><fb:like href='http://blog.roblox.com/2010/05/do-you-need-any-body/' layout='default' show_faces='false' width='400' action='like' colorscheme='light' send='false' /></div>								
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='Do You Need Any Body?' st_url='http://blog.roblox.com/2010/05/do-you-need-any-body/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='Do You Need Any Body? @ROBLOX' st_url='http://blog.roblox.com/2010/05/do-you-need-any-body/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='Do You Need Any Body?' st_url='http://blog.roblox.com/2010/05/do-you-need-any-body/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='Do You Need Any Body?' st_url='http://blog.roblox.com/2010/05/do-you-need-any-body/' displayText='share'></span>
+		</div>			</div><!-- .entry-content -->
+				
+			<footer class="entry-meta">
+																<span class="cat-links">
+					<span class="entry-utility-prep entry-utility-prep-cat-links">Posted in</span> <a href="http://blog.roblox.com/category/news/design-docs/" title="View all posts in Design Docs" rel="category tag">Design Docs</a>, <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a>, <a href="http://blog.roblox.com/category/news/release-notes/" title="View all posts in Release Notes" rel="category tag">Release Notes</a>				</span>
+													
+					
+							</footer><!-- #entry-meta -->
+		</div><!-- .article-2339 -->
+	</article><!-- #post-2339 -->
+
+				
+					
+	<article id="post-2290" class="post-2290 post type-post status-publish format-standard hentry category-design-docs category-news">
+		<div class="article">
+			<header class="entry-header">
+								<h1 class="entry-title"><a href="http://blog.roblox.com/2010/05/installer-improvement-survey/" title="Permalink to ROBLOX Installer Survey" rel="bookmark">ROBLOX Installer Survey</a></h1>
+					
+								<div class="entry-meta">
+					<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/reesemcblox/" title="View all posts by Becky Lee Herndon" rel="author">Becky Lee Herndon</a></span></span> - <a href="http://blog.roblox.com/2010/05/installer-improvement-survey/" title="7:11 am" rel="bookmark"><time class="entry-date" datetime="2010-05-06T07:11:07+00:00" pubdate>May 6, 2010</time></a>				</div><!-- .entry-meta -->
+					<!--
+				-->
+			</header><!-- .entry-header -->
+	
+						<div class="entry-content">
+								<p>In an effort to achieve complete technical excellence ROBLOX is posting this and future surveys. The goal is to find out what we need to do to get to 100% success in various areas.</p>
+<p>For this survey we are mostly just asking about the installer, the program that updates the game every time we change something. So please take the survey and help us out! </p>
+<p>Click here to go to the <a href="http://www.surveymonkey.com/s/V8XJH66" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://www.surveymonkey.com']);">ROBLOX Installer Survey</a>.</p>
+<p><a href="http://www.surveymonkey.com/s/V8XJH66" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://www.surveymonkey.com']);"><img style="border-right-width: 0px; display: block; float: none; border-top-width: 0px; border-bottom-width: 0px; margin-left: auto; border-left-width: 0px; margin-right: auto" title="Click to go to the survey. Isn&#39;t roboboy722&#39;s computer model neat?" border="0" alt="Click to go to the survey. Isn&#39;t roboboy722&#39;s computer model neat?" src="http://community.roblox.com/wp-content/uploads/2010/05/roboboy722.png" width="352" height="352" /></a><font color="#808000" size="1">Clicking the survey links will open an official ROBLOX survey on Survey Monkey. ROBLOX will never ask for your ROBLOX password on any survey.&#160; If you find a survey asking for your password, don’t give it!</font></p>
+<p align="left">Thanks for helping ROBLOX get even better! You can talk more about this survey on <a href="http://www.roblox.com/Forum/ShowPost.aspx?PostID=25335681" >our forums</a>!</p>
+<p align="right">-ReeseMcBlox</p>
+				
+				<a href="http://blog.roblox.com/2010/05/installer-improvement-survey/" class="more-link">Continue reading <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a>
+				<div class='wpfblike' ><fb:like href='http://blog.roblox.com/2010/05/installer-improvement-survey/' layout='default' show_faces='false' width='400' action='like' colorscheme='light' send='false' /></div>								
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='ROBLOX Installer Survey' st_url='http://blog.roblox.com/2010/05/installer-improvement-survey/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='ROBLOX Installer Survey @ROBLOX' st_url='http://blog.roblox.com/2010/05/installer-improvement-survey/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='ROBLOX Installer Survey' st_url='http://blog.roblox.com/2010/05/installer-improvement-survey/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='ROBLOX Installer Survey' st_url='http://blog.roblox.com/2010/05/installer-improvement-survey/' displayText='share'></span>
+		</div>			</div><!-- .entry-content -->
+				
+			<footer class="entry-meta">
+																<span class="cat-links">
+					<span class="entry-utility-prep entry-utility-prep-cat-links">Posted in</span> <a href="http://blog.roblox.com/category/news/design-docs/" title="View all posts in Design Docs" rel="category tag">Design Docs</a>, <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a>				</span>
+													
+					
+							</footer><!-- #entry-meta -->
+		</div><!-- .article-2290 -->
+	</article><!-- #post-2290 -->
+
+				
+						<nav id="nav-below">
+			<h3 class="assistive-text">Post navigation</h3>
+			<div class="nav-previous"><a href="http://blog.roblox.com/category/news/design-docs/page/2/" ><span class="meta-nav">&larr;</span> Older posts</a></div>
+			<div class="nav-next"></div>
+		</nav><!-- #nav-above -->
+	
+			
+			</div><!-- #content -->
+		</section><!-- #primary -->
+
+		<div id="secondary" class="widget-area" role="complementary">
+			<aside id="search-3" class="widget widget_search"><div class="aside widget_search"><h3 class="widget-title">Search</h3>	<form method="get" id="searchform" action="http://blog.roblox.com/">
+		<label for="s" class="assistive-text">Search</label>
+		<input type="text" class="field" name="s" id="s" placeholder="Search" />
+		<input type="submit" class="submit" name="submit" id="searchsubmit" value="Search" />
+	</form>
+</div></aside><aside id="social-widget-2" class="widget Social_Widget"><div class="aside Social_Widget"><h3 class="widget-title">Connect with ROBLOX</h3><div class="socialmedia-buttons smw_left"><a href="http://on.fb.me/Qep9Dq" rel="nofollow" target="_blank"><img src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/facebook.png" alt=" Facebook" title=" Facebook"  style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://bit.ly/S2aR68" rel="nofollow" target="_blank"><img src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/googleplus.png" alt=" Google+" title=" Google+"  style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://bit.ly/PS8gw8" rel="nofollow" target="_blank"><img src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/twitter.png" alt=" Twitter" title=" Twitter"  style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://linkd.in/OXvYFa" rel="nofollow" target="_blank"><img  src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/linkedin.png" alt=" LinkedIn" title=" LinkedIn"  style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://bit.ly/UzrZFu" rel="nofollow" target="_blank"><img  src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/youtube.png" alt=" YouTube" title=" YouTube"  style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://blog.roblox.com/feed/" rel="nofollow" target="_blank"><img  src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/rss.png" alt=" RSS" title=" RSS"  style="opacity: 1; -moz-opacity: 1;" class="fade" /></a></div></div></aside><aside id="advancedrecentposts-2" class="widget widget_advancedrecentposts"><div class="aside widget_advancedrecentposts"><h3 class="widget-title"><a href="http://blog.roblox.com/blog/">Recent Articles</a></h3><ul class="advanced-recent-posts"><li><span class="date"></span> <a href="http://blog.roblox.com/2013/02/roblox-presents-lego-hero-factory-brain-attack/" title="ROBLOX Presents LEGO® Hero Factory: Brain Attack" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/01/Brain-attack_Logo_cmyk.png" title="ROBLOX Presents LEGO® Hero Factory: Brain Attack" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/02/roblox-presents-lego-hero-factory-brain-attack/" title="ROBLOX Presents LEGO® Hero Factory: Brain Attack" >ROBLOX Presents LEGO® Hero Factory: Brain Attack</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/01/roblox-studio-splash-screen-contest-the-winners/" title="ROBLOX Studio Splash Screen Contest: The Winners" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/01/robloxbackground3.png" title="ROBLOX Studio Splash Screen Contest: The Winners" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/01/roblox-studio-splash-screen-contest-the-winners/" title="ROBLOX Studio Splash Screen Contest: The Winners" >ROBLOX Studio Splash Screen Contest: The Winners</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/01/robloxians-respond-why-do-you-build/" title="ROBLOXians Respond: Why Do You Build?" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/03/Studio-icon-2D.png" title="ROBLOXians Respond: Why Do You Build?" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/01/robloxians-respond-why-do-you-build/" title="ROBLOXians Respond: Why Do You Build?" >ROBLOXians Respond: Why Do You Build?</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/01/d4rk886-creator-of-base-wars-the-land/" title="Spotlight: D4rk886, Creator of Base Wars: The Land " class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/01/D4rk886.png" title="Spotlight: D4rk886, Creator of Base Wars: The Land " class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/01/d4rk886-creator-of-base-wars-the-land/" title="Spotlight: D4rk886, Creator of Base Wars: The Land " >Spotlight: D4rk886, Creator of Base Wars: The Land </a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/01/be-a-roblox-tycoon-tips-and-stats/" title="Be a ROBLOX Tycoon: Earn Robux With Game Passes and Gear " class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/01/Robuck2.png" title="Be a ROBLOX Tycoon: Earn Robux With Game Passes and Gear " class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/01/be-a-roblox-tycoon-tips-and-stats/" title="Be a ROBLOX Tycoon: Earn Robux With Game Passes and Gear " >Be a ROBLOX Tycoon: Earn Robux With Game Passes and Gear </a></li></ul></div></aside><aside id="text-5" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><h2> <a href="http://blog.roblox.com/blog-mailing-list-signup-form/" ><img src="http://blog.roblox.com/wp-content/uploads/2012/07/Blog-Subscription.jpg" width="240" height="75"></a> </h2></div>
+		</div></aside><div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					<aside id="roblox_tweets" class="widget widget_text">
+	<div class="aside widget_text">	<h3 class="widget-title"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/icon-twitter.png"> Twitter</h3>
+			<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" data-cards="hidden"><p>In this edition of Spotlight, we talk with D4rk886 about Base Wars: The Land, and much more. <a href="http://t.co/hgN46raJ" title="http://ow.ly/hfkFS">ow.ly/hfkFS</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=Shedletsky"><img src="https://si0.twimg.com/profile_images/947945684/184_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=Shedletsky">Shedletsky</a>
+ <blockquote class="twitter-tweet" data-cards="hidden"><p>The entire company is going to Tahoe this weekend to celebrate hitting 100,000 concurrent players. But now we're at 140,000.		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=VideoGamesFacts"><img src="https://si0.twimg.com/profile_images/2996734530/fe7f999a4c4d60c5a238f75f0f8ef200_normal.jpeg" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=VideoGamesFacts">VideoGamesFacts</a>
+ <blockquote class="twitter-tweet" data-cards="hidden"><p>In 2012, users played Roblox for 176,000,000 hours. Have you played it?		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=massively"><img src="https://si0.twimg.com/profile_images/1115473487/m_tv_logo_normal.jpg" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=massively">massively</a>
+ <blockquote class="twitter-tweet tw-hide-media"><p>Roblox CEO David Baszucki talks mobile app, plans for the future: <a href="http://t.co/dcLAF0ly" title="http://ow.ly/glJUi">ow.ly/glJUi</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet tw-hide-media"><p>Featherweight parts: the path to 1 million parts in one ROBLOX world. <a href="http://t.co/IhMikNas" title="http://ow.ly/giLY2">ow.ly/giLY2</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+</div></aside>
+<aside id="categories-3" class="widget widget_categories"><div class="aside widget_categories"><h3 class="widget-title">Categories</h3>		<ul>
+	<li class="cat-item cat-item-28"><a href="http://blog.roblox.com/category/announcements/" title="View all posts filed under Announcements">Announcements</a>
+</li>
+	<li class="cat-item cat-item-2"><a href="http://blog.roblox.com/category/news/tales-from-the-pixel-mines/" title="Discussion of technical issues related to the development of Roblox">Bits and Bytes</a>
+</li>
+	<li class="cat-item cat-item-8"><a href="http://blog.roblox.com/category/news/contests/" title="Announcements, updates, and results of official ROBLOX contests.">Contests</a>
+</li>
+	<li class="cat-item cat-item-5"><a href="http://blog.roblox.com/category/news/deep-alpha/" title="Discussion of features so new they haven&#039;t even made it to alpha status">Deep Alpha</a>
+</li>
+	<li class="cat-item cat-item-3 current-cat"><a href="http://blog.roblox.com/category/news/design-docs/" title="Discussion relating to Roblox design decisions">Design Docs</a>
+</li>
+	<li class="cat-item cat-item-35"><a href="http://blog.roblox.com/category/education/" title="View all posts filed under Education">Education</a>
+</li>
+	<li class="cat-item cat-item-36"><a href="http://blog.roblox.com/category/gaming/" title="View all posts filed under Gaming">Gaming</a>
+</li>
+	<li class="cat-item cat-item-1 current-cat-parent"><a href="http://blog.roblox.com/category/news/" title="General Roblox news">News</a>
+</li>
+	<li class="cat-item cat-item-4"><a href="http://blog.roblox.com/category/news/release-notes/" title="Find out what is new in the current release of Roblox">Release Notes</a>
+</li>
+	<li class="cat-item cat-item-6"><a href="http://blog.roblox.com/category/news/reports-from-robloxia/" title="Articles about our players and staff members.">Reports From Robloxia</a>
+</li>
+	<li class="cat-item cat-item-33"><a href="http://blog.roblox.com/category/news/reviews/" title="View all posts filed under Reviews">Reviews</a>
+</li>
+	<li class="cat-item cat-item-34"><a href="http://blog.roblox.com/category/tech/" title="View all posts filed under Tech">Tech</a>
+</li>
+	<li class="cat-item cat-item-14"><a href="http://blog.roblox.com/category/news/tutorials/" title="Videos and articles about how to do almost everything on ROBLOX.">Tutorials</a>
+</li>
+	<li class="cat-item cat-item-21"><a href="http://blog.roblox.com/category/uncategorized/" title="View all posts filed under Uncategorized">Uncategorized</a>
+</li>
+		</ul>
+</div></aside><aside id="linkcat-9" class="widget widget_links"><div class="aside widget_links"><h3 class="widget-title">ROBLOX</h3>
+	<ul class='xoxo blogroll'>
+<li><a href="http://wiki.roblox.com" title="Articles for Lua scripting and building in ROBLOX Studio." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com']);">Building/Scripting Wiki</a></li>
+<li><a href="http://www.facebook.com/roblox" rel="me" title="ROBLOX Facebook Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.facebook.com/roblox']);">Facebook</a></li>
+<li><a href="http://www.roblox.com/Parents.aspx" rel="me" title="The Parent&#8217;s section of the ROBLOX website." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.roblox.com/Parents.aspx']);">Parents</a></li>
+<li><a href="http://wiki.roblox.com/index.php/Change_Log" rel="me" title="A list of changes in each update of ROBLOX." target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com/index.php/Change_Log']);">Product Change Log</a></li>
+<li><a href="http://blog.roblox.com/?feed=rss" rel="me" title="RSS feed of this blog.">RSS Feed</a></li>
+<li><a href="http://www.twitter.com/roblox" rel="me" title="ROBLOX Twitter Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.twitter.com/roblox']);">Twitter</a></li>
+<li><a href="http://community.roblox.com/wallpapers" title="ROBLOX wallpapers for your computer desktop." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://community.roblox.com/wallpapers']);">Wallpapers</a></li>
+<li><a href="http://www.youtube.com/roblox" rel="me" title="ROBLOX YouTube Channel" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.youtube.com/roblox']);">YouTube</a></li>
+
+	</ul>
+</div></aside>
+<aside id="archives-3" class="widget widget_archive"><div class="aside widget_archive"><h3 class="widget-title">Archives</h3>		<select name="archive-dropdown" onchange='document.location.href=this.options[this.selectedIndex].value;'> <option value="">Select Month</option> 	<option value='http://blog.roblox.com/2013/02/'> February 2013 </option>
+	<option value='http://blog.roblox.com/2013/01/'> January 2013 </option>
+	<option value='http://blog.roblox.com/2012/12/'> December 2012 </option>
+	<option value='http://blog.roblox.com/2012/11/'> November 2012 </option>
+	<option value='http://blog.roblox.com/2012/10/'> October 2012 </option>
+	<option value='http://blog.roblox.com/2012/09/'> September 2012 </option>
+	<option value='http://blog.roblox.com/2012/08/'> August 2012 </option>
+	<option value='http://blog.roblox.com/2012/07/'> July 2012 </option>
+	<option value='http://blog.roblox.com/2012/06/'> June 2012 </option>
+	<option value='http://blog.roblox.com/2012/05/'> May 2012 </option>
+	<option value='http://blog.roblox.com/2012/04/'> April 2012 </option>
+	<option value='http://blog.roblox.com/2012/03/'> March 2012 </option>
+	<option value='http://blog.roblox.com/2012/02/'> February 2012 </option>
+	<option value='http://blog.roblox.com/2012/01/'> January 2012 </option>
+	<option value='http://blog.roblox.com/2011/12/'> December 2011 </option>
+	<option value='http://blog.roblox.com/2011/11/'> November 2011 </option>
+	<option value='http://blog.roblox.com/2011/10/'> October 2011 </option>
+	<option value='http://blog.roblox.com/2011/09/'> September 2011 </option>
+	<option value='http://blog.roblox.com/2011/08/'> August 2011 </option>
+	<option value='http://blog.roblox.com/2011/07/'> July 2011 </option>
+	<option value='http://blog.roblox.com/2011/06/'> June 2011 </option>
+	<option value='http://blog.roblox.com/2011/05/'> May 2011 </option>
+	<option value='http://blog.roblox.com/2011/04/'> April 2011 </option>
+	<option value='http://blog.roblox.com/2011/03/'> March 2011 </option>
+	<option value='http://blog.roblox.com/2011/02/'> February 2011 </option>
+	<option value='http://blog.roblox.com/2011/01/'> January 2011 </option>
+	<option value='http://blog.roblox.com/2010/12/'> December 2010 </option>
+	<option value='http://blog.roblox.com/2010/11/'> November 2010 </option>
+	<option value='http://blog.roblox.com/2010/10/'> October 2010 </option>
+	<option value='http://blog.roblox.com/2010/09/'> September 2010 </option>
+	<option value='http://blog.roblox.com/2010/08/'> August 2010 </option>
+	<option value='http://blog.roblox.com/2010/07/'> July 2010 </option>
+	<option value='http://blog.roblox.com/2010/06/'> June 2010 </option>
+	<option value='http://blog.roblox.com/2010/05/'> May 2010 </option>
+	<option value='http://blog.roblox.com/2010/04/'> April 2010 </option>
+	<option value='http://blog.roblox.com/2010/03/'> March 2010 </option>
+	<option value='http://blog.roblox.com/2010/02/'> February 2010 </option>
+	<option value='http://blog.roblox.com/2010/01/'> January 2010 </option>
+	<option value='http://blog.roblox.com/2009/12/'> December 2009 </option>
+	<option value='http://blog.roblox.com/2009/11/'> November 2009 </option>
+	<option value='http://blog.roblox.com/2009/10/'> October 2009 </option>
+	<option value='http://blog.roblox.com/2009/09/'> September 2009 </option>
+	<option value='http://blog.roblox.com/2009/08/'> August 2009 </option>
+	<option value='http://blog.roblox.com/2009/07/'> July 2009 </option>
+	<option value='http://blog.roblox.com/2009/06/'> June 2009 </option>
+	<option value='http://blog.roblox.com/2009/05/'> May 2009 </option>
+	<option value='http://blog.roblox.com/2009/04/'> April 2009 </option>
+	<option value='http://blog.roblox.com/2009/03/'> March 2009 </option>
+	<option value='http://blog.roblox.com/2009/02/'> February 2009 </option>
+	<option value='http://blog.roblox.com/2009/01/'> January 2009 </option>
+	<option value='http://blog.roblox.com/2008/12/'> December 2008 </option>
+	<option value='http://blog.roblox.com/2008/11/'> November 2008 </option>
+	<option value='http://blog.roblox.com/2008/10/'> October 2008 </option>
+	<option value='http://blog.roblox.com/2008/09/'> September 2008 </option>
+	<option value='http://blog.roblox.com/2008/08/'> August 2008 </option>
+	<option value='http://blog.roblox.com/2008/07/'> July 2008 </option>
+	<option value='http://blog.roblox.com/2008/06/'> June 2008 </option>
+	<option value='http://blog.roblox.com/2008/05/'> May 2008 </option>
+	<option value='http://blog.roblox.com/2008/04/'> April 2008 </option>
+	<option value='http://blog.roblox.com/2008/03/'> March 2008 </option>
+	<option value='http://blog.roblox.com/2008/02/'> February 2008 </option>
+	<option value='http://blog.roblox.com/2008/01/'> January 2008 </option>
+	<option value='http://blog.roblox.com/2007/12/'> December 2007 </option>
+	<option value='http://blog.roblox.com/2007/11/'> November 2007 </option>
+	<option value='http://blog.roblox.com/2007/10/'> October 2007 </option>
+	<option value='http://blog.roblox.com/2007/09/'> September 2007 </option>
+	<option value='http://blog.roblox.com/2007/08/'> August 2007 </option>
+	<option value='http://blog.roblox.com/2007/07/'> July 2007 </option>
+	<option value='http://blog.roblox.com/2007/06/'> June 2007 </option>
+	<option value='http://blog.roblox.com/2007/05/'> May 2007 </option>
+	<option value='http://blog.roblox.com/2007/04/'> April 2007 </option>
+	<option value='http://blog.roblox.com/2007/03/'> March 2007 </option>
+	<option value='http://blog.roblox.com/2007/02/'> February 2007 </option>
+	<option value='http://blog.roblox.com/2007/01/'> January 2007 </option>
+	<option value='http://blog.roblox.com/2006/12/'> December 2006 </option>
+ </select>
+</div></aside>		</div><!-- #secondary .widget-area -->
+		<div class="clearBreak"></div>
+	</div><!-- #main -->
+	<div class="clearBreak"></div>
+</div><!-- #page -->
+	<footer id="colophon" role="contentinfo">
+		<div id="bottomFooter">
+			<div class="inner">
+				
+				
+<div id="supplementary" class="two">
+		<div id="first" class="widget-area" role="complementary">
+		<aside id="text-8" class="widget widget_text">			<div class="textwidget"><p class="logo">
+    	<a href="http://roblox.com">
+      	<span style="font-weight:900;">ROBLOX</span>
+        <span style="font-family:Arial, Helvetica, sans-serif">.com</span>
+      </a>
+    </p></div>
+		</aside>	</div><!-- #first .widget-area -->
+	
+		<div id="second" class="widget-area" role="complementary">
+		<aside id="nav_menu-3" class="widget widget_nav_menu"><div class="menu-main-footer-container"><ul id="menu-main-footer" class="menu"><li id="menu-item-6513" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6513"><a href="http://blog.roblox.com" >Blog Home</a></li>
+<li id="menu-item-8138" class="copyright menu-item menu-item-type-custom menu-item-object-custom menu-item-8138"><a href="#">©2012 ROBLOX Corporation</a></li>
+</ul></div></aside>	</div><!-- #second .widget-area -->
+	
+	</div><!-- #supplementary -->	
+				<div id="site-generator">
+										
+				</div>
+			</div>
+		</div>
+	</footer><!-- #colophon -->
+
+
+<!-- Lightbox Plus v2.3 - 2011.08.11 - Message: 0-->
+<script type="text/javascript">
+jQuery(document).ready(function($){
+  $("a[rel*=lightbox]").colorbox({opacity:0.8});
+});
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/lightbox-plus/js/jquery.colorbox-min.js?ver=1.3.17.2'></script>
+<!--stats_footer_test--><script src="http://stats.wordpress.com/e-201305.js" type="text/javascript"></script>
+<script type="text/javascript">
+st_go({blog:'11460318',v:'ext',post:'0'});
+var load_cmc = function(){linktracker_init(11460318,0,2);};
+if ( typeof addLoadEvent != 'undefined' ) addLoadEvent(load_cmc);
+else load_cmc();
+</script>
+
+</body>
+</html>

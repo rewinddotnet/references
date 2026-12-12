@@ -1,0 +1,81 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head><title>
+	ROBLOX Login
+</title>
+<link rel='stylesheet' href='/CSS/Base/CSS/FetchCSS?path=main___ed005b874efc85fba66f596c1f500879_m.css' />
+<script type='text/javascript' src='//ajax.aspnetcdn.com/ajax/jQuery/jquery-1.7.2.min.js'></script>
+<script type='text/javascript'>window.jQuery || document.write("<script type='text/javascript' src='/js/jquery/jquery-1.7.2.min.js'><\/script>")</script>
+<script type='text/javascript' src='//ajax.aspnetcdn.com/ajax/4.0/1/MicrosoftAjax.js'></script>
+<script type='text/javascript'>window.Sys || document.write("<script type='text/javascript' src='/js/Microsoft/MicrosoftAjax.js'><\/script>")</script>
+
+<script type='text/javascript' src='https://s3.amazonaws.com/js.roblox.com/d4b0785bfa3fafacca8b6bca21e3209c.js'></script>
+</head>
+<body style="background: #E1E1E1;" data-parent-url="http://www.roblox.com/catalog/Default.aspx?m=BestSelling&amp;c=10&amp;t=PastWeek&amp;d=All&amp;q=football&amp;mn=-9223372036854775808&amp;mx=9223372036854775807" data-captchaon="false" data-clientipaddress="207.241.229.207" data-redirecttohttp ="true" roblox-js-usercheckcontrollerenabled="True">
+ <div id="NotLoggedInPanel">
+	<form name="FacebookLoginForm" method="post" action="/Login/iFrameLogin.aspx?loginRedirect=True&amp;parentUrl=http%3a%2f%2fwww.roblox.com%2fcatalog%2fDefault.aspx%3fm%3dBestSelling%26c%3d10%26t%3dPastWeek%26d%3dAll%26q%3dfootball%26mn%3d-9223372036854775808%26mx%3d9223372036854775807" id="FacebookLoginForm">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMjA5OTM1NzI4OQ9kFgICAQ9kFgICARAWAh4GYWN0aW9uBeMBL0xvZ2luL2lGcmFtZUxvZ2luLmFzcHg/bG9naW5SZWRpcmVjdD1UcnVlJnBhcmVudFVybD1odHRwJTNhJTJmJTJmd3d3LnJvYmxveC5jb20lMmZjYXRhbG9nJTJmRGVmYXVsdC5hc3B4JTNmbSUzZEJlc3RTZWxsaW5nJTI2YyUzZDEwJTI2dCUzZFBhc3RXZWVrJTI2ZCUzZEFsbCUyNnElM2Rmb290YmFsbCUyNm1uJTNkLTkyMjMzNzIwMzY4NTQ3NzU4MDglMjZteCUzZDkyMjMzNzIwMzY4NTQ3NzU4MDdkZGSwrY6bBg5qoHNO+4/X/Co2q76oTg==" />
+</div>
+
+
+<script src="/ScriptResource.axd?d=RgjPP8L_EePZNK3Fwy7aE27Vbbn9J24pujHaZHTAgaIgwmk41Rm6mBPdMeHbJEAMG0PoWGVcT6QLEU1_-XdpLJQDIQ2QAw_mYBztYWtpfscbAyI2IFf3VNF25p8fgKIENhsX8egJxbN8Tnf0rXTdKejGZyGp5mMcVCUwAX2NbaxEesFAPW6Zm_8FU6B0Y7JOZjqoPEoXehmdei29uH4F_TEhfyBicdwFFMfLuXjzrKfkT3pRegeIXsFAM14TOm_ZjQ-6cekngFhoxybxVTrjB3mEFP7LjgcILzhgV-fzU2TWz5Yk0" type="text/javascript"></script>
+<script src="../Services/Secure/LoginService.asmx/js" type="text/javascript"></script>
+<div>
+
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEWAwKDiIL2BQKvruq2CALSxeCRD9Zw9O2Tu6bgMnlSAXmSDDH5xuEY" />
+</div>
+        
+        <div id="LoginForm">
+            <div class="newLogin" id="newLoginContainer">                
+                <div class="UserNameDiv">
+                    <label class="LoginFormLabel"  for="UserName">Username</label>
+                    <br /><input name="UserName" type="text" id="UserName" class="LoginFormInput" name="UserName" />
+                </div>
+                <div class="PasswordDiv">
+                    <label class="LoginFormLabel" for="Password">Password</label>
+					<a href="ResetPasswordRequest.aspx" target="_top" class="ResetPassword">Forgot password?</a>
+                    <br /><input name="Password" type="password" id="Password" class="LoginFormInput" style="width:152px;" />
+                </div>
+				<div style="clear:both"></div>
+                <div id="iFrameCaptchaControl">
+                    
+                </div>
+				<div id="ErrorMessage" style="color:Red"></div>
+                <div class="LoginFormFieldSet">
+					<span style="font: normal 12px arial;color: black;position: absolute;top: 50%;margin-top: -8px;">
+						Not a member?
+						<a href="NewAge.aspx" style="font: bold 12px Arial;color: #095FB5;" target="_top">Sign up!</a>
+					</span>
+					<span id="LoginButtonActive"><a id="LoginButton" tabindex="4" class="iFrameBlueLogin"></a></span>
+					<span id="LoggingInStatus" style="display: none; font: bold 12px arial; position: absolute; right: 8px;margin-top: -11px;top: 50%;">
+						<img src="https://s3.amazonaws.com/images.roblox.com/6ec6fa292c1dcdb130dcf316ac050719.gif" style="margin-right: 5px;width: 20px;height: 20px;" alt="" />
+						<span style="top: -5px;position: absolute;position: relative;">Logging in...</span>
+					</span>
+                </div>
+				<div id="SocialNetworkSignIn">
+					<div id="fb-root"></div>
+					 
+					<div id="facebookSignIn">
+						<a class="facebook-login"  href="/Facebook/SignIn?returnTo=http%3a%2f%2fwww.roblox.com%2fcatalog%2fDefault.aspx%3fm%3dBestSelling%26c%3d10%26t%3dPastWeek%26d%3dAll%26q%3dfootball%26mn%3d-9223372036854775808%26mx%3d9223372036854775807" target="_top" ref="form-facebook">
+  	                        <span class="left"></span>
+                            <span class="middle">Login with Facebook<span>Login with Facebook</span></span>
+                            <span class="right"></span>
+	                    </a>
+					</div>
+					
+				</div>
+            </div>
+        </div>
+    </form>
+  </div>
+	<script type="text/javascript">		
+		$(function () {			
+			Roblox.iFrameLogin.init();
+		});
+	</script>
+</body>
+</html>

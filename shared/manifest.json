@@ -1,0 +1,1881 @@
+{
+  "era": "shared",
+  "files": [
+    {
+      "file": "catalog-item/limited-copies/fandom-limited-item-rev641074.json",
+      "originalFile": "catalog-item/2014-2015-limited-copies/fandom-limited-item-rev641074.source.json",
+      "sha256": "cb0018a4158fb68a51cd290115db9a2743a077a54f9b17daffd1f23fd8c7f909",
+      "bytes": 7951,
+      "capture": "live API, retrieved 2026-11-16; revision 2018-12-10T05:09:11Z",
+      "originalUrl": "https://roblox.fandom.com/api.php?action=query&prop=revisions&revids=641074&rvprop=ids|timestamp|user|comment|content&rvslots=main&format=json",
+      "role": "later source, not used"
+    },
+    {
+      "file": "catalog-item/limited-copies/fandom-limited-item-rev642141-20181212.json",
+      "originalFile": "catalog-item/2014-2015-limited-copies/fandom-limited-item-rev642141-20181212.source.json",
+      "sha256": "31f8fbc4c92e808b99f9b9f048fbbf7b74cbe18ab754d2f89c8106cf4608f909",
+      "bytes": 7974,
+      "capture": "live API, retrieved 2026-11-16; revision 2018-12-12T13:52:37Z",
+      "originalUrl": "https://roblox.fandom.com/api.php?action=query&prop=revisions&revids=642141&rvprop=ids|timestamp|user|comment|content&rvslots=main&format=json",
+      "role": "later source, not used"
+    },
+    {
+      "file": "catalog-item/limited-copies/help-how-to-sell-2015-10-06.html",
+      "originalFile": "catalog-item/2014-2015-limited-copies/help-how-to-sell-20151006055406.source.html",
+      "sha256": "8df9a9ca7cb5fe4656649394ebb87e4c4ec9d709fc8ecfcdfa0b6b6d53db2685",
+      "bytes": 10758,
+      "capture": "20151006055406",
+      "originalUrl": "https://en.help.roblox.com/hc/en-us/articles/203313260-How-to-sell-hats-Where-is-the-hat-I-just-bought-",
+      "archiveUrl": "https://web.archive.org/web/20151006055406id_/https://en.help.roblox.com/hc/en-us/articles/203313260-How-to-sell-hats-Where-is-the-hat-I-just-bought-",
+      "viewer": "signed out",
+      "role": "observed (October 6, 2015; generation not established)"
+    },
+    {
+      "file": "catalog-item/limited-copies/item-page-bundle-2014-06-04.js",
+      "originalFile": "catalog-item/2014-2015-limited-copies/item-page-bundle-20140604052533.source.js",
+      "sha256": "926899489f9567e6c5715f43e4862a458683a8ca5966592eac51e2bf9667bac0",
+      "bytes": 97487,
+      "capture": "20140604052533",
+      "originalUrl": "http://js.rbxcdn.com/ad07ed74b8b77a7486efe4c57dbbeff0.js",
+      "archiveUrl": "https://web.archive.org/web/20140604052533id_/http://js.rbxcdn.com/ad07ed74b8b77a7486efe4c57dbbeff0.js",
+      "viewer": "none: a script bundle",
+      "role": "observed (in window, June 4, 2014)"
+    },
+    {
+      "file": "catalog-item/limited-copies/rblxnn-multiple-copies-2018-09-18.html",
+      "originalFile": "catalog-item/2014-2015-limited-copies/rblxnn-multiple-copies-20180918233013.source.html",
+      "sha256": "64b4ea5c6ab4116823f1fe9edd79e40b303001a4a7ff610f358e19c8b4988f27",
+      "bytes": 78259,
+      "capture": "20180918233013",
+      "originalUrl": "http://rblxnn.blogspot.com/2013/03/own-and-trade-multiple-copies-of.html",
+      "archiveUrl": "https://web.archive.org/web/20180918233013id_/http://rblxnn.blogspot.com/2013/03/own-and-trade-multiple-copies-of.html",
+      "viewer": "fan news blog quoting ROBLOX",
+      "role": "observed (named donor, March 21, 2013 post)"
+    },
+    {
+      "file": "catalog-item/limited-copies/wikia-limited-2015-08-31.html",
+      "originalFile": "catalog-item/2014-2015-limited-copies/wikia-limited-20150831185530.source.html",
+      "sha256": "3d88eee6af23288d98e4523106413dbe8a3434183a705ebd7197f22e28726c75",
+      "bytes": 63190,
+      "capture": "20150831185530",
+      "originalUrl": "http://roblox.wikia.com:80/wiki/Limited",
+      "archiveUrl": "https://web.archive.org/web/20150831185530id_/http://roblox.wikia.com:80/wiki/Limited",
+      "viewer": "signed out",
+      "role": "observed (August 31, 2015; fan wiki)"
+    },
+    {
+      "file": "donors/game-detail-2017/authenticated/group.html",
+      "originalFile": "donors/game-detail-2017M/authenticated/group.source.html",
+      "sha256": "389a2c8d0636d7f8fb3c06f3ac2730e154a6773412b47d1352756d1de53bafdf",
+      "bytes": 172602,
+      "viewer": "Authenticated",
+      "role": "Groups - ROBLOX"
+    },
+    {
+      "file": "donors/hamblox-trade-window/tradewindow.html",
+      "originalFile": "donors/hamblox-trade-window/tradewindow.source.html",
+      "sha256": "cdaf9bd234e50c77ac42522c6f02d7c039d82d38b5bfe61a08032ff404d08cc8",
+      "bytes": 29464,
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/random%20pages/tradewindow.html",
+      "role": "observed (same generation, composite: November 2013 head, body no earlier than June 2017)"
+    },
+    {
+      "file": "donors/profiles-2011/media/e4f095fe2d996051165fbdd989ac119df0219dde7c3b2898414078bd751647b5.jpeg",
+      "originalFile": "donors/profiles-2011M/media/e4f095fe2d996051165fbdd989ac119df0219dde7c3b2898414078bd751647b5.jpeg",
+      "sha256": "e4f095fe2d996051165fbdd989ac119df0219dde7c3b2898414078bd751647b5",
+      "bytes": 834,
+      "originalUrl": "http://www.roblox.com/images/friendsbar/friend_dropdownBtn20h.jpg"
+    },
+    {
+      "file": "donors/roblonium-signup-validator/SignupFormValidator.js",
+      "originalFile": "donors/roblonium-signup-validator/SignupFormValidator.source.js",
+      "sha256": "d2e1f87315011638907d89eb84d284b1162b19cf7e4bbd4de08999bd04443ed3",
+      "bytes": 11932,
+      "originalUrl": "https://archive.roblonium.com/Web/JS.rar",
+      "role": "observed (same generation, undated)"
+    },
+    {
+      "file": "donors/roblonium-trade-scripts/AsyncOfferWithRobux.js",
+      "originalFile": "donors/roblonium-trade-scripts/AsyncOfferWithRobux.source.js",
+      "sha256": "a291fb04d99460f18ad3c198769aff2b8f44717329cbfb33981f6d583147bb20",
+      "bytes": 21286,
+      "originalUrl": "https://archive.roblonium.com/Web/JS.rar",
+      "role": "observed (same generation, undated)"
+    },
+    {
+      "file": "donors/roblonium-trade-scripts/InventoryControl.js",
+      "originalFile": "donors/roblonium-trade-scripts/InventoryControl.source.js",
+      "sha256": "e78888ad26dca5683829f0249a6786d9e177e9eb155c8df7abe5f6e122de593f",
+      "bytes": 5279,
+      "originalUrl": "https://archive.roblonium.com/Web/JS.rar",
+      "role": "observed (later revision of the same generation, no earlier than June 2017)"
+    },
+    {
+      "file": "donors/roblonium-trade-scripts/Trade.css",
+      "originalFile": "donors/roblonium-trade-scripts/Trade.source.css",
+      "sha256": "61e1966ff112887794cb6e811c784fac708daf3d73d26fb8912dede28275fb6e",
+      "bytes": 11459,
+      "originalUrl": "https://archive.roblonium.com/Web/2013CSS.rar",
+      "role": "observed (same generation, after July 2015)"
+    },
+    {
+      "file": "donors/roblonium-trade-scripts/TradeRequest.js",
+      "originalFile": "donors/roblonium-trade-scripts/TradeRequest.source.js",
+      "sha256": "b4a69a279dd90307f544ad31c0830cb1370e753567d8bf89b588c64583fd21bd",
+      "bytes": 18858,
+      "originalUrl": "https://archive.roblonium.com/Web/JS.rar",
+      "role": "observed (same generation, after the window)"
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-360360.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360360.xml",
+      "sha256": "27203c26f36c987ce9fe6bd39ed60523a4ee50ce4f93d34997893302a2faf767",
+      "bytes": 1524
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-360362.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360362.xml",
+      "sha256": "2ad3c819f66ef6da4719f81325ed1722a84a48680dc49f2705c61191ba18ac4c",
+      "bytes": 1924
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-360363.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360363.xml",
+      "sha256": "73e4e330dbe96ca2b7c68007febb459875e048c1e3832de6216a8b5d489cae1a",
+      "bytes": 6830
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-360365.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360365.xml",
+      "sha256": "8ac3916694dad6ba34839e5b441d5f4c711c96a42d845eb7282830ea848e8391",
+      "bytes": 9150
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-360369.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360369.xml",
+      "sha256": "9f4fa5441ff6fe98e3aed603ab39068c1fde3541acce737d42f5d858430daadd",
+      "bytes": 8338
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-360371.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360371.xml",
+      "sha256": "b653fe5cdb9b370568d6d7c8e5bfd9b58842b4cd15949198b1adf379a0cd1bef",
+      "bytes": 3386
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-360372.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360372.xml",
+      "sha256": "92a862629ff8020acaae27c8d5c953bb5292d54774304eba97d192e73604cf2c",
+      "bytes": 8648
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-360375.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360375.xml",
+      "sha256": "5bc80a05c56ccb9ac2e2b4aee2b67d1165697752b49c024d76df545ce4d6a9c2",
+      "bytes": 2649
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-360378.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360378.xml",
+      "sha256": "f66cc7b186b210657d0a9e99af7e84ab689a3959fafae936f999708242a3f318",
+      "bytes": 5392
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-360380.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360380.xml",
+      "sha256": "4e8e64d47a3137eab539a3a4f149c569bd194259457badba0838c1cbbf6f4d51",
+      "bytes": 19730
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-383875.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-383875.xml",
+      "sha256": "204186e33184341b2fd59d63603c9c91546f11d57cb8b8eb4d19a1b252e9e14f",
+      "bytes": 396
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-383878.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-383878.xml",
+      "sha256": "0fd47519c9baf38d6f959fbe6ef69359dc8abdc97498f9a79e87e7397d08b257",
+      "bytes": 2309
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-383879.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-383879.xml",
+      "sha256": "f911ec9379b24d580bc27ae229b39f03122b2e615b7e8c96cd7276ff0e18f781",
+      "bytes": 2596
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-400993.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-400993.xml",
+      "sha256": "4a45d554e00dfa0e7fd62f70a9385a0382a5e082502f9b055000df1d9884a59f",
+      "bytes": 11272
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-433570.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-433570.xml",
+      "sha256": "7211714c85f8e5db66fce70853ad0161c316a9b277fca2aacf3d0d9189e5b8c7",
+      "bytes": 2259
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-433603.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-433603.xml",
+      "sha256": "dae4de2ba75a63d3ad3b3e775231713bdd2d3a846ff5645969bbe200bf04382f",
+      "bytes": 6332
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-438059.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-438059.xml",
+      "sha256": "b57295471ce3d7249df2bc89880ede4ac161bc19f2796208e9ddf30c80b6c369",
+      "bytes": 1874
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/sid-462226.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/sid-462226.xml",
+      "sha256": "f30154752f74f53a4b5cf347100e042f0e061ad45a08416a87e7cc8617cdcc7b",
+      "bytes": 763
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/user-11744447.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/user-11744447.xml",
+      "sha256": "3c5824742bb12d601196c8aa958bbcf88508a532df7789b03f88b12c35319c44",
+      "bytes": 5238
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/user-18881789.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/user-18881789.xml",
+      "sha256": "df778ab265e6201efa8b4141c3daee204b234dcba813d0461b053dd07656fa02",
+      "bytes": 2217
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/user-18881808.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/user-18881808.xml",
+      "sha256": "a754aca4998ec7666d588fae7a67eb865a3579d3f358502bb0d65ee4231ec9ff",
+      "bytes": 13
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/user-18881829.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/user-18881829.xml",
+      "sha256": "4b5306d4a0007d12c01bc1104138e07587f1b75879a5c529edfd527cbbfc88af",
+      "bytes": 3065
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/user-18881853.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/user-18881853.xml",
+      "sha256": "a754aca4998ec7666d588fae7a67eb865a3579d3f358502bb0d65ee4231ec9ff",
+      "bytes": 13
+    },
+    {
+      "file": "donors/stamper-official-sets/mirror/user-18881866.xml",
+      "originalFile": "donors/stamper-official-sets/mirror/user-18881866.xml",
+      "sha256": "a754aca4998ec7666d588fae7a67eb865a3579d3f358502bb0d65ee4231ec9ff",
+      "bytes": 13
+    },
+    {
+      "file": "donors/stamper-official-sets/wayback/sethandler_2013-01-24_startRowIndex=0_setID=360378_.raw",
+      "originalFile": "donors/stamper-official-sets/wayback/sethandler_20130124233932_startRowIndex=0_setID=360378_.raw",
+      "sha256": "cf6ab46d3a91cf109484a762592d8ec614d4feff7f91e1c56c18b406fa2cf18c",
+      "bytes": 2650,
+      "capture": "20130124233932"
+    },
+    {
+      "file": "donors/stamper-official-sets/wayback/sethandler_2013-01-25_startRowIndex=0_setID=360380_.raw",
+      "originalFile": "donors/stamper-official-sets/wayback/sethandler_20130125000844_startRowIndex=0_setID=360380_.raw",
+      "sha256": "a6f7db919080364f650ef7085e0e48dac947201ac4670bb15974fd3ebf720b82",
+      "bytes": 4747,
+      "capture": "20130125000844"
+    },
+    {
+      "file": "donors/stamper-official-sets/wayback/sethandler_2016-04-22_startRowIndex=0_setID=360369_.raw",
+      "originalFile": "donors/stamper-official-sets/wayback/sethandler_20160422022655_startRowIndex=0_setID=360369_.raw",
+      "sha256": "b6a33f4d1e7d9e8fc6b25b12e688fac33244eb02e741616cfe176db9b461c481",
+      "bytes": 4498,
+      "capture": "20160422022655"
+    },
+    {
+      "file": "donors/stamper-official-sets/wayback/sethandler_2016-06-05_startRowIndex=26_setID=360380_.raw",
+      "originalFile": "donors/stamper-official-sets/wayback/sethandler_20160605153642_startRowIndex=26_setID=360380_.raw",
+      "sha256": "ce80f9308be4949e5e17ca960939a75cfd26beb922c2a52eb9386b991559cb47",
+      "bytes": 5378,
+      "capture": "20160605153642"
+    },
+    {
+      "file": "donors/stamper-official-sets/wayback/sethandler_2016-06-05_startRowIndex=0_setID=360363_.raw",
+      "originalFile": "donors/stamper-official-sets/wayback/sethandler_20160605195433_startRowIndex=0_setID=360363_.raw",
+      "sha256": "98495093990837f1a29a4109adeca06d918aa942d5450d35392a7819309cc5d0",
+      "bytes": 3686,
+      "capture": "20160605195433"
+    },
+    {
+      "file": "donors/stamper-official-sets/wayback/sethandler_2016-06-05_startRowIndex=0_setID=360360_.raw",
+      "originalFile": "donors/stamper-official-sets/wayback/sethandler_20160605214652_startRowIndex=0_setID=360360_.raw",
+      "sha256": "725a4a2270f3eb7c361c83f28362697f1c33bbf6809c0fdf31b5b5e04f403218",
+      "bytes": 815,
+      "capture": "20160605214652"
+    },
+    {
+      "file": "donors/stamper-official-sets/wayback/sethandler_2018-01-15_startRowIndex=0_setID=360375_.raw",
+      "originalFile": "donors/stamper-official-sets/wayback/sethandler_20180115214945_startRowIndex=0_setID=360375_.raw",
+      "sha256": "b45ae399cf22055f799dcdc44acbfa00b227b2421c7c0eded0e86062a99fdd6b",
+      "bytes": 1419,
+      "capture": "20180115214945"
+    },
+    {
+      "file": "donors/stamper-official-sets/wayback/sethandler_2018-02-21_startRowIndex=0_setID=360371_.raw",
+      "originalFile": "donors/stamper-official-sets/wayback/sethandler_20180221012646_startRowIndex=0_setID=360371_.raw",
+      "sha256": "2449411a1922f915a3bb029c6caa63e126baa5e4bc888cb5f05561a6d0ca7fbd",
+      "bytes": 1808,
+      "capture": "20180221012646"
+    },
+    {
+      "file": "donors/stamper-official-sets/wayback/sethandler_2018-03-30_startRowIndex=0_setID=360362_.raw",
+      "originalFile": "donors/stamper-official-sets/wayback/sethandler_20180330020835_startRowIndex=0_setID=360362_.raw",
+      "sha256": "c2f738cd45b3e70ea5061a075d63fb1c966febb119dbbe7d97392e043862a293",
+      "bytes": 1040,
+      "capture": "20180330020835"
+    },
+    {
+      "file": "donors/stamper-official-sets/wayback/sethandler_getsets_11744447_20160116.raw",
+      "originalFile": "donors/stamper-official-sets/wayback/sethandler_getsets_11744447_20160116.raw",
+      "sha256": "08da96bd2ba27f696e466d44ebcdcb9cde26a9a0112793995e1c761e921be2c0",
+      "bytes": 2457
+    },
+    {
+      "file": "donors/stamper-official-sets/wayback/User.aspx-11744447-2013-07-04.html",
+      "originalFile": "donors/stamper-official-sets/wayback/User.aspx-11744447-20130704015554.html",
+      "sha256": "86c796168e8f1c7cd1e6f89b6f4b831d6c3254faa737641387162df40b28a3e8",
+      "bytes": 112345,
+      "capture": "20130704015554"
+    },
+    {
+      "file": "game-detail/video-thumbnail-gallery/christmas-rush-65070964-2014-12-04.html",
+      "originalFile": "game-detail/2014-2015-video-thumbnail-gallery/christmas-rush-65070964-20141204023235.source.html",
+      "sha256": "c5efab4ee572560423925ad023580a3ab124c1b627c924dc032adfd0a7e2f9a7",
+      "bytes": 87001,
+      "capture": "20141204023235",
+      "originalUrl": "http://www.roblox.com:80/Christmas-Rush-place?id=65070964",
+      "archiveUrl": "https://web.archive.org/web/20141204023235id_/http://www.roblox.com:80/Christmas-Rush-place?id=65070964",
+      "viewer": "Signed out (Wayback captures). The gallery has no viewer-dependent control; a signed-in visitor's and the owner's galleries are not captured.",
+      "role": "TigerCode's other Christmas Rush place: an image (1175275), then the video zxJB-SzFtyw (1175938), uploaded December 1, 2014 as \"Christmas Rush Video Thumbnail\"."
+    },
+    {
+      "file": "game-detail/video-thumbnail-gallery/christmas-rush-65578726-2014-02-18.html",
+      "originalFile": "game-detail/2014-2015-video-thumbnail-gallery/christmas-rush-65578726-20140218015552.source.html",
+      "sha256": "264ba24f93d168524f356490e26786948db18c91964e17bdbee67df691fbb34a",
+      "bytes": 67553,
+      "capture": "20140218015552",
+      "originalUrl": "http://www.roblox.com:80/ROBLOX-Christmas-Rush-Closed-place?id=65578726",
+      "archiveUrl": "https://web.archive.org/web/20140218015552id_/http://www.roblox.com:80/ROBLOX-Christmas-Rush-Closed-place?id=65578726",
+      "viewer": "Signed out (Wayback captures). The gallery has no viewer-dependent control; a signed-in visitor's and the owner's galleries are not captured.",
+      "role": "ROBLOX Christmas Rush [Closed] by TigerCode: the gallery's small items include a video, YouTube 8zIcI6WP0fI (uploaded December 19, 2012 as \"ROBLOX Christmas Rush Video Thumbnail\", its description naming place 65578726)."
+    },
+    {
+      "file": "game-detail/video-thumbnail-gallery/christmas-rush-65578726-2014-09-06.html",
+      "originalFile": "game-detail/2014-2015-video-thumbnail-gallery/christmas-rush-65578726-20140906030137.source.html",
+      "sha256": "14b30520dcfe609e0d3ddcf29b33937d910d8899553db41e49d1853f0ffc5572",
+      "bytes": 78529,
+      "capture": "20140906030137",
+      "originalUrl": "http://www.roblox.com/ROBLOX-Christmas-Rush-Closed-Fan-Club-Desc-place?id=65578726",
+      "archiveUrl": "https://web.archive.org/web/20140906030137id_/http://www.roblox.com/ROBLOX-Christmas-Rush-Closed-Fan-Club-Desc-place?id=65578726",
+      "viewer": "Signed out (Wayback captures). The gallery has no viewer-dependent control; a signed-in visitor's and the owner's galleries are not captured.",
+      "role": "Two small items: an image (placeMediaItemId 847975), then the video 8zIcI6WP0fI (847979)."
+    },
+    {
+      "file": "game-detail/video-thumbnail-gallery/christmas-rush-65578726-2014-12-24.html",
+      "originalFile": "game-detail/2014-2015-video-thumbnail-gallery/christmas-rush-65578726-20141224173547.source.html",
+      "sha256": "d9057fabb05166cce5309e3f4790f28e81917fd7276b4e85219b42dd93f04563",
+      "bytes": 93872,
+      "capture": "20141224173547",
+      "originalUrl": "http://www.roblox.com:80/Christmas-Rush-Classic-place?id=65578726",
+      "archiveUrl": "https://web.archive.org/web/20141224173547id_/http://www.roblox.com:80/Christmas-Rush-Classic-place?id=65578726",
+      "viewer": "Signed out (Wayback captures). The gallery has no viewer-dependent control; a signed-in visitor's and the owner's galleries are not captured.",
+      "role": "ROBLOX Christmas Rush Classic [Unofficial]: three small items, image 1178881 (selected), image 847975, video 847979 (8zIcI6WP0fI); the large #bigGalleryThumbItem holds the place image at 500x280."
+    },
+    {
+      "file": "game-detail/video-thumbnail-gallery/christmas-rush-65578726-2015-01-27.html",
+      "originalFile": "game-detail/2014-2015-video-thumbnail-gallery/christmas-rush-65578726-20150127063711.source.html",
+      "sha256": "a2e72027d28385c86c276b985951fbaffc6c02cdd663874145ef6638593684d3",
+      "bytes": 93044,
+      "capture": "20150127063711",
+      "originalUrl": "http://www.roblox.com:80/Christmas-Rush-Classic-Closed-place?id=65578726",
+      "archiveUrl": "https://web.archive.org/web/20150127063711id_/http://www.roblox.com:80/Christmas-Rush-Classic-Closed-place?id=65578726",
+      "viewer": "Signed out (Wayback captures). The gallery has no viewer-dependent control; a signed-in visitor's and the owner's galleries are not captured.",
+      "role": "The same three items as December 24, 2014."
+    },
+    {
+      "file": "groups/roles-funds/succession-proposal-20150210.png",
+      "originalFile": "groups/roles-funds-2014-2015/succession-proposal-20150210.png",
+      "sha256": "dd4f5aae433173882508d9fde7178b42cd6b5fb516ab54bbfe9fda29961b75e1",
+      "bytes": 44543,
+      "originalUrl": "https://devforum.roblox.com/t/12831",
+      "role": "Edited Group Admin screenshot proposing Succession. Preserve as a proposal; never count it as an unmodified Settings capture or implement successor from it. Since October 1, 2026 the regions outside the Succession block (header, menu, Settings, Change Group Owner) are the layout evidence for the reconstructed Group Admin, with that caveat (docs/evidence/groups.md)."
+    },
+    {
+      "file": "profiles/trade-entry-video/aOvq-fewXPM-196.png",
+      "originalFile": "profiles/2014-2015-trade-entry-video/aOvq-fewXPM-196.png",
+      "sha256": "8cc9fcebfe4aff2097dc6662d35b802db3c89479968dd0b2791a2352a3c31245",
+      "bytes": 98524,
+      "originalUrl": "https://www.youtube.com/watch?v=aOvq-fewXPM",
+      "role": "Trade Items tab, Trade Type: Completed, newest rows 6/27/14 Shedletsky, 6/19/14 Xertios, 6/10/14 and 6/2/14 NoGreaterG..., all Completed; again only Trade Type and 'How do I send a trade?'."
+    },
+    {
+      "file": "profiles/trade-entry-video/aOvq-fewXPM-264.png",
+      "originalFile": "profiles/2014-2015-trade-entry-video/aOvq-fewXPM-264.png",
+      "sha256": "fd19f3ef50cbec610c9f15fc2976767113cd1b2fc2ab41bff261fa6ce51951c8",
+      "bytes": 94010,
+      "originalUrl": "https://www.youtube.com/watch?v=aOvq-fewXPM",
+      "role": "marleyxo's profile: the TBC overlay, Player Points 19K+, primary group Gold Vice, the blurb, and Friend Options▼, Send Message, More▼."
+    },
+    {
+      "file": "profiles/trade-entry-video/aOvq-fewXPM-267.png",
+      "originalFile": "profiles/2014-2015-trade-entry-video/aOvq-fewXPM-267.png",
+      "sha256": "521fe8666f06bfd4f537be6366c6f03f66eca7f805337625e618d4ea5dd2df7f",
+      "bytes": 33655,
+      "originalUrl": "https://www.youtube.com/watch?v=aOvq-fewXPM",
+      "role": "More open on the online friend: 'Join Game', then 'Trade Items' (hovered blue). No Invite To Party or Start Chatting."
+    },
+    {
+      "file": "profiles/trade-entry-video/AupKPye4lJ8-99.3.png",
+      "originalFile": "profiles/2014-2015-trade-entry-video/AupKPye4lJ8-99.3.png",
+      "sha256": "6679805a80d163d77e04a7f5a0196545657712a1ffd23c7a2c34f23385f8fec0",
+      "bytes": 44307,
+      "originalUrl": "https://www.youtube.com/watch?v=AupKPye4lJ8",
+      "role": "Friend Request Pending, Send Message (greyed) and More open: 'Join Game', 'Start Chatting', 'Trade Items' (pointer on Trade Items). No Invite To Party, no Block User."
+    },
+    {
+      "file": "profiles/trade-entry-video/jFIjwulUmwk-58.png",
+      "originalFile": "profiles/2014-2015-trade-entry-video/jFIjwulUmwk-58.png",
+      "sha256": "7229891f90f9cd2ff7e0b58a0845896e1997116ce35cf93c42a79deb1d99cf8c",
+      "bytes": 130967,
+      "originalUrl": "https://www.youtube.com/watch?v=jFIjwulUmwk",
+      "role": "hihi426's Profile, [ Offline ], the avatar with Enable 3D and no membership overlay; Active Places beside it."
+    },
+    {
+      "file": "profiles/trade-entry-video/jFIjwulUmwk-6.png",
+      "originalFile": "profiles/2014-2015-trade-entry-video/jFIjwulUmwk-6.png",
+      "sha256": "b17ab68ef27f738232d376a7551d47293db7d6ba3fb73ba41bfab205473772bf",
+      "bytes": 123030,
+      "originalUrl": "https://www.youtube.com/watch?v=jFIjwulUmwk",
+      "role": "Home, 'Hello, hihi624!', the avatar with the BC overlay; header R$41 and 82."
+    },
+    {
+      "file": "profiles/trade-entry-video/jFIjwulUmwk-92.png",
+      "originalFile": "profiles/2014-2015-trade-entry-video/jFIjwulUmwk-92.png",
+      "sha256": "77cb728a990e65b0568e637a2aba956ae3686151c68b16cbda4bc753fd5aa091",
+      "bytes": 145851,
+      "originalUrl": "https://www.youtube.com/watch?v=jFIjwulUmwk",
+      "role": "Friend Options▼, Send Message, More▼ open with one item, 'Block User'; no Trade Items. The recorder's timestamp reads 02.11.2014 14:28:34."
+    },
+    {
+      "file": "profiles/trade-entry-video/WAG61rjNWWg-50.png",
+      "originalFile": "profiles/2014-2015-trade-entry-video/WAG61rjNWWg-50.png",
+      "sha256": "8278a0886dd5a365244daca1e6af9a189802f6c3c48e7e617a938e2385500b14",
+      "bytes": 48226,
+      "originalUrl": "https://www.youtube.com/watch?v=WAG61rjNWWg",
+      "role": "mariomadnezz's Profile, [ Offline ], the avatar with the BC overlay below it, Player Points 181 and the primary group."
+    },
+    {
+      "file": "profiles/trade-entry-video/WAG61rjNWWg-51.45.png",
+      "originalFile": "profiles/2014-2015-trade-entry-video/WAG61rjNWWg-51.45.png",
+      "sha256": "e08b1d4e634f5c8758c43263addd5d4af908918cc16c79866ed9170fe3ea6498",
+      "bytes": 37948,
+      "originalUrl": "https://www.youtube.com/watch?v=WAG61rjNWWg",
+      "role": "Under the blurb: Send Friend Request, Send Message and More▼ in one row, More open with a single item, 'Trade Items', in the small grey dropdown under the button; Report Abuse below Send Friend Request."
+    },
+    {
+      "file": "profiles/trade-entry-video/WAG61rjNWWg-51.75.png",
+      "originalFile": "profiles/2014-2015-trade-entry-video/WAG61rjNWWg-51.75.png",
+      "sha256": "e69526d7b25e09526806cb60ff2f004201ae01a26b3c50c49a6c1227fcc51975",
+      "bytes": 36103,
+      "originalUrl": "https://www.youtube.com/watch?v=WAG61rjNWWg",
+      "role": "The same menu with Trade Items hovered: white text on a blue bar the menu's width."
+    },
+    {
+      "file": "profiles/trade-entry-video/WAG61rjNWWg-60.5.png",
+      "originalFile": "profiles/2014-2015-trade-entry-video/WAG61rjNWWg-60.5.png",
+      "sha256": "146517ed3761e12f5b9c979fa0c3c08dbb9c90b8de1939610929196ecc7b27d1",
+      "bytes": 152931,
+      "originalUrl": "https://www.youtube.com/watch?v=WAG61rjNWWg",
+      "role": "The click opens a separate browser window at www.roblox.com/Trade/TradeWindow.aspx?TradePartnerID=382618: 'TRADING with mariomadnezz', Your Offer, Your Request, Send Request, Your Inventory and mariomadnezz's Inventory with Category: Hats, Exit Trading."
+    },
+    {
+      "file": "profiles/trade-entry-video/WAG61rjNWWg-98.png",
+      "originalFile": "profiles/2014-2015-trade-entry-video/WAG61rjNWWg-98.png",
+      "sha256": "d93ca7b873fadefc7721ff62acaf451eb5c39db5632e165158039b5bda3b1720",
+      "bytes": 62506,
+      "originalUrl": "https://www.youtube.com/watch?v=WAG61rjNWWg",
+      "role": "My Money's Trade Items tab: Trade Type: Outbound, the 'How do I send a trade?' link, and the row 6/15/14 mariomadn... 'Pending approval from mariomadnezz' View Details. The tab has no control that starts a trade."
+    },
+    {
+      "file": "rendering/thumbnail-scripts/period/avatar100-1_100x100_2014-12-04.png",
+      "originalFile": "rendering/thumbnail-scripts/period/avatar100-1_100x100_20141204061129.png",
+      "sha256": "cef16bf9d6fee5d02fea17c41d4dec51588d462b0fd5d51c70cc89944662e0d6",
+      "bytes": 8412,
+      "capture": "20141204061129",
+      "originalUrl": "http://t0.rbxcdn.com/c482d3d8a7a3c962da40822f32343dc6"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/period/avatar100-2_100x100_2014-12-14.png",
+      "originalFile": "rendering/thumbnail-scripts/period/avatar100-2_100x100_20141214005858.png",
+      "sha256": "3bd53ed8aa9a4b1d4e1b554c12d53eafb1d871d02af83e592902acbe2bfe1e26",
+      "bytes": 5705,
+      "capture": "20141214005858",
+      "originalUrl": "http://t1.rbxcdn.com/4cec10b7d2ff56497b80b5fed6b2521f"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/period/avatar150x200-1_150x200_2015-01-23.png",
+      "originalFile": "rendering/thumbnail-scripts/period/avatar150x200-1_150x200_20150123175632.png",
+      "sha256": "b757ee3b2f35c8d30c6bf1a6db85b150d61a5ff4a2bd703776158579aebd50ce",
+      "bytes": 21032,
+      "capture": "20150123175632",
+      "originalUrl": "http://t1.rbxcdn.com/332e56f8a3ea7e0edce70ec67155e6da"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/period/avatar150x200-2_150x200_2015-01-23.png",
+      "originalFile": "rendering/thumbnail-scripts/period/avatar150x200-2_150x200_20150123124837.png",
+      "sha256": "ddb1a7b5e6ce9a779e03b605ec0a098a692a66f668931902454956d55d0de7d5",
+      "bytes": 36139,
+      "capture": "20150123124837",
+      "originalUrl": "http://t7.rbxcdn.com/ce40904330f4b34f9aa28080db8e4a65"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/period/gear-116040807_420x420_2014-12-17.png",
+      "originalFile": "rendering/thumbnail-scripts/period/gear-116040807_420x420_20141217223522.png",
+      "sha256": "1d69fee7c02faadec915dafc4426a51979cfb0e9f68b3421868187890184cfa5",
+      "bytes": 76513,
+      "capture": "20141217223522",
+      "originalUrl": "http://t3.rbxcdn.com/84df0c615405b3e3875d8e387370bb5c"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/period/gear-116040828_420x420_2014-12-17.png",
+      "originalFile": "rendering/thumbnail-scripts/period/gear-116040828_420x420_20141217223522.png",
+      "sha256": "2ac82b11792896afd028703cf7d50f840c31a4ea732b36fb2bb53e51c46c35a3",
+      "bytes": 95733,
+      "capture": "20141217223522",
+      "originalUrl": "http://t7.rbxcdn.com/5f9259afe6148ddad5d14c7310300ac3"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/period/gear-122278276_420x420_2015-11-05.png",
+      "originalFile": "rendering/thumbnail-scripts/period/gear-122278276_420x420_20151105012123.png",
+      "sha256": "ac749594111418654410535911379bd70e0d8b98dad5b0907cd5348aa38aa406",
+      "bytes": 40282,
+      "capture": "20151105012123",
+      "originalUrl": "http://t4.rbxcdn.com/8a977143b86671473405e5540f785aa5"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/period/hat-1073690_420x420_2015-04-10.png",
+      "originalFile": "rendering/thumbnail-scripts/period/hat-1073690_420x420_20150410135223.png",
+      "sha256": "2cb39258f237e4f62f58ef6fa64aefbc7038dc68012d70b0014c0949ca192245",
+      "bytes": 32304,
+      "capture": "20150410135223",
+      "originalUrl": "http://t3.rbxcdn.com/8e0881bdc22d713f7bb1708811366cf5"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/period/tshirt-1028595_420x420_2015-03-02.png",
+      "originalFile": "rendering/thumbnail-scripts/period/tshirt-1028595_420x420_20150302044951.png",
+      "sha256": "0499a1930412343ef3a161bf1cb0e8f2f801ffba0815a4e12f2f5ad3e6080c95",
+      "bytes": 94789,
+      "capture": "20150302044951",
+      "originalUrl": "http://t3.rbxcdn.com/4913caf8be595603fd7ea7017161350d"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/scripts/Avatar.lua",
+      "originalFile": "rendering/thumbnail-scripts/scripts/Avatar.source.lua",
+      "sha256": "e5641ad0cde0f989a86a9c23ab1346002cb4de378186b8f7cb6251e1c4e586af",
+      "bytes": 880,
+      "role": "-- Avatar v1.0.1"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/scripts/Closeup.lua",
+      "originalFile": "rendering/thumbnail-scripts/scripts/Closeup.source.lua",
+      "sha256": "ef4d6a0bbb1a4adef4ebf2a473f0a2bcbca015388fe3579ba3722a0d9cb21312",
+      "bytes": 1988,
+      "role": "-- Closeup v1.0.3"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/scripts/Decal.lua",
+      "originalFile": "rendering/thumbnail-scripts/scripts/Decal.source.lua",
+      "sha256": "243ffbbb0bbbce29fdb2c3c484f1c9a0e1ac64b67d4054f8aca4a4b7b2491cd0",
+      "bytes": 1385,
+      "role": "-- Decal v1.0.2"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/scripts/Gear.lua",
+      "originalFile": "rendering/thumbnail-scripts/scripts/Gear.source.lua",
+      "sha256": "8a91d18974778ef221aa7af0c9ba30e70341936bb54c56f0d007bd103a93fcd9",
+      "bytes": 602,
+      "role": "-- Gear v1.0.2"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/scripts/Hat.lua",
+      "originalFile": "rendering/thumbnail-scripts/scripts/Hat.source.lua",
+      "sha256": "255613a0d6ad17181b7efcd18b9bc45856a2ebc7585fab74492b2e28e04775d5",
+      "bytes": 567,
+      "role": "-- Hat v1.0.1"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/scripts/Head.lua",
+      "originalFile": "rendering/thumbnail-scripts/scripts/Head.source.lua",
+      "sha256": "63bf0ea4f25b79239822f88d0367da6c59fd13d5d8a81d63a7963c7c912991fd",
+      "bytes": 860,
+      "role": "-- Head v1.0.1"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/scripts/Mesh.lua",
+      "originalFile": "rendering/thumbnail-scripts/scripts/Mesh.source.lua",
+      "sha256": "1c9e873b77028163b0e2cd86d6ecc6cf18720a90f7ef9953aade3970288ce770",
+      "bytes": 490,
+      "role": "-- Mesh v1.0.1"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/scripts/Model.lua",
+      "originalFile": "rendering/thumbnail-scripts/scripts/Model.source.lua",
+      "sha256": "1f362bb55718cc1bf3b878a4fe27481cbb786322c4d12d437889f3ce76c86673",
+      "bytes": 1232,
+      "role": "-- Model v1.0.1"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/scripts/Pants.lua",
+      "originalFile": "rendering/thumbnail-scripts/scripts/Pants.source.lua",
+      "sha256": "0c280853c43f83b203788fb45334242b85b02a501e33b7e12ef48cbd666fa120",
+      "bytes": 583,
+      "role": "-- Pants v1.0.1"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/scripts/Place.lua",
+      "originalFile": "rendering/thumbnail-scripts/scripts/Place.source.lua",
+      "sha256": "0af64adc469aed50bb3742f1674eb5d7c5e81f5f67f03312ce82b167ad2fd646",
+      "bytes": 720,
+      "role": "-- Place v1.0.2"
+    },
+    {
+      "file": "rendering/thumbnail-scripts/scripts/Shirt.lua",
+      "originalFile": "rendering/thumbnail-scripts/scripts/Shirt.source.lua",
+      "sha256": "edf9b3ce0c8e9f8c65fad7803d0dc0f6c9c0fed69ab40c9e06a672e95b040523",
+      "bytes": 583,
+      "role": "-- Shirt v1.0.1"
+    }
+  ],
+  "notes": {
+    "rendering": {
+      "runtime/catalog/package-preview": {
+        "purpose": "ROBLOX's blue and mint R6 clothing templates used to reconstruct the checkerboard on complete, untextured body package thumbnails.",
+        "retrievedOn": "2026-11-09",
+        "records": [
+          {
+            "file": "25251061-v1.png",
+            "source": "https://assetdelivery.roblox.com/v2/assetId/25251061/version/1",
+            "published": "2010-04-08T19:59:06Z",
+            "label": "ROBLOX TorsoOnly shirt template",
+            "note": "The version 1 model at https://assetdelivery.roblox.com/v2/assetId/25251062/version/1 names this image. The time is the image response's Last-Modified."
+          },
+          {
+            "file": "25251153-v1.png",
+            "source": "https://assetdelivery.roblox.com/v2/assetId/25251153/version/1",
+            "published": "2010-04-08T05:31:11Z",
+            "label": "ROBLOX BothLegs pants template",
+            "note": "The version 1 model at https://assetdelivery.roblox.com/v2/assetId/25251154/version/1 names this image. The time is the image response's Last-Modified."
+          }
+        ],
+        "observations": [
+          "The signed-out June 12, 2014 Robloxian 2.0 thumbnail (references/renders-2014/package/package-27112438-450d3da4-20140612095845.jpg) shows this checkerboard on the torso, arms and legs. The Man and Woman thumbnails captured September 6, 2014 show the same pattern. The April 2, 2014 Spider-Man thumbnail, named by its December 17, 2014 page, shows its costume.",
+          "The lower panels of BothLegs match the corresponding panels of ROBLOX's April 8, 2010 RightArm (https://assetdelivery.roblox.com/v2/assetId/25251070/version/1) and LeftArm (https://assetdelivery.roblox.com/v2/assetId/25251080/version/1) shirt templates pixel for pixel. Rewind combines those panels with the upper TorsoOnly panel when serving the preview shirt.",
+          "2015 donor: June 12, 2014. The February 7, 2015 Robloxian 2.0 page (references/renders-2014/pages/item-27112438-20150207094840.html) names CDN hash 1814c3018fd53f21b2f40c254fa99ebd. Wayback returned 404 for that image and the 2015 rendering of this pattern is unverified."
+        ]
+      },
+      "thumbnail-scripts": {
+        "subject": "ROBLOX thumbnail scripts (oldest recovered set) and thumbnails ROBLOX served in December 2014-2015, for Rewind render parity",
+        "retrievedOn": "2026-10-27",
+        "sources": {
+          "scripts": "GitHub InnitGroup/syntaxsource syntaxgameserver/RCCService2018/internalscripts/thumbnails (committed 2024-02-22), matching Intelinsidecom/Roblox-Webserver Arbiter/Scripts. ROBLOX code from 2017-2018 RCCService packages (v1.0.x headers, no profiling checkpoints, fast flags or R15); no 2014-2015 copy survives anywhere searched, including the Wayback Machine.",
+          "period": "Wayback captures of www.roblox.com/Game/Tools/ThumbnailAsset.ashx and Thumbs/*.ashx, whose redirects name hash-addressed t*.rbxcdn.com images (same bytes whenever captured)."
+        },
+        "observations": [
+          "Model v1.0.1 parents each loaded object to workspace and calls Click(fileExtension, x, y, true). On RCC 0.206 this gives the same image as Rewind's catalog-model wrapper (identical framing on eight Stamper set models, October 27, 2026).",
+          "Hat v1.0.1 and Gear v1.0.2 parent the item to workspace with no camera and call Click(fileExtension, x, y, true, true), the cropped capture. The 2014-2015 gear and hat thumbnails here show that framing; Rewind's computed front-left camera drew gear small and turned.",
+          "Avatar v1.0.1 and Place v1.0.2 match Rewind's avatar and place recipes; the period avatar thumbnails show the same uncropped full-body framing."
+        ],
+        "decisions": [
+          "Hats, hair and gear render as Hat and Gear do: no computed camera, Click(..., true, true). An authored ThumbnailCamera is still honored.",
+          "Models, meshes, heads, shirts, pants, avatars, headshots and places keep their recipes in this comparison."
+        ],
+        "scripts": [
+          {
+            "file": "scripts/Avatar.source.lua",
+            "header": "-- Avatar v1.0.1"
+          },
+          {
+            "file": "scripts/Closeup.source.lua",
+            "header": "-- Closeup v1.0.3"
+          },
+          {
+            "file": "scripts/Decal.source.lua",
+            "header": "-- Decal v1.0.2"
+          },
+          {
+            "file": "scripts/Gear.source.lua",
+            "header": "-- Gear v1.0.2"
+          },
+          {
+            "file": "scripts/Hat.source.lua",
+            "header": "-- Hat v1.0.1"
+          },
+          {
+            "file": "scripts/Head.source.lua",
+            "header": "-- Head v1.0.1"
+          },
+          {
+            "file": "scripts/Mesh.source.lua",
+            "header": "-- Mesh v1.0.1"
+          },
+          {
+            "file": "scripts/Model.source.lua",
+            "header": "-- Model v1.0.1"
+          },
+          {
+            "file": "scripts/Pants.source.lua",
+            "header": "-- Pants v1.0.1"
+          },
+          {
+            "file": "scripts/Place.source.lua",
+            "header": "-- Place v1.0.2"
+          },
+          {
+            "file": "scripts/Shirt.source.lua",
+            "header": "-- Shirt v1.0.1"
+          }
+        ],
+        "period": [
+          {
+            "file": "period/avatar100-1_100x100_20141204061129.png",
+            "request": "www.roblox.com/Thumbs/Avatar.ashx (a player avatar; account omitted)",
+            "requestCapturedAt": "20141204061129",
+            "image": "http://t0.rbxcdn.com/c482d3d8a7a3c962da40822f32343dc6",
+            "imageCapturedAt": "20141204061129"
+          },
+          {
+            "file": "period/avatar100-2_100x100_20141214005858.png",
+            "request": "www.roblox.com/Thumbs/Avatar.ashx (a player avatar; account omitted)",
+            "requestCapturedAt": "20141214005857",
+            "image": "http://t1.rbxcdn.com/4cec10b7d2ff56497b80b5fed6b2521f",
+            "imageCapturedAt": "20141214005858"
+          },
+          {
+            "file": "period/avatar150x200-1_150x200_20150123175632.png",
+            "request": "www.roblox.com/Thumbs/Avatar.ashx (a player avatar; account omitted)",
+            "requestCapturedAt": "20150103161159",
+            "image": "http://t1.rbxcdn.com/332e56f8a3ea7e0edce70ec67155e6da",
+            "imageCapturedAt": "20150123175632"
+          },
+          {
+            "file": "period/avatar150x200-2_150x200_20150123124837.png",
+            "request": "www.roblox.com/Thumbs/Avatar.ashx (a player avatar; account omitted)",
+            "requestCapturedAt": "20150103143418",
+            "image": "http://t7.rbxcdn.com/ce40904330f4b34f9aa28080db8e4a65",
+            "imageCapturedAt": "20150123124837"
+          },
+          {
+            "file": "period/gear-116040807_420x420_20141217223522.png",
+            "request": "http://www.roblox.com:80/Game/Tools/ThumbnailAsset.ashx?aid=116040807&fmt=png&wd=420&ht=420",
+            "requestCapturedAt": "20150113081631",
+            "image": "http://t3.rbxcdn.com/84df0c615405b3e3875d8e387370bb5c",
+            "imageCapturedAt": "20141217223522"
+          },
+          {
+            "file": "period/gear-116040828_420x420_20141217223522.png",
+            "request": "http://www.roblox.com:80/Game/Tools/ThumbnailAsset.ashx?aid=116040828&fmt=png&wd=420&ht=420",
+            "requestCapturedAt": "20150109022811",
+            "image": "http://t7.rbxcdn.com/5f9259afe6148ddad5d14c7310300ac3",
+            "imageCapturedAt": "20141217223522"
+          },
+          {
+            "file": "period/gear-122278276_420x420_20151105012123.png",
+            "request": "http://www.roblox.com/Thumbs/Asset.ashx?width=420&height=420&assetId=122278276",
+            "requestCapturedAt": "20151105012123",
+            "image": "http://t4.rbxcdn.com/8a977143b86671473405e5540f785aa5",
+            "imageCapturedAt": "20151105012123"
+          },
+          {
+            "file": "period/tshirt-1028595_420x420_20150302044951.png",
+            "request": "http://www.roblox.com/Bloxxer-item?id=1028595",
+            "requestCapturedAt": "20150227184801",
+            "image": "http://t3.rbxcdn.com/4913caf8be595603fd7ea7017161350d",
+            "imageCapturedAt": "20150302044951",
+            "note": "Signed-out February 27, 2015 item page (references/catalog-item/2015F-prices/bloxxer-20150227184801.source.html) names this exact CDN hash. Its March 2, 2015 donor is a flat blue-outlined white T-shirt with the uploaded graphic centered. The May 23 and June 19, 2014 signed-in T-Shirts wardrobe recordings (references/character/2014F-tshirt-wardrobe) show the same treatment across several items. Rewind traces the outline and centers the approved graphic, keeping its proportions. The period compositor and its exact scaling rules are unverified."
+          },
+          {
+            "file": "period/hat-1073690_420x420_20150410135223.png",
+            "request": "http://www.roblox.com:80/Game/Tools/ThumbnailAsset.ashx?aid=1073690&fmt=png&wd=420&ht=420",
+            "requestCapturedAt": "20150329055409",
+            "image": "http://t3.rbxcdn.com/8e0881bdc22d713f7bb1708811366cf5",
+            "imageCapturedAt": "20150410135223"
+          }
+        ]
+      }
+    },
+    "donors/profiles-2011": [
+      {
+        "original": "http://www.roblox.com/images/friendsbar/friend_dropdownBtn20h.jpg",
+        "file": "media/e4f095fe2d996051165fbdd989ac119df0219dde7c3b2898414078bd751647b5.jpeg",
+        "width": 20,
+        "height": 40,
+        "member": "February-May 2011/http roblox.com/friend_dropdownBtn20h[1].jpg",
+        "equivalentMembers": [],
+        "urlVerification": null,
+        "mapping": "Original URL basename matches a cached filename after browser suffix removal; all matching candidates have identical bytes. Exact image capture day unverified."
+      }
+    ],
+    "catalog-item/limited-copies": {
+      "scope": "How many copies of a Limited or Limited U a member could buy, from ROBLOX's original stock and from other members' private sales, for the 2014 (April-June 2014) and 2015 (December 2014-February 2015) windows. Owner report, November 16, 2026: \"I can't buy more than one limited hat\".",
+      "retrieved": "2026-11-16",
+      "method": "Wayback raw id_ captures and live API responses, saved byte-for-byte.",
+      "findings": [
+        "observed (in window, June 4, 2014): the item-page bundle the June 12, 2014 item page links (Item.js and ItemPurchase.js) answers a purchase whose response has IsMultiPrivateSale by reloading the page, so another copy can be bought; any other purchase disables every PurchaseButton with the tooltip \"You already own this item.\" Same code in the November 21, 2014 bundle (references/game-detail/2014L/behavior/script-1.source.js) and the February 2015 Item.js (references/sets/2015F/item-shared.source).",
+        "observed (named donor, April 2013): ROBLOX's blog post \"Purchase and Trade Multiple Copies of Limited Items Today\" (references/catalog-item/2015J-limited-policy/blog-multiple-copies-20130419023443.source.html): multiple copies may be bought from other users and traded, but \"this doesn't mean you can purchase multiple limited items from us\". The March 21, 2013 RBLXNN repost below quotes the same announcement and calls the one-copy primary rule unchanged from before.",
+        "Rule Rewind follows in both themes: one copy of a Limited U from the original stock per member (buyItem answers an owner with purchased: false and the period tooltip disables the Buy button); any number of copies from private sales (buyCollectibleListing; the Best Price and Private Sales Buy Now buttons stay enabled for an owner). tests/economy/limited-rules.test.ts pins it.",
+        "unverified: the server's own refusal text for a second primary purchase. The scripts show only the client side, and no signed-in capture of an in-stock Limited U page viewed by its owner was found.",
+        "unverified: when the one-copy primary rule began (described as long-standing in March 2013) or ended. No source found shows it changing between April 2013 and February 2015; that is a search result, not proof.",
+        "Later, not used for the windows: the Fandom wiki 'Limited item' sentence \"users can only purchase one copy of a Limited Unique item per account while it is still in stock\" first appears in revision 642141 (December 12, 2018, uncited); its parent 641074 lacks it."
+      ],
+      "sources": [
+        {
+          "file": "item-page-bundle-20140604052533.source.js",
+          "url": "https://web.archive.org/web/20140604052533id_/http://js.rbxcdn.com/ad07ed74b8b77a7486efe4c57dbbeff0.js",
+          "capture": "20140604052533",
+          "label": "observed (in window, June 4, 2014)",
+          "viewer": "none: a script bundle",
+          "notes": "Bundle page___b48926fa27fd8c09d04f816b7cd32cfa_m, linked by references/renders-2014/pages/item-27112438-20140612095841.html. Later captures through June 18, 2014 are revisits of the same digest."
+        },
+        {
+          "file": "rblxnn-multiple-copies-20180918233013.source.html",
+          "url": "https://web.archive.org/web/20180918233013id_/http://rblxnn.blogspot.com/2013/03/own-and-trade-multiple-copies-of.html",
+          "capture": "20180918233013",
+          "label": "observed (named donor, March 21, 2013 post)",
+          "viewer": "fan news blog quoting ROBLOX",
+          "notes": "Repost of ROBLOX's multiple-copies announcement: no multiple purchases from ROBLOX, as it always had been."
+        },
+        {
+          "file": "help-how-to-sell-20151006055406.source.html",
+          "url": "https://web.archive.org/web/20151006055406id_/https://en.help.roblox.com/hc/en-us/articles/203313260-How-to-sell-hats-Where-is-the-hat-I-just-bought-",
+          "capture": "20151006055406",
+          "label": "observed (October 6, 2015; generation not established)",
+          "viewer": "signed out",
+          "notes": "Only Builders Club members private-sell, and only Limited or Limited U items. Says nothing about how many copies a member may buy."
+        },
+        {
+          "file": "wikia-limited-20150831185530.source.html",
+          "url": "https://web.archive.org/web/20150831185530id_/http://roblox.wikia.com:80/wiki/Limited",
+          "capture": "20150831185530",
+          "label": "observed (August 31, 2015; fan wiki)",
+          "viewer": "signed out",
+          "notes": "Fan wiki Limited page (oldid 215613). No one-copy sentence."
+        },
+        {
+          "file": "fandom-limited-item-rev642141-20181212.source.json",
+          "url": "https://roblox.fandom.com/api.php?action=query&prop=revisions&revids=642141&rvprop=ids|timestamp|user|comment|content&rvslots=main&format=json",
+          "capture": "live API, retrieved 2026-11-16; revision 2018-12-12T13:52:37Z",
+          "label": "later source, not used",
+          "notes": "First revision with the one-copy sentence."
+        },
+        {
+          "file": "fandom-limited-item-rev641074.source.json",
+          "url": "https://roblox.fandom.com/api.php?action=query&prop=revisions&revids=641074&rvprop=ids|timestamp|user|comment|content&rvslots=main&format=json",
+          "capture": "live API, retrieved 2026-11-16; revision 2018-12-10T05:09:11Z",
+          "label": "later source, not used",
+          "notes": "Parent revision, without the sentence."
+        }
+      ],
+      "searches": [
+        "Wayback CDX wiki.roblox.com 2012-2016, /index.php?title=X and /index.php/X: empty for Limited_Unique, Limited_Unique_items, Limited_Unique_Items, Limited_Unique_Item, Limited_items, Limited_Items, Limited_item, Limited_Item, Limited, Limiteds, Limited_U, Limited_unique, LimitedU, Limited_Edition, Collectible, Collectibles, Collectible_items, Collectible_Items, Catalog_(Limited), Trading, Trading_System, Trading_system, Trade (title form), Serial_number, Serial_Number, Private_sale, Private_Sale, Private_sales, Best_Price, Recent_Average_Price; prefix Limited* answered Temporarily Offline.",
+        "wiki.roblox.com hits read: Catalog 20150128093357 (already 2015J-limited-policy) and 20150218024920 (Limited U sold until they run out, serials; no per-user statement); Trade_System 20130312060409 and 20151023155924 (BC members trade Limiteds); Builders_Club 20150218045821 (no Limited mention).",
+        "Wayback CDX roblox.wikia.com/wiki/: empty for Limited_Unique_items, Limited_Unique, Limited_items, Limited_item, Limited_Unique_Items, Limited_Items, Collectible_items, Trading, Trade, Limiteds; Limited 20130724163305 and 20150831185530 read, no one-copy sentence.",
+        "Fandom MediaWiki API: 'Limited item' (page 9871, 390 revisions) bisected to revision 642141.",
+        "Wayback CDX blog.roblox.com/2013/ answered Temporarily Offline; /2014/ and /2015/ list 376 post slugs, none about Limited purchase rules. Read: black-friday-sale-extravaganza (20141129090043), holiday-giftsplosion (20150102034102), year-in-review-part-5 (20140107154720), memorial-day-sale (20150524225417), with comments: no per-user statement.",
+        "Wayback CDX en.help.roblox.com: /hc/en-us/articles/ prefix Temporarily Offline; 203313260 (read), 203313310 Trading-System 20150919093444 (read, no purchase limits), 206142306 timed out.",
+        "Wayback CDX js.rbxcdn.com/ad07ed74b8b77a7486efe4c57dbbeff0.js: 20140604052533 and 20140605085402, revisits to 20140618; the June 12, 2014 item page's other bundles (0f6374af, 507606ba, d387e541) have no IsMultiPrivateSale.",
+        "Web searches with no period evidence: Roblox limited unique \"one copy\" per user; \"limited u\" \"more than one\" buy from roblox 2014 forum; blog.roblox.com 2014 limited unique \"one per\" / \"limit one\" / \"only purchase one\"; \"can you buy more than one\" limited U roblox; roblox help \"Limited Unique\" \"only one\" copy \"from ROBLOX\" 2015; \"limited u\" \"one per person/account/user\" 2013-2015; forum.roblox.com \"limited u\" \"buy two/second copy/more than one\" (DevForum results only); devforum \"limited u\" \"one per\" account history; en.help.roblox.com \"Limited Items\" \"Limited U\"; youtube.com \"limited u\" buying 2014.",
+        "DevForum topics read as JSON: 2277869 (April 8, 2023 recollection \"old limiteds were 1 per person\"; later, unverified), 241800 and 17021 (nothing relevant), 2226390 (2023 UGC policy, irrelevant).",
+        "YouTube result pages, each query bounded with before:/after: within 2014-01-01 to 2016-01-01: \"roblox buying limited u\", \"how to buy limited roblox\" (no results parsed), \"can you buy 2 limited u roblox\", \"roblox limited u resell\", \"roblox limited sniping\", \"roblox buy multiple limited u\", \"roblox limited u two copies\", \"roblox limited u alt account\", \"roblox new limited u buying\", \"roblox limted u\", \"comprando limited u roblox\", \"roblox you already own this item\", \"how to buy limiteds on roblox\", \"roblox limited u bot multiple accounts\", \"roblox bought 2 limited u\", \"roblox limited u sold out in seconds\" (no results parsed), \"roblox comprar limited\".",
+        "YouTube videos found but not watched (unverified, title and description only): uJ11B6vffh0 \"Bionicleman's Rant On Buying More Than One Limited\" (2013-04-16); _QGn-nsE9nw \"Purchase and Trade Multiple Copies of Limited Items Today\" (2013-04-18); _jZLTmCaMdY (2014-02-09); iaF6qwFUTmQ \"Buying and selling limteds on roblox\" (2014-04-13); EOSfylG0Dmg \"Roblox Bug purchase\" (2014-04-25); 3TPIaiqx0Hc (2014-05-10); FRTIKNXaEFo \"How to sell a Limited or LimitedU item on ROBLOX\" (2014-06-29); KDVYFpx0eqo (2014-07-03); auUvVwb0gyk (2014-07-10); isuiX0C732c (2014-07-16); DzJH8HHd_nw \"Roblox: New Limiteds In A Nutshell\" (2014-12-24); DjkATWlI8Wc (2015-11-29); cN_GcJVxIV4 ROBLOX's \"5 Things You May Not Know About the ROBLOX Catalog\" (2015-07-28).",
+        "Not searched: forum.roblox.com thread captures by text (no full-text index found). Open work."
+      ]
+    },
+    "game-detail/video-thumbnail-gallery": {
+      "label": "A video thumbnail in the game page's gallery: Christmas Rush's PlaceItem pages, February 2014 - January 2015",
+      "retrievedAt": "2026-11-16",
+      "viewer": "Signed out (Wayback captures). The gallery has no viewer-dependent control; a signed-in visitor's and the owner's galleries are not captured.",
+      "sources": [
+        {
+          "file": "christmas-rush-65578726-20140218015552.source.html",
+          "requested": "https://web.archive.org/web/20140218015552id_/http://www.roblox.com:80/ROBLOX-Christmas-Rush-Closed-place?id=65578726",
+          "capture": "20140218015552",
+          "shows": "ROBLOX Christmas Rush [Closed] by TigerCode: the gallery's small items include a video, YouTube 8zIcI6WP0fI (uploaded December 19, 2012 as \"ROBLOX Christmas Rush Video Thumbnail\", its description naming place 65578726)."
+        },
+        {
+          "file": "christmas-rush-65578726-20140906030137.source.html",
+          "requested": "https://web.archive.org/web/20140906030137id_/http://www.roblox.com/ROBLOX-Christmas-Rush-Closed-Fan-Club-Desc-place?id=65578726",
+          "capture": "20140906030137",
+          "shows": "Two small items: an image (placeMediaItemId 847975), then the video 8zIcI6WP0fI (847979)."
+        },
+        {
+          "file": "christmas-rush-65070964-20141204023235.source.html",
+          "requested": "https://web.archive.org/web/20141204023235id_/http://www.roblox.com:80/Christmas-Rush-place?id=65070964",
+          "capture": "20141204023235",
+          "shows": "TigerCode's other Christmas Rush place: an image (1175275), then the video zxJB-SzFtyw (1175938), uploaded December 1, 2014 as \"Christmas Rush Video Thumbnail\"."
+        },
+        {
+          "file": "christmas-rush-65578726-20141224173547.source.html",
+          "requested": "https://web.archive.org/web/20141224173547id_/http://www.roblox.com:80/Christmas-Rush-Classic-place?id=65578726",
+          "capture": "20141224173547",
+          "shows": "ROBLOX Christmas Rush Classic [Unofficial]: three small items, image 1178881 (selected), image 847975, video 847979 (8zIcI6WP0fI); the large #bigGalleryThumbItem holds the place image at 500x280."
+        },
+        {
+          "file": "christmas-rush-65578726-20150127063711.source.html",
+          "requested": "https://web.archive.org/web/20150127063711id_/http://www.roblox.com:80/Christmas-Rush-Classic-Closed-place?id=65578726",
+          "capture": "20150127063711",
+          "shows": "The same three items as December 24, 2014."
+        }
+      ],
+      "markup": "A video's small item: div.divSmallGalleryItem > div.smallGalleryThumbItem > (an <img id=\"Img1\" style=\"display: none\" height=\"70\" width=\"120\"/>, then) div.divYouTubePlayer_<id>.divYouTubeVideoPlayer style=\"z-index: -1\" holding \"You need JavaScript enabled to view this video.\", which an inline script replaces with a RobloxYouTubeVideo player: video.Init(youTubeVideoId, chromeless true, ..., \"120\", \"70\", autoplay false); then div.youTubeVideoOverlay over the item, as for an image.",
+      "behavior": [
+        "The inline gallery script (also in the June 2014 page, references/frame/2014-june/place-192800.source.html, and the February 28, 2015 page, 2015F/game-pizza-20150228101148.source.html): five seconds after load, and five seconds after each image, the gallery moves to the next item, stopping at the last. Moving to a video clones its player to 500x280 with \"&enablejsapi=1&autoplay=1\" added to its address and the overlay hidden; when the video ends (state 0) the gallery moves on. A click on an item's overlay stops the automatic moves and sets muted to false.",
+        "muted starts true and is handed to the small player's object, not to the clone, so the clone played with whatever sound YouTube gave it: DevForum posts of November 22, 2014 and February 5, 2015 (references/configure-place/manifest.json#video-thumbnails) hear loud videos start on game pages; a March 26, 2015 post remembers them muted.",
+        "RobloxYouTube.js (February 28, 2015 bundle, 2015F/leaderboards-behavior/game-bundle.source.js) builds each player with showinfo 0, showsearch 0, rel 0, fs 0, autohide 1, iv_load_policy 3, controls 1 and wmode opaque, through YouTube's iframe API script."
+      ],
+      "findings": [
+        "2015 theme: observed (in window, December 24, 2014 and January 27, 2015).",
+        "2014 theme: observed (same generation, February 18 and September 6, 2014); the June 2014 page's served gallery script handles video items (observed (in window), June 2014 capture), though its place has none."
+      ],
+      "adopted": [
+        "GameSummary2015.svelte (both themes) draws a video's small item as the captured markup with a 120x70 youtube-nocookie embed (the period player's settings, paused) under the overlay, and a chosen video as a 500x280 embed with autoplay in the large frame, with the gallery's crossfade.",
+        "A video the gallery reaches by itself plays muted, and one a visitor clicks plays with sound: what the script's muted flag meant (owner, fix period typos), and what browsers allow without a click. The video moving on when it ends uses the embed's postMessage state reports, since the site loads no third-party script.",
+        "The first small item is marked selected while the large frame shows the place image, as the server marked it; items keep the order the owner set in Configure Place."
+      ],
+      "limits": [
+        "No capture shows a game whose first item, or only item, is a video. Rewind keeps the place image in the large frame first, and shows the small gallery for a lone video so it can be played: unverified.",
+        "The display:none <img id=\"Img1\"> beside each player is left out (AGENTS.md: no hidden markup).",
+        "YouTube's own player today differs from the 2014-2015 Flash/HTML5 player; Rewind can't draw the period player."
+      ]
+    },
+    "groups/roles-funds": {
+      "retrieved": "2026-09-20T18:46:45.886Z",
+      "target": "2015-02-28",
+      "window": [
+        "2015-01-01",
+        "2015-03-05"
+      ],
+      "sources": [
+        {
+          "id": 10579,
+          "name": "roles-matrix",
+          "date": "2014-11-19",
+          "scope": "Authenticated Roles matrix crop; disabled non-owner checkboxes. Predates February; donor, not exact February proof.",
+          "url": "https://devforum.roblox.com/t/10579"
+        },
+        {
+          "id": 7426,
+          "name": "assets-permissions",
+          "date": "2014-08-02",
+          "scope": "Authenticated Assets permission accordion: Create group items, Configure group items, Advertise the group, Spend group funds. August 2, 2014 publication is an older donor outside the December 2014–February 2015 product window; the image-bearing post was edited November 6, 2024 and original image upload/capture dates and byte identity remain unverified. The inserted Can delete group assets row is a feature request, not implemented behavior evidence. Advertise the group supplies the restored permission label/control; Rewind's current-role delegation, uploader-owned ads and free 24-hour runs are local implementations, not recovered historical authorization, spending, bidding or shared-ad-management semantics.",
+          "url": "https://devforum.roblox.com/t/7426"
+        },
+        {
+          "id": 8785,
+          "name": "group-clothing",
+          "date": "2014-09-09",
+          "scope": "Contemporaneous reports confirm non-BC group uploads and an uploader copy.",
+          "url": "https://devforum.roblox.com/t/8785"
+        },
+        {
+          "id": 8877,
+          "name": "role-limit",
+          "date": "2014-09-12",
+          "scope": "Contemporaneous request identifies the current 19-rank limit; boundary counts are inferred as 19 non-Guest roles.",
+          "url": "https://devforum.roblox.com/t/8877"
+        },
+        {
+          "id": 7842,
+          "name": "roles-tabs",
+          "date": "2014-08-13",
+          "scope": "Contemporaneous description of Roles and View All Permissions.",
+          "url": "https://devforum.roblox.com/t/7842"
+        },
+        {
+          "id": 12293,
+          "name": "revenue",
+          "date": "2015-01-23",
+          "scope": "In-window confirmation of Group Admin > Revenue paginated transaction logs, with no search. No screenshot.",
+          "url": "https://devforum.roblox.com/t/12293"
+        },
+        {
+          "id": 11116,
+          "name": "pending-robux",
+          "date": "2014-12-09",
+          "scope": "Contemporaneous 72-hour pending Robux discussion; general marketplace evidence, group application is an inference.",
+          "url": "https://devforum.roblox.com/t/11116"
+        },
+        {
+          "id": 14804,
+          "name": "payouts-after-cutoff",
+          "date": "2015-05-02",
+          "scope": "Group payment beta in May: rules out presenting this as a confirmed February feature.",
+          "url": "https://devforum.roblox.com/t/14804"
+        },
+        {
+          "id": 12831,
+          "name": "succession-proposal",
+          "date": "2015-02-10",
+          "scope": "Edited Group Admin screenshot proposing Succession. Preserve as a proposal; never count it as an unmodified Settings capture or implement successor from it. Since October 1, 2026 the regions outside the Succession block (header, menu, Settings, Change Group Owner) are the layout evidence for the reconstructed Group Admin, with that caveat (docs/evidence/groups.md).",
+          "url": "https://devforum.roblox.com/t/12831"
+        },
+        {
+          "id": 12076,
+          "name": "revenue-split-proposal",
+          "date": "2015-01-15",
+          "scope": "Revenue Split screenshot is explicitly a mockup; not evidence of a shipped payout UI.",
+          "url": "https://devforum.roblox.com/t/12076"
+        },
+        {
+          "file": "succession-proposal-20150210.png",
+          "sourceTopic": 12831
+        }
+      ]
+    },
+    "profiles/trade-entry-video": {
+      "purpose": "How a member started a trade from another member's profile in the 2014 window (April-June 2014) and the 2015 window (December 2014-February 2015): the More menu's Trade Items item, its order and the viewer states that showed or left it out; the inventory pane's Trade Items button; and the other entry points. Follows references/trade/manifest.json#2015-trade-items-gap and #2015J-more-menu-video. Usernames, avatars, items and advertisements are evidence only and are never served.",
+      "retrievedOn": "2026-11-16",
+      "method": "YouTube searches with yt-dlp 2026.07.04 (ytsearch25, the query passed to YouTube with its before:/after: operators), upload dates read per hit with player client web_embedded; candidate videos fetched video-only (format 136, else 135, 134 or 18) with player client web_embedded, screened on contact sheets (one frame every 3-10 s, 8 per second around menus), and the listed frames decoded with ffmpeg (-ss after -i) and cropped to the UI without resizing.",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=WAG61rjNWWg",
+          "title": "How to Trade on ROBLOX",
+          "channel": "BaconBros",
+          "publicationUtc": "2014-06-15T22:14:35Z",
+          "stream": {
+            "format": "136",
+            "codec": "h264",
+            "width": 1280,
+            "height": 720
+          },
+          "dateClassification": "Observed (in window): the recorded Trade Items list dates the sent trade 6/15/14 (98 s), the upload day. www.roblox.com with the old top banner and My ROBLOX sub-menu of the June 2014 cache (references/frame/2014-june), Bandicam recording of Chrome on Windows 7 at 1360x768 delivered at 1280x720; no extension icons beside the address bar, page zoom 100%.",
+          "viewer": "iiKaiden (13+, R$36, 41 tickets) on mariomadnezz's profile (User.aspx?id=382618): not friends (Send Friend Request), owner [ Offline ] with the Builders Club overlay under the avatar. The viewer sends the trade (outbound 'Pending approval from mariomadnezz', 98 s), which the May 2013 and September 2015 help entries (references/help/2015L-trading-system) allow Builders Club members only, so the viewer had Builders Club; the header itself does not show membership."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=aOvq-fewXPM",
+          "title": "how to send a trade in roblox",
+          "channel": "Nacho Gutierrez 2",
+          "publicationUtc": "2014-07-01T20:53:17Z",
+          "stream": {
+            "format": "136",
+            "codec": "h264",
+            "width": 1280,
+            "height": 658
+          },
+          "dateClassification": "Observed (in window or the day after): recorded between the newest completed trade, dated 6/27/14 (196 s), and the July 1, 2014 upload, on the same old-banner site build as June 20, 2014. Bandicam recording of Chrome with an Ask toolbar and bookmark-bar shortcuts outside the page.",
+          "viewer": "nachocoolstyle (13+, R$6, 3,538 tickets), whose Completed list holds trades back to 5/31/14, the newest 6/27/14, so a Builders Club member by the same rule, on marleyxo's profile (User.aspx?ID=25160438): a friend (Friend Options), online (green dot on the viewer's friends list), with the Turbo Builders Club overlay."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=AupKPye4lJ8",
+          "title": "Roblox - Trade System Tutorial",
+          "channel": "Marcio Coelho (guest6777)",
+          "publicationUtc": "2014-08-22T13:24:48Z",
+          "stream": {
+            "format": "134",
+            "codec": "h264",
+            "width": 638,
+            "height": 360
+          },
+          "dateClassification": "Observed (same generation, August 22, 2014): the taskbar reads 09:32 22/08/2014. After the August 2014 left-rail header (Navigation2014) and before Block User (October 2014); the profile body is the June 2014 one. 360p only: legible for copy and order, not geometry.",
+          "viewer": "A signed-in member whose rail shows Upgrade Now (membership not established: references/frame/manifest.json#2015F-rail-member-gap) on iCewlKid's profile (User.aspx?ID=55897132): not friends (Friend Request Pending), owner online in a game, Send Message greyed. The trade window opens (TradePartnerID=55897132) and the viewer builds an offer; no send is shown."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=jFIjwulUmwk",
+          "title": "How To Block Users On ROBLOX 2014",
+          "channel": "ROBLOXhelpTutorials",
+          "publicationUtc": "2014-11-08T15:08:31Z",
+          "stream": {
+            "format": "135",
+            "codec": "h264",
+            "width": 642,
+            "height": 480
+          },
+          "dateClassification": "Observed (same generation, November 2, 2014): the recorder's overlay and the taskbar read 02.11.2014 / 02/11/2014, with the October 2014 Block User in More; one month before the 2015 window, with the left-rail header the window has. Internet Explorer with a Facebook and YouTube favourites bar; recorded at about 642x480.",
+          "viewer": "hihi624 (R$41, 82 tickets), whose Home avatar carries the Builders Club overlay (6 s), on hihi426's profile (User.aspx?ID=38981139): a friend (Friend Options), [ Offline ], no membership overlay under the avatar."
+        }
+      ],
+      "records": [
+        {
+          "file": "WAG61rjNWWg-50.png",
+          "videoTimeSeconds": 50,
+          "shows": "mariomadnezz's Profile, [ Offline ], the avatar with the BC overlay below it, Player Points 181 and the primary group."
+        },
+        {
+          "file": "WAG61rjNWWg-51.45.png",
+          "videoTimeSeconds": 51.45,
+          "shows": "Under the blurb: Send Friend Request, Send Message and More▼ in one row, More open with a single item, 'Trade Items', in the small grey dropdown under the button; Report Abuse below Send Friend Request."
+        },
+        {
+          "file": "WAG61rjNWWg-51.75.png",
+          "videoTimeSeconds": 51.75,
+          "shows": "The same menu with Trade Items hovered: white text on a blue bar the menu's width."
+        },
+        {
+          "file": "WAG61rjNWWg-60.5.png",
+          "videoTimeSeconds": 60.5,
+          "shows": "The click opens a separate browser window at www.roblox.com/Trade/TradeWindow.aspx?TradePartnerID=382618: 'TRADING with mariomadnezz', Your Offer, Your Request, Send Request, Your Inventory and mariomadnezz's Inventory with Category: Hats, Exit Trading."
+        },
+        {
+          "file": "WAG61rjNWWg-98.png",
+          "videoTimeSeconds": 98,
+          "shows": "My Money's Trade Items tab: Trade Type: Outbound, the 'How do I send a trade?' link, and the row 6/15/14 mariomadn... 'Pending approval from mariomadnezz' View Details. The tab has no control that starts a trade."
+        },
+        {
+          "file": "aOvq-fewXPM-196.png",
+          "videoTimeSeconds": 196,
+          "shows": "Trade Items tab, Trade Type: Completed, newest rows 6/27/14 Shedletsky, 6/19/14 Xertios, 6/10/14 and 6/2/14 NoGreaterG..., all Completed; again only Trade Type and 'How do I send a trade?'."
+        },
+        {
+          "file": "aOvq-fewXPM-264.png",
+          "videoTimeSeconds": 264,
+          "shows": "marleyxo's profile: the TBC overlay, Player Points 19K+, primary group Gold Vice, the blurb, and Friend Options▼, Send Message, More▼."
+        },
+        {
+          "file": "aOvq-fewXPM-267.png",
+          "videoTimeSeconds": 267,
+          "shows": "More open on the online friend: 'Join Game', then 'Trade Items' (hovered blue). No Invite To Party or Start Chatting."
+        },
+        {
+          "file": "AupKPye4lJ8-99.3.png",
+          "videoTimeSeconds": 99.3,
+          "shows": "Friend Request Pending, Send Message (greyed) and More open: 'Join Game', 'Start Chatting', 'Trade Items' (pointer on Trade Items). No Invite To Party, no Block User."
+        },
+        {
+          "file": "jFIjwulUmwk-6.png",
+          "videoTimeSeconds": 6,
+          "shows": "Home, 'Hello, hihi624!', the avatar with the BC overlay; header R$41 and 82."
+        },
+        {
+          "file": "jFIjwulUmwk-58.png",
+          "videoTimeSeconds": 58,
+          "shows": "hihi426's Profile, [ Offline ], the avatar with Enable 3D and no membership overlay; Active Places beside it."
+        },
+        {
+          "file": "jFIjwulUmwk-92.png",
+          "videoTimeSeconds": 92,
+          "shows": "Friend Options▼, Send Message, More▼ open with one item, 'Block User'; no Trade Items. The recorder's timestamp reads 02.11.2014 14:28:34."
+        }
+      ],
+      "findings": [
+        "Profile More menu, 2014 window: observed (in window, June 15, 2014): a Builders Club viewer on an offline non-friend Builders Club member's profile got More with Trade Items as its only item; More sits after Send Friend Request and Send Message. Clicking it opened /Trade/TradeWindow.aspx?TradePartnerID=<owner id> in its own window.",
+        "Order, 2014 window: observed (in window or the day after, June 27-July 1, 2014): on an online friend in a game the menu read Join Game, Trade Items. Observed (same generation, August 22, 2014): on an online non-friend, Join Game, Start Chatting, Trade Items. With the June 20, 2014 served markup (references/frame/2014-june/user-54554575.source.html: Join Game, Invite To Party, Start Chatting), Trade Items comes after the presence items. Block User did not exist in the 2014 window (none of these menus has it; it dates from October 2014).",
+        "More for non-friends, both windows: observed (in window, June 15, 2014) and observed (same generation, August 22, 2014): More was drawn for a non-friend. Observed (same generation, August 22, 2014) and observed (in window, January 27, 2015, references/trade/manifest.json#2015J-more-menu-video): a non-friend online also got Start Chatting (and Join Game, or Invite To Party). Rewind does not draw these for non-friends because its chat, party and join admit friends only (src/lib/server/social/chat/website-chat.ts); unchanged.",
+        "Free viewer, 2014 window: observed (in window, June 20, 2014, served markup, references/frame/2014-june/viewer-states.json): the free account (data-user-bc=\"0\") got no Trade Items on a Builders Club owner's profile (user-28431535, hypersonic09, offline friend: no More menu at all) or a free owner's (user-54554575, ChaseMcKay, online friend: Join Game, Invite To Party, Start Chatting). The menu leaves the item out rather than greying it. The served script also runs tipsy on '#MoreButton [original-title]', so some state drew a More item with a tooltip; no capture shows which. For the 2015 window this is observed (same generation, June 20, 2014): the profile page was not redesigned in between; the header changed in August 2014 and More gained Block User in October 2014.",
+        "Owner without Builders Club, 2015 window: observed (same generation, November 2, 2014): a Builders Club viewer on a free, offline friend's profile got More with Block User alone; Trade Items was left out, not greyed. More was drawn even with no other item.",
+        "2015 window order: observed (in window, January 27, 2015, references/trade/manifest.json#2015J-more-menu-video): Invite To Party, Start Chatting, Trade Items, Block User for an online non-friend; the viewer's membership is not shown there.",
+        "Inventory pane: unverified in both windows. No reviewed footage from 2014 or 2015 shows a Trade Items button on or beside the profile's inventory pane: the in-window and same-generation recordings above open the trade from More and never scroll to the inventory, and the March 3, 2015 recording (references/trade/manifest.json#2015J-more-menu-video, H5GEHAxtoao-298) of a Turbo member on an Outrageous member's inventory shows none (the owner's trade privacy is not shown). The served stylesheets of both windows carry the button's style: .OpenTradeButton, a 91x23 px sprite /images/Buttons/tradeItems.png reading 'Trade Items' (blue, hover state in the lower half), float:right, margin-right:10px, *margin-top:-24px, in the trade section of references/frame/2014-june/main.source.css (June 2014) and references/catalog/2015F/catalog-browse-style-0.source.css (February 2015); the image is preserved as static/2015/media/tradeItems.png. The June 20, 2014 and February 28, 2015 profile markup (references/profiles/2015F/profile-1-20150228010111.source.html) leave an empty server-rendered slot after 'Inventory' in the pane's h2, but neither viewer could trade there (a free viewer; a signed-out capture), so no markup places the button. The help prose is the only placement source ('a Trade button on their inventory', May 2013; 'scroll down to their inventory and click the Trade Items button', September 2015). Not built: its position in the pane is not shown.",
+        "Other entry points: observed (in window, June 15, 2014; June 27-July 1, 2014): My Money's Trade Items tab offers only Trade Type and 'How do I send a trade?', no control that starts a trade. Friend cards on the Friends page carry only Add Best Friend or Remove Best Friend and Remove Friend (references/frame/2014-june/friends-59896360.source.html, June 2014; references/friends/2014L and 2015F captures). The September 2015 redesigned profile (references/profiles/2015F-builderman/users-156-profile-20150905005049.source.html) shows Trade Items only when profileHeaderLayout.canTrade, a later generation that also hides rather than greys.",
+        "Not reproduced: the trade window recorded on June 15, 2014 ('TRADING with', Your Offer, Your Request, Send Request) is recorded here for the composer's own research and was not compared with Rewind's 2014 composer."
+      ],
+      "built": "Both themes now list Trade Items in More only when both players have Builders Club (tradeListed in src/lib/server/profiles/profile-page.ts): src/lib/themes/2014/period/ProfileActions2014.svelte keeps it after the friend items and before Rewind's Block User, src/lib/themes/2015/period/ProfileActions2015.svelte before Block User. A blocked pair, a seller ban or a trade privacy that refuses still draws it greyed with aria-disabled and the reason as its title, as before: no source shows those states. The inventory pane is unchanged.",
+      "gaps": [
+        "Trade privacy (Who can trade with me) refusing, a block or a ban: unverified whether More greyed or omitted Trade Items in either window; Rewind keeps it greyed with the reason.",
+        "A free viewer in the 2015 window: no in-window footage; the June 20, 2014 served markup (same profile generation) is the source.",
+        "The inventory pane's Trade Items button: style and image known, placement and viewer states not shown (see findings).",
+        "Video downloads refused (HTTP 403 for every client): Y0qPgxyf178 ('Roblox: How to trade', February 5, 2014), iJaTcsdca9Q ('How to send a trade on roblox.', January 20, 2014, HTTP 500), x_iGwclHqlw ('ROBLOX- How to join people', July 1, 2014), WFdH-lTwnLo (December 31, 2014), CKM-PQ6Is_Q ('How To Trade on ROBLOX (RAP, Sharks, and Scammers)', April 20, 2015), yjinMc8jNA0 ('Roblox Trade', April 22, 2015), UxoPaaVTIGs ('My Roblox Inventory', December 8, 2014). Their storyboards were not reviewed."
+      ],
+      "searchesRun": [
+        {
+          "query": "how to trade on roblox after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "WAG61rjNWWg 20140615, J7MFbqxgoPU 20140718, OdSZ2SNVZfw 20140506, tr0G8DVUk9Q 20140713, aOvq-fewXPM 20140701, 9fqKqhl9ioE 20140503, Yr_f44WzLdw 20140714, XW6OerFwGXA 20140513, XXsJBZPo8Cc 20140321, e7Rme7c5aHs 20140806, BTelrYGcABo 20140805, g9Upv9VaHYg 20140711, xMhZ078vmSo 20140324, 0RcWT9JFNjE 20140515, 9GVRWBJccMQ 20140423, QWNSsGHz_LY 20140527, 5PxFpGPqJvg 20140508, MaMCof6bYGA 20140803, 1_XbtdYDRfE 20140723, bf8jKrTNsLI 20140408, HPdW6w_BbNI 20140318, EAi3ZaUqhk4 20140314, j-4mbUs6dK8 20140303, zk9v4moXrNc 20140731, xmmd-yp-Vnk 20140518"
+        },
+        {
+          "query": "roblox trading tutorial after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "WAG61rjNWWg 20140615, OdSZ2SNVZfw 20140506, tr0G8DVUk9Q 20140713, Yr_f44WzLdw 20140714, J7MFbqxgoPU 20140718, e7Rme7c5aHs 20140806, W2NvU62FnAk 20140504, R9P2n4NWni0 20140807, aOvq-fewXPM 20140701, iaF6qwFUTmQ 20140413, 0RcWT9JFNjE 20140515, 59o4ty5W9Fo 20140703, zk9v4moXrNc 20140731, BTelrYGcABo 20140805, rFmE1wCW9mA 20140406, xVzdAXP63VY 20140503, 9GVRWBJccMQ 20140423, MaMCof6bYGA 20140803, 3_8sSUEHURA 20140401, LTDsl8M_ajA 20140504, w93Wxrbw9Mw 20140810, j-4mbUs6dK8 20140303, bf8jKrTNsLI 20140408, 5PxFpGPqJvg 20140508, HPdW6w_BbNI 20140318"
+        },
+        {
+          "query": "how to trade items roblox after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "WAG61rjNWWg 20140615, J7MFbqxgoPU 20140718, aOvq-fewXPM 20140701, FRTIKNXaEFo 20140629, Yr_f44WzLdw 20140714, xmmd-yp-Vnk 20140518, QWNSsGHz_LY 20140527, 9GVRWBJccMQ 20140423, e7Rme7c5aHs 20140806, zk9v4moXrNc 20140731, xMhZ078vmSo 20140324, g9Upv9VaHYg 20140711, HPdW6w_BbNI 20140318, xVzdAXP63VY 20140503, MH2NSqsMIyE 20140620, O0BEGvvv7DM 20140810, Tsj6WdOw-hg 20140401, xcfv1NsDWqQ 20140623, cRkNCqWDqbY 20140627, bMJHUqqRKsQ 20140516, 6kkPORrt2x0 20140410, Xbmyq9uwsY4 20140702, VzywWi3gPIA 20140616, auUvVwb0gyk 20140711, KDVYFpx0eqo 20140704"
+        },
+        {
+          "query": "roblox trade hats after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "7PU_Yz9UJ8M 20140517, 5PxFpGPqJvg 20140508, QN_EQcJE27I 20140527, jhWZD_GJVfw 20140628, e7Rme7c5aHs 20140806, j-4mbUs6dK8 20140303, 3_8sSUEHURA 20140401, MH2NSqsMIyE 20140620, b0N2ftgpNm8 20140610, Wc0OkzS2ZL8 20140511, 3C8Ka7PK0Uw 20140707, Sk_I7Ougo6I 20140614, 6kkPORrt2x0 20140410, KDVYFpx0eqo 20140704, WAG61rjNWWg 20140615, xcfv1NsDWqQ 20140623, oWAPZriGI9Q 20140521, j1-YUNqla_o 20140813, kEbuaFKJFkQ 20140407, -K0kXyVOiQ8 20140703, o7CpsHdT-vM 20140711, mhMnHMvMTZs 20140408, EHaxq4FS5t8 20140317, taBfTL8xWaU 20140508, 0zThQPyMNIw 20140524"
+        },
+        {
+          "query": "how to trad roblox after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "_MHz9qwqtHc 20140811, 1BKGCKY5m0I 20140720, ToBqK9QNCJU 20140419, y4aEhVO22J0 20140521, 2IviSEeFuas 20140530, xQY2ciFoU6c 20140508, sw-yRg_4YFk 20140727, LaOMjo2nSJ8 20140726, HYR-tKOsFuo 20140726, RrHE-fMxRWA 20140517, _i92eaccPnc 20140314, axI40nlKjWc 20140622, Odnr1cW3SpM 20140722, puWYjzIks84 20140810, eY-XM58SIOo 20140412, 96JDkI2tBhI 20140622, C6ViEwfEkq8 20140623, --TnvGE1i-M 20140317, ONcmG1VcYU0 20140424, EbME-eWVbYg 20140615, tlYcUqEPN58 20140523, qH1suyfyBIk 20140626, mZUe-gFZO4g 20140526, k69KRiJky80 20140728, cw-ApXloCaw 20140727"
+        },
+        {
+          "query": "como tradear en roblox after:2014-03-01 before:2014-08-15",
+          "results": 5,
+          "hits": "j-4mbUs6dK8 20140303, g1eHB6Y_UEM 20140614, xFEZx1OGzl8 20140419, 9Cm6Hps-o7E 20140524, L9a7sjmkh_E 20140521"
+        },
+        {
+          "query": "roblox how to send a trade after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "aOvq-fewXPM 20140701, WAG61rjNWWg 20140615, OdSZ2SNVZfw 20140506, xnXVaFl1bI0 20140701, Tsj6WdOw-hg 20140401, 0RcWT9JFNjE 20140515, fE6lHha7oKc 20140521, j-4mbUs6dK8 20140303, QWNSsGHz_LY 20140527, Ltdbod_Cf24 20140321, Meu8cvHiJhg 20140813, 59o4ty5W9Fo 20140703, QXxTaQ0RHc8 20140511, O0BEGvvv7DM 20140810, xmmd-yp-Vnk 20140518, s2Wr442ZgXI 20140314, kY7GV7LQlS8 20140611, 8jtYgFQGE6A 20140728, w93Wxrbw9Mw 20140810, xcfv1NsDWqQ 20140623, Ws7UGZxzoV0 20140302, SWhp8O_K3RU 20140318, JHF52STG71U 20140714, 7t4wr-8V4_M 20140505, kyXd7SJQXtE 20140629"
+        },
+        {
+          "query": "roblox trade request after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "xnXVaFl1bI0 20140701, fE6lHha7oKc 20140521, zk9v4moXrNc 20140731, kV01z4vpxC4 20140505, ZcNXbjsu8V8 20140727, WAG61rjNWWg 20140615, kb3MLL86OpI 20140429, 6cPHj2GyEHc 20140621, bf8jKrTNsLI 20140408, lyUvZeSjG_4 20140627, 1_XbtdYDRfE 20140723, LTDsl8M_ajA 20140504, HPdW6w_BbNI 20140318, QWNSsGHz_LY 20140527, W2NvU62FnAk 20140504, 7t4wr-8V4_M 20140505, e7Rme7c5aHs 20140806, xmmd-yp-Vnk 20140518, kY7GV7LQlS8 20140611, xcfv1NsDWqQ 20140623, OdSZ2SNVZfw 20140506, aOvq-fewXPM 20140701, DrWoImCPKqg 20140717, rFmE1wCW9mA 20140406, 59o4ty5W9Fo 20140703"
+        },
+        {
+          "query": "roblox trading after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "J7MFbqxgoPU 20140718, zk9v4moXrNc 20140731, EAi3ZaUqhk4 20140314, tr0G8DVUk9Q 20140713, HPdW6w_BbNI 20140318, WAG61rjNWWg 20140615, LTDsl8M_ajA 20140504, bf8jKrTNsLI 20140408, ZcNXbjsu8V8 20140727, e7Rme7c5aHs 20140806, 1_XbtdYDRfE 20140723, 6cPHj2GyEHc 20140621, 2G8Ix_GzS24 20140805, 0RcWT9JFNjE 20140515, g9Upv9VaHYg 20140711, Ws7UGZxzoV0 20140302, Han6wOe_i0U 20140713, OdSZ2SNVZfw 20140506, OdCEjV6HvYc 20140523, 8jtYgFQGE6A 20140728, 3rZvlAwSNgc 20140623, 6kkPORrt2x0 20140410, QWNSsGHz_LY 20140527, 59o4ty5W9Fo 20140703, iaF6qwFUTmQ 20140413"
+        },
+        {
+          "query": "roblox limited trading after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "J7MFbqxgoPU 20140718, iaF6qwFUTmQ 20140413, bf8jKrTNsLI 20140408, HPdW6w_BbNI 20140318, WAG61rjNWWg 20140615, 0RcWT9JFNjE 20140515, j-4mbUs6dK8 20140303, QWNSsGHz_LY 20140527, MH2NSqsMIyE 20140620, q6Q6nixgU-I 20140502, -K0kXyVOiQ8 20140703, NuPgdUu06Pk 20140413, mhMnHMvMTZs 20140408, Yr_f44WzLdw 20140714, O0BEGvvv7DM 20140810, _0AM6bn5xdk 20140707, ksNwp0uknfo 20140531, wUNHcmcdcho 20140805, xVzdAXP63VY 20140503, Ws7UGZxzoV0 20140302, 0u2Wd2aqid8 20140502, fE6lHha7oKc 20140521, auUvVwb0gyk 20140711, Z6_cLOwBVTg 20140407, 2bNjBChQ4Ck 20140517"
+        },
+        {
+          "query": "how to trade limiteds roblox after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "WAG61rjNWWg 20140615, FRTIKNXaEFo 20140629, J7MFbqxgoPU 20140718, iaF6qwFUTmQ 20140413, Yr_f44WzLdw 20140714, zk9v4moXrNc 20140731, W2NvU62FnAk 20140504, 5PxFpGPqJvg 20140508, j-4mbUs6dK8 20140303, HPdW6w_BbNI 20140318, QWNSsGHz_LY 20140527, bf8jKrTNsLI 20140408, Z7hd61Rc8rg 20140622, tjTv-I8AWzo 20140805, 0RcWT9JFNjE 20140515, KDVYFpx0eqo 20140704, MH2NSqsMIyE 20140620, q6Q6nixgU-I 20140502, xVzdAXP63VY 20140503, Han6wOe_i0U 20140713, 0YycVjWHeLs 20140619, Tsj6WdOw-hg 20140401, NvyJpso5a3E 20140408, O0BEGvvv7DM 20140810, mhMnHMvMTZs 20140408"
+        },
+        {
+          "query": "roblox how to trade with friends after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "QWNSsGHz_LY 20140527, Tsj6WdOw-hg 20140401, Ltdbod_Cf24 20140321, zk9v4moXrNc 20140731, BTelrYGcABo 20140805, 3_8sSUEHURA 20140401, Han6wOe_i0U 20140713, 1_XbtdYDRfE 20140723, jfcUIvjkGPM 20140416, -K0kXyVOiQ8 20140703, w93Wxrbw9Mw 20140810, RbJFT_6rWZU 20140711, o7CpsHdT-vM 20140711, wUNHcmcdcho 20140805, ejS6wo4eJw4 20140602, 6pSQm50O__k 20140711, JHF52STG71U 20140714, SJCpl0jVaFk 20140402, kV01z4vpxC4 20140505, ZIWoXgIMogM 20140627, mgo3MJBi9mQ 20140811, AUkMXa8kpNg 20140414, 0XBPQ8dQtrw 20140603, 6psQKSVJlvQ 20140705, 6vUvvdHoh00 20140407"
+        },
+        {
+          "query": "roblox trade items tutorial after:2014-01-01 before:2014-11-30",
+          "results": 25,
+          "hits": "Y0qPgxyf178 20140205, WAG61rjNWWg 20140615, iJaTcsdca9Q 20140120, OdSZ2SNVZfw 20140506, FRTIKNXaEFo 20140629, 3crh4beU_Cg 20140202, x0FeAYgecP0 20141002, J7MFbqxgoPU 20140718, AupKPye4lJ8 20140822, zYBpjeBAKVA 20141110, aOvq-fewXPM 20140701, e7Rme7c5aHs 20140806, k6VgHGyuUdo 20140129, SWhp8O_K3RU 20140318, nuqHbKHxpKY 20140120, dZDlI7zPRg8 20140826, D5YyLt7TB8M 20140514, 0RcWT9JFNjE 20140515, Jtph8l9krzw 20140104, gObNUYpMQkk 20141014, zk9v4moXrNc 20140731, jHZ57t5X_lE 20141017, XXsJBZPo8Cc 20140321, iaF6qwFUTmQ 20140413, 8dUQ68NcbT0 20140213"
+        },
+        {
+          "query": "how to trade on roblox after:2014-01-01 before:2014-11-30",
+          "results": 25,
+          "hits": "WAG61rjNWWg 20140615, Y0qPgxyf178 20140205, J7MFbqxgoPU 20140718, iJaTcsdca9Q 20140120, x0FeAYgecP0 20141002, 3crh4beU_Cg 20140202, OdSZ2SNVZfw 20140506, tr0G8DVUk9Q 20140713, 0qdIAG0eIyQ 20140202, 9fqKqhl9ioE 20140503, XXsJBZPo8Cc 20140321, e7Rme7c5aHs 20140806, 8iNA3L9i2WQ 20140120, 0QwO58N-vHA 20140910, 9YNIT8RZXpw 20140124, aOvq-fewXPM 20140701, k6VgHGyuUdo 20140129, 9kY9ON1t5aU 20140207, g9Upv9VaHYg 20140711, n1uMneF_KKM 20141122, nuqHbKHxpKY 20140120, 0RcWT9JFNjE 20140515, Jtph8l9krzw 20140104, 3C8Ka7PK0Uw 20140707, QWNSsGHz_LY 20140527"
+        },
+        {
+          "query": "roblox trading tutorial after:2014-01-01 before:2014-11-30",
+          "results": 25,
+          "hits": "Y0qPgxyf178 20140205, WAG61rjNWWg 20140615, OdSZ2SNVZfw 20140506, tr0G8DVUk9Q 20140713, 3crh4beU_Cg 20140202, iJaTcsdca9Q 20140120, J7MFbqxgoPU 20140718, Yr_f44WzLdw 20140714, eqT6fNV9KlQ 20140213, x0FeAYgecP0 20141002, e7Rme7c5aHs 20140806, W2NvU62FnAk 20140504, R9P2n4NWni0 20140807, 0qdIAG0eIyQ 20140202, MYAQ3TJ71aA 20140113, zYBpjeBAKVA 20141110, aOvq-fewXPM 20140701, k6VgHGyuUdo 20140129, iaF6qwFUTmQ 20140413, PnmMBeqdpLA 20141127, 0RcWT9JFNjE 20140515, n1uMneF_KKM 20141122, AupKPye4lJ8 20140822, zk9v4moXrNc 20140731, 59o4ty5W9Fo 20140703"
+        },
+        {
+          "query": "how to trade in roblox after:2014-11-15 before:2015-03-15",
+          "results": 25,
+          "hits": "b0HbmSN_zPo 20150117, efgy0vaOLxw 20150207, hWRYdY6DKVY 20150111, XA2elDbhL5k 20150114, B8UVeVwHmqI 20141223, 5Dk6Bn1NVsM 20150110, kVhzWSMEE74 20150127, XNMv9F_xHLQ 20150314, tEaXacbcFmg 20150131, mmmLK5b_HGs 20150108, JqsZF0aXmtE 20141210, 2Y2VpdDCGto 20150131, ZWZFhVnDymg 20150120, wSpxGx5eycs 20150119, HGvQH9uCCHs 20150111, ZQ8idwPUnVc 20150309, lB3mVkhgIls 20141220, Od9G5BwtSRI 20150104, PgCit0xM1tw 20150216, YLqZMotFIDA 20141203, HMn7Hfavp4I 20150314, n1uMneF_KKM 20141122, Pg4AbFiJ8f8 20141128, AGrCgKgu94g 20150111, g7bIt8XD7aI 20150131"
+        },
+        {
+          "query": "how to trade on roblox after:2014-11-15 before:2015-03-15",
+          "results": 25,
+          "hits": "b0HbmSN_zPo 20150117, efgy0vaOLxw 20150207, hWRYdY6DKVY 20150111, XA2elDbhL5k 20150114, kVhzWSMEE74 20150127, XNMv9F_xHLQ 20150314, 5Dk6Bn1NVsM 20150110, B8UVeVwHmqI 20141223, tEaXacbcFmg 20150131, 2Y2VpdDCGto 20150131, JqsZF0aXmtE 20141210, mmmLK5b_HGs 20150108, HGvQH9uCCHs 20150111, ZWZFhVnDymg 20150120, wSpxGx5eycs 20150119, ZQ8idwPUnVc 20150309, lB3mVkhgIls 20141220, n1uMneF_KKM 20141122, Od9G5BwtSRI 20150104, PgCit0xM1tw 20150216, u2VZjEKP22U 20150129, HMn7Hfavp4I 20150314, AGrCgKgu94g 20150111, 6qYATeugebI 20150131, YLqZMotFIDA 20141203"
+        },
+        {
+          "query": "roblox trade tutorial after:2014-11-15 before:2015-03-15",
+          "results": 25,
+          "hits": "b0HbmSN_zPo 20150117, kVhzWSMEE74 20150127, B8UVeVwHmqI 20141223, XA2elDbhL5k 20150114, wSpxGx5eycs 20150119, 5Dk6Bn1NVsM 20150110, efgy0vaOLxw 20150207, mmmLK5b_HGs 20150108, ZQ8idwPUnVc 20150309, XNMv9F_xHLQ 20150314, tEaXacbcFmg 20150131, 2Y2VpdDCGto 20150131, JqsZF0aXmtE 20141210, PgCit0xM1tw 20150216, _xUQ3U0spGw 20150314, PnmMBeqdpLA 20141127, x8Xc_YGmZ8o 20150220, ZWZFhVnDymg 20150120, 93Mj7ZpEvdU 20141222, 8AtVdyouCC8 20150119, zv45OI1B2wI 20150309, YLqZMotFIDA 20141203, lB3mVkhgIls 20141220, n1uMneF_KKM 20141122, AGrCgKgu94g 20150111"
+        },
+        {
+          "query": "como hacer trade en roblox after:2014-01-01 before:2015-03-31",
+          "results": 25,
+          "hits": "XNMv9F_xHLQ 20150314, jvTIt4UuKiU 20150219, IuSCJYucrfk 20141130, FNTSvRoj4Cw 20140608, l2I5ul56QWM 20150322, yu9atAU7Krs 20150218, BUSrfpnedzA 20140718, L3zaiM1TGmc 20140502, ZQq6G8AsGKI 20141114, 28sVSFmei_M 20140601, upewqPZrk7Y 20150108, 3LSujjsrrAU 20150301, MkziDH293ts 20140223, n1x1p1Lsir0 20150101, SI86kYn4ljk 20140203, l_0-_N0VAZg 20140531, E5CQSpNIU0U 20140415, 0FsQYBQz-oE 20140415, 6KSwPtiZqtM 20140215, 98L8cX3x7fo 20140728, AcxD7eUOXg8 20141220, i7zfzUvm-6s 20140718, miPBa9aRKt8 20140704, 5P2-1G5Twhk 20140711, v1X0t2WJa74 20140721"
+        },
+        {
+          "query": "como tradear roblox after:2014-01-01 before:2015-03-31",
+          "results": 25,
+          "hits": "b0HbmSN_zPo 20150117, j-4mbUs6dK8 20140303, s3Zps67zpYg 20140619, ZMonhrM6mik 20141029, TJpLhLg7m1s 20140419, GxRaK6RUA9M 20150119, hV2dCafd8ek 20140923, y31CiuPnX_g 20140616, oHr0jwfv72A 20140802, E5CQSpNIU0U 20140415, 1GEGDsSHN6Q 20140629, ozaw9QhxkQU 20140711, onGVEv_PHGQ 20141025, LisIw7-sSss 20150312, 6FosgFGZWwg 20150324, 96NmfMjgy2g 20140308, YSmeWiUc2Mw 20141025, hN7GJmB4riM 20150303, t5tnBFvejb4 20140521, 9GOengxrdAs 20141008, DWpv3UtVHAU 20150202, CFM89V_LwOU 20140423, BSEcTb7SFDI 20150325, BWdRlDKTt9A 20141229, 5F1C6pCYVFY 20140630"
+        },
+        {
+          "query": "como trocar itens roblox after:2014-01-01 before:2015-03-31",
+          "results": 25,
+          "hits": "nuqHbKHxpKY 20140120, 3LSujjsrrAU 20150301, 3hdlLjzV8G8 20150301, XWKXRDRccFw 20141114, hcL26YGm8Mg 20150106, TjgGpBGmDw8 20150108, krDNt7oRdvg 20140411, iiBsokuaoCM 20141220, OmVvnPvFOQI 20140216, takegL9ThjI 20150131, LcUt64ptmPM 20150311, _7uh-K6vqBU 20150112, uKILOZR4wm8 20140624, 145xWI1WE1M 20140703, apRlU0DqHYs 20140402, 1350DxJesbI 20141111, 1e5A0b4qjbY 20150117, XbHJWeDD8Nk 20141020, mB2FT3AMIlI 20140707, KiAA7LyHQ14 20140811, pA0pDfc1sA0 20141216, 6Ub1i_q9r48 20141112, rhtNiysIJ2c 20150325, iOfhPUi2bIc 20141122, ZzN1QnKM-bA 20150221"
+        },
+        {
+          "query": "roblox tbc trading after:2014-01-01 before:2015-03-31",
+          "results": 25,
+          "hits": "WAG61rjNWWg 20140615, lskwkkuV0xw 20140102, O5ZqWU68Yhs 20140624, McgnG5N6sDk 20140712, DDUmzijtFpc 20140225, 8AtVdyouCC8 20150119, fsTge1LUHkY 20140829, rVPeAfnEWnk 20150306, X8cfw4VwMO8 20141129, h491nHm9kpE 20140627, Oi6zZ0SS6-0 20140110, dMrouIgKfeY 20140811, TfjdZS_XL14 20141229, QWNSsGHz_LY 20140527, AJe_x3cW-Cs 20150216, yyuNFjyEEn8 20140828, xMhZ078vmSo 20140324, bpjReyEjuh8 20141209, kE2z01xvHHA 20141027, wCjMGOAAgDU 20140930, SBKrRKehQxg 20140217, Tu1WwQA-W10 20150323, vuOvi33BxnQ 20150302, LpZfqFiJauE 20140908, 84v-2UI1hPM 20140219"
+        },
+        {
+          "query": "roblox obc trading after:2014-01-01 before:2015-03-31",
+          "results": 25,
+          "hits": "XNMv9F_xHLQ 20150314, ph_TaDdaM64 20141019, McgnG5N6sDk 20140712, etnEQfWVmnI 20140125, eb8Uiui8l1k 20140629, 4QEA1TLIGHk 20140405, FLgkbm-IWPg 20141019, YG9zinDL1I8 20150320, TfjdZS_XL14 20141229, WcelJe7m-8I 20141010, WyO2jvORFKU 20150330, kAeHwTmM5vU 20140111, 5yGp4Vt3Foo 20140801, OU7d8NOdoDo 20140314, G1z3MQb9uHM 20140218, Vig8YKompL4 20140104, zYBpjeBAKVA 20141110, veEYWwCaa2U 20150203, nGItLX5hOTs 20140812, bpjReyEjuh8 20141209, WAG61rjNWWg 20140615, 3ZDqTXukrHY 20140329, AMD3CpatK4k 20140308, me8SU4ZdcDU 20150207, jHZ57t5X_lE 20141017"
+        },
+        {
+          "query": "roblox my first trade after:2014-01-01 before:2015-03-31",
+          "results": 25,
+          "hits": "zk9v4moXrNc 20140731, Y0qPgxyf178 20140205, a1tmim9Et8U 20141222, zQvfczkIdLo 20150306, tEaXacbcFmg 20150131, 3crh4beU_Cg 20140202, fT9cLDIf2kE 20140328, 0QwO58N-vHA 20140910, k2N-QpaTUBg 20140527, JPFw_sGvMBo 20150324, B8UVeVwHmqI 20141223, QfH9y3OyCmY 20140929, Tsj6WdOw-hg 20140401, hw2q0TkIvE8 20141001, p9KhNuMNDiI 20150118, 1vkZC1UZoLg 20140113, dMKdW6S3v-8 20150113, XW6OerFwGXA 20140513, lskwkkuV0xw 20140102, moMQss8QveQ 20150131, MEAfPz9woLg 20150315, WQxJ5EUwf70 20140827, Od9G5BwtSRI 20150104, 497E5LNC7E4 20141211, k6VgHGyuUdo 20140129"
+        },
+        {
+          "query": "roblox trading with bc after:2014-01-01 before:2015-03-31",
+          "results": 25,
+          "hits": "6kkPORrt2x0 20140410, WAG61rjNWWg 20140615, lskwkkuV0xw 20140102, jHZ57t5X_lE 20141017, Y0qPgxyf178 20140205, hWRYdY6DKVY 20150111, 4zJtRPGMSnk 20140927, G1z3MQb9uHM 20140218, e7Rme7c5aHs 20140806, iJaTcsdca9Q 20140120, bf8jKrTNsLI 20140408, 8iNA3L9i2WQ 20140120, bfEVAdcd4dk 20140804, 8AtVdyouCC8 20150119, 5Xe-S1phclQ 20150215, Tu1WwQA-W10 20150323, HMn7Hfavp4I 20150314, McgnG5N6sDk 20140712, PgCit0xM1tw 20150216, g9Upv9VaHYg 20140711, xmmd-yp-Vnk 20140518, QIXGSI2X15w 20141127, QWNSsGHz_LY 20140527, 5Dk6Bn1NVsM 20150110, MH2NSqsMIyE 20140620"
+        },
+        {
+          "query": "roblox how to trade without bc after:2014-01-01 before:2015-03-31",
+          "results": 25,
+          "hits": "WAG61rjNWWg 20140615, Tu1WwQA-W10 20150323, Y0qPgxyf178 20140205, 6kkPORrt2x0 20140410, OdSZ2SNVZfw 20140506, lVS06791G3k 20140901, 9fqKqhl9ioE 20140503, evghgtDF4DM 20140901, pi2Clff1pts 20141018, _kG5Qbm2gq0 20140222, vp3E7Dvjoag 20140604, gaHznp28GEw 20141018, hWRYdY6DKVY 20150111, PgCit0xM1tw 20150216, iJaTcsdca9Q 20140120, 8iNA3L9i2WQ 20140120, QIXGSI2X15w 20141127, jHZ57t5X_lE 20141017, lskwkkuV0xw 20140102, 4zJtRPGMSnk 20140927, 5Dk6Bn1NVsM 20150110, h8P78P5XEvw 20140526, LAI-b7J6syg 20141001, GIpDDFPnZtw 20140725, NZG-L_cw548 20140509"
+        },
+        {
+          "query": "roblox trade hangout limited trade after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "J7MFbqxgoPU 20140718, bf8jKrTNsLI 20140408, HPdW6w_BbNI 20140318, j-4mbUs6dK8 20140303, mhMnHMvMTZs 20140408, MH2NSqsMIyE 20140620, NvyJpso5a3E 20140408, Yr_f44WzLdw 20140714, O0BEGvvv7DM 20140810, WAG61rjNWWg 20140615, Ws7UGZxzoV0 20140302, QWNSsGHz_LY 20140527, wUNHcmcdcho 20140805, 3rZvlAwSNgc 20140623, Z7hd61Rc8rg 20140622, xMhZ078vmSo 20140324, FRTIKNXaEFo 20140629, q6Q6nixgU-I 20140502, iaF6qwFUTmQ 20140413, NuPgdUu06Pk 20140413, fE6lHha7oKc 20140521, -K0kXyVOiQ8 20140703, aOvq-fewXPM 20140701, h-xb_i7FGaU 20140426, 60agX_dIFDA 20140803"
+        },
+        {
+          "query": "roblox rap trading after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "zk9v4moXrNc 20140731, 3rZvlAwSNgc 20140623, yG5HvRmQ0sE 20140325, 5PxFpGPqJvg 20140508, j-4mbUs6dK8 20140303, 8jtYgFQGE6A 20140728, MH2NSqsMIyE 20140620, EAi3ZaUqhk4 20140314, sw3eeKoUrtM 20140504, 6cPHj2GyEHc 20140621, 7NV39gHzLO4 20140331, HPdW6w_BbNI 20140318, JHF52STG71U 20140714, Meu8cvHiJhg 20140813, bf8jKrTNsLI 20140408, LTDsl8M_ajA 20140504, wUNHcmcdcho 20140805, 6pSQm50O__k 20140711, OdCEjV6HvYc 20140523, 6kkPORrt2x0 20140410, 1_XbtdYDRfE 20140723, O0BEGvvv7DM 20140810, EucntLQi1MA 20140305, Yr_f44WzLdw 20140714, mhMnHMvMTZs 20140408"
+        },
+        {
+          "query": "roblox sending trades after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "WAG61rjNWWg 20140615, xnXVaFl1bI0 20140701, e7Rme7c5aHs 20140806, fE6lHha7oKc 20140521, j-4mbUs6dK8 20140303, aOvq-fewXPM 20140701, QWNSsGHz_LY 20140527, lyUvZeSjG_4 20140627, 7t4wr-8V4_M 20140505, kV01z4vpxC4 20140505, Lu3lYInxMIU 20140416, QN_EQcJE27I 20140527, h-xb_i7FGaU 20140426, AUkMXa8kpNg 20140414, Zbnhms4Yr1I 20140609, jBSIQpVvCw4 20140728, 9GbrBLqZMvA 20140523, aFdFAuE5WpY 20140516, MFUztjUjpIc 20140328, sBo_cFOcYj4 20140622, a5x4rW3PiCs 20140519, fSdKxURESM8 20140814, VX5f0PSxpb8 20140305, o41L7mN7VM4 20140303, lp_R6D4wz60 20140311"
+        },
+        {
+          "query": "roblox trade window after:2014-01-01 before:2014-11-30",
+          "results": 25,
+          "hits": "1_XbtdYDRfE 20140723, oq1teYOqU0w 20140716, yXi1sQ-qU9o 20141022, 4b7jkaAnGZE 20140405, y9NRX1ODZMI 20141027, uRvq33jpvto 20140419, 9v8_XneVI1w 20140725, ChNbkRVruDk 20140927, 0BJoPqTB6tg 20140413, pMuG_mwqZgo 20140823, c2ScuhboTuE 20140326, QamKImq9V-o 20140607, uQ0sOKw8ohY 20140819, Nl149IHQJEw 20140914, HOutsopLQmo 20140705, yuA3g_5NCbw 20140309, RuKtYs2feHM 20141013, gVM58SvWoiQ 20141102, FAUh7uVQ754 20140912, mK6J2ZBHgko 20141102, saY_UGCWNd8 20140619, 4w97rAzzSLM 20141019, oONJaRWRjuE 20141108, _jsgciXzRVs 20141120, K41qQbjvkpA 20140202"
+        },
+        {
+          "query": "how to block someone on roblox after:2014-10-01 before:2015-04-30",
+          "results": 25,
+          "hits": "jFIjwulUmwk 20141108, uxnMe7nOHUM 20141003, VbkGcdix0QI 20150429, 0UvMxX__G48 20150117, USE86UbsV8c 20141204, wb5MZJNeJNU 20150207, a9PZATArHWg 20141220, wLt1oxBbbHo 20150310, 2DSMUx5-Lg4 20141017, xqnJEwcNDuM 20150428, Xz47tS3MIpw 20141001, D-eDNDfU3oY 20150120, IxOla2pyq5Q 20141231, Z7JiPUinWgY 20141219, iGLRNq-JP4s 20150418, 87TxntPuu-w 20141101, H6NyqLKBeyY 20141225, NqJvN9389zI 20141228, JQbiR2gtyw0 20150417, VFhvttPpx1k 20141210, -LDnnx9zT4k 20150125, xCRu8gjnYCw 20150315, nTlOljFl3Bw 20150123, gxV_w6zf68k 20141109, 8B8WgSoy1YQ 20150118"
+        },
+        {
+          "query": "how to block people on roblox after:2014-10-01 before:2015-04-30",
+          "results": 25,
+          "hits": "jFIjwulUmwk 20141108, uxnMe7nOHUM 20141003, sZO8okzK_wQ 20150217, pcloXK6ygFM 20150203, cfD1HHChJnw 20141115, 7NPWd8Qr7xk 20141221, tCOifxNVDJw 20150128, a9PZATArHWg 20141220, XaRd0RmTXSM 20150323, VbkGcdix0QI 20150429, Bjqb6JwP2Qk 20150331, TvlTCrKAcnk 20150325, HzMMQo2ogVQ 20141228, 0UvMxX__G48 20150117, NJLBPIwTtAY 20150110, MuMvMJZthFI 20141011, -m6ihgDTWd8 20150403, 3FFwNzTtfhM 20150413, i020Z1KCynM 20150117, lscVkY7qEjg 20150117, kMOTTlRqB1U 20150124, GIvr31spYOw 20150119, oxPMlYXu1WA 20150118, VFhvttPpx1k 20141210, EnZxwrDzhvU 20150315"
+        },
+        {
+          "query": "roblox block user after:2014-10-01 before:2015-04-30",
+          "results": 25,
+          "hits": "jFIjwulUmwk 20141108, pcloXK6ygFM 20150203, cfD1HHChJnw 20141115, 7NPWd8Qr7xk 20141221, tCOifxNVDJw 20150128, 0UvMxX__G48 20150117, SmL3Zgb0BJk 20141007, sZO8okzK_wQ 20150217, VbkGcdix0QI 20150429, EfttqFR8Ztc 20150117, wb5MZJNeJNU 20150207, XaRd0RmTXSM 20150323, iBTz2WCqehk 20141027, Bjqb6JwP2Qk 20150331, agtpCHI3XNI 20150310, 34thJAnmmO8 20150105, -9bYPduucTA 20150106, oxPMlYXu1WA 20150118, 3FFwNzTtfhM 20150413, VodUKIpDiX0 20141117, XTbTwQdII6I 20150118, 4TV5a9zuUFI 20141102, NJLBPIwTtAY 20150110, kFgNGhpOPwc 20141025, 1PkcBCmptdw 20141129"
+        },
+        {
+          "query": "how to unblock someone on roblox after:2014-10-01 before:2015-04-30",
+          "results": 25,
+          "hits": "jFIjwulUmwk 20141108, 4sFw8kpLDik 20150330, vhZNXwB6ZiM 20150223, wSGicQNLMhU 20150218, 80Hz-fwizwg 20141003, qFZ8vo9gHqk 20141012, sZO8okzK_wQ 20150217, UfZwlzLcJB8 20150328, P1asqKV7grc 20150226, eEEUg2f7iP0 20150209, yMCRGRR3TYw 20150106, WCfyqfQLC8A 20150406, -1ldHrbtLeI 20150222, q0sSulnf5bc 20150322, U7Djns8RLGM 20141013, CHMw_cVREZI 20150117, AvANfGvT-L8 20150107, Fxh_lKaJ0vA 20150421, tQGLq7kRhOE 20141214, f6_TRdffPHg 20150330, 8oLgUGlnxps 20150206, -UehZSfx260 20150108, olNbWs-fsoY 20150112, _81ELVkDz34 20150328, NttKzM1DoFo 20141105"
+        },
+        {
+          "query": "how to blok someone roblox after:2014-10-01 before:2015-04-30",
+          "results": 25,
+          "hits": "jFIjwulUmwk 20141108, uxnMe7nOHUM 20141003, pcloXK6ygFM 20150203, sZO8okzK_wQ 20150217, cfD1HHChJnw 20141115, 7NPWd8Qr7xk 20141221, wb5MZJNeJNU 20150207, 0UvMxX__G48 20150117, tCOifxNVDJw 20150128, XaRd0RmTXSM 20150323, VbkGcdix0QI 20150429, TvlTCrKAcnk 20150325, ptzk28mo4DM 20150228, GKRXbEvcaEE 20150324, 87TxntPuu-w 20141101, -m6ihgDTWd8 20150403, EnZxwrDzhvU 20150315, HzMMQo2ogVQ 20141228, 6sM8kvlpYM4 20150115, Bjqb6JwP2Qk 20150331, 3FFwNzTtfhM 20150413, NJLBPIwTtAY 20150110, MuMvMJZthFI 20141011, eMscZ464TzM 20150104, GIvr31spYOw 20150119"
+        },
+        {
+          "query": "como bloquear a alguien en roblox after:2014-10-01 before:2015-04-30",
+          "results": 25,
+          "hits": "otNTEP_7j_8 20150426, 9dIOfwZr_cI 20150420, Y02OZh0Y67k 20141206, JSIwTSmO5Is 20150314, _DuNQ64fIlw 20141108, 3TyXgn3Zucc 20150424, WcOYEqHBv98 20150322, S5aZrWzTVsU 20150418, gVCPcWmrgsw 20141014, pv4OmbjwsHk 20150304, D_ulTRro1FE 20141104, 6mfcf4pKBfM 20150119, w0F1vue5I7c 20150106, JjbAFhW3Cxc 20150404, 4OVLxVqfp70 20150107, bncww0ej_Os 20150223, O99ku00wXbE 20141111, dCLjxSx-AX8 20141119, r4x9Lji8QZE 20141225, Bgv2nopMu2Y 20141108, ehleflW4KEo 20150410, 7oTONYxCbdk 20141007, Z7EglRXYKoM 20141003, guO9AyZAO-M 20141104, y3f5B6hZrtI ?"
+        },
+        {
+          "query": "how to join a friends game on roblox after:2014-03-01 before:2015-04-30",
+          "results": 25,
+          "hits": "x_iGwclHqlw 20140701, M3qLOnqcxik 20150301, mzh7cg6-CwE 20140609, Ltdbod_Cf24 20140321, D3FoCEGMbVs 20140831, G0n-nfHRpzY 20150416, HL0d6Z49Wyw 20140930, akXb8hFu4ow 20150405, mBZMpMSSFWg 20140512, B5BflfB4Vgc 20150206, YtERDt2A_N4 20140613, 32myyqUDqZw 20150117, DhIi5nbMglI 20140428, r-ISmDRzVGc 20140507, hAgVcvmIGfk 20141230, kMdOKsGZck4 20140426, e1S0qZswKbY 20140608, NVrgcldW2z0 20140824, jtP2sa3biFk 20150113, DG7nj4q0clE 20150314, W-gVnvgoq04 20140419, D1j4QGIPhds 20140310, -O67wYSsuC0 20141127, BOK88pDtsZI 20140310, cH0t40WTS9g 20150223"
+        },
+        {
+          "query": "how to follow someone into a game roblox after:2014-03-01 before:2015-04-30",
+          "results": 25,
+          "hits": "sqv3bre-w-0 20150320, BdJ0-Hphh9g 20140803, kO-nWM93TL8 20150130, xANXMhDHcxk 20140805, Rm0kuFdBU1I 20140615, zB-ee8YvQVg 20140823, Am223FOqvT8 20141014, N-cEcaINAIE 20140527, X2dtRH8ogTA 20140914, _hOmD4qM4qE 20150323, hUqsO3jVgTs 20140818, Yb9k-ZpGcQ0 20140901, pV4mlGiAoyM 20150406, VUL_XJp7pxU 20141109, 5wevOvzQ9fI 20140915, rGg33lQKNNI 20140722, Jn5zfTeMQUA 20140905, d4nw_WNBfcg 20150218, CbNXB-Wk6b8 20140808, 0WFH3JJ5bJk 20141024, L9VRtsJSAwY 20140714, 3H4zF6VhIFc 20140802, n_x8YxIzFFY 20141104, QNkM8tuGED8 20140728, fMMdJrzlii4 20141220"
+        },
+        {
+          "query": "how to invite to party roblox after:2014-03-01 before:2015-04-30",
+          "results": 25,
+          "hits": "kjW2Y542qYQ 20140817, A4-sPO_GbkQ ?, F2KlchFqOAc 20140520, cFmqW8t6okA 20141109, tdoJ9-RHTU8 20140528, nwJA_jjByWU 20140530, XB93VoVMb_8 20140504, EChv7JGuXxw 20150406, 0tMfeyLieSU 20140330, na4l9_9H9XQ 20140316, XH1Iu_UfJ1U 20140725, xRgD99ctn_c 20150404, 1nHVfH6gACU 20141220, zF74uknpeyw 20140815, m83n-847PhA 20140822, Ce7iQtFT18A 20140513, nk9gk5U6QVU 20150414, h0OqssifE-g 20140815, S8ov7-WtEcY 20150414, Z3IjloOll34 20141013, gnrg-6Y3M8U 20140823, ANVU4pu6oqo 20140714, 1AwbVxR1i_w 20150216, zUZaHQh4CWU 20150327, FJP20CGzQpE 20141211"
+        },
+        {
+          "query": "roblox party chat after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "dfNBbGgYKq8 20140528, nwJA_jjByWU 20140530, PW1AZtlx1w8 20140401, 7KjldDEyfGI 20140303, DCoob03oapU 20140421, EoRyiE6Ln7g 20140801, hpC0yn0LUZ8 20140517, wX9E-nkZMvc 20140405, Scyvfae0Hm4 20140327, M6U9ixkTpT8 20140623, kqzCAu2y6v8 20140704, OK7Dg59UPEg 20140404, McfxKHKQh1k 20140421, 6BPPjmOw4V4 20140705, A1tNwn4g52M 20140714, pLZ4seU3YR8 20140610, d60itDWx9yw 20140614, sogL5BOZAxk 20140620, M1CT5BhOtKI 20140502, i3_LsfNCWaM 20140614, C_Ll-9Sohqw 20140614, bdUnePGqCgc 20140524, X4Od1GEAHl0 20140615, sdmduK7Ehho 20140614, 7Fk-WMnS-VU 20140626"
+        },
+        {
+          "query": "how to send a trade on roblox after:2014-08-15 before:2015-04-30",
+          "results": 25,
+          "hits": "8AtVdyouCC8 20150119, P3-xpVFM0_U 20150414, CKM-PQ6Is_Q 20150420, kVhzWSMEE74 20150127, ZWZFhVnDymg 20150120, 4zJtRPGMSnk 20140927, 4CAssrcCT8s 20150204, 7-tSdDRc444 20150412, HMn7Hfavp4I 20150314, I2f7009E9i0 20150404, XNMv9F_xHLQ 20150314, G0n-nfHRpzY 20150416, q4NQLYLf8m4 20150129, nBw5Cri2d4E 20150326, WQxJ5EUwf70 20140827, a1tmim9Et8U 20141222, JqsZF0aXmtE 20141210, pGc-LAiwBAo 20141119, 6qYATeugebI 20150131, PgCit0xM1tw 20150216, DCT9OV0oPvg 20141008, e1HfUT_jWeI 20141227, Szb0tgrGIKU 20150127, n9imH5UNROs 20150430, x8Xc_YGmZ8o 20150220"
+        },
+        {
+          "query": "how to send a trade roblox after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "WAG61rjNWWg 20140615, aOvq-fewXPM 20140701, OdSZ2SNVZfw 20140506, Tsj6WdOw-hg 20140401, 0RcWT9JFNjE 20140515, xnXVaFl1bI0 20140701, QWNSsGHz_LY 20140527, j-4mbUs6dK8 20140303, fE6lHha7oKc 20140521, xmmd-yp-Vnk 20140518, w93Wxrbw9Mw 20140810, Ltdbod_Cf24 20140321, SWhp8O_K3RU 20140318, xcfv1NsDWqQ 20140623, O0BEGvvv7DM 20140810, 59o4ty5W9Fo 20140703, Meu8cvHiJhg 20140813, JHF52STG71U 20140714, kb3MLL86OpI 20140429, s2Wr442ZgXI 20140314, 7t4wr-8V4_M 20140505, kyXd7SJQXtE 20140629, 8jtYgFQGE6A 20140728, wUNHcmcdcho 20140805, 6pSQm50O__k 20140711"
+        },
+        {
+          "query": "how to trade on roblox 2015 after:2014-12-01 before:2015-06-30",
+          "results": 25,
+          "hits": "Hq3wloyNM4I 20150616, XNMv9F_xHLQ 20150314, XA2elDbhL5k 20150114, aBzCRlPXrkM 20150616, CKM-PQ6Is_Q 20150420, 62jqi7A9imo 20150406, b0HbmSN_zPo 20150117, yjinMc8jNA0 20150422, 5Dk6Bn1NVsM 20150110, kVhzWSMEE74 20150127, ZQ8idwPUnVc 20150309, tEaXacbcFmg 20150131, efgy0vaOLxw 20150207, zv45OI1B2wI 20150309, ZWZFhVnDymg 20150120, E4X8HDY99ZA 20150409, 1fr9OTcIdxE 20150403, 7-tSdDRc444 20150412, wSpxGx5eycs 20150119, hWRYdY6DKVY 20150111, PgCit0xM1tw 20150216, 2Y2VpdDCGto 20150131, HGvQH9uCCHs 20150111, dnhpY3xH5wM 20150413, iU2V3L-Rnuo 20150412"
+        },
+        {
+          "query": "how to trade on roblox with bc after:2014-03-01 before:2015-06-30",
+          "results": 25,
+          "hits": "WAG61rjNWWg 20140615, OdSZ2SNVZfw 20140506, 6kkPORrt2x0 20140410, 5Dk6Bn1NVsM 20150110, x0FeAYgecP0 20141002, 8AtVdyouCC8 20150119, K0IFRJRHuYk 20150405, iaF6qwFUTmQ 20140413, Tu1WwQA-W10 20150323, TOOs8EyvSfs 20150115, jHZ57t5X_lE 20141017, ZWZFhVnDymg 20150120, orfs6MO6Fdw 20141231, yyuNFjyEEn8 20140828, hWRYdY6DKVY 20150111, dejo5nFXCnY 20150507, QIXGSI2X15w 20141127, XXsJBZPo8Cc 20140321, B8UVeVwHmqI 20141223, OMYbDnQUyhk 20141230, bfEVAdcd4dk 20140804, WFdH-lTwnLo 20141231, 9fqKqhl9ioE 20140503, 4zJtRPGMSnk 20140927, JqsZF0aXmtE 20141210"
+        },
+        {
+          "query": "roblox how to trade limiteds 2015 after:2014-12-01 before:2015-06-30",
+          "results": 25,
+          "hits": "efgy0vaOLxw 20150207, CKM-PQ6Is_Q 20150420, ou8K8_znt1Y 20150616, JPFw_sGvMBo 20150324, 5Dk6Bn1NVsM 20150110, yjinMc8jNA0 20150422, kVhzWSMEE74 20150127, Ze_HK-eZeuI 20150616, I2f7009E9i0 20150404, zPdpL-_NWY4 20150321, ZWZFhVnDymg 20150120, AJe_x3cW-Cs 20150216, dnhpY3xH5wM 20150413, 4sTn32hkQk4 20150131, vzz7J__wT5c 20150127, 49Mv80upXu4 20150406, DzJH8HHd_nw 20141224, dsii113tDfk 20150217, vBgGHBo7xjc 20150629, eWGyZKXfFA0 20150618, 8NnIeXMirQ0 20150404, fFXmCu_umss 20150228, Nbd_qf7FbwI 20150220, 0RfYVsBwl6E 20150309, YafhDPTuy2M 20150219"
+        },
+        {
+          "query": "roblox inventory trade button after:2014-01-01 before:2015-06-30",
+          "results": 25,
+          "hits": "AUUE5_C_3tg 20141017, zm5YlCjfgCw 20141126, ntIAD1xNXHs 20150416, gKyORrNihHU 20140112, bBH7I1iZUBA 20150114, rNe1Q8kRf9s 20140814, Z2E06Y2bSSc 20140302, x-yTQowyy3M 20140719, 5nlosiqo9HE 20140623, hNB4D64PmQ8 20150603, TW3S8OOkpW8 20150629, rlNkdom5tIU 20140915, tixBklXIlxA 20140407, -J44ijDf948 20150111, 4utXb3auOew 20150524, 6Y9XepeAE7E 20140428, 6Yn96o1d3vk 20140310, CHC70hi_ZEM 20141203, qCpWyzO1eCg 20140209, z1W_osxqnnA 20140927, Ijj1tmSiMoA 20140217, Pix6n2bd0pw 20150403, D-FFygrbl9s 20141011, XvAoYsQ4BXQ 20140309, vn3e37VWc0k 20140603"
+        },
+        {
+          "query": "how to see someones inventory on roblox after:2014-01-01 before:2015-06-30",
+          "results": 25,
+          "hits": "dTJzcRA1XHI 20140201, LqmDRjTJuuM 20150108, ruLKkCqlMdY 20140413, h1j8Q55geKU 20141016, G9muNxtYO5I 20150325, fEIQPPyMAxI 20141129, riCdqjAcu4o 20140101, AIC__34RALc 20150201, ACjsfAgUEXU 20150605, mw2cr342OsI 20140207, sQV4VBC_qhM 20140615, 9N74qSOkFJw 20150104, Q1A4vvzKAUI 20140508, pyhvvySrMQA 20150315, lH975DymhNU 20150207, JNTlKZu7rV4 20150424, K5-aiXu4ea0 20150306, OQ67voJ21s0 20150209, B7V__GuMmFU 20150131, G5fQLN5obOY 20140622, BJD0uCvzM_8 20140421, SYIpyPuTtS4 20140615, Wa83L8TvoaM 20140831, 0A3nifqisc4 20141205, sPFuegJdkRA 20140704"
+        },
+        {
+          "query": "roblox profile tour after:2014-03-01 before:2015-04-30",
+          "results": 25,
+          "hits": "lafnseA4Iww 20141217, QZE6bXoGE1M 20150215, I7ZTt8rKMTU ?, 0HxvDEOrZdY 20150216, 3brl9Cn_BJo 20140315, huY5RynQbYQ 20150412, n_SSwn7T8H4 20140419, gqGecTlXQTQ 20150414, FkOV_ueUo08 20140828, gRFEctqjPDo 20140415, hVuNNlCJnm4 20140629, DPZTt57ma_c 20141220, feghFt7KzN4 20140815, 5zh6LVX4HI8 20141219, CKWIvLYx7oU 20140803, g174KGvgq10 20140413, cDzKGA1V9tc 20140521, JeWsJQ2AKrY 20140707, lG95rq7N8po 20150121, sUzx7gXUsXA 20141011, Ma5DO6jQla0 20140907, 2BwWLCOT9a4 20141102, 4hqQ3cIvbfA 20141013, S6pkoV1YyrE 20141110, VoA9tBQT-_E 20141111"
+        },
+        {
+          "query": "roblox profile after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "NgVyEmfSHtw 20140425, 3iEw-9Kh780 20140728, xdnUvUKC1Sc 20140427, R_Gu161_vmc 20140312, ytD0uCd9Mrs 20140815, b4eltdIIprU 20140730, oq1teYOqU0w 20140716, 3brl9Cn_BJo 20140315, E-25jyUJRX8 20140418, o4pBI_U6XfI 20140526, wj-Mg5LauoE 20140624, 7gJo6ecVAPA 20140712, IJIR1JxV7_M 20140324, xJw75wiaBoA 20140418, n5XJYhMZTd8 20140629, 6o58HJIMLJM 20140310, EXylj1QESBk 20140501, CKWIvLYx7oU 20140803, ZOOIjqJQnmg 20140625, yqBblGlYeQY 20140813, WaPyyy7nkro 20140730, iRAjVE-brWA 20140719, zk9v4moXrNc 20140731, nhxt6_wyvbI 20140504, DRQU3q_Lprc 20140702"
+        },
+        {
+          "query": "roblox my inventory after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "vuk-GEXwjlw 20140327, g_07BBfr0T8 20140527, HbaMNLsIFtI 20140709, 3p5nPHTVZXM 20140801, nkixXgBaGXQ 20140727, leRdKpRXwi0 20140305, HD23sQwcIXk 20140308, uWAay_Y4oCo 20140727, isclHSKh98s 20140723, 2--Kz_7v3Xw 20140321, bH1m-OY36Ps 20140727, XJyZ8eLdgyo 20140701, BkS7gqlNvzI 20140418, Jydov2C9ar0 20140716, MqTUAnYjRqM 20140318, WvZcE4HNJO0 20140603, 0UkZBILmFQw 20140626, 25DIX50w_kc 20140720, MSgD18F-qUA 20140616, 7H__bq1LspY 20140807, xhRwxa_GsYQ 20140412, 32p7V3vkEOo 20140607, ExgYh3fcw-w 20140811, BNlLwQoHc4Y 20140421, fXefKdeKAMo 20140412"
+        },
+        {
+          "query": "roblox trade request from shedletsky after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "fE6lHha7oKc 20140521, xnXVaFl1bI0 20140701, ZcNXbjsu8V8 20140727, kV01z4vpxC4 20140505, 6cPHj2GyEHc 20140621, lyUvZeSjG_4 20140627, kb3MLL86OpI 20140429, 7t4wr-8V4_M 20140505, M3HWRJKZl-0 20140611, DpDvnuPQb6s 20140417, VX5f0PSxpb8 20140305, d_Pzh_-wni4 20140615, FC9LLi-uJVI 20140315, MXpi8KlQGWs 20140415, ifv4GxwXenM 20140418, vPEx0FImv1A 20140313, bf8jKrTNsLI 20140408, US8cXfI1U5A 20140811, juTsXZDjn6Y 20140317, fETTESigoXE 20140605, Yiqw5r8_rFI 20140716, bm1aEaOTCX8 20140730, 1_XbtdYDRfE 20140723, PcSH74cl3dY 20140716, k0DPsEdZqG4 20140702"
+        },
+        {
+          "query": "how to trade robux for items roblox after:2014-03-01 before:2015-04-30",
+          "results": 25,
+          "hits": "wSpxGx5eycs 20150119, XNMv9F_xHLQ 20150314, vzFHSC2IHBw 20150228, 1fr9OTcIdxE 20150403, 9GVRWBJccMQ 20140423, J7MFbqxgoPU 20140718, WyO2jvORFKU 20150330, yjinMc8jNA0 20150422, E4X8HDY99ZA 20150409, x0FeAYgecP0 20141002, w93Wxrbw9Mw 20140810, yyuNFjyEEn8 20140828, XXsJBZPo8Cc 20140321, orfs6MO6Fdw 20141231, kVhzWSMEE74 20150127, xmmd-yp-Vnk 20140518, PgCit0xM1tw 20150216, e7Rme7c5aHs 20140806, 2Y2VpdDCGto 20150131, FRTIKNXaEFo 20140629, CKM-PQ6Is_Q 20150420, 1wfcwuzc-Ow 20140526, TGXnAp_q9SE 20140626, zk9v4moXrNc 20140731, efgy0vaOLxw 20150207"
+        },
+        {
+          "query": "como hacer un tradeo en roblox after:2014-01-01 before:2015-06-30",
+          "results": 25,
+          "hits": "XNMv9F_xHLQ 20150314, l2I5ul56QWM 20150322, jvTIt4UuKiU 20150219, SI86kYn4ljk 20140203, L3zaiM1TGmc 20140502, 3LSujjsrrAU 20150301, mbB8CSlK6rs 20150424, upewqPZrk7Y 20150108, 28sVSFmei_M 20140601, 0FsQYBQz-oE 20140415, OhyC2W9Wm-I 20140831, FNTSvRoj4Cw 20140608, miPBa9aRKt8 20140704, AcxD7eUOXg8 20141220, v1X0t2WJa74 20140721, l_0-_N0VAZg 20140531, c_nELKkBz1Q 20150124, n1x1p1Lsir0 20150101, laPDiHWsgn8 20150410, crv3ZxqdY9A 20150208, 98L8cX3x7fo 20140728, i7zfzUvm-6s 20140718, IuSCJYucrfk 20141130, jDFo2uTScfw 20140201, 5P2-1G5Twhk 20140711"
+        },
+        {
+          "query": "como tradear en roblox after:2014-08-15 before:2015-06-30",
+          "results": 25,
+          "hits": "BSEcTb7SFDI 20150325, G3cRKnbXxqo 20150401, IkrLMgbVeiI 20140919, 1AoZ_aA7ocA 20150606, 0v30JTDRIT0 20150626, sUVOtvZleS8 20150327, 1xvd6G-498Y 20150419, DIYJPeY-54I 20150331, Abm8lTvDqtc 20150102, sGTdtpSLqvM 20141003, 2bXfRlEF-IY 20141224, UB2EYh6sblU 20150220, elLkiE2IfvY 20150420, 3SAWEVaFcpE 20140911, k_-1p7fHJR0 20150620, 39tuL_iM27g 20150114, C_fPsb6dxu0 20141213, C3AbeqfrKQE 20150530, akV_taj8PnI 20141003, RQnXF_dAP2w 20150531, irhw9xGNh2g 20150525, HlL693QxUGU 20150518, H9ljOOasUV8 20150108, mtStaiLPBQc 20141106, uRcCbVcgnHk 20141220"
+        },
+        {
+          "query": "como trocar no roblox after:2014-01-01 before:2015-06-30",
+          "results": 25,
+          "hits": "CKE5ELscoZM 20140822, GUnXpSjhDMA 20150518, XWKXRDRccFw 20141114, OmVvnPvFOQI 20140216, uKILOZR4wm8 20140624, nuqHbKHxpKY 20140120, JqsZF0aXmtE 20141210, 6Ub1i_q9r48 20141112, 145xWI1WE1M 20140703, 3gFKhK1wQaE 20140815, gU2ULWYyC8Q 20150228, 9kY9ON1t5aU 20140207, LcUt64ptmPM 20150311, evKvtLppZxY 20140131, Xhla3G5PPqY 20150611, qqLevJX1d1U 20140411, 0TrX4nRSub4 20140301, UC25viJKMDM 20140701, kn31UJ4yBqQ 20150618, 9MVwk3fdmA0 20150413, 3LSujjsrrAU 20150301, TjgGpBGmDw8 20150108, tt7VBytttbA 20140820, crAjUhK_bSo 20150615, WTMEiW92dws 20150603"
+        },
+        {
+          "query": "roblox trade tutorial after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "WAG61rjNWWg 20140615, OdSZ2SNVZfw 20140506, tr0G8DVUk9Q 20140713, Yr_f44WzLdw 20140714, J7MFbqxgoPU 20140718, W2NvU62FnAk 20140504, aOvq-fewXPM 20140701, SWhp8O_K3RU 20140318, e7Rme7c5aHs 20140806, XW6OerFwGXA 20140513, xVzdAXP63VY 20140503, 9fqKqhl9ioE 20140503, XXsJBZPo8Cc 20140321, rFmE1wCW9mA 20140406, w93Wxrbw9Mw 20140810, 0RcWT9JFNjE 20140515, cmWo4G9kInU 20140516, jfcUIvjkGPM 20140416, zk9v4moXrNc 20140731, FRTIKNXaEFo 20140629, HPdW6w_BbNI 20140318, QWNSsGHz_LY 20140527, xMhZ078vmSo 20140324, XGN4Dgwhe8o 20140313, bf8jKrTNsLI 20140408"
+        },
+        {
+          "query": "roblox how to trade hats after:2014-01-01 before:2015-06-30",
+          "results": 25,
+          "hits": "Y0qPgxyf178 20140205, efgy0vaOLxw 20150207, iJaTcsdca9Q 20140120, Ze_HK-eZeuI 20150616, AvF9Xa0YC-Y 20150214, WAG61rjNWWg 20140615, ou8K8_znt1Y 20150616, 5BeUsKWfwWs 20150413, yXi1sQ-qU9o 20141022, ZWZFhVnDymg 20150120, CKM-PQ6Is_Q 20150420, tEaXacbcFmg 20150131, b0HbmSN_zPo 20150117, e7Rme7c5aHs 20140806, 3crh4beU_Cg 20140202, 7-tSdDRc444 20150412, kVhzWSMEE74 20150127, JqdrHIneGEw 20150310, HMn7Hfavp4I 20150314, q0Csb9HMAUs 20150112, I2f7009E9i0 20150404, J8Nw55Ubnbg 20140119, jgKGBO7njGI 20140903, b0N2ftgpNm8 20140610, XNMv9F_xHLQ 20150314"
+        },
+        {
+          "query": "roblox how 2 trade after:2014-01-01 before:2015-06-30",
+          "results": 25,
+          "hits": "efgy0vaOLxw 20150207, Y0qPgxyf178 20140205, 3crh4beU_Cg 20140202, WAG61rjNWWg 20140615, iJaTcsdca9Q 20140120, 62jqi7A9imo 20150406, J7MFbqxgoPU 20140718, 5Dk6Bn1NVsM 20150110, bf8jKrTNsLI 20140408, x0FeAYgecP0 20141002, 8iNA3L9i2WQ 20140120, 9fqKqhl9ioE 20140503, I2f7009E9i0 20150404, JqsZF0aXmtE 20141210, g9Upv9VaHYg 20140711, HPdW6w_BbNI 20140318, 6GRUT1YWSNM 20150111, P3-xpVFM0_U 20150414, JoLzRkprHqQ 20140215, 6qYATeugebI 20150131, xmmd-yp-Vnk 20140518, HVM_5PtX6pE 20150329, jJtLEgcKeIE 20140208, _dKDDSXVByo 20150507, LzFg8Y9XcKg 20140313"
+        },
+        {
+          "query": "roblox tradeing after:2014-01-01 before:2015-06-30",
+          "results": 25,
+          "hits": "efgy0vaOLxw 20150207, zk9v4moXrNc 20140731, b0HbmSN_zPo 20150117, Y0qPgxyf178 20140205, JPFw_sGvMBo 20150324, 8iNA3L9i2WQ 20140120, yjinMc8jNA0 20150422, WAG61rjNWWg 20140615, uX3uzkUEJnA 20141230, iJaTcsdca9Q 20140120, EAi3ZaUqhk4 20140314, OdSZ2SNVZfw 20140506, tr0G8DVUk9Q 20140713, bf8jKrTNsLI 20140408, 3crh4beU_Cg 20140202, lRMgGIPmuBs 20140929, e7Rme7c5aHs 20140806, I2f7009E9i0 20150404, ZWZFhVnDymg 20150120, 1_XbtdYDRfE 20140723, MYAQ3TJ71aA 20140113, vzz7J__wT5c 20150127, x8Xc_YGmZ8o 20150220, wSpxGx5eycs 20150119, HPdW6w_BbNI 20140318"
+        },
+        {
+          "query": "roblox how to trade with someone after:2014-01-01 before:2015-06-30",
+          "results": 25,
+          "hits": "Y0qPgxyf178 20140205, 0QwO58N-vHA 20140910, efgy0vaOLxw 20150207, b0HbmSN_zPo 20150117, B8UVeVwHmqI 20141223, hWRYdY6DKVY 20150111, XNMv9F_xHLQ 20150314, QWNSsGHz_LY 20140527, 4zJtRPGMSnk 20140927, wSpxGx5eycs 20150119, 8iNA3L9i2WQ 20140120, JqsZF0aXmtE 20141210, zLeDTvFlwsg 20140209, j-4mbUs6dK8 20140303, P3-xpVFM0_U 20150414, WQxJ5EUwf70 20140827, I2f7009E9i0 20150404, 5BeUsKWfwWs 20150413, -LIpuM-K3vU 20150603, vzz7J__wT5c 20150127, 6GRUT1YWSNM 20150111, dZDlI7zPRg8 20140826, 6cPHj2GyEHc 20140621, rmD_9_Gf8cg 20150321, yyuNFjyEEn8 20140828"
+        },
+        {
+          "query": "roblox richest players inventory after:2014-01-01 before:2015-04-30",
+          "results": 25,
+          "hits": "UxoPaaVTIGs 20141208, Wlo_rvaz_v8 20141207, dTJzcRA1XHI 20140201, uKvx3GrLLyw 20140707, LetDY8lCpjQ 20140624, 6NiOUI8g4IY 20150425, zzgSwAxOvME 20140619, i8pXMXownZ4 20150209, YScMsi45zCo 20150118, 4V077-TwCP4 20141103, BkS7gqlNvzI 20140418, Syt1E5tTDeA 20150101, gKxiUA7BYD4 20140222, yV8I2y4ifJ0 20141213, LpCIHyLoFCY 20140608, gKyORrNihHU 20140112, 39DxXl6CnBc 20140909, Qi9W23QfAeA 20150201, VbyoR0Zcir4 20140807, Yzu9Z61eJWY 20140317, a1j0SRYSLSQ 20150222, pH1Ojskqs3E 20140825, PlEe90a8UHA 20141223, F6c6JXm9lXw 20150313, dnFxcDL05YI 20140308"
+        },
+        {
+          "query": "roblox looking at rich peoples profiles after:2014-01-01 before:2015-04-30",
+          "results": 25,
+          "hits": "e5R8oSkPYS8 20150408, zk9v4moXrNc 20140731, ku5VkmpKKdY 20141116, zBvBZATZg9w 20140418, EnKH4Rpb644 ?, uKvx3GrLLyw 20140707, yQRkOK0ywKk 20140417, Q7Tjv8tm3Mo 20140107, uhy1RARd5Bg 20140714, 6z3teNvErGg 20140201, hWyAGO8VEYs 20140527, z0hxpLGrvuM 20150303, AvF9Xa0YC-Y 20150214, JRG9RJMxVVE 20140724, d5laXWIahQI 20141115, V0QwFiTNSRs 20150227, JLpdGko1yC8 20140722, qHn0Ia9E68I 20150129, OCeL5cEINdY 20150114, ZgfYlPe1iaI 20150111, Xu20dl6ic0o 20150308, 9uYrKl7hX88 20150123, I4Lsw_eNY1E 20140629, OOGEopf9z-0 20141025, cOBJLszbv6c 20140722"
+        },
+        {
+          "query": "roblox stalking rich people after:2014-01-01 before:2015-04-30",
+          "results": 25,
+          "hits": "zdpoCa9UMtk 20140123, LDL1yW97-Eg 20140717, oz5hjw97O-w 20150306, CyIpdgXEnWo 20140119, 5qBG4f02CgE 20150328, Y5bZGkqUA4k 20141013, ctcF_4aomBw 20140804, DmMmFIIj8Ck 20140210, k-ZQHOaAFMM 20141004, dbfBSizZxu0 20141102, PeLqdoMIj4c 20150119, HRvIHHztDZQ 20150118, EQI3fvxD0eQ 20150306, uKvx3GrLLyw 20140707, b4pPQ2tcRqk 20140127, ziyMslUF7wc 20150405, rOWrQe-1E-s 20140929, 3kmYZmcrOWs 20150121, KPEzWVEfmqM 20150104, y0qcHpl-nTI 20140806, r2xakGZvLjI 20140726, wicOMbZ830o 20150410, bB4uNTYRdSA 20140819, CQZDw-hyWZE 20141207, DzDft45oKYs 20150101"
+        },
+        {
+          "query": "roblox profile limiteds tour after:2014-01-01 before:2015-04-30",
+          "results": 25,
+          "hits": "zk9v4moXrNc 20140731, dsii113tDfk 20150217, DzJH8HHd_nw 20141224, q6Q6nixgU-I 20140502, zPdpL-_NWY4 20150321, _0AM6bn5xdk 20140707, 2bNjBChQ4Ck 20140517, n4Q832l1TLA 20140110, tjTv-I8AWzo 20140805, SEF7O3pMhs4 20140317, iaF6qwFUTmQ 20140413, MLmwkEkLafE 20150108, Zv1ql_vaNgM 20150103, 0YycVjWHeLs 20140619, 7PU_Yz9UJ8M 20140517, 0llu7MFz_Mg 20140117, yGvwdmDAmBw 20150105, MPNC9cT7ifY 20140308, Z7hd61Rc8rg 20140622, tv8gONX67Sc 20141008, jKiTkWzKbUg 20140719, 0ehEm8hFmVY 20141122, okC8cyQwGhY 20141116, O5ZqWU68Yhs 20140624, L3wL2ZorJ_Q 20150407"
+        },
+        {
+          "query": "roblox dominus owners after:2014-01-01 before:2015-04-30",
+          "results": 25,
+          "hits": "tHBo7IEytQU 20140730, lDayds4bZjQ 20140708, mB5wCAQQGCw 20140415, UMn-RvFZA30 20140719, eFFTAongECY 20140910, PeBRaBijKzE 20140323, uYs1VpUC1c0 20140324, b3b7lf_0Ie0 20141223, JHRnNEtj4q0 20140622, 5KoMRhfUaZ8 20150108, F6c6JXm9lXw 20150313, NtTwI-OPhRo 20140323, sXzGE_mKydo 20141207, Htn-4X57BpA 20140112, giIzSIBh_ss 20150103, BLkMOVmqRWc 20150108, N53iBMTZBYQ 20150329, NtafKL2o8RQ 20141022, DWg-K0qvMxk 20140223, YDwuT4iwmwA 20140830, 3fG-dZJCRFU 20140211, TulxjT2xwYM 20141018, QMqGTG3op7s 20150401, -247iDVaNv4 20140426, rarpcySzQSU 20140630"
+        },
+        {
+          "query": "roblox how to trade with someone on their profile after:2014-01-01 before:2015-06-30",
+          "results": 25,
+          "hits": "iJaTcsdca9Q 20140120, ZWZFhVnDymg 20150120, yjinMc8jNA0 20150422, OdSZ2SNVZfw 20140506, Yw59Fw59Kts 20140120, zk9v4moXrNc 20140731, Feuyl-Z3f9k 20140825, vYB25LaKna8 20140129, 1b8wOQALLFw 20141109, 7NV39gHzLO4 20140331, U0nurSgJr9E 20141010, miBExr0xjZU 20140313, MB_Ie0FK6Lw 20141207, cdWLtJYEYKU 20150124, mMV5toAxIJM 20140228, qpX5Hksb_3I 20150227, YdETSZ5PJqY 20150221, kjW2Y542qYQ 20140817, 36uNhum5bbE 20140307, sfZQP22rZVQ 20140628, 2p2AQlTwo_k 20140510, AvF9Xa0YC-Y 20150214, jj7rIMmE6B4 20140127, nZOA4zIDIMY 20140315, 6IaJI2B51HE 20140806"
+        },
+        {
+          "query": "roblox trade items button after:2014-01-01 before:2015-06-30",
+          "results": 25,
+          "hits": "efgy0vaOLxw 20150207, n9imH5UNROs 20150430, I2f7009E9i0 20150404, Tsj6WdOw-hg 20140401, i0ijT0f0ghM 20140104, ktBRPL0plCE 20150321, ge3SxEYgkLQ 20150403, e3sjeuIc8aw 20150527, e1dePY-w0Qc 20150407, iO1hMc6Zjsw 20150527, NR4vlteCz_k 20150503, bfEVAdcd4dk 20140804, fnQWPBAYbdA 20150527, g1lkVwmyZf8 20150403, D5YyLt7TB8M 20140514, qy2SKCZPl9Q 20150527, Dz2wY7ZbKsw 20150524, vzFHSC2IHBw 20150228, h-EKSDWOujo 20150214, ZXKG-VAew0g 20150403, lVZVKgx08Bk 20150428, yXi1sQ-qU9o 20141022, OuUfmCENI24 20140105, YtPuMadV86w 20141214, Bd98U7PAoqY 20141222"
+        },
+        {
+          "query": "roblox trading 2014 after:2014-03-01 before:2014-08-15",
+          "results": 25,
+          "hits": "W2NvU62FnAk 20140504, xVzdAXP63VY 20140503, 6KpQdqUJdDQ 20140715, 9fqKqhl9ioE 20140503, HA51kvkiRrY 20140607, Han6wOe_i0U 20140713, J7MFbqxgoPU 20140718, 2G8Ix_GzS24 20140805, e7Rme7c5aHs 20140806, w93Wxrbw9Mw 20140810, lPDQc79P5s4 20140428, xmmd-yp-Vnk 20140518, tr0G8DVUk9Q 20140713, XW6OerFwGXA 20140513, LFrIsorM6bM 20140601, WAG61rjNWWg 20140615, XXsJBZPo8Cc 20140321, g9Upv9VaHYg 20140711, zk9v4moXrNc 20140731, 95v8DWoHSG0 20140514, kiy75lLX_34 20140723, bf8jKrTNsLI 20140408, LTDsl8M_ajA 20140504, _Vsmo2iuMhc 20140420, QWNSsGHz_LY 20140527"
+        },
+        {
+          "query": "roblox sending a trade after:2014-01-01 before:2015-06-30",
+          "results": 25,
+          "hits": "iJaTcsdca9Q 20140120, HMn7Hfavp4I 20150314, 4CAssrcCT8s 20150204, 7PCaKuYVxxA 20150529, zOiF5nbdCQo 20140820, WAG61rjNWWg 20140615, 8AtVdyouCC8 20150119, 4zJtRPGMSnk 20140927, ue-d4C3d2gc 20140829, fE6lHha7oKc 20140521, aOvq-fewXPM 20140701, tR-QpAiT1Bw 20140119, sfjpzHH4QCQ 20150131, P3-xpVFM0_U 20150414, ZiraNG1sj1o 20150302, OdSZ2SNVZfw 20140506, dnhpY3xH5wM 20150413, I2f7009E9i0 20150404, xnXVaFl1bI0 20140701, pGc-LAiwBAo 20141119, nBw5Cri2d4E 20150326, x0FeAYgecP0 20141002, WQxJ5EUwf70 20140827, lyUvZeSjG_4 20140627, xmmd-yp-Vnk 20140518"
+        },
+        {
+          "query": "roblox how to do a trade after:2014-01-01 before:2015-06-30",
+          "results": 25,
+          "hits": "iJaTcsdca9Q 20140120, OdSZ2SNVZfw 20140506, dnhpY3xH5wM 20150413, k6VgHGyuUdo 20140129, 9kY9ON1t5aU 20140207, P3-xpVFM0_U 20150414, 8iNA3L9i2WQ 20140120, xMhZ078vmSo 20140324, JqsZF0aXmtE 20141210, YLqZMotFIDA 20141203, HGvQH9uCCHs 20150111, e7Rme7c5aHs 20140806, Eu_C-AklT0M 20150618, 0QwO58N-vHA 20140910, iiuvzjnzNOI 20140811, nuqHbKHxpKY 20140120, nBw5Cri2d4E 20150326, bf8jKrTNsLI 20140408, 1_XbtdYDRfE 20140723, cmWo4G9kInU 20140516, 9YNIT8RZXpw 20140124, _wNzvMb_c3s 20141130, O09DA5Qm_dg 20141022, q4NQLYLf8m4 20150129, h0c8aVYu92o 20150314"
+        },
+        {
+          "query": "roblox how to make a trade after:2014-01-01 before:2015-06-30",
+          "results": 25,
+          "hits": "Y0qPgxyf178 20140205, 62jqi7A9imo 20150406, efgy0vaOLxw 20150207, WAG61rjNWWg 20140615, b0HbmSN_zPo 20150117, iJaTcsdca9Q 20140120, P3-xpVFM0_U 20150414, J7MFbqxgoPU 20140718, yjinMc8jNA0 20150422, OdSZ2SNVZfw 20140506, 3crh4beU_Cg 20140202, x0FeAYgecP0 20141002, 5Dk6Bn1NVsM 20150110, XA2elDbhL5k 20150114, 9fqKqhl9ioE 20140503, wSpxGx5eycs 20150119, zYBpjeBAKVA 20141110, XXsJBZPo8Cc 20140321, CKM-PQ6Is_Q 20150420, AupKPye4lJ8 20140822, 8iNA3L9i2WQ 20140120, i0ijT0f0ghM 20140104, ZWZFhVnDymg 20150120, k6VgHGyuUdo 20140129, 5BeUsKWfwWs 20150413"
+        },
+        {
+          "query": "roblox trading guide after:2014-01-01 before:2015-04-30",
+          "results": 25,
+          "hits": "b0HbmSN_zPo 20150117, JPFw_sGvMBo 20150324, J7MFbqxgoPU 20140718, 3crh4beU_Cg 20140202, kVhzWSMEE74 20150127, _xUQ3U0spGw 20150314, WAG61rjNWWg 20140615, eqT6fNV9KlQ 20140213, MYAQ3TJ71aA 20140113, Yr_f44WzLdw 20140714, wSpxGx5eycs 20150119, mmmLK5b_HGs 20150108, efgy0vaOLxw 20150207, 5Dk6Bn1NVsM 20150110, CKM-PQ6Is_Q 20150420, iJaTcsdca9Q 20140120, yjinMc8jNA0 20150422, zk9v4moXrNc 20140731, 0qdIAG0eIyQ 20140202, OdSZ2SNVZfw 20140506, JqsZF0aXmtE 20141210, HGvQH9uCCHs 20150111, n1uMneF_KKM 20141122, 2Y2VpdDCGto 20150131, XNMv9F_xHLQ 20150314"
+        }
+      ],
+      "reviewed": [
+        {
+          "id": "WAG61rjNWWg",
+          "uploaded": "2014-06-15",
+          "result": "Used (see sources)."
+        },
+        {
+          "id": "aOvq-fewXPM",
+          "uploaded": "2014-07-01",
+          "result": "Used (see sources)."
+        },
+        {
+          "id": "AupKPye4lJ8",
+          "uploaded": "2014-08-22",
+          "result": "Used (see sources)."
+        },
+        {
+          "id": "jFIjwulUmwk",
+          "uploaded": "2014-11-08",
+          "result": "Used (see sources)."
+        },
+        {
+          "id": "QWNSsGHz_LY",
+          "uploaded": "2014-05-27",
+          "result": "'Trading With Good Friends In Roblox.': in-game only."
+        },
+        {
+          "id": "iaF6qwFUTmQ",
+          "uploaded": "2014-04-13",
+          "result": "'Buying and selling limteds on roblox' (first 3.5 minutes): WordPad captions, Home, catalog and an item's Sell dialog; no profile More menu."
+        },
+        {
+          "id": "0qdIAG0eIyQ",
+          "uploaded": "2014-02-02",
+          "result": "'My Trades on ROBLOX' (first 3.5 minutes): Trade Request reviews of completed trades only."
+        },
+        {
+          "id": "MaMCof6bYGA",
+          "uploaded": "2014-08-03",
+          "result": "'[MJR Gaming] How to: Trade [Basics]': messages, catalog, an item page, Builders Club and the Trade Items list; no profile."
+        },
+        {
+          "id": "x0FeAYgecP0",
+          "uploaded": "2014-10-02",
+          "result": "'ROBLOX Tutorial | How to Trade |': Trade Currency only."
+        },
+        {
+          "id": "tr0G8DVUk9Q",
+          "uploaded": "2014-07-13",
+          "result": "'Tips On Trading | ROBLOX': captions over trade-window shots; no entry point."
+        },
+        {
+          "id": "0QwO58N-vHA",
+          "uploaded": "2014-09-10",
+          "result": "'How (NOT) to Get People to Trade with You!': in-game only."
+        },
+        {
+          "id": "orfs6MO6Fdw",
+          "uploaded": "2014-12-31",
+          "result": "'how to trade items' (7 s): an open trade window over a profile; the entry is not shown."
+        },
+        {
+          "id": "jtP2sa3biFk",
+          "uploaded": "2015-01-13",
+          "result": "'ROBLOX: learn how to join a friends game...': phone footage of the screen, illegible."
+        },
+        {
+          "id": "kjW2Y542qYQ",
+          "uploaded": "2014-08-17",
+          "result": "'ROBLOX How To - Invite People To Your Party': the chat bar's Party panel, no profile."
+        },
+        {
+          "id": "62jqi7A9imo",
+          "uploaded": "2015-04-06",
+          "result": "'Roblox Trade Tips!': in-game only."
+        },
+        {
+          "id": "7-tSdDRc444",
+          "uploaded": "2015-04-12",
+          "result": "'Roblox Trading': in-game only."
+        },
+        {
+          "id": "DzDft45oKYs",
+          "uploaded": "2015-01-01",
+          "result": "'[ROBLOX] How to donate to a NBC 2015': donation through a game's gear sale; a profile is opened but not its More menu."
+        },
+        {
+          "id": "tR-QpAiT1Bw",
+          "uploaded": "2014-01-19",
+          "result": "'Add me on roblox and send me trades!': the recorder's own pages and in-game."
+        },
+        {
+          "id": "i0ijT0f0ghM",
+          "uploaded": "2014-01-04",
+          "result": "'Roblox- trade': in-game only."
+        },
+        {
+          "id": "CyIpdgXEnWo",
+          "uploaded": "2014-01-19",
+          "result": "'Roblox Rich': in-game only."
+        }
+      ]
+    },
+    "donors/stamper-official-sets": {
+      "subject": "The ROBLOX set accounts Stamper 2.0 (asset 73089166, April 16, 2013 release) browses with InsertService:GetUserSets and GetCollection",
+      "retrievedOn": "2026-10-27",
+      "accounts": {
+        "11744447": "usabilityman",
+        "18881789": "usabilityman2",
+        "18881808": "usabilityman3",
+        "18881829": "happyhomeman",
+        "18881853": "happyhomeman2",
+        "18881866": "happyhomeman3"
+      },
+      "sources": {
+        "mirror": "https://sets.pizzaboxer.xyz/Game/Tools/InsertAsset.ashx?nsets=20&type=user&userid=<id> and ?sid=<id>: a community mirror of ROBLOX InsertAsset responses, about 2021 (its sid=2 answer is byte-identical to the October 7, 2021 Wayback capture of roblox.com). The same dump is in GitHub Builder-Pals/native-legacy sets/ at commit 2cbbafe5899556aa6142df0591b1ad388d5472f2.",
+        "wayback": "Raw id_ captures of www.roblox.com/Sets/SetHandler.ashx (rqtype=getsets for 11744447 on January 16, 2016; rqtype=getsetitems for eight of the ten usabilityman sets, January 2013 to March 2018) and User.aspx?ID=11744447 (July 4, 2013)."
+      },
+      "observations": [
+        "The January 16, 2016 getsets capture lists the same ten usabilityman sets, ids, names, image ids and descriptions, in the same order, as the mirror; all were created July 14, 2011, and only House Interior Kit changed later (August 25, 2011).",
+        "For sets 360360, 360362, 360363, 360369, 360371, 360375, 360378 and 360380 the getsetitems captures (2013-2018) match the mirror item for item (AssetId and AssetVersionId, in order). 360365 and 360372 have no capture; their newest items date from 2011-2012.",
+        "usabilityman3, happyhomeman2 and happyhomeman3 answer an empty List."
+      ],
+      "decisions": [
+        "No capture falls inside December 2014-February 2015. The sets were unchanged from August 2011 through at least 2018, so the mirror bytes are served as disclosed donors with their real dates.",
+        "Rewind serves these responses verbatim for these account and set ids when no local account or set has the id (src/lib/archives/archive-official-sets.json, compiled by scripts/compile/prepare-official-sets.mjs). Items load through the asset recovery queue."
+      ],
+      "files": [
+        {
+          "file": "mirror/sid-360360.xml"
+        },
+        {
+          "file": "mirror/sid-360362.xml"
+        },
+        {
+          "file": "mirror/sid-360363.xml"
+        },
+        {
+          "file": "mirror/sid-360365.xml"
+        },
+        {
+          "file": "mirror/sid-360369.xml"
+        },
+        {
+          "file": "mirror/sid-360371.xml"
+        },
+        {
+          "file": "mirror/sid-360372.xml"
+        },
+        {
+          "file": "mirror/sid-360375.xml"
+        },
+        {
+          "file": "mirror/sid-360378.xml"
+        },
+        {
+          "file": "mirror/sid-360380.xml"
+        },
+        {
+          "file": "mirror/sid-383875.xml"
+        },
+        {
+          "file": "mirror/sid-383878.xml"
+        },
+        {
+          "file": "mirror/sid-383879.xml"
+        },
+        {
+          "file": "mirror/sid-400993.xml"
+        },
+        {
+          "file": "mirror/sid-433570.xml"
+        },
+        {
+          "file": "mirror/sid-433603.xml"
+        },
+        {
+          "file": "mirror/sid-438059.xml"
+        },
+        {
+          "file": "mirror/sid-462226.xml"
+        },
+        {
+          "file": "mirror/user-11744447.xml"
+        },
+        {
+          "file": "mirror/user-18881789.xml"
+        },
+        {
+          "file": "mirror/user-18881808.xml"
+        },
+        {
+          "file": "mirror/user-18881829.xml"
+        },
+        {
+          "file": "mirror/user-18881853.xml"
+        },
+        {
+          "file": "mirror/user-18881866.xml"
+        },
+        {
+          "file": "wayback/User.aspx-11744447-20130704015554.html"
+        },
+        {
+          "file": "wayback/sethandler_20130124233932_startRowIndex=0_setID=360378_.raw"
+        },
+        {
+          "file": "wayback/sethandler_20130125000844_startRowIndex=0_setID=360380_.raw"
+        },
+        {
+          "file": "wayback/sethandler_20160422022655_startRowIndex=0_setID=360369_.raw"
+        },
+        {
+          "file": "wayback/sethandler_20160605153642_startRowIndex=26_setID=360380_.raw"
+        },
+        {
+          "file": "wayback/sethandler_20160605195433_startRowIndex=0_setID=360363_.raw"
+        },
+        {
+          "file": "wayback/sethandler_20160605214652_startRowIndex=0_setID=360360_.raw"
+        },
+        {
+          "file": "wayback/sethandler_20180115214945_startRowIndex=0_setID=360375_.raw"
+        },
+        {
+          "file": "wayback/sethandler_20180221012646_startRowIndex=0_setID=360371_.raw"
+        },
+        {
+          "file": "wayback/sethandler_20180330020835_startRowIndex=0_setID=360362_.raw"
+        },
+        {
+          "file": "wayback/sethandler_getsets_11744447_20160116.raw"
+        }
+      ]
+    },
+    "donors/roblonium-signup-validator": {
+      "label": "Undated SignupFormValidator.js from the Roblonium archive: the script the June 20, 2014 account page loads, same generation",
+      "preservedAt": "2026-11-16",
+      "archive": "The archive's file timestamps are 2020 collection dates, so each file is undated; it is dated here by what it shares with dated captures. Three of its files are byte-identical to served copies Rewind already holds (js/My/AccountMVC.js and js/AddEmail.js to references/settings/2014M, June 20, 2014; js/Modules/Pages/Messages.js to references/messages/2015L/messages-pages.source.js), so it holds served bytes, of more than one year.",
+      "records": [
+        {
+          "file": "SignupFormValidator.source.js",
+          "source": "https://archive.roblonium.com/Web/JS.rar",
+          "pathInArchive": "js/SignupFormValidator.js",
+          "label": "observed (same generation, undated)",
+          "dating": "The June 20, 2014 account page (2014M/account.source.html) loads /js/SignupFormValidator.js between GenericModal.js and My/AccountMVC.js and defines Roblox.SignupFormValidator.Resources with thirteen keys; the script reads all thirteen and one more, invalidEmail, which only the sign-up form's email check uses. It writes #usernameErrorMessage, #UsernameError and #usernameGood and exports checkUsername, the elements and function that 2014M/AccountMVC.source.js (byte-identical to this archive's copy) binds to Desired Username:'s blur. The June 2014 stylesheet's .validator-tooltip-main p{margin:0} styles the paragraphs it writes. Wayback holds only a 2023 404 for the script itself (#2013-2014-username-videos), so its bytes are not dated directly. SignupFormValidatorGeneric.js in the same archive is a later generation (underscores allowed, Roblox in mixed case, translated resources) and is not used."
+        }
+      ],
+      "adopted": [
+        "checkUsername writes one paragraph per failed rule, in this order: Too long (over 20 characters), Too short (under 3), Contains invalid characters (anything but a-z, A-Z and 0-9). Rewind had shown only the first; it now shows every one that applies, each its own paragraph.",
+        "Only a name that passes all three is sent to the server (/UserCheck/checkifinvalidusernameforsignup): 1 is Already taken, 2 (automoderated) Can't be used, 0 the check mark. This settles the mapping #2013-2014-username-videos had left unverified.",
+        "Underscores: a new name takes letters and digits only, at sign-up and Change Username, on the page and the server alike (hasNewUsernameCharacters), as this script and the February 28, 2015 sign-up (\"Spaces and special characters are not allowed in usernames.\", references/auth-2015/2015F/register-20150228005402.source.html) refuse anything else. Accounts named before November 16, 2026 keep their underscores and still sign in with them."
+      ],
+      "notAdopted": [
+        "Can't be used: Rewind has no automatic username moderation, so its availability check has no such answer."
+      ]
+    },
+    "donors/roblonium-trade-scripts": {
+      "label": "Undated Trade Window and Trade Request scripts and Base/CSS/Trade.css from the Roblonium archive: the same page generation as January 2015, later revisions",
+      "preservedAt": "2026-11-16",
+      "archive": "The archive's file timestamps are 2020 collection dates, so each file is undated; it is dated here by what it shares with dated captures. Three of its files are byte-identical to served copies Rewind already holds (js/My/AccountMVC.js and js/AddEmail.js to references/settings/2014M, June 20, 2014; js/Modules/Pages/Messages.js to references/messages/2015L/messages-pages.source.js), so it holds served bytes, of more than one year.",
+      "records": [
+        {
+          "file": "AsyncOfferWithRobux.source.js",
+          "source": "https://archive.roblonium.com/Web/JS.rar",
+          "pathInArchive": "js/Trade/AsyncOfferWithRobux.js",
+          "label": "observed (same generation, undated)",
+          "dating": "Its selectors (.Offer, .OfferItems, .OfferValue, .OfferRobuxWrapper, .AddRobuxBox, .AfterFeeRobux, .RobuxCost, .SendTrade, .ErrorTextContainer, #BlankTemplate) are the classes the February 8, 2015 main bundle styles (references/auth-2015/2015F/login-20150208-main___cf93d63f7f493ce04b4cf71d1a81a082_m.css) and the January 30, 2015 recording shows (#2015J-window-video), and its Roblox.Trade.Offer.initialize(userId, maxItems, partnerId, maxRobuxPercent, fee) and Resources keys are the ones the Hamblox window calls (#hamblox-trade-window: initialize(…, 4, …, 0.5, 0.3)). It names no inventory endpoint, so its own date is open; nothing in it contradicts the January 2015 recording."
+        },
+        {
+          "file": "InventoryControl.source.js",
+          "source": "https://archive.roblonium.com/Web/JS.rar",
+          "pathInArchive": "js/Trade/InventoryControl.js",
+          "label": "observed (later revision of the same generation, no earlier than June 2017)",
+          "dating": "It pages the inventory through data-collectibles-url, the inventory.roblox.com collectibles API that the Hamblox window names; Wayback's first capture of inventory.roblox.com is June 6, 2017 (CDX matchType=domain, November 16, 2026), and no dated source in references/ names the host. January 12, 2015's Trade/InventoryHandler.ashx capture (references/site-pages/2015-search-log.md) is the window's own handler. Used for dating and for its card fields: an item with no recent average or original price shows ---."
+        },
+        {
+          "file": "TradeRequest.source.js",
+          "source": "https://archive.roblonium.com/Web/JS.rar",
+          "pathInArchive": "js/Trade/TradeRequest.js",
+          "label": "observed (same generation, after the window)",
+          "dating": "initialize(maxItemsPerOffer, tradeSystemWriteEnabled, tradeSystemRobuxFee) takes the three arguments the December 2015 Money cache passes (references/money/currency-history-2026-10-08/2015L-money.source.html: initialize(4, true, 0.3)), where the 2013 donor passes four. Its decline footer sends members to 'the Privacy page within My Settings' (/my/account#!/privacy), where the January 30, 2015 recording reads 'on the Account page': the recording is nearer the target and wins."
+        },
+        {
+          "file": "Trade.source.css",
+          "source": "https://archive.roblonium.com/Web/2013CSS.rar",
+          "pathInArchive": "CSS/Base/CSS/Trade.css",
+          "label": "observed (same generation, after July 2015)",
+          "dating": "91 of its 104 rules are in the February 8, 2015 main bundle and 100 in the June 10, 2015 one (references/badges/2015M/detail-main.source.css); the four it alone has are #TradeRequest's 126px avatar and its 185px hover box, and margins on the request buttons, so it is a revision after June 2015. Where it differs from February 2015 (hover heights 178px/205px against 155px/182px, Send Request's 50px top margin, a floated fee note, the BuildersClubOverlay rules February lacks), February is nearer the target and wins."
+        }
+      ],
+      "adopted": [
+        "An offer's Value is the sum of its items' average prices, an item without one counting its original price, plus the ROBUX typed in its Plus box, updated as the box changes (AsyncOfferWithRobux.js recalculateOfferValue); Rewind had summed averages alone.",
+        "Value and the after-fee amount print as plain digits, and as whole billions with B+ past a billion (getShortForm); Rewind had printed thousands separators.",
+        "A fifth item no longer greys every Add To Offer or Request button: each stays live, and pressing one with four items in the offer shows 'Only 4 items can be in an offer or request' in the red error box (addRequestHelper and the Hamblox window's maxItemsErrorText). Adding or removing an item clears the box. Only items already in the offer draw the disabled button (disableButtons).",
+        "Clicking an inventory item's image adds or requests it, as the button does (addButtons gives the ItemImg the AddButton or RequestButton class); the image no longer opens the item page, which the name link above it still does. The ItemLinkDiv is a div again, as the Hamblox markup has it.",
+        "Orig. Price shows --- for an item with no original price (InventoryControl.js mock item)."
+      ],
+      "corroborated": [
+        "The after-fee amount: value minus the fee rounded up (Number(v) - Math.ceil(v * 0.3)) equals Rewind's tradeProceeds, floor(0.7 v).",
+        "The 0.5 passed as tradeSystemMaxRobuxPercent matches the server's rule that ROBUX after the fee cannot exceed half the offered items' average value (src/lib/server/economy/trades/item-trades.ts).",
+        "Four items per side (maxItemsPerOffer 4), the Send Request confirmation (GenericConfirmation: Send Request, 'Are you sure you want to send a trade request?', OK, Cancel), the Trade Sent! dialog, the Bad News! reply and the Exit Trading confirmation already matched.",
+        "TradeRequest.js's status sentences, headings, expiry text (in N days., in N hours., soon.), ten-character partner name, Accept Request and Decline Request confirmations and the 914x608 counter window already matched Rewind's Trade Request, which follows the 2013 donor's copy of the same script."
+      ],
+      "notAdopted": [
+        "The BuildersClubOverlay membership badge on trade cards: Trade.css and InventoryControl.js draw it, but the February 2015 main bundle has none of its rules (a stylesheet without a rule is not proof the badge was absent, but nothing shows it in the window).",
+        "Cursor paging without a page count and the 'Error processing request!' load error belong to InventoryControl.js's 2017 collectibles API.",
+        "The send request still refuses an empty side in the browser with Rewind's own sentence; the script leaves that to TradeHandler.ashx, whose reply text is unrecovered. Searched November 16, 2026: this folder's scripts and Hamblox window (no empty-side string in their Resources), the May 2013 and September 2015 Trading System help entries (references/help/2015L-trading-system: only the 50% ROBUX cap), and web searches for TradeHandler.ashx error replies and period 'trade for robux' refusals (only post-2017 trades API and devforum results)."
+      ]
+    },
+    "donors/hamblox-trade-window": {
+      "label": "A saved Trade Window page from the Hamblox archive: a November 2013 page head over a Trade Window body no earlier than June 2017, the same page generation as January 2015",
+      "preservedAt": "2026-11-16",
+      "records": [
+        {
+          "file": "tradewindow.source.html",
+          "source": "https://archive.hamblo.xyz/Unsorted/random%20pages/tradewindow.html",
+          "savedFrom": "The browser's saved-from comment reads http://www.roblox.com/home?nl=true, not /Trade/TradeWindow.aspx.",
+          "label": "observed (same generation, composite: November 2013 head, body no earlier than June 2017)",
+          "dating": "The head links main___9f842fd9a1a7173bd52d5de5563566b8_m.css, which Wayback first captured on November 5, 2013 (CDX), and page___bd540dc4bbc3cb88bfd00f03ec91d022_m.css, first captured December 3, 2023. The body's two inventories carry data-collectibles-url=https://inventory.roblox.com/v1/users/…/assets/collectibles, a host Wayback first captured on June 6, 2017 (CDX matchType=domain), with https image URLs and an input:placeholder-shown style. So the file joins two saves and its body is no earlier than June 2017. It is the same page generation as the January 30, 2015 recording (#2015J-window-video): TRADING with, Exit Trading, Your Inventory and the partner's with Category: [Hats, Gear, Faces], the arrows divider, Your Offer and Your Request with the question-mark tips, Plus R$ [Enter amount] *, Send Request and the 30% fee note, and every class it uses is one the February 8, 2015 main bundle styles."
+        }
+      ],
+      "adopted": [
+        "The Trade Window's resource strings, read in the body's inline script: 'Only 4 items can be in an offer or request' (maxItemsErrorText) is now drawn; the send, sent, bad-news and exit strings already matched.",
+        "The inventory card's ItemLinkDiv is a div holding the image, not a link."
+      ],
+      "corrected": [
+        "references/frame/manifest.json's 2014 borrowed-page row called this file November 2013 markup; only its head is."
+      ],
+      "notAdopted": [
+        "Where the body differs from the January 2015 recording or the February 2015 CSS, they are nearer the target and win: its card prices use <span class=\"robux\"> where the February 2015 rules style .RBXImg, and its BuildersClubOverlay images have no February 2015 rule."
+      ]
+    }
+  }
+}

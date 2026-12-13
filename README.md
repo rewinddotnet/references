@@ -1,5 +1,15 @@
 # Rewind Historical References
 
-Preserved 2014–2015 ROBLOX Wayback captures, CSS/JS bundles, video frames, and research manifests used as historical evidence for [rewinddotnet/rewind](https://github.com/rewinddotnet/rewind).
+Preserved 2013–2015 ROBLOX Wayback captures, CSS/JS bundles, screenshots, video frames, and research manifests used as historical evidence for [rewinddotnet/rewind](https://github.com/rewinddotnet/rewind).
 
-All files in this repository are preserved byte-exact as historical evidence (never reformatted or modified at runtime).
+All archived evidence files in this repository are preserved byte-exact (never reformatted or modified).
+
+## Layout
+
+| Directory | Contents |
+| --- | --- |
+| `2013/` | Spring 2013 captures (`2013/spring/` full site/blog/corp/miikart/video archive + 2013 catalog, holiday frame, game-detail, groups, and settings captures) |
+| `2014/` | April–June 2014 theme target captures, June browser-cache frame, blog/corp captures, 2014 renders, June runtime/bootstrapper evidence, and 2014 feature captures |
+| `2015/` | December 2014–February 2015 theme target captures, authenticated captures, blog/corp/site-pages, Studio captures, and 2015 feature captures |
+| `mobile/` | Unified `m.roblox.com` captures (`captures/`), signed-in screenshots (`screenshots/`), and 2013–2015 mobile video frames (`video/`) |
+| `shared/` | Cross-era captures (`2014-2015-*`), out-of-window donors (`donors/`), engine thumbnail scripts (`rendering/`), research notes (`research/`), and preserved multi-year feature manifests (`manifests/`) |

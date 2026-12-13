@@ -4,8 +4,6 @@
     {
       "file": "catalog-item/limited-copies/fandom-limited-item-rev641074.json",
       "originalFile": "catalog-item/2014-2015-limited-copies/fandom-limited-item-rev641074.source.json",
-      "sha256": "cb0018a4158fb68a51cd290115db9a2743a077a54f9b17daffd1f23fd8c7f909",
-      "bytes": 7951,
       "capture": "live API, retrieved 2026-11-16; revision 2018-12-10T05:09:11Z",
       "originalUrl": "https://roblox.fandom.com/api.php?action=query&prop=revisions&revids=641074&rvprop=ids|timestamp|user|comment|content&rvslots=main&format=json",
       "role": "later source, not used"
@@ -13,8 +11,6 @@
     {
       "file": "catalog-item/limited-copies/fandom-limited-item-rev642141-2018-12-12.json",
       "originalFile": "catalog-item/2014-2015-limited-copies/fandom-limited-item-rev642141-20181212.source.json",
-      "sha256": "31f8fbc4c92e808b99f9b9f048fbbf7b74cbe18ab754d2f89c8106cf4608f909",
-      "bytes": 7974,
       "capture": "live API, retrieved 2026-11-16; revision 2018-12-12T13:52:37Z",
       "originalUrl": "https://roblox.fandom.com/api.php?action=query&prop=revisions&revids=642141&rvprop=ids|timestamp|user|comment|content&rvslots=main&format=json",
       "role": "later source, not used"
@@ -22,8 +18,6 @@
     {
       "file": "catalog-item/limited-copies/help-how-to-sell-2015-10-06.html",
       "originalFile": "catalog-item/2014-2015-limited-copies/help-how-to-sell-20151006055406.source.html",
-      "sha256": "8df9a9ca7cb5fe4656649394ebb87e4c4ec9d709fc8ecfcdfa0b6b6d53db2685",
-      "bytes": 10758,
       "capture": "20151006055406",
       "originalUrl": "https://en.help.roblox.com/hc/en-us/articles/203313260-How-to-sell-hats-Where-is-the-hat-I-just-bought-",
       "archiveUrl": "https://web.archive.org/web/20151006055406id_/https://en.help.roblox.com/hc/en-us/articles/203313260-How-to-sell-hats-Where-is-the-hat-I-just-bought-",
@@ -33,8 +27,6 @@
     {
       "file": "catalog-item/limited-copies/item-page-bundle-2014-06-04.js",
       "originalFile": "catalog-item/2014-2015-limited-copies/item-page-bundle-20140604052533.source.js",
-      "sha256": "926899489f9567e6c5715f43e4862a458683a8ca5966592eac51e2bf9667bac0",
-      "bytes": 97487,
       "capture": "20140604052533",
       "originalUrl": "http://js.rbxcdn.com/ad07ed74b8b77a7486efe4c57dbbeff0.js",
       "archiveUrl": "https://web.archive.org/web/20140604052533id_/http://js.rbxcdn.com/ad07ed74b8b77a7486efe4c57dbbeff0.js",
@@ -44,8 +36,6 @@
     {
       "file": "catalog-item/limited-copies/rblxnn-multiple-copies-2018-09-18.html",
       "originalFile": "catalog-item/2014-2015-limited-copies/rblxnn-multiple-copies-20180918233013.source.html",
-      "sha256": "64b4ea5c6ab4116823f1fe9edd79e40b303001a4a7ff610f358e19c8b4988f27",
-      "bytes": 78259,
       "capture": "20180918233013",
       "originalUrl": "http://rblxnn.blogspot.com/2013/03/own-and-trade-multiple-copies-of.html",
       "archiveUrl": "https://web.archive.org/web/20180918233013id_/http://rblxnn.blogspot.com/2013/03/own-and-trade-multiple-copies-of.html",
@@ -55,8 +45,6 @@
     {
       "file": "catalog-item/limited-copies/wikia-limited-2015-08-31.html",
       "originalFile": "catalog-item/2014-2015-limited-copies/wikia-limited-20150831185530.source.html",
-      "sha256": "3d88eee6af23288d98e4523106413dbe8a3434183a705ebd7197f22e28726c75",
-      "bytes": 63190,
       "capture": "20150831185530",
       "originalUrl": "http://roblox.wikia.com:80/wiki/Limited",
       "archiveUrl": "https://web.archive.org/web/20150831185530id_/http://roblox.wikia.com:80/wiki/Limited",
@@ -66,291 +54,203 @@
     {
       "file": "donors/game-detail-2017/authenticated/group.html",
       "originalFile": "donors/game-detail-2017M/authenticated/group.source.html",
-      "sha256": "389a2c8d0636d7f8fb3c06f3ac2730e154a6773412b47d1352756d1de53bafdf",
-      "bytes": 172602,
       "viewer": "Authenticated",
       "role": "Groups - ROBLOX"
     },
     {
       "file": "donors/hamblox-trade-window/trade-window.html",
       "originalFile": "donors/hamblox-trade-window/tradewindow.source.html",
-      "sha256": "cdaf9bd234e50c77ac42522c6f02d7c039d82d38b5bfe61a08032ff404d08cc8",
-      "bytes": 29464,
       "originalUrl": "https://archive.hamblo.xyz/Unsorted/random%20pages/tradewindow.html",
       "role": "observed (same generation, composite: November 2013 head, body no earlier than June 2017)"
     },
     {
       "file": "donors/profiles-2011/media/e4f095fe2d996051165fbdd989ac119df0219dde7c3b2898414078bd751647b5.jpeg",
       "originalFile": "donors/profiles-2011M/media/e4f095fe2d996051165fbdd989ac119df0219dde7c3b2898414078bd751647b5.jpeg",
-      "sha256": "e4f095fe2d996051165fbdd989ac119df0219dde7c3b2898414078bd751647b5",
-      "bytes": 834,
       "originalUrl": "http://www.roblox.com/images/friendsbar/friend_dropdownBtn20h.jpg"
     },
     {
       "file": "donors/roblonium-signup-validator/signup-form-validator.js",
       "originalFile": "donors/roblonium-signup-validator/SignupFormValidator.source.js",
-      "sha256": "d2e1f87315011638907d89eb84d284b1162b19cf7e4bbd4de08999bd04443ed3",
-      "bytes": 11932,
       "originalUrl": "https://archive.roblonium.com/Web/JS.rar",
       "role": "observed (same generation, undated)"
     },
     {
       "file": "donors/roblonium-trade-scripts/async-offer-with-robux.js",
       "originalFile": "donors/roblonium-trade-scripts/AsyncOfferWithRobux.source.js",
-      "sha256": "a291fb04d99460f18ad3c198769aff2b8f44717329cbfb33981f6d583147bb20",
-      "bytes": 21286,
       "originalUrl": "https://archive.roblonium.com/Web/JS.rar",
       "role": "observed (same generation, undated)"
     },
     {
       "file": "donors/roblonium-trade-scripts/inventory-control.js",
       "originalFile": "donors/roblonium-trade-scripts/InventoryControl.source.js",
-      "sha256": "e78888ad26dca5683829f0249a6786d9e177e9eb155c8df7abe5f6e122de593f",
-      "bytes": 5279,
       "originalUrl": "https://archive.roblonium.com/Web/JS.rar",
       "role": "observed (later revision of the same generation, no earlier than June 2017)"
     },
     {
       "file": "donors/roblonium-trade-scripts/trade.css",
       "originalFile": "donors/roblonium-trade-scripts/Trade.source.css",
-      "sha256": "61e1966ff112887794cb6e811c784fac708daf3d73d26fb8912dede28275fb6e",
-      "bytes": 11459,
       "originalUrl": "https://archive.roblonium.com/Web/2013CSS.rar",
       "role": "observed (same generation, after July 2015)"
     },
     {
       "file": "donors/roblonium-trade-scripts/trade-request.js",
       "originalFile": "donors/roblonium-trade-scripts/TradeRequest.source.js",
-      "sha256": "b4a69a279dd90307f544ad31c0830cb1370e753567d8bf89b588c64583fd21bd",
-      "bytes": 18858,
       "originalUrl": "https://archive.roblonium.com/Web/JS.rar",
       "role": "observed (same generation, after the window)"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-360360.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-360360.xml",
-      "sha256": "27203c26f36c987ce9fe6bd39ed60523a4ee50ce4f93d34997893302a2faf767",
-      "bytes": 1524
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360360.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-360362.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-360362.xml",
-      "sha256": "2ad3c819f66ef6da4719f81325ed1722a84a48680dc49f2705c61191ba18ac4c",
-      "bytes": 1924
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360362.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-360363.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-360363.xml",
-      "sha256": "73e4e330dbe96ca2b7c68007febb459875e048c1e3832de6216a8b5d489cae1a",
-      "bytes": 6830
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360363.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-360365.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-360365.xml",
-      "sha256": "8ac3916694dad6ba34839e5b441d5f4c711c96a42d845eb7282830ea848e8391",
-      "bytes": 9150
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360365.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-360369.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-360369.xml",
-      "sha256": "9f4fa5441ff6fe98e3aed603ab39068c1fde3541acce737d42f5d858430daadd",
-      "bytes": 8338
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360369.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-360371.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-360371.xml",
-      "sha256": "b653fe5cdb9b370568d6d7c8e5bfd9b58842b4cd15949198b1adf379a0cd1bef",
-      "bytes": 3386
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360371.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-360372.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-360372.xml",
-      "sha256": "92a862629ff8020acaae27c8d5c953bb5292d54774304eba97d192e73604cf2c",
-      "bytes": 8648
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360372.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-360375.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-360375.xml",
-      "sha256": "5bc80a05c56ccb9ac2e2b4aee2b67d1165697752b49c024d76df545ce4d6a9c2",
-      "bytes": 2649
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360375.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-360378.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-360378.xml",
-      "sha256": "f66cc7b186b210657d0a9e99af7e84ab689a3959fafae936f999708242a3f318",
-      "bytes": 5392
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360378.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-360380.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-360380.xml",
-      "sha256": "4e8e64d47a3137eab539a3a4f149c569bd194259457badba0838c1cbbf6f4d51",
-      "bytes": 19730
+      "originalFile": "donors/stamper-official-sets/mirror/sid-360380.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-383875.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-383875.xml",
-      "sha256": "204186e33184341b2fd59d63603c9c91546f11d57cb8b8eb4d19a1b252e9e14f",
-      "bytes": 396
+      "originalFile": "donors/stamper-official-sets/mirror/sid-383875.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-383878.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-383878.xml",
-      "sha256": "0fd47519c9baf38d6f959fbe6ef69359dc8abdc97498f9a79e87e7397d08b257",
-      "bytes": 2309
+      "originalFile": "donors/stamper-official-sets/mirror/sid-383878.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-383879.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-383879.xml",
-      "sha256": "f911ec9379b24d580bc27ae229b39f03122b2e615b7e8c96cd7276ff0e18f781",
-      "bytes": 2596
+      "originalFile": "donors/stamper-official-sets/mirror/sid-383879.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-400993.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-400993.xml",
-      "sha256": "4a45d554e00dfa0e7fd62f70a9385a0382a5e082502f9b055000df1d9884a59f",
-      "bytes": 11272
+      "originalFile": "donors/stamper-official-sets/mirror/sid-400993.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-433570.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-433570.xml",
-      "sha256": "7211714c85f8e5db66fce70853ad0161c316a9b277fca2aacf3d0d9189e5b8c7",
-      "bytes": 2259
+      "originalFile": "donors/stamper-official-sets/mirror/sid-433570.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-433603.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-433603.xml",
-      "sha256": "dae4de2ba75a63d3ad3b3e775231713bdd2d3a846ff5645969bbe200bf04382f",
-      "bytes": 6332
+      "originalFile": "donors/stamper-official-sets/mirror/sid-433603.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-438059.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-438059.xml",
-      "sha256": "b57295471ce3d7249df2bc89880ede4ac161bc19f2796208e9ddf30c80b6c369",
-      "bytes": 1874
+      "originalFile": "donors/stamper-official-sets/mirror/sid-438059.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/sid-462226.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/sid-462226.xml",
-      "sha256": "f30154752f74f53a4b5cf347100e042f0e061ad45a08416a87e7cc8617cdcc7b",
-      "bytes": 763
+      "originalFile": "donors/stamper-official-sets/mirror/sid-462226.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/user-11744447.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/user-11744447.xml",
-      "sha256": "3c5824742bb12d601196c8aa958bbcf88508a532df7789b03f88b12c35319c44",
-      "bytes": 5238
+      "originalFile": "donors/stamper-official-sets/mirror/user-11744447.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/user-18881789.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/user-18881789.xml",
-      "sha256": "df778ab265e6201efa8b4141c3daee204b234dcba813d0461b053dd07656fa02",
-      "bytes": 2217
+      "originalFile": "donors/stamper-official-sets/mirror/user-18881789.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/user-18881808.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/user-18881808.xml",
-      "sha256": "a754aca4998ec7666d588fae7a67eb865a3579d3f358502bb0d65ee4231ec9ff",
-      "bytes": 13
+      "originalFile": "donors/stamper-official-sets/mirror/user-18881808.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/user-18881829.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/user-18881829.xml",
-      "sha256": "4b5306d4a0007d12c01bc1104138e07587f1b75879a5c529edfd527cbbfc88af",
-      "bytes": 3065
+      "originalFile": "donors/stamper-official-sets/mirror/user-18881829.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/user-18881853.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/user-18881853.xml",
-      "sha256": "a754aca4998ec7666d588fae7a67eb865a3579d3f358502bb0d65ee4231ec9ff",
-      "bytes": 13
+      "originalFile": "donors/stamper-official-sets/mirror/user-18881853.xml"
     },
     {
       "file": "donors/stamper-official-sets/mirror/user-18881866.xml",
-      "originalFile": "donors/stamper-official-sets/mirror/user-18881866.xml",
-      "sha256": "a754aca4998ec7666d588fae7a67eb865a3579d3f358502bb0d65ee4231ec9ff",
-      "bytes": 13
+      "originalFile": "donors/stamper-official-sets/mirror/user-18881866.xml"
     },
     {
       "file": "donors/stamper-official-sets/wayback/set-360378-row-0-2013-01-24.raw",
       "originalFile": "donors/stamper-official-sets/wayback/sethandler_20130124233932_startRowIndex=0_setID=360378_.raw",
-      "sha256": "cf6ab46d3a91cf109484a762592d8ec614d4feff7f91e1c56c18b406fa2cf18c",
-      "bytes": 2650,
       "capture": "20130124233932"
     },
     {
       "file": "donors/stamper-official-sets/wayback/set-360380-row-0-2013-01-25.raw",
       "originalFile": "donors/stamper-official-sets/wayback/sethandler_20130125000844_startRowIndex=0_setID=360380_.raw",
-      "sha256": "a6f7db919080364f650ef7085e0e48dac947201ac4670bb15974fd3ebf720b82",
-      "bytes": 4747,
       "capture": "20130125000844"
     },
     {
       "file": "donors/stamper-official-sets/wayback/set-360369-row-0-2016-04-22.raw",
       "originalFile": "donors/stamper-official-sets/wayback/sethandler_20160422022655_startRowIndex=0_setID=360369_.raw",
-      "sha256": "b6a33f4d1e7d9e8fc6b25b12e688fac33244eb02e741616cfe176db9b461c481",
-      "bytes": 4498,
       "capture": "20160422022655"
     },
     {
       "file": "donors/stamper-official-sets/wayback/set-360380-row-26-2016-06-05.raw",
       "originalFile": "donors/stamper-official-sets/wayback/sethandler_20160605153642_startRowIndex=26_setID=360380_.raw",
-      "sha256": "ce80f9308be4949e5e17ca960939a75cfd26beb922c2a52eb9386b991559cb47",
-      "bytes": 5378,
       "capture": "20160605153642"
     },
     {
       "file": "donors/stamper-official-sets/wayback/set-360363-row-0-2016-06-05.raw",
       "originalFile": "donors/stamper-official-sets/wayback/sethandler_20160605195433_startRowIndex=0_setID=360363_.raw",
-      "sha256": "98495093990837f1a29a4109adeca06d918aa942d5450d35392a7819309cc5d0",
-      "bytes": 3686,
       "capture": "20160605195433"
     },
     {
       "file": "donors/stamper-official-sets/wayback/set-360360-row-0-2016-06-05.raw",
       "originalFile": "donors/stamper-official-sets/wayback/sethandler_20160605214652_startRowIndex=0_setID=360360_.raw",
-      "sha256": "725a4a2270f3eb7c361c83f28362697f1c33bbf6809c0fdf31b5b5e04f403218",
-      "bytes": 815,
       "capture": "20160605214652"
     },
     {
       "file": "donors/stamper-official-sets/wayback/set-360375-row-0-2018-01-15.raw",
       "originalFile": "donors/stamper-official-sets/wayback/sethandler_20180115214945_startRowIndex=0_setID=360375_.raw",
-      "sha256": "b45ae399cf22055f799dcdc44acbfa00b227b2421c7c0eded0e86062a99fdd6b",
-      "bytes": 1419,
       "capture": "20180115214945"
     },
     {
       "file": "donors/stamper-official-sets/wayback/set-360371-row-0-2018-02-21.raw",
       "originalFile": "donors/stamper-official-sets/wayback/sethandler_20180221012646_startRowIndex=0_setID=360371_.raw",
-      "sha256": "2449411a1922f915a3bb029c6caa63e126baa5e4bc888cb5f05561a6d0ca7fbd",
-      "bytes": 1808,
       "capture": "20180221012646"
     },
     {
       "file": "donors/stamper-official-sets/wayback/set-360362-row-0-2018-03-30.raw",
       "originalFile": "donors/stamper-official-sets/wayback/sethandler_20180330020835_startRowIndex=0_setID=360362_.raw",
-      "sha256": "c2f738cd45b3e70ea5061a075d63fb1c966febb119dbbe7d97392e043862a293",
-      "bytes": 1040,
       "capture": "20180330020835"
     },
     {
       "file": "donors/stamper-official-sets/wayback/user-11744447-sets-2016-01-16.raw",
-      "originalFile": "donors/stamper-official-sets/wayback/sethandler_getsets_11744447_20160116.raw",
-      "sha256": "08da96bd2ba27f696e466d44ebcdcb9cde26a9a0112793995e1c761e921be2c0",
-      "bytes": 2457
+      "originalFile": "donors/stamper-official-sets/wayback/sethandler_getsets_11744447_20160116.raw"
     },
     {
       "file": "donors/stamper-official-sets/wayback/user-11744447-2013-07-04.html",
       "originalFile": "donors/stamper-official-sets/wayback/User.aspx-11744447-20130704015554.html",
-      "sha256": "86c796168e8f1c7cd1e6f89b6f4b831d6c3254faa737641387162df40b28a3e8",
-      "bytes": 112345,
       "capture": "20130704015554"
     },
     {
       "file": "game-detail/video-thumbnail-gallery/christmas-rush-65070964-2014-12-04.html",
       "originalFile": "game-detail/2014-2015-video-thumbnail-gallery/christmas-rush-65070964-20141204023235.source.html",
-      "sha256": "c5efab4ee572560423925ad023580a3ab124c1b627c924dc032adfd0a7e2f9a7",
-      "bytes": 87001,
       "capture": "20141204023235",
       "originalUrl": "http://www.roblox.com:80/Christmas-Rush-place?id=65070964",
       "archiveUrl": "https://web.archive.org/web/20141204023235id_/http://www.roblox.com:80/Christmas-Rush-place?id=65070964",
@@ -360,8 +260,6 @@
     {
       "file": "game-detail/video-thumbnail-gallery/christmas-rush-65578726-2014-02-18.html",
       "originalFile": "game-detail/2014-2015-video-thumbnail-gallery/christmas-rush-65578726-20140218015552.source.html",
-      "sha256": "264ba24f93d168524f356490e26786948db18c91964e17bdbee67df691fbb34a",
-      "bytes": 67553,
       "capture": "20140218015552",
       "originalUrl": "http://www.roblox.com:80/ROBLOX-Christmas-Rush-Closed-place?id=65578726",
       "archiveUrl": "https://web.archive.org/web/20140218015552id_/http://www.roblox.com:80/ROBLOX-Christmas-Rush-Closed-place?id=65578726",
@@ -371,8 +269,6 @@
     {
       "file": "game-detail/video-thumbnail-gallery/christmas-rush-65578726-2014-09-06.html",
       "originalFile": "game-detail/2014-2015-video-thumbnail-gallery/christmas-rush-65578726-20140906030137.source.html",
-      "sha256": "14b30520dcfe609e0d3ddcf29b33937d910d8899553db41e49d1853f0ffc5572",
-      "bytes": 78529,
       "capture": "20140906030137",
       "originalUrl": "http://www.roblox.com/ROBLOX-Christmas-Rush-Closed-Fan-Club-Desc-place?id=65578726",
       "archiveUrl": "https://web.archive.org/web/20140906030137id_/http://www.roblox.com/ROBLOX-Christmas-Rush-Closed-Fan-Club-Desc-place?id=65578726",
@@ -382,8 +278,6 @@
     {
       "file": "game-detail/video-thumbnail-gallery/christmas-rush-65578726-2014-12-24.html",
       "originalFile": "game-detail/2014-2015-video-thumbnail-gallery/christmas-rush-65578726-20141224173547.source.html",
-      "sha256": "d9057fabb05166cce5309e3f4790f28e81917fd7276b4e85219b42dd93f04563",
-      "bytes": 93872,
       "capture": "20141224173547",
       "originalUrl": "http://www.roblox.com:80/Christmas-Rush-Classic-place?id=65578726",
       "archiveUrl": "https://web.archive.org/web/20141224173547id_/http://www.roblox.com:80/Christmas-Rush-Classic-place?id=65578726",
@@ -393,8 +287,6 @@
     {
       "file": "game-detail/video-thumbnail-gallery/christmas-rush-65578726-2015-01-27.html",
       "originalFile": "game-detail/2014-2015-video-thumbnail-gallery/christmas-rush-65578726-20150127063711.source.html",
-      "sha256": "a2e72027d28385c86c276b985951fbaffc6c02cdd663874145ef6638593684d3",
-      "bytes": 93044,
       "capture": "20150127063711",
       "originalUrl": "http://www.roblox.com:80/Christmas-Rush-Classic-Closed-place?id=65578726",
       "archiveUrl": "https://web.archive.org/web/20150127063711id_/http://www.roblox.com:80/Christmas-Rush-Classic-Closed-place?id=65578726",
@@ -404,254 +296,188 @@
     {
       "file": "groups/roles-funds/succession-proposal-2015-02-10.png",
       "originalFile": "groups/roles-funds-2014-2015/succession-proposal-20150210.png",
-      "sha256": "dd4f5aae433173882508d9fde7178b42cd6b5fb516ab54bbfe9fda29961b75e1",
-      "bytes": 44543,
       "originalUrl": "https://devforum.roblox.com/t/12831",
       "role": "Edited Group Admin screenshot proposing Succession. Preserve as a proposal; never count it as an unmodified Settings capture or implement successor from it. Since October 1, 2026 the regions outside the Succession block (header, menu, Settings, Change Group Owner) are the layout evidence for the reconstructed Group Admin, with that caveat (docs/evidence/groups.md)."
     },
     {
       "file": "profiles/trade-entry-video/completed-trades-196s.png",
       "originalFile": "profiles/2014-2015-trade-entry-video/aOvq-fewXPM-196.png",
-      "sha256": "8cc9fcebfe4aff2097dc6662d35b802db3c89479968dd0b2791a2352a3c31245",
-      "bytes": 98524,
       "originalUrl": "https://www.youtube.com/watch?v=aOvq-fewXPM",
       "role": "Trade Items tab, Trade Type: Completed, newest rows 6/27/14 Shedletsky, 6/19/14 Xertios, 6/10/14 and 6/2/14 NoGreaterG..., all Completed; again only Trade Type and 'How do I send a trade?'."
     },
     {
       "file": "profiles/trade-entry-video/friend-profile-264s.png",
       "originalFile": "profiles/2014-2015-trade-entry-video/aOvq-fewXPM-264.png",
-      "sha256": "fd19f3ef50cbec610c9f15fc2976767113cd1b2fc2ab41bff261fa6ce51951c8",
-      "bytes": 94010,
       "originalUrl": "https://www.youtube.com/watch?v=aOvq-fewXPM",
       "role": "marleyxo's profile: the TBC overlay, Player Points 19K+, primary group Gold Vice, the blurb, and Friend Options▼, Send Message, More▼."
     },
     {
       "file": "profiles/trade-entry-video/friend-trade-menu-267s.png",
       "originalFile": "profiles/2014-2015-trade-entry-video/aOvq-fewXPM-267.png",
-      "sha256": "521fe8666f06bfd4f537be6366c6f03f66eca7f805337625e618d4ea5dd2df7f",
-      "bytes": 33655,
       "originalUrl": "https://www.youtube.com/watch?v=aOvq-fewXPM",
       "role": "More open on the online friend: 'Join Game', then 'Trade Items' (hovered blue). No Invite To Party or Start Chatting."
     },
     {
       "file": "profiles/trade-entry-video/pending-request-menu-99.3s.png",
       "originalFile": "profiles/2014-2015-trade-entry-video/AupKPye4lJ8-99.3.png",
-      "sha256": "6679805a80d163d77e04a7f5a0196545657712a1ffd23c7a2c34f23385f8fec0",
-      "bytes": 44307,
       "originalUrl": "https://www.youtube.com/watch?v=AupKPye4lJ8",
       "role": "Friend Request Pending, Send Message (greyed) and More open: 'Join Game', 'Start Chatting', 'Trade Items' (pointer on Trade Items). No Invite To Party, no Block User."
     },
     {
       "file": "profiles/trade-entry-video/offline-profile-58s.png",
       "originalFile": "profiles/2014-2015-trade-entry-video/jFIjwulUmwk-58.png",
-      "sha256": "7229891f90f9cd2ff7e0b58a0845896e1997116ce35cf93c42a79deb1d99cf8c",
-      "bytes": 130967,
       "originalUrl": "https://www.youtube.com/watch?v=jFIjwulUmwk",
       "role": "hihi426's Profile, [ Offline ], the avatar with Enable 3D and no membership overlay; Active Places beside it."
     },
     {
       "file": "profiles/trade-entry-video/home-6s.png",
       "originalFile": "profiles/2014-2015-trade-entry-video/jFIjwulUmwk-6.png",
-      "sha256": "b17ab68ef27f738232d376a7551d47293db7d6ba3fb73ba41bfab205473772bf",
-      "bytes": 123030,
       "originalUrl": "https://www.youtube.com/watch?v=jFIjwulUmwk",
       "role": "Home, 'Hello, hihi624!', the avatar with the BC overlay; header R$41 and 82."
     },
     {
       "file": "profiles/trade-entry-video/block-user-menu-92s.png",
       "originalFile": "profiles/2014-2015-trade-entry-video/jFIjwulUmwk-92.png",
-      "sha256": "77cb728a990e65b0568e637a2aba956ae3686151c68b16cbda4bc753fd5aa091",
-      "bytes": 145851,
       "originalUrl": "https://www.youtube.com/watch?v=jFIjwulUmwk",
       "role": "Friend Options▼, Send Message, More▼ open with one item, 'Block User'; no Trade Items. The recorder's timestamp reads 02.11.2014 14:28:34."
     },
     {
       "file": "profiles/trade-entry-video/bc-profile-50s.png",
       "originalFile": "profiles/2014-2015-trade-entry-video/WAG61rjNWWg-50.png",
-      "sha256": "8278a0886dd5a365244daca1e6af9a189802f6c3c48e7e617a938e2385500b14",
-      "bytes": 48226,
       "originalUrl": "https://www.youtube.com/watch?v=WAG61rjNWWg",
       "role": "mariomadnezz's Profile, [ Offline ], the avatar with the BC overlay below it, Player Points 181 and the primary group."
     },
     {
       "file": "profiles/trade-entry-video/more-menu-51.45s.png",
       "originalFile": "profiles/2014-2015-trade-entry-video/WAG61rjNWWg-51.45.png",
-      "sha256": "e08b1d4e634f5c8758c43263addd5d4af908918cc16c79866ed9170fe3ea6498",
-      "bytes": 37948,
       "originalUrl": "https://www.youtube.com/watch?v=WAG61rjNWWg",
       "role": "Under the blurb: Send Friend Request, Send Message and More▼ in one row, More open with a single item, 'Trade Items', in the small grey dropdown under the button; Report Abuse below Send Friend Request."
     },
     {
       "file": "profiles/trade-entry-video/trade-items-hover-51.75s.png",
       "originalFile": "profiles/2014-2015-trade-entry-video/WAG61rjNWWg-51.75.png",
-      "sha256": "e69526d7b25e09526806cb60ff2f004201ae01a26b3c50c49a6c1227fcc51975",
-      "bytes": 36103,
       "originalUrl": "https://www.youtube.com/watch?v=WAG61rjNWWg",
       "role": "The same menu with Trade Items hovered: white text on a blue bar the menu's width."
     },
     {
       "file": "profiles/trade-entry-video/trade-window-60.5s.png",
       "originalFile": "profiles/2014-2015-trade-entry-video/WAG61rjNWWg-60.5.png",
-      "sha256": "146517ed3761e12f5b9c979fa0c3c08dbb9c90b8de1939610929196ecc7b27d1",
-      "bytes": 152931,
       "originalUrl": "https://www.youtube.com/watch?v=WAG61rjNWWg",
       "role": "The click opens a separate browser window at www.roblox.com/Trade/TradeWindow.aspx?TradePartnerID=382618: 'TRADING with mariomadnezz', Your Offer, Your Request, Send Request, Your Inventory and mariomadnezz's Inventory with Category: Hats, Exit Trading."
     },
     {
       "file": "profiles/trade-entry-video/outbound-trades-98s.png",
       "originalFile": "profiles/2014-2015-trade-entry-video/WAG61rjNWWg-98.png",
-      "sha256": "d93ca7b873fadefc7721ff62acaf451eb5c39db5632e165158039b5bda3b1720",
-      "bytes": 62506,
       "originalUrl": "https://www.youtube.com/watch?v=WAG61rjNWWg",
       "role": "My Money's Trade Items tab: Trade Type: Outbound, the 'How do I send a trade?' link, and the row 6/15/14 mariomadn... 'Pending approval from mariomadnezz' View Details. The tab has no control that starts a trade."
     },
     {
       "file": "rendering/thumbnail-scripts/period/avatar-100x100-1-2014-12-04.png",
       "originalFile": "rendering/thumbnail-scripts/period/avatar100-1_100x100_20141204061129.png",
-      "sha256": "cef16bf9d6fee5d02fea17c41d4dec51588d462b0fd5d51c70cc89944662e0d6",
-      "bytes": 8412,
       "capture": "20141204061129",
       "originalUrl": "http://t0.rbxcdn.com/c482d3d8a7a3c962da40822f32343dc6"
     },
     {
       "file": "rendering/thumbnail-scripts/period/avatar-100x100-2-2014-12-14.png",
       "originalFile": "rendering/thumbnail-scripts/period/avatar100-2_100x100_20141214005858.png",
-      "sha256": "3bd53ed8aa9a4b1d4e1b554c12d53eafb1d871d02af83e592902acbe2bfe1e26",
-      "bytes": 5705,
       "capture": "20141214005858",
       "originalUrl": "http://t1.rbxcdn.com/4cec10b7d2ff56497b80b5fed6b2521f"
     },
     {
       "file": "rendering/thumbnail-scripts/period/avatar-150x200-1-2015-01-23.png",
       "originalFile": "rendering/thumbnail-scripts/period/avatar150x200-1_150x200_20150123175632.png",
-      "sha256": "b757ee3b2f35c8d30c6bf1a6db85b150d61a5ff4a2bd703776158579aebd50ce",
-      "bytes": 21032,
       "capture": "20150123175632",
       "originalUrl": "http://t1.rbxcdn.com/332e56f8a3ea7e0edce70ec67155e6da"
     },
     {
       "file": "rendering/thumbnail-scripts/period/avatar-150x200-2-2015-01-23.png",
       "originalFile": "rendering/thumbnail-scripts/period/avatar150x200-2_150x200_20150123124837.png",
-      "sha256": "ddb1a7b5e6ce9a779e03b605ec0a098a692a66f668931902454956d55d0de7d5",
-      "bytes": 36139,
       "capture": "20150123124837",
       "originalUrl": "http://t7.rbxcdn.com/ce40904330f4b34f9aa28080db8e4a65"
     },
     {
       "file": "rendering/thumbnail-scripts/period/gear-116040807-420x420-2014-12-17.png",
       "originalFile": "rendering/thumbnail-scripts/period/gear-116040807_420x420_20141217223522.png",
-      "sha256": "1d69fee7c02faadec915dafc4426a51979cfb0e9f68b3421868187890184cfa5",
-      "bytes": 76513,
       "capture": "20141217223522",
       "originalUrl": "http://t3.rbxcdn.com/84df0c615405b3e3875d8e387370bb5c"
     },
     {
       "file": "rendering/thumbnail-scripts/period/gear-116040828-420x420-2014-12-17.png",
       "originalFile": "rendering/thumbnail-scripts/period/gear-116040828_420x420_20141217223522.png",
-      "sha256": "2ac82b11792896afd028703cf7d50f840c31a4ea732b36fb2bb53e51c46c35a3",
-      "bytes": 95733,
       "capture": "20141217223522",
       "originalUrl": "http://t7.rbxcdn.com/5f9259afe6148ddad5d14c7310300ac3"
     },
     {
       "file": "rendering/thumbnail-scripts/period/gear-122278276-420x420-2015-11-05.png",
       "originalFile": "rendering/thumbnail-scripts/period/gear-122278276_420x420_20151105012123.png",
-      "sha256": "ac749594111418654410535911379bd70e0d8b98dad5b0907cd5348aa38aa406",
-      "bytes": 40282,
       "capture": "20151105012123",
       "originalUrl": "http://t4.rbxcdn.com/8a977143b86671473405e5540f785aa5"
     },
     {
       "file": "rendering/thumbnail-scripts/period/hat-1073690-420x420-2015-04-10.png",
       "originalFile": "rendering/thumbnail-scripts/period/hat-1073690_420x420_20150410135223.png",
-      "sha256": "2cb39258f237e4f62f58ef6fa64aefbc7038dc68012d70b0014c0949ca192245",
-      "bytes": 32304,
       "capture": "20150410135223",
       "originalUrl": "http://t3.rbxcdn.com/8e0881bdc22d713f7bb1708811366cf5"
     },
     {
       "file": "rendering/thumbnail-scripts/period/tshirt-1028595-420x420-2015-03-02.png",
       "originalFile": "rendering/thumbnail-scripts/period/tshirt-1028595_420x420_20150302044951.png",
-      "sha256": "0499a1930412343ef3a161bf1cb0e8f2f801ffba0815a4e12f2f5ad3e6080c95",
-      "bytes": 94789,
       "capture": "20150302044951",
       "originalUrl": "http://t3.rbxcdn.com/4913caf8be595603fd7ea7017161350d"
     },
     {
       "file": "rendering/thumbnail-scripts/scripts/avatar.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Avatar.source.lua",
-      "sha256": "e5641ad0cde0f989a86a9c23ab1346002cb4de378186b8f7cb6251e1c4e586af",
-      "bytes": 880,
       "role": "-- Avatar v1.0.1"
     },
     {
       "file": "rendering/thumbnail-scripts/scripts/closeup.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Closeup.source.lua",
-      "sha256": "ef4d6a0bbb1a4adef4ebf2a473f0a2bcbca015388fe3579ba3722a0d9cb21312",
-      "bytes": 1988,
       "role": "-- Closeup v1.0.3"
     },
     {
       "file": "rendering/thumbnail-scripts/scripts/decal.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Decal.source.lua",
-      "sha256": "243ffbbb0bbbce29fdb2c3c484f1c9a0e1ac64b67d4054f8aca4a4b7b2491cd0",
-      "bytes": 1385,
       "role": "-- Decal v1.0.2"
     },
     {
       "file": "rendering/thumbnail-scripts/scripts/gear.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Gear.source.lua",
-      "sha256": "8a91d18974778ef221aa7af0c9ba30e70341936bb54c56f0d007bd103a93fcd9",
-      "bytes": 602,
       "role": "-- Gear v1.0.2"
     },
     {
       "file": "rendering/thumbnail-scripts/scripts/hat.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Hat.source.lua",
-      "sha256": "255613a0d6ad17181b7efcd18b9bc45856a2ebc7585fab74492b2e28e04775d5",
-      "bytes": 567,
       "role": "-- Hat v1.0.1"
     },
     {
       "file": "rendering/thumbnail-scripts/scripts/head.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Head.source.lua",
-      "sha256": "63bf0ea4f25b79239822f88d0367da6c59fd13d5d8a81d63a7963c7c912991fd",
-      "bytes": 860,
       "role": "-- Head v1.0.1"
     },
     {
       "file": "rendering/thumbnail-scripts/scripts/mesh.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Mesh.source.lua",
-      "sha256": "1c9e873b77028163b0e2cd86d6ecc6cf18720a90f7ef9953aade3970288ce770",
-      "bytes": 490,
       "role": "-- Mesh v1.0.1"
     },
     {
       "file": "rendering/thumbnail-scripts/scripts/model.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Model.source.lua",
-      "sha256": "1f362bb55718cc1bf3b878a4fe27481cbb786322c4d12d437889f3ce76c86673",
-      "bytes": 1232,
       "role": "-- Model v1.0.1"
     },
     {
       "file": "rendering/thumbnail-scripts/scripts/pants.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Pants.source.lua",
-      "sha256": "0c280853c43f83b203788fb45334242b85b02a501e33b7e12ef48cbd666fa120",
-      "bytes": 583,
       "role": "-- Pants v1.0.1"
     },
     {
       "file": "rendering/thumbnail-scripts/scripts/place.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Place.source.lua",
-      "sha256": "0af64adc469aed50bb3742f1674eb5d7c5e81f5f67f03312ce82b167ad2fd646",
-      "bytes": 720,
       "role": "-- Place v1.0.2"
     },
     {
       "file": "rendering/thumbnail-scripts/scripts/shirt.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Shirt.source.lua",
-      "sha256": "edf9b3ce0c8e9f8c65fad7803d0dc0f6c9c0fed69ab40c9e06a672e95b040523",
-      "bytes": 583,
       "role": "-- Shirt v1.0.1"
     }
   ],

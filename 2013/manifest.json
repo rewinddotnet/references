@@ -27243,6 +27243,18 @@
       "height": 1080,
       "discoveryUrl": "https://archive.miikart.co/2013/2013.html#chatlog__message-container-1448729334817886481",
       "sha256": "a0046dd8779e8fba7932cfbe77998bb28e2059ea2f4bc51b80119b156b37b495"
+    },
+    {
+      "file": "download/routing/20130519-https-install.html",
+      "originalFile": "Default.aspx",
+      "originalUrl": "https://www.roblox.com/Install/Default.aspx?ReturnUrl=",
+      "capture": "20130519180316",
+      "archiveUrl": "https://web.archive.org/web/20130519180316id_/https://www.roblox.com/Install/Default.aspx?ReturnUrl=",
+      "archiveDigest": "TYOEJYGVBMKDL26WTE4V657SNQO3NDB2",
+      "indexUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FInstall%2F%2A&from=20130201&to=20130523&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&filter=statuscode%3A200&limit=210",
+      "role": "The archived HTTPS response has an empty body. A commented script in its head names the corresponding HTTP address.",
+      "limits": "This archived response cannot establish the live redirect behavior, the design of the HTTP page, or any signed-in state.",
+      "sha256": "db046ffa38213800ab5db96a1cf1294f736075d4813406bd9b97541fb08cb458"
     }
   ],
   "notes": {

@@ -7652,6 +7652,26 @@
       "role": "Exact captured media URL from the 2014 Maker Faires tab.",
       "linkedFrom": "corp/captures/events-tours.html",
       "servedPath": "/2014/hosts/media/USA-Science-Fest-Group-Shot-wide.jpg"
+    },
+    {
+      "file": "membership/gamecard-january-2014.html",
+      "originalFile": "card-20140122081659.source.html",
+      "capture": "20140122081659",
+      "originalUrl": "https://www.roblox.com/gamecard/",
+      "archiveUrl": "https://web.archive.org/web/20140122081659id_/https://www.roblox.com/gamecard/",
+      "sha256": "9a2a4b8ca8dd68a7c52b67c8d4d3507573c42f5d832f6e714b6b2dcaa69f623d",
+      "viewer": "signed out (crawler)",
+      "role": "January 22, 2014 singular /gamecard/ redemption form. Compare the plural /gamecards directory captured four seconds later."
+    },
+    {
+      "file": "membership/gamecards-january-2014.html",
+      "originalFile": "card-20140122081703.source.html",
+      "capture": "20140122081703",
+      "originalUrl": "http://www.roblox.com/gamecards",
+      "archiveUrl": "https://web.archive.org/web/20140122081703id_/http://www.roblox.com/gamecards",
+      "sha256": "df56ed0627c9859d8903c61c097cfd776cf152e9fdfcc491019b6e77a3c7985d",
+      "viewer": "signed out (crawler)",
+      "role": "January 22, 2014 plural /gamecards directory listing rewards by retailer and country."
     }
   ],
   "notes": {

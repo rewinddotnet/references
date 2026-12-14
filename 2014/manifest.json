@@ -3073,7 +3073,13 @@
       "role": "Basic Settings, Thumbnails, Access, Permissions, Version History, Developer Products, Games. Basic Settings has Name, Description, Genre, Save and Cancel.",
       "published": "2014-05-13T02:38:03-07:00",
       "publishedUtc": "2014-05-13T09:38:03Z",
-      "videoDurationSeconds": 406
+      "videoDurationSeconds": 406,
+      "width": 1280,
+      "height": 720,
+      "sha256": "c536c98b8d92845c3f2ba7fdecd46b50fbfb933d0a0f0c97fa965814ea8f8d02",
+      "frameSeconds": 193,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=P3mlUzjIbuE&t=193s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "configure-place/basic/configure-place-basic-253s.png",
@@ -3092,7 +3098,13 @@
       "originalUrl": "https://www.youtube.com/watch?v=mtuiW8SJ90s",
       "published": "2014-03-04T12:54:56-08:00",
       "publishedUtc": "2014-03-04T20:54:56Z",
-      "videoDurationSeconds": 231
+      "videoDurationSeconds": 231,
+      "width": 1280,
+      "height": 720,
+      "sha256": "42696d6b4095d8375bffb4121805f510dd90f48983d941e6ea8a471231a58b32",
+      "frameSeconds": 121,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=mtuiW8SJ90s&t=121s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "configure-place/configure-game-video/configure-game-01-140s.png",
@@ -3821,7 +3833,13 @@
       "role": "www.roblox.com/develop?View=13: My Creations and Developer Exchange tabs under a leaderboard ad, green Build New button, left menu (Places, Shirts, T-Shirts, Pants, Models, Decals selected, Audio, Plugins, Animations, Ads, Games), 'Create a Decal' heading with a 'Don't know how? Click here' link, file field with Browse..., green Upload button, then the Decals list (thumbnail, name, Created date, Total Takes / Last 7 days, gear menu) and a right skyscraper ad.",
       "published": "2014-06-08T19:52:56-07:00",
       "publishedUtc": "2014-06-09T02:52:56Z",
-      "videoDurationSeconds": 426
+      "videoDurationSeconds": 426,
+      "width": 480,
+      "height": 360,
+      "sha256": "09209a469ae7f7f89f54f665dcf2560d06f25ce20efc5c0b292ca3d99fe28c5b",
+      "frameSeconds": 276,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=d-QIGmFo56Y&t=276s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "develop/create-decal-video/create-decal-324s.png",
@@ -3865,7 +3883,13 @@
       "role": "www.roblox.com/develop: My Creations and Developer Exchange tabs, green Build New button, Places heading with an active-count line, Created by select and Show Active Only checkbox, place rows (thumbnail, name, Active/Inactive, Updated, Total Visitors, Last 7 days, Edit, Build, gear menu), left menu ending with the ROBLOX Studio box, and a skyscraper ad.",
       "published": "2014-05-25T16:34:50-07:00",
       "publishedUtc": "2014-05-25T23:34:50Z",
-      "videoDurationSeconds": 1378
+      "videoDurationSeconds": 1378,
+      "width": 576,
+      "height": 360,
+      "sha256": "5277b2cbb688f7c1e9840d519ea288f6430052d2b314b7097e8229ac5c38a974",
+      "frameSeconds": 100,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=-XBwWY10nzc&t=100s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "develop/developer-products-video/developer-products-125s.png",
@@ -3885,7 +3909,13 @@
       "role": "The same form filled in (name, description, prices) before Create.",
       "published": "2014-05-25T16:34:50-07:00",
       "publishedUtc": "2014-05-25T23:34:50Z",
-      "videoDurationSeconds": 1378
+      "videoDurationSeconds": 1378,
+      "width": 576,
+      "height": 360,
+      "sha256": "9d7623e7797f5eb2148c46064aedbc096f17dd644d7395cfdb6f98598e93840e",
+      "frameSeconds": 165,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=-XBwWY10nzc&t=165s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "develop/game-pass-builder/btn-blue-download_m-20140909.png",
@@ -4413,7 +4443,13 @@
       "role": "Below the message: grey Cancel, Preview and Post buttons in one row at the right, Preview without a chevron.",
       "published": "2014-07-06T17:51:02-07:00",
       "publishedUtc": "2014-07-07T00:51:02Z",
-      "videoDurationSeconds": 166
+      "videoDurationSeconds": 166,
+      "width": 1280,
+      "height": 720,
+      "sha256": "e8af29d6bf55641240892bd92c719b8ce3b0be059ad4e08e79ea2ac49e981e5e",
+      "frameSeconds": 111,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=20PD6FwDZnc&t=111s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "forums/editor-video/forum-editor-122s.png",
@@ -4423,7 +4459,13 @@
       "role": "The thread after posting: breadcrumb with Home | Search | MyForums at right, Track Thread, Sort: Oldest to newest, blue bars with Previous Thread / Next Thread, the post dated 07-06-2014 05:52 PM, Page 1 of 1, Add a Reply.",
       "published": "2014-07-06T17:51:02-07:00",
       "publishedUtc": "2014-07-07T00:51:02Z",
-      "videoDurationSeconds": 166
+      "videoDurationSeconds": 166,
+      "width": 1280,
+      "height": 720,
+      "sha256": "120a004dabf02bdce805efd500c1417dd5c9de8b1523ddd3d90502c85ba02ebf",
+      "frameSeconds": 122,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=20PD6FwDZnc&t=122s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "forums/editor-video/forum-editor-63s.png",
@@ -4433,7 +4475,13 @@
       "role": "Upper breadcrumb ROBLOX Forum » Club Houses » Let's Make a Deal in bold blue, the plain New Post heading, bold right-aligned Subject: and Message: labels beside an empty text box and textarea.",
       "published": "2014-07-06T17:51:02-07:00",
       "publishedUtc": "2014-07-07T00:51:02Z",
-      "videoDurationSeconds": 166
+      "videoDurationSeconds": 166,
+      "width": 1280,
+      "height": 720,
+      "sha256": "afa9cf37b14af226d45cd4173d0d03f90bdafa7edaaffabf8c359c31a6611294",
+      "frameSeconds": 63,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=20PD6FwDZnc&t=63s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "forums/editor-video/forum-editor-79s.png",
@@ -5267,7 +5315,13 @@
       "role": "Address ...CreateGroup.aspx; Create A Group heading; Name field; Description textarea; Emblem with Choose File / No file chosen; 'Creating a group costs R$100. By clicking Purchase, your account will be charged R$100.'; 'Need more ROBUX? Buy some here.'; Purchase and Cancel buttons; a right Settings box with Group Entry radios (Anyone can join, Manual Approval) and a 'User must have Builders Club' checkbox (cut off at the frame edge); classic footer with the TRUSTe seal; chat bar along the bottom.",
       "published": "2014-07-19T12:06:27-07:00",
       "publishedUtc": "2014-07-19T19:06:27Z",
-      "videoDurationSeconds": 322
+      "videoDurationSeconds": 322,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "f8dff1256610ef2176f1496254f3b983f37f5b81199433f2f7339fe7bc4bceff",
+      "frameSeconds": 75,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=xWI0cypGl5Q&t=75s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "groups/group-admin-video/group-admin-12s.png",
@@ -5518,7 +5572,13 @@
       "role": "Reading a received message with sender, date and Report Abuse. The inline reply editor below contains quoted earlier text.",
       "published": "2014-06-17T10:46:31-07:00",
       "publishedUtc": "2014-06-17T17:46:31Z",
-      "videoDurationSeconds": 433
+      "videoDurationSeconds": 433,
+      "width": 640,
+      "height": 360,
+      "sha256": "6166859322647dbf1e9a803b3da8866a3ceb51b6de07da458c541c1291f591d5",
+      "frameSeconds": 153,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=LqqZh_E75os&t=153s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "messages/compose-reply/compose-reply-337s.png",
@@ -5528,7 +5588,13 @@
       "role": "/My/NewMessage.aspx?RecipientID=… shows Send New Message, From and To profile names, Subject above Body, top leaderboard and right skyscraper. The subject is being edited.",
       "published": "2014-06-17T10:46:31-07:00",
       "publishedUtc": "2014-06-17T17:46:31Z",
-      "videoDurationSeconds": 433
+      "videoDurationSeconds": 433,
+      "width": 640,
+      "height": 360,
+      "sha256": "d85c5476becdd401efc95724926083edcb5dc52a588eff4019b20876f8bde193",
+      "frameSeconds": 337,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=LqqZh_E75os&t=337s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "messages/compose-reply/compose-reply-347.5s.png",
@@ -5745,7 +5811,13 @@
       "role": "Address bar /My/Money.aspx#/#MyTransactions_tab. Old banner (Home, Games, Catalog, Leaderboards, Builders Club, Forum, More) with the sub-navigation Profile, Character, Friends, Groups, Inventory, Develop, Sets, Trade, Money, Advertising, Account. Leaderboard ad above four tabs (My Transactions, Summary, Trade Currency, Trade Items); Transaction Type select (Purchases); Date, Member, Description columns with avatar heads and ROBUX amounts. Notepad covers the right half.",
       "published": "2014-05-03T13:01:56-07:00",
       "publishedUtc": "2014-05-03T20:01:56Z",
-      "videoDurationSeconds": 270
+      "videoDurationSeconds": 270,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "c0b95446d04a0552edcb96f302fe1598aaab60f003fb400d3a3d1c86e660946d",
+      "frameSeconds": 1,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=9fqKqhl9ioE&t=1s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "money/trade-currency-video/trade-currency-01-11s.png",
@@ -5778,7 +5850,13 @@
       "role": "Trade Currency modal over the darkened page: Trade Type (Market Order / Limit Order radios with help icons), What I'll give (amount + Robux select), What I want (amount + Tickets select), Allow Split Trades checkbox, green Trade and grey Cancel, and the note 'Your money will be held for safe-keeping until either the trade executes or you cancel your position.'",
       "published": "2014-05-03T13:01:56-07:00",
       "publishedUtc": "2014-05-03T20:01:56Z",
-      "videoDurationSeconds": 270
+      "videoDurationSeconds": 270,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "27b0455e9a2209a4ba407df8bc2e34b2f37dbed4881442a496563f7478cff379",
+      "frameSeconds": 213,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=9fqKqhl9ioE&t=213s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "money/trade-currency-video/trade-currency-02-180s.png",
@@ -5788,7 +5866,13 @@
       "role": "My R$ Positions selected with no open trades: 'You do not have any open ROBUX trades.' over a pager reading 'First Previous Next Last' with no page number. Pair BUX/TIX, Rate 17.042/0.0000, Spread -17042, High/Low 759.00/0.0027, Available Tickets rows 'N @ 17.042:1' and Available Robux rows from '60 @ Market' then 'N @ 1:17.024'.",
       "published": "2014-12-23T07:20:12-08:00",
       "publishedUtc": "2014-12-23T15:20:12Z",
-      "videoDurationSeconds": 348
+      "videoDurationSeconds": 348,
+      "width": 1280,
+      "height": 674,
+      "sha256": "21344e7b303ceb33f666f14c1c9a47f60e11b1fd4bbe18ed2cbc6f261b83cd0d",
+      "frameSeconds": 180,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=B8UVeVwHmqI&t=180s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "profiles/november/profile-own.css",
@@ -8628,7 +8712,13 @@
       "role": "Create a User Ad. Instructions list 728×90 Banner, 160×600 Skyscraper and 300×250 Rectangle with Download buttons. Below are Upload an Ad, Name Your Ad, green Upload and the moderator-approval note.",
       "published": "2014-06-18T19:34:53-07:00",
       "publishedUtc": "2014-06-19T02:34:53Z",
-      "videoDurationSeconds": 600
+      "videoDurationSeconds": 600,
+      "width": 1280,
+      "height": 668,
+      "sha256": "07665f6bdfe7171c0be23f4179f7015d8e5527d1e3dae5464ce695b636f2983d",
+      "frameSeconds": 149,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=-Pq68Q0Q-MM&t=149s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "frame/holidays/christmas-catalog-20141218.html",

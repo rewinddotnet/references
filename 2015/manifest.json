@@ -3918,7 +3918,13 @@
       "role": "Derived PNG of a paused decoded video frame at its displayed player size; preserved unchanged after capture",
       "published": "2015-01-25T12:34:43-08:00",
       "publishedUtc": "2015-01-25T20:34:43Z",
-      "videoDurationSeconds": 600
+      "videoDurationSeconds": 600,
+      "width": 1168,
+      "height": 666,
+      "sha256": "3ceded6538e580bcddc3774038abe8ca707c2bfed914bab258f72ad0f2dcfada",
+      "frameSeconds": 70,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=dreVMSU-fLA&t=70s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "character/early/2015-03-31-wardrobe.png",
@@ -4141,7 +4147,13 @@
       "originalUrl": "https://www.youtube.com/watch?v=66cVrEY_5U4",
       "published": "2015-02-16T19:22:05-08:00",
       "publishedUtc": "2015-02-17T03:22:05Z",
-      "videoDurationSeconds": 159
+      "videoDurationSeconds": 159,
+      "width": 640,
+      "height": 360,
+      "sha256": "144f8b8e659d4eb2a03d1614ad829c6c487b15478be7b15604ccc6da45b9d09a",
+      "frameSeconds": 96,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=66cVrEY_5U4&t=96s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "configure-place/navigation/configure-place-navigation-02-176s.png",
@@ -8031,7 +8043,13 @@
       "originalUrl": "https://www.youtube.com/watch?v=N-GlZmlKYHI",
       "published": "2015-01-31T05:38:22-08:00",
       "publishedUtc": "2015-01-31T13:38:22Z",
-      "videoDurationSeconds": 53
+      "videoDurationSeconds": 53,
+      "width": 1276,
+      "height": 720,
+      "sha256": "74b74259e5d236bb972c36a2026052154045e18f0c79fd3b2eae28510860c11a",
+      "frameSeconds": 35,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=N-GlZmlKYHI&t=35s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "groups/create-frames/create-group-37s.png",
@@ -8624,7 +8642,13 @@
       "originalUrl": "https://www.youtube.com/watch?v=1c_mX5xM6fU",
       "published": "2015-02-16T22:52:57-08:00",
       "publishedUtc": "2015-02-17T06:52:57Z",
-      "videoDurationSeconds": 250
+      "videoDurationSeconds": 250,
+      "width": 1280,
+      "height": 720,
+      "sha256": "86286d0d5a466467d7a147a2a7f03fa31ab542fd448c660ebb83d065002bec9b",
+      "frameSeconds": 4,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=1c_mX5xM6fU&t=4s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "home/home-video/home-02-126s.png",
@@ -9202,7 +9226,13 @@
       "originalUrl": "https://www.youtube.com/watch?v=8Xiln3Qj6R4",
       "published": "2015-01-25T15:43:24-08:00",
       "publishedUtc": "2015-01-25T23:43:24Z",
-      "videoDurationSeconds": 541
+      "videoDurationSeconds": 541,
+      "width": 760,
+      "height": 220,
+      "sha256": "4b724f22f07faadb0ae7356d83d38edca32dbe1e363f06a5700c06774e2f2083",
+      "frameSeconds": 268,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=8Xiln3Qj6R4&t=268s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "messages/archive-toolbar-video/archive-toolbar-270s-500ms.png",
@@ -9234,7 +9264,13 @@
       "originalUrl": "https://www.youtube.com/watch?v=XDT4fERH870",
       "published": "2015-01-09T23:00:10-08:00",
       "publishedUtc": "2015-01-10T07:00:10Z",
-      "videoDurationSeconds": 738
+      "videoDurationSeconds": 738,
+      "width": 1280,
+      "height": 720,
+      "sha256": "11b68b37961f8bfdf1d6a0808687afc1180606b56ae90ae72c70576a9cbd7a3a",
+      "frameSeconds": 530,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=XDT4fERH870&t=530s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "messages/confirmation/message-confirmation-280s.png",
@@ -9534,7 +9570,11 @@
       "sha256": "dbab4fc570b5131b1f75adda997b2580bf2d881b918e5b50d3b69033d8268a79",
       "frameSeconds": 44,
       "viewer": "Signed-in Builders Club member.",
-      "limits": "This is the purchase page in the member state. It does not document the separate balance and transaction tabs."
+      "limits": "This is the purchase page in the member state. It does not document the separate balance and transaction tabs.",
+      "width": 1112,
+      "height": 626,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=TeDSzbSnGzI&t=44s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "money/mid/robux-page-20150728.html",
@@ -14973,7 +15013,13 @@
       "originalUrl": "https://www.youtube.com/watch?v=VzemzzOZcNo",
       "published": "2015-02-15T08:46:56-08:00",
       "publishedUtc": "2015-02-15T16:46:56Z",
-      "videoDurationSeconds": 305
+      "videoDurationSeconds": 305,
+      "width": 929,
+      "height": 835,
+      "sha256": "c8b59af2d608a02166095a7c094a8b0f94450cd137b7c1c256cfb7805456285b",
+      "frameSeconds": 288.814747,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=VzemzzOZcNo&t=288s",
+      "timeBasis": "Time from the matching preserved frame name and original file label. The link seeks to the containing second."
     },
     {
       "file": "user-ads/empty/empty-user-ads-140s.png",

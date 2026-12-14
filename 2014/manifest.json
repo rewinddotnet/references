@@ -12,7 +12,9 @@
     {
       "file": "auth/june/login-controller.js",
       "originalFile": "auth/2014F/login-controller.source.js",
-      "role": "Content-addressed script linked by the login page; populates birthday fields and passes the selected date to /account/signupredir."
+      "role": "Content-addressed script linked by the login page; populates birthday fields and passes the selected date to /account/signupredir.",
+      "sha256": "a745e4c017abe530a1963e48a3adb6ab2cebcb5b83eae0edc96dc0ade394d9d9",
+      "originalUrl": "https://s3.amazonaws.com/js.roblox.com/d0ba6b6557864e523bf57c51fb825489.js"
     },
     {
       "file": "auth/june/login.css",
@@ -2942,7 +2944,9 @@
     {
       "file": "character/change-character/character.html",
       "originalFile": "character/2014M/character.source.html",
-      "role": "Signed-in \"ROBLOX - Change Character\" page (Character Customizer)"
+      "role": "Signed-in \"ROBLOX - Change Character\" page (Character Customizer)",
+      "sha256": "15a92d02cbb8b4a0c93dca70225f522129eb9272501cd4f135e07a0a7d019fa2",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/random%20pages/2014M_My_Character_EN.html"
     },
     {
       "file": "character/change-character/page.css",
@@ -4259,7 +4263,12 @@
     },
     {
       "file": "error-pages/maintenance/ROBLOX_Maintenance-20140801.html",
-      "originalFile": "error-pages/2014-maintenance/ROBLOX_Maintenance-20140801.source.html"
+      "originalFile": "error-pages/2014-maintenance/ROBLOX_Maintenance-20140801.source.html",
+      "sha256": "1cffc003723d592c533db9413c5ee122fe72d5d27506bed5344464563d9d0f45",
+      "originalUrl": "http://images.rbxcdn.com/ROBLOX_Maintenance.htm",
+      "archiveUrl": "https://web.archive.org/web/20150203072940id_/http://images.rbxcdn.com/ROBLOX_Maintenance.htm",
+      "capture": "20150203072940",
+      "role": "The same HTML bytes are preserved by the February 3, 2015 maintenance replay. The filename alone does not establish the earlier capture."
     },
     {
       "file": "error-pages/roblox-default-error-page-404.html",
@@ -4348,13 +4357,21 @@
       "file": "frame/june/account.html",
       "originalFile": "frame/2014-june/account.source.html",
       "viewer": "signed in: the Hamblox cache account, a free (non-Builders Club, place-192800 data-user-bc=\"0\") under-13 member (account.source.html); the banner has #lsLoginStatus Logout; the account's own settings",
-      "role": "Signed-in My Account (/my/account)"
+      "role": "Signed-in My Account (/my/account)",
+      "sha256": "7e22ef8488112125b7792b1f3e7f20765e6186ac1ad4a59996de0811edc432a4",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/account.htm",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "frame/june/badges.html",
       "originalFile": "frame/2014-june/badges.source.html",
       "viewer": "signed in: the Hamblox cache account, a free (non-Builders Club, place-192800 data-user-bc=\"0\") under-13 member (account.source.html); the banner has #lsLoginStatus Logout",
-      "role": "Badges page"
+      "role": "Badges page",
+      "sha256": "c5d4fb7a8e82f1b401ac13522f7fb0b521ac2e79443b8c707042dbf88a56800f",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/Badges.aspx.htm",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "frame/june/borrowed-pages.md",
@@ -4459,31 +4476,51 @@
       "file": "frame/june/friends-59896360.html",
       "originalFile": "frame/2014-june/friends-59896360.source.html",
       "viewer": "signed in: the Hamblox cache account, a free (non-Builders Club, place-192800 data-user-bc=\"0\") under-13 member (account.source.html); the banner has #lsLoginStatus Logout; the owner of the Friends page",
-      "role": "Signed-in own Friends page (/friends.aspx): Friends, Best Friends and Friend Requests tabs"
+      "role": "Signed-in own Friends page (/friends.aspx): Friends, Best Friends and Friend Requests tabs",
+      "sha256": "5373f0eb92f6f76c889b094aa6cdc4299e520a1a8cabc2c28abcc5fe9b39d6a0",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/59896360.htm",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "frame/june/friends-page2-28431535.html",
       "originalFile": "frame/2014-june/friends-page2-28431535.source.html",
       "viewer": "a script-loaded fragment: the same signed-in member viewing another member's friends",
-      "role": "Another member's friends, page 2 (DisplayedUserID=28431535&PageNum=2): no gear menus"
+      "role": "Another member's friends, page 2 (DisplayedUserID=28431535&PageNum=2): no gear menus",
+      "sha256": "5563ec34d164b5d1469996bffe5638ae18e50ed68f61c1eaaf470043c7bd5812",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/DisplayedUserID%3D28431535%26PageNum%3D2.htm",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "frame/june/friends-page2-59896360.html",
       "originalFile": "frame/2014-june/friends-page2-59896360.source.html",
       "viewer": "a script-loaded fragment of the owner's Friends page (same cache)",
-      "role": "Friends tab page 2 (/friends.aspx paging request, DisplayedUserID=59896360&PageNum=2)"
+      "role": "Friends tab page 2 (/friends.aspx paging request, DisplayedUserID=59896360&PageNum=2)",
+      "sha256": "65a28fb326393d98d9a8ae7a63c0caff030c2cd7956497b8a148f68c168521a3",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/DisplayedUserID%3D59896360%26PageNum%3D2.htm",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "frame/june/games-list-popular.html",
       "originalFile": "frame/2014-june/games-list-popular.source.html",
       "viewer": "a script-loaded fragment of the signed-in Games page (same cache)",
-      "role": "Games page Popular row as the page script loaded it (SortFilter=0, Now, All genres): the game-item card"
+      "role": "Games page Popular row as the page script loaded it (SortFilter=0, Now, All genres): the game-item card",
+      "sha256": "a109024c34b999418c2665386dcdcdce8f07ddb4ee3ab7deba1eb25df222c951",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/SortFilter%3D0%26TimeFilter%3D0%26GenreID%3D1%26GameFilter%3D1%26MinBCLevel%3D0%26.htm",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "frame/june/games.html",
       "originalFile": "frame/2014-june/games.source.html",
       "viewer": "signed in: the Hamblox cache account, a free (non-Builders Club, place-192800 data-user-bc=\"0\") under-13 member (account.source.html); the banner has #lsLoginStatus Logout",
-      "role": "Signed-in Games (/games)"
+      "role": "Signed-in Games (/games)",
+      "sha256": "77e4496f593210867e259cb9a23994a25a7eba0742545f2b2860bf6d48bc5bdc",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/games.htm",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "frame/june/group-20140620.html",
@@ -4498,23 +4535,38 @@
       "file": "frame/june/home-november-donor.html",
       "originalFile": "frame/2014-june/home-november-donor.source.html",
       "viewer": "signed in: the same Hamblox account, November 2014",
-      "role": "November 2014 donor (labelled, not June evidence): signed-in Home with real My Feed entries (status posts and group shouts), from the same account's Hamblox \"2014 cache/november\". June Home's feed was empty and showed only the default ROBLOX entries, so feed entry markup comes from here; #FeedContainer, #FeedPanel and .feed-container are the same in both, and the June page stylesheet already styles them."
+      "role": "November 2014 donor (labelled, not June evidence): signed-in Home with real My Feed entries (status posts and group shouts), from the same account's Hamblox \"2014 cache/november\". June Home's feed was empty and showed only the default ROBLOX entries, so feed entry markup comes from here; #FeedContainer, #FeedPanel and .feed-container are the same in both, and the June page stylesheet already styles them.",
+      "sha256": "6d3e2eb340ab8b05985b01b9859535272792e74abf93930ba079640c40dc409c",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/november/web.roblox.com/home/home.html",
+      "period": "November 2014"
     },
     {
       "file": "frame/june/home.html",
       "originalFile": "frame/2014-june/home.source.html",
       "viewer": "signed in: the Hamblox cache account, a free (non-Builders Club, place-192800 data-user-bc=\"0\") under-13 member (account.source.html); the banner has #lsLoginStatus Logout",
-      "role": "Signed-in Home (/home)"
+      "role": "Signed-in Home (/home)",
+      "sha256": "8091e8d99e183df97cec550d7147fe44de417b704ef695bd918648e78666efb5",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/home.htm",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "frame/june/main.css",
       "originalFile": "frame/2014-june/main.source.css",
-      "role": "Main stylesheet linked by every cached page"
+      "role": "Main stylesheet linked by every cached page",
+      "sha256": "6ccaa6e7e99d704a0e3ca3ba35ec7351e31b95a21c1766d2e0467a1123d10f09",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/main___82a9fabb05cc2b36f0de0796ac7c5066_m.css",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "frame/june/page-account.css",
       "originalFile": "frame/2014-june/page-account.source.css",
-      "role": "My Account page stylesheet"
+      "role": "My Account page stylesheet",
+      "sha256": "b335890e8c22dc0459dcee7c07f8955aa8daaca4c2127e943b364b8c4b817230",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/page___162be3cbc8ff8a5afe3377c2bd101d17_m.css",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "frame/june/page-badges.css",
@@ -4552,12 +4604,20 @@
     {
       "file": "frame/june/page-friends.css",
       "originalFile": "frame/2014-june/page-friends.source.css",
-      "role": "Friends page stylesheet (Friends.css and Navigation.css)"
+      "role": "Friends page stylesheet (Friends.css and Navigation.css)",
+      "sha256": "9be2be2d2abd2abfc0befd44b23dd9b0a578b5d19dc6e808c8bc376080e77218",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/page___6dc49c23794d9fdc3bbcc47c8adf098a_m.css",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "frame/june/page-games.css",
       "originalFile": "frame/2014-june/page-games.source.css",
-      "role": "Games page stylesheet"
+      "role": "Games page stylesheet",
+      "sha256": "20884edabde4a4c02bd264a5d8963242f216a6f62b945c019c35d1b927783c87",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/page___777d5cd864a7a0fc78ff47f0b8ed5556_m.css",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "frame/june/page-group.css",
@@ -4567,7 +4627,11 @@
     {
       "file": "frame/june/page-home.css",
       "originalFile": "frame/2014-june/page-home.source.css",
-      "role": "Home page stylesheet"
+      "role": "Home page stylesheet",
+      "sha256": "4244cc3e4dffe8132c0f4612e3d63a5c95009edaa4775baffc0856a0344e4ee1",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/page___b78c89c9effd76449f9ce5346fad4be7_m.css",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "frame/june/page-people-20140715.css",
@@ -4620,7 +4684,11 @@
       "file": "frame/june/place-192800.html",
       "originalFile": "frame/2014-june/place-192800.source.html",
       "viewer": "signed in: the Hamblox cache account, a free (non-Builders Club, place-192800 data-user-bc=\"0\") under-13 member (account.source.html); the banner has #lsLoginStatus Logout; a visitor, not the place's owner (data-authenticateduser-isnull=\"False\")",
-      "role": "Place page (Work at a Pizza Place)"
+      "role": "Place page (Work at a Pizza Place)",
+      "sha256": "9ee79117f58cbef1fa12caecf69cb828dbbe582f0d321b64364257ca58aae294",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/192800.htm",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "frame/june/sets-20140112.html",
@@ -4644,13 +4712,21 @@
       "file": "frame/june/user-28431535.html",
       "originalFile": "frame/2014-june/user-28431535.source.html",
       "viewer": "signed in: the Hamblox cache account, a free (non-Builders Club, place-192800 data-user-bc=\"0\") under-13 member (account.source.html); the banner has #lsLoginStatus Logout; a visitor who is the owner's friend",
-      "role": "Public profile (User.aspx?ID=28431535) viewed signed in"
+      "role": "Public profile (User.aspx?ID=28431535) viewed signed in",
+      "sha256": "e25ffba9bba08d726606064821d2ceef59bd9900ab79cc49584e931c54b501c7",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/28431535.htm",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "frame/june/user-54554575.html",
       "originalFile": "frame/2014-june/user-54554575.source.html",
       "viewer": "signed in: the Hamblox cache account, a free (non-Builders Club, place-192800 data-user-bc=\"0\") under-13 member (account.source.html); the banner has #lsLoginStatus Logout; a visitor who is the owner's friend",
-      "role": "Public profile (User.aspx?ID=54554575) viewed signed in"
+      "role": "Public profile (User.aspx?ID=54554575) viewed signed in",
+      "sha256": "89695205906f4a1cb429cbd1802c62342289c2d06c9388544806ba708a6de75c",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/54554575.htm",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "frame/june/viewer-states.json",
@@ -4683,7 +4759,10 @@
     {
       "file": "friends/friends-own.html",
       "originalFile": "friends/2014L/friends-own.source.html",
-      "role": "Signed-in viewer's own Friends page (Friends, Best Friends and Friend Requests tabs; per-friend menu)"
+      "role": "Signed-in viewer's own Friends page (Friends, Best Friends and Friend Requests tabs; per-friend menu)",
+      "sha256": "5ab9afc00a4aa289dacaf3377c8e246bbe54cd3aa1d452b52eb56a82023e3446",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/november/web.roblox.com/friends.aspx",
+      "period": "November 2014"
     },
     {
       "file": "friends/page.css",
@@ -4711,7 +4790,11 @@
     },
     {
       "file": "game-detail/september/authenticated/bg-comments-compose-v2.png",
-      "originalFile": "game-detail/2014L/authenticated/bg-comments-compose-v2.source.png"
+      "originalFile": "game-detail/2014L/authenticated/bg-comments-compose-v2.source.png",
+      "sha256": "bde3a701eb9c8135f60bda810aefb152906c4f603ec0604b6e9b924dc43b175d",
+      "originalUrl": "http://www.roblox.com/images/UI/bg-comments-compose-v2.png",
+      "archiveUrl": "https://web.archive.org/web/20141010231140id_/http://www.roblox.com/images/UI/bg-comments-compose-v2.png",
+      "capture": "20141010231140"
     },
     {
       "file": "game-detail/september/authenticated/style-1.css",
@@ -4729,7 +4812,11 @@
     },
     {
       "file": "game-detail/september/comment-ui-media/d9d1684efd9646b16ffc.png",
-      "originalFile": "game-detail/2014L/comment-ui-media/d9d1684efd9646b16ffc.png"
+      "originalFile": "game-detail/2014L/comment-ui-media/d9d1684efd9646b16ffc.png",
+      "sha256": "d9d1684efd9646b16ffc4107a6ca0ac98864e2643b3e759c84e1592f30703b8a",
+      "originalUrl": "https://www.roblox.com/images/StyleGuide/btn-control-small-tile.png",
+      "archiveUrl": "https://web.archive.org/web/20140613195126id_/https://www.roblox.com/images/StyleGuide/btn-control-small-tile.png",
+      "capture": "20140613195126"
     },
     {
       "file": "game-detail/september/game.html",
@@ -4741,43 +4828,82 @@
     },
     {
       "file": "game-detail/september/media/2af2e73d85b985573ce9.png",
-      "originalFile": "game-detail/2014L/media/2af2e73d85b985573ce9.png"
+      "originalFile": "game-detail/2014L/media/2af2e73d85b985573ce9.png",
+      "sha256": "2af2e73d85b985573ce9c984a1aeebe9f2c00bfbc3713d756fe7ffa43a187abc",
+      "originalUrl": "http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue.png",
+      "archiveUrl": "https://web.archive.org/web/20140616224151id_/http://www.roblox.com/images/Buttons/StyleGuide/bg-btn-blue.png",
+      "capture": "20140616224151"
     },
     {
       "file": "game-detail/september/media/31ad867fe7f53c1ad19e.gif",
-      "originalFile": "game-detail/2014L/media/31ad867fe7f53c1ad19e.gif"
+      "originalFile": "game-detail/2014L/media/31ad867fe7f53c1ad19e.gif",
+      "sha256": "31ad867fe7f53c1ad19ed3e7e2949480d22b09afb834958073f272804a05b27a",
+      "originalUrl": "http://www.roblox.com/images/ProgressIndicator4.gif",
+      "archiveUrl": "https://web.archive.org/web/20140617204237id_/http://www.roblox.com/images/ProgressIndicator4.gif",
+      "capture": "20140617204237"
     },
     {
       "file": "game-detail/september/media/5b7c477cf0c224f55460.woff",
-      "originalFile": "game-detail/2014L/media/5b7c477cf0c224f55460.woff"
+      "originalFile": "game-detail/2014L/media/5b7c477cf0c224f55460.woff",
+      "sha256": "5b7c477cf0c224f554604e06c47f6d5eef4f153e7b14ae35a9439b790d07e32c",
+      "originalUrl": "http://themes.googleusercontent.com/static/fonts/sourcesanspro/v5/toadOcfmlt9b38dHJxOBGFkQc6VGVFSmCnC_l7QZG60.woff",
+      "archiveUrl": "https://web.archive.org/web/20141201045629id_/http://themes.googleusercontent.com/static/fonts/sourcesanspro/v5/toadOcfmlt9b38dHJxOBGFkQc6VGVFSmCnC_l7QZG60.woff",
+      "capture": "20141201045629"
     },
     {
       "file": "game-detail/september/media/6f41a8d8bc28a81a3adc.png",
-      "originalFile": "game-detail/2014L/media/6f41a8d8bc28a81a3adc.png"
+      "originalFile": "game-detail/2014L/media/6f41a8d8bc28a81a3adc.png",
+      "sha256": "6f41a8d8bc28a81a3adc9b358a419a28224c843a2c11e8352caffee76be82a1e",
+      "originalUrl": "https://www.roblox.com/images/Icons/comment-user-owns-asset.png",
+      "archiveUrl": "https://web.archive.org/web/20140613194659id_/https://www.roblox.com/images/Icons/comment-user-owns-asset.png",
+      "capture": "20140613194659"
     },
     {
       "file": "game-detail/september/media/943cd29985f86ae3c3a1.woff",
-      "originalFile": "game-detail/2014L/media/943cd29985f86ae3c3a1.woff"
+      "originalFile": "game-detail/2014L/media/943cd29985f86ae3c3a1.woff",
+      "sha256": "943cd29985f86ae3c3a1819698bdc9a209d6d221ceb5f53b7c4425a3ff05fc3a",
+      "originalUrl": "https://themes.googleusercontent.com/static/fonts/sourcesanspro/v5/toadOcfmlt9b38dHJxOBGJ6-ys_j0H4QL65VLqzI3wI.woff",
+      "archiveUrl": "https://web.archive.org/web/20141201021302id_/https://themes.googleusercontent.com/static/fonts/sourcesanspro/v5/toadOcfmlt9b38dHJxOBGJ6-ys_j0H4QL65VLqzI3wI.woff",
+      "capture": "20141201021302"
     },
     {
       "file": "game-detail/september/media/c28da9a20472f75a16a8.png",
-      "originalFile": "game-detail/2014L/media/c28da9a20472f75a16a8.png"
+      "originalFile": "game-detail/2014L/media/c28da9a20472f75a16a8.png",
+      "sha256": "c28da9a20472f75a16a8ccc8a480b012885ad12c0f6370d548896e07cff25dbe",
+      "originalUrl": "https://www.roblox.com/images/UI/bg-comments-extra-long.png",
+      "archiveUrl": "https://web.archive.org/web/20140613194651id_/https://www.roblox.com/images/UI/bg-comments-extra-long.png",
+      "capture": "20140613194651"
     },
     {
       "file": "game-detail/september/media/cc7459f78175f9dca09f.png",
-      "originalFile": "game-detail/2014L/media/cc7459f78175f9dca09f.png"
+      "originalFile": "game-detail/2014L/media/cc7459f78175f9dca09f.png",
+      "sha256": "cc7459f78175f9dca09fca19f25b02951527fd78561f1966b62a56ad5b95020b",
+      "originalUrl": "https://www.roblox.com/images/cssspecific/rbx2/abuse.png",
+      "archiveUrl": "https://web.archive.org/web/20140613194448id_/https://www.roblox.com/images/cssspecific/rbx2/abuse.png",
+      "capture": "20140613194448"
     },
     {
       "file": "game-detail/september/media/e29a57ca6ff14aa1522b.woff",
-      "originalFile": "game-detail/2014L/media/e29a57ca6ff14aa1522b.woff"
+      "originalFile": "game-detail/2014L/media/e29a57ca6ff14aa1522b.woff",
+      "sha256": "e29a57ca6ff14aa1522b5b18c543d7a2016cdd7bba6321d604dfa3519f0eb1e7",
+      "originalUrl": "https://themes.googleusercontent.com/static/fonts/sourcesanspro/v5/ODelI1aHBYDBqgeIAH2zlBM0YzuT7MdOe03otPbuUS0.woff",
+      "archiveUrl": "https://web.archive.org/web/20141201021302id_/https://themes.googleusercontent.com/static/fonts/sourcesanspro/v5/ODelI1aHBYDBqgeIAH2zlBM0YzuT7MdOe03otPbuUS0.woff",
+      "capture": "20141201021302"
     },
     {
       "file": "game-detail/september/media/e42643595230db6d887c.woff",
-      "originalFile": "game-detail/2014L/media/e42643595230db6d887c.woff"
+      "originalFile": "game-detail/2014L/media/e42643595230db6d887c.woff",
+      "sha256": "e42643595230db6d887cf16ba0e06f4fd0ce9c50e8931cbbd6e0167a0d960743",
+      "originalUrl": "https://themes.googleusercontent.com/static/fonts/sourcesanspro/v7/toadOcfmlt9b38dHJxOBGNbE_oMaV8t2eFeISPpzbdE.woff",
+      "archiveUrl": "https://web.archive.org/web/20141130232743id_/https://themes.googleusercontent.com/static/fonts/sourcesanspro/v7/toadOcfmlt9b38dHJxOBGNbE_oMaV8t2eFeISPpzbdE.woff",
+      "capture": "20141130232743"
     },
     {
       "file": "game-detail/september/october-candidate.html",
-      "originalFile": "game-detail/2014L/october-candidate.source.html"
+      "originalFile": "game-detail/2014L/october-candidate.source.html",
+      "sha256": "51c4f5eeec2fc072caa034a6bc41e8a00dc8004bae33d05eb816eb76cd3a49da",
+      "originalUrl": "https://archive.miikart.co/2014/2014.html_Files/OctNFL-0325205f961d6de1.html",
+      "dateBasis": "Miikart export. The year of the collection does not establish the exact capture date."
     },
     {
       "file": "game-detail/september/style-0.css",
@@ -4987,7 +5113,11 @@
     {
       "file": "leaderboards/entries-start0-hamblox-june.html",
       "originalFile": "leaderboards/2014-june/entries-start0-hamblox-june.source.html",
-      "role": "Players, Past Week, ranks 1-20 from a signed-in browser cache"
+      "role": "Players, Past Week, ranks 1-20 from a signed-in browser cache",
+      "sha256": "4e3e4b23ba1bc4c7acce751163ff9db894e548babceec56e3dde303be962f6ab",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/targetType%3D0%26timeFilter%3D1%26start%3D0%26max%3D20%26currentRank%3D1%26previou.htm",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "leaderboards/get-entries-20140612.html",
@@ -5344,7 +5474,10 @@
     {
       "file": "profiles/november/profile-own.html",
       "originalFile": "profiles/2014L/profile-own.source.html",
-      "role": "Signed-in viewer's own profile (User.aspx): owner-only heading, status editor, friends Edit button and place owner menu"
+      "role": "Signed-in viewer's own profile (User.aspx): owner-only heading, status editor, friends Edit button and place owner menu",
+      "sha256": "4909308e516d1e9245f4bb9e279ccc0e64f85fb297b8f6fd19ae63e0449d4811",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/november/web.roblox.com/User.aspx",
+      "period": "November 2014"
     },
     {
       "file": "profiles/own-profile-video/own-profile-01-72s.png",
@@ -7572,17 +7705,29 @@
     {
       "file": "settings/account/account.html",
       "originalFile": "settings/2014M/account.source.html",
-      "role": "Authenticated account settings page from the Hamblox June 2014 browser-cache export (labelled acquisition donor, not 2015 evidence)"
+      "role": "Authenticated account settings page from the Hamblox June 2014 browser-cache export (labelled acquisition donor, not 2015 evidence)",
+      "sha256": "4630e0e80427d26f050359527b542465bd13e8bff45b0258df4f140ef65c2017",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/account.htm",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "settings/account/AccountMVC.js",
       "originalFile": "settings/2014M/AccountMVC.source.js",
-      "role": "Recovered account controller with unknown historical JavaScript revision (inert evidence; never executed)"
+      "role": "Recovered account controller with unknown historical JavaScript revision (inert evidence; never executed)",
+      "sha256": "494a9a3a2b5e6ad80690c39263e90148212371ecf9ebb80b16afcab947df02b0",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/AccountMVC.js",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "settings/account/AddEmail.js",
       "originalFile": "settings/2014M/AddEmail.source.js",
-      "role": "Change Email dialog controller loaded by the June 2014 account page (/js/AddEmail.js); inert evidence, never executed"
+      "role": "Change Email dialog controller loaded by the June 2014 account page (/js/AddEmail.js); inert evidence, never executed",
+      "sha256": "3970451e78e8802337148ab1b82c52f23ad912d338b576db1732f65a301225ae",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/AddEmail.js",
+      "period": "June 2014",
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
     },
     {
       "file": "settings/account/change-email-opener.md",

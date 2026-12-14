@@ -3234,11 +3234,29 @@
     },
     {
       "file": "configure-place/universe-places/devforum-8304-configure-game-places.png",
-      "originalFile": "configure-place/2014-universe-places/devforum-8304-configure-game-places.png"
+      "originalFile": "configure-place/2014-universe-places/devforum-8304-configure-game-places.png",
+      "originalUrl": "https://devforum.roblox.com/t/8304/1",
+      "sourceUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/0/8/f/1/08f1041ea956c3e7f534eeabeb9d14d467bc5c2a.png",
+      "publishedUtc": "2014-08-26T11:53:28.000Z",
+      "postUpdatedUtc": "2024-11-05T00:18:06.303Z",
+      "postId": 90332,
+      "topicTitle": "Issues with the \"Games\" feature",
+      "role": "Configure Game, Places shows a Start Place, Other Places, green Add Place and Remove controls and four navigation entries.",
+      "limits": "August 26 is later than the target June window. The post concerns a reported game association issue. The publication date refers to the post. Its current attachment comes from the migrated forum and may differ from the original upload.",
+      "sha256": "15822ecd5743cac4742047c653dbe0bc8cba0a87da81ba229182488a6565d986"
     },
     {
       "file": "configure-place/universe-places/devforum-8304-error-occurred.png",
-      "originalFile": "configure-place/2014-universe-places/devforum-8304-error-occurred.png"
+      "originalFile": "configure-place/2014-universe-places/devforum-8304-error-occurred.png",
+      "originalUrl": "https://devforum.roblox.com/t/8304/1",
+      "sourceUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/7/e/f/e/7efe171687306d14041b9678b591fae5e0492c9c.png",
+      "publishedUtc": "2014-08-26T11:53:28.000Z",
+      "postUpdatedUtc": "2024-11-05T00:18:06.303Z",
+      "postId": 90332,
+      "topicTitle": "Issues with the \"Games\" feature",
+      "role": "A narrow error excerpt shows Start Place and the Set control beneath the red notification.",
+      "limits": "August 26 is later than the target June window. The post concerns a reported game association issue. The publication date refers to the post. Its current attachment comes from the migrated forum and may differ from the original upload.",
+      "sha256": "baeaaec76de8b2d171b6698f97e241801da356bd72121c0b5e3a2c9d00d40f00"
     },
     {
       "file": "configure-place/universe-places/devforum-10467-recover-removed-universe-places.json",
@@ -3938,7 +3956,13 @@
       "role": "www.roblox.com/My/ContentBuilder.aspx?ContentType=34: Game Pass Builder, the six-step How to create a game pass panel, Create a Game Pass with Find your file, Name, Description and green Upload.",
       "published": "2014-04-25T08:03:23-07:00",
       "publishedUtc": "2014-04-25T15:03:23Z",
-      "videoDurationSeconds": 262
+      "videoDurationSeconds": 262,
+      "title": "How to make a ROBLOX Game Pass 2014",
+      "channel": "Roblox Basic Tutorials",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=FLdp_T0xc1E&t=162s",
+      "sha256": "ae559d5a0091f2c40278b37653244f4fb97bfc943d203033a3449284c44499c6",
+      "frameSeconds": 162,
+      "viewer": "Signed-in desktop creator."
     },
     {
       "file": "develop/game-pass-video/game-pass-02-122s.png",
@@ -3957,7 +3981,14 @@
       "role": "Signed-in Game Pass Builder shows the horizontal illustrated instruction panel, file, name and description fields and green upload action.",
       "published": "2014-06-01T16:06:10-07:00",
       "publishedUtc": "2014-06-01T23:06:10Z",
-      "videoDurationSeconds": 328
+      "videoDurationSeconds": 328,
+      "title": "Roblox How To Make A Game Pass",
+      "channel": "wesly martinez",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8&t=220s",
+      "sha256": "37c078a5a7fc5c4a4704a2672e8ff752f0801d9ec2bd9c31e33cafe09315f9f6",
+      "relatedFrames": [
+        "2014/develop/june-game-pass/20140601-game-pass-240s.png"
+      ]
     },
     {
       "file": "develop/game-pass/game-pass-storyboard-6.jpg",
@@ -3967,7 +3998,21 @@
       "role": "Owner Develop page with place list, left navigation and right-side ad.",
       "published": "2014-06-01T16:06:10-07:00",
       "publishedUtc": "2014-06-01T23:06:10Z",
-      "videoDurationSeconds": 328
+      "videoDurationSeconds": 328,
+      "title": "Roblox How To Make A Game Pass",
+      "channel": "wesly martinez",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8&t=264s",
+      "sha256": "e985cee3846873450f08b25d6f24db03afe8ad9577aa0ecde6014f1f3f4677d1",
+      "relatedFrames": [
+        "2014/develop/june-game-pass/20140601-game-pass-266s.png",
+        "2014/develop/june-game-pass/20140601-game-pass-270s.png",
+        "2014/develop/june-game-pass/20140601-game-pass-280s.png",
+        "2014/develop/june-game-pass/20140601-game-pass-286s.png",
+        "2014/develop/june-game-pass/20140601-game-pass-290s.png",
+        "2014/develop/june-game-pass/20140601-game-pass-296s.png",
+        "2014/develop/june-game-pass/20140601-game-pass-300s.png",
+        "2014/develop/june-game-pass/20140601-game-pass-302s.png"
+      ]
     },
     {
       "file": "develop/getting-started-video/getting-started-384s.png",
@@ -12502,6 +12547,421 @@
       "role": "The login form supplies a ReturnUrl field pointing to /My/Groups.aspx with no group ID.",
       "limits": "This captures the destination for a guest. It does not show where a member without a group landed.",
       "sha256": "2e56dd38aa1533aba8aeec484aa90506beb5a30b35c0d8b8349185b6b22c0f74"
+    },
+    {
+      "file": "develop/june-game-pass/20140601-game-pass-203s.png",
+      "originalFile": "EgpMrLm-ZP8-203.png",
+      "originalUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8&t=203s",
+      "title": "Roblox How To Make A Game Pass",
+      "channel": "wesly martinez",
+      "published": "2014-06-01T16:06:10-07:00",
+      "publishedUtc": "2014-06-01T23:06:10Z",
+      "frameSeconds": 203,
+      "videoDurationSeconds": 328,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "videoFormat": "136",
+      "streamSha256": "1fe213c070cad7e0fdedd50fce5f7f8e29f787e094064f73cef4b1521ec53480",
+      "viewer": "Signed-in desktop owner. The pass item lists June 1, 2014 as the creation date.",
+      "role": "The blank Game Pass form includes the illustrated steps, file chooser, Name, Description, Upload and a blue footer.",
+      "limits": "A crop omits the letterboxing, desktop controls and docked friend list. The entered prices and the pending thumbnail are specific to this pass.",
+      "crop": {
+        "left": 0,
+        "top": 51,
+        "width": 1270,
+        "height": 533
+      },
+      "sourceFrameSha256": "f8e99c47aa22866633d3ebe07ec9f8703e902effff7258538fba4c6f29a2fce8",
+      "width": 1270,
+      "height": 533,
+      "sha256": "7a241472e342186a56dfb5f627dbefc36a204cfa607f9368dd441348b8a5796e"
+    },
+    {
+      "file": "develop/june-game-pass/20140601-game-pass-240s.png",
+      "originalFile": "EgpMrLm-ZP8-240.png",
+      "originalUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8&t=240s",
+      "title": "Roblox How To Make A Game Pass",
+      "channel": "wesly martinez",
+      "published": "2014-06-01T16:06:10-07:00",
+      "publishedUtc": "2014-06-01T23:06:10Z",
+      "frameSeconds": 240,
+      "videoDurationSeconds": 328,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "videoFormat": "136",
+      "streamSha256": "1fe213c070cad7e0fdedd50fce5f7f8e29f787e094064f73cef4b1521ec53480",
+      "viewer": "Signed-in desktop owner. The pass item lists June 1, 2014 as the creation date.",
+      "role": "The Preview Your Game Pass step shows the pending image, Name, Place, Description, Confirm and Cancel.",
+      "limits": "A crop omits the letterboxing, desktop controls and docked friend list. The entered prices and the pending thumbnail are specific to this pass.",
+      "crop": {
+        "left": 0,
+        "top": 51,
+        "width": 1270,
+        "height": 533
+      },
+      "sourceFrameSha256": "06a0f9a715e072ba142fb93f11397aec1191f770db015fc4bb341dd9bb666af1",
+      "width": 1270,
+      "height": 533,
+      "sha256": "03b0eb72dcf2b68260fb332a403dd42210e1b2016cb9c1dc16971167cccdbd20"
+    },
+    {
+      "file": "develop/june-game-pass/20140601-game-pass-266s.png",
+      "originalFile": "EgpMrLm-ZP8-266.png",
+      "originalUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8&t=266s",
+      "title": "Roblox How To Make A Game Pass",
+      "channel": "wesly martinez",
+      "published": "2014-06-01T16:06:10-07:00",
+      "publishedUtc": "2014-06-01T23:06:10Z",
+      "frameSeconds": 266,
+      "videoDurationSeconds": 328,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "videoFormat": "136",
+      "streamSha256": "1fe213c070cad7e0fdedd50fce5f7f8e29f787e094064f73cef4b1521ec53480",
+      "viewer": "Signed-in desktop owner. The pass item lists June 1, 2014 as the creation date.",
+      "role": "The owner returns to Places under My Creations. Edit, Build, place status and gear menus are visible.",
+      "limits": "A crop omits the letterboxing, desktop controls and docked friend list. The entered prices and the pending thumbnail are specific to this pass.",
+      "crop": {
+        "left": 0,
+        "top": 51,
+        "width": 1270,
+        "height": 533
+      },
+      "sourceFrameSha256": "08863f46462730ca3f87f44743fc65e6e4763f977b61f56adab275e48da375d5",
+      "width": 1270,
+      "height": 533,
+      "sha256": "4e7051cd15f8845a9d9b245e6cdb79c8b5b871203de45f71ffdf6921626bc7d1"
+    },
+    {
+      "file": "develop/june-game-pass/20140601-game-pass-270s.png",
+      "originalFile": "EgpMrLm-ZP8-270.png",
+      "originalUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8&t=270s",
+      "title": "Roblox How To Make A Game Pass",
+      "channel": "wesly martinez",
+      "published": "2014-06-01T16:06:10-07:00",
+      "publishedUtc": "2014-06-01T23:06:10Z",
+      "frameSeconds": 270,
+      "videoDurationSeconds": 328,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "videoFormat": "136",
+      "streamSha256": "1fe213c070cad7e0fdedd50fce5f7f8e29f787e094064f73cef4b1521ec53480",
+      "viewer": "Signed-in desktop owner. The pass item lists June 1, 2014 as the creation date.",
+      "role": "The owner opens Games under My Creations. Each game row has a start place link and a gear menu.",
+      "limits": "A crop omits the letterboxing, desktop controls and docked friend list. The entered prices and the pending thumbnail are specific to this pass.",
+      "crop": {
+        "left": 0,
+        "top": 51,
+        "width": 1270,
+        "height": 533
+      },
+      "sourceFrameSha256": "de9485bd5d0ea1ca5a38b5e7626c71c92ccdad2493a0d574cfb7aa3d325321b6",
+      "width": 1270,
+      "height": 533,
+      "sha256": "58c5f83b0e73e5eddecd090b2bcd7ca5a657b9f198ba2ae68d13d28a5daadf4e"
+    },
+    {
+      "file": "develop/june-game-pass/20140601-game-pass-280s.png",
+      "originalFile": "EgpMrLm-ZP8-280.png",
+      "originalUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8&t=280s",
+      "title": "Roblox How To Make A Game Pass",
+      "channel": "wesly martinez",
+      "published": "2014-06-01T16:06:10-07:00",
+      "publishedUtc": "2014-06-01T23:06:10Z",
+      "frameSeconds": 280,
+      "videoDurationSeconds": 328,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "videoFormat": "136",
+      "streamSha256": "1fe213c070cad7e0fdedd50fce5f7f8e29f787e094064f73cef4b1521ec53480",
+      "viewer": "Signed-in desktop owner. The pass item lists June 1, 2014 as the creation date.",
+      "role": "The top of Game Pass Builder has an illustrated strip with six steps above Create a Game Pass.",
+      "limits": "A crop omits the letterboxing, desktop controls and docked friend list. The entered prices and the pending thumbnail are specific to this pass.",
+      "crop": {
+        "left": 0,
+        "top": 51,
+        "width": 1270,
+        "height": 533
+      },
+      "sourceFrameSha256": "d49921a6a9fe89e55a0ce56b3423485a19bfe579eb14f97cb3ff5fffec13b4b4",
+      "width": 1270,
+      "height": 533,
+      "sha256": "29c85458ea0463418035323689c6e7086d642209878fca9282c00f3539270d6c"
+    },
+    {
+      "file": "develop/june-game-pass/20140601-game-pass-286s.png",
+      "originalFile": "EgpMrLm-ZP8-286.png",
+      "originalUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8&t=286s",
+      "title": "Roblox How To Make A Game Pass",
+      "channel": "wesly martinez",
+      "published": "2014-06-01T16:06:10-07:00",
+      "publishedUtc": "2014-06-01T23:06:10Z",
+      "frameSeconds": 286,
+      "videoDurationSeconds": 328,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "videoFormat": "136",
+      "streamSha256": "1fe213c070cad7e0fdedd50fce5f7f8e29f787e094064f73cef4b1521ec53480",
+      "viewer": "Signed-in desktop owner. The pass item lists June 1, 2014 as the creation date.",
+      "role": "The new pass detail includes a pending thumbnail, creator, dates, related place, disabled purchase area and owner gear menu.",
+      "limits": "A crop omits the letterboxing, desktop controls and docked friend list. The entered prices and the pending thumbnail are specific to this pass.",
+      "crop": {
+        "left": 0,
+        "top": 51,
+        "width": 1270,
+        "height": 533
+      },
+      "sourceFrameSha256": "8f4c6fdc47d1050ec5ae672497bb7fcda5909ee5eecd68eabcac2386d2cf2e63",
+      "width": 1270,
+      "height": 533,
+      "sha256": "af014b266b150a39b2b358a105c12900333f453b417b5098298e737390532834"
+    },
+    {
+      "file": "develop/june-game-pass/20140601-game-pass-290s.png",
+      "originalFile": "EgpMrLm-ZP8-290.png",
+      "originalUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8&t=290s",
+      "title": "Roblox How To Make A Game Pass",
+      "channel": "wesly martinez",
+      "published": "2014-06-01T16:06:10-07:00",
+      "publishedUtc": "2014-06-01T23:06:10Z",
+      "frameSeconds": 290,
+      "videoDurationSeconds": 328,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "videoFormat": "136",
+      "streamSha256": "1fe213c070cad7e0fdedd50fce5f7f8e29f787e094064f73cef4b1521ec53480",
+      "viewer": "Signed-in desktop owner. The pass item lists June 1, 2014 as the creation date.",
+      "role": "The owner gear menu lists Delete from My Stuff, Configure this Game Pass and Advertise this Game Pass.",
+      "limits": "A crop omits the letterboxing, desktop controls and docked friend list. The entered prices and the pending thumbnail are specific to this pass.",
+      "crop": {
+        "left": 0,
+        "top": 51,
+        "width": 1270,
+        "height": 533
+      },
+      "sourceFrameSha256": "5f3f0ce6d65b9c1298b9f0298b954383ef84f528c4686f42aa10c901aed81fdc",
+      "width": 1270,
+      "height": 533,
+      "sha256": "c7d5b44437f748011f8959a58110b464d453be3153354d4811c0d37cd8365295"
+    },
+    {
+      "file": "develop/june-game-pass/20140601-game-pass-296s.png",
+      "originalFile": "EgpMrLm-ZP8-296.png",
+      "originalUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8&t=296s",
+      "title": "Roblox How To Make A Game Pass",
+      "channel": "wesly martinez",
+      "published": "2014-06-01T16:06:10-07:00",
+      "publishedUtc": "2014-06-01T23:06:10Z",
+      "frameSeconds": 296,
+      "videoDurationSeconds": 328,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "videoFormat": "136",
+      "streamSha256": "1fe213c070cad7e0fdedd50fce5f7f8e29f787e094064f73cef4b1521ec53480",
+      "viewer": "Signed-in desktop owner. The pass item lists June 1, 2014 as the creation date.",
+      "role": "Configure Game Pass begins with Back, Name, the pending image, Description and an upper Save and Cancel row.",
+      "limits": "A crop omits the letterboxing, desktop controls and docked friend list. The entered prices and the pending thumbnail are specific to this pass.",
+      "crop": {
+        "left": 0,
+        "top": 51,
+        "width": 1270,
+        "height": 533
+      },
+      "sourceFrameSha256": "df44966ee753dbea334edfd62841ded0d4fe74402c6cfe9ba8ce529bc203996d",
+      "width": 1270,
+      "height": 533,
+      "sha256": "8276a9dfbe6f795dbb734734ddff2469346a783c27a959d1ec55dac8d1466a53"
+    },
+    {
+      "file": "develop/june-game-pass/20140601-game-pass-300s.png",
+      "originalFile": "EgpMrLm-ZP8-300.png",
+      "originalUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8&t=300s",
+      "title": "Roblox How To Make A Game Pass",
+      "channel": "wesly martinez",
+      "published": "2014-06-01T16:06:10-07:00",
+      "publishedUtc": "2014-06-01T23:06:10Z",
+      "frameSeconds": 300,
+      "videoDurationSeconds": 328,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "videoFormat": "136",
+      "streamSha256": "1fe213c070cad7e0fdedd50fce5f7f8e29f787e094064f73cef4b1521ec53480",
+      "viewer": "Signed-in desktop owner. The pass item lists June 1, 2014 as the creation date.",
+      "role": "Sell this Item is selected. ROBUX is checked and the unchecked Tickets option has a disabled gray price field.",
+      "limits": "A crop omits the letterboxing, desktop controls and docked friend list. The entered prices and the pending thumbnail are specific to this pass.",
+      "crop": {
+        "left": 0,
+        "top": 51,
+        "width": 1270,
+        "height": 533
+      },
+      "sourceFrameSha256": "cf648e76ff5b10963a14ecee4f8ae77aafb8645b6ae0601e289d5086c58abd40",
+      "width": 1270,
+      "height": 533,
+      "sha256": "2dcb3d97baebb6407690167ff67d5a9cfc76d769ae14468fed76766a64c58170"
+    },
+    {
+      "file": "develop/june-game-pass/20140601-game-pass-302s.png",
+      "originalFile": "EgpMrLm-ZP8-302.png",
+      "originalUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8&t=302s",
+      "title": "Roblox How To Make A Game Pass",
+      "channel": "wesly martinez",
+      "published": "2014-06-01T16:06:10-07:00",
+      "publishedUtc": "2014-06-01T23:06:10Z",
+      "frameSeconds": 302,
+      "videoDurationSeconds": 328,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "videoFormat": "136",
+      "streamSha256": "1fe213c070cad7e0fdedd50fce5f7f8e29f787e094064f73cef4b1521ec53480",
+      "viewer": "Signed-in desktop owner. The pass item lists June 1, 2014 as the creation date.",
+      "role": "The pass has both currency boxes checked. Each column shows a price, marketplace fee and earnings. The comments section follows.",
+      "limits": "A crop omits the letterboxing, desktop controls and docked friend list. The entered prices and the pending thumbnail are specific to this pass.",
+      "crop": {
+        "left": 0,
+        "top": 51,
+        "width": 1270,
+        "height": 533
+      },
+      "sourceFrameSha256": "270c42ed59a4b4c897dd32eaa5fa43e9d56aac2dbdb8a4df7b72ee65513a5e4f",
+      "width": 1270,
+      "height": 533,
+      "sha256": "b4c82d862dfc0fdfb9933f2b2766d632b67913a7e33d50310726a0382275c33e"
+    },
+    {
+      "file": "develop/june-game-pass/20140601-game-pass-313s.png",
+      "originalFile": "EgpMrLm-ZP8-313.png",
+      "originalUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8&t=313s",
+      "title": "Roblox How To Make A Game Pass",
+      "channel": "wesly martinez",
+      "published": "2014-06-01T16:06:10-07:00",
+      "publishedUtc": "2014-06-01T23:06:10Z",
+      "frameSeconds": 313,
+      "videoDurationSeconds": 328,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "videoFormat": "136",
+      "streamSha256": "1fe213c070cad7e0fdedd50fce5f7f8e29f787e094064f73cef4b1521ec53480",
+      "viewer": "Signed-in desktop owner. The pass item lists June 1, 2014 as the creation date.",
+      "role": "The lower form shows Allow Comments, the genre grid, Version History, paging and a second Save and Cancel row with a Back link.",
+      "limits": "A crop omits the letterboxing, desktop controls and docked friend list. The entered prices and the pending thumbnail are specific to this pass.",
+      "crop": {
+        "left": 0,
+        "top": 51,
+        "width": 1270,
+        "height": 533
+      },
+      "sourceFrameSha256": "1583a5977d9ac006e36bb365d75bbfc8e0ced29e6e610c2996ba34ffbe460c25",
+      "width": 1270,
+      "height": 533,
+      "sha256": "05bda60c49ca3fb8e5f3b7a3a298490f15c0f05472b3ee755a078023f45e3038"
+    },
+    {
+      "file": "configure-place/universe-places/devforum-8304-place-game-tab.png",
+      "originalFile": "45beeaed83df1bb1f41b02a114842b552a295600.png",
+      "originalUrl": "https://devforum.roblox.com/t/8304/1",
+      "sourceUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/4/5/b/e/45beeaed83df1bb1f41b02a114842b552a295600.png",
+      "publishedUtc": "2014-08-26T11:53:28.000Z",
+      "postUpdatedUtc": "2024-11-05T00:18:06.303Z",
+      "postId": 90332,
+      "topicTitle": "Issues with the \"Games\" feature",
+      "role": "The Configure Place Game tab links to a game and shows two in-game permission boxes and a Save and Cancel row.",
+      "limits": "August 26 is later than the target June window. The post concerns a reported game association issue. The publication date refers to the post. Its current attachment comes from the migrated forum and may differ from the original upload.",
+      "width": 872,
+      "height": 523,
+      "sha256": "887340baa688079ea02f042eee1df1478862ba8bff37522fff42346d89e5d05b"
+    },
+    {
+      "file": "configure-place/universe-places/devforum-8304-second-place-game-tab.png",
+      "originalFile": "6d9d3ff3bb3b3c983245cb37a3a3389cdef4d75e.png",
+      "originalUrl": "https://devforum.roblox.com/t/8304/1",
+      "sourceUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/6/d/9/d/6d9d3ff3bb3b3c983245cb37a3a3389cdef4d75e.png",
+      "publishedUtc": "2014-08-26T11:53:28.000Z",
+      "postUpdatedUtc": "2024-11-05T00:18:06.303Z",
+      "postId": 90332,
+      "topicTitle": "Issues with the \"Games\" feature",
+      "role": "A second place has a different linked game on the Configure Place Game tab, with the same two in-game permissions.",
+      "limits": "August 26 is later than the target June window. The post concerns a reported game association issue. The publication date refers to the post. Its current attachment comes from the migrated forum and may differ from the original upload.",
+      "width": 835,
+      "height": 470,
+      "sha256": "00fb62a67fd0bda9b8e1b90dcac82ba14a579c8b87b0e562290be9d5a9293878"
+    },
+    {
+      "file": "configure-place/universe-places/devforum-8304-activate-place.png",
+      "originalFile": "2a9e360f7712991e67a4ff0a1ecff7a9f34ee81f.png",
+      "originalUrl": "https://devforum.roblox.com/t/8304/1",
+      "sourceUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/2/a/9/e/2a9e360f7712991e67a4ff0a1ecff7a9f34ee81f.png",
+      "publishedUtc": "2014-08-26T11:53:28.000Z",
+      "postUpdatedUtc": "2024-11-05T00:18:06.303Z",
+      "postId": 90332,
+      "topicTitle": "Issues with the \"Games\" feature",
+      "role": "The Activate Place warning says the place must be a Start Place before activation. The blue OK is the only visible action.",
+      "limits": "August 26 is later than the target June window. The post concerns a reported game association issue. The publication date refers to the post. Its current attachment comes from the migrated forum and may differ from the original upload.",
+      "width": 504,
+      "height": 313,
+      "sha256": "75fd2653a9227dcf0234d2c13061e4068da4a2061e4935bb3056fe85036c46cf"
+    },
+    {
+      "file": "configure-place/universe-places/devforum-8304-game-row.png",
+      "originalFile": "95f6ba4b33c722e035529bdc842e08257cb343e3.png",
+      "originalUrl": "https://devforum.roblox.com/t/8304/1",
+      "sourceUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/9/5/f/6/95f6ba4b33c722e035529bdc842e08257cb343e3.png",
+      "publishedUtc": "2014-08-26T11:53:28.000Z",
+      "postUpdatedUtc": "2024-11-05T00:18:06.303Z",
+      "postId": 90332,
+      "topicTitle": "Issues with the \"Games\" feature",
+      "role": "The game list row shows the game and its start place beside a gear dropdown.",
+      "limits": "August 26 is later than the target June window. The post concerns a reported game association issue. The publication date refers to the post. Its current attachment comes from the migrated forum and may differ from the original upload.",
+      "width": 733,
+      "height": 114,
+      "sha256": "8cb59897c343ee69d03ce5be709af940ddd0e4ce63fccff50afe4c98953704a4"
+    },
+    {
+      "file": "forums/reply-address/20140619-addpost-link.html",
+      "originalFile": "5821.json",
+      "originalUrl": "https://devforum.roblox.com/t/5821/1",
+      "sourceUrl": "https://devforum.roblox.com/t/5821.json",
+      "publishedUtc": "2014-06-19T11:08:24.000Z",
+      "postUpdatedUtc": "2015-10-25T20:40:18.982Z",
+      "postId": 61317,
+      "topicTitle": "[FORUM] Filtered subject breaks replies",
+      "method": "First line of the public post_stream.posts entry for post 1, cooked HTML, encoded as UTF-8.",
+      "role": "The author identifies the reply by its /Forum/AddPost.aspx?PostID=137442775&mode=flat address and reports a filtered subject problem.",
+      "limits": "A contemporary link to the reply page. It does not show the form, quoted post, Preview or buttons. Link attributes may come from later processing.",
+      "sha256": "4da5d14bec6e227bcd26d07e8c155fd410c96f6ab24b3cc2addc541dc36eef1b"
     }
   ],
   "notes": {

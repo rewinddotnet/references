@@ -1,0 +1,1637 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html dir="ltr" lang="en-US">
+<!--<![endif]-->
+<head>
+<script charset="utf-8" src="http://widgets.twimg.com/j/2/widget.js"></script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width" />
+<title>Dynamic Lighting and Shadows: The Voxel Solution  | Roblox Blog</title>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style.css" />
+<link rel="pingback" href="http://blog.roblox.com/xmlrpc.php" />
+<!--[if lt IE 9]>
+<script src="http://blog.roblox.com/wp-content/themes/twentyeleven/js/html5.js" type="text/javascript"></script>
+<![endif]-->
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Feed" href="http://blog.roblox.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Comments Feed" href="http://blog.roblox.com/comments/feed/" />
+
+			<script type="text/javascript">//<![CDATA[
+			// Google Analytics for WordPress by Yoast v4.2.8 | http://yoast.com/wordpress/google-analytics/
+			var _gaq = _gaq || [];
+			_gaq.push(['_setAccount', 'UA-486632-6']);
+							_gaq.push(['_trackPageview']);
+			(function () {
+				var ga = document.createElement('script');
+				ga.type = 'text/javascript';
+				ga.async = true;
+				ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+				var s = document.getElementsByTagName('script')[0];
+				s.parentNode.insertBefore(ga, s);
+			})();
+			//]]></script>
+			<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Dynamic Lighting and Shadows: The Voxel Solution Comments Feed" href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/feed/" />
+<link rel='stylesheet' id='roblox-tweet-picker-css'  href='http://blog.roblox.com/wp-content/plugins/roblox-tweet-picker/style.css?ver=3.3.1' type='text/css' media='all' />
+<link rel='stylesheet' id='slider-ui-css'  href='http://blog.roblox.com/wp-content/plugins/thethe-image-slider/style/css/thethe-image-slider.css?ver=3.3.1' type='text/css' media='screen' />
+<link rel='stylesheet' id='lightboxStyle-css'  href='http://blog.roblox.com/wp-content/plugins/lightbox-plus/css/shadowed/colorbox.css?ver=2.0.2' type='text/css' media='screen' />
+<script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.6.4/jquery.min.js?ver=1.6.4'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/waypoints.min.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/roblox-global.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/comment-reply.js?ver=20090102'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/thethe-image-slider/style/js/thethe-image-slider.js?ver=3.3.1'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://blog.roblox.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://blog.roblox.com/wp-includes/wlwmanifest.xml" /> 
+<link rel='prev' title='Using ROBLOX Models to Expedite Game Creation' href='http://blog.roblox.com/2013/02/using-roblox-models-to-expedite-game-creation/' />
+<meta name="generator" content="WordPress 3.3.1" />
+<link rel='shortlink' href='http://wp.me/pM5lQ-532' />
+
+<!-- All in One SEO Pack 1.6.15.3 by Michael Torbert of Semper Fi Web Design[491,561] -->
+<meta name="description" content="Graphics gurus Simon Kozlov and Arseny Kapoulkine have been hard at work prototyping a ROBLOX lighting system that uses voxels to create dynamic shadows and" />
+<meta name="keywords" content="dynamic lighting,graphics rendering,shadows,voxels,news" />
+<link rel="canonical" href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/" />
+<!-- /all in one seo pack -->
+<script charset="utf-8" type="text/javascript">var switchTo5x=true;</script><script charset="utf-8" type="text/javascript" src="http://w.sharethis.com/button/buttons.js"></script><script type="text/javascript">stLight.options({publisher:'2f124f11-5f14-44c5-84ad-6c6a11bec982'});var st_type='wordpress3.3.1';</script><link rel="stylesheet" type="text/css" href="http://blog.roblox.com/wp-content/plugins/social-media-widget/social_widget.css" />
+<style type="text/css">
+body.custom-background { background-color: #fff; }
+</style>
+<meta property="og:title" content="Dynamic Lighting and Shadows: The Voxel Solution" />
+<meta property="og:image" content="http://blog.roblox.com/wp-content/uploads/2013/02/lightdemo2cropped1-300x186.png" />
+<meta property="fb:app_id" content="138850326224710" />
+<meta property="og:description" content="Graphics gurus Simon Kozlov and Arseny Kapoulkine have been hard at work prototyping a ROBLOX lighting system that uses voxels to create dynamic shadows and lights that can be placed anywhere.  A constant challenge for us is improving the ROBLOX world..." />
+<!--[if lte IE 7]>
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style_ie7.css" />
+<![endif]-->
+</head>
+
+<!-- Makes the nav bar fixed when it reaches the top of the page -->
+<script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js'></script>
+<script type='text/javascript'>
+$(window).load(function(){
+    $(window).scroll(function(){
+        if($(window).scrollTop()>44){
+            $('#top_nav').css('position', 'fixed');
+            $('#top_nav').css('top', 0);
+        } else {
+            $('#top_nav').css('position', 'absolute');
+            $('#top_nav').css('top', 45);
+        }
+    });
+});
+</script>
+
+<!-- Hides thick header if javascript is disabled -->
+<noscript>
+  <style>
+  #header, .header_content {background:none;height:31px;}
+  #top_nav {position:fixed !important;top:0px;}
+  .big_logo {display:none;}
+  </style>
+</noscript>
+
+<body class="single single-post postid-19408 single-format-standard custom-background singular two-column right-sidebar">
+<header id="branding" role="banner">
+
+<div id="header">
+  <div class="header_content">
+    <a href="http://www.roblox.com" class="big_logo"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-big.png"/></a>
+    <div id="top_nav">
+      <div class="top_nav-content">
+        <a href="http://roblox.com/" style="float:left"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-small.png"/></a>
+    	<div id="menuMain">
+	  <nav id="access" role="navigation">
+	    <h3 class="assistive-text">Main menu</h3>
+	    	    <div class="skip-link"><a class="assistive-text" href="#content" title="Skip to primary content">Skip to primary content</a></div>
+	    <div class="skip-link"><a class="assistive-text" href="#secondary" title="Skip to secondary content">Skip to secondary content</a></div>
+	    	    <div class="menu-utilities-container"><ul id="menu-utilities" class="menu"><li id="menu-item-7056" class="active menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-7056"><a href="http://blog.roblox.com" >Blog</a></li>
+<li id="menu-item-6648" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6648"><a href="http://corp.roblox.com/" >About Us</a></li>
+<li id="menu-item-6649" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6649"><a href="http://corp.roblox.com/leadership" >Leadership</a></li>
+<li id="menu-item-6650" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6650"><a href="http://corp.roblox.com/jobs" >Jobs</a></li>
+<li id="menu-item-6509" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6509"><a href="http://corp.roblox.com/roblox-press" >Press</a></li>
+<li id="menu-item-8783" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8783"><a href="http://corp.roblox.com/contact-us" >Contact</a></li>
+</ul></div>	  </nav><!-- #access -->	
+	</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</header><!-- #branding -->
+
+<div id="page" class="hfeed">
+	<div id="main">
+		<div id="primary">
+			<div id="content" role="main">
+
+				
+					<nav id="nav-single">
+						<h3 class="assistive-text">Post navigation</h3>
+						<span class="nav-previous"><a href="http://blog.roblox.com/2013/02/using-roblox-models-to-expedite-game-creation/" rel="prev"><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Previous</a></span>
+						<span class="nav-next"></span>
+					</nav><!-- #nav-single -->
+
+					
+<article id="post-19408" class="post-19408 post type-post status-publish format-standard hentry category-news tag-dynamic-lighting tag-graphics-rendering tag-shadows tag-voxels">
+	<div class="article">
+		<header class="entry-header">
+			<h1 class="entry-title">Dynamic Lighting and Shadows: The Voxel Solution</h1>
+	
+						<div class="entry-meta">
+				<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/arsenyk/" title="View all posts by Arseny Kapoulkine" rel="author">Arseny Kapoulkine</a></span></span> - <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/" title="12:00 pm" rel="bookmark"><time class="entry-date" datetime="2013-02-07T12:00:09+00:00" pubdate>February 7, 2013</time></a>			</div><!-- .entry-meta -->
+					</header><!-- .entry-header -->
+	
+		<div class="entry-content">
+			<p><em>Graphics gurus Simon Kozlov and Arseny Kapoulkine have been hard at work prototyping a ROBLOX lighting system that uses voxels to create dynamic shadows and lights that can be placed anywhere. </em></p>
+<p>A constant challenge for us is improving the ROBLOX world while keeping it scalable&#8211;as much as we want ROBLOX to look and feel like a triple-A video game, we have to make sure a wide range of hardware can handle it. With that in mind, we&#8217;ve created a lighting and shadows prototype that not only drastically changes the look of our game, but can also run on a range of different machines. In order to create this new look, we&#8217;re developing a dynamic light and shadow engine where most of the heavy lifting is done on the CPU (instead of the graphics card) and we&#8217;re leveraging a voxel-based data structure to do it.</p>
+<p style="text-align: center;"><iframe src="http://www.youtube.com/embed/mcL0V9afUaM?rel=0" frameborder="0" width="530" height="350" allowfullscreen></iframe><a href="http://blog.roblox.com/wp-content/uploads/2013/02/lightdemo2cropped.png"><br />
+<span id="more-19408"></span></a></p>
+<h2>Using Voxels to Create Light</h2>
+<p>What is a voxel? A voxel is a volumetric pixel in three dimensional space&#8211;much how a regular pixel is a building point for a 2D image. We&#8217;re no strangers to voxels&#8211;we use them to represent our terrain. Now, voxels are the foundation to our new method of lighting and shadows. In this prototype, we are able to surround a character with up to two million voxels at a time&#8211;which can be split into a grand total of 64 chunks (which is a 32x32x32 box of voxels), each chunk containing just over 30,000 voxels. With our new lighting system, each of the chunks can light parts of a scene in a completely adjustable manner.</p>
+<p>Here&#8217;s how the new system works. Your character is surrounded with a voxel grid, which is a fixed radius invisibly placed around your character. This grid determines how light reacts as you move through 3D space, and it <em>moves with you</em>. The grid itself is quite sizeable; at 512 by 512 studs, it&#8217;s slightly larger than our famous Crossroads map. Everything within that grid will be fully lit and feature shadows. To do this, we&#8217;ve converted all parts and terrain into voxel data&#8211;making it easier for us to then compute the lighting of any given point based on that data.</p>
+<p>This will allow for some interesting use of light moving forward. Each voxel can have its own light value, meaning different sources of light can be strewn throughout any given map. Though this sounds great in theory, you have to remember that the more points of lights that are created, the more types of shadows will have to render in real time&#8211;meaning the more computing power it&#8217;s going to take to light your world realistically. Don&#8217;t worry, though, we came up with a solution.</p>
+<div id="attachment_19598" class="wp-caption aligncenter" style="width: 601px"><a href="http://blog.roblox.com/wp-content/uploads/2013/02/lightdemo4cropped.png"  rel="lightbox[19408]" title="Light"><img class="wp-image-19598" title="Light" src="http://blog.roblox.com/wp-content/uploads/2013/02/lightdemo4cropped.png" alt="" width="591" height="346" /></a><p class="wp-caption-text">Objects will become their own sources of light, realistically brightening environments in real time</p></div>
+<h2>The Batching Solution</h2>
+<p>Each lighting voxel has a size of four studs&#8211;which is the minimum size any object in ROBLOX has to be in order to generate a realistically dynamic shadow. We can use information from smaller parts (less than 4 x 4 x 4) to determine how dark or light a given voxel is&#8211;that way all elements, big and small, contribute to shadow intensity. Why four? We&#8217;d like to make them one stud, which would give us higher resolution shadows. But one-stud parts with dynamic shadows would increase the voxel volume in a way that most computers wouldn&#8217;t be able to handle.</p>
+<div id="attachment_19601" class="wp-caption alignright" style="width: 293px"><a href="http://blog.roblox.com/wp-content/uploads/2013/02/lightdemo3.png"  rel="lightbox[19408]" title="Light Demo "><img class="wp-image-19601" title="Light Demo " src="http://blog.roblox.com/wp-content/uploads/2013/02/lightdemo3.png" alt="" width="283" height="198" /></a><p class="wp-caption-text">Each &quot;light ball&quot; lights up different parts of a closed environment</p></div>
+<p>When your character moves around in ROBLOX, the lighting begins to shift based on your proximity to surrounding light sources. That&#8217;s why we&#8217;ve chosen to bundle the voxels into groups&#8211;we can dynamically change each groups&#8217; light settings to be different depending on the source of the light. If we were to attempt to do this without grouping the voxels together, it would simply take too much computational lifting to provide a stable gameplay experience. This is why we chunk together our voxel data and why the <em>size </em>of each chunk is so important&#8211;the chunks are just big enough to compute everything efficiently, while just small enough to recompute small changes in your virtual world when light sources or parts move. Now that we&#8217;re giving users the ability to add lights virtually anywhere, we had to develop a system where the light becomes dynamic.</p>
+<h2><strong>The Ever-Present Moving Parts Problem (And Our Solution) </strong></h2>
+<p>Since we&#8217;ve changed the way light and shadows move in ROBLOX, what does that mean for moving parts? Thanks to our featherweight and fast parts, we&#8217;ve managed to drastically lighten the computational load of say, a building exploding. But how does a change in lighting and shadows affect an exploding building?</p>
+<p style="text-align: left;">When a building explodes, parts fly out from the blast radius, and each of these parts belong to a different group of voxels. Our system works by focusing on updating just the voxels with parts that are moving&#8211;so even though a building is being destroyed, we like to think of it as being <em>updated; </em>changed from a solid form factor to a series of loose parts. By focusing on updating just moving parts that intersect with voxels, the shadows can update in real time, completely synchronized.</p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2013/02/lightdemo1.png"  rel="lightbox[19408]" title="Light Demo "><img class="aligncenter  wp-image-19657" title="Light Demo " src="http://blog.roblox.com/wp-content/uploads/2013/02/lightdemo1.png" alt="" width="614" height="379" /></a></p>
+<p style="text-align: left;">We&#8217;ve applied this mentality to the placement of lights as well. Because light sources can change the surrounding environment, every time you move a light, we update only the groups that are within proximity of it. This keeps computations low while allowing you to have complete creative freedom with light placement, and as many separate sources of light as you&#8217;d like.</p>
+<h2>The Future</h2>
+<p>We obviously can&#8217;t just <em>turn this on </em>(the interiors of all your virtual homes would go totally dark, for one thing), so we&#8217;re kicking around ideas as to how we&#8217;re going to introduce users to our new lighting system. It could be an opt-in sort of scenario, or a setting for your place that you could turn on and off. We&#8217;re working daily on ironing out the bugs and we&#8217;ll keep you posted as soon as this becomes an active part of ROBLOX.</p>
+
+
+			
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='Dynamic Lighting and Shadows: The Voxel Solution' st_url='http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='Dynamic Lighting and Shadows: The Voxel Solution @ROBLOX' st_url='http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='Dynamic Lighting and Shadows: The Voxel Solution' st_url='http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='Dynamic Lighting and Shadows: The Voxel Solution' st_url='http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/' displayText='share'></span>
+		</div>					</div><!-- .entry-content -->
+	
+		<footer class="entry-meta">
+			Posted in <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a> and tagged <a href="http://blog.roblox.com/tag/dynamic-lighting/" rel="tag">dynamic lighting</a>, <a href="http://blog.roblox.com/tag/graphics-rendering/" rel="tag">graphics rendering</a>, <a href="http://blog.roblox.com/tag/shadows/" rel="tag">shadows</a>, <a href="http://blog.roblox.com/tag/voxels/" rel="tag">voxels</a> by <a href="http://blog.roblox.com/author/arsenyk/">Arseny Kapoulkine</a>. Bookmark the <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/" title="Permalink to Dynamic Lighting and Shadows: The Voxel Solution" rel="bookmark">permalink</a>.				
+					</footer><!-- .entry-meta -->
+	</div><!-- .article-19408 -->
+</article><!-- #post-19408 -->
+
+						<div id="comments">
+	
+	
+			<h2 id="comments-title">
+			234 thoughts on &ldquo;<span>Dynamic Lighting and Shadows: The Voxel Solution</span>&rdquo;		</h2>
+
+				<nav id="comment-nav-above">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-2/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+		<ol class="commentlist">
+				<li class="comment even thread-even depth-1" id="li-comment-168072">
+		<article id="comment-168072" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Zarrebauk</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168072"><time pubdate datetime="2013-02-08T18:05:08+00:00">February 8, 2013 at 6:05 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Woah, impressive! Makes the game look so much better.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168072#respond' onclick='return addComment.moveForm("comment-168072", "168072", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-168070">
+		<article id="comment-168070" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ExBloxxer</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168070"><time pubdate datetime="2013-02-08T17:48:50+00:00">February 8, 2013 at 5:48 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Simon and Arseny great job on the lighting.  This is my all time favorite Roblox update yet.  There is one thing I&#8217;m concerned about though.  Does this have to do with graphics settings and will it change the performance?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168070#respond' onclick='return addComment.moveForm("comment-168070", "168070", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-168060">
+		<article id="comment-168060" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">pifer999</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168060"><time pubdate datetime="2013-02-08T17:13:26+00:00">February 8, 2013 at 5:13 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Awesome! I can&#8217;t wait till ROBLOX gets this update out if it does happen! Having the shadows would make a great haunted house or a cave for a game.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168060#respond' onclick='return addComment.moveForm("comment-168060", "168060", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-168059">
+		<article id="comment-168059" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">1121123</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168059"><time pubdate datetime="2013-02-08T17:12:47+00:00">February 8, 2013 at 5:12 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Yes! Finally the feature I&#8217;ve wanted on Roblox ever since I joined in 2008 is seeing the light of day! This is an update that I am actually EXTREMELY excited about! I can&#8217;t wait! :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168059#respond' onclick='return addComment.moveForm("comment-168059", "168059", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-168047">
+		<article id="comment-168047" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">roboslayer10</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168047"><time pubdate datetime="2013-02-08T16:38:43+00:00">February 8, 2013 at 4:38 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Finally. After so long of waiting and making fake dynamic lighting from scripts an GUI and magnitude. THANK YOU! Btw if you read this, please release the beta. Make updates on bug fixes as you go along. (I hate to reference it) mine craft for example, has lighting bug for stairs, but their fixing it along the way. Please release the dynamic lighting you guys are brilliant coders. Thanks!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168047#respond' onclick='return addComment.moveForm("comment-168047", "168047", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-168068">
+		<article id="comment-168068" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">ChronosGiegue</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168068"><time pubdate datetime="2013-02-08T17:48:05+00:00">February 8, 2013 at 5:48 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>How would this work with flames? And how would night time work? I really have been wanting a dynamic lighting system for a LONG time, and I was frustrated with ROBLOX because of the lack. Also, how would the voxels affect fog? How would they affect transparent objects? Would they shine through? Would they be amplified? Change color through colored transparent objects?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168068#respond' onclick='return addComment.moveForm("comment-168068", "168068", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-168045">
+		<article id="comment-168045" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">highLolman26</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168045"><time pubdate datetime="2013-02-08T16:28:17+00:00">February 8, 2013 at 4:28 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i cant wait for it!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168045#respond' onclick='return addComment.moveForm("comment-168045", "168045", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-168044">
+		<article id="comment-168044" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">RobloxBaseWarsFPS1</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168044"><time pubdate datetime="2013-02-08T16:22:50+00:00">February 8, 2013 at 4:22 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is going to be epic can&#8217;t wait!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168044#respond' onclick='return addComment.moveForm("comment-168044", "168044", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-168040">
+		<article id="comment-168040" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">TheCoolBob</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168040"><time pubdate datetime="2013-02-08T16:12:24+00:00">February 8, 2013 at 4:12 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Well this would be cool, you could have a very dark game, like night time, and light it with torches.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168040#respond' onclick='return addComment.moveForm("comment-168040", "168040", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-168038">
+		<article id="comment-168038" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">sazrocks</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168038"><time pubdate datetime="2013-02-08T16:02:04+00:00">February 8, 2013 at 4:02 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>THIS IS EPIC! I CANT WAIT!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168038#respond' onclick='return addComment.moveForm("comment-168038", "168038", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-168037">
+		<article id="comment-168037" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">jay</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168037"><time pubdate datetime="2013-02-08T16:01:07+00:00">February 8, 2013 at 4:01 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>seems pretty cool :P</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168037#respond' onclick='return addComment.moveForm("comment-168037", "168037", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-168033">
+		<article id="comment-168033" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">McSwifty</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168033"><time pubdate datetime="2013-02-08T15:43:16+00:00">February 8, 2013 at 3:43 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Looks great :)</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168033#respond' onclick='return addComment.moveForm("comment-168033", "168033", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-168031">
+		<article id="comment-168031" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ROBLOXGUY210248</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168031"><time pubdate datetime="2013-02-08T15:37:21+00:00">February 8, 2013 at 3:37 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Roblox.. Would it work for bricks that were already placed before the changes? </p>
+<p>For Example: like say if i made a building before the changes and then you changed the lighting and shadows. Would it Adjust to the new Changes not? </p>
+<p>Would all the Also would it work for every game including personal servers?</p>
+<p>P.S. The Solution is Great!!! Great Work.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168031#respond' onclick='return addComment.moveForm("comment-168031", "168031", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-168026">
+		<article id="comment-168026" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Multinacho8</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168026"><time pubdate datetime="2013-02-08T15:13:29+00:00">February 8, 2013 at 3:13 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I think this is a great idea! Finally Roblox is focusing on NBC options! And don&#8217;t worry. Like it said it&#8217;s gonna use voxels. Voxel shading takes less memory than the shading you see in High-end games. And if you READ the final part in the post it said that you will probably have an option to turn it ON or OFF :) So this update will be VERY useful for lots of games! :D<br />
+-Multinacho8/Nacio3</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168026#respond' onclick='return addComment.moveForm("comment-168026", "168026", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-168025">
+		<article id="comment-168025" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Ross</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168025"><time pubdate datetime="2013-02-08T15:11:33+00:00">February 8, 2013 at 3:11 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I think you should get these guys to run the entire site, they do so well and obviously listen to us.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168025#respond' onclick='return addComment.moveForm("comment-168025", "168025", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-168024">
+		<article id="comment-168024" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Bey</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168024"><time pubdate datetime="2013-02-08T15:10:30+00:00">February 8, 2013 at 3:10 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>MAN I BEEN WAITING FOR THIS AND ITS FINALLY TRUE!!! THANKS ROBLOX!!!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168024#respond' onclick='return addComment.moveForm("comment-168024", "168024", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-168023">
+		<article id="comment-168023" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">catboy676</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168023"><time pubdate datetime="2013-02-08T15:08:59+00:00">February 8, 2013 at 3:08 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>how long will it be until we get this update?<br />
+will it be anti-lag?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168023#respond' onclick='return addComment.moveForm("comment-168023", "168023", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-168021">
+		<article id="comment-168021" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">JAKKAT</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168021"><time pubdate datetime="2013-02-08T15:06:31+00:00">February 8, 2013 at 3:06 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Finally. Can&#8217;t wait to have an actual need for Flashlights. :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168021#respond' onclick='return addComment.moveForm("comment-168021", "168021", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-168019">
+		<article id="comment-168019" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">zxrecon360</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168019"><time pubdate datetime="2013-02-08T15:04:48+00:00">February 8, 2013 at 3:04 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>To get the dynamic light, would you need high Graphics to see it?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168019#respond' onclick='return addComment.moveForm("comment-168019", "168019", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-168018">
+		<article id="comment-168018" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">RubiksCubix</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168018"><time pubdate datetime="2013-02-08T15:03:33+00:00">February 8, 2013 at 3:03 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Excellent headway. I am excited to see this implemented.</p>
+<p>And yes, I opt in.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168018#respond' onclick='return addComment.moveForm("comment-168018", "168018", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-168016">
+		<article id="comment-168016" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Hmmm</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168016"><time pubdate datetime="2013-02-08T14:59:56+00:00">February 8, 2013 at 2:59 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Roblox is REALLY starting to have good updates now, I never thought I&#8217;d hear ANYONE say it.  I think it would be easier to contain a set of properties in the Lighting service, just because it fits there, I think.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168016#respond' onclick='return addComment.moveForm("comment-168016", "168016", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-168011">
+		<article id="comment-168011" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ClevelandBrowwn10</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168011"><time pubdate datetime="2013-02-08T14:49:26+00:00">February 8, 2013 at 2:49 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>If this is from a script I wounder if it is like:</p>
+<p>light = Game:GetService(‘Shaders’)<br />
+light:EmitLight(10,’Bright yellow’,true)<br />
+–EmitLight(Distance,BrickColor,ScreenFlare)<br />
+————Number,BrickColor,Bool————-</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168011#respond' onclick='return addComment.moveForm("comment-168011", "168011", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-168006">
+		<article id="comment-168006" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">himynamesbob</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168006"><time pubdate datetime="2013-02-08T14:35:35+00:00">February 8, 2013 at 2:35 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>So lights are only added by script?<br />
+If so what if you don&#8217;t know how to script?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168006#respond' onclick='return addComment.moveForm("comment-168006", "168006", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-168001">
+		<article id="comment-168001" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">lati0s</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168001"><time pubdate datetime="2013-02-08T14:20:04+00:00">February 8, 2013 at 2:20 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>ok, if this update is worth it, it will make me feel better about losing my old studio mode</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168001#respond' onclick='return addComment.moveForm("comment-168001", "168001", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-167999">
+		<article id="comment-167999" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ClevelandBrowwn10</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167999"><time pubdate datetime="2013-02-08T14:16:16+00:00">February 8, 2013 at 2:16 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>If this is from a script I wounder if it is like: </p>
+<p>light = Game:GetService(&#8216;Shaders&#8217;)<br />
+light:EmitLight(10,&#8217;Bright yellow&#8217;,true)<br />
+&#8211;EmitLight(Distance,BrickColor,ScreenFlare)<br />
+&#8212;&#8212;&#8212;&#8212;Number,BrickColor,Bool&#8212;&#8212;&#8212;&#8212;-</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167999#respond' onclick='return addComment.moveForm("comment-167999", "167999", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-168012">
+		<article id="comment-168012" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Tom</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168012"><time pubdate datetime="2013-02-08T14:51:26+00:00">February 8, 2013 at 2:51 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Your syntax is missing a position value&#8230; Besides, there&#8217;d probably be just light objects that have a Vector3 value indicating position, a number value that indicates light intensity, and a Color3 value that indicates the colour of the light. That would cover all of the properties of the light viewed in the preview images.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168012#respond' onclick='return addComment.moveForm("comment-168012", "168012", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-168036">
+		<article id="comment-168036" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">hiccup111</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168036"><time pubdate datetime="2013-02-08T15:51:22+00:00">February 8, 2013 at 3:51 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>could be an object like Explosion aswell, with position, radius, brightness, colour, On/Off.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168036#respond' onclick='return addComment.moveForm("comment-168036", "168036", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-168043">
+		<article id="comment-168043" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Anonymous</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168043"><time pubdate datetime="2013-02-08T16:21:29+00:00">February 8, 2013 at 4:21 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Will this be an update on Studio 2.0?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168043#respond' onclick='return addComment.moveForm("comment-168043", "168043", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-168056">
+		<article id="comment-168056" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Meep567</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-168056"><time pubdate datetime="2013-02-08T16:56:28+00:00">February 8, 2013 at 4:56 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Aren&#8217;t they gonna tell us how to do it??</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=168056#respond' onclick='return addComment.moveForm("comment-168056", "168056", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-167998">
+		<article id="comment-167998" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">pkjoris18</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167998"><time pubdate datetime="2013-02-08T14:12:41+00:00">February 8, 2013 at 2:12 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Hm, I&#8217;ve thought about this a year ago and I&#8217;m pleasured the staff finally focuses on the lightning.<br />
+Now I will soon have the possibility to create a game with realistic graphics, sounds, gameplay &amp; structure.</p>
+<p>Affortunatly, it should lag, if you see how advanced the lightning looks.<br />
+Moving parts should probably be dramaticly.<br />
+I suggest you&#8217;ll ad this in &#8220;Services&#8221;, like the teams, etc.<br />
+But still, great job already. Roblox finally focusing again on the whole community (Guests, NBC&#8217;ers, BC,ers&#8230;) and not only premium membership &#8220;specials&#8221;.<br />
+I feel you&#8217;re starting to think like us again, Roblox. Thank you.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167998#respond' onclick='return addComment.moveForm("comment-167998", "167998", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-167996">
+		<article id="comment-167996" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">OLDPASSAGE123</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167996"><time pubdate datetime="2013-02-08T14:00:06+00:00">February 8, 2013 at 2:00 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Sweeeeet&#8230;.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167996#respond' onclick='return addComment.moveForm("comment-167996", "167996", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-167995">
+		<article id="comment-167995" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">TheMetasponge64</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167995"><time pubdate datetime="2013-02-08T13:57:06+00:00">February 8, 2013 at 1:57 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>The only problem is when I&#8217;m making my game and sometimes the shadows poke through my pseudo-skybox. (A giant egg that looks like a skybox when inside it) so it makes it look very bad.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167995#respond' onclick='return addComment.moveForm("comment-167995", "167995", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-167990">
+		<article id="comment-167990" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Anvip01</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167990"><time pubdate datetime="2013-02-08T13:36:19+00:00">February 8, 2013 at 1:36 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This will be the best Roblox updates ever, you guys are genius</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167990#respond' onclick='return addComment.moveForm("comment-167990", "167990", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-167988">
+		<article id="comment-167988" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Joe</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167988"><time pubdate datetime="2013-02-08T13:35:00+00:00">February 8, 2013 at 1:35 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Finally, after years of waiting too!</p>
+<p>The only update on ROBLOX I&#8217;ve actually looked forward to.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167988#respond' onclick='return addComment.moveForm("comment-167988", "167988", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-167982">
+		<article id="comment-167982" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">DoctorKlump</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167982"><time pubdate datetime="2013-02-08T13:12:44+00:00">February 8, 2013 at 1:12 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Please leave all shadows even if the graphix are on 1! That would help users with lower grade computers play ROBLOX!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167982#respond' onclick='return addComment.moveForm("comment-167982", "167982", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-167980">
+		<article id="comment-167980" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">wickywave14</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167980"><time pubdate datetime="2013-02-08T13:07:23+00:00">February 8, 2013 at 1:07 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is amazing. This will make games more cooler.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167980#respond' onclick='return addComment.moveForm("comment-167980", "167980", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-167978">
+		<article id="comment-167978" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">SuperDarkMan12</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167978"><time pubdate datetime="2013-02-08T12:59:49+00:00">February 8, 2013 at 12:59 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I really can&#8217;t wait. This may be as big as when ROBLOX created moveable limbs for characters!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167978#respond' onclick='return addComment.moveForm("comment-167978", "167978", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-167977">
+		<article id="comment-167977" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">megakidmata</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167977"><time pubdate datetime="2013-02-08T12:54:14+00:00">February 8, 2013 at 12:54 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>that means people w/ problems w/ there graphics card will be totally ok! my computer alaways say&#8217;s &#8220;roblox requires a graphics card with 16 availible MB. your graphics card has 0MB&#8221; or something like that. with luck, i could get one of my friends to rejoin roblox!!! :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167977#respond' onclick='return addComment.moveForm("comment-167977", "167977", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-167971">
+		<article id="comment-167971" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Catzilla99</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167971"><time pubdate datetime="2013-02-08T12:31:00+00:00">February 8, 2013 at 12:31 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It&#8217;s coming closer and closer :D</p>
+<p>I think that the feature should first be BC-only featurefor a month or two, so we can get used to it iron out any bugs we find at their places before releasing it to the general public and making it available to all places. However, please make it a choice. Some people won&#8217;t know how to put in lights ( :C ), or else it&#8217;ll be the migration to studio 2013 all over again, and perhaps bigger.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167971#respond' onclick='return addComment.moveForm("comment-167971", "167971", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-167970">
+		<article id="comment-167970" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ThisIsNotMyRobloxNameHaHa</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167970"><time pubdate datetime="2013-02-08T12:19:58+00:00">February 8, 2013 at 12:19 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It will be a very good update for dark at night based games or a backstreet abandoned building.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167970#respond' onclick='return addComment.moveForm("comment-167970", "167970", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-167969">
+		<article id="comment-167969" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">CoD7BlackOps2</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167969"><time pubdate datetime="2013-02-08T12:16:17+00:00">February 8, 2013 at 12:16 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>My ROBLOX Studio 2013 just crashed because I removed someone off my best friends list, because he made a new account, so the old one was inactive.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167969#respond' onclick='return addComment.moveForm("comment-167969", "167969", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-167968">
+		<article id="comment-167968" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">100465</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167968"><time pubdate datetime="2013-02-08T12:15:18+00:00">February 8, 2013 at 12:15 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>How are you going to put this &#8220;Dynamic Lighting&#8221; with explosions that last for short period of time but high levels of light?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167968#respond' onclick='return addComment.moveForm("comment-167968", "167968", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-167963">
+		<article id="comment-167963" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">200zbuild</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167963"><time pubdate datetime="2013-02-08T12:10:52+00:00">February 8, 2013 at 12:10 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Finally, an interesting update. Okay ROBLOX, you&#8217;re actually listening to us now.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167963#respond' onclick='return addComment.moveForm("comment-167963", "167963", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-167962">
+		<article id="comment-167962" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Manadrain</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167962"><time pubdate datetime="2013-02-08T12:09:57+00:00">February 8, 2013 at 12:09 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Also, incase you see this, do so that you can place lights inside bricks. Imagine beeing able to make things like an UnAnchored lantern, swinging around with a light brick inside, casting different shadows as it moves, it would be epic!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167962#respond' onclick='return addComment.moveForm("comment-167962", "167962", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-167961">
+		<article id="comment-167961" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Manadrain</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167961"><time pubdate datetime="2013-02-08T12:05:35+00:00">February 8, 2013 at 12:05 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Finally! This is what I have been waiting for the most. As a result of this we can generally improve any game alot more, plus it will enable alot more types of games.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167961#respond' onclick='return addComment.moveForm("comment-167961", "167961", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-167960">
+		<article id="comment-167960" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">MilwaukeeBrewers</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167960"><time pubdate datetime="2013-02-08T12:04:42+00:00">February 8, 2013 at 12:04 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Awesome!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167960#respond' onclick='return addComment.moveForm("comment-167960", "167960", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-167956">
+		<article id="comment-167956" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Donald</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167956"><time pubdate datetime="2013-02-08T11:59:03+00:00">February 8, 2013 at 11:59 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>We need light culling as an option. It&#8217;s expensive, sure. but maybe apply it to a specific amount of lights based on distance from you, or based on level of importance set by the map maker.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167956#respond' onclick='return addComment.moveForm("comment-167956", "167956", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-167955">
+		<article id="comment-167955" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Daniel0717</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167955"><time pubdate datetime="2013-02-08T11:58:20+00:00">February 8, 2013 at 11:58 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Despite my dislike for the ROBLOX updates taking away the old classic ROBLOX feeling, this is one update i&#8217;m gonna be looking forward to.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167955#respond' onclick='return addComment.moveForm("comment-167955", "167955", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-167951">
+		<article id="comment-167951" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Pokita</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167951"><time pubdate datetime="2013-02-08T11:48:11+00:00">February 8, 2013 at 11:48 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Oh wow, this will be fantastic! A lot of people have been waiting for this and finally, it&#8217;s near.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167951#respond' onclick='return addComment.moveForm("comment-167951", "167951", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-167950">
+		<article id="comment-167950" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Eklant51</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167950"><time pubdate datetime="2013-02-08T11:43:19+00:00">February 8, 2013 at 11:43 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>If you guys pulls this off.<br />
+This will be Amazing.<br />
+But, wheres the in-game avatar change?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167950#respond' onclick='return addComment.moveForm("comment-167950", "167950", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-167948">
+		<article id="comment-167948" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Tester</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167948"><time pubdate datetime="2013-02-08T11:31:18+00:00">February 8, 2013 at 11:31 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Highly disagree with the removal of bevels and high definition material textures/reflection rendering, even if it would enable something like this.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167948#respond' onclick='return addComment.moveForm("comment-167948", "167948", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-167946">
+		<article id="comment-167946" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">toppytimtoe</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167946"><time pubdate datetime="2013-02-08T11:23:03+00:00">February 8, 2013 at 11:23 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I like it, it looks realistic but still simple.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167946#respond' onclick='return addComment.moveForm("comment-167946", "167946", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-167944">
+		<article id="comment-167944" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ZOMBIESLAYERbob</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167944"><time pubdate datetime="2013-02-08T11:15:27+00:00">February 8, 2013 at 11:15 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I can&#8217;t wait for this update! I&#8217;ve been waiting for something like this for a long time.</p>
+<p>Hopefully there&#8217;ll be lights that can be pointed in a single direction to use like spotlights and flashlights.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167944#respond' onclick='return addComment.moveForm("comment-167944", "167944", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-167941">
+		<article id="comment-167941" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">tonyo1</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167941"><time pubdate datetime="2013-02-08T10:49:21+00:00">February 8, 2013 at 10:49 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Yes, yes, yes, YES! This will be on of the best roblox updates EVER.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167941#respond' onclick='return addComment.moveForm("comment-167941", "167941", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-167940">
+		<article id="comment-167940" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Cazak99</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167940"><time pubdate datetime="2013-02-08T10:35:59+00:00">February 8, 2013 at 10:35 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I wanna this roblox because is soo cooooool</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167940#respond' onclick='return addComment.moveForm("comment-167940", "167940", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-167939">
+		<article id="comment-167939" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">StealthLava</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167939"><time pubdate datetime="2013-02-08T10:35:40+00:00">February 8, 2013 at 10:35 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>That sounds Great! =-D</p>
+<p>But the Chunk size would rebuild faster if it was 16x16x16. Some computers would lag more with larger chunks being updated. I know there would then be 128 chunks. But seeing how they all update independently. It cant hurt, can it?</p>
+<p>Or Maybe let the user define the lighting Chunk size in the settings?</p>
+<p>Good Luck &amp; keep up the Great work! :-D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167939#respond' onclick='return addComment.moveForm("comment-167939", "167939", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-167936">
+		<article id="comment-167936" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">dallaskleven</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167936"><time pubdate datetime="2013-02-08T10:20:05+00:00">February 8, 2013 at 10:20 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>OH MY GOD I LOVE IT! dynamic lighting! Hide and seek games, combat games, survival games, EVERY game will be enhanced ten fold! Stealth will have a whole new meaning, lights exist! shadows exist! Delving into darkness is literal, it is not numerical lighting unique to every character, it is literal lighting for the whole server!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167936#respond' onclick='return addComment.moveForm("comment-167936", "167936", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-167934">
+		<article id="comment-167934" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">GABEVORTEX</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167934"><time pubdate datetime="2013-02-08T10:14:53+00:00">February 8, 2013 at 10:14 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>WOW! nice going Robox.<br />
+But how do you have such fast computers to build on&#8230;<br />
+I got a new MacBook Pro and still lags. Roblox is the only thing downloaded.<br />
+Help?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167934#respond' onclick='return addComment.moveForm("comment-167934", "167934", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-167932">
+		<article id="comment-167932" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">monemakerman1235</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167932"><time pubdate datetime="2013-02-08T10:02:04+00:00">February 8, 2013 at 10:02 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I dont Really Find It Cool Aprt From the lighting But the shadow is okay but have so only urfreinds on the game can see ur shadow</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167932#respond' onclick='return addComment.moveForm("comment-167932", "167932", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-167931">
+		<article id="comment-167931" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Legojosh101</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167931"><time pubdate datetime="2013-02-08T10:00:33+00:00">February 8, 2013 at 10:00 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Looks brilliant, it would make more oppertunities for horror games</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167931#respond' onclick='return addComment.moveForm("comment-167931", "167931", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-167929">
+		<article id="comment-167929" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Raven98</span> on <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-3/#comment-167929"><time pubdate datetime="2013-02-08T09:56:03+00:00">February 8, 2013 at 9:56 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I pretty like this idea. It&#8217;s cool. Keep up the good work developers!!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/?replytocom=167929#respond' onclick='return addComment.moveForm("comment-167929", "167929", "respond", "19408")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+		</ol>
+
+				<nav id="comment-nav-below">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/comment-page-2/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+	
+											<div id="respond">
+				<h3 id="reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/#respond" style="display:none;">Cancel reply</a></small></h3>
+									<form action="http://blog.roblox.com/wp-comments-post.php" method="post" id="commentform">
+																										<p class="comment-form-author"><label for="author">Name</label> <input id="author" name="author" type="text" value="" size="30" /></p>
+
+
+
+
+<div class="captchaSizeDivLarge"><img id="si_image_com" class="si-captcha" src="http://blog.roblox.com/wp-content/plugins/si-captcha-for-wordpress/captcha/securimage_show.php?si_form_id=com&amp;prefix=pvkITga9GWQ8nr7m" width="175" height="60" alt="CAPTCHA Image" title="CAPTCHA Image" />
+    <input id="si_code_com" name="si_code_com" type="hidden"  value="pvkITga9GWQ8nr7m" />
+    <div id="si_refresh_com">
+<a href="#" rel="nofollow" title="Refresh Image" onclick="si_captcha_refresh('si_image_com','com','/wp-content/plugins/si-captcha-for-wordpress/captcha','http://blog.roblox.com/wp-content/plugins/si-captcha-for-wordpress/captcha/securimage_show.php?si_form_id=com&amp;prefix='); return false;">
+      <img class="captchaImgRefresh" src="http://blog.roblox.com/wp-content/plugins/si-captcha-for-wordpress/captcha/images/refresh.png" width="22" height="20" alt="Refresh Image" onclick="this.blur();" /></a>
+  </div>
+  </div>
+<br />
+<p><input id="captcha_code" name="captcha_code" type="text" size="6"  />
+<label id="captcha_code_label" for="captcha_code" >*Type the code. Lower-case letters are OK.</label><span class="required"></span>
+</p>												<p class="comment-form-comment"><label for="comment">Comment</label><textarea id="comment" name="comment" cols="45" rows="8" aria-required="true"></textarea></p>						<p class="form-allowed-tags">You may use these <abbr title="HyperText Markup Language">HTML</abbr> tags and attributes:  <code>&lt;a href=&quot;&quot; title=&quot;&quot;&gt; &lt;abbr title=&quot;&quot;&gt; &lt;acronym title=&quot;&quot;&gt; &lt;b&gt; &lt;blockquote cite=&quot;&quot;&gt; &lt;cite&gt; &lt;code&gt; &lt;del datetime=&quot;&quot;&gt; &lt;em&gt; &lt;i&gt; &lt;q cite=&quot;&quot;&gt; &lt;strike&gt; &lt;strong&gt; </code></p>						<p class="form-submit">
+							<input name="submit" type="submit" id="submit" value="Post Comment" />
+							<input type='hidden' name='comment_post_ID' value='19408' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+						</p>
+											</form>
+							</div><!-- #respond -->
+				<script type="text/javascript">
+		jQuery(document).ready(function () {
+			jQuery('#commentform').submit(function () {
+				_gaq.push(
+					['_setAccount', 'UA-486632-6'],
+					['_trackEvent', 'comment', 'submit']
+				);
+			});
+		});
+	</script>
+				
+
+</div><!-- #comments -->
+
+				
+			</div><!-- #content -->
+		</div><!-- #primary -->
+		<div id="secondary" class="widget-area" role="complementary">
+			<aside id="search-3" class="widget widget_search"><div class="aside widget_search"><h3 class="widget-title">Search</h3>	<form method="get" id="searchform" action="http://blog.roblox.com/">
+		<label for="s" class="assistive-text">Search</label>
+		<input type="text" class="field" name="s" id="s" placeholder="Search" />
+		<input type="submit" class="submit" name="submit" id="searchsubmit" value="Search" />
+	</form>
+</div></aside><aside id="social-widget-2" class="widget Social_Widget"><div class="aside Social_Widget"><h3 class="widget-title">Connect with ROBLOX</h3><div class="socialmedia-buttons smw_left"><a href="http://on.fb.me/Qep9Dq" rel="nofollow" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/facebook.png" alt=" Facebook" title=" Facebook" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://bit.ly/S2aR68" rel="nofollow" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/googleplus.png" alt=" Google+" title=" Google+" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://bit.ly/PS8gw8" rel="nofollow" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/twitter.png" alt=" Twitter" title=" Twitter" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://linkd.in/OXvYFa" rel="nofollow" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/linkedin.png" alt=" LinkedIn" title=" LinkedIn" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://bit.ly/UzrZFu" rel="nofollow" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/youtube.png" alt=" YouTube" title=" YouTube" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://blog.roblox.com/feed/" rel="nofollow" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/rss.png" alt=" RSS" title=" RSS" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a> </div></div></aside><aside id="advancedrecentposts-2" class="widget widget_advancedrecentposts"><div class="aside widget_advancedrecentposts"><h3 class="widget-title"><a href="http://blog.roblox.com/blog/">Recent Articles</a></h3><ul class="advanced-recent-posts"><li><span class="date"></span> <a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/" title="Dynamic Lighting and Shadows: The Voxel Solution " class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/02/lightdemo4cropped.png" title="Dynamic Lighting and Shadows: The Voxel Solution " class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/02/dynamic-lighting-and-shadows-the-voxel-solution/" title="Dynamic Lighting and Shadows: The Voxel Solution " >Dynamic Lighting and Shadows: The Voxel Solution </a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/02/using-roblox-models-to-expedite-game-creation/" title="Using ROBLOX Models to Expedite Game Creation " class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/02/ModelInsert.png" title="Using ROBLOX Models to Expedite Game Creation " class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/02/using-roblox-models-to-expedite-game-creation/" title="Using ROBLOX Models to Expedite Game Creation " >Using ROBLOX Models to Expedite Game Creation </a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/02/taking-the-democratization-of-game-development-to-new-heights/" title="Taking the Democratization of Game Development to New Heights" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/02/Game-Dev-for-All.jpg" title="Taking the Democratization of Game Development to New Heights" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/02/taking-the-democratization-of-game-development-to-new-heights/" title="Taking the Democratization of Game Development to New Heights" >Taking the Democratization of Game Development to New Heights</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/02/roblox-studio-2013-fixes-and-improvements-coming-soon/" title="ROBLOX Studio 2013 Fixes and Improvements Coming Soon" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/02/SFOTH1-300x221.png" title="ROBLOX Studio 2013 Fixes and Improvements Coming Soon" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/02/roblox-studio-2013-fixes-and-improvements-coming-soon/" title="ROBLOX Studio 2013 Fixes and Improvements Coming Soon" >ROBLOX Studio 2013 Fixes and Improvements Coming Soon</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/02/weekly-roblox-roundup-february-3-2013/" title="Weekly ROBLOX Roundup: February 3, 2013" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/01/Weekly-ROBLOX-Roundup-V2.jpg" title="Weekly ROBLOX Roundup: February 3, 2013" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/02/weekly-roblox-roundup-february-3-2013/" title="Weekly ROBLOX Roundup: February 3, 2013" >Weekly ROBLOX Roundup: February 3, 2013</a></li></ul></div></aside><aside id="text-5" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><h2> <a href="http://blog.roblox.com/blog-mailing-list-signup-form/" ><img src="http://blog.roblox.com/wp-content/uploads/2012/07/Blog-Subscription.jpg" width="240" height="75"></a> </h2></div>
+		</div></aside><aside id="roblox_tweets" class="widget widget_text">
+	<div class="aside widget_text">	<h3 class="widget-title"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/icon-twitter.png"> Twitter</h3>
+			<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" data-cards="hidden"><p>In this edition of Spotlight, we talk with D4rk886 about Base Wars: The Land, and much more. <a href="http://t.co/hgN46raJ" title="http://ow.ly/hfkFS">ow.ly/hfkFS</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=Shedletsky"><img src="https://si0.twimg.com/profile_images/947945684/184_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=Shedletsky">Shedletsky</a>
+ <blockquote class="twitter-tweet" data-cards="hidden"><p>The entire company is going to Tahoe this weekend to celebrate hitting 100,000 concurrent players. But now we're at 140,000.		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=VideoGamesFacts"><img src="https://si0.twimg.com/profile_images/2996734530/fe7f999a4c4d60c5a238f75f0f8ef200_normal.jpeg" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=VideoGamesFacts">VideoGamesFacts</a>
+ <blockquote class="twitter-tweet" data-cards="hidden"><p>In 2012, users played Roblox for 176,000,000 hours. Have you played it?		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=massively"><img src="https://si0.twimg.com/profile_images/1115473487/m_tv_logo_normal.jpg" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=massively">massively</a>
+ <blockquote class="twitter-tweet tw-hide-media"><p>Roblox CEO David Baszucki talks mobile app, plans for the future: <a href="http://t.co/dcLAF0ly" title="http://ow.ly/glJUi">ow.ly/glJUi</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet tw-hide-media"><p>Featherweight parts: the path to 1 million parts in one ROBLOX world. <a href="http://t.co/IhMikNas" title="http://ow.ly/giLY2">ow.ly/giLY2</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+</div></aside>
+<aside id="categories-3" class="widget widget_categories"><div class="aside widget_categories"><h3 class="widget-title">Categories</h3>		<ul>
+	<li class="cat-item cat-item-28"><a href="http://blog.roblox.com/category/announcements/" title="View all posts filed under Announcements">Announcements</a>
+</li>
+	<li class="cat-item cat-item-2"><a href="http://blog.roblox.com/category/news/tales-from-the-pixel-mines/" title="Discussion of technical issues related to the development of Roblox">Bits and Bytes</a>
+</li>
+	<li class="cat-item cat-item-8"><a href="http://blog.roblox.com/category/news/contests/" title="Announcements, updates, and results of official ROBLOX contests.">Contests</a>
+</li>
+	<li class="cat-item cat-item-5"><a href="http://blog.roblox.com/category/news/deep-alpha/" title="Discussion of features so new they haven&#039;t even made it to alpha status">Deep Alpha</a>
+</li>
+	<li class="cat-item cat-item-3"><a href="http://blog.roblox.com/category/news/design-docs/" title="Discussion relating to Roblox design decisions">Design Docs</a>
+</li>
+	<li class="cat-item cat-item-35"><a href="http://blog.roblox.com/category/education/" title="View all posts filed under Education">Education</a>
+</li>
+	<li class="cat-item cat-item-36"><a href="http://blog.roblox.com/category/gaming/" title="View all posts filed under Gaming">Gaming</a>
+</li>
+	<li class="cat-item cat-item-1"><a href="http://blog.roblox.com/category/news/" title="General Roblox news">News</a>
+</li>
+	<li class="cat-item cat-item-4"><a href="http://blog.roblox.com/category/news/release-notes/" title="Find out what is new in the current release of Roblox">Release Notes</a>
+</li>
+	<li class="cat-item cat-item-6"><a href="http://blog.roblox.com/category/news/reports-from-robloxia/" title="Articles about our players and staff members.">Reports From Robloxia</a>
+</li>
+	<li class="cat-item cat-item-33"><a href="http://blog.roblox.com/category/news/reviews/" title="View all posts filed under Reviews">Reviews</a>
+</li>
+	<li class="cat-item cat-item-34"><a href="http://blog.roblox.com/category/tech/" title="View all posts filed under Tech">Tech</a>
+</li>
+	<li class="cat-item cat-item-14"><a href="http://blog.roblox.com/category/news/tutorials/" title="Videos and articles about how to do almost everything on ROBLOX.">Tutorials</a>
+</li>
+	<li class="cat-item cat-item-21"><a href="http://blog.roblox.com/category/uncategorized/" title="View all posts filed under Uncategorized">Uncategorized</a>
+</li>
+		</ul>
+</div></aside><aside id="linkcat-9" class="widget widget_links"><div class="aside widget_links"><h3 class="widget-title">ROBLOX</h3>
+	<ul class='xoxo blogroll'>
+<li><a href="http://wiki.roblox.com" title="Articles for Lua scripting and building in ROBLOX Studio." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com']);">Building/Scripting Wiki</a></li>
+<li><a href="http://www.facebook.com/roblox" rel="me" title="ROBLOX Facebook Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.facebook.com/roblox']);">Facebook</a></li>
+<li><a href="http://www.roblox.com/Parents.aspx" rel="me" title="The Parent&#8217;s section of the ROBLOX website." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.roblox.com/Parents.aspx']);">Parents</a></li>
+<li><a href="http://wiki.roblox.com/index.php/Change_Log" rel="me" title="A list of changes in each update of ROBLOX." target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com/index.php/Change_Log']);">Product Change Log</a></li>
+<li><a href="http://blog.roblox.com/?feed=rss" rel="me" title="RSS feed of this blog.">RSS Feed</a></li>
+<li><a href="http://www.twitter.com/roblox" rel="me" title="ROBLOX Twitter Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.twitter.com/roblox']);">Twitter</a></li>
+<li><a href="http://community.roblox.com/wallpapers" title="ROBLOX wallpapers for your computer desktop." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://community.roblox.com/wallpapers']);">Wallpapers</a></li>
+<li><a href="http://www.youtube.com/roblox" rel="me" title="ROBLOX YouTube Channel" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.youtube.com/roblox']);">YouTube</a></li>
+
+	</ul>
+</div></aside>
+<aside id="archives-3" class="widget widget_archive"><div class="aside widget_archive"><h3 class="widget-title">Archives</h3>		<select name="archive-dropdown" onchange='document.location.href=this.options[this.selectedIndex].value;'> <option value="">Select Month</option> 	<option value='http://blog.roblox.com/2013/02/'> February 2013 </option>
+	<option value='http://blog.roblox.com/2013/01/'> January 2013 </option>
+	<option value='http://blog.roblox.com/2012/12/'> December 2012 </option>
+	<option value='http://blog.roblox.com/2012/11/'> November 2012 </option>
+	<option value='http://blog.roblox.com/2012/10/'> October 2012 </option>
+	<option value='http://blog.roblox.com/2012/09/'> September 2012 </option>
+	<option value='http://blog.roblox.com/2012/08/'> August 2012 </option>
+	<option value='http://blog.roblox.com/2012/07/'> July 2012 </option>
+	<option value='http://blog.roblox.com/2012/06/'> June 2012 </option>
+	<option value='http://blog.roblox.com/2012/05/'> May 2012 </option>
+	<option value='http://blog.roblox.com/2012/04/'> April 2012 </option>
+	<option value='http://blog.roblox.com/2012/03/'> March 2012 </option>
+	<option value='http://blog.roblox.com/2012/02/'> February 2012 </option>
+	<option value='http://blog.roblox.com/2012/01/'> January 2012 </option>
+	<option value='http://blog.roblox.com/2011/12/'> December 2011 </option>
+	<option value='http://blog.roblox.com/2011/11/'> November 2011 </option>
+	<option value='http://blog.roblox.com/2011/10/'> October 2011 </option>
+	<option value='http://blog.roblox.com/2011/09/'> September 2011 </option>
+	<option value='http://blog.roblox.com/2011/08/'> August 2011 </option>
+	<option value='http://blog.roblox.com/2011/07/'> July 2011 </option>
+	<option value='http://blog.roblox.com/2011/06/'> June 2011 </option>
+	<option value='http://blog.roblox.com/2011/05/'> May 2011 </option>
+	<option value='http://blog.roblox.com/2011/04/'> April 2011 </option>
+	<option value='http://blog.roblox.com/2011/03/'> March 2011 </option>
+	<option value='http://blog.roblox.com/2011/02/'> February 2011 </option>
+	<option value='http://blog.roblox.com/2011/01/'> January 2011 </option>
+	<option value='http://blog.roblox.com/2010/12/'> December 2010 </option>
+	<option value='http://blog.roblox.com/2010/11/'> November 2010 </option>
+	<option value='http://blog.roblox.com/2010/10/'> October 2010 </option>
+	<option value='http://blog.roblox.com/2010/09/'> September 2010 </option>
+	<option value='http://blog.roblox.com/2010/08/'> August 2010 </option>
+	<option value='http://blog.roblox.com/2010/07/'> July 2010 </option>
+	<option value='http://blog.roblox.com/2010/06/'> June 2010 </option>
+	<option value='http://blog.roblox.com/2010/05/'> May 2010 </option>
+	<option value='http://blog.roblox.com/2010/04/'> April 2010 </option>
+	<option value='http://blog.roblox.com/2010/03/'> March 2010 </option>
+	<option value='http://blog.roblox.com/2010/02/'> February 2010 </option>
+	<option value='http://blog.roblox.com/2010/01/'> January 2010 </option>
+	<option value='http://blog.roblox.com/2009/12/'> December 2009 </option>
+	<option value='http://blog.roblox.com/2009/11/'> November 2009 </option>
+	<option value='http://blog.roblox.com/2009/10/'> October 2009 </option>
+	<option value='http://blog.roblox.com/2009/09/'> September 2009 </option>
+	<option value='http://blog.roblox.com/2009/08/'> August 2009 </option>
+	<option value='http://blog.roblox.com/2009/07/'> July 2009 </option>
+	<option value='http://blog.roblox.com/2009/06/'> June 2009 </option>
+	<option value='http://blog.roblox.com/2009/05/'> May 2009 </option>
+	<option value='http://blog.roblox.com/2009/04/'> April 2009 </option>
+	<option value='http://blog.roblox.com/2009/03/'> March 2009 </option>
+	<option value='http://blog.roblox.com/2009/02/'> February 2009 </option>
+	<option value='http://blog.roblox.com/2009/01/'> January 2009 </option>
+	<option value='http://blog.roblox.com/2008/12/'> December 2008 </option>
+	<option value='http://blog.roblox.com/2008/11/'> November 2008 </option>
+	<option value='http://blog.roblox.com/2008/10/'> October 2008 </option>
+	<option value='http://blog.roblox.com/2008/09/'> September 2008 </option>
+	<option value='http://blog.roblox.com/2008/08/'> August 2008 </option>
+	<option value='http://blog.roblox.com/2008/07/'> July 2008 </option>
+	<option value='http://blog.roblox.com/2008/06/'> June 2008 </option>
+	<option value='http://blog.roblox.com/2008/05/'> May 2008 </option>
+	<option value='http://blog.roblox.com/2008/04/'> April 2008 </option>
+	<option value='http://blog.roblox.com/2008/03/'> March 2008 </option>
+	<option value='http://blog.roblox.com/2008/02/'> February 2008 </option>
+	<option value='http://blog.roblox.com/2008/01/'> January 2008 </option>
+	<option value='http://blog.roblox.com/2007/12/'> December 2007 </option>
+	<option value='http://blog.roblox.com/2007/11/'> November 2007 </option>
+	<option value='http://blog.roblox.com/2007/10/'> October 2007 </option>
+	<option value='http://blog.roblox.com/2007/09/'> September 2007 </option>
+	<option value='http://blog.roblox.com/2007/08/'> August 2007 </option>
+	<option value='http://blog.roblox.com/2007/07/'> July 2007 </option>
+	<option value='http://blog.roblox.com/2007/06/'> June 2007 </option>
+	<option value='http://blog.roblox.com/2007/05/'> May 2007 </option>
+	<option value='http://blog.roblox.com/2007/04/'> April 2007 </option>
+	<option value='http://blog.roblox.com/2007/03/'> March 2007 </option>
+	<option value='http://blog.roblox.com/2007/02/'> February 2007 </option>
+	<option value='http://blog.roblox.com/2007/01/'> January 2007 </option>
+	<option value='http://blog.roblox.com/2006/12/'> December 2006 </option>
+ </select>
+</div></aside>		</div><!-- #secondary .widget-area -->
+		<div class="clearBreak"></div>
+	</div><!-- #main -->
+	<div class="clearBreak"></div>
+</div><!-- #page -->
+	<footer id="colophon" role="contentinfo">
+		<div id="bottomFooter">
+			<div class="inner">
+				
+				
+<div id="supplementary" class="two">
+		<div id="first" class="widget-area" role="complementary">
+		<aside id="text-8" class="widget widget_text">			<div class="textwidget"><p class="logo">
+    	<a href="http://roblox.com">
+      	<span style="font-weight:900;">ROBLOX</span>
+        <span style="font-family:Arial, Helvetica, sans-serif">.com</span>
+      </a>
+    </p></div>
+		</aside>	</div><!-- #first .widget-area -->
+	
+		<div id="second" class="widget-area" role="complementary">
+		<aside id="nav_menu-3" class="widget widget_nav_menu"><div class="menu-main-footer-container"><ul id="menu-main-footer" class="menu"><li id="menu-item-6513" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6513"><a href="http://blog.roblox.com" >Blog Home</a></li>
+<li id="menu-item-8138" class="copyright menu-item menu-item-type-custom menu-item-object-custom menu-item-8138"><a href="#">©2012 ROBLOX Corporation</a></li>
+</ul></div></aside>	</div><!-- #second .widget-area -->
+	
+	</div><!-- #supplementary -->	
+				<div id="site-generator">
+										
+				</div>
+			</div>
+		</div>
+	</footer><!-- #colophon -->
+
+
+<!-- Lightbox Plus v2.3 - 2011.08.11 - Message: 0-->
+<script type="text/javascript">
+jQuery(document).ready(function($){
+  $("a[rel*=lightbox]").colorbox({opacity:0.8});
+});
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/si-captcha-for-wordpress/captcha/si_captcha.js?ver=1.0'></script>
+<script type="text/javascript">
+//<![CDATA[
+var si_captcha_styles = "\
+<!-- begin SI CAPTCHA Anti-Spam - comment form style -->\
+<style type='text/css'>\
+div#captchaImgDiv { display:block; }\
+.captchaSizeDivSmall { width:175px; height:45px; padding-top:10px; }\
+.captchaSizeDivLarge { width:250px; height:60px; padding-top:10px; }\
+img#si_image_com,#si_image_reg,#si_image_log,#si_image_side_login { border-style:none; margin:0; padding-right:5px; float:left; }\
+.captchaImgRefresh { border-style:none; margin:0; vertical-align:bottom; }\
+div#captchaInputDiv { display:block; padding-top:15px; padding-bottom:5px; }\
+label#captcha_code_label { margin:0; }\
+input#captcha_code { width:65px; }\
+</style>\
+<!-- end SI CAPTCHA Anti-Spam - comment form style -->\
+";
+jQuery(document).ready(function($) {
+$('head').append(si_captcha_styles);
+});
+//]]>
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/lightbox-plus/js/jquery.colorbox-min.js?ver=1.3.17.2'></script>
+<!--stats_footer_test--><script src="http://stats.wordpress.com/e-201306.js" type="text/javascript"></script>
+<script type="text/javascript">
+st_go({blog:'11460318',v:'ext',post:'19408'});
+var load_cmc = function(){linktracker_init(11460318,19408,2);};
+if ( typeof addLoadEvent != 'undefined' ) addLoadEvent(load_cmc);
+else load_cmc();
+</script>
+
+</body>
+</html>

@@ -17709,6 +17709,36 @@
       "role": "Stylesheet linked by the Spring 2013 Studio and Change Log pages in MonoBook.",
       "sha256": "5221dafc458c3df167aa0d98dd0bf09ee9206a0924ea33dbf639bc553ec94ad9",
       "linkedFrom": "wiki/studio-20130530012553.html"
+    },
+    {
+      "file": "spring/corp/roblox-character-knight.html",
+      "originalFile": "roblox-character-knight-20121018011258.source.html",
+      "originalUrl": "http://corp.roblox.com:80/roblox-press/information-assets/roblox-character-knight",
+      "capture": "20121018011258",
+      "archiveUrl": "https://web.archive.org/web/20121018011258id_/http://corp.roblox.com:80/roblox-press/information-assets/roblox-character-knight",
+      "role": "Corporate press attachment linked from both Information/Assets and the ROBLOX Press Kit. October 2012 donor.",
+      "sha256": "2ca2c4380c79a646071b74c467b69a19ebab387151c6514c9ce9f8705eddf9a8",
+      "linkedFrom": "spring/corp/information-assets.html"
+    },
+    {
+      "file": "spring/corp/roblox-circle-logo-2.html",
+      "originalFile": "roblox-circle-logo-2-20121019022630.source.html",
+      "originalUrl": "http://corp.roblox.com:80/roblox-press/information-assets/roblox-circle-logo-2",
+      "capture": "20121019022630",
+      "archiveUrl": "https://web.archive.org/web/20121019022630id_/http://corp.roblox.com:80/roblox-press/information-assets/roblox-circle-logo-2",
+      "role": "Corporate press attachment linked from both Information/Assets and the ROBLOX Press Kit. October 2012 donor.",
+      "sha256": "5a64cb8d225f02f79e88ec23296dd83a7c97bf2b4960039ad0f77be18eecaddb",
+      "linkedFrom": "spring/corp/information-assets.html"
+    },
+    {
+      "file": "spring/corp/roblox-logo.html",
+      "originalFile": "roblox-logo-20121018201646.source.html",
+      "originalUrl": "http://corp.roblox.com:80/roblox-press/information-assets/roblox-logo",
+      "capture": "20121018201646",
+      "archiveUrl": "https://web.archive.org/web/20121018201646id_/http://corp.roblox.com:80/roblox-press/information-assets/roblox-logo",
+      "role": "Corporate press attachment linked from both Information/Assets and the ROBLOX Press Kit. October 2012 donor.",
+      "sha256": "c2fc1de55a3332cee541b9b1b1a34dbdb1e142ac8a85d5176b7c047e728f1350",
+      "linkedFrom": "spring/corp/information-assets.html"
     }
   ],
   "notes": {
@@ -17909,7 +17939,7 @@
     "spring/gamecard": "The June 2012 signed-in form and October 2012 signed-out page are older donors. The February 22 Builders Club page and the May 8 announcement link to the singular address. The May article identifies 14 retailers and 13 distinct items. It does not establish the complete redemption page layout or its thumbnail bytes. See shared/donors/gamecards-modern for the contemporary replacements.",
     "duplicates/spring/blog/media/Dynamic-Lighting-Explorer.jpg": "{\"file\":\"../2015/blog/media/8993455a5fe916ae9bee.jpg\",\"originalUrl\":\"http://blog.roblox.com/wp-content/uploads/2013/05/Dynamic-Lighting-Explorer.jpg\",\"capture\":\"20131015154611\",\"archiveUrl\":\"https://web.archive.org/web/20131015154611id_/http://blog.roblox.com/wp-content/uploads/2013/05/Dynamic-Lighting-Explorer.jpg\",\"role\":\"Image linked directly from a May 2013 blog article. The timestamp identifies the preserved image response.\",\"sha256\":\"8993455a5fe916ae9bee92e4613d8919dbc3a83402bffe9172d19c97bd4d7f66\",\"linkedFrom\":\"spring/blog/2013-05-lights-on-dynamic-lighting-and-shadows-are-here.html\"}",
     "spring/blog/may-2013-feed": "The ten items in spring/blog/feed-2013-05-17.xml have corresponding HTML sources. The feed and category page establish the issue dates, while the HTML captures establish the page layout. Later WordPress copies in spring/blog/media-sources identify images missing at their 2013 URLs.",
-    "spring/corp/press-attachments": "The four attachment pages establish the gallery navigation and original image URLs. Only the archived 300-pixel versions are available locally. The 2013 Fact Sheet linked from the gallery remains unverified.",
+    "spring/corp/press-attachments": "All seven Information/Assets attachment pages are preserved, including the October 2012 Knight, Circle Logo and wordmark donors. The two full logos are indexed under 2014/corp/media or its duplicate notes. Several photographs are available only at preview size. The 2013 Fact Sheet remains unverified.",
     "spring/frame-evidence": "Original filenames are retained. The role of each reviewed frame describes the visible state. Screen text, visible dates and application context take precedence over candidate filenames. A desktop clock or content date may differ from the capture date.",
     "duplicates/spring/blog/media/blog-2017-02-BehindTheBlox2.png": "{\"file\":\"spring/blog/media/blog-2013-02-BehindTheBlox.png\",\"originalUrl\":\"https://blog.roblox.com/wp-content/uploads/2017/02/BehindTheBlox2.png\",\"capture\":\"20220910124641\",\"archiveUrl\":\"https://web.archive.org/web/20220910124641id_/https://blog.roblox.com/wp-content/uploads/2017/02/BehindTheBlox2.png\",\"role\":\"Later image donor from the February 2017 WordPress directory. Filename, subject and proportions agree with the original article. The 2013 response bytes remain unverified.\",\"sha256\":\"edc4cd95b3a10fce07f15c989982d8bbd894d884675abb9a55cb24cb737bda7f\",\"linkedFrom\":\"spring/blog/2013-02-roblox-users-part-of-our-development-team.html\"}",
     "duplicates/spring/blog/media/blog-2013-02-clouds11.jpg": "{\"file\":\"spring/blog/media/blog-2013-03-clouds11.jpg\",\"originalUrl\":\"http://blog.roblox.com/wp-content/uploads/2013/02/clouds11.jpg\",\"capture\":\"20130308195804\",\"archiveUrl\":\"https://web.archive.org/web/20130308195804id_/http://blog.roblox.com/wp-content/uploads/2013/02/clouds11.jpg\",\"role\":\"Archived Blog image from the URL in the Spring 2013 article.\",\"sha256\":\"ab9b4b65a7464bd63f6d5e21d69f721fe0d64bbd9b933e8a223015245c3a5738\",\"linkedFrom\":\"spring/blog/2013-02-roblox-gaming-in-the-cloud.html\"}",

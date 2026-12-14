@@ -14142,6 +14142,74 @@
       ],
       "matchingCaptureBasis": "The archive index lists this same payload digest at the same HTTPS address in both target windows. The June 6 replay is preserved here.",
       "sha256": "67cc93cc0a4141969f18176d9831703b95fd39e33779dab45176fe2e10bae4bc"
+    },
+    {
+      "file": "settings/june-account/20140605-change-username-button-490.7s.png",
+      "originalFile": "B9OWouiRFu0-490.7s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=B9OWouiRFu0",
+      "title": "Getting Started With ROBLOX Tutorial ( 2014 )",
+      "published": "2014-06-05T17:41:36-07:00",
+      "publishedUtc": "2014-06-06T00:41:36Z",
+      "videoDurationSeconds": 566,
+      "sourceFormat": "136",
+      "sourceSha256": "9f1918abe136d7401f539a499cf36ae9ab382d9b36cf4ff74cbcdf760901de42",
+      "dateBasis": "The forum clock at 240 seconds reads Jun 5, 5:31 PM. The desktop taskbar reads 6/5/2014. The video was published June 5 Pacific time and June 6 UTC.",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=B9OWouiRFu0&t=490s",
+      "frameSeconds": 490.7,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "frameSha256": "7fb0525e31179809f569fc078b20c0ed3f7d920e641215a7ce9fffe75e2cde95",
+      "crop": {
+        "left": 415,
+        "top": 253,
+        "width": 162,
+        "height": 41
+      },
+      "width": 162,
+      "height": 41,
+      "role": "A green Change My Username control appears at the right of the username row. The row label and member name are outside this crop.",
+      "viewer": "Signed-in desktop member viewing My Account, Settings tab. The toolbar in this frame shows a 13+ marker.",
+      "limits": "Native-resolution crop of the Settings control only. The recording does not show the separate Change Password form here. Member details and the toolbar are outside this crop.",
+      "relatedFiles": [
+        "2014/settings/account/account.html"
+      ],
+      "sha256": "5625f1d751389171d3cd17b31904effd4f6ecfcf195d6761cc3dd49b7f0eb1d1"
+    },
+    {
+      "file": "settings/june-account/20140605-password-row-490.7s.png",
+      "originalFile": "B9OWouiRFu0-490.7s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=B9OWouiRFu0",
+      "title": "Getting Started With ROBLOX Tutorial ( 2014 )",
+      "published": "2014-06-05T17:41:36-07:00",
+      "publishedUtc": "2014-06-06T00:41:36Z",
+      "videoDurationSeconds": 566,
+      "sourceFormat": "136",
+      "sourceSha256": "9f1918abe136d7401f539a499cf36ae9ab382d9b36cf4ff74cbcdf760901de42",
+      "dateBasis": "The forum clock at 240 seconds reads Jun 5, 5:31 PM. The desktop taskbar reads 6/5/2014. The video was published June 5 Pacific time and June 6 UTC.",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=B9OWouiRFu0&t=490s",
+      "frameSeconds": 490.7,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "frameSha256": "7fb0525e31179809f569fc078b20c0ed3f7d920e641215a7ce9fffe75e2cde95",
+      "crop": {
+        "left": 181,
+        "top": 374,
+        "width": 300,
+        "height": 39
+      },
+      "width": 300,
+      "height": 39,
+      "role": "A Password label is followed by nine asterisks and a small gray Change Password control. The nine asterisks are also fixed text in the preserved June 20 HTML. The button is below and left of the green Change My Username control in the same frame.",
+      "viewer": "Signed-in desktop member viewing My Account, Settings tab. The toolbar in this frame shows a 13+ marker.",
+      "limits": "Native-resolution crop of the Settings control only. The recording does not show the separate Change Password form here. Member details and the toolbar are outside this crop.",
+      "relatedFiles": [
+        "2014/settings/account/account.html"
+      ],
+      "sha256": "2cbd7442a482f3ee2388f73b7eb49578610434b9b7baeed1e6288bbb12a6d678"
     }
   ],
   "notes": {

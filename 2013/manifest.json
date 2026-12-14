@@ -1482,7 +1482,7 @@
     {
       "file": "spring/verified-screenshots/create/build-places-201305.png",
       "originalFile": "spring/verified-screenshots/create/build-places-201305.png",
-      "role": "Build, My Places, showing a Build New menu, sort and active filters, Edit and Build controls, and a Building Games sidebar."
+      "role": "Build, My Places, showing a Build New menu, sort and active filters, Edit and Build controls, and a Building Games sidebar. The active and inactive place icons are 14 by 15 pixels at (328, 180) and (328, 255) from the upper left."
     },
     {
       "file": "spring/verified-screenshots/create/create-audio-720p-201310.png",
@@ -18358,6 +18358,314 @@
       "role": "October 2012 press attachment reachable through gallery navigation in Spring 2013 and June 2014.",
       "sha256": "4330898225dde654555be787a3c6bb8963e3b34dd89b9bf6902f0b72b3bfa394",
       "linkedFrom": "spring/corp/information-assets-20121015001718.html"
+    },
+    {
+      "file": "spring/media/HeaderBarRepeat1x1.jpg",
+      "originalFile": "HeaderBarRepeat1x1.jpg",
+      "originalUrl": "http://www.roblox.com/images/chat/HeaderBarRepeat1x1.jpg",
+      "capture": "20130501094105",
+      "archiveUrl": "https://web.archive.org/web/20130501094105id_/http://www.roblox.com/images/chat/HeaderBarRepeat1x1.jpg",
+      "role": "Chat header background referenced by the May 17 Spring stylesheet.",
+      "sha256": "908da381a89db90cb0e9816ae97c599c2f67da4c8acdcf4cbad136dc77ebb997",
+      "linkedFrom": "spring/css/main-14.css"
+    },
+    {
+      "file": "spring/media/HeaderBarRepeat1x1_orange.jpg",
+      "originalFile": "HeaderBarRepeat1x1_orange.jpg",
+      "originalUrl": "http://www.roblox.com/images/chat/HeaderBarRepeat1x1_orange.jpg",
+      "capture": "20130501082326",
+      "archiveUrl": "https://web.archive.org/web/20130501082326id_/http://www.roblox.com/images/chat/HeaderBarRepeat1x1_orange.jpg",
+      "role": "Chat header background referenced by the May 17 Spring stylesheet.",
+      "sha256": "49af93705d4de07e2fdf93380d5d39e7a2d1e0ae51f8ac1e75351dfd75e69350",
+      "linkedFrom": "spring/css/main-14.css"
+    },
+    {
+      "file": "spring/media/Maintenance.jpg",
+      "originalFile": "robloxteamsitedownimage1",
+      "originalUrl": "http://c0.roblox.com/robloxteamsitedownimage1",
+      "capture": "20130227070458",
+      "archiveUrl": "https://web.archive.org/web/20130227070458id_/http://c0.roblox.com/robloxteamsitedownimage1",
+      "role": "Site Offline team artwork from the image address in the January 23, 2013 maintenance page.",
+      "sha256": "2efe6eef48708db652d93eb5af70eae6b3c69717eca2ee3db0914a41eb9368dc",
+      "linkedFrom": "spring/pages/maintenance.html"
+    },
+    {
+      "file": "spring/media/badge-builders-club.png",
+      "originalFile": "BuildersClub-75x75.png",
+      "originalUrl": "http://www.roblox.com/images/Badges/BuildersClub-75x75.png?v=2",
+      "capture": "20130415142728",
+      "archiveUrl": "https://web.archive.org/web/20130415142728id_/http://www.roblox.com/images/Badges/BuildersClub-75x75.png?v=2",
+      "role": "Builders Club badge. The image digest matches the filename requested by the May 20, 2013 Badges page.",
+      "sha256": "d82ab47604ea8befdc6828a42b2495752c2667cc61945e1cce2ecb885b441641",
+      "linkedFrom": "spring/pages/badges-may.html",
+      "referencedImage": "http://imagesak.roblox.com/049d72ade1586da1cfe2e48618cc3959.png"
+    },
+    {
+      "file": "spring/media/badge-combat-initiation.png",
+      "originalFile": "CombatInitiation-75x75.png",
+      "originalUrl": "http://www.roblox.com/images/Badges/CombatInitiation-75x75.png?v=2",
+      "capture": "20120507074330",
+      "archiveUrl": "https://web.archive.org/web/20120507074330id_/http://www.roblox.com/images/Badges/CombatInitiation-75x75.png?v=2",
+      "role": "Combat Initiation badge. The image digest matches the filename requested by the May 20, 2013 Badges page.",
+      "sha256": "814e1e2fe5066e7ec3ccaff6d96cb5898f564032a3600810fe0ca50c36362dbe",
+      "linkedFrom": "spring/pages/badges-may.html",
+      "referencedImage": "http://imagesak.roblox.com/d111059fca163b9824716cff2fe4aec5.png"
+    },
+    {
+      "file": "spring/media/badge-forum-moderator.png",
+      "originalFile": "ForumModerator-75x75.png",
+      "originalUrl": "http://www.roblox.com/images/Badges/ForumModerator-75x75.png?v=2",
+      "capture": "20120507074232",
+      "archiveUrl": "https://web.archive.org/web/20120507074232id_/http://www.roblox.com/images/Badges/ForumModerator-75x75.png?v=2",
+      "role": "Forum Moderator badge. The image digest matches the filename requested by the May 20, 2013 Badges page.",
+      "sha256": "195abb322e1adf174b3137540653ac280e37100f7f69fb4e915c25c5f0451e02",
+      "linkedFrom": "spring/pages/badges-may.html",
+      "referencedImage": "http://imagesak.roblox.com/df659818025cdf3422da7e04475656ac.png"
+    },
+    {
+      "file": "spring/media/badge-homestead.png",
+      "originalFile": "Homestead-70x75.png",
+      "originalUrl": "http://www.roblox.com/images/Badges/Homestead-70x75.png?v=2",
+      "capture": "20120507073923",
+      "archiveUrl": "https://web.archive.org/web/20120507073923id_/http://www.roblox.com/images/Badges/Homestead-70x75.png?v=2",
+      "role": "Homestead badge. The image digest matches the filename requested by the May 20, 2013 Badges page.",
+      "sha256": "ba5ba70fbb8595d02cb0c64ef5edf1c733c6856ecf1cba426a93332a884f337b",
+      "linkedFrom": "spring/pages/badges-may.html",
+      "referencedImage": "http://imagesak.roblox.com/26bdc9274d6c2520b3d72ebaa71e50f7.png"
+    },
+    {
+      "file": "spring/media/badge-image-moderator.png",
+      "originalFile": "ImageModerator-75x75.png",
+      "originalUrl": "http://www.roblox.com/images/Badges/ImageModerator-75x75.png?v=2",
+      "capture": "20120507074337",
+      "archiveUrl": "https://web.archive.org/web/20120507074337id_/http://www.roblox.com/images/Badges/ImageModerator-75x75.png?v=2",
+      "role": "Image Moderator badge. The image digest matches the filename requested by the May 20, 2013 Badges page.",
+      "sha256": "67e86278b70564ee2f56f4fea26dbda25095840ba2d47631166dfb5540ad4a1e",
+      "linkedFrom": "spring/pages/badges-may.html",
+      "referencedImage": "http://imagesak.roblox.com/ca460efad9ffdbce1f982672d0bf5e2a.png"
+    },
+    {
+      "file": "spring/media/badge-outrageous-builders-club.png",
+      "originalFile": "obcbadge75x75.png",
+      "originalUrl": "http://www.roblox.com/images/Badges/obcbadge75x75.png",
+      "capture": "20130320195605",
+      "archiveUrl": "https://web.archive.org/web/20130320195605id_/http://www.roblox.com/images/Badges/obcbadge75x75.png",
+      "role": "Outrageous Builders Club badge. The image digest matches the filename requested by the May 20, 2013 Badges page.",
+      "sha256": "530b2c24ac01056b839340cd45ceab6aaf4c4e55e4e4fa71dcb74d68e04f2ec6",
+      "linkedFrom": "spring/pages/badges-may.html",
+      "referencedImage": "http://imagesak.roblox.com/50e4f48e4007754b55c82fc3d50c9c12.png"
+    },
+    {
+      "file": "spring/media/badge-turbo-builders-club.png",
+      "originalFile": "TurboBuildersClub-75x75.png",
+      "originalUrl": "http://www.roblox.com/images/Badges/TurboBuildersClub-75x75.png",
+      "capture": "20130317151649",
+      "archiveUrl": "https://web.archive.org/web/20130317151649id_/http://www.roblox.com/images/Badges/TurboBuildersClub-75x75.png",
+      "role": "Turbo Builders Club badge. The image digest matches the filename requested by the May 20, 2013 Badges page.",
+      "sha256": "cdceacb0e412e79ec19db9fa3791eba3c1c6adea24780ad6cd76380d9fa456cb",
+      "linkedFrom": "spring/pages/badges-may.html",
+      "referencedImage": "http://imagesak.roblox.com/709c584f36286157c955ffcbb8dbfe36.png"
+    },
+    {
+      "file": "spring/media/badge-veteran.png",
+      "originalFile": "Veteran-75x75.png",
+      "originalUrl": "http://www.roblox.com/images/Badges/Veteran-75x75.png?v=2",
+      "capture": "20130317151649",
+      "archiveUrl": "https://web.archive.org/web/20130317151649id_/http://www.roblox.com/images/Badges/Veteran-75x75.png?v=2",
+      "role": "Veteran badge. The image digest matches the filename requested by the May 20, 2013 Badges page.",
+      "sha256": "fe0f13593319aa1605519c0cc6c3b3b8aa8b98eb6bc2cea880b583e7f761f7bc",
+      "linkedFrom": "spring/pages/badges-may.html",
+      "referencedImage": "http://imagesak.roblox.com/088451f70609387491bbf8e85f285065.png"
+    },
+    {
+      "file": "spring/media/badge_instructions.png",
+      "originalFile": "badge_instructions.png",
+      "originalUrl": "http://www.roblox.com/images/Badges/badge_instructions.png",
+      "capture": "20130501085206",
+      "archiveUrl": "https://web.archive.org/web/20130501085206id_/http://www.roblox.com/images/Badges/badge_instructions.png",
+      "role": "How to Create a Badge. Six-step illustration from the Spring stylesheet. The same image digest appears in February and May 2013.",
+      "sha256": "5df2f0b8777d4f5c8c5a6c4b5d40d859fdb6cc4486644d62e9dc7f3b317c3a88",
+      "linkedFrom": "spring/css/main-14.css"
+    },
+    {
+      "file": "spring/media/btn-upgrade_now.png",
+      "originalFile": "btn-upgrade_now.png",
+      "originalUrl": "http://www.roblox.com/images/Buttons/btn-upgrade_now.png",
+      "capture": "20130501083944",
+      "archiveUrl": "https://web.archive.org/web/20130501083944id_/http://www.roblox.com/images/Buttons/btn-upgrade_now.png",
+      "role": "Upgrade button referenced by the May 17 Spring stylesheet.",
+      "sha256": "53690c65aecfee5fbb2f74086d0330afd224013baea1419895770179d3d6a9b9",
+      "linkedFrom": "spring/css/main-14.css"
+    },
+    {
+      "file": "spring/media/btn_green21h_l.png",
+      "originalFile": "btn_green21h_l.png",
+      "originalUrl": "http://www.roblox.com/images/chat/btn_green21h_l.png",
+      "capture": "20130501080318",
+      "archiveUrl": "https://web.archive.org/web/20130501080318id_/http://www.roblox.com/images/chat/btn_green21h_l.png",
+      "role": "Chat button edge referenced by the May 17 Spring stylesheet.",
+      "sha256": "6a17656c8206c61d3eb59c04c95ec2b676d8b7ea6dff6efa2fa59dfc6d409ccb",
+      "linkedFrom": "spring/css/main-14.css"
+    },
+    {
+      "file": "spring/media/btn_green21h_over_l.png",
+      "originalFile": "btn_green21h_over_l.png",
+      "originalUrl": "http://www.roblox.com/images/chat/btn_green21h_over_l.png",
+      "capture": "20130501080304",
+      "archiveUrl": "https://web.archive.org/web/20130501080304id_/http://www.roblox.com/images/chat/btn_green21h_over_l.png",
+      "role": "Chat button edge referenced by the May 17 Spring stylesheet.",
+      "sha256": "ac0a963d448b652fc8b5510b1639be884eddcd9dd88d84f90ba3065b2f43777c",
+      "linkedFrom": "spring/css/main-14.css"
+    },
+    {
+      "file": "spring/media/btn_green21h_over_r.png",
+      "originalFile": "btn_green21h_over_r.png",
+      "originalUrl": "http://www.roblox.com/images/chat/btn_green21h_over_r.png",
+      "capture": "20130501092852",
+      "archiveUrl": "https://web.archive.org/web/20130501092852id_/http://www.roblox.com/images/chat/btn_green21h_over_r.png",
+      "role": "Chat button edge referenced by the May 17 Spring stylesheet.",
+      "sha256": "b5819903655429bf9200e3d95cf8e8776205c716138e431e34d2560e79ea4113",
+      "linkedFrom": "spring/css/main-14.css"
+    },
+    {
+      "file": "spring/media/btn_green21h_r.png",
+      "originalFile": "btn_green21h_r.png",
+      "originalUrl": "http://www.roblox.com/images/chat/btn_green21h_r.png",
+      "capture": "20130501092837",
+      "archiveUrl": "https://web.archive.org/web/20130501092837id_/http://www.roblox.com/images/chat/btn_green21h_r.png",
+      "role": "Chat button edge referenced by the May 17 Spring stylesheet.",
+      "sha256": "2362597019c7f39342e835bd032040f64385791c484515746e961b062f40ab32",
+      "linkedFrom": "spring/css/main-14.css"
+    },
+    {
+      "file": "spring/media/btn_red21h_l.png",
+      "originalFile": "btn_red21h_l.png",
+      "originalUrl": "http://www.roblox.com/images/chat/btn_red21h_l.png",
+      "capture": "20130501093741",
+      "archiveUrl": "https://web.archive.org/web/20130501093741id_/http://www.roblox.com/images/chat/btn_red21h_l.png",
+      "role": "Chat button edge referenced by the May 17 Spring stylesheet.",
+      "sha256": "58ab53e1eb888053e4541d6d6db3a2bd4fc7214beaf9605082a0639f328c3cd9",
+      "linkedFrom": "spring/css/main-14.css"
+    },
+    {
+      "file": "spring/media/btn_red21h_over_l.png",
+      "originalFile": "btn_red21h_over_l.png",
+      "originalUrl": "http://www.roblox.com/images/chat/btn_red21h_over_l.png",
+      "capture": "20130501090726",
+      "archiveUrl": "https://web.archive.org/web/20130501090726id_/http://www.roblox.com/images/chat/btn_red21h_over_l.png",
+      "role": "Chat button edge referenced by the May 17 Spring stylesheet.",
+      "sha256": "a58195d74d2e6bd4557cfaa411388ab21ce309b6e98da82b6b18f2b7b988c909",
+      "linkedFrom": "spring/css/main-14.css"
+    },
+    {
+      "file": "spring/media/btn_red21h_over_r.png",
+      "originalFile": "btn_red21h_over_r.png",
+      "originalUrl": "http://www.roblox.com/images/chat/btn_red21h_over_r.png",
+      "capture": "20130501074257",
+      "archiveUrl": "https://web.archive.org/web/20130501074257id_/http://www.roblox.com/images/chat/btn_red21h_over_r.png",
+      "role": "Chat button edge referenced by the May 17 Spring stylesheet.",
+      "sha256": "3eb2914aae8847f413e810e4732b79fecba274d7b3731329851755a7b5f33712",
+      "linkedFrom": "spring/css/main-14.css"
+    },
+    {
+      "file": "spring/media/btn_red21h_r.png",
+      "originalFile": "btn_red21h_r.png",
+      "originalUrl": "http://www.roblox.com/images/chat/btn_red21h_r.png",
+      "capture": "20130501081349",
+      "archiveUrl": "https://web.archive.org/web/20130501081349id_/http://www.roblox.com/images/chat/btn_red21h_r.png",
+      "role": "Chat button edge referenced by the May 17 Spring stylesheet.",
+      "sha256": "66125e6709c38f0dbf42b9f5539de005e2e83d83fa846f4661c1987b58450901",
+      "linkedFrom": "spring/css/main-14.css"
+    },
+    {
+      "file": "spring/media/close-chat-icon.png",
+      "originalFile": "8a762994af1e122de8ac427005ac3d9b.png",
+      "originalUrl": "http://imagesak.roblox.com/8a762994af1e122de8ac427005ac3d9b.png",
+      "capture": "20210829080116",
+      "archiveUrl": "https://web.archive.org/web/20210829080116id_/http://imagesak.roblox.com/8a762994af1e122de8ac427005ac3d9b.png",
+      "role": "Chat close icon. The archived image bytes match the hashed filename in the saved page. The archive date applies to the image.",
+      "sha256": "64bf20c3f0401247ec30404d5d7aa0d556779c57ea5885ba56b7348a3d8796f3",
+      "linkedFrom": "spring/miikart/html/2013-mid-building-tools-authed.html"
+    },
+    {
+      "file": "spring/media/install-instructions-chrome-2013.jpg",
+      "originalFile": "ed0d14e6d52d6aebb75371710c7e21c9.jpg",
+      "originalUrl": "https://images.rbxcdn.com/ed0d14e6d52d6aebb75371710c7e21c9.jpg",
+      "capture": "20251216144956",
+      "archiveUrl": "https://web.archive.org/web/20251216144956id_/https://images.rbxcdn.com/ed0d14e6d52d6aebb75371710c7e21c9.jpg",
+      "role": "Chrome installation instructions. The archived image bytes match the hashed filename in the saved page. The archive date applies to the image.",
+      "sha256": "eab3dacc1ce11027493b2f60037be415a51e4e70f5bb368fd6188bf46c6274dd",
+      "linkedFrom": "spring/authed-html/2013-home-authed.html"
+    },
+    {
+      "file": "spring/media/install-instructions-ie-2013.jpg",
+      "originalFile": "0852ee45fa7fe93903d81a3c5edf6f6c.jpg",
+      "originalUrl": "http://images.rbxcdn.com/0852ee45fa7fe93903d81a3c5edf6f6c.jpg",
+      "capture": "20180826160734",
+      "archiveUrl": "https://web.archive.org/web/20180826160734id_/http://images.rbxcdn.com/0852ee45fa7fe93903d81a3c5edf6f6c.jpg",
+      "role": "Internet Explorer installation instructions. The archived image bytes match the hashed filename in the saved page. The archive date applies to the image.",
+      "sha256": "90df04f6c2a578b579aac51eceaf5ec2bc3e0cf4142591bb06f9f8d386dd7ae3",
+      "linkedFrom": "spring/miikart/html/2013-mid-building-tools-authed.html"
+    },
+    {
+      "file": "spring/media/install-instructions-mac-2013.jpg",
+      "originalFile": "6718a3e8fff5e36b1fb82b21af009a7c.jpg",
+      "originalUrl": "http://images.rbxcdn.com/6718a3e8fff5e36b1fb82b21af009a7c.jpg",
+      "capture": "20180714001222",
+      "archiveUrl": "https://web.archive.org/web/20180714001222id_/http://images.rbxcdn.com/6718a3e8fff5e36b1fb82b21af009a7c.jpg",
+      "role": "Mac installation instructions. The archived image bytes match the hashed filename in the saved page. The archive date applies to the image.",
+      "sha256": "027c7888b500b5111bd32e6455e83caec16627e1f61daf0886820b5db84175c2",
+      "linkedFrom": "spring/miikart/html/2013-message-02.html"
+    },
+    {
+      "file": "spring/media/roblox-studio.png",
+      "originalFile": "RobloxStudioBeta.exe",
+      "sourceProgram": "ROBLOX Studio 2013.4.16.1",
+      "sourceDate": "2013-04-16",
+      "sourceSha256": "0289075f6123753fd877b9d2306ae1b3528d9d629f6fcf3ff1bdb5e461004852",
+      "sourceManifest": "https://github.com/rewinddotnet/rewind/blob/7d030c1bfffd498c48439fad40dccfc1ecd8dffe/native/tools/patches/patches.json",
+      "role": "Original 256 by 256 PNG icon from the signed April 16, 2013 ROBLOX Studio executable. Rewind uses it on its Studio download page. This does not establish a historical website layout.",
+      "sha256": "2e2088eecf4127233e9ffe69dfee4d4134debd951de8b489aa4f888a802e8834"
+    },
+    {
+      "file": "spring/media/tab_blue19h_l.gif",
+      "originalFile": "tab_blue19h_l.gif",
+      "originalUrl": "http://www.roblox.com/images/friendsbar/tab_blue19h_l.gif",
+      "capture": "20130501074844",
+      "archiveUrl": "https://web.archive.org/web/20130501074844id_/http://www.roblox.com/images/friendsbar/tab_blue19h_l.gif",
+      "role": "Friends bar tab edge referenced by the May 17 Spring stylesheet.",
+      "sha256": "18c3fe9242d2ae051993dabd671ad5fdf24584d29e98903467fac1c5752bc1b0",
+      "linkedFrom": "spring/css/main-14.css"
+    },
+    {
+      "file": "spring/media/tab_blue19h_r.gif",
+      "originalFile": "tab_blue19h_r.gif",
+      "originalUrl": "http://www.roblox.com/images/friendsbar/tab_blue19h_r.gif",
+      "capture": "20130501091247",
+      "archiveUrl": "https://web.archive.org/web/20130501091247id_/http://www.roblox.com/images/friendsbar/tab_blue19h_r.gif",
+      "role": "Friends bar tab edge referenced by the May 17 Spring stylesheet.",
+      "sha256": "ddb30c9878aa0d3374c8ffa1da8dd5426aadcc2dc7b7540bbded7f45d97a8501",
+      "linkedFrom": "spring/css/main-14.css"
+    },
+    {
+      "file": "spring/media/tab_white19h_l2.gif",
+      "originalFile": "tab_white19h_l2.gif",
+      "originalUrl": "http://www.roblox.com/images/friendsbar/tab_white19h_l2.gif",
+      "capture": "20130501080530",
+      "archiveUrl": "https://web.archive.org/web/20130501080530id_/http://www.roblox.com/images/friendsbar/tab_white19h_l2.gif",
+      "role": "Friends bar tab edge referenced by the May 17 Spring stylesheet.",
+      "sha256": "f998d7864a1f5e3c366b09b6f80a01ffa632ce119c4f981e19c4f86fdd3f6eea",
+      "linkedFrom": "spring/css/main-14.css"
+    },
+    {
+      "file": "spring/media/tab_white19h_r2.gif",
+      "originalFile": "tab_white19h_r2.gif",
+      "originalUrl": "http://www.roblox.com/images/friendsbar/tab_white19h_r2.gif",
+      "capture": "20130501103318",
+      "archiveUrl": "https://web.archive.org/web/20130501103318id_/http://www.roblox.com/images/friendsbar/tab_white19h_r2.gif",
+      "role": "Friends bar tab edge referenced by the May 17 Spring stylesheet.",
+      "sha256": "253c3771ab590a6ba1c5e35bbe22325b47669ffe255264f94881b80eeef727d2",
+      "linkedFrom": "spring/css/main-14.css"
     }
   ],
   "notes": {
@@ -18568,6 +18876,7 @@
     "wiki/studio": "The May 30 article records a May 8 revision. Individual image responses with matching URLs and digests date from 2012, 2013 and 2015. Seventeen toolbar images have matching November 10, 2013 records. The Studio screenshot has a matching March 9, 2012 response.",
     "spring/blog/press-and-studio": "The Corporate Information/Assets page and the Studio tour lead to six articles and a Trading System tag page. Six responses date to March 8, 2013. The article at /2012/08/12978/ uses an earlier donor. The original application chrome shown in the articles belongs to the publication date of each image.",
     "spring/blog/catalog-screenshots": "The August 2012 Catalog article captured on March 8, 2013 includes the category filters and collectible search. The latter shows a Limited U ribbon below a Builders Club badge. The two full screenshots were recovered via the later WordPress copies. This illustrates the older Catalog. For the April and May 2013 card alignment see spring/js/facde7fc56e53e1ef9ee75203bc76bb4.js.",
-    "spring/corp/early-press": "The October 15, 2012 Information/Assets gallery links eight photographs to their attachment pages. Seven were reachable through preserved navigation starting at the later galleries. Some downloads are available only as thumbnails. The two Big Character pages name distinct images. The October and June responses for the first one do not identify the second image as a substitute. Dated filenames preserve secondary evidence separately from the reachable pages."
+    "spring/corp/early-press": "The October 15, 2012 Information/Assets gallery links eight photographs to their attachment pages. Seven were reachable through preserved navigation starting at the later galleries. Some downloads are available only as thumbnails. The two Big Character pages name distinct images. The October and June responses for the first one do not identify the second image as a substitute. Dated filenames preserve secondary evidence separately from the reachable pages.",
+    "duplicates/spring/media/img-instructions.png": "{\"file\":\"../2014/develop/game-pass-builder/img-instructions-20140909.png\",\"originalUrl\":\"http://www.roblox.com/images/BuildPage/img-instructions.png\",\"capture\":\"20130501105124\",\"archiveUrl\":\"https://web.archive.org/web/20130501105124id_/http://www.roblox.com/images/BuildPage/img-instructions.png\",\"role\":\"How to Create a Game Pass. February and May 2013 captures share the September 2014 image digest.\",\"sha256\":\"49c4897c0207d7f82297cab1926c2ae1e7a7a82d2501d4f8121a4980e020d16e\",\"linkedFrom\":\"spring/css/main-14.css\"}"
   }
 }

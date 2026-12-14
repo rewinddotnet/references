@@ -1350,6 +1350,24 @@
       "role": "Modern catalog record linking Mars Mission 1 Left Arm to bundle 183.",
       "linkedFrom": "donors/gamecards-modern/sources/march-bundle-183.json",
       "sha256": "c7b9ed8ae7129eeef2e930ceab8b98a7d1612deb3efb1c0020ade65144b67750"
+    },
+    {
+      "file": "donors/creator-templates/badge-template.png",
+      "originalFile": "de8972b7693942fb1f3cb7a650f33f79e5badb70.png",
+      "originalUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/e/8/9/de8972b7693942fb1f3cb7a650f33f79e5badb70.png",
+      "retrievedAt": "2026-12-14T12:21:11+00:00",
+      "role": "First template in the April 10, 2017 discussion of a badge template update. The author presents it as the existing template. Exact Spring 2013 file encoding is unverified.",
+      "sourcePage": "https://devforum.roblox.com/t/an-updated-badge-template/35041",
+      "sourceUpdatedAt": "2023-01-31T23:18:13.383Z",
+      "sha256": "e271bf0777ac84801004d9591bf126581e4b725b3298695ea091825c4d25ee99"
+    },
+    {
+      "file": "donors/creator-templates/game-pass-template.png",
+      "originalFile": "GamePassTemplate.png",
+      "originalUrl": "https://www.roblox.com/images/GamePassTemplate.png",
+      "retrievedAt": "2026-12-14T12:21:12+00:00",
+      "role": "The 150 by 150 Game Pass template from the public ROBLOX image address. Exact Spring 2013 file encoding is unverified.",
+      "sha256": "23ffb520a0577d01d364aaf72b87e87b1e4ac0e3c54a0d84b0bb2262aebb5fd4"
     }
   ],
   "notes": {

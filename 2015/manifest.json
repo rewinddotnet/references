@@ -16539,6 +16539,765 @@
       "preservedFrameSha256": "113ff160472cc2d1e38d7f93ae6b0913cb3eea7650c718833a1373fb9c411f66",
       "sourceStreamSha256": "15cbbf24799a98860fd54ecba7d73d1cbefab8454de571958c1437bdfcd4ff8d",
       "sha256": "4dba58ec0eab93c503e98082476ff41ce4d703873ffdb4d0301c1974a1d264a0"
+    },
+    {
+      "file": "develop/places/20141204-active-filter.gif",
+      "originalFile": "41b935db79c98d335960c53096ee23dfe628cc53.gif",
+      "originalUrl": "https://devforum.roblox.com/t/show-active-only-broken/10442/4",
+      "sourceUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/4/1/b/9/41b935db79c98d335960c53096ee23dfe628cc53.gif",
+      "publishedUtc": "2014-12-04T03:40:56.000Z",
+      "postUpdatedUtc": "2024-11-01T08:42:00.832Z",
+      "relatedPost": "https://devforum.roblox.com/t/developer-page-active-only-places/11347",
+      "role": "The signed-in list shows Created by, Show Active Only, a builder selector, place thumbnails, status, traffic, Edit, Build and a gear menu. The GIF records a loading animation and a return to the results.",
+      "limits": "The author is reporting a malfunction. This GIF documents the display of the control. Behavior after a successful filter is unverified. Publication is dated by the post. The current attachment is hosted on the migrated forum.",
+      "width": 659,
+      "height": 578,
+      "frames": 11,
+      "sha256": "eef7eb36d8afa1ef5a04ba40e4aeca791702ff08c2b0efc976789938114681af"
+    },
+    {
+      "file": "develop/decal/20141222-item.jpeg",
+      "originalFile": "73729ddcc0d0fe754e02985e3be1e6717f670eef.jpeg",
+      "originalUrl": "https://devforum.roblox.com/t/configure-decal-page-stretches-the-decal/11449",
+      "sourceUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/7/3/7/2/73729ddcc0d0fe754e02985e3be1e6717f670eef.jpeg",
+      "publishedUtc": "2014-12-22T18:48:35.000Z",
+      "postUpdatedUtc": "2024-10-31T14:57:43.227Z",
+      "role": "Decal item view. The rectangular artwork and the pale red Report Abuse link appear beside the creator and date fields.",
+      "limits": "The item is the comparison image from the author of the Configure Decal example. Publication is dated by the post. The current attachment is hosted on the migrated forum.",
+      "width": 742,
+      "height": 440,
+      "sha256": "3c749cb0889681e83cfbe3c793c61c8e3dca631080b83e5906f743c567973b27"
+    },
+    {
+      "file": "develop/decal/20141222-configure.jpeg",
+      "originalFile": "c8f1c7e380f309ac8a3b35126e596da9a8d8ec20.jpeg",
+      "originalUrl": "https://devforum.roblox.com/t/configure-decal-page-stretches-the-decal/11449",
+      "sourceUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/c/8/f/1/c8f1c7e380f309ac8a3b35126e596da9a8d8ec20.jpeg",
+      "publishedUtc": "2014-12-22T18:48:35.000Z",
+      "postUpdatedUtc": "2024-10-31T14:57:43.227Z",
+      "role": "The Configure Decal heading, Back, Name, framed preview and Description are visible.",
+      "limits": "The preview in the post illustrates a reported stretching problem. Controls below Description are outside the crop. Publication is dated by the post. The current attachment is hosted on the migrated forum.",
+      "width": 965,
+      "height": 609,
+      "sha256": "ca185de07e5e6e2b200f47330889b42d2d0efd70eb3a1687f32ff3e07eb41522"
+    },
+    {
+      "file": "develop/library/20150218-results.png",
+      "originalFile": "880523c04a88524b541a39bb9be02ca24f54fb26.png",
+      "originalUrl": "https://devforum.roblox.com/t/13027/3",
+      "sourceUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/8/8/0/5/880523c04a88524b541a39bb9be02ca24f54fb26.png",
+      "publishedUtc": "2015-02-18T00:49:05Z",
+      "role": "Signed-in Model search. The left column contains categories, subcategories, Genre, Creators and Currency / Price. The six-column result grid sits below Relevance sorting and a 42-result range.",
+      "limits": "The lower filter controls and bottom of the result list are outside this capture. Publication is dated by the post. The current attachment is hosted on the migrated forum.",
+      "width": 1280,
+      "height": 984,
+      "sha256": "62951bf73cc39a3a7012860a23e77d15c6f49b80ced34cf1bf9e2a61ace44bd1"
+    },
+    {
+      "file": "develop/library/20150129-manage-plugins.gif",
+      "originalFile": "33c912eeb734951f2baf7ed153a5a8087eff406a.gif",
+      "originalUrl": "https://devforum.roblox.com/t/12474/1",
+      "sourceUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/3/3/c/9/33c912eeb734951f2baf7ed153a5a8087eff406a.gif",
+      "publishedUtc": "2015-01-29T20:52:49Z",
+      "role": "The installed plugins list scrolls through rows with a thumbnail, a title and creator, description, update text, an Active or Inactive control and a red remove icon.",
+      "limits": "Only the scrolling list is shown. No surrounding page or Studio navigation is visible. Publication is dated by the post. The current attachment is hosted on the migrated forum.",
+      "width": 808,
+      "height": 301,
+      "frames": 70,
+      "sha256": "31ecb8999ae3e3007ec98680b254984d203735bd77cab6f442444f8e1780a6fc"
+    },
+    {
+      "file": "develop/feb-guides/game-pass-20150227.html",
+      "originalFile": "wiki-game-pass-20150227.html",
+      "originalUrl": "http://wiki.roblox.com:80/index.php?title=Game_Pass",
+      "archiveUrl": "https://web.archive.org/web/20150227125646id_/http://wiki.roblox.com:80/index.php?title=Game_Pass",
+      "capture": "20150227125646",
+      "role": "The archived guide describes free creation and the place configuration menu entry used to create a game pass.",
+      "limits": "The original text does not establish the appearance of every step.",
+      "sha256": "5c79c2dd550ecb0426b346d23a4465d538922ada9432b937a68ce1a03ed693ac"
+    },
+    {
+      "file": "develop/feb-guides/developer-products-20150228.html",
+      "originalFile": "wiki-developer-products-20150228.html",
+      "originalUrl": "http://wiki.roblox.com:80/index.php?title=Developer_Products",
+      "archiveUrl": "https://web.archive.org/web/20150228095438id_/http://wiki.roblox.com:80/index.php?title=Developer_Products",
+      "capture": "20150228095438",
+      "fullImageSha256": "4a6f92e4a48524dea06f7d1e81a1aecce034c2ba326624e7f874e42841965534",
+      "role": "The guide documents the Configure Place route to Developer Products, a Create new button and the list of existing products.",
+      "limits": "The accompanying thumbnail was recovered from a later capture.",
+      "sha256": "637567aab0ce1092a68742b43f8232973d16abb7376cc83d246e7daed373aa12"
+    },
+    {
+      "file": "develop/feb-guides/developer-product-configuration-page-180px-20150915.png",
+      "originalFile": "180px-Developer_product_configuration_page.png",
+      "originalUrl": "http://wiki.roblox.com/images/thumb/4/41/Developer_product_configuration_page.png/180px-Developer_product_configuration_page.png",
+      "archiveUrl": "https://web.archive.org/web/20150915020305id_/http://wiki.roblox.com/images/thumb/4/41/Developer_product_configuration_page.png/180px-Developer_product_configuration_page.png",
+      "capture": "20150915020305",
+      "fullImageSha256": "4a6f92e4a48524dea06f7d1e81a1aecce034c2ba326624e7f874e42841965534",
+      "referencedBy": [
+        "2015/develop/feb-guides/developer-products-20150228.html"
+      ],
+      "role": "The developer-products article links a 180-pixel-wide copy of the page screenshot. The table columns and Create new button appear to the right of the Configure Place sidebar.",
+      "limits": "This thumbnail was downloaded from a September 2015 capture. It is linked from the February 28 article.",
+      "width": 180,
+      "height": 142,
+      "sha256": "67cf6cdb6c175c8256f6766d1af8386cd342562179eb3047640d0158ceb04c0f"
+    },
+    {
+      "file": "develop/tshirt/20141201-tshirt-275s.png",
+      "originalFile": "upper-form.png",
+      "originalUrl": "https://www.youtube.com/watch?v=oPuq1CIUhd0",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=oPuq1CIUhd0&t=275s",
+      "title": "How to make and sell T shirts on roblox",
+      "published": "2014-12-01T23:34:49-08:00",
+      "publishedUtc": "2014-12-02T07:34:49Z",
+      "sourceVideoSize": [
+        1280,
+        720
+      ],
+      "frameSize": [
+        1150,
+        647
+      ],
+      "frameSeconds": 275.189417,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-configure-tshirt/upper-form.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "Name, preview, Description, Back and an upper Save and Cancel row appear on the configuration page.",
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. Parts of the browser and playback controls are visible.",
+      "width": 1150,
+      "height": 647,
+      "sha256": "4ed6a6a3797cbe6798a2db2dba89deb1525b9b1f997e081d217320413d5647d0"
+    },
+    {
+      "file": "develop/tshirt/20141201-tshirt-290s.png",
+      "originalFile": "off-sale.png",
+      "originalUrl": "https://www.youtube.com/watch?v=oPuq1CIUhd0",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=oPuq1CIUhd0&t=290s",
+      "title": "How to make and sell T shirts on roblox",
+      "published": "2014-12-01T23:34:49-08:00",
+      "publishedUtc": "2014-12-02T07:34:49Z",
+      "sourceVideoSize": [
+        1280,
+        720
+      ],
+      "frameSize": [
+        1112,
+        626
+      ],
+      "frameSeconds": 290.134642,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-configure-tshirt/off-sale.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "With Sell this Item unchecked, the pricing controls are absent. Allow Comments appears above Genre.",
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. Parts of the browser and playback controls are visible.",
+      "width": 1112,
+      "height": 626,
+      "sha256": "f0efa10a8bf8325f85d22fca7162aae7a0b9dfc6e37ace954e225eaaa6b5758d"
+    },
+    {
+      "file": "develop/tshirt/20141201-tshirt-350s.png",
+      "originalFile": "robux-only.png",
+      "originalUrl": "https://www.youtube.com/watch?v=oPuq1CIUhd0",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=oPuq1CIUhd0&t=350s",
+      "title": "How to make and sell T shirts on roblox",
+      "published": "2014-12-01T23:34:49-08:00",
+      "publishedUtc": "2014-12-02T07:34:49Z",
+      "sourceVideoSize": [
+        1280,
+        720
+      ],
+      "frameSize": [
+        1112,
+        626
+      ],
+      "frameSeconds": 350.627548,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-configure-tshirt/robux-only.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "The ROBUX option is checked and the Tickets price is disabled. The displayed price, fee and earnings are 5, 2 and 3.",
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. Parts of the browser and playback controls are visible.",
+      "width": 1112,
+      "height": 626,
+      "sha256": "0a20b9a38ccc984422eb09a4b1a726ceed3d13914bdb563b6b12f4f2fb0cbfce"
+    },
+    {
+      "file": "develop/tshirt/20141201-tshirt-355s.png",
+      "originalFile": "dual-pricing.png",
+      "originalUrl": "https://www.youtube.com/watch?v=oPuq1CIUhd0",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=oPuq1CIUhd0&t=355s",
+      "title": "How to make and sell T shirts on roblox",
+      "published": "2014-12-01T23:34:49-08:00",
+      "publishedUtc": "2014-12-02T07:34:49Z",
+      "sourceVideoSize": [
+        1280,
+        720
+      ],
+      "frameSize": [
+        1150,
+        647
+      ],
+      "frameSeconds": 355.175949,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-configure-tshirt/dual-pricing.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "Both currencies are selected. The form displays 5 ROBUX and 20 Tickets with corresponding fees of 2 and 6.",
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. Parts of the browser and playback controls are visible.",
+      "width": 1150,
+      "height": 647,
+      "sha256": "36bc845275b54543276fa614c2edab59ee9580b67857fa5ebd6e940b9639228a"
+    },
+    {
+      "file": "develop/tshirt/20141201-tshirt-380s.png",
+      "originalFile": "genre-and-history.png",
+      "originalUrl": "https://www.youtube.com/watch?v=oPuq1CIUhd0",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=oPuq1CIUhd0&t=380s",
+      "title": "How to make and sell T shirts on roblox",
+      "published": "2014-12-01T23:34:49-08:00",
+      "publishedUtc": "2014-12-02T07:34:49Z",
+      "sourceVideoSize": [
+        1280,
+        720
+      ],
+      "frameSize": [
+        1150,
+        647
+      ],
+      "frameSeconds": 380.135572,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-configure-tshirt/genre-and-history.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "A three-column grid of fifteen genre controls precedes Version History.",
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. Parts of the browser and playback controls are visible.",
+      "width": 1150,
+      "height": 647,
+      "sha256": "9cd44984a2032b31082baccc03bc2b17a62989926a0e1b0d1dc119522b875c1c"
+    },
+    {
+      "file": "develop/tshirt/20141201-tshirt-385s.png",
+      "originalFile": "lower-form.png",
+      "originalUrl": "https://www.youtube.com/watch?v=oPuq1CIUhd0",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=oPuq1CIUhd0&t=385s",
+      "title": "How to make and sell T shirts on roblox",
+      "published": "2014-12-01T23:34:49-08:00",
+      "publishedUtc": "2014-12-02T07:34:49Z",
+      "sourceVideoSize": [
+        1280,
+        720
+      ],
+      "frameSize": [
+        1150,
+        647
+      ],
+      "frameSeconds": 385.166131,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-configure-tshirt/lower-form.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "Version History shows Make Current, Version and Created with paging, a lower Save and Cancel row and Back.",
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. Parts of the browser and playback controls are visible.",
+      "width": 1150,
+      "height": 647,
+      "sha256": "eccc148e3347f14d836ee7e89a4137b5900b1803faf1837e6c3fd808eb12bbca"
+    },
+    {
+      "file": "develop/tshirt/20141201-tshirt-390s.png",
+      "originalFile": "saved-form.png",
+      "originalUrl": "https://www.youtube.com/watch?v=oPuq1CIUhd0",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=oPuq1CIUhd0&t=390s",
+      "title": "How to make and sell T shirts on roblox",
+      "published": "2014-12-01T23:34:49-08:00",
+      "publishedUtc": "2014-12-02T07:34:49Z",
+      "sourceVideoSize": [
+        1280,
+        720
+      ],
+      "frameSize": [
+        1150,
+        647
+      ],
+      "frameSeconds": 390.139878,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-configure-tshirt/saved-form.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "Configure T-Shirt shows a successful save notice above Name and the item preview.",
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. Parts of the browser and playback controls are visible.",
+      "width": 1150,
+      "height": 647,
+      "sha256": "9d3257c24e067ff7b88086897699a765d881e57689a454ad4839f60b902fdbf4"
+    },
+    {
+      "file": "develop/game-pass/20141219-game-pass-610s.png",
+      "originalFile": "JQumkVN0Uew-610.png",
+      "originalUrl": "https://www.youtube.com/watch?v=JQumkVN0Uew",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=JQumkVN0Uew&t=610s",
+      "title": "ROBLOX TUTORIAL: How to make items come with a gamepass",
+      "published": "2014-12-19T22:07:27-08:00",
+      "publishedUtc": "2014-12-20T06:07:27Z",
+      "sourceVideoSize": [
+        1202,
+        720
+      ],
+      "frameSize": [
+        1112,
+        666
+      ],
+      "frameSeconds": 610.127986,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-gamepass/JQumkVN0Uew-610.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "The sale section follows Description and includes separate ROBUX and Tickets choices under Sell this Item.",
+      "sourceSha256": "893af32e1981023be6f66533dbee7eba1bbdc6d9971f7fb825a4e3f633e3bbec",
+      "crop": {
+        "left": 132,
+        "top": 171,
+        "width": 424,
+        "height": 344
+      },
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. The lossless crop excludes the surrounding desktop. The right side is omitted to exclude a playback overlay.",
+      "width": 424,
+      "height": 344,
+      "sha256": "5f6c12a29f2e8743df3882be91478d01fbcc011a6d0ef365f0154da0d5b17e94"
+    },
+    {
+      "file": "develop/game-pass/20141219-game-pass-670s.png",
+      "originalFile": "JQumkVN0Uew-670.png",
+      "originalUrl": "https://www.youtube.com/watch?v=JQumkVN0Uew",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=JQumkVN0Uew&t=670s",
+      "title": "ROBLOX TUTORIAL: How to make items come with a gamepass",
+      "published": "2014-12-19T22:07:27-08:00",
+      "publishedUtc": "2014-12-20T06:07:27Z",
+      "sourceVideoSize": [
+        1202,
+        720
+      ],
+      "frameSize": [
+        1112,
+        666
+      ],
+      "frameSeconds": 670.513504,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-gamepass/JQumkVN0Uew-670.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "The item page shows a pending thumbnail, a place link and separate ROBUX and Tickets purchase controls with an OR divider.",
+      "sourceSha256": "a6db7f1dcd9fd56294e65d45ffe0faa764754c1c970924d8e7a9c10390ac3450",
+      "crop": {
+        "left": 132,
+        "top": 171,
+        "width": 749,
+        "height": 344
+      },
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. The lossless crop excludes the surrounding desktop.",
+      "width": 749,
+      "height": 344,
+      "sha256": "95c9a2867f5f83c8a93dead1a33cf4089d2856ab99b045bd7371b383c79b721f"
+    },
+    {
+      "file": "develop/game-pass/20141219-game-pass-600s.png",
+      "originalFile": "JQumkVN0Uew-600.png",
+      "originalUrl": "https://www.youtube.com/watch?v=JQumkVN0Uew",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=JQumkVN0Uew&t=600s",
+      "title": "ROBLOX TUTORIAL: How to make items come with a gamepass",
+      "published": "2014-12-19T22:07:27-08:00",
+      "publishedUtc": "2014-12-20T06:07:27Z",
+      "sourceVideoSize": [
+        1202,
+        720
+      ],
+      "frameSize": [
+        1112,
+        666
+      ],
+      "frameSeconds": 600.580143,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-gamepass/JQumkVN0Uew-600.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "The two currency checkboxes, prices, marketplace fee, expected earnings and Allow Comments appear together.",
+      "sourceSha256": "117d1d79b505b85389b913cb069503d538e17b3e52555bd1486b6d3db57f6e03",
+      "crop": {
+        "left": 132,
+        "top": 171,
+        "width": 424,
+        "height": 344
+      },
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. The lossless crop excludes the surrounding desktop. The right side is omitted to exclude a playback overlay.",
+      "width": 424,
+      "height": 344,
+      "sha256": "22a18aed810c91247ffc03f87b923c3290a1bccadef061eaea5974dcfb1a079b"
+    },
+    {
+      "file": "develop/game-pass/20141219-game-pass-622s.png",
+      "originalFile": "JQumkVN0Uew-622.png",
+      "originalUrl": "https://www.youtube.com/watch?v=JQumkVN0Uew",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=JQumkVN0Uew&t=622s",
+      "title": "ROBLOX TUTORIAL: How to make items come with a gamepass",
+      "published": "2014-12-19T22:07:27-08:00",
+      "publishedUtc": "2014-12-20T06:07:27Z",
+      "sourceVideoSize": [
+        1202,
+        720
+      ],
+      "frameSize": [
+        1112,
+        666
+      ],
+      "frameSeconds": 622.628409,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-gamepass/JQumkVN0Uew-622.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "The save confirmation is a horizontal blue notice below Back and above Name.",
+      "sourceSha256": "229de66ade240461c53e711c818514aecc1d9c15d2e8307177922e65ed6930de",
+      "crop": {
+        "left": 132,
+        "top": 171,
+        "width": 749,
+        "height": 344
+      },
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. The lossless crop excludes the surrounding desktop.",
+      "width": 749,
+      "height": 344,
+      "sha256": "d737822233152ad95a49eb89206d3a8ca5ccfbe88bab215b79c506ea169fa693"
+    },
+    {
+      "file": "develop/game-pass/20141219-game-pass-572s.png",
+      "originalFile": "JQumkVN0Uew-572.png",
+      "originalUrl": "https://www.youtube.com/watch?v=JQumkVN0Uew",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=JQumkVN0Uew&t=572s",
+      "title": "ROBLOX TUTORIAL: How to make items come with a gamepass",
+      "published": "2014-12-19T22:07:27-08:00",
+      "publishedUtc": "2014-12-20T06:07:27Z",
+      "sourceVideoSize": [
+        1202,
+        720
+      ],
+      "frameSize": [
+        1112,
+        666
+      ],
+      "frameSeconds": 572.6617,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-gamepass/JQumkVN0Uew-572.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "Configure Game Pass has a Back link, Name and an image preview.",
+      "sourceSha256": "f8adab326877d06b678aecea8887ed08176a262c2b02cf0561a91d6a0eeb50c9",
+      "crop": {
+        "left": 132,
+        "top": 171,
+        "width": 749,
+        "height": 344
+      },
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. The lossless crop excludes the surrounding desktop.",
+      "width": 749,
+      "height": 344,
+      "sha256": "d53cf85307ecf88ba7e5ce482d5ecc8a6b2a8babf42893c2c597cdc9884570c4"
+    },
+    {
+      "file": "develop/game-pass/20141219-game-pass-606s.png",
+      "originalFile": "JQumkVN0Uew-606.png",
+      "originalUrl": "https://www.youtube.com/watch?v=JQumkVN0Uew",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=JQumkVN0Uew&t=606s",
+      "title": "ROBLOX TUTORIAL: How to make items come with a gamepass",
+      "published": "2014-12-19T22:07:27-08:00",
+      "publishedUtc": "2014-12-20T06:07:27Z",
+      "sourceVideoSize": [
+        1202,
+        720
+      ],
+      "frameSize": [
+        1112,
+        666
+      ],
+      "frameSeconds": 606.194203,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-gamepass/JQumkVN0Uew-606.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "Description has an upper Save and Cancel row.",
+      "sourceSha256": "4048d42c8f01f2d9a35c5e9903b3f549d1c3ff4f2cec15967efd08ae0dda2c27",
+      "crop": {
+        "left": 132,
+        "top": 171,
+        "width": 424,
+        "height": 344
+      },
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. The lossless crop excludes the surrounding desktop. The right side is omitted to exclude a playback overlay.",
+      "width": 424,
+      "height": 344,
+      "sha256": "6dc24cf63812b547035474296954180653d0e95c0c383e1e7405b3731390494e"
+    },
+    {
+      "file": "develop/game-pass/20141219-game-pass-510s.png",
+      "originalFile": "JQumkVN0Uew-510-followup.png",
+      "originalUrl": "https://www.youtube.com/watch?v=JQumkVN0Uew",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=JQumkVN0Uew&t=510s",
+      "title": "ROBLOX TUTORIAL: How to make items come with a gamepass",
+      "published": "2014-12-19T22:07:27-08:00",
+      "publishedUtc": "2014-12-20T06:07:27Z",
+      "sourceVideoSize": [
+        1202,
+        720
+      ],
+      "frameSize": [
+        1344,
+        805
+      ],
+      "frameSeconds": 510.214825,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-gamepass/creation/JQumkVN0Uew-510-followup.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "Create a Game Pass shows a template link, file picker, Name and Description, then a green Upload button.",
+      "sourceSha256": "11afe249c77b5e1a9be9f0a8608e9f1db6725fb32229c34aab9904e8e0037fd7",
+      "crop": {
+        "left": 160,
+        "top": 207,
+        "width": 905,
+        "height": 439
+      },
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. The lossless crop excludes the surrounding desktop.",
+      "width": 905,
+      "height": 439,
+      "sha256": "6f1cb097e19ef0b9b5365ca6628d27ed5a1e1c68692f046af060cc7f3a6f9307"
+    },
+    {
+      "file": "develop/game-pass/20141219-game-pass-530s.png",
+      "originalFile": "JQumkVN0Uew-530-followup.png",
+      "originalUrl": "https://www.youtube.com/watch?v=JQumkVN0Uew",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=JQumkVN0Uew&t=530s",
+      "title": "ROBLOX TUTORIAL: How to make items come with a gamepass",
+      "published": "2014-12-19T22:07:27-08:00",
+      "publishedUtc": "2014-12-20T06:07:27Z",
+      "sourceVideoSize": [
+        1202,
+        720
+      ],
+      "frameSize": [
+        1344,
+        805
+      ],
+      "frameSeconds": 530.211416,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-gamepass/creation/JQumkVN0Uew-530-followup.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "The filled Description, Upload and the page footer show the lower portion of the creation form.",
+      "sourceSha256": "e47afb1f936c5a6fb20a2407bab5c0292e7e46fa582af58800106e8e44624420",
+      "crop": {
+        "left": 160,
+        "top": 207,
+        "width": 905,
+        "height": 439
+      },
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. The lossless crop excludes the surrounding desktop.",
+      "width": 905,
+      "height": 439,
+      "sha256": "6fcdeb44dd9fd405088fc6316751e9610ae93dd449b2daf212fc4169d93a3d50"
+    },
+    {
+      "file": "develop/developer-products/20141223-developer-products-186s.png",
+      "originalFile": "video-186.png",
+      "originalUrl": "https://www.youtube.com/watch?v=dgGRF6kmgRk",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=dgGRF6kmgRk&t=186s",
+      "title": "How To Create a Developer Product ROBLOX",
+      "published": "2014-12-23T19:13:31-08:00",
+      "publishedUtc": "2014-12-24T03:13:31Z",
+      "sourceVideoSize": [
+        552,
+        200
+      ],
+      "frameSize": [
+        1344,
+        487
+      ],
+      "frameSeconds": 186.24,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-developer-products/video-186.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "The Configure Place screen shows Basic Settings before the author switches to Developer Products.",
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. This is a low-resolution source.",
+      "width": 1344,
+      "height": 487,
+      "sha256": "a00291d0a57a20b7e973c0111255344eed78e4bb89b86ebfc1739e5761f7ea88"
+    },
+    {
+      "file": "develop/developer-products/20141223-developer-products-190s.png",
+      "originalFile": "video-190.png",
+      "originalUrl": "https://www.youtube.com/watch?v=dgGRF6kmgRk",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=dgGRF6kmgRk&t=190s",
+      "title": "How To Create a Developer Product ROBLOX",
+      "published": "2014-12-23T19:13:31-08:00",
+      "publishedUtc": "2014-12-24T03:13:31Z",
+      "sourceVideoSize": [
+        552,
+        200
+      ],
+      "frameSize": [
+        1344,
+        487
+      ],
+      "frameSeconds": 190.24,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-developer-products/video-190.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "The empty product list includes Create new, explanatory text and a help link. Save and Cancel sit below it.",
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. This is a low-resolution source.",
+      "width": 1344,
+      "height": 487,
+      "sha256": "d80195e9b83ed8f2ddd2e3358cadcf23ba7038bc4c679bd7449754f1c81ced02"
+    },
+    {
+      "file": "develop/developer-products/20141223-developer-products-196s.png",
+      "originalFile": "video-196.png",
+      "originalUrl": "https://www.youtube.com/watch?v=dgGRF6kmgRk",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=dgGRF6kmgRk&t=196s",
+      "title": "How To Create a Developer Product ROBLOX",
+      "published": "2014-12-23T19:13:31-08:00",
+      "publishedUtc": "2014-12-24T03:13:31Z",
+      "sourceVideoSize": [
+        552,
+        200
+      ],
+      "frameSize": [
+        1920,
+        696
+      ],
+      "frameSeconds": 196.24,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-developer-products/video-196.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "The creation form includes Name, Description, ROBUX price, Tickets price, image selection and Create and Cancel.",
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. This is a low-resolution source.",
+      "width": 1920,
+      "height": 696,
+      "sha256": "ffa19bebf049afce47a003a4113e66bfb1d12f2daa9aeffd3ceaca938a815fbe"
+    },
+    {
+      "file": "develop/developer-products/20141223-developer-products-204s.png",
+      "originalFile": "video-204.png",
+      "originalUrl": "https://www.youtube.com/watch?v=dgGRF6kmgRk",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=dgGRF6kmgRk&t=204s",
+      "title": "How To Create a Developer Product ROBLOX",
+      "published": "2014-12-23T19:13:31-08:00",
+      "publishedUtc": "2014-12-24T03:13:31Z",
+      "sourceVideoSize": [
+        552,
+        200
+      ],
+      "frameSize": [
+        1344,
+        487
+      ],
+      "frameSeconds": 204.24,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-developer-products/video-204.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "The author has entered the first details and scrolled to the footer of Create Developer Product.",
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. This is a low-resolution source.",
+      "width": 1344,
+      "height": 487,
+      "sha256": "8d85bc6e384af34fd791bdf71a6e0bd3693c77123e4d4e88b2592c7a06b84da5"
+    },
+    {
+      "file": "develop/developer-products/20141223-developer-products-235s.png",
+      "originalFile": "video-235.png",
+      "originalUrl": "https://www.youtube.com/watch?v=dgGRF6kmgRk",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=dgGRF6kmgRk&t=235s",
+      "title": "How To Create a Developer Product ROBLOX",
+      "published": "2014-12-23T19:13:31-08:00",
+      "publishedUtc": "2014-12-24T03:13:31Z",
+      "sourceVideoSize": [
+        552,
+        200
+      ],
+      "frameSize": [
+        1258,
+        456
+      ],
+      "frameSeconds": 235.24,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-developer-products/video-235.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "The new row, confirmation and footer are visible after product creation.",
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. This is a low-resolution source.",
+      "width": 1258,
+      "height": 456,
+      "sha256": "db733c74769b7ea6ae5e055d5391599f5547e6df1acb7a7f927ddfb5ec0a01c0"
+    },
+    {
+      "file": "develop/developer-products/20141223-developer-products-240s.png",
+      "originalFile": "video-240.png",
+      "originalUrl": "https://www.youtube.com/watch?v=dgGRF6kmgRk",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=dgGRF6kmgRk&t=240s",
+      "title": "How To Create a Developer Product ROBLOX",
+      "published": "2014-12-23T19:13:31-08:00",
+      "publishedUtc": "2014-12-24T03:13:31Z",
+      "sourceVideoSize": [
+        552,
+        200
+      ],
+      "frameSize": [
+        1344,
+        487
+      ],
+      "frameSeconds": 240.24,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-developer-products/video-240.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "The first successful creation shows a horizontal notice above the five-column table.",
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. This is a low-resolution source.",
+      "width": 1344,
+      "height": 487,
+      "sha256": "d2d2f1e628d6ca83ecbdba6cca81aeda7369953dc093efa467d7cb20c55e3488"
+    },
+    {
+      "file": "develop/developer-products/20141223-developer-products-260s.png",
+      "originalFile": "video-260.png",
+      "originalUrl": "https://www.youtube.com/watch?v=dgGRF6kmgRk",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=dgGRF6kmgRk&t=260s",
+      "title": "How To Create a Developer Product ROBLOX",
+      "published": "2014-12-23T19:13:31-08:00",
+      "publishedUtc": "2014-12-24T03:13:31Z",
+      "sourceVideoSize": [
+        552,
+        200
+      ],
+      "frameSize": [
+        1344,
+        487
+      ],
+      "frameSeconds": 260.24,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-developer-products/video-260.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "The notice is gone. One row and the bottom Save and Cancel controls remain.",
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. This is a low-resolution source.",
+      "width": 1344,
+      "height": 487,
+      "sha256": "da94323983c0dfc236c9bd9e2cb03f98b82dc2476fc5678db3453dd102511f94"
+    },
+    {
+      "file": "develop/model/20141017-model-132s.png",
+      "originalFile": "AUUE5_C_3tg-132.png",
+      "originalUrl": "https://www.youtube.com/watch?v=AUUE5_C_3tg",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=AUUE5_C_3tg&t=132s",
+      "title": "Roblox Tutorials: How to add stuff in your set",
+      "published": "2014-10-17T07:27:59-07:00",
+      "publishedUtc": "2014-10-17T14:27:59Z",
+      "sourceVideoSize": [
+        1280,
+        720
+      ],
+      "frameSize": [
+        1344,
+        756
+      ],
+      "frameSeconds": 132.3,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014O-configure-model/AUUE5_C_3tg-132.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "Configure Model shows a saved-item notice, Name, preview and Description.",
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. October 17, 2014 is an older donor for this configuration form.",
+      "width": 1344,
+      "height": 756,
+      "sha256": "d8c09d71dc65cccea9c0b07ae5b0cfd3b6875e2eb86ebe9ef0e5cd741fa68596"
+    },
+    {
+      "file": "develop/model/20141017-model-250s.png",
+      "originalFile": "AUUE5_C_3tg-250.png",
+      "originalUrl": "https://www.youtube.com/watch?v=AUUE5_C_3tg",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=AUUE5_C_3tg&t=250s",
+      "title": "Roblox Tutorials: How to add stuff in your set",
+      "published": "2014-10-17T07:27:59-07:00",
+      "publishedUtc": "2014-10-17T14:27:59Z",
+      "sourceVideoSize": [
+        1280,
+        720
+      ],
+      "frameSize": [
+        1620,
+        911
+      ],
+      "frameSeconds": 250.3,
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014O-configure-model/AUUE5_C_3tg-250.png",
+      "viewer": "Signed-in desktop creator.",
+      "role": "The lower form includes comments, Genre, Make Free and Version History.",
+      "limits": "The frame is a preserved browser capture of the public recording. Browser scaling and video compression may affect measurements. October 17, 2014 is an older donor for this configuration form.",
+      "width": 1620,
+      "height": 911,
+      "sha256": "b40ad0b2851c16ac3e106f5cc7e1a4dbf9e7c60ea629fdeccfaf816a3a763ee4"
     }
   ],
   "notes": {

@@ -14268,7 +14268,17 @@
       "originalFile": "icon_mini_topic.gif",
       "originalUrl": "http://www.roblox.com/Forum/skins/default/images/icon_mini_topic.gif",
       "capture": "20130326163939",
-      "archiveUrl": "https://web.archive.org/web/20130326163939id_/http://www.roblox.com/Forum/skins/default/images/icon_mini_topic.gif"
+      "archiveUrl": "https://web.archive.org/web/20130326163939id_/http://www.roblox.com/Forum/skins/default/images/icon_mini_topic.gif",
+      "myForumsCache": {
+        "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/icon_mini_topic%5B1%5D.gif",
+        "originalFile": "icon_mini_topic[1].gif",
+        "directoryModified": "2011-05-25 22:40",
+        "resourcePath": "/Forum/skins/default/images/icon_mini_topic.gif",
+        "sha256": "384ec76472406b3baf0c70436c7b18bdbe63cf5080ecfe3ca783873a0d771988",
+        "documentSha256": "b795844ff2e6d6223875d9f36b4c2e0199d06f345e19d765c308ee1a42babb04",
+        "documentUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/MyForums%5B2%5D.aspx",
+        "limits": "The May 25, 2011 timestamp comes from the public mirror listing without a time zone. The matching signed-in MyForums HTML references this path. The bytes served in Spring 2013 remain unverified."
+      }
     },
     {
       "file": "spring/media/img-gifting160-1.jpg",
@@ -21051,7 +21061,18 @@
       "limits": "The Spring copy is a later file with a different binary digest.",
       "width": 15,
       "height": 13,
-      "sha256": "5cea9b00a9531a8edc31e8b8a38035f76212c928c44999dc7e80666351d32c2f"
+      "sha256": "5cea9b00a9531a8edc31e8b8a38035f76212c928c44999dc7e80666351d32c2f",
+      "myForumsCache": {
+        "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/icon_mini_home%5B1%5D.gif",
+        "originalFile": "icon_mini_home[1].gif",
+        "directoryModified": "2011-05-25 22:40",
+        "resourcePath": "/Forum/skins/default/images/icon_mini_home.gif",
+        "sha256": "5cea9b00a9531a8edc31e8b8a38035f76212c928c44999dc7e80666351d32c2f",
+        "documentSha256": "b795844ff2e6d6223875d9f36b4c2e0199d06f345e19d765c308ee1a42babb04",
+        "documentUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/MyForums%5B2%5D.aspx",
+        "sectionFile": "2013/forums/myforums-cache/menu-and-breadcrumb.html",
+        "limits": "The May 25, 2011 timestamp comes from the public mirror listing without a time zone. The matching signed-in MyForums HTML references this path. The bytes served in Spring 2013 remain unverified."
+      }
     },
     {
       "file": "forums/icon-comparison/icon_mini_memberlist.gif",
@@ -21079,7 +21100,18 @@
       "archiveDigest": "MZINKF7ZBQIJNASATQNSPHM5Q4L4DW6I",
       "width": 15,
       "height": 13,
-      "sha256": "fdd3c385b7588dde719db34d3a17c3f007c92ba3e82108730aa9be978a2fafdb"
+      "sha256": "fdd3c385b7588dde719db34d3a17c3f007c92ba3e82108730aa9be978a2fafdb",
+      "myForumsCache": {
+        "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/icon_mini_search%5B1%5D.gif",
+        "originalFile": "icon_mini_search[1].gif",
+        "directoryModified": "2011-05-25 22:40",
+        "resourcePath": "/Forum/skins/default/images/icon_mini_search.gif",
+        "sha256": "fdd3c385b7588dde719db34d3a17c3f007c92ba3e82108730aa9be978a2fafdb",
+        "documentSha256": "b795844ff2e6d6223875d9f36b4c2e0199d06f345e19d765c308ee1a42babb04",
+        "documentUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/MyForums%5B2%5D.aspx",
+        "sectionFile": "2013/forums/myforums-cache/menu-and-breadcrumb.html",
+        "limits": "The May 25, 2011 timestamp comes from the public mirror listing without a time zone. The matching signed-in MyForums HTML references this path. The bytes served in Spring 2013 remain unverified."
+      }
     },
     {
       "file": "forums/aspnet-donors/icon_mini_profile.gif",
@@ -21128,10 +21160,21 @@
           }
         ]
       },
-      "limits": "Donor from the public AspNetForums default skin. The directory date is a mirror listing without a time zone. The icon shape agrees with Spring footage. The June 13 wiki screenshot differs in eight border pixels. Original Roblox GIF bytes remain unverified.",
+      "limits": "The ASP.NET Forums donor and the earlier Roblox browser-cache GIF are byte-identical. The May 2011 cache names this path in signed-in MyForums markup. The June 13, 2013 wiki screenshot differs in eight border pixels. The exact GIF bytes served in Spring 2013 remain unverified.",
       "width": 15,
       "height": 13,
-      "sha256": "1e370c61b29b4db3f528a26b6a8a6077b8816c4f4516bb74736c2a7b743f78c5"
+      "sha256": "1e370c61b29b4db3f528a26b6a8a6077b8816c4f4516bb74736c2a7b743f78c5",
+      "myForumsCache": {
+        "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/icon_mini_profile%5B1%5D.gif",
+        "originalFile": "icon_mini_profile[1].gif",
+        "directoryModified": "2011-05-25 22:40",
+        "resourcePath": "/Forum/skins/default/images/icon_mini_profile.gif",
+        "sha256": "1e370c61b29b4db3f528a26b6a8a6077b8816c4f4516bb74736c2a7b743f78c5",
+        "documentSha256": "b795844ff2e6d6223875d9f36b4c2e0199d06f345e19d765c308ee1a42babb04",
+        "documentUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/MyForums%5B2%5D.aspx",
+        "sectionFile": "2013/forums/myforums-cache/menu-and-breadcrumb.html",
+        "limits": "The May 25, 2011 timestamp comes from the public mirror listing without a time zone. The matching signed-in MyForums HTML references this path. The bytes served in Spring 2013 remain unverified."
+      }
     },
     {
       "file": "forums/aspnet-donors/icon_mini_myforums.gif",
@@ -21180,10 +21223,21 @@
           }
         ]
       },
-      "limits": "Donor from the public AspNetForums default skin. The directory date is a mirror listing without a time zone. The icon shape agrees with Spring footage. The June 13 wiki screenshot differs in eight border pixels. Original Roblox GIF bytes remain unverified.",
+      "limits": "The ASP.NET Forums donor and the earlier Roblox browser-cache GIF are byte-identical. The May 2011 cache names this path in signed-in MyForums markup. The June 13, 2013 wiki screenshot differs in eight border pixels. The exact GIF bytes served in Spring 2013 remain unverified.",
       "width": 15,
       "height": 13,
-      "sha256": "57c9c7762263d8e974f707ac4318b769f0ac60311d833686bcaf2c81f1b90e4a"
+      "sha256": "57c9c7762263d8e974f707ac4318b769f0ac60311d833686bcaf2c81f1b90e4a",
+      "myForumsCache": {
+        "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/icon_mini_myforums%5B1%5D.gif",
+        "originalFile": "icon_mini_myforums[1].gif",
+        "directoryModified": "2011-05-25 22:40",
+        "resourcePath": "/Forum/skins/default/images/icon_mini_myforums.gif",
+        "sha256": "57c9c7762263d8e974f707ac4318b769f0ac60311d833686bcaf2c81f1b90e4a",
+        "documentSha256": "b795844ff2e6d6223875d9f36b4c2e0199d06f345e19d765c308ee1a42babb04",
+        "documentUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/MyForums%5B2%5D.aspx",
+        "sectionFile": "2013/forums/myforums-cache/menu-and-breadcrumb.html",
+        "limits": "The May 25, 2011 timestamp comes from the public mirror listing without a time zone. The matching signed-in MyForums HTML references this path. The bytes served in Spring 2013 remain unverified."
+      }
     },
     {
       "file": "forums/thread-icons/locked_notread.png",
@@ -22403,6 +22457,175 @@
       "height": 154,
       "sourceFile": "2013/spring/miikart/shots/banned-for-one-day.jpg",
       "sha256": "065b483ee6654acd036cd3a1e8a89d9d9dc10ee01c3866e58887f0b5c39657f4"
+    },
+    {
+      "file": "forums/myforums-cache/menu-and-breadcrumb.html",
+      "originalFile": "MyForums[2].aspx",
+      "originalUrl": "http://www.roblox.com/Forum/User/MyForums.aspx",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/MyForums%5B2%5D.aspx",
+      "sourceArchiveUrl": "https://archive.robloxopolis.com/archive/Webcache/Anonymous1/Release2011_2012.7z",
+      "sourceArchiveSha256": "7d0f771bbe932744724efcfaa3869aea39f44d3f83cb7d7cec1137bcd5d0e1ae",
+      "sourceMember": "February-May 2011/http roblox.com/MyForums[2].aspx",
+      "sourceLength": 54029,
+      "sourceSha256": "b795844ff2e6d6223875d9f36b4c2e0199d06f345e19d765c308ee1a42babb04",
+      "preservedRevision": "f51e89b41e4860d277b246cc17fdb9b03e5b37c0",
+      "preservedPath": "references/forums/myforums-2011/myforums.source.html",
+      "viewer": "Signed in, with populated tracked and participated lists.",
+      "period": "May 2011",
+      "dateBasis": "The February to May 2011 collection contains replies through May 20, 2011. The document cites a stylesheet version beginning 20110516. Its associated forum GIFs are listed on May 25. The 2021 mirror modification time of this HTML file is not a capture date.",
+      "limits": "Earlier donor. No capture day or exact Spring 2013 layout follows from this file. Private page controls, thread entries and account-specific query values are omitted.",
+      "kind": "HTML excerpt",
+      "method": "Unmodified contiguous HTML bytes, zero-based offset.",
+      "byteOffset": 35652,
+      "byteLength": 2278,
+      "role": "The four signed-in icons precede Home, Search, Profile and MyForums. Profile targets /Forum/User/EditUserProfile.aspx. This file does not show the authenticated destination. The breadcrumb reads ROBLOX Forum and links to /Forum/Default.aspx.",
+      "sha256": "9f0f78f3f3c7fdef59bc0c0e45a6e540ce8090179e59c64e502da56dfc50bf56"
+    },
+    {
+      "file": "forums/myforums-cache/tracked-header.html",
+      "originalFile": "MyForums[2].aspx",
+      "originalUrl": "http://www.roblox.com/Forum/User/MyForums.aspx",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/MyForums%5B2%5D.aspx",
+      "sourceArchiveUrl": "https://archive.robloxopolis.com/archive/Webcache/Anonymous1/Release2011_2012.7z",
+      "sourceArchiveSha256": "7d0f771bbe932744724efcfaa3869aea39f44d3f83cb7d7cec1137bcd5d0e1ae",
+      "sourceMember": "February-May 2011/http roblox.com/MyForums[2].aspx",
+      "sourceLength": 54029,
+      "sourceSha256": "b795844ff2e6d6223875d9f36b4c2e0199d06f345e19d765c308ee1a42babb04",
+      "preservedRevision": "f51e89b41e4860d277b246cc17fdb9b03e5b37c0",
+      "preservedPath": "references/forums/myforums-2011/myforums.source.html",
+      "viewer": "Signed in, with populated tracked and participated lists.",
+      "period": "May 2011",
+      "dateBasis": "The February to May 2011 collection contains replies through May 20, 2011. The document cites a stylesheet version beginning 20110516. Its associated forum GIFs are listed on May 25. The 2021 mirror modification time of this HTML file is not a capture date.",
+      "limits": "Earlier donor. No capture day or exact Spring 2013 layout follows from this file. Private page controls, thread entries and account-specific query values are omitted.",
+      "kind": "HTML excerpt",
+      "method": "Unmodified contiguous HTML bytes, zero-based offset.",
+      "byteOffset": 38139,
+      "byteLength": 649,
+      "role": "The first list is ThreadTracking, titled Threads you are tracking. The table has columns for the topic, starter, replies, views and last post. The thread cell spans the icon and title columns.",
+      "sha256": "540807f867e996ad1140ef37d2187cba4aed7c4d5b2a5e447eb307c56ae2f994"
+    },
+    {
+      "file": "forums/myforums-cache/participated-header.html",
+      "originalFile": "MyForums[2].aspx",
+      "originalUrl": "http://www.roblox.com/Forum/User/MyForums.aspx",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/MyForums%5B2%5D.aspx",
+      "sourceArchiveUrl": "https://archive.robloxopolis.com/archive/Webcache/Anonymous1/Release2011_2012.7z",
+      "sourceArchiveSha256": "7d0f771bbe932744724efcfaa3869aea39f44d3f83cb7d7cec1137bcd5d0e1ae",
+      "sourceMember": "February-May 2011/http roblox.com/MyForums[2].aspx",
+      "sourceLength": 54029,
+      "sourceSha256": "b795844ff2e6d6223875d9f36b4c2e0199d06f345e19d765c308ee1a42babb04",
+      "preservedRevision": "f51e89b41e4860d277b246cc17fdb9b03e5b37c0",
+      "preservedPath": "references/forums/myforums-2011/myforums.source.html",
+      "viewer": "Signed in, with populated tracked and participated lists.",
+      "period": "May 2011",
+      "dateBasis": "The February to May 2011 collection contains replies through May 20, 2011. The document cites a stylesheet version beginning 20110516. Its associated forum GIFs are listed on May 25. The 2021 mirror modification time of this HTML file is not a capture date.",
+      "limits": "Earlier donor. No capture day or exact Spring 2013 layout follows from this file. Private page controls, thread entries and account-specific query values are omitted.",
+      "kind": "HTML excerpt",
+      "method": "Unmodified contiguous HTML bytes, zero-based offset.",
+      "byteOffset": 41233,
+      "byteLength": 677,
+      "role": "ParticipatedThreads is the second list. Its heading specifies the last 25 active threads. The table has columns for the topic, starter, replies, views and last post. The thread cell spans the icon and title columns.",
+      "sha256": "b398891e983237a96446deb782e60508ff404770fe219d5cef2af626d66b97ec"
+    },
+    {
+      "file": "forums/myforums-cache/participated-footer.html",
+      "originalFile": "MyForums[2].aspx",
+      "originalUrl": "http://www.roblox.com/Forum/User/MyForums.aspx",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/MyForums%5B2%5D.aspx",
+      "sourceArchiveUrl": "https://archive.robloxopolis.com/archive/Webcache/Anonymous1/Release2011_2012.7z",
+      "sourceArchiveSha256": "7d0f771bbe932744724efcfaa3869aea39f44d3f83cb7d7cec1137bcd5d0e1ae",
+      "sourceMember": "February-May 2011/http roblox.com/MyForums[2].aspx",
+      "sourceLength": 54029,
+      "sourceSha256": "b795844ff2e6d6223875d9f36b4c2e0199d06f345e19d765c308ee1a42babb04",
+      "preservedRevision": "f51e89b41e4860d277b246cc17fdb9b03e5b37c0",
+      "preservedPath": "references/forums/myforums-2011/myforums.source.html",
+      "viewer": "Signed in, with populated tracked and participated lists.",
+      "period": "May 2011",
+      "dateBasis": "The February to May 2011 collection contains replies through May 20, 2011. The document cites a stylesheet version beginning 20110516. Its associated forum GIFs are listed on May 25. The 2021 mirror modification time of this HTML file is not a capture date.",
+      "limits": "Earlier donor. No capture day or exact Spring 2013 layout follows from this file. Private page controls, thread entries and account-specific query values are omitted.",
+      "kind": "HTML excerpt",
+      "method": "Two contiguous ranges joined in order. SearchText originally contained the account name. Only its value was removed.",
+      "byteRanges": [
+        {
+          "byteOffset": 50032,
+          "byteLength": 174
+        },
+        {
+          "byteOffset": 50211,
+          "byteLength": 57
+        }
+      ],
+      "role": "A right-aligned link below the participated list uses the text “View more posts you have participated in” with no trailing arrow. The Search request uses SearchFor=1 followed by the account name in SearchText.",
+      "sha256": "a7402ba69df95ea6e76058e772e313853af35ea2f31fe3a6803b03cf0e62f3c7"
+    },
+    {
+      "file": "forums/myforums-cache/profile-redirects.cdx.json",
+      "originalFile": "EditUserProfile.aspx.cdx.json",
+      "originalUrl": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.roblox.com%2FForum%2FUser%2FEditUserProfile.aspx&from=2010&to=2017&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&limit=300",
+      "kind": "archive-index",
+      "resourcePath": "/Forum/User/EditUserProfile.aspx",
+      "replaySamples": [
+        {
+          "url": "https://web.archive.org/web/20121230230827id_/http://www.roblox.com:80/Forum/User/EditUserProfile.aspx",
+          "headers": [
+            "HTTP/1.1 302 Found",
+            "Content-Type: text/html; charset=utf-8",
+            "location: /web/20121230230827id_/http://www.roblox.com/Login/Default.aspx?ReturnUrl=%2fForum%2fUser%2fEditUserProfile.aspx",
+            "x-archive-orig-date: Sun, 30 Dec 2012 23:08:25 GMT",
+            "memento-datetime: Sun, 30 Dec 2012 23:08:27 GMT"
+          ]
+        },
+        {
+          "url": "https://web.archive.org/web/20130809212022id_/http://www.roblox.com/Forum/User/EditUserProfile.aspx",
+          "headers": [
+            "HTTP/1.1 302 Found",
+            "Content-Type: text/html; charset=utf-8",
+            "location: /web/20130809212022id_/http://www.roblox.com/Login/Default.aspx?ReturnUrl=%2fForum%2fUser%2fEditUserProfile.aspx",
+            "x-archive-orig-date: Fri, 09 Aug 2013 21:20:22 GMT",
+            "memento-datetime: Fri, 09 Aug 2013 21:20:22 GMT"
+          ]
+        }
+      ],
+      "role": "The Profile address in the earlier signed-in navigation redirected anonymous requests to Login with a ReturnUrl on December 30, 2012 and August 9, 2013. Both Wayback replays and the index report HTTP 302.",
+      "limits": "These responses do not show the final authenticated destination or the exact address displayed after a click in Spring 2013.",
+      "sha256": "3a10e492fef50d472d8dad9b055b0d2018176da40a263b9b61d742fed48b161d"
+    },
+    {
+      "file": "forums/miikart-ask/myforums-label.png",
+      "originalFile": "image-46886ef0cd7fa2ac.png",
+      "originalUrl": "https://archive.miikart.co/ask/ask.html_Files/image-46886ef0cd7fa2ac.png",
+      "sourceUrl": "https://archive.miikart.co/ask/ask.html#chatlog__message-container-1530027496261816422",
+      "sharedInExport": "2026-07-23 20:43",
+      "sharedUtc": "2026-07-24T01:43:01.645Z",
+      "dateBasis": "The local timestamp in the Miikart Ask export and the UTC timestamp encoded in the Discord message ID both describe the 2026 discussion. The original asset date is unverified.",
+      "role": "An enlarged crop shows the two-person icon beside the single word MyForums.",
+      "limits": "The discussion supplies no capture date, page URL or original rendering scale for this crop.",
+      "width": 205,
+      "height": 76,
+      "sha256": "99cae027245bf48988741d114c33635f6a0625ca554a7fc7ca052f775c6e2a15"
+    },
+    {
+      "file": "forums/miikart-ask/icon_mini_myforums.png",
+      "originalFile": "icon_mini_myforums-ad39be84cd97de31.png",
+      "originalUrl": "https://archive.miikart.co/ask/ask.html_Files/icon_mini_myforums-ad39be84cd97de31.png",
+      "sourceUrl": "https://archive.miikart.co/ask/ask.html#chatlog__message-container-1530052292194074654",
+      "sharedInExport": "2026-07-23 22:21",
+      "sharedUtc": "2026-07-24T03:21:33.456Z",
+      "dateBasis": "The local timestamp in the Miikart Ask export and the UTC timestamp encoded in the Discord message ID both describe the 2026 discussion. The original asset date is unverified.",
+      "role": "A reply to the icon question supplies a 15 by 13 PNG. Every decoded RGBA pixel matches the earlier ASP.NET Forums GIF.",
+      "limits": "The 2002 directory listing is for the GIF donor. It does not date this PNG or prove that Roblox served this version in 2013.",
+      "width": 15,
+      "height": 13,
+      "responseTo": "https://archive.miikart.co/ask/ask.html#chatlog__message-container-1530027496261816422",
+      "comparison": {
+        "gif": "2013/forums/aspnet-donors/icon_mini_myforums.gif",
+        "originalUrl": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/icon_mini_myforums.gif",
+        "directoryModified": "2002-09-03 12:34",
+        "gifSha256": "57c9c7762263d8e974f707ac4318b769f0ac60311d833686bcaf2c81f1b90e4a",
+        "decodedRgbaSha256": "0341f0f05f50857b36835d8107d72c3ccd3df6a4b86ace8fc67ec9dafd3a5b53",
+        "identicalPixels": 195
+      },
+      "sha256": "4b453a6fa4bdd4b14efc8e288bdb9097dc221f6b20d411343e27f87093631c6b"
     }
   ],
   "notes": {

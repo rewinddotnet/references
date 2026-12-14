@@ -4408,7 +4408,13 @@
       "file": "frame/june/catalog-20140620.html",
       "originalFile": "frame/2014-june/catalog-20140620.source.html",
       "viewer": "signed out: Wayback's crawler; the banner has #header-login-container (Sign Up, Login), no AlertSpace",
-      "role": "Catalog landing"
+      "role": "Catalog landing",
+      "capture": "20140620155847",
+      "originalUrl": "http://www.roblox.com/catalog/",
+      "archiveUrl": "https://web.archive.org/web/20140620155847id_/http://www.roblox.com/catalog/",
+      "archiveDigest": "24K742E46IBWMIDZ6E4T3B6PYCQUR6O4",
+      "indexUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FCatalog%2F&from=2014&to=2014&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&filter=statuscode%3A200&limit=2500",
+      "sha256": "cbfd9bdd5f20080358121e34df15e8f61d1718cdb0291918224f93aae6d43004"
     },
     {
       "file": "frame/june/catalog-browse-20140620.html",
@@ -11119,6 +11125,55 @@
       "width": 1200,
       "height": 214,
       "sha256": "ab5c1e4bd17302728a6c577f4d41b45694dca60b584297154258b1a8b915fc24"
+    },
+    {
+      "file": "groups/route/web-groups-join.cdx.json",
+      "originalFile": "web-groups-join.cdx.json",
+      "kind": "archive-index",
+      "originalUrl": "https://web.archive.org/cdx/search/cdx?url=web.roblox.com%2Fgroups%2Fjoin&from=2011&to=20150228&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&limit=100",
+      "resourcePath": "web.roblox.com/groups/join",
+      "role": "The July 26, 2014 and February 7, 2015 anonymous responses on web.roblox.com redirect to the same /groups/join path on www.roblox.com. The matching www response redirects to the homepage on each date. The third web capture on February 22 has the same status and digest.",
+      "limits": "Anonymous route evidence only. The July redirect is later than the April to June window. These samples do not show the signed-in zero-membership page or establish whether that redirect was in place during June.",
+      "method": "Raw response bytes from the exact CDX query. Each hop was replayed separately without following HTTP redirects. Only the HTTP status, Location and archive dates are retained.",
+      "replaySamples": [
+        {
+          "url": "https://web.archive.org/web/20140726203215id_/http://web.roblox.com/groups/join",
+          "headers": [
+            "HTTP/1.1 302 Found",
+            "location: https://web.archive.org/web/20140726203215id_/http://www.roblox.com/groups/join",
+            "x-archive-orig-date: Sat, 26 Jul 2014 20:32:15 GMT",
+            "memento-datetime: Sat, 26 Jul 2014 20:32:15 GMT"
+          ]
+        },
+        {
+          "url": "https://web.archive.org/web/20140726203215id_/http://www.roblox.com/groups/join",
+          "headers": [
+            "HTTP/1.1 302 Found",
+            "location: /web/20140726203215id_/http://www.roblox.com/",
+            "x-archive-orig-date: Sat, 26 Jul 2014 20:32:16 GMT",
+            "memento-datetime: Sat, 26 Jul 2014 20:32:15 GMT"
+          ]
+        },
+        {
+          "url": "https://web.archive.org/web/20150207084857id_/http://web.roblox.com/groups/join",
+          "headers": [
+            "HTTP/1.1 302 Found",
+            "location: https://web.archive.org/web/20150207084857id_/http://www.roblox.com/groups/join",
+            "x-archive-orig-date: Sat, 07 Feb 2015 08:48:56 GMT",
+            "memento-datetime: Sat, 07 Feb 2015 08:48:57 GMT"
+          ]
+        },
+        {
+          "url": "https://web.archive.org/web/20150207084857id_/http://www.roblox.com/groups/join",
+          "headers": [
+            "HTTP/1.1 302 Found",
+            "location: /web/20150207084857id_/http://www.roblox.com/",
+            "x-archive-orig-date: Sat, 07 Feb 2015 08:48:56 GMT",
+            "memento-datetime: Sat, 07 Feb 2015 08:48:57 GMT"
+          ]
+        }
+      ],
+      "sha256": "662cbbc4020d5b4e91f8900f0aa62b2d6d2fffecf439bea07a1a90049f8b0c9d"
     }
   ],
   "notes": {

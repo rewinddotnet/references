@@ -1405,7 +1405,12 @@
       "role": "First template in the April 10, 2017 discussion of a badge template update. The author presents it as the existing template. Exact Spring 2013 file encoding is unverified.",
       "sourcePage": "https://devforum.roblox.com/t/an-updated-badge-template/35041",
       "sourceUpdatedAt": "2023-01-31T23:18:13.383Z",
-      "sha256": "e271bf0777ac84801004d9591bf126581e4b725b3298695ea091825c4d25ee99"
+      "sha256": "e271bf0777ac84801004d9591bf126581e4b725b3298695ea091825c4d25ee99",
+      "wikiBadgeTemplate": "shared/donors/creator-templates/wiki-CircularBadgeTemplate.png",
+      "samePixelsAs": "shared/donors/creator-templates/game-pass-template.png",
+      "limits": "The 2011 wiki file, this public 2017 attachment and the 2020 archived badge URL have different PNG encodings and identical decoded RGBA pixels. The 2014 recording shows the URL and shape only.",
+      "decodedRGBA8Sha256": "71e913981bd865d19462f4a44b66c31fe4576fcad288bb7ba8a81ec0b1440058",
+      "templateFrame": "2015/develop/badge/20141230-template-323s.png"
     },
     {
       "file": "donors/creator-templates/game-pass-template.png",
@@ -1413,7 +1418,20 @@
       "originalUrl": "https://www.roblox.com/images/GamePassTemplate.png",
       "retrievedAt": "2026-12-14T12:21:12+00:00",
       "role": "The 150 by 150 Game Pass template from the public ROBLOX image address. Exact Spring 2013 file encoding is unverified.",
-      "sha256": "23ffb520a0577d01d364aaf72b87e87b1e4ac0e3c54a0d84b0bb2262aebb5fd4"
+      "sha256": "23ffb520a0577d01d364aaf72b87e87b1e4ac0e3c54a0d84b0bb2262aebb5fd4",
+      "alternateBadgeCapture": {
+        "originalUrl": "http://www.roblox.com/images/CircularBadgeTemplate.png",
+        "capture": "20200619001643",
+        "archiveDigest": "R424JQXV22VVMTRONYFGAHNDZMUCQWTI",
+        "archiveUrl": "https://web.archive.org/web/20200619001643id_/http://www.roblox.com/images/CircularBadgeTemplate.png",
+        "indexUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fimages%2FCircularBadgeTemplate.png&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&limit=1000",
+        "sha256": "23ffb520a0577d01d364aaf72b87e87b1e4ac0e3c54a0d84b0bb2262aebb5fd4",
+        "role": "This archived response from the badge image URL is byte-identical to the separate Game Pass template already preserved here. Its date is outside the target windows.",
+        "relatedFile": "2015/develop/badge/20141230-template-323s.png"
+      },
+      "templateNameFrame": "2014/develop/june-game-pass/20140601-template-136s.png",
+      "wikiBadgeTemplate": "shared/donors/creator-templates/wiki-CircularBadgeTemplate.png",
+      "decodedRGBA8Sha256": "71e913981bd865d19462f4a44b66c31fe4576fcad288bb7ba8a81ec0b1440058"
     },
     {
       "file": "donors/chat/chatsound.mp3",
@@ -1460,6 +1478,29 @@
       "limits": "May 2011 donor. This image predates Spring 2013 and cannot establish subsequent template designs.",
       "role": "The official wiki shows a file chooser, a name field with a help icon and an Upload button on the ad form.",
       "sha256": "0df8953b631d664ce334a5f1b8ab745251c482f4b9bff5fc9d04ce6e3f8115a7"
+    },
+    {
+      "file": "donors/creator-templates/wiki-CircularBadgeTemplate.png",
+      "originalFile": "CircularBadgeTemplate.png",
+      "originalUrl": "http://wiki.roblox.com/images/b/bf/CircularBadgeTemplate.png",
+      "archiveUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z/images%2FCircularBadgeTemplate.png",
+      "filePageId": 10101,
+      "fileRevisionId": 39661,
+      "fileRevisionUtc": "2011-01-28T22:25:59Z",
+      "historyUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-history.xml.7z",
+      "historySha1": "efbe6a11b0169eba974d691b0cf4e476a5e72e48",
+      "imageArchiveSha1": "a61a5b24d463212976cff7a4d9130af79caf575b",
+      "role": "ROBLOX Wiki CircularBadgeTemplate. Every decoded RGBA pixel matches the DevForum template and the later HTTP response at the image path visible in the December 2014 recording.",
+      "limits": "The wiki file page has one recorded revision, in January 2011. The image bytes come from the 2018 wiki dump. The original 2013 to 2015 PNG encoding is unverified.",
+      "matchesAfterDecoding": [
+        "shared/donors/creator-templates/badge-template.png",
+        "shared/donors/creator-templates/game-pass-template.png"
+      ],
+      "decodedRGBA8Sha256": "71e913981bd865d19462f4a44b66c31fe4576fcad288bb7ba8a81ec0b1440058",
+      "templateFrame": "2015/develop/badge/20141230-template-323s.png",
+      "width": 150,
+      "height": 150,
+      "sha256": "95b0deab95d5bc807a205ff7a6dc4a173367dc96f1a37e6cb1d68804bd10cc07"
     }
   ],
   "notes": {

@@ -1881,12 +1881,35 @@
     {
       "file": "spring/verified-screenshots/groups/create-group-2013-blue.jpg",
       "originalFile": "spring/verified-screenshots/groups/create-group-2013-blue.jpg",
-      "role": "Create A Group form with name, description, emblem upload and entry settings."
+      "role": "Create A Group form with name, description, emblem upload and entry settings.",
+      "relatedFile": "2013/groups/wiki/Create_a_group_new.jpg",
+      "relatedFileRevisionUtc": "2013-07-02T00:25:23Z",
+      "relatedSha256": "7d180019b26dd74d02144dace87033381f1f72ea6f6de7ae2a9b0de4502c0c7e",
+      "viewer": "Create A Group form. Browser chrome and viewer identity are outside the crop.",
+      "limits": "Very close visual match to the July 2, 2013 wiki upload at the same dimensions. JPEG pixels differ, so the original source and date of this copy are unverified. The filename does not establish a Spring capture.",
+      "width": 1352,
+      "height": 763,
+      "sha256": "79b7b730af93b8cdc90b7829e4a9ed377e0719577e203758903b6285a29adbc0"
     },
     {
       "file": "spring/verified-screenshots/groups/create-group-201303-obc.png",
       "originalFile": "spring/verified-screenshots/groups/create-group-201303-obc.png",
-      "role": "Annotated administration page for an existing group, with Settings, Change Group Owner, Members and Group Treasury. No group creation form is visible."
+      "role": "Annotated administration page for an existing group, with Settings, Change Group Owner, Members and Group Treasury. No group creation form is visible.",
+      "originalUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbDem3eVmv-_TbhOBs_3saTuRhluJen21sz3GrzuRDhV3cmsrKdcKpRzKbyVusBLvn1AbPcLR_zOG9iy103Vn62-fPHiH_Pw6cyrPkIu2BVPdtMbgV7LyrWJ2tIkHc1TOjDsJn00NWiqOp/s1600/group1.PNG",
+      "articleUrl": "https://kncnewscast.blogspot.com/2013/03/epik-tutorial-making-group.html?m=0",
+      "metadataUrl": "https://kncnewscast.blogspot.com/feeds/posts/default/8005833038369291519?alt=json",
+      "title": "EPIK Tutorial: Making a Group",
+      "published": "2013-03-20T19:05:00.000-07:00",
+      "updated": "2013-04-06T20:13:03.174-07:00",
+      "publishedUtc": "2013-03-21T02:05:00Z",
+      "sourceMatch": "2013/groups/knc/admin-owner.png",
+      "sourceSha256": "07563146c027d7ee265367eba8d7fc578eb8a357bf2147729c47907b298c5436",
+      "dateBasis": "The article dates the annotated illustration to Spring 2013. All decoded RGBA pixels match the cited original at the same dimensions. The PNG encodings differ.",
+      "viewer": "Group owner on the administration page. The contributor added colored annotations.",
+      "limits": "This shows administration of an existing group. It cannot establish the creation form or membership tier.",
+      "width": 933,
+      "height": 508,
+      "sha256": "be0434a8bc337e78941fe58aae51346fc355e760a575917117d8fb0b9cf0e76f"
     },
     {
       "file": "spring/verified-screenshots/groups/create-group-720p-201308.png",
@@ -1914,7 +1937,24 @@
     {
       "file": "spring/verified-screenshots/groups/group-admin-info-sidebar-2013.png",
       "originalFile": "spring/verified-screenshots/groups/group-admin-info-sidebar-2013.png",
-      "role": "Annotated group rank and permissions grid with name, description, numeric rank, checkboxes and a color key."
+      "role": "Annotated group rank and permissions grid with name, description, numeric rank, checkboxes and a color key.",
+      "originalUrl": "http://wiki.roblox.com/images/a/a3/GroupAdmin.png",
+      "archiveUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z/images%2FGroupAdmin.png",
+      "fileRevisionUtc": "2013-02-08T06:32:55Z",
+      "fileRevisionId": 63792,
+      "filePageId": 14146,
+      "filePageRevisions": 1,
+      "historyUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-history.xml.7z",
+      "historySha1": "efbe6a11b0169eba974d691b0cf4e476a5e72e48",
+      "imageArchiveSha1": "a61a5b24d463212976cff7a4d9130af79caf575b",
+      "sourceMatch": "2013/groups/wiki/GroupAdmin.png",
+      "sourceSha256": "aa95ffa5789d6f5572fabcc8ca18365ccdb5cc5ae6027052e0b8224f8ceb52e8",
+      "dateBasis": "The timestamp belongs to the original wiki file page revision. All decoded RGBA pixels match the cited original at the same dimensions. The PNG encodings differ.",
+      "viewer": "Group permissions editor with a color key. The contributor marked up this screenshot.",
+      "limits": "The layout is a permissions editor. This crop cannot establish the rest of the administration page.",
+      "width": 815,
+      "height": 612,
+      "sha256": "9dd7c564847dc39606e87b7c503b2ddfa3b46f5bd57e85f7c136b6e3f64a9c08"
     },
     {
       "file": "spring/verified-screenshots/groups/group-admin-members-ref.png",
@@ -1924,7 +1964,19 @@
     {
       "file": "spring/verified-screenshots/groups/group-admin-payouts-aspx.png",
       "originalFile": "spring/verified-screenshots/groups/group-admin-payouts-aspx.png",
-      "role": "Group Creations page with Audio selected, a file picker and Create an Audio form. No group payout controls are visible."
+      "role": "Group Creations, Audio. A file chooser, upload charge and an empty Audio section appear beside the category list.",
+      "originalUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/4X/d/3/e/d3eb714e5a0c53f3fe99a42ed932fd51e675d78a.png",
+      "sourcePage": "https://devforum.roblox.com/t/any-item-that-can-be-purchased-for-the-group-should-be-able-to-be-purchased-with-either-group-or-personal-funds/19979/3",
+      "postId": 214989,
+      "title": "Any item that can be purchased for the group should be able to be purchased with either group or personal funds",
+      "publishedUtc": "2015-11-20T03:24:28.109Z",
+      "updatedUtc": "2022-08-26T21:11:51.456Z",
+      "dateBasis": "The public Developer Forum post supplies the publication date. The linked full-size attachment is byte-for-byte identical to the preserved PNG. The forum lists a later edit.",
+      "viewer": "A signed-in creator with a group selected in Develop. Ownership is not established.",
+      "limits": "Later donor from November 2015, outside all target windows. The filename is misleading. There are no payout controls on this page.",
+      "width": 803,
+      "height": 451,
+      "sha256": "1e3a7e29cae572036cff68c0c16161bb3603721a1fe08a1a76fe5580cfc6f969"
     },
     {
       "file": "spring/verified-screenshots/groups/group-admin-roles-grid-201208.png",
@@ -1934,12 +1986,39 @@
     {
       "file": "spring/verified-screenshots/groups/group-admin-settings-wiki.jpg",
       "originalFile": "spring/verified-screenshots/groups/group-admin-settings-wiki.jpg",
-      "role": "Group Settings panel with entry options, Builders Club and enemy controls, and Update."
+      "role": "Group Settings panel with entry options, Builders Club and enemy controls, and Update.",
+      "originalUrl": "http://wiki.roblox.com/images/b/bf/GroupSettingsPanel.jpg",
+      "archiveUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z/images%2FGroupSettingsPanel.jpg",
+      "fileRevisionUtc": "2011-07-28T11:38:26Z",
+      "fileRevisionId": 45772,
+      "filePageId": 11747,
+      "filePageRevisions": 1,
+      "historyUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-history.xml.7z",
+      "historySha1": "efbe6a11b0169eba974d691b0cf4e476a5e72e48",
+      "imageArchiveSha1": "a61a5b24d463212976cff7a4d9130af79caf575b",
+      "dateBasis": "The preserved JPEG is byte-for-byte identical to GroupSettingsPanel.jpg from the original Roblox Wiki export. Its only file page revision is dated July 28, 2011.",
+      "viewer": "Settings panel with Manual Approval selected. The viewer role is outside the crop.",
+      "limits": "An older donor predating all three target windows. The crop cannot establish whether additional controls were available later.",
+      "width": 244,
+      "height": 192,
+      "sha256": "8f4f4e97c90a8739b183b844003294138b9eb359b84c08aca278fa6445ea6e77"
     },
     {
       "file": "spring/verified-screenshots/groups/group-audit-log-aspx.png",
       "originalFile": "spring/verified-screenshots/groups/group-audit-log-aspx.png",
-      "role": "Group audit log with Date, User, Rank and Description columns. The visible rows are dated December 8 to 10, 2015."
+      "role": "Audit Log table with Date, User, Rank and Description. The displayed entries span December 8 through 10, 2015.",
+      "originalUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/4X/0/d/d/0dd9e24d324bb298fcdc9b6d04dcf4edeecbd6c4.png",
+      "sourcePage": "https://devforum.roblox.com/t/specifcy-what-a-user-configured-in-an-asset-in-group-audit-logs/20490/1",
+      "postId": 219281,
+      "title": "Specifcy what a user configured in an asset in group audit logs",
+      "publishedUtc": "2015-12-10T18:24:33.471Z",
+      "updatedUtc": "2022-07-22T00:47:30.939Z",
+      "dateBasis": "The public Developer Forum post supplies the publication date. The linked full-size attachment is byte-for-byte identical to the preserved PNG. The forum lists a later edit.",
+      "viewer": "Viewer with access to the audit log. Rank and ownership of the viewer are outside the image.",
+      "limits": "Later donor from December 2015. The crop omits the page header, filter controls and pager. It cannot establish their earlier layout.",
+      "width": 815,
+      "height": 618,
+      "sha256": "dad6633a0c5dfb4c0d310e997ec2c1397048fdd03e1d2a658b7dcc24bcc9f947"
     },
     {
       "file": "spring/verified-screenshots/groups/my-groups-signed-in-2013.jpg",

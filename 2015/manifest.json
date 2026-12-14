@@ -9816,12 +9816,32 @@
     {
       "file": "settings/account-connect-video/account-connect-01-102s.png",
       "originalFile": "settings/2015F-account-connect-video/-2l_f9C0c6g-102.png",
-      "originalUrl": "https://www.youtube.com/watch?v=-2l_f9C0c6g"
+      "originalUrl": "https://www.youtube.com/watch?v=-2l_f9C0c6g",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=-2l_f9C0c6g&t=102s",
+      "publishedUtc": "2014-12-17T04:13:46Z",
+      "published": "2014-12-16T20:13:46-08:00",
+      "frameSeconds": 102,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "role": "Account settings from the December 16 recording that also shows the message report form. The Windows taskbar shows December 16.",
+      "sha256": "9d5f6eb924925abe99991309bcfb5f43a1e0ecd6c9e792d87ce1ce6554c72ccc"
     },
     {
       "file": "settings/account-connect-video/account-connect-01-97s.png",
       "originalFile": "settings/2015F-account-connect-video/-2l_f9C0c6g-97.png",
-      "originalUrl": "https://www.youtube.com/watch?v=jVa5PKbOlgE"
+      "originalUrl": "https://www.youtube.com/watch?v=-2l_f9C0c6g",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=-2l_f9C0c6g&t=97s",
+      "publishedUtc": "2014-12-17T04:13:46Z",
+      "published": "2014-12-16T20:13:46-08:00",
+      "frameSeconds": 97,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "role": "Account settings from the December 16 recording that also shows the message report form. The Windows taskbar shows December 16.",
+      "sha256": "f9783024372edaef0b05f0550bac7cf29143bec27676ee1e81dca1effb5d0bb4"
     },
     {
       "file": "settings/account-connect-video/account-connect-02-126s.png",
@@ -14282,6 +14302,215 @@
       "role": "The same group now appears in a single-entry left column beneath green Create and an up arrow. The center has Search all groups, the emblem, owner, count, My Rank and Members and Store tabs. Controls on the right shows Make Primary and Leave Group. The location bar shows the gid parameter. No Related Searches overlay is visible yet.",
       "limits": "The browser subsequently adds ads or link styling. Only the visible page state at this timestamp is documented.",
       "sha256": "02cbfae85f87e1b927f3ecf6214b875b6403edd0418ae1ac3cd3dc57614de510"
+    },
+    {
+      "file": "settings/february-updates/account-settings-saved-20150217-190.2s.png",
+      "originalFile": "pMaZwFYwXxc-190.2s-crop.png",
+      "originalUrl": "https://www.youtube.com/watch?v=pMaZwFYwXxc",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=pMaZwFYwXxc&t=190s",
+      "publishedDate": "2015-02-17",
+      "title": "How to change your blurb/bio on ROBLOX. | ROBLOX Classic Tutorials",
+      "channel": "Lucarr",
+      "frameSeconds": 190.2,
+      "frameRate": 25.0,
+      "frameSize": [
+        640,
+        360
+      ],
+      "crop": {
+        "left": 78,
+        "top": 112,
+        "width": 331,
+        "height": 90
+      },
+      "viewer": "Signed-in desktop My Account with a verified email address, shown by the website in masked form. The recording changes the personal blurb.",
+      "role": "After a personal blurb update, My Account shows “Your settings have been updated.” in a pale blue strip below the heading. Settings is selected in the row of six tabs.",
+      "limits": "A 360p source. This records a successful main Settings update, independently corroborating the same notice after a Social update on February 16.",
+      "sha256": "3429c3cbde6b94b17510117fbb030ebcfb02ddcf843e56ccb3e21bbdaa6130c7"
+    },
+    {
+      "file": "settings/february-updates/account-settings-update-20150217-186.2s.png",
+      "originalFile": "pMaZwFYwXxc-186.2s-crop.png",
+      "originalUrl": "https://www.youtube.com/watch?v=pMaZwFYwXxc",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=pMaZwFYwXxc&t=186s",
+      "publishedDate": "2015-02-17",
+      "title": "How to change your blurb/bio on ROBLOX. | ROBLOX Classic Tutorials",
+      "channel": "Lucarr",
+      "frameSeconds": 186.2,
+      "frameRate": 25.0,
+      "frameSize": [
+        640,
+        360
+      ],
+      "crop": {
+        "left": 78,
+        "top": 124,
+        "width": 318,
+        "height": 121
+      },
+      "viewer": "Signed-in desktop My Account with a verified email address, shown by the website in masked form. The recording changes the personal blurb.",
+      "role": "The Credentials section has Change Password, then a masked Email address, Verified, Change Email, a checked newsletter box, Account Connect and the blue Update being clicked.",
+      "limits": "A 360p source. The checked box is a state for this viewer, not evidence of a default. The crop excludes the personal blurb.",
+      "sha256": "84a0d3851a969ff0f516c1d13096d36434a1629a77b1f716e39805f8545f71a8"
+    },
+    {
+      "file": "settings/february-updates/account-social-saved-20150216-83.7s.png",
+      "originalFile": "mlm7aigPYtA-83.7s-crop.png",
+      "originalUrl": "https://www.youtube.com/watch?v=mlm7aigPYtA",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=mlm7aigPYtA&t=83s",
+      "publishedDate": "2015-02-16",
+      "title": "[PART 2] How to get Social Media Icons on ROBLOX [FACEBOOK]",
+      "channel": "YourPiece",
+      "frameSeconds": 83.7,
+      "frameRate": 30,
+      "frameSize": [
+        1278,
+        720
+      ],
+      "crop": {
+        "left": 177,
+        "top": 105,
+        "width": 625,
+        "height": 191
+      },
+      "viewer": "Signed-in desktop My Account, Social tab, regular verified address. Verified and Change Email appear in the Credentials area at 8.2s.",
+      "role": "After Update on Social, My Account returns to Settings. A light blue message with a thin blue border between the heading and tabs reads “Your settings have been updated.” Account Info appears below the tabs.",
+      "limits": "This demonstrates a successful social update only. It does not establish outcomes for Privacy, Billing, moderation or any other action.",
+      "sha256": "100e64cee2bd534f87291e2f75a0fd1081065c09ca8b9614da5ac78058ac914f"
+    },
+    {
+      "file": "settings/february-updates/account-social-tab-20150216-80.5s.png",
+      "originalFile": "mlm7aigPYtA-80.5s-crop.png",
+      "originalUrl": "https://www.youtube.com/watch?v=mlm7aigPYtA",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=mlm7aigPYtA&t=80s",
+      "publishedDate": "2015-02-16",
+      "title": "[PART 2] How to get Social Media Icons on ROBLOX [FACEBOOK]",
+      "channel": "YourPiece",
+      "frameSeconds": 80.5,
+      "frameRate": 30,
+      "frameSize": [
+        1278,
+        720
+      ],
+      "crop": {
+        "left": 174,
+        "top": 110,
+        "width": 632,
+        "height": 140
+      },
+      "viewer": "Signed-in desktop My Account, Social tab, regular verified address. Verified and Change Email appear in the Credentials area at 8.2s.",
+      "role": "Before the update, Social is the selected tab under My Account. The other tabs are Settings, Privacy, Billing, Security and Moderation History. The section heading is Social Networks.",
+      "limits": "The crop excludes social identifiers and network profile text.",
+      "sha256": "8ec87e6fa6ab7cbeda42e9c995b80a42dbc9364463f2258d78ebfb6684b648cf"
+    },
+    {
+      "file": "settings/february-updates/account-social-update-20150216-80.3s.png",
+      "originalFile": "mlm7aigPYtA-80.3s-crop.png",
+      "originalUrl": "https://www.youtube.com/watch?v=mlm7aigPYtA",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=mlm7aigPYtA&t=80s",
+      "publishedDate": "2015-02-16",
+      "title": "[PART 2] How to get Social Media Icons on ROBLOX [FACEBOOK]",
+      "channel": "YourPiece",
+      "frameSeconds": 80.3,
+      "frameRate": 30,
+      "frameSize": [
+        1278,
+        720
+      ],
+      "crop": {
+        "left": 171,
+        "top": 401,
+        "width": 140,
+        "height": 175
+      },
+      "viewer": "Signed-in desktop My Account, Social tab, regular verified address. Verified and Change Email appear in the Credentials area at 8.2s.",
+      "role": "The blue Update control below Twitch and Visible to in Social Networks. The recording shows an update and a page load immediately afterwards.",
+      "limits": "Only the labels and control are retained. The fields to the right are excluded.",
+      "sha256": "9a41657dd87cd82be2ce56e0f0dcb0ef5175ab18d14805a12bba20d707c2b335"
+    },
+    {
+      "file": "settings/june-parent-email/change-parent-email-20150623-34.3s.png",
+      "originalFile": "smvc6AYGXAI-34.3s-crop.png",
+      "originalUrl": "https://www.youtube.com/watch?v=smvc6AYGXAI",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=smvc6AYGXAI&t=34s",
+      "publishedDate": "2015-06-23",
+      "title": "ROBLOX| How To Verify Your Email Or Change Your Email",
+      "channel": "ɪɪ ςσкιєʑʑ",
+      "frameSeconds": 34.3,
+      "frameRate": 30,
+      "frameSize": [
+        1280,
+        676
+      ],
+      "crop": {
+        "left": 440,
+        "top": 225,
+        "width": 390,
+        "height": 262
+      },
+      "viewer": "Signed-in desktop account with an unverified parent address. The controls are explicitly parent-specific. The recording uses a yellow mouse highlight.",
+      "role": "The blank Change Email Address dialog uses Parent’s Email Address and Verify Password, then blue Update and gray Cancel. No X is visible. These labels also occur in the June 2014 AddEmail.js controller.",
+      "limits": "June 23, 2015, outside all three target windows. This parent-email branch cannot establish ordinary 13+ account behavior or the availability of these controls during winter. This is a blank form. No keyboard behavior or validation rule is established.",
+      "evidenceKind": "later donor",
+      "target": "2015",
+      "viewerState": "parent email, unverified",
+      "sha256": "3c17596a46c8111844468981b06f29c961b12363a70179bae063ab14a8b649e3"
+    },
+    {
+      "file": "settings/june-parent-email/change-parent-email-confirmation-20150623-52.4s.png",
+      "originalFile": "smvc6AYGXAI-52.4s-crop.png",
+      "originalUrl": "https://www.youtube.com/watch?v=smvc6AYGXAI",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=smvc6AYGXAI&t=52s",
+      "publishedDate": "2015-06-23",
+      "title": "ROBLOX| How To Verify Your Email Or Change Your Email",
+      "channel": "ɪɪ ςσкιєʑʑ",
+      "frameSeconds": 52.4,
+      "frameRate": 30,
+      "frameSize": [
+        1280,
+        676
+      ],
+      "crop": {
+        "left": 440,
+        "top": 225,
+        "width": 390,
+        "height": 262
+      },
+      "viewer": "Signed-in desktop account with an unverified parent address. The controls are explicitly parent-specific. The recording uses a yellow mouse highlight.",
+      "role": "Email Address Changed. The line “An email has been sent for verification.” appears above one blue OK button. No X is visible.",
+      "limits": "June 23, 2015, outside all three target windows. This parent-email branch cannot establish ordinary 13+ account behavior or the availability of these controls during winter. The still shows the success state only.",
+      "evidenceKind": "later donor",
+      "target": "2015",
+      "viewerState": "parent email, unverified",
+      "sha256": "16aed2430c2f234cd98bdf3f9caa645304a54930aa1c0966f62f5c781818bdad"
+    },
+    {
+      "file": "settings/june-parent-email/parent-email-controls-20150623-33.8s.png",
+      "originalFile": "smvc6AYGXAI-33.8s-crop.png",
+      "originalUrl": "https://www.youtube.com/watch?v=smvc6AYGXAI",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=smvc6AYGXAI&t=33s",
+      "publishedDate": "2015-06-23",
+      "title": "ROBLOX| How To Verify Your Email Or Change Your Email",
+      "channel": "ɪɪ ςσкιєʑʑ",
+      "frameSeconds": 33.8,
+      "frameRate": 30,
+      "frameSize": [
+        1280,
+        676
+      ],
+      "crop": {
+        "left": 294,
+        "top": 360,
+        "width": 550,
+        "height": 148
+      },
+      "viewer": "Signed-in desktop account with an unverified parent address. The controls are explicitly parent-specific. The recording uses a yellow mouse highlight.",
+      "role": "The Credentials section shows Password, then Parent’s email with a masked address, Verify Parent’s Email and Change Parent’s Email. The cursor activates Change Parent’s Email.",
+      "limits": "June 23, 2015, outside all three target windows. This parent-email branch cannot establish ordinary 13+ account behavior or the availability of these controls during winter. Only the Credentials section and its Update button are included.",
+      "evidenceKind": "later donor",
+      "target": "2015",
+      "viewerState": "parent email, unverified",
+      "sha256": "1b4d562acb66d2ca3f5cc62b163e8b5f4721fbd1d50ebd9ea392edef038203fa"
     }
   ],
   "notes": {

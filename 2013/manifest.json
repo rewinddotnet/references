@@ -107,7 +107,14 @@
     },
     {
       "file": "game-detail/frame-discovery/ProgressIndicator4.gif",
-      "originalFile": "game-detail/2013E/frame-discovery/ProgressIndicator4.gif"
+      "originalFile": "game-detail/2013E/frame-discovery/ProgressIndicator4.gif",
+      "capture": "20130216200826",
+      "originalUrl": "http://www.roblox.com/images/ProgressIndicator4.gif",
+      "archiveUrl": "https://web.archive.org/web/20130216200826id_/http://www.roblox.com/images/ProgressIndicator4.gif",
+      "role": "The 48×17 three-block indicator is byte-identical to 2013/game-detail/frame-discovery/ProgressIndicator4.gif and the Accounts/ProgressIndicator.gif resource used by 2014/settings/account/AddEmail.js. Three blocks are visible at 207.1s in nmpDdOUPhVQ. The footage does not identify which image URL the Spring page requested.",
+      "sha256": "31ad867fe7f53c1ad19ed3e7e2949480d22b09afb834958073f272804a05b27a",
+      "archiveDigest": "QN7Z7KDO5KBIH54AGTSMD5WNQRBHYZZ2",
+      "equivalentCapture": "https://web.archive.org/web/20131213232423id_/http://www.roblox.com/images/Accounts/ProgressIndicator.gif"
     },
     {
       "file": "game-detail/game.html",
@@ -19343,6 +19350,191 @@
       "role": "The address remains My/Groups.aspx. A single gray search strip with the placeholder Search all groups and a Search button sits above an illustration of colorful figures in a ring, a centered gray Create a group caption and a red membership notice with a blue final link. This view has no memberships column, Join/Create cards, clan prompt or suggestions. A browser ad-blocking extension icon is visible. The frame cannot determine normal advertising placement or the appearance for Builders Club members.",
       "limits": "July 7, 2013 Pacific time, 45 days after the Spring target window. Same BannerRedesign generation. Use as a dated donor.",
       "sha256": "8239e8ba9c03bb50e14bb29bc2bd7a9c9454ab721400e15f6e88e5180c7214c7"
+    },
+    {
+      "file": "settings/spring-email/account-email-controls-20130216-198s.png",
+      "originalFile": "nmpDdOUPhVQ-198s-crop.png",
+      "originalUrl": "https://www.youtube.com/watch?v=nmpDdOUPhVQ",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=nmpDdOUPhVQ&t=198s",
+      "publishedDate": "2013-02-16",
+      "title": "How to get Verified, Bonafide, Plaidafied when you have Verified sign.",
+      "channel": "Nuwn RBLX",
+      "frameSeconds": 198.0,
+      "frameRate": 10,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "crop": {
+        "left": 242,
+        "top": 276,
+        "width": 536,
+        "height": 410
+      },
+      "viewer": "Signed-in 13+ desktop account, free membership, address on file and not yet verified. The Windows taskbar shows February 16, 2013, matching the upload date.",
+      "role": "My/Account.aspx. Verify Email, then Change Email, to the right of a masked address. Account Connect, the personal blurb and Privacy follow on this account. The Privacy rows cover chat, invitations, private messages and following.",
+      "limits": "A crop excludes the birth date and navigation account name. This single recording does not establish which other viewers could change an address or see different account controls.",
+      "sha256": "1e687ccb22866a88fb50ce5f4f487c94927db29c8cb695e363f50f5b048af4a1"
+    },
+    {
+      "file": "settings/spring-email/change-email-20130216-198.5s.png",
+      "originalFile": "nmpDdOUPhVQ-198.5s-crop.png",
+      "originalUrl": "https://www.youtube.com/watch?v=nmpDdOUPhVQ",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=nmpDdOUPhVQ&t=198s",
+      "publishedDate": "2013-02-16",
+      "title": "How to get Verified, Bonafide, Plaidafied when you have Verified sign.",
+      "channel": "Nuwn RBLX",
+      "frameSeconds": 198.5,
+      "frameRate": 10,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "crop": {
+        "left": 426,
+        "top": 270,
+        "width": 416,
+        "height": 198
+      },
+      "viewer": "Signed-in 13+ desktop account, free membership, address on file and not yet verified. The Windows taskbar shows February 16, 2013, matching the upload date.",
+      "role": "Opening Change Email Address. The panel has an X at the upper right, an Email Address field with a caret, a Verify Password field, a pale blue Update button and a gray Cancel button.",
+      "limits": "The panel is shown before either value is entered. This still does not demonstrate keyboard handling, close behavior or the exact enabling condition.",
+      "sha256": "fdb62b63453be5c1b0d2ff7d8eae0c81361e7724b1ce589439338668ac3a3bc7"
+    },
+    {
+      "file": "settings/spring-email/change-email-buttons-20130216-204.4s.png",
+      "originalFile": "nmpDdOUPhVQ-204.4s-crop.png",
+      "originalUrl": "https://www.youtube.com/watch?v=nmpDdOUPhVQ",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=nmpDdOUPhVQ&t=204s",
+      "publishedDate": "2013-02-16",
+      "title": "How to get Verified, Bonafide, Plaidafied when you have Verified sign.",
+      "channel": "Nuwn RBLX",
+      "frameSeconds": 204.4,
+      "frameRate": 10,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "crop": {
+        "left": 550,
+        "top": 404,
+        "width": 170,
+        "height": 32
+      },
+      "viewer": "Signed-in 13+ desktop account, free membership, address on file and not yet verified. The Windows taskbar shows February 16, 2013, matching the upload date.",
+      "role": "Change Email Address while editing. Update is dark blue next to a gray Cancel, unlike the pale Update in the initial frame.",
+      "limits": "Only the buttons are retained. The recording establishes a visual state change, not the validation rule or click behavior for an incomplete form.",
+      "sha256": "c5e9b31d81dae87a06dfe438e4c495af9386b483c813a814e30b06ca48a235d3"
+    },
+    {
+      "file": "settings/spring-email/change-email-confirmation-20130216-207.2s.png",
+      "originalFile": "nmpDdOUPhVQ-207.2s-crop.png",
+      "originalUrl": "https://www.youtube.com/watch?v=nmpDdOUPhVQ",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=nmpDdOUPhVQ&t=207s",
+      "publishedDate": "2013-02-16",
+      "title": "How to get Verified, Bonafide, Plaidafied when you have Verified sign.",
+      "channel": "Nuwn RBLX",
+      "frameSeconds": 207.2,
+      "frameRate": 10,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "crop": {
+        "left": 426,
+        "top": 272,
+        "width": 416,
+        "height": 176
+      },
+      "viewer": "Signed-in 13+ desktop account, free membership, address on file and not yet verified. The Windows taskbar shows February 16, 2013, matching the upload date.",
+      "role": "Email Address Changed confirmation. The centered text reads “An email has been sent for verification.” There is one large blue OK button and no visible X. The next frames return to My/Account.aspx.",
+      "limits": "This shows the success state. It does not demonstrate error handling, keyboard behavior or the rules for other viewer states.",
+      "sha256": "fb6d98a5076257139aad939ab05777e2cac25788dfe7663b563c7d415b6f21b2"
+    },
+    {
+      "file": "settings/spring-email/change-email-progress-20130216-207.1s.png",
+      "originalFile": "nmpDdOUPhVQ-207.1s-crop.png",
+      "originalUrl": "https://www.youtube.com/watch?v=nmpDdOUPhVQ",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=nmpDdOUPhVQ&t=207s",
+      "publishedDate": "2013-02-16",
+      "title": "How to get Verified, Bonafide, Plaidafied when you have Verified sign.",
+      "channel": "Nuwn RBLX",
+      "frameSeconds": 207.1,
+      "frameRate": 10,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "crop": {
+        "left": 550,
+        "top": 404,
+        "width": 170,
+        "height": 32
+      },
+      "viewer": "Signed-in 13+ desktop account, free membership, address on file and not yet verified. The Windows taskbar shows February 16, 2013, matching the upload date.",
+      "role": "Change Email Address between editing and confirmation. Three small blocks occupy the area where the Update and Cancel buttons appeared.",
+      "limits": "Only the button area is included. A transitional frame cannot establish timing, animation or all controls available during a request.",
+      "sha256": "c49e85f13b5652c151230ef5a7f6e00f0d1b850f0fc9a4360802516348f9d64a"
+    },
+    {
+      "file": "settings/spring-email/change-email-progress-title-20130216-207.1s.png",
+      "originalFile": "nmpDdOUPhVQ-207.1s-crop.png",
+      "originalUrl": "https://www.youtube.com/watch?v=nmpDdOUPhVQ",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=nmpDdOUPhVQ&t=207s",
+      "publishedDate": "2013-02-16",
+      "title": "How to get Verified, Bonafide, Plaidafied when you have Verified sign.",
+      "channel": "Nuwn RBLX",
+      "frameSeconds": 207.1,
+      "frameRate": 10,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "crop": {
+        "left": 458,
+        "top": 292,
+        "width": 348,
+        "height": 48
+      },
+      "viewer": "Signed-in 13+ desktop account, free membership, address on file and not yet verified. The Windows taskbar shows February 16, 2013, matching the upload date.",
+      "role": "At the same timestamp as the progress indicator, the title remains Change Email Address and the X is still visible.",
+      "limits": "The fields are excluded. The frame cannot establish that the X was actionable during processing.",
+      "sha256": "725d41476b12b24251f66daf652412009b195ca46c28c22d4f62d161f142e084"
+    },
+    {
+      "file": "settings/spring-email/email-verified-20130216-248s.png",
+      "originalFile": "nmpDdOUPhVQ-248s-crop.png",
+      "originalUrl": "https://www.youtube.com/watch?v=nmpDdOUPhVQ",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=nmpDdOUPhVQ&t=248s",
+      "publishedDate": "2013-02-16",
+      "title": "How to get Verified, Bonafide, Plaidafied when you have Verified sign.",
+      "channel": "Nuwn RBLX",
+      "frameSeconds": 248.0,
+      "frameRate": 10,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "crop": {
+        "left": 246,
+        "top": 80,
+        "width": 776,
+        "height": 182
+      },
+      "viewer": "Same desktop recording as the 13+ free account. This cropped page does not show a membership, identity or signed-in header.",
+      "role": "Email verification completion page. A green check precedes “Thank You!” and “Your email has been verified”. A small green Done button is centered below.",
+      "limits": "Only the page body is preserved. This is a distinct later page after viewing an inbox. It does not show the address change confirmation, the full verification URL, or where Done leads.",
+      "sha256": "7b4a4fa4cea909cbe6c524b8273059ec23aeaa8dd6a53810dec71a1acb3b440e"
+    },
+    {
+      "file": "settings/spring-email/Accounts-btn_blue_ok_l.png",
+      "originalFile": "btn_blue_ok_l.png",
+      "capture": "20130222211822",
+      "originalUrl": "http://www.roblox.com/images/Accounts/btn_blue_ok_l.png",
+      "archiveUrl": "https://web.archive.org/web/20130222211822id_/http://www.roblox.com/images/Accounts/btn_blue_ok_l.png",
+      "role": "The 102×100 OK sprite has two 102×50 states. The Spring account stylesheet 2013/spring/css/main-10.css uses .btn_blue_ok_l for this exact URL. The control appears at 207.2s in nmpDdOUPhVQ.",
+      "archiveDigest": "BH2NZKHY4MJEAAQK5UEVRO7I7XOHEBZK",
+      "sha256": "7b224b6cebeaac8be5f29e7caf78597f8eea46a81624d5a130a01a3613ed8eb1"
     }
   ],
   "notes": {

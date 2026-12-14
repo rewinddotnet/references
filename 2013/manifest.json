@@ -16216,7 +16216,13 @@
       "originalUrl": "http://www.roblox.com/contests/leaders.aspx?id=25&zone=1",
       "capture": "20130407113041",
       "archiveUrl": "https://web.archive.org/web/20130407113041id_/http://www.roblox.com/contests/leaders.aspx?id=25&zone=1",
-      "role": "April 7 direct link to the 2010 Honor the ROBLOX Interns leaderboard (ID 25). The original ASP.NET response includes nested full documents. The May History page links contests 27 through 51."
+      "role": "April 7 direct link to the 2010 Honor the ROBLOX Interns leaderboard (ID 25). The original ASP.NET response includes nested full documents. The May History page links contests 27 through 51.",
+      "archiveDigest": "EZPGZLYWDE37ERVY2RHBFMDLNT3GUTOY",
+      "indexUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fcontests%2Fleaders.aspx%2A&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&from=2013&to=2015&limit=1400&filter=statuscode%3A200",
+      "sha256": "9730f98d3646df8cb704b5f4fff7dd05441ab66da924902c7beb35150b81ba7e",
+      "viewer": "Signed out. Sign Up and Login are visible.",
+      "standings": "The selected Leaders tab and contest title precede two ContestBox sections. Highest Rated Places has 20 cards and Most Accurate Voters has 10.",
+      "limits": "The response includes three closing html tags. Both standings sections follow the second one. A parser that stops at an earlier document boundary can miss both. The contest ran earlier than the date of this page capture."
     },
     {
       "file": "spring/pages/forum-may.html",
@@ -18977,7 +18983,8 @@
       "archiveUrl": "https://web.archive.org/web/20130227070458id_/http://c0.roblox.com/robloxteamsitedownimage1",
       "role": "Site Offline team artwork from the image address in the January 23, 2013 maintenance page.",
       "sha256": "2efe6eef48708db652d93eb5af70eae6b3c69717eca2ee3db0914a41eb9368dc",
-      "linkedFrom": "spring/pages/maintenance.html"
+      "linkedFrom": "spring/pages/maintenance.html",
+      "referencedIn": "2013/maintenance/20130501-site-offline.html"
     },
     {
       "file": "spring/media/badge-builders-club.png",
@@ -25306,6 +25313,20 @@
       "width": 1890,
       "height": 866,
       "sha256": "f856ebfcbb3a1c24904623c673523801d336c0da934737b4b9cdb3c5a23fb88f"
+    },
+    {
+      "file": "maintenance/20130501-site-offline.html",
+      "originalFile": "FulfillConstraint.aspx",
+      "capture": "20130501051041",
+      "originalUrl": "http://www.roblox.com/Login/FulfillConstraint.aspx?ReturnUrl=http%3a%2f%2fwww.roblox.com%2fRobloxDefaultErrorPage.aspx%3fid%3d16121ad2-d5f0-4060-a0ce-f42fc5611f33%26mode%3d%26code%3d404",
+      "archiveUrl": "https://web.archive.org/web/20130501051041id_/http://www.roblox.com/Login/FulfillConstraint.aspx?ReturnUrl=http%3a%2f%2fwww.roblox.com%2fRobloxDefaultErrorPage.aspx%3fid%3d16121ad2-d5f0-4060-a0ce-f42fc5611f33%26mode%3d%26code%3d404",
+      "archiveDigest": "56WZN6OR2WUNWUW7OXFYGJOHS7ZUKQTG",
+      "indexUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FLogin%2FFulfillConstraint.aspx%2A&from=20130201&to=20130523&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&filter=statuscode%3A200&limit=210",
+      "viewer": "Public archive response. No signed-in state is established.",
+      "role": "The May 1 Site Offline document includes the maintenance and upgrades message, the return prompt and site footer. Its Offline image has the same URL as the February 27 capture.",
+      "limits": "This is the response delivered to a request with a 404-page return address. A particular cause or duration of the outage cannot be inferred from that parameter.",
+      "imageReference": "2013/spring/media/Maintenance.jpg",
+      "sha256": "5de9021cf6e69fa8b7a1d411c9a5eebb9117c4d12f302e2eaf3264ba38a87953"
     }
   ],
   "notes": {

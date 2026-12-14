@@ -8733,6 +8733,203 @@
       "role": "AccountMVC.js calls GenericModal.open for the Verify Email response. The message uses a small, image-free panel with OK, an 80% black overlay, and overlay and Escape dismissal enabled. This separate controller is not the Change Email dialog.",
       "limits": "Both AddEmail.js and AccountMVC.js match the June 2014 Hamblox cache byte for byte. The date of this individual script within the month and the account states eligible to open the dialog are unverified.",
       "sha256": "b5d7a7232b42344d45ac9d5d320ea29a2e6b9a09429476500117f2af8d2b41c7"
+    },
+    {
+      "file": "groups/video/20140403-my-groups-two-memberships-180s.png",
+      "originalFile": "MfDWo3Pmj1A-180s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=MfDWo3Pmj1A",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=MfDWo3Pmj1A&t=180s",
+      "title": "ROBLOX Website: My Account",
+      "channel": "ReallyShadow",
+      "publishedUtc": "2014-04-03T10:09:09+00:00",
+      "frameSeconds": 180,
+      "frameSize": [
+        1280,
+        700
+      ],
+      "published": "2014-04-03T03:09:09-07:00",
+      "sourceFormat": "136",
+      "sourceSha256": "850310a0ee13f45bcd2ecbc9ed09caad0a99ae1b892a271ca74148f3cad64c33",
+      "viewer": "Signed-in desktop member on web.roblox.com. The lower-right Windows clock reads April 3, 2014. The account name and bookmark bar are visible as published.",
+      "visibleUrl": "web.roblox.com/My/Groups.aspx",
+      "role": "The left column contains Create, a red marker and two group rows. A name wraps to a second line. No up arrow is visible here. A long description is expanded. The selected role reads Customer. Group Admin, Make Primary and Leave Group appear on the right. The four visible tabs are Members, Allies, Enemies and Store. No shout or Funds strip is visible in this state. The role name by itself does not establish the granted permissions.",
+      "sha256": "471b57c6b8cbb9a316e4f57e2bcf85b109c05f6d1c27d59d57f880e5d8a6a6eb"
+    },
+    {
+      "file": "messages/video/20140403-notifications-empty-204s.png",
+      "originalFile": "MfDWo3Pmj1A-204s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=MfDWo3Pmj1A",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=MfDWo3Pmj1A&t=204s",
+      "title": "ROBLOX Website: My Account",
+      "channel": "ReallyShadow",
+      "publishedUtc": "2014-04-03T10:09:09+00:00",
+      "frameSeconds": 204,
+      "frameSize": [
+        1280,
+        700
+      ],
+      "published": "2014-04-03T03:09:09-07:00",
+      "sourceFormat": "136",
+      "sourceSha256": "850310a0ee13f45bcd2ecbc9ed09caad0a99ae1b892a271ca74148f3cad64c33",
+      "viewer": "Signed-in desktop member on web.roblox.com. The lower-right Windows clock reads April 3, 2014. The account name and bookmark bar are visible as published.",
+      "visibleUrl": "web.roblox.com/my/messages/?announcements",
+      "role": "The four tabs are Inbox, Sent, Notifications and Archive. The selected Notifications tab has a blue-outlined zero badge. Two lines identify the source of notifications and state there are no notifications. A skyscraper ad sits outside the left content column. No messages or correspondents are displayed.",
+      "sha256": "98f9e67c40910861480bcb3cf593978f3d8c6d897c865491d2e9111786e30bd0"
+    },
+    {
+      "file": "groups/video/20140412-my-groups-owner-155s.png",
+      "originalFile": "IWHvsdmWKMs-155s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=IWHvsdmWKMs",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=IWHvsdmWKMs&t=155s",
+      "title": "Roblox 2014 good group",
+      "channel": "ernestas malinauskas",
+      "publishedUtc": "2014-04-12T23:25:55+00:00",
+      "frameSeconds": 155,
+      "frameSize": [
+        1276,
+        720
+      ],
+      "published": "2014-04-12T16:25:55-07:00",
+      "sourceFormat": "136",
+      "sourceSha256": "a954320f4211d925102d4de5a133e44ed2d4c28cde6df43b74a95a74a6f9fa6e",
+      "viewer": "Signed-in group owner. My Rank reads Owner. Chrome on web.roblox.com. The Windows clock shows April 13, 2014 local time. YouTube publication metadata is April 12 Pacific.",
+      "visibleUrl": "web.roblox.com/My/Groups.aspx?gid=1080904",
+      "role": "The ROBLOX.com tab shows four memberships, a green Create button, a pale up arrow, and a red marker on the first group. Search all groups is centered above only the middle column. Funds shows zero of both currencies above Controls on the right. Controls are Group Admin, Advertise Group, Make Primary, Leave Group and Audit Log. The center has a shout input, Members and Store tabs and a Member (0) roster with No results found. The group itself has two members. This is an empty role roster inside a group the viewer owns.",
+      "sha256": "8f4f0fdd9014fa0613a8a0b86106925f8fb34f2fe3aab566a9bcd9f18dbb1a94"
+    },
+    {
+      "file": "groups/video/20140412-group-admin-settings-215s.png",
+      "originalFile": "IWHvsdmWKMs-215s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=IWHvsdmWKMs",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=IWHvsdmWKMs&t=215s",
+      "title": "Roblox 2014 good group",
+      "channel": "ernestas malinauskas",
+      "publishedUtc": "2014-04-12T23:25:55+00:00",
+      "frameSeconds": 215,
+      "frameSize": [
+        1276,
+        720
+      ],
+      "published": "2014-04-12T16:25:55-07:00",
+      "sourceFormat": "136",
+      "sourceSha256": "a954320f4211d925102d4de5a133e44ed2d4c28cde6df43b74a95a74a6f9fa6e",
+      "viewer": "Signed-in group owner. My Rank reads Owner. Chrome on web.roblox.com. The Windows clock shows April 13, 2014 local time. YouTube publication metadata is April 12 Pacific.",
+      "visibleUrl": "web.roblox.com/My/GroupAdmin.aspx?gid=1080904",
+      "role": "The pointer over the emblem reveals /My/groups.aspx?gid=1080904 in the status bar. Emblem, Description and Settings each have an Update button. Settings shows Anyone can join, Manual Approval, membership, Allow Enemies and Group funds are publicly visible. The latter is checked and Allow Enemies is unchecked. Change Group Owner and Group Treasury funds follow on the right. No Buy Clan control is visible in this April settings block. The native file chooser is localized by the browser.",
+      "sha256": "2cc381e66c98f8b4f14623d1d518a59fe71c12919ee2b23d70be85464c249eea"
+    },
+    {
+      "file": "groups/video/20140412-group-admin-members-161s.png",
+      "originalFile": "IWHvsdmWKMs-161s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=IWHvsdmWKMs",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=IWHvsdmWKMs&t=161s",
+      "title": "Roblox 2014 good group",
+      "channel": "ernestas malinauskas",
+      "publishedUtc": "2014-04-12T23:25:55+00:00",
+      "frameSeconds": 161,
+      "frameSize": [
+        1276,
+        720
+      ],
+      "published": "2014-04-12T16:25:55-07:00",
+      "sourceFormat": "136",
+      "sourceSha256": "a954320f4211d925102d4de5a133e44ed2d4c28cde6df43b74a95a74a6f9fa6e",
+      "viewer": "Signed-in group owner. My Rank reads Owner. Chrome on web.roblox.com. The Windows clock shows April 13, 2014 local time. YouTube publication metadata is April 12 Pacific.",
+      "visibleUrl": "web.roblox.com/My/GroupAdmin.aspx?gid=1080904",
+      "role": "The owner sees the Members search field, Filter by rank, Search and Show All Members. Exile User and a role selector appear under the other member. A First Previous 1 Next Last line ends the panel. Group Treasury funds reads zero for both currencies. The next section is Join Requests.",
+      "sha256": "890f7ad370057273fd2fdd1ee366a109bc2bf4816bf3b720d5ed9286c7781db5"
+    },
+    {
+      "file": "groups/video/20140412-group-admin-requests-185s.png",
+      "originalFile": "IWHvsdmWKMs-185s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=IWHvsdmWKMs",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=IWHvsdmWKMs&t=185s",
+      "title": "Roblox 2014 good group",
+      "channel": "ernestas malinauskas",
+      "publishedUtc": "2014-04-12T23:25:55+00:00",
+      "frameSeconds": 185,
+      "frameSize": [
+        1276,
+        720
+      ],
+      "published": "2014-04-12T16:25:55-07:00",
+      "sourceFormat": "136",
+      "sourceSha256": "a954320f4211d925102d4de5a133e44ed2d4c28cde6df43b74a95a74a6f9fa6e",
+      "viewer": "Signed-in group owner. My Rank reads Owner. Chrome on web.roblox.com. The Windows clock shows April 13, 2014 local time. YouTube publication metadata is April 12 Pacific.",
+      "visibleUrl": "web.roblox.com/My/GroupAdmin.aspx?gid=1080904",
+      "role": "Below Members is an empty Join Requests panel with Search and Show All Join Requests. The narrower Allies panel includes a Group Name field, Send Ally Request, a message with no group name after it, and Ally Requests with Accept All and Decline All plus No results. The permissions table follows.",
+      "sha256": "91cfb601e3a83a5ee9753db6c5307809580e800f1f2dab273710ae043774acca"
+    },
+    {
+      "file": "groups/video/20140412-group-admin-permissions-175s.png",
+      "originalFile": "IWHvsdmWKMs-175s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=IWHvsdmWKMs",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=IWHvsdmWKMs&t=175s",
+      "title": "Roblox 2014 good group",
+      "channel": "ernestas malinauskas",
+      "publishedUtc": "2014-04-12T23:25:55+00:00",
+      "frameSeconds": 175,
+      "frameSize": [
+        1276,
+        720
+      ],
+      "published": "2014-04-12T16:25:55-07:00",
+      "sourceFormat": "136",
+      "sourceSha256": "a954320f4211d925102d4de5a133e44ed2d4c28cde6df43b74a95a74a6f9fa6e",
+      "viewer": "Signed-in group owner. My Rank reads Owner. Chrome on web.roblox.com. The Windows clock shows April 13, 2014 local time. YouTube publication metadata is April 12 Pacific.",
+      "visibleUrl": "web.roblox.com/My/GroupAdmin.aspx?gid=1080904",
+      "role": "The permissions grid shows Name, Description, Rank (0-255), 15 colored permission columns, seven ranks from Owner to Guest, and Save Changes and Create. The upper part of a separate legend is visible to the right. This frame does not establish the offscreen portion of the legend.",
+      "sha256": "4cbaad427d8dfc24b9c03644bfcb0b9b69812c99bddba64ecf5de95a04cd3b4e"
+    },
+    {
+      "file": "groups/route/groups-join.cdx.json",
+      "originalFile": "groups-join.cdx.json",
+      "originalUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fgroups%2Fjoin&from=2011&to=2015&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest&collapse=timestamp%3A6&limit=70",
+      "role": "The unmodified monthly CDX results for www.roblox.com/groups/join from 2011 through 2015 first list a July 26, 2014 response. July 26 and February 7, 2015 are HTTP 302s with identical payload digests. Replaying both historical responses without following redirects returned the archived home page as their Location. The January 17, 2015 public video shows an authenticated landing at the same path.",
+      "replaySamples": [
+        {
+          "url": "https://web.archive.org/web/20140726203215id_/http://www.roblox.com:80/groups/join",
+          "headers": [
+            "HTTP/1.1 302 Found",
+            "Content-Type: text/html; charset=utf-8",
+            "location: /web/20140726203215id_/http://www.roblox.com/",
+            "x-archive-orig-date: Sat, 26 Jul 2014 20:32:16 GMT",
+            "memento-datetime: Sat, 26 Jul 2014 20:32:15 GMT"
+          ]
+        },
+        {
+          "url": "https://web.archive.org/web/20150207084857id_/http://www.roblox.com:80/groups/join",
+          "headers": [
+            "HTTP/1.1 302 Found",
+            "Content-Type: text/html; charset=utf-8",
+            "location: /web/20150207084857id_/http://www.roblox.com/",
+            "x-archive-orig-date: Sat, 07 Feb 2015 08:48:56 GMT",
+            "memento-datetime: Sat, 07 Feb 2015 08:48:57 GMT"
+          ]
+        }
+      ],
+      "limits": "Route chronology only. These anonymous Wayback responses cannot establish a signed-in layout, first rollout date, or whether /My/Groups.aspx redirected in April through June 2014.",
+      "sha256": "12b84885f30d8b52d671ed0d85868b663baa538496b8d6e674aa99d19bba9e35"
+    },
+    {
+      "file": "report/video/2014-06-17-friend-profile-and-chat-report.png",
+      "originalFile": "LqqZh_E75os-404s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=LqqZh_E75os",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=LqqZh_E75os&t=404s",
+      "title": "How to Reply/Make Messgaes On Roblox",
+      "channel": "StopMoiton111_Rblx",
+      "publishedUtc": "2014-06-17T17:46:31Z",
+      "frameSeconds": 404,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "sourceFormat": "136",
+      "dateBasis": "The Windows taskbar shows June 17, 2014 and the video was published the same day.",
+      "viewer": "Signed-in visitor viewing a friend at web.roblox.com/User.aspx with Chat and an empty Party panel open.",
+      "role": "Report Abuse is pale red below Friend Options and Send Message, towards the left of the user pane. The open chat window has a distinct (Report) link in its title bar. The Party panel has an invite field and no participants.",
+      "limits": "This frame shows two separate report links and no report form. The browser recording has no hover over either report control. The same source is used for compose and reply states at other timestamps in 2014/messages/compose-reply/.",
+      "sha256": "0ae3f0bf5f4a1d29a3212ee4feb8c09f4c588c074b220f7f5a9c4e1549869bea"
     }
   ],
   "notes": {

@@ -1,0 +1,1408 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html lang="en-US">
+<!--<![endif]-->
+<head>
+<script charset="utf-8" src="http://widgets.twimg.com/j/2/widget.js"></script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width" />
+<title>A Journey Through Day One of Dynamic Lighting | ROBLOX Blog</title>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style.css" />
+<link rel="pingback" href="http://blog.roblox.com/xmlrpc.php" />
+<!--[if lt IE 9]>
+<script src="http://blog.roblox.com/wp-content/themes/twentyeleven/js/html5.js" type="text/javascript"></script>
+<![endif]-->
+<link rel="alternate" type="application/rss+xml" title="ROBLOX Blog &raquo; Feed" href="http://blog.roblox.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="ROBLOX Blog &raquo; Comments Feed" href="http://blog.roblox.com/comments/feed/" />
+
+            <script type="text/javascript">//<![CDATA[
+            // Google Analytics for WordPress by Yoast v4.3.3 | http://yoast.com/wordpress/google-analytics/
+            var _gaq = _gaq || [];
+            _gaq.push(['_setAccount', 'UA-486632-6']);
+				            _gaq.push(['_trackPageview']);
+            (function () {
+                var ga = document.createElement('script');
+                ga.type = 'text/javascript';
+                ga.async = true;
+                ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+
+                var s = document.getElementsByTagName('script')[0];
+                s.parentNode.insertBefore(ga, s);
+            })();
+            //]]></script>
+			<link rel="alternate" type="application/rss+xml" title="ROBLOX Blog &raquo; A Journey Through Day One of Dynamic Lighting Comments Feed" href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/feed/" />
+<link rel='stylesheet' id='roblox-tweet-picker-css'  href='http://blog.roblox.com/wp-content/plugins/roblox-tweet-picker/style.css?ver=3.5.1' type='text/css' media='all' />
+<link rel='stylesheet' id='slider-ui-css'  href='http://blog.roblox.com/wp-content/plugins/thethe-image-slider/style/css/thethe-image-slider.css?ver=3.5.1' type='text/css' media='screen' />
+<link rel='stylesheet' id='social-widget-css'  href='http://blog.roblox.com/wp-content/plugins/social-media-widget/social_widget.css?ver=3.5.1' type='text/css' media='all' />
+<link rel='stylesheet' id='lightboxStyle-css'  href='http://blog.roblox.com/wp-content/plugins/lightbox-plus/css/shadowfax/colorbox.css?ver=2.6' type='text/css' media='screen' />
+<script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.6.4/jquery.min.js?ver=1.6.4'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/waypoints.min.js?ver=3.5.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/roblox-global.js?ver=3.5.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/comment-reply.min.js?ver=3.5.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/thethe-image-slider/style/js/thethe-image-slider.js?ver=3.5.1'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://blog.roblox.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://blog.roblox.com/wp-includes/wlwmanifest.xml" /> 
+<link rel='prev' title='Lights On: Dynamic Lighting and Shadows are Here' href='http://blog.roblox.com/2013/05/lights-on-dynamic-lighting-and-shadows-are-here/' />
+<link rel='next' title='Crossfire: Litozinnamon and Spookyfox Talk FPS Development' href='http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/' />
+<meta name="generator" content="WordPress 3.5.1" />
+<link rel='shortlink' href='http://blog.roblox.com/?p=23051' />
+<link rel="stylesheet" type="text/css" href="http://blog.roblox.com/wp-content/plugins/picatcha/picatchaWP.css" /><script charset="utf-8" type="text/javascript">var switchTo5x=true;</script><script charset="utf-8" type="text/javascript" src="http://w.sharethis.com/button/buttons.js"></script><script type="text/javascript">stLight.options({publisher:'2f124f11-5f14-44c5-84ad-6c6a11bec982'});var st_type='wordpress3.3.1';</script>
+<!-- All in One SEO Pack 2.0.2 by Michael Torbert of Semper Fi Web Design[451,518] -->
+<meta name="description" content="This morning, I woke up, ate breakfast, then stepped into a ROBLOX that was different than it was yesterday. Alas, the release of dynamic lighting lead to a" />
+
+<meta name="keywords" content="dynamic lighting,game development,news" />
+
+<link rel="canonical" href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/" />
+<!-- /all in one seo pack -->
+<style type="text/css" id="custom-background-css">
+body.custom-background { background-color: #fff; }
+</style>
+<!--[if lte IE 7]>
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style_ie7.css" />
+<![endif]-->
+</head>
+
+<!-- Makes the nav bar fixed when it reaches the top of the page -->
+<script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js'></script>
+<script type='text/javascript'>
+$(window).load(function(){
+    $(window).scroll(function(){
+        if($(window).scrollTop()>44){
+            $('#top_nav').css('position', 'fixed');
+            $('#top_nav').css('top', 0);
+        } else {
+            $('#top_nav').css('position', 'absolute');
+            $('#top_nav').css('top', 45);
+        }
+    });
+});
+</script>
+
+<!-- Hides thick header if javascript is disabled -->
+<noscript>
+  <style>
+  #header, .header_content {background:none;height:31px;}
+  #top_nav {position:fixed !important;top:0px;}
+  .big_logo {display:none;}
+  </style>
+</noscript>
+
+<body class="single single-post postid-23051 single-format-standard custom-background singular two-column right-sidebar">
+<header id="branding" role="banner">
+
+<div id="header">
+  <div class="header_content">
+    <a href="http://www.roblox.com" class="big_logo"><img src="http://blog.roblox.com/wp-content/uploads/2013/03/img-logo-big-stacked188.png"/></a>
+    <div id="top_nav">
+      <div class="top_nav-content">
+        <a href="http://roblox.com/" style="float:left"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-small.png"/></a>
+    	<div id="menuMain">
+	  <nav id="access" role="navigation">
+	    <h3 class="assistive-text">Main menu</h3>
+	    	    <div class="skip-link"><a class="assistive-text" href="#content" title="Skip to primary content">Skip to primary content</a></div>
+	    <div class="skip-link"><a class="assistive-text" href="#secondary" title="Skip to secondary content">Skip to secondary content</a></div>
+	    	    <div class="menu-utilities-container"><ul id="menu-utilities" class="menu"><li id="menu-item-7056" class="active menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-7056"><a href="http://blog.roblox.com" >Blog</a></li>
+<li id="menu-item-6648" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6648"><a href="http://corp.roblox.com/" >About Us</a></li>
+<li id="menu-item-6649" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6649"><a href="http://corp.roblox.com/leadership" >Leadership</a></li>
+<li id="menu-item-6650" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6650"><a href="http://corp.roblox.com/jobs" >Jobs</a></li>
+<li id="menu-item-6509" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6509"><a href="http://corp.roblox.com/roblox-press" >Press</a></li>
+<li id="menu-item-21385" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-21385"><a href="http://corp.roblox.com/visit-roblox" >Tour</a></li>
+<li id="menu-item-21080" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-21080"><a href="http://bloxcon.roblox.com" >BLOXcon</a></li>
+<li id="menu-item-8783" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8783"><a href="http://corp.roblox.com/contact-us" >Contact</a></li>
+</ul></div>	  </nav><!-- #access -->	
+	</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</header><!-- #branding -->
+
+<div id="page" class="hfeed">
+	<div id="main">
+		<div id="primary">
+			<div id="content" role="main">
+
+				
+					<nav id="nav-single">
+						<h3 class="assistive-text">Post navigation</h3>
+						<span class="nav-previous"><a href="http://blog.roblox.com/2013/05/lights-on-dynamic-lighting-and-shadows-are-here/" rel="prev"><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Previous</a></span>
+						<span class="nav-next"><a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/" rel="next">Next <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a></span>
+					</nav><!-- #nav-single -->
+
+					
+<article id="post-23051" class="post-23051 post type-post status-publish format-standard hentry category-news tag-dynamic-lighting tag-game-development">
+	<div class="article">
+		<header class="entry-header">
+			<h1 class="entry-title">A Journey Through Day One of Dynamic Lighting</h1>
+	
+						<div class="entry-meta">
+				<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/afackler/" title="View all posts by Alan Fackler" rel="author">Alan Fackler</a></span></span> - <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/" title="11:48 am" rel="bookmark"><time class="entry-date" datetime="2013-05-10T11:48:28+00:00" pubdate>May 10, 2013</time></a>			</div><!-- .entry-meta -->
+					</header><!-- .entry-header -->
+	
+		<div class="entry-content">
+			<p>This morning, I woke up, ate breakfast, then stepped into a ROBLOX that was different than it was yesterday. Alas, the release of dynamic lighting lead to a sudden surge of creative thoughts and ideas all throughout ROBLOX&#8211;and within less than 24 hours of the release, no less! Lights and shadows are everywhere. It&#8217;s like seeing ROBLOX through a new set of eyes. I decided to take a look around our dynamically lit platform and document my journey. Check out some of the places and things I saw.</p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/dynamiclightingwithoutglow.png"  rel="lightbox[23051]" title="dynamiclightingwithoutglow"><img class="wp-image-23053 aligncenter" style="margin-bottom: 12px;" title="dynamiclightingwithoutglow" src="http://blog.roblox.com/wp-content/uploads/2013/05/dynamiclightingwithoutglow.png" alt="" width="491" height="182" /><span id="more-23051"></span></a></p>
+<h2 style="text-align: left;"><a href="http://www.roblox.com/XZENI-Mountains-Battlefield-V-1-55-place?id=487790" >XZENI Mountains Battlefield V </a>by vv45689</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/xzeni.png"  rel="lightbox[23051]" title="xzeni"><img class="wp-image-23054 alignnone" style="margin-bottom: 12px;" title="xzeni" src="http://blog.roblox.com/wp-content/uploads/2013/05/xzeni.png" alt="" width="614" height="292" /></a></h2>
+<h2><a href="http://www.roblox.com/Dynamic-Castle-place?id=115324493" >Dynamic Castle!</a> by Himelanthony10 (castle originally built by <a href="http://www.roblox.com/User.aspx?ID=1648925"  target="_blank">ZeroVelocity</a>)</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/DynamicCastle1.png"  rel="lightbox[23051]" title="DynamicCastle"><img class="wp-image-23056 alignnone" style="margin-bottom: 12px;" title="DynamicCastle" src="http://blog.roblox.com/wp-content/uploads/2013/05/DynamicCastle1.png" alt="" width="614" height="367" /></a></h2>
+<h2><a href="http://www.roblox.com/Autumn-Town-place?id=99661177" >Autumn Town </a>by EBR</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/AutumnPlace1.png"  rel="lightbox[23051]" title="AutumnPlace"><img class="wp-image-23058 alignnone" style="margin-bottom: 12px;" title="AutumnPlace" src="http://blog.roblox.com/wp-content/uploads/2013/05/AutumnPlace1.png" alt="" width="614" height="285" /></a></h2>
+<h2><a href="http://www.roblox.com/Everlast-place?id=111157393" >Everlast </a>by DarkGenex</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/everlast.png"  rel="lightbox[23051]" title="everlast"><img class="wp-image-23059 alignnone" style="margin-bottom: 12px;" title="everlast" src="http://blog.roblox.com/wp-content/uploads/2013/05/everlast.png" alt="" width="613" height="337" /></a></h2>
+<h2><a href="http://www.roblox.com/%E5%B7%AB%E5%A5%B3%E7%A5%9E%E7%A4%BE-place?id=1940901" >Miko Shrine</a> by ninjabart122</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/dojo.png"  rel="lightbox[23051]" title="dojo"><img class="wp-image-23061 alignnone" style="margin-bottom: 12px;" title="dojo" src="http://blog.roblox.com/wp-content/uploads/2013/05/dojo.png" alt="" width="614" height="252" /></a></h2>
+<h2><a href="http://www.roblox.com/The-Stalker-V2-43-DYNAMIC-LIGHTING-place?id=22865026" >The Stalker </a>by CloneTrooper1019</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/TheStalker.png"  rel="lightbox[23051]" title="TheStalker"><img class="wp-image-23062 alignnone" style="margin-bottom: 12px;" title="TheStalker" src="http://blog.roblox.com/wp-content/uploads/2013/05/TheStalker.png" alt="" width="614" height="351" /></a></h2>
+<h2><a href="http://www.roblox.com/Tunnels-of-Baratka-Beta-Dynamic-Lighting-place?id=99754620" >Tunnels of Baratka</a> by M0RGOTH</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/TunnelsofBaratka.png"  rel="lightbox[23051]" title="TunnelsofBaratka"><img class="wp-image-23063 alignnone" style="margin-bottom: 12px;" title="TunnelsofBaratka" src="http://blog.roblox.com/wp-content/uploads/2013/05/TunnelsofBaratka.png" alt="" width="614" height="355" /></a></h2>
+<h2><a href="http://www.roblox.com/Zeta-wip-place?id=110808374" >Zeta </a>by Darwin12</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Zeta.png"  rel="lightbox[23051]" title="Zeta"><img class="wp-image-23064 alignnone" style="margin-bottom: 12px;" title="Zeta" src="http://blog.roblox.com/wp-content/uploads/2013/05/Zeta.png" alt="" width="614" height="459" /></a></h2>
+<h2><a href="http://www.roblox.com/09MAY13-Strobe-Work-in-Progress-place?id=75503073" >Strobe </a>by Redditor</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Strobe.png"  rel="lightbox[23051]" title="Strobe"><img class="wp-image-23068 alignnone" style="margin-bottom: 12px;" title="Strobe" src="http://blog.roblox.com/wp-content/uploads/2013/05/Strobe.png" alt="" width="613" height="326" /></a></h2>
+<h2><a href="http://www.roblox.com/Zombiesdale-place?id=64434755" >Zombiesdale</a> by um3k <a href="http://blog.roblox.com/wp-content/uploads/2013/05/Zombiesdale.png"  rel="lightbox[23051]" title="Zombiesdale"><img class="wp-image-23080 alignnone" style="margin-bottom: 12px;" title="Zombiesdale" src="http://blog.roblox.com/wp-content/uploads/2013/05/Zombiesdale.png" alt="" width="613" height="400" /></a><strong></strong></h2>
+<h2><strong>Cheeeeeeeese(its)! </strong></h2>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/cheese.png"  rel="lightbox[23051]" title="cheese"><img class="wp-image-23100 alignnone" style="margin-bottom: 12px;" title="cheese" src="http://blog.roblox.com/wp-content/uploads/2013/05/cheese.png" alt="" width="614" height="330" /></a></p>
+<p>That was my journey through ROBLOX the day after dynamic lighting was released. I can only imagine what this trip will look like in a month. Or in a year. And I can&#8217;t wait to find out.</p>
+			
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='A Journey Through Day One of Dynamic Lighting' st_url='http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='A Journey Through Day One of Dynamic Lighting @ROBLOX' st_url='http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='A Journey Through Day One of Dynamic Lighting' st_url='http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='A Journey Through Day One of Dynamic Lighting' st_url='http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/' displayText='share'></span>
+		</div>					</div><!-- .entry-content -->
+	
+		<footer class="entry-meta">
+			Posted in <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a> and tagged <a href="http://blog.roblox.com/tag/dynamic-lighting/" rel="tag">dynamic lighting</a>, <a href="http://blog.roblox.com/tag/game-development/" rel="tag">game development</a> by <a href="http://blog.roblox.com/author/afackler/">Alan Fackler</a>. Bookmark the <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/" title="Permalink to A Journey Through Day One of Dynamic Lighting" rel="bookmark">permalink</a>.				
+					</footer><!-- .entry-meta -->
+	</div><!-- .article-23051 -->
+</article><!-- #post-23051 -->
+
+						<div id="comments">
+	
+	
+			<h2 id="comments-title">
+			130 thoughts on &ldquo;<span>A Journey Through Day One of Dynamic Lighting</span>&rdquo;		</h2>
+
+				<nav id="comment-nav-above">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-1/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+		<ol class="commentlist">
+				<li class="comment even thread-even depth-1" id="li-comment-217918">
+		<article id="comment-217918" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Justin</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-217918"><time pubdate datetime="2013-05-17T05:15:21+00:00">May 17, 2013 at 5:15 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I wish there was an Indiana Jones game.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=217918#respond' onclick='return addComment.moveForm("comment-217918", "217918", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-224302">
+		<article id="comment-224302" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=39' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">jadenpb</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-224302"><time pubdate datetime="2013-06-02T18:17:09+00:00">June 2, 2013 at 6:17 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Their is (I think).</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=224302#respond' onclick='return addComment.moveForm("comment-224302", "224302", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-217917">
+		<article id="comment-217917" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Justin</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-217917"><time pubdate datetime="2013-05-17T05:11:42+00:00">May 17, 2013 at 5:11 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Oh My Gosh that looks so cool i am so glad that you changed the lighting on the game it is so cool!!!!!!!!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=217917#respond' onclick='return addComment.moveForm("comment-217917", "217917", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-217338">
+		<article id="comment-217338" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">gamdude123</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-217338"><time pubdate datetime="2013-05-15T16:56:57+00:00">May 15, 2013 at 4:56 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>EPIC DYNAMIC LIGHTING!!!!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=217338#respond' onclick='return addComment.moveForm("comment-217338", "217338", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-216862">
+		<article id="comment-216862" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">DaddysLadyBug</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-216862"><time pubdate datetime="2013-05-14T13:40:13+00:00">May 14, 2013 at 1:40 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I found a game I really like by GPR3 It&#8217;s Dynamic Lighting I like it mutch I have link!<br />
+( <a href="http://www.roblox.com/The-Abandoned-Mine-Dynamic-Lighting-Badges-place?id=87010907"  rel="nofollow">http://www.roblox.com/The-Abandoned-Mine-Dynamic-Lighting-Badges-place?id=87010907</a> )</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=216862#respond' onclick='return addComment.moveForm("comment-216862", "216862", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-216856">
+		<article id="comment-216856" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">AX94</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-216856"><time pubdate datetime="2013-05-14T13:23:04+00:00">May 14, 2013 at 1:23 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I think the next thing ROBLOX should incorporate is a real laser object. It can work just like spotlight but much brighter and narrower. I think it would be better and less laggy than the cylinder brick or the glitchy red dot that&#8217;s in some games.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=216856#respond' onclick='return addComment.moveForm("comment-216856", "216856", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-216621">
+		<article id="comment-216621" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Himelanthony10</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-216621"><time pubdate datetime="2013-05-13T18:17:43+00:00">May 13, 2013 at 6:17 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Mine is on the list (2nd)</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=216621#respond' onclick='return addComment.moveForm("comment-216621", "216621", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-216501">
+		<article id="comment-216501" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Dark2000x</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-216501"><time pubdate datetime="2013-05-13T07:28:49+00:00">May 13, 2013 at 7:28 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Dynamic Lighting is cool, but CRAPY OPTIMISED. After update many games are UNPLAYABLE o my PC. Please ROBLOX, FIX IT!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=216501#respond' onclick='return addComment.moveForm("comment-216501", "216501", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-216401">
+		<article id="comment-216401" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">LMQ</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-216401"><time pubdate datetime="2013-05-12T21:48:26+00:00">May 12, 2013 at 9:48 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p><a href="http://www.roblox.com/Dynamic-street-lighting-MORNING-place?id=115335595"  rel="nofollow">http://www.roblox.com/Dynamic-street-lighting-MORNING-place?id=115335595</a></p>
+<p>My dynamic lighting place.</p>
+<p>it shows that it is morning in the thumbnail but it is night in game.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=216401#respond' onclick='return addComment.moveForm("comment-216401", "216401", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-216382">
+		<article id="comment-216382" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">GPR3</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-216382"><time pubdate datetime="2013-05-12T20:17:38+00:00">May 12, 2013 at 8:17 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Check mine out, everyone says its a 10/10!</p>
+<p><a href="http://www.roblox.com/The-Abandoned-Mine-Dynamic-Lighting-Badges-place?id=87010907"  rel="nofollow">http://www.roblox.com/The-Abandoned-Mine-Dynamic-Lighting-Badges-place?id=87010907</a></p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=216382#respond' onclick='return addComment.moveForm("comment-216382", "216382", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-216371">
+		<article id="comment-216371" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">rayan303</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-216371"><time pubdate datetime="2013-05-12T19:37:39+00:00">May 12, 2013 at 7:37 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Made a Jeep with light <a href="http://www.roblox.com/Jeep-Dynamic-light-item?id=115681887"  rel="nofollow">http://www.roblox.com/Jeep-Dynamic-light-item?id=115681887</a></p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=216371#respond' onclick='return addComment.moveForm("comment-216371", "216371", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-216328">
+		<article id="comment-216328" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Firetim</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-216328"><time pubdate datetime="2013-05-12T17:12:41+00:00">May 12, 2013 at 5:12 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>The Stalker is glitchy right now, but the lobby of the game with dynamic lighting ROCKS!!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=216328#respond' onclick='return addComment.moveForm("comment-216328", "216328", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-216276">
+		<article id="comment-216276" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Limit</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-216276"><time pubdate datetime="2013-05-12T15:03:11+00:00">May 12, 2013 at 3:03 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>The Dynamic Lighting is epic, but it causes some slowdown for me :/</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=216276#respond' onclick='return addComment.moveForm("comment-216276", "216276", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-216253">
+		<article id="comment-216253" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Oris117</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-216253"><time pubdate datetime="2013-05-12T14:15:43+00:00">May 12, 2013 at 2:15 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Heres My Dynamic Lighting Place!</p>
+<p><a href="http://www.roblox.com/ShadowGallery-place?id=114943693"  rel="nofollow">http://www.roblox.com/ShadowGallery-place?id=114943693</a></p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=216253#respond' onclick='return addComment.moveForm("comment-216253", "216253", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-216180">
+		<article id="comment-216180" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Jason77777777</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-216180"><time pubdate datetime="2013-05-12T11:19:02+00:00">May 12, 2013 at 11:19 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>nice.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=216180#respond' onclick='return addComment.moveForm("comment-216180", "216180", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-216138">
+		<article id="comment-216138" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">CoolTrain121</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-216138"><time pubdate datetime="2013-05-12T08:41:42+00:00">May 12, 2013 at 8:41 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is amazing but a suggestion I want to make is a little water fog, so the deeper you go in the water, the darker it is to give the dynamic lighting another purpose.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=216138#respond' onclick='return addComment.moveForm("comment-216138", "216138", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-216093">
+		<article id="comment-216093" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">uberhaxornovafan22</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-216093"><time pubdate datetime="2013-05-12T06:46:59+00:00">May 12, 2013 at 6:46 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p><a href="http://www.roblox.com/Sword-fight-on-the-shady-heights-DYNAMIC-LIGHTING-place?id=91064320"  rel="nofollow">http://www.roblox.com/Sword-fight-on-the-shady-heights-DYNAMIC-LIGHTING-place?id=91064320</a></p>
+<p>I took Dynamic Lighting, ambient, fog, and time, and combined them to make this. Also, it&#8217;s a SFOTH map.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=216093#respond' onclick='return addComment.moveForm("comment-216093", "216093", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-216032">
+		<article id="comment-216032" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Cashregisterperson2</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-216032"><time pubdate datetime="2013-05-12T03:38:39+00:00">May 12, 2013 at 3:38 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I love it. No more or less.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=216032#respond' onclick='return addComment.moveForm("comment-216032", "216032", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215995">
+		<article id="comment-215995" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ProXKillerXD</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215995"><time pubdate datetime="2013-05-12T00:51:27+00:00">May 12, 2013 at 12:51 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Nice, check out this: I made an airfield with dynamic lighting. It&#8217;s actually more like a flight sim. LINK: <a href="http://www.roblox.com/Pro-Flying-X-DYNAMIC-LIGHTING-place?id=115371409"  rel="nofollow">http://www.roblox.com/Pro-Flying-X-DYNAMIC-LIGHTING-place?id=115371409</a></p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215995#respond' onclick='return addComment.moveForm("comment-215995", "215995", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215984">
+		<article id="comment-215984" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">winner180</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215984"><time pubdate datetime="2013-05-12T00:10:39+00:00">May 12, 2013 at 12:10 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is pretty much the coolest thing ROBLOX has made (apart from the brick :P)!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215984#respond' onclick='return addComment.moveForm("comment-215984", "215984", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215958">
+		<article id="comment-215958" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">littlebear555</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215958"><time pubdate datetime="2013-05-11T22:19:45+00:00">May 11, 2013 at 10:19 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Usually I don&#8217;t like the new things on Rroblox (apart from hats and clothes etc.), but this is amazing! Can&#8217;t wait to use it!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215958#respond' onclick='return addComment.moveForm("comment-215958", "215958", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215912">
+		<article id="comment-215912" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">lordknight330</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215912"><time pubdate datetime="2013-05-11T20:38:17+00:00">May 11, 2013 at 8:38 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>My friends DemonicCoolBoy123, Perk10, 777MrEpic, and I have been making a place with dynamic lighting<br />
+Link:        <a href="http://www.roblox.com/EL-Mountain-Of-Youth-Lakes-of-the-Lord-place?id=115333685"  rel="nofollow">http://www.roblox.com/EL-Mountain-Of-Youth-Lakes-of-the-Lord-place?id=115333685</a></p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215912#respond' onclick='return addComment.moveForm("comment-215912", "215912", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215875">
+		<article id="comment-215875" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/a766016a6e22dd16c1b2efbbec7d3b94?s=68&amp;d=http%3A%2F%2F0.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D68&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' /><span class="fn">awsomecpdude</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215875"><time pubdate datetime="2013-05-11T19:09:29+00:00">May 11, 2013 at 7:09 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I&#8217;m getting a new computer with 750 ram :] and see how the graphics will look with dynamic lighting</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215875#respond' onclick='return addComment.moveForm("comment-215875", "215875", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215843">
+		<article id="comment-215843" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Magicman400</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215843"><time pubdate datetime="2013-05-11T18:13:06+00:00">May 11, 2013 at 6:13 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Guys the rivalry between ROBLOX an Minecraft is heating up&#8230;</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215843#respond' onclick='return addComment.moveForm("comment-215843", "215843", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215839">
+		<article id="comment-215839" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">insanesonic</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215839"><time pubdate datetime="2013-05-11T18:01:32+00:00">May 11, 2013 at 6:01 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>The biggest change I have ever seen. Im working on  a zombie game and now that their is dynamic lightings, it will be make a huge difference.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215839#respond' onclick='return addComment.moveForm("comment-215839", "215839", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215810">
+		<article id="comment-215810" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Clonetrooper1019</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215810"><time pubdate datetime="2013-05-11T17:25:48+00:00">May 11, 2013 at 5:25 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>My place made it here.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215810#respond' onclick='return addComment.moveForm("comment-215810", "215810", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215774">
+		<article id="comment-215774" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Firetim</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215774"><time pubdate datetime="2013-05-11T16:24:54+00:00">May 11, 2013 at 4:24 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool Dynamic Lighting IS EPIC</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215774#respond' onclick='return addComment.moveForm("comment-215774", "215774", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-216658">
+		<article id="comment-216658" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=39' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">EliteNoobWarrior</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-216658"><time pubdate datetime="2013-05-13T20:35:45+00:00">May 13, 2013 at 8:35 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Whoa, it&#8217;s CloneTrooper1019! :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=216658#respond' onclick='return addComment.moveForm("comment-216658", "216658", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-215768">
+		<article id="comment-215768" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Andrejs10</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215768"><time pubdate datetime="2013-05-11T16:19:54+00:00">May 11, 2013 at 4:19 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Roblox is the best!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215768#respond' onclick='return addComment.moveForm("comment-215768", "215768", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-215741">
+		<article id="comment-215741" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">tigetige1</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215741"><time pubdate datetime="2013-05-11T15:55:04+00:00">May 11, 2013 at 3:55 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Please check my dynamic level that I made :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215741#respond' onclick='return addComment.moveForm("comment-215741", "215741", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-215675">
+		<article id="comment-215675" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">blueyzzzzz45</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215675"><time pubdate datetime="2013-05-11T14:50:54+00:00">May 11, 2013 at 2:50 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I have added Dynamic lighting into my Mario RP. Check it out. <a href="http://www.roblox.com/Super-Mario-Bros-Roleplay-V-3-Dynamic-lighting-place?id=20089071"  rel="nofollow">http://www.roblox.com/Super-Mario-Bros-Roleplay-V-3-Dynamic-lighting-place?id=20089071</a></p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215675#respond' onclick='return addComment.moveForm("comment-215675", "215675", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-215664">
+		<article id="comment-215664" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Lild202</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215664"><time pubdate datetime="2013-05-11T14:37:52+00:00">May 11, 2013 at 2:37 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I want to know how to put this in my game</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215664#respond' onclick='return addComment.moveForm("comment-215664", "215664", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-215629">
+		<article id="comment-215629" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Catzilla99</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215629"><time pubdate datetime="2013-05-11T13:56:49+00:00">May 11, 2013 at 1:56 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Thank you ROBLOX! The dynamic lighting has revived ROBLOX games!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215629#respond' onclick='return addComment.moveForm("comment-215629", "215629", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-215594">
+		<article id="comment-215594" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Builderman777777</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215594"><time pubdate datetime="2013-05-11T12:53:12+00:00">May 11, 2013 at 12:53 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>One small step for ROBLOX. One giant leap for ROBLOXIA. Best thing ever in ROBLOX.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215594#respond' onclick='return addComment.moveForm("comment-215594", "215594", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-215654">
+		<article id="comment-215654" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=39' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">alex</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215654"><time pubdate datetime="2013-05-11T14:30:44+00:00">May 11, 2013 at 2:30 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i know</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215654#respond' onclick='return addComment.moveForm("comment-215654", "215654", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-215842">
+		<article id="comment-215842" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=39' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Magicman400</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215842"><time pubdate datetime="2013-05-11T18:11:58+00:00">May 11, 2013 at 6:11 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I like it too it rocks</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215842#respond' onclick='return addComment.moveForm("comment-215842", "215842", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-216264">
+		<article id="comment-216264" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=39' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">HalfPinky456</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-216264"><time pubdate datetime="2013-05-12T14:41:18+00:00">May 12, 2013 at 2:41 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I know! 1 small step, to 1 big galaxy!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=216264#respond' onclick='return addComment.moveForm("comment-216264", "216264", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215583">
+		<article id="comment-215583" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Mosgo</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215583"><time pubdate datetime="2013-05-11T12:27:00+00:00">May 11, 2013 at 12:27 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>And all they did was take away bevels</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215583#respond' onclick='return addComment.moveForm("comment-215583", "215583", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215579">
+		<article id="comment-215579" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">dancingdev</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215579"><time pubdate datetime="2013-05-11T12:23:32+00:00">May 11, 2013 at 12:23 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Wow very nice can&#8217;t wait to see this implemented else where. :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215579#respond' onclick='return addComment.moveForm("comment-215579", "215579", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215574">
+		<article id="comment-215574" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">typicalTOPHAT</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215574"><time pubdate datetime="2013-05-11T12:13:02+00:00">May 11, 2013 at 12:13 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Now we need ROBLOX for android&#8230;</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215574#respond' onclick='return addComment.moveForm("comment-215574", "215574", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-215719">
+		<article id="comment-215719" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=39' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Cjonker2</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215719"><time pubdate datetime="2013-05-11T15:25:01+00:00">May 11, 2013 at 3:25 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I AGREE</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215719#respond' onclick='return addComment.moveForm("comment-215719", "215719", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-215570">
+		<article id="comment-215570" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">UNSUITABLENAHMAN</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215570"><time pubdate datetime="2013-05-11T12:03:18+00:00">May 11, 2013 at 12:03 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>YEH BRO!!!! :DDD</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215570#respond' onclick='return addComment.moveForm("comment-215570", "215570", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-215567">
+		<article id="comment-215567" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Klink45</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215567"><time pubdate datetime="2013-05-11T11:56:33+00:00">May 11, 2013 at 11:56 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I&#8217;ve been building all day with dynamic lighting! I can&#8217;t wait to see what happens next.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215567#respond' onclick='return addComment.moveForm("comment-215567", "215567", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-215532">
+		<article id="comment-215532" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">yankeesp0rt</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215532"><time pubdate datetime="2013-05-11T10:57:26+00:00">May 11, 2013 at 10:57 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This place is really cool.<br />
+<a href="http://www.roblox.com/Vertigo-place?id=96097045"  rel="nofollow">http://www.roblox.com/Vertigo-place?id=96097045</a></p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215532#respond' onclick='return addComment.moveForm("comment-215532", "215532", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-215505">
+		<article id="comment-215505" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">thekevonster</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215505"><time pubdate datetime="2013-05-11T10:06:24+00:00">May 11, 2013 at 10:06 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I&#8217;m lovin&#8217; the new Dynamic Lighting! I just added it to my gear place, but I bought the gears before. And it&#8217;s so sick, especially using the lazers, as it changes colors. You can see the shadow of the color, on the ground also.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215505#respond' onclick='return addComment.moveForm("comment-215505", "215505", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-215504">
+		<article id="comment-215504" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">angrybirds8999</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215504"><time pubdate datetime="2013-05-11T10:05:44+00:00">May 11, 2013 at 10:05 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>great for caves, dungeons and other places which would make it more realistic. i like it.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215504#respond' onclick='return addComment.moveForm("comment-215504", "215504", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-215487">
+		<article id="comment-215487" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">CalebMcGuire</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215487"><time pubdate datetime="2013-05-11T09:44:41+00:00">May 11, 2013 at 9:44 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I think ROBLOX just hit the #1 realistic building game to be made! Well, in the Sandbox universe.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215487#respond' onclick='return addComment.moveForm("comment-215487", "215487", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-215484">
+		<article id="comment-215484" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Wreckerbuster67</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215484"><time pubdate datetime="2013-05-11T09:39:00+00:00">May 11, 2013 at 9:39 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Still do improve it&#8217;s raycasting. E.g. I put a wall behind a source of light, and the wall is about 7.5 studs long, and pointlight ranges 8 studs, in that way, I can still see a bit of light behind the wall where it isn&#8217;t supposed to be illuminated.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215484#respond' onclick='return addComment.moveForm("comment-215484", "215484", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-215420">
+		<article id="comment-215420" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Harveer12121Alt</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215420"><time pubdate datetime="2013-05-11T07:42:28+00:00">May 11, 2013 at 7:42 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Dynamic Castle! by Himelanthony10 was copied.</p>
+<p>It&#8217;s real owner was someone in EBR. He just added the dynamic lighting.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215420#respond' onclick='return addComment.moveForm("comment-215420", "215420", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-215363">
+		<article id="comment-215363" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Louis4674</span> on <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-2/#comment-215363"><time pubdate datetime="2013-05-11T05:43:49+00:00">May 11, 2013 at 5:43 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>All of these games are the best!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/a-journey-through-day-one-of-dynamic-lighting/?replytocom=215363#respond' onclick='return addComment.moveForm("comment-215363", "215363", "respond", "23051")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+		</ol>
+
+				<nav id="comment-nav-below">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/comment-page-1/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+	
+											<div id="respond">
+				<h3 id="reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="/2013/05/a-journey-through-day-one-of-dynamic-lighting/#respond" style="display:none;">Cancel reply</a></small></h3>
+									<form action="http://blog.roblox.com/wp-comments-post.php" method="post" id="commentform">
+																										<p class="comment-form-author"><label for="author">Name</label> <input id="author" name="author" type="text" value="" size="30" /></p>
+
+
+
+												<p class="comment-form-comment"><label for="comment">Comment</label><textarea id="comment" name="comment" cols="45" rows="8" aria-required="true"></textarea></p>						<p class="form-allowed-tags">You may use these <abbr title="HyperText Markup Language">HTML</abbr> tags and attributes:  <code>&lt;a href=&quot;&quot; title=&quot;&quot;&gt; &lt;abbr title=&quot;&quot;&gt; &lt;acronym title=&quot;&quot;&gt; &lt;b&gt; &lt;blockquote cite=&quot;&quot;&gt; &lt;cite&gt; &lt;code&gt; &lt;del datetime=&quot;&quot;&gt; &lt;em&gt; &lt;i&gt; &lt;q cite=&quot;&quot;&gt; &lt;strike&gt; &lt;strong&gt; </code></p>						<p class="form-submit">
+							<input name="submit" type="submit" id="submit" value="Post Comment" />
+							<input type='hidden' name='comment_post_ID' value='23051' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+						</p>
+						<p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="33d9489da7" /></p>					</form>
+							</div><!-- #respond -->
+			        <script type="text/javascript">
+            jQuery(document).ready(function () {
+                jQuery('#commentform').submit(function () {
+                    _gaq.push(
+                            ['_setAccount', 'UA-486632-6'],
+                            ['_trackEvent', 'comment', 'submit']
+                    );
+                });
+            });
+        </script>
+					
+
+</div><!-- #comments -->
+
+				
+			</div><!-- #content -->
+		</div><!-- #primary -->
+		<div id="secondary" class="widget-area" role="complementary">
+			<aside id="search-3" class="widget widget_search"><div class="aside widget_search"><h3 class="widget-title">Search</h3>	<form method="get" id="searchform" action="http://blog.roblox.com/">
+		<label for="s" class="assistive-text">Search</label>
+		<input type="text" class="field" name="s" id="s" placeholder="Search" />
+		<input type="submit" class="submit" name="submit" id="searchsubmit" value="Search" />
+	</form>
+</div></aside><aside id="text-12" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><a href="http://bloxcon.roblox.com"  target="blank"><img src="http://blog.roblox.com/wp-content/uploads/2013/03/bloxcon_200x67.png"></a></div>
+		</div></aside><aside id="social-widget-2" class="widget Social_Widget"><div class="aside Social_Widget"><h3 class="widget-title">Connect with ROBLOX</h3><div class="socialmedia-buttons smw_left"><a href="http://on.fb.me/Qep9Dq" rel="nofollow" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/facebook.png" 
+				alt="ROBLOX on Facebook" 
+				title="ROBLOX on Facebook" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://bit.ly/UzrZFu" rel="nofollow" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/youtube.png" 
+				alt="ROBLOX on YouTube" 
+				title="ROBLOX on YouTube" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://bit.ly/PS8gw8" rel="nofollow" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/twitter.png" 
+				alt="ROBLOX on Twitter" 
+				title="ROBLOX on Twitter" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://bit.ly/S2aR68" rel="publisher" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/googleplus.png" 
+				alt="ROBLOX on Google+" 
+				title="ROBLOX on Google+" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://blog.roblox.com/feed/" rel="nofollow" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/rss.png" 
+				alt="Blog RSS Feed" 
+				title="Blog RSS Feed" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://linkd.in/OXvYFa" rel="nofollow" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/linkedin.png" 
+				alt="ROBLOX on LinkedIn" 
+				title="ROBLOX on LinkedIn" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a></div></div></aside><aside id="advancedrecentposts-2" class="widget widget_advancedrecentposts"><div class="aside widget_advancedrecentposts"><h3 class="widget-title"><a href="http://blog.roblox.com/blog/">Recent Articles</a></h3><ul class="advanced-recent-posts"><li><span class="date"></span> <a href="http://blog.roblox.com/2013/06/scaling-thumbnail-dependencies-with-a-rapidly-growing-user-base/" title="Scaling Thumbnail Dependencies with a Rapidly Growing User Base " class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/06/cardboard.png" title="Scaling Thumbnail Dependencies with a Rapidly Growing User Base " class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/06/scaling-thumbnail-dependencies-with-a-rapidly-growing-user-base/" title="Scaling Thumbnail Dependencies with a Rapidly Growing User Base " >Scaling Thumbnail Dependencies with a Rapidly Growing User Base </a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/06/bay-area-after-school-initiative-stem-goes-behind-the-blox/" title="Bay Area After School Initiative STEM Goes Behind the BLOX" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/06/BTB1.jpg" title="Bay Area After School Initiative STEM Goes Behind the BLOX" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/06/bay-area-after-school-initiative-stem-goes-behind-the-blox/" title="Bay Area After School Initiative STEM Goes Behind the BLOX" >Bay Area After School Initiative STEM Goes Behind the BLOX</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/06/six-roblox-places-thatll-make-you-say-whoa/" title="Six ROBLOX Places That'll Make You Say "Whoa" " class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/06/Whoa.png" title="Six ROBLOX Places That'll Make You Say "Whoa" " class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/06/six-roblox-places-thatll-make-you-say-whoa/" title="Six ROBLOX Places That'll Make You Say "Whoa" " >Six ROBLOX Places That'll Make You Say "Whoa" </a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/06/get-summer-hats-when-you-redeem-roblox-cards-in-june/" title="Get Summer Hats When You Redeem ROBLOX Cards in June" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/06/ROBLOXian-on-the-Beach-Sun.jpg" title="Get Summer Hats When You Redeem ROBLOX Cards in June" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/06/get-summer-hats-when-you-redeem-roblox-cards-in-june/" title="Get Summer Hats When You Redeem ROBLOX Cards in June" >Get Summer Hats When You Redeem ROBLOX Cards in June</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/06/weekly-roblox-roundup-june-2nd-2013/" title="Weekly ROBLOX Roundup: June 2nd, 2013" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/01/Weekly-ROBLOX-Roundup-V2.jpg" title="Weekly ROBLOX Roundup: June 2nd, 2013" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/06/weekly-roblox-roundup-june-2nd-2013/" title="Weekly ROBLOX Roundup: June 2nd, 2013" >Weekly ROBLOX Roundup: June 2nd, 2013</a></li></ul></div></aside><aside id="text-5" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><h2><a href="http://blog.roblox.com/fanart/" ><img src="http://blog.roblox.com/wp-content/uploads/2013/05/Fan-Art-Ad.jpg" width="240" height="75"></a> </h2>
+
+<h2 style="padding-top:5px;"><a href="http://blog.roblox.com/blog-mailing-list-signup-form/" ><img src="http://blog.roblox.com/wp-content/uploads/2012/07/Blog-Subscription.jpg" width="240" height="75"></a> </h2>
+
+<h2 style="padding-top:5px;"><a href="http://corp.roblox.com/visit-roblox"  target="blank"><img src="http://blog.roblox.com/wp-content/uploads/2013/03/Behind-the-BLOX-Ad.jpg"></a></h2>
+
+</div>
+		</div></aside><aside id="roblox_tweets" class="widget widget_text">
+	<div class="aside widget_text">	<h3 class="widget-title"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/icon-twitter.png"> Twitter</h3>
+			<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" data-cards="hidden"><p>Dynamic Lighting gets positive feedback from @<a href="https://twitter.com/gamezebo">gamezebo</a>: <a href="http://t.co/yyDZmIDhrD" title="http://ow.ly/l9uKG">ow.ly/l9uKG</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=gamasutra"><img src="https://si0.twimg.com/profile_images/2182017292/gotysmall_normal.jpg" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=gamasutra">gamasutra</a>
+ <blockquote class="twitter-tweet" data-cards="hidden"><p>Postmortem: Roblox Mobile <a href="http://t.co/LCTjnsXYIm" title="http://bit.ly/1a4G9lu">bit.ly/1a4G9lu</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" data-cards="hidden"><p>We're building a photo gallery of this weekend's <a href="https://twitter.com/search/%23MakerFaire">#MakerFaire</a>! Check it out so far: <a href="http://t.co/6Pq4RidLFb" title="http://ow.ly/laymy">ow.ly/laymy</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" data-cards="hidden"><p>Awesome dynamic lighting tips, techniques and resources, straight from experienced builders: <a href="http://t.co/UQnRjfHiKF" title="http://ow.ly/l4Dsm">ow.ly/l4Dsm</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" data-cards="hidden"><p>Constructed the signs today for our booth at <a href="https://twitter.com/search/%23MakerFaire">#MakerFaire</a>! <a href="http://t.co/gaJ7MNadmK" title="http://twitter.com/ROBLOX/status/334768396048687104/photo/1">twitter.com/ROBLOX/status/…</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+</div></aside>
+<aside id="categories-3" class="widget widget_categories"><div class="aside widget_categories"><h3 class="widget-title">Categories</h3>		<ul>
+	<li class="cat-item cat-item-28"><a href="http://blog.roblox.com/category/announcements/" title="View all posts filed under Announcements">Announcements</a>
+</li>
+	<li class="cat-item cat-item-2"><a href="http://blog.roblox.com/category/news/tales-from-the-pixel-mines/" title="Discussion of technical issues related to the development of Roblox">Bits and Bytes</a>
+</li>
+	<li class="cat-item cat-item-8"><a href="http://blog.roblox.com/category/news/contests/" title="Announcements, updates, and results of official ROBLOX contests.">Contests</a>
+</li>
+	<li class="cat-item cat-item-5"><a href="http://blog.roblox.com/category/news/deep-alpha/" title="Discussion of features so new they haven&#039;t even made it to alpha status">Deep Alpha</a>
+</li>
+	<li class="cat-item cat-item-3"><a href="http://blog.roblox.com/category/news/design-docs/" title="Discussion relating to Roblox design decisions">Design Docs</a>
+</li>
+	<li class="cat-item cat-item-35"><a href="http://blog.roblox.com/category/education/" title="View all posts filed under Education">Education</a>
+</li>
+	<li class="cat-item cat-item-36"><a href="http://blog.roblox.com/category/gaming/" title="View all posts filed under Gaming">Gaming</a>
+</li>
+	<li class="cat-item cat-item-1"><a href="http://blog.roblox.com/category/news/" title="General Roblox news">News</a>
+</li>
+	<li class="cat-item cat-item-4"><a href="http://blog.roblox.com/category/news/release-notes/" title="Find out what is new in the current release of Roblox">Release Notes</a>
+</li>
+	<li class="cat-item cat-item-6"><a href="http://blog.roblox.com/category/news/reports-from-robloxia/" title="Articles about our players and staff members.">Reports From Robloxia</a>
+</li>
+	<li class="cat-item cat-item-33"><a href="http://blog.roblox.com/category/news/reviews/" title="View all posts filed under Reviews">Reviews</a>
+</li>
+	<li class="cat-item cat-item-34"><a href="http://blog.roblox.com/category/tech/" title="View all posts filed under Tech">Tech</a>
+</li>
+	<li class="cat-item cat-item-14"><a href="http://blog.roblox.com/category/news/tutorials/" title="Videos and articles about how to do almost everything on ROBLOX.">Tutorials</a>
+</li>
+	<li class="cat-item cat-item-21"><a href="http://blog.roblox.com/category/uncategorized/" title="View all posts filed under Uncategorized">Uncategorized</a>
+</li>
+		</ul>
+</div></aside><aside id="linkcat-9" class="widget widget_links"><div class="aside widget_links"><h3 class="widget-title">ROBLOX</h3>
+	<ul class='xoxo blogroll'>
+<li><a href="http://wiki.roblox.com" title="Articles for Lua scripting and building in ROBLOX Studio." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com']);">Building/Scripting Wiki</a></li>
+<li><a href="http://www.facebook.com/roblox" rel="me" title="ROBLOX Facebook Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.facebook.com']);">Facebook</a></li>
+<li><a href="http://google.com/+roblox" rel="me" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://google.com']);">Google+</a></li>
+<li><a href="http://www.roblox.com/Parents.aspx" rel="me" title="The Parent&#8217;s section of the ROBLOX website." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.roblox.com']);">Parents</a></li>
+<li><a href="http://wiki.roblox.com/index.php/Change_Log" rel="me" title="A list of changes in each update of ROBLOX." target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com']);">Product Change Log</a></li>
+<li><a href="http://blog.roblox.com/?feed=rss" rel="me" title="RSS feed of this blog.">RSS Feed</a></li>
+<li><a href="http://www.twitter.com/roblox" rel="me" title="ROBLOX Twitter Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.twitter.com']);">Twitter</a></li>
+<li><a href="http://community.roblox.com/wallpapers" title="ROBLOX wallpapers for your computer desktop." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://community.roblox.com']);">Wallpapers</a></li>
+<li><a href="http://www.youtube.com/roblox" rel="me" title="ROBLOX YouTube Channel" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.youtube.com']);">YouTube</a></li>
+
+	</ul>
+</div></aside>
+<aside id="archives-3" class="widget widget_archive"><div class="aside widget_archive"><h3 class="widget-title">Archives</h3>		<select name="archive-dropdown" onchange='document.location.href=this.options[this.selectedIndex].value;'> <option value="">Select Month</option> 	<option value='http://blog.roblox.com/2013/06/'> June 2013 </option>
+	<option value='http://blog.roblox.com/2013/05/'> May 2013 </option>
+	<option value='http://blog.roblox.com/2013/04/'> April 2013 </option>
+	<option value='http://blog.roblox.com/2013/03/'> March 2013 </option>
+	<option value='http://blog.roblox.com/2013/02/'> February 2013 </option>
+	<option value='http://blog.roblox.com/2013/01/'> January 2013 </option>
+	<option value='http://blog.roblox.com/2012/12/'> December 2012 </option>
+	<option value='http://blog.roblox.com/2012/11/'> November 2012 </option>
+	<option value='http://blog.roblox.com/2012/10/'> October 2012 </option>
+	<option value='http://blog.roblox.com/2012/09/'> September 2012 </option>
+	<option value='http://blog.roblox.com/2012/08/'> August 2012 </option>
+	<option value='http://blog.roblox.com/2012/07/'> July 2012 </option>
+	<option value='http://blog.roblox.com/2012/06/'> June 2012 </option>
+	<option value='http://blog.roblox.com/2012/05/'> May 2012 </option>
+	<option value='http://blog.roblox.com/2012/04/'> April 2012 </option>
+	<option value='http://blog.roblox.com/2012/03/'> March 2012 </option>
+	<option value='http://blog.roblox.com/2012/02/'> February 2012 </option>
+	<option value='http://blog.roblox.com/2012/01/'> January 2012 </option>
+	<option value='http://blog.roblox.com/2011/12/'> December 2011 </option>
+	<option value='http://blog.roblox.com/2011/11/'> November 2011 </option>
+	<option value='http://blog.roblox.com/2011/10/'> October 2011 </option>
+	<option value='http://blog.roblox.com/2011/09/'> September 2011 </option>
+	<option value='http://blog.roblox.com/2011/08/'> August 2011 </option>
+	<option value='http://blog.roblox.com/2011/07/'> July 2011 </option>
+	<option value='http://blog.roblox.com/2011/06/'> June 2011 </option>
+	<option value='http://blog.roblox.com/2011/05/'> May 2011 </option>
+	<option value='http://blog.roblox.com/2011/04/'> April 2011 </option>
+	<option value='http://blog.roblox.com/2011/03/'> March 2011 </option>
+	<option value='http://blog.roblox.com/2011/02/'> February 2011 </option>
+	<option value='http://blog.roblox.com/2011/01/'> January 2011 </option>
+	<option value='http://blog.roblox.com/2010/12/'> December 2010 </option>
+	<option value='http://blog.roblox.com/2010/11/'> November 2010 </option>
+	<option value='http://blog.roblox.com/2010/10/'> October 2010 </option>
+	<option value='http://blog.roblox.com/2010/09/'> September 2010 </option>
+	<option value='http://blog.roblox.com/2010/08/'> August 2010 </option>
+	<option value='http://blog.roblox.com/2010/07/'> July 2010 </option>
+	<option value='http://blog.roblox.com/2010/06/'> June 2010 </option>
+	<option value='http://blog.roblox.com/2010/05/'> May 2010 </option>
+	<option value='http://blog.roblox.com/2010/04/'> April 2010 </option>
+	<option value='http://blog.roblox.com/2010/03/'> March 2010 </option>
+	<option value='http://blog.roblox.com/2010/02/'> February 2010 </option>
+	<option value='http://blog.roblox.com/2010/01/'> January 2010 </option>
+	<option value='http://blog.roblox.com/2009/12/'> December 2009 </option>
+	<option value='http://blog.roblox.com/2009/11/'> November 2009 </option>
+	<option value='http://blog.roblox.com/2009/10/'> October 2009 </option>
+	<option value='http://blog.roblox.com/2009/09/'> September 2009 </option>
+	<option value='http://blog.roblox.com/2009/08/'> August 2009 </option>
+	<option value='http://blog.roblox.com/2009/07/'> July 2009 </option>
+	<option value='http://blog.roblox.com/2009/06/'> June 2009 </option>
+	<option value='http://blog.roblox.com/2009/05/'> May 2009 </option>
+	<option value='http://blog.roblox.com/2009/04/'> April 2009 </option>
+	<option value='http://blog.roblox.com/2009/03/'> March 2009 </option>
+	<option value='http://blog.roblox.com/2009/02/'> February 2009 </option>
+	<option value='http://blog.roblox.com/2009/01/'> January 2009 </option>
+	<option value='http://blog.roblox.com/2008/12/'> December 2008 </option>
+	<option value='http://blog.roblox.com/2008/11/'> November 2008 </option>
+	<option value='http://blog.roblox.com/2008/10/'> October 2008 </option>
+	<option value='http://blog.roblox.com/2008/09/'> September 2008 </option>
+	<option value='http://blog.roblox.com/2008/08/'> August 2008 </option>
+	<option value='http://blog.roblox.com/2008/07/'> July 2008 </option>
+	<option value='http://blog.roblox.com/2008/06/'> June 2008 </option>
+	<option value='http://blog.roblox.com/2008/05/'> May 2008 </option>
+	<option value='http://blog.roblox.com/2008/04/'> April 2008 </option>
+	<option value='http://blog.roblox.com/2008/03/'> March 2008 </option>
+	<option value='http://blog.roblox.com/2008/02/'> February 2008 </option>
+	<option value='http://blog.roblox.com/2008/01/'> January 2008 </option>
+	<option value='http://blog.roblox.com/2007/12/'> December 2007 </option>
+	<option value='http://blog.roblox.com/2007/11/'> November 2007 </option>
+	<option value='http://blog.roblox.com/2007/10/'> October 2007 </option>
+	<option value='http://blog.roblox.com/2007/09/'> September 2007 </option>
+	<option value='http://blog.roblox.com/2007/08/'> August 2007 </option>
+	<option value='http://blog.roblox.com/2007/07/'> July 2007 </option>
+	<option value='http://blog.roblox.com/2007/06/'> June 2007 </option>
+	<option value='http://blog.roblox.com/2007/05/'> May 2007 </option>
+	<option value='http://blog.roblox.com/2007/04/'> April 2007 </option>
+	<option value='http://blog.roblox.com/2007/03/'> March 2007 </option>
+	<option value='http://blog.roblox.com/2007/02/'> February 2007 </option>
+	<option value='http://blog.roblox.com/2007/01/'> January 2007 </option>
+	<option value='http://blog.roblox.com/2006/12/'> December 2006 </option>
+ </select>
+</div></aside>		</div><!-- #secondary .widget-area -->
+		<div class="clearBreak"></div>
+	</div><!-- #main -->
+	<div class="clearBreak"></div>
+</div><!-- #page -->
+	<footer id="colophon" role="contentinfo">
+		<div id="bottomFooter">
+			<div class="inner">
+				
+				
+<div id="supplementary" class="two">
+		<div id="first" class="widget-area" role="complementary">
+		<aside id="text-8" class="widget widget_text">			<div class="textwidget"><p class="logo">
+    	<a href="http://roblox.com">
+      	<span style="font-weight:900;">ROBLOX</span>
+        <span style="font-family:Arial, Helvetica, sans-serif">.com</span>
+      </a>
+    </p></div>
+		</aside>	</div><!-- #first .widget-area -->
+	
+		<div id="second" class="widget-area" role="complementary">
+		<aside id="nav_menu-3" class="widget widget_nav_menu"><div class="menu-main-footer-container"><ul id="menu-main-footer" class="menu"><li id="menu-item-6513" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6513"><a href="http://blog.roblox.com" >Blog Home</a></li>
+<li id="menu-item-8138" class="copyright menu-item menu-item-type-custom menu-item-object-custom menu-item-8138"><a href="#">©2013 ROBLOX Corporation</a></li>
+</ul></div></aside>	</div><!-- #second .widget-area -->
+	
+	</div><!-- #supplementary -->	
+				<div id="site-generator">
+										
+				</div>
+			</div>
+		</div>
+	</footer><!-- #colophon -->
+
+
+<!-- Lightbox Plus ColorBox v2.6/1.3.32 - 2013.01.24 - Message: 0-->
+<script type="text/javascript">
+jQuery(document).ready(function($){
+  $("a[rel*=lightbox]").colorbox({speed:200,initialWidth:"300",initialHeight:"100",maxWidth:"100%",maxHeight:"100%",opacity:0.8,current:"(current) {current} (total) {total}",previous:"",next:"",close:"",scrolling:false,top:false,right:false});
+});
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/lightbox-plus/js/jquery.colorbox.1.3.32.js?ver=1.3.32'></script>
+
+</body>
+</html>

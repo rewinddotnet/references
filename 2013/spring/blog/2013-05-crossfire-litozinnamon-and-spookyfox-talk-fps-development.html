@@ -1,0 +1,1952 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html lang="en-US">
+<!--<![endif]-->
+<head>
+<script charset="utf-8" src="http://widgets.twimg.com/j/2/widget.js"></script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width" />
+<title>Crossfire: Litozinnamon and Spookyfox Talk FPS Development | ROBLOX Blog</title>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style.css" />
+<link rel="pingback" href="http://blog.roblox.com/xmlrpc.php" />
+<!--[if lt IE 9]>
+<script src="http://blog.roblox.com/wp-content/themes/twentyeleven/js/html5.js" type="text/javascript"></script>
+<![endif]-->
+<link rel="alternate" type="application/rss+xml" title="ROBLOX Blog &raquo; Feed" href="http://blog.roblox.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="ROBLOX Blog &raquo; Comments Feed" href="http://blog.roblox.com/comments/feed/" />
+
+            <script type="text/javascript">//<![CDATA[
+            // Google Analytics for WordPress by Yoast v4.3.3 | http://yoast.com/wordpress/google-analytics/
+            var _gaq = _gaq || [];
+            _gaq.push(['_setAccount', 'UA-486632-6']);
+				            _gaq.push(['_trackPageview']);
+            (function () {
+                var ga = document.createElement('script');
+                ga.type = 'text/javascript';
+                ga.async = true;
+                ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+
+                var s = document.getElementsByTagName('script')[0];
+                s.parentNode.insertBefore(ga, s);
+            })();
+            //]]></script>
+			<link rel="alternate" type="application/rss+xml" title="ROBLOX Blog &raquo; Crossfire: Litozinnamon and Spookyfox Talk FPS Development Comments Feed" href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/feed/" />
+<link rel='stylesheet' id='roblox-tweet-picker-css'  href='http://blog.roblox.com/wp-content/plugins/roblox-tweet-picker/style.css?ver=3.5.1' type='text/css' media='all' />
+<link rel='stylesheet' id='slider-ui-css'  href='http://blog.roblox.com/wp-content/plugins/thethe-image-slider/style/css/thethe-image-slider.css?ver=3.5.1' type='text/css' media='screen' />
+<link rel='stylesheet' id='social-widget-css'  href='http://blog.roblox.com/wp-content/plugins/social-media-widget/social_widget.css?ver=3.5.1' type='text/css' media='all' />
+<link rel='stylesheet' id='lightboxStyle-css'  href='http://blog.roblox.com/wp-content/plugins/lightbox-plus/css/shadowfax/colorbox.css?ver=2.6' type='text/css' media='screen' />
+<script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.6.4/jquery.min.js?ver=1.6.4'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/waypoints.min.js?ver=3.5.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/roblox-global.js?ver=3.5.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/comment-reply.min.js?ver=3.5.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/thethe-image-slider/style/js/thethe-image-slider.js?ver=3.5.1'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://blog.roblox.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://blog.roblox.com/wp-includes/wlwmanifest.xml" /> 
+<link rel='prev' title='A Journey Through Day One of Dynamic Lighting' href='http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/' />
+<link rel='next' title='Weekly ROBLOX Roundup: May 12th, 2013' href='http://blog.roblox.com/2013/05/weekly-roblox-roundup-may-12th-2013/' />
+<meta name="generator" content="WordPress 3.5.1" />
+<link rel='shortlink' href='http://blog.roblox.com/?p=23015' />
+<link rel="stylesheet" type="text/css" href="http://blog.roblox.com/wp-content/plugins/picatcha/picatchaWP.css" /><script charset="utf-8" type="text/javascript">var switchTo5x=true;</script><script charset="utf-8" type="text/javascript" src="http://w.sharethis.com/button/buttons.js"></script><script type="text/javascript">stLight.options({publisher:'2f124f11-5f14-44c5-84ad-6c6a11bec982'});var st_type='wordpress3.3.1';</script>
+<!-- All in One SEO Pack 2.0.2 by Michael Torbert of Semper Fi Web Design[451,530] -->
+<meta name="description" content="Creativity and sharing are two qualities that fuel ROBLOX, and it’s in that spirit that we created" />
+
+<meta name="keywords" content="crossfire,game design,game development,news" />
+
+<link rel="canonical" href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/" />
+<!-- /all in one seo pack -->
+<style type="text/css" id="custom-background-css">
+body.custom-background { background-color: #fff; }
+</style>
+<!--[if lte IE 7]>
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style_ie7.css" />
+<![endif]-->
+</head>
+
+<!-- Makes the nav bar fixed when it reaches the top of the page -->
+<script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js'></script>
+<script type='text/javascript'>
+$(window).load(function(){
+    $(window).scroll(function(){
+        if($(window).scrollTop()>44){
+            $('#top_nav').css('position', 'fixed');
+            $('#top_nav').css('top', 0);
+        } else {
+            $('#top_nav').css('position', 'absolute');
+            $('#top_nav').css('top', 45);
+        }
+    });
+});
+</script>
+
+<!-- Hides thick header if javascript is disabled -->
+<noscript>
+  <style>
+  #header, .header_content {background:none;height:31px;}
+  #top_nav {position:fixed !important;top:0px;}
+  .big_logo {display:none;}
+  </style>
+</noscript>
+
+<body class="single single-post postid-23015 single-format-standard custom-background singular two-column right-sidebar">
+<header id="branding" role="banner">
+
+<div id="header">
+  <div class="header_content">
+    <a href="http://www.roblox.com" class="big_logo"><img src="http://blog.roblox.com/wp-content/uploads/2013/03/img-logo-big-stacked188.png"/></a>
+    <div id="top_nav">
+      <div class="top_nav-content">
+        <a href="http://roblox.com/" style="float:left"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-small.png"/></a>
+    	<div id="menuMain">
+	  <nav id="access" role="navigation">
+	    <h3 class="assistive-text">Main menu</h3>
+	    	    <div class="skip-link"><a class="assistive-text" href="#content" title="Skip to primary content">Skip to primary content</a></div>
+	    <div class="skip-link"><a class="assistive-text" href="#secondary" title="Skip to secondary content">Skip to secondary content</a></div>
+	    	    <div class="menu-utilities-container"><ul id="menu-utilities" class="menu"><li id="menu-item-7056" class="active menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-7056"><a href="http://blog.roblox.com" >Blog</a></li>
+<li id="menu-item-6648" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6648"><a href="http://corp.roblox.com/" >About Us</a></li>
+<li id="menu-item-6649" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6649"><a href="http://corp.roblox.com/leadership" >Leadership</a></li>
+<li id="menu-item-6650" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6650"><a href="http://corp.roblox.com/jobs" >Jobs</a></li>
+<li id="menu-item-6509" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6509"><a href="http://corp.roblox.com/roblox-press" >Press</a></li>
+<li id="menu-item-21385" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-21385"><a href="http://corp.roblox.com/visit-roblox" >Tour</a></li>
+<li id="menu-item-21080" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-21080"><a href="http://bloxcon.roblox.com" >BLOXcon</a></li>
+<li id="menu-item-8783" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8783"><a href="http://corp.roblox.com/contact-us" >Contact</a></li>
+</ul></div>	  </nav><!-- #access -->	
+	</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</header><!-- #branding -->
+
+<div id="page" class="hfeed">
+	<div id="main">
+		<div id="primary">
+			<div id="content" role="main">
+
+				
+					<nav id="nav-single">
+						<h3 class="assistive-text">Post navigation</h3>
+						<span class="nav-previous"><a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/" rel="prev"><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Previous</a></span>
+						<span class="nav-next"><a href="http://blog.roblox.com/2013/05/weekly-roblox-roundup-may-12th-2013/" rel="next">Next <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a></span>
+					</nav><!-- #nav-single -->
+
+					
+<article id="post-23015" class="post-23015 post type-post status-publish format-standard hentry category-news tag-crossfire tag-game-design tag-game-development">
+	<div class="article">
+		<header class="entry-header">
+			<h1 class="entry-title">Crossfire: Litozinnamon and Spookyfox Talk FPS Development</h1>
+	
+						<div class="entry-meta">
+				<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/afackler/" title="View all posts by Alan Fackler" rel="author">Alan Fackler</a></span></span> - <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/" title="1:00 pm" rel="bookmark"><time class="entry-date" datetime="2013-05-11T13:00:41+00:00" pubdate>May 11, 2013</time></a>			</div><!-- .entry-meta -->
+					</header><!-- .entry-header -->
+	
+		<div class="entry-content">
+			<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/CloneOzzyCrossFire1.png"  rel="lightbox[23015]" title="CloneOzzyCrossFire1"><img class="alignright  wp-image-23019" title="CloneOzzyCrossFire1" src="http://blog.roblox.com/wp-content/uploads/2013/05/CloneOzzyCrossFire1.png" alt="" width="291" height="197" /></a>Creativity and sharing are two qualities that fuel ROBLOX, and it’s in that spirit that we created Crossfire, a series where we chat with ROBLOX game developers about their game design choices. For this outing, we interviewed users <a href="http://www.roblox.com/User.aspx?ID=5725475" >litozinnamon</a> and <a href="http://www.roblox.com/User.aspx?ID=9141983" >Spookyfox</a> to compare and contrast design decisions made in their games: <a href="http://www.roblox.com/Call-of-Robloxia-5-Roblox-At-War-place?id=19549795" >Call of ROBLOXia 5: ROBLOX at War</a>, and <a href="http://www.roblox.com/Authority-v0-47-INTERVENTION-Fixes-place?id=78228557" >Authority</a>, respectively. Both are massively popular first person shooters on ROBLOX, so we jumped at the chance to discuss game design, dynamic lighting, and more with the two developers.<span id="more-23015"></span></p>
+<p><em>ROBLOX: Thank you guys for doing this. We were digging around and noticed that Authority has a version of the game that includes dynamic lighting. Is Call of ROBLOXia planning on utilizing our new lighting system?</em></p>
+<p><strong>litozinnamon</strong>: I plan on utilizing the shadows, making dark places on maps where people could snipe from. Muzzle flashes are also an obvious thing to include. Flash grenades will look way different. Imagine what a night time battle would be like in Call of ROBLOXia. That would be interesting to watch. A ton of night time battles took place in World War 2.</p>
+<p><strong>Spookyfox</strong>: We&#8217;ve started to mess with it, but we didn&#8217;t go too deep because we didn&#8217;t know when dynamic lighting was going to release. We&#8217;re really excited to see that it&#8217;s out, and will be adding effects to Authority very soon.</p>
+<p style="text-align: center;"><iframe src="http://www.youtube.com/embed/m8gFKThF7BM?rel=0" frameborder="0" width="530" height="350" allowfullscreen></iframe></p>
+<p><em>ROBLOX: What kind of time investment did you guys put into each of your games?</em></p>
+<p><strong>litozinnamon</strong>: That&#8217;s a tough question. I started building it in 2010, but I wasn&#8217;t really focused on any one particular thing. I put a bunch of free gun models in it in the beginning. At that time, I was studying World War 2 in my history class, and found it fascinating. Of all the Call of Duty games, World at War was the best one in my opinion. Since then, I&#8217;ve spent two to three hours a day <em>for three years. </em></p>
+<p><em>ROBLOX: That&#8217;s many more hours than it took to build the actual Call of Duty. What about you Spookyfox?</em></p>
+<p><strong>Spookyfox</strong>: When I first started, the game took a lot of time and a lot of updates. People are always stoked more about major updates to the game than the game itself. So that&#8217;s what we began to focus on. Big, substantial updates. We&#8217;ve got a lot planned too: iron sights, new game modes, bigger maps, lighting effects. We&#8217;ve got a lot of plans for the future.</p>
+</div>
+</div>
+<p><em>ROBLOX: You&#8217;re both expert level ROBLOX developers. If you were in charge of ROBLOX, what one thing would you add or change to make it a better platform for game developers?</em></p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/corauthority.png"  rel="lightbox[23015]" title="corauthority"><img class="aligncenter  wp-image-23021" title="corauthority" src="http://blog.roblox.com/wp-content/uploads/2013/05/corauthority.png" alt="" width="614" height="553" /></a><strong>litozinnamon</strong>: I would add ROBLOX Studio in multiplayer just to be able to see the explorer and de-bug it. I think it&#8217;d be way easier to debug scripts that way. I&#8217;d also add data persistence in all the test servers. A lot of my menu items eventually break when I test offline because there&#8217;s no data persistence.</p>
+<p><strong>Spookyfox</strong>: I would add more types of meshes in order to make guns with lots of parts stop your game from lagging. I&#8217;m always trying to find ways to reduce lag by making games out of as few parts as possible.</p>
+<p><em>ROBLOX: Is lag a problem for you too, litozinnamon? </em></p>
+<p><em></em><strong>litozinnamon: </strong>Absolutely. I have to think about lag every time I make an update. When my partner makes the guns and sends them to me, they&#8217;re typically 50-60 parts. I have to work through each model and delete unnecessary details. It&#8217;s tedious, but it stops lag from happening.</p>
+<p><em>ROBLOX: Animating a weapon with 50-60 parts is causing you lag? Hm. We&#8217;re going to do something about that. Here&#8217;s a gameplay design question: both of your games have a great deal of unlockable stuff that you earn as you play the game. What&#8217;s your take on creating unlockable weapons and gear?</em></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p><strong>litozinnamon</strong>: When I started designing Call of ROBLOXia I didn&#8217;t have unlockables in mind. I just didn&#8217;t have the high-level scripting know-how I do now. Now, I see so many possibilities with my new ranking system. I also want to add attachments to each gun, which is something my partner has been working on. He&#8217;s going to add different types of attachments, like scopes, bayonets, and grenade launchers. Each of these will be unlocked based on the amount of KOs a player is able to get.</p>
+<div id="attachment_23071" class="wp-caption aligncenter" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/corlighting.png"  rel="lightbox[23015]" title="corlighting"><img class="wp-image-23071" title="corlighting" src="http://blog.roblox.com/wp-content/uploads/2013/05/corlighting.png" alt="" width="614" height="332" /></a><p class="wp-caption-text">Litozinnamon is in the early stages of adding Dynamic Lighting to Call of ROBLOXia 5</p></div>
+<p style="text-align: left;"><strong>Spookyfox</strong>: I think unlockables make players come back, which is important. As a developer, you should reward those who invest time and continue to play your game. I made it so that the lower level guns are more versatile and generally easier to use. High level guns serve a very specific purpose in my game. That way it&#8217;s rewarding, but not needed to enjoy the game itself.</p>
+</div>
+<p><em>ROBLOX: Would you say that adding unlockable weapons caused more people to return to your game?</em></p>
+</div>
+<p><strong>Spookyfox</strong>: When Authority first came out, all the guns were unlocked. There was a massive backlash when we added the unlock system. People didn&#8217;t like it at first. Think about it, all these users were using these massive high level guns with attachments and camos, and all of a sudden they couldn&#8217;t use them anymore. It took them awhile to understand that we were trying to say. The message wasn&#8217;t, &#8220;hey, we&#8217;re taking these from you.&#8221; It was, &#8220;hey, you can earn this weapon back. You&#8217;ve just got to keep playing.&#8221;</p>
+</div>
+</div>
+<p><em>Was that the least popular update you&#8217;ve ever made?</em></p>
+</div>
+<p><strong>Spookyfox</strong>: There was a pretty huge backlash, yeah. But the level system is a huge part of Authority now. In the end, it was one of the most important changes we made.</p>
+<div id="attachment_23139" class="wp-caption aligncenter" style="width: 623px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/authority.png"  rel="lightbox[23015]" title="authority"><img class="wp-image-23139" title="authority" src="http://blog.roblox.com/wp-content/uploads/2013/05/authority.png" alt="" width="613" height="460" /></a><p class="wp-caption-text">Freeze!</p></div>
+<p style="text-align: center;"><em>What&#8217;s the least popular update you ever made, litozinnamon?</em></p>
+</div>
+<p><strong>litozinnamon</strong>: I had two really big updates that caused a lot of controversy. The first was when I implemented raycasting for bullet simulation. That made the hit detection very different than it was originally, and the feel of the game kind of changed. I got a lot of criticism from the community, who started to say that the hit detection got worst, which was simply not the case. I could hit way more things, and a lot faster, by using raycasting. Everyone came around eventually, of course.</p>
+<p>There was a lot of controversy over my updated first-person view as well. Now, the arms follow your plane of site, in order to shoot more accurately. A lot of people thought it wasn&#8217;t a good look, and that it would cause more lag on top of that. This new perspective also forced players to aim through the crosshairs on their gun. It took a bit, but everyone eventually got used to these changes.</p>
+<p><em>ROBLOX: As place and game builders, you have to believe in your vision, despite the criticism. As developers here at ROBLOX, we put out unpopular releases that require a short term adjustment period. But you just got to stay the course, and believe in what you&#8217;re doing in the long term.</em></p>
+<p><strong>litozinnamon</strong>: Right. Totally.</p>
+<p><em>ROBLOX: Call of ROBLOXia is clearly somewhat inspired by Call of Duty. Are the names the only similarities, or did you try to capture the play style as well?</em></p>
+<p><strong>litozinnamon</strong>: I borrowed a few things. My game has over 140 weapons, a lot of which were from World War 1, and were in Call of Duty: World at War. I also borrowed some of the UI and HUD elements. I&#8217;m really pleased with the design of my HUD.</p>
+<p><em>ROBLOX: What games do you borrow inspiration from Spookyfox?</em></p>
+<p><strong>Spookyfox</strong>: No game comes close to the smoothness of the first person experience in the Battlefield games. Walking around and aiming feels organic and responsive, and I try to emulate that feeling in Authority.</p>
+<p><em>ROBLOX: Litozinnamon, your game has close to 20 million plays. Call of Duty was built with millions of dollars and a huge team of programmers. You&#8217;ve built this game on your own, and it&#8217;s gained an insane amount of traction.</em></p>
+</div>
+<p><strong>litozinnamon</strong>: It&#8217;s pretty amazing, and I really didn&#8217;t expect that to happen. Over time I started to see the place visits grow, and it&#8217;s really amazing what my team and I were able to accomplish. [Laughs] Definitely something I&#8217;ll be putting on my college application.</p>
+</div>
+<p><em>ROBLOX: Spookyfox, your game is much newer, and already you&#8217;ve got, what, close to a million plays? What&#8217;s your strategy for making your game popular?</em></p>
+</div>
+<p><strong>Spookyfox</strong>: We&#8217;re at just over 950,000 plays. I think releasing major updates is what gets people excited to replay your game. Like when I added dynamic movement. That update caused humanoids to behave much more realistically. We&#8217;re also always trying to add new weapons and upgrades to keep people playing.</p>
+</div>
+</div>
+</div>
+<p><em>ROBLOX: We got a chance to play your Call of ROBLOXia Zombies mod&#8211;we&#8217;re fans of the zombies mode in the Call of Duty games. What was really amazing to us, is how much it felt like the actual map. The escalating difficulty, amounts of zombies, focus on rebuilding&#8211;it was all there.</em></p>
+<div id="attachment_23022" class="wp-caption aligncenter" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/icecastle.png"  rel="lightbox[23015]" title="Crossfire: Litozinnamon and Spookyfox Talk FPS Development"><img class="wp-image-23022" src="http://blog.roblox.com/wp-content/uploads/2013/05/icecastle.png" alt="" width="614" height="339" /></a><p class="wp-caption-text">Call of ROBLOXia 5: The Zombies is just as crazy and frantic as the actual title</p></div>
+<p style="text-align: left;"><strong>litozinnamon</strong>: Yeah. The really crazy thing is I don&#8217;t own any consoles, so I never actually played the game. I started by watching videos on YouTube to get a feel for how the zombie mod is played. Like in Call of ROBLOXia, I borrowed GUI elements from the actual game as well. The zombies were interesting to program. They know who to chase in differing elevations, so they learn to follow players up and down stairs as well.</p>
+<p><em>ROBLOX: We&#8217;ve been making it a habit to close these interviews by asking this: What&#8217;s your favorite part of eachother&#8217;s game?</em></p>
+<p><strong>Spookyfox</strong>: The gameplay in Call of ROBLOXia is extremely smooth. It&#8217;s also awesome that there are so many guns to experiment with. People take it for granted, but it&#8217;s extremely difficult to make guns feel like they&#8217;re shooting realistically. When you shoot the guns in Call of ROBLOXia, you get a very satisfying feeling.</p>
+<p><strong>litozinnamon</strong>: Authority is just clean, through and through. The custom reloading animation and the movement in general is very tight and easy to control. I also really like the way the characters pull weapons out&#8211;I&#8217;ve found that I like to swap out to my pistol instead of reloading. It&#8217;s a very smooth experience.</p>
+<div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+			
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='Crossfire: Litozinnamon and Spookyfox Talk FPS Development' st_url='http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='Crossfire: Litozinnamon and Spookyfox Talk FPS Development @ROBLOX' st_url='http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='Crossfire: Litozinnamon and Spookyfox Talk FPS Development' st_url='http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='Crossfire: Litozinnamon and Spookyfox Talk FPS Development' st_url='http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/' displayText='share'></span>
+		</div>					</div><!-- .entry-content -->
+	
+		<footer class="entry-meta">
+			Posted in <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a> and tagged <a href="http://blog.roblox.com/tag/crossfire/" rel="tag">Crossfire</a>, <a href="http://blog.roblox.com/tag/game-design/" rel="tag">game design</a>, <a href="http://blog.roblox.com/tag/game-development/" rel="tag">game development</a> by <a href="http://blog.roblox.com/author/afackler/">Alan Fackler</a>. Bookmark the <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/" title="Permalink to Crossfire: Litozinnamon and Spookyfox Talk FPS Development" rel="bookmark">permalink</a>.				
+					</footer><!-- .entry-meta -->
+	</div><!-- .article-23015 -->
+</article><!-- #post-23015 -->
+
+						<div id="comments">
+	
+	
+			<h2 id="comments-title">
+			147 thoughts on &ldquo;<span>Crossfire: Litozinnamon and Spookyfox Talk FPS Development</span>&rdquo;		</h2>
+
+				<nav id="comment-nav-above">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-1/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+		<ol class="commentlist">
+				<li class="comment even thread-even depth-1" id="li-comment-221226">
+		<article id="comment-221226" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">fireninja20</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-221226"><time pubdate datetime="2013-05-25T18:15:04+00:00">May 25, 2013 at 6:15 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Next Crossfire should be Battlefield by DeadzoneZackZak and Borerline by StudioMM</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=221226#respond' onclick='return addComment.moveForm("comment-221226", "221226", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-220579">
+		<article id="comment-220579" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">kert109</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-220579"><time pubdate datetime="2013-05-24T09:49:49+00:00">May 24, 2013 at 9:49 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>How to fix your lag problem? Use motors. They work the same way as welds, and produces less lag. But, no one cares about the motor lag fix anymore because of ROBLOX&#8217;s new update with the speed difference. :Q</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=220579#respond' onclick='return addComment.moveForm("comment-220579", "220579", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-217283">
+		<article id="comment-217283" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">coolbraydenevans</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-217283"><time pubdate datetime="2013-05-15T15:34:38+00:00">May 15, 2013 at 3:34 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Wow, amazing.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=217283#respond' onclick='return addComment.moveForm("comment-217283", "217283", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-216822">
+		<article id="comment-216822" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">joeburns12345</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216822"><time pubdate datetime="2013-05-14T11:01:13+00:00">May 14, 2013 at 11:01 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Looks pretty cool can&#8217;t wait to play it</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216822#respond' onclick='return addComment.moveForm("comment-216822", "216822", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-216570">
+		<article id="comment-216570" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">fastravenguard</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216570"><time pubdate datetime="2013-05-13T15:35:25+00:00">May 13, 2013 at 3:35 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>To make call of roblox better i would change the airstrike to one off cod or battlefeild. so that you can see the whole feild from a birds eye view and pick your targets. Also add a radar like battlefield :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216570#respond' onclick='return addComment.moveForm("comment-216570", "216570", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-216566">
+		<article id="comment-216566" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">fastravenguard</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216566"><time pubdate datetime="2013-05-13T15:14:40+00:00">May 13, 2013 at 3:14 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I loved both of your games like so much i had like 4987 kills with sniper but you guy are falling behind battlefield is much better then both of your games.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216566#respond' onclick='return addComment.moveForm("comment-216566", "216566", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-216922">
+		<article id="comment-216922" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=39' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">robepriority</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216922"><time pubdate datetime="2013-05-14T16:34:02+00:00">May 14, 2013 at 4:34 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Battlefield is a deadzone mod, practically.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216922#respond' onclick='return addComment.moveForm("comment-216922", "216922", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-3" id="li-comment-217563">
+		<article id="comment-217563" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=39' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">legodudeZU</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-217563"><time pubdate datetime="2013-05-16T11:22:32+00:00">May 16, 2013 at 11:22 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Not really a mod, the creator just took the base of his Deadzone game and made a game that&#8217;s better than Deadzone out of it, in my opinion.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-216502">
+		<article id="comment-216502" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Anonymous</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216502"><time pubdate datetime="2013-05-13T07:47:26+00:00">May 13, 2013 at 7:47 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>cool</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216502#respond' onclick='return addComment.moveForm("comment-216502", "216502", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-216386">
+		<article id="comment-216386" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Michael</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216386"><time pubdate datetime="2013-05-12T20:39:20+00:00">May 12, 2013 at 8:39 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Hey guys, I&#8217;m gonna try out both of your games. This is iMaLSo and supermich00 from ROBLOX.. I really liked your talks.. And since Dynamic Lighting is added I think I&#8217;m really gonna Like it :D Good Luck to the Updates guys.. :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216386#respond' onclick='return addComment.moveForm("comment-216386", "216386", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-216559">
+		<article id="comment-216559" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=39' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Privatejohnson74</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216559"><time pubdate datetime="2013-05-13T14:13:54+00:00">May 13, 2013 at 2:13 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I&#8217;ve been playing Call of ROBLOXia for about 3 years and I still play it all the time. Also, I&#8217;ve never heard of Authority before this blog but first time I played it, I couldn&#8217;t leave it was so good. Nice work on the games both of you.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216559#respond' onclick='return addComment.moveForm("comment-216559", "216559", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-216560">
+		<article id="comment-216560" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=39' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">tute23</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216560"><time pubdate datetime="2013-05-13T14:16:42+00:00">May 13, 2013 at 2:16 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i played BOTH games and my favorite one is call of robloxia5 because it has a map called tunnel attack.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216560#respond' onclick='return addComment.moveForm("comment-216560", "216560", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-216381">
+		<article id="comment-216381" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">voxinn</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216381"><time pubdate datetime="2013-05-12T20:04:05+00:00">May 12, 2013 at 8:04 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>question, do GUI&#8217;s really make that much of a difference? nice work guys.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216381#respond' onclick='return addComment.moveForm("comment-216381", "216381", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-216548">
+		<article id="comment-216548" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=39' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Hman1198</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216548"><time pubdate datetime="2013-05-13T13:39:06+00:00">May 13, 2013 at 1:39 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Absolutely. GUIs can make differences. It all depends on what you are wanting to use the GUIs for.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216548#respond' onclick='return addComment.moveForm("comment-216548", "216548", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-216556">
+		<article id="comment-216556" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=39' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Kenny11111112</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216556"><time pubdate datetime="2013-05-13T14:04:46+00:00">May 13, 2013 at 2:04 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Well, Yeah since in both of there games their guis are buttons into the game or choosing other options.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216556#respond' onclick='return addComment.moveForm("comment-216556", "216556", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-216575">
+		<article id="comment-216575" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=39' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">tyscott12</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216575"><time pubdate datetime="2013-05-13T16:17:06+00:00">May 13, 2013 at 4:17 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>A horrible gui can ruin gameplay. Most developers have a sense of what is good when playing so they can fix the gui&#8217;s if they aren&#8217;t good. I have experienced some&#8230;unpleasing gui<br />
+s before.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216575#respond' onclick='return addComment.moveForm("comment-216575", "216575", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-216344">
+		<article id="comment-216344" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Toynan</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216344"><time pubdate datetime="2013-05-12T17:58:09+00:00">May 12, 2013 at 5:58 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Well I know what I&#8217;m gunna play!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216344#respond' onclick='return addComment.moveForm("comment-216344", "216344", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-216339">
+		<article id="comment-216339" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Fools3092</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216339"><time pubdate datetime="2013-05-12T17:39:55+00:00">May 12, 2013 at 5:39 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Personally, CoR5&gt;Authority</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216339#respond' onclick='return addComment.moveForm("comment-216339", "216339", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-216322">
+		<article id="comment-216322" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Anonymous</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216322"><time pubdate datetime="2013-05-12T17:03:48+00:00">May 12, 2013 at 5:03 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Borderline will completely crush both of these.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216322#respond' onclick='return addComment.moveForm("comment-216322", "216322", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-216547">
+		<article id="comment-216547" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=39' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">-=?????=-</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216547"><time pubdate datetime="2013-05-13T13:33:08+00:00">May 13, 2013 at 1:33 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>That is, if it&#8217;s ever finished.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216547#respond' onclick='return addComment.moveForm("comment-216547", "216547", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-216255">
+		<article id="comment-216255" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">masterrarcher289</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216255"><time pubdate datetime="2013-05-12T14:21:49+00:00">May 12, 2013 at 2:21 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I&#8217;ve played both of these, and I have to admit, they are AMAZING!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216255#respond' onclick='return addComment.moveForm("comment-216255", "216255", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-216241">
+		<article id="comment-216241" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">wimpysonic</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216241"><time pubdate datetime="2013-05-12T13:45:16+00:00">May 12, 2013 at 1:45 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>litozinnamon, Your most popular games are amazing! PS: visit my place when you are bored.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216241#respond' onclick='return addComment.moveForm("comment-216241", "216241", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-216230">
+		<article id="comment-216230" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">OBBYBEYBLADEMAN</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216230"><time pubdate datetime="2013-05-12T13:31:19+00:00">May 12, 2013 at 1:31 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Omg I can&#8217;t wait for more updates to your guys games &lt;3 I have always been a fan and will always be a fan.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216230#respond' onclick='return addComment.moveForm("comment-216230", "216230", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-216223">
+		<article id="comment-216223" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://1.gravatar.com/avatar/96ed4caa4c94122aa41ec8742f103a05?s=68&amp;d=http%3A%2F%2F1.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D68&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' /><span class="fn">fordaned</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216223"><time pubdate datetime="2013-05-12T13:10:52+00:00">May 12, 2013 at 1:10 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Awesome, can&#8217;t wait.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216223#respond' onclick='return addComment.moveForm("comment-216223", "216223", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-216220">
+		<article id="comment-216220" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">SuperDarkMan12</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216220"><time pubdate datetime="2013-05-12T13:04:26+00:00">May 12, 2013 at 1:04 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Can&#8217;t wait to see more of these!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216220#respond' onclick='return addComment.moveForm("comment-216220", "216220", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-216181">
+		<article id="comment-216181" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Nobody</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216181"><time pubdate datetime="2013-05-12T11:22:17+00:00">May 12, 2013 at 11:22 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>BATTLEFIELD is better than Authority.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216181#respond' onclick='return addComment.moveForm("comment-216181", "216181", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-216134">
+		<article id="comment-216134" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">fbiguy321</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216134"><time pubdate datetime="2013-05-12T08:32:03+00:00">May 12, 2013 at 8:32 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Didn&#8217;t I suggest this talk. Oh wait no, I suggested Litozinnamon and logitech102. But, logitech102 IS Spookyfox, so I believe I supported this development talk.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216134#respond' onclick='return addComment.moveForm("comment-216134", "216134", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-216069">
+		<article id="comment-216069" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Dorada</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216069"><time pubdate datetime="2013-05-12T05:35:29+00:00">May 12, 2013 at 5:35 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Nice! I always enjoyed FPS, and it&#8217;s good to see that everything is still growing! I played both games. Authority is a little hard when you start, and Call of Robloxia 5 is easier, even though it&#8217;s going to change, that doesn&#8217;t make me sad, I see it like a challenge!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216069#respond' onclick='return addComment.moveForm("comment-216069", "216069", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-216057">
+		<article id="comment-216057" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">machojared4</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216057"><time pubdate datetime="2013-05-12T04:53:40+00:00">May 12, 2013 at 4:53 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I am a level 75 in Authority, and I love the guns I have. I have worked hard to earn them back during the level update, and its not easy. But I love playing now.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216057#respond' onclick='return addComment.moveForm("comment-216057", "216057", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-216049">
+		<article id="comment-216049" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Sanarus</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216049"><time pubdate datetime="2013-05-12T04:31:23+00:00">May 12, 2013 at 4:31 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Crossfires are cool, nothing else.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216049#respond' onclick='return addComment.moveForm("comment-216049", "216049", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-215992">
+		<article id="comment-215992" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">logitech101</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215992"><time pubdate datetime="2013-05-12T00:29:17+00:00">May 12, 2013 at 12:29 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Nice :3</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215992#respond' onclick='return addComment.moveForm("comment-215992", "215992", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-215988">
+		<article id="comment-215988" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/46fb2c97dbbfe60e4f2044b49318796d?s=68&amp;d=http%3A%2F%2F0.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D68&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' /><span class="fn">CoolWashington</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215988"><time pubdate datetime="2013-05-12T00:24:24+00:00">May 12, 2013 at 12:24 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Why hasn&#8217;t Battlefield been noticed yet by the ROBLOX Team? It&#8217;s a brilliant game, and I think you should look into it.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215988#respond' onclick='return addComment.moveForm("comment-215988", "215988", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-215975">
+		<article id="comment-215975" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Joshua111402</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215975"><time pubdate datetime="2013-05-11T23:33:53+00:00">May 11, 2013 at 11:33 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Battlefield is good. It just needs to improve the gun models, like authority gun models.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215975#respond' onclick='return addComment.moveForm("comment-215975", "215975", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-215936">
+		<article id="comment-215936" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Nick</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215936"><time pubdate datetime="2013-05-11T21:27:44+00:00">May 11, 2013 at 9:27 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I never tried Authority,so imma play it as soon as i can :D.</p>
+<p>-2ndnickprono</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215936#respond' onclick='return addComment.moveForm("comment-215936", "215936", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-215931">
+		<article id="comment-215931" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">EpicFailsFTW</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215931"><time pubdate datetime="2013-05-11T21:09:39+00:00">May 11, 2013 at 9:09 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215931#respond' onclick='return addComment.moveForm("comment-215931", "215931", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-215929">
+		<article id="comment-215929" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">neatguyp</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215929"><time pubdate datetime="2013-05-11T21:06:23+00:00">May 11, 2013 at 9:06 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool. I think the net one should be this. D4rk886 vs Deadzonezakzak(for his fps</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215929#respond' onclick='return addComment.moveForm("comment-215929", "215929", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-216244">
+		<article id="comment-216244" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=39' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">jamesvicbond007</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-216244"><time pubdate datetime="2013-05-12T13:54:39+00:00">May 12, 2013 at 1:54 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It&#8217;s not really vs., it&#8217;s an interview&#8230;</p>
+<p>I think they should have d4rk in Crossfire at some point, but isn&#8217;t he taking a break from ROBLOX for a bit?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=216244#respond' onclick='return addComment.moveForm("comment-216244", "216244", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215928">
+		<article id="comment-215928" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Gibdib2</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215928"><time pubdate datetime="2013-05-11T21:05:24+00:00">May 11, 2013 at 9:05 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is to awesome amazing bravo! :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215928#respond' onclick='return addComment.moveForm("comment-215928", "215928", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215925">
+		<article id="comment-215925" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Punysid</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215925"><time pubdate datetime="2013-05-11T20:56:45+00:00">May 11, 2013 at 8:56 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Great! Dynamic Lighting will create a whole new generation of the war games. Thumbs up!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215925#respond' onclick='return addComment.moveForm("comment-215925", "215925", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215919">
+		<article id="comment-215919" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">fastssv12345</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215919"><time pubdate datetime="2013-05-11T20:51:45+00:00">May 11, 2013 at 8:51 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I think Battlefield [Pre-Pre-Pre Alpha]Is the next best FPS Game.</p>
+<p>Alot of ppl play it everyday </p>
+<p>Like:2,756</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215919#respond' onclick='return addComment.moveForm("comment-215919", "215919", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215916">
+		<article id="comment-215916" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">fastssv12345</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215916"><time pubdate datetime="2013-05-11T20:45:43+00:00">May 11, 2013 at 8:45 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>The best gun in Call Of Robloxia Is the magnum dual, I have like 990 Kills with that gun.</p>
+<p>The zombies is epic,I like the way you had put alot of zombies in this game. </p>
+<p>Bye.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215916#respond' onclick='return addComment.moveForm("comment-215916", "215916", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215911">
+		<article id="comment-215911" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Crusader583</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215911"><time pubdate datetime="2013-05-11T20:38:01+00:00">May 11, 2013 at 8:38 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Both games are amazing, and just think what ROBLOX has coming in the next few years, makes me giddy.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215911#respond' onclick='return addComment.moveForm("comment-215911", "215911", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215910">
+		<article id="comment-215910" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Michael1784Roblox</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215910"><time pubdate datetime="2013-05-11T20:36:41+00:00">May 11, 2013 at 8:36 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Woah. Great job Spooky! I am very glad to be your and Logiteche101&#8242;s manager!!! xD</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215910#respond' onclick='return addComment.moveForm("comment-215910", "215910", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215906">
+		<article id="comment-215906" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">TehGamer101</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215906"><time pubdate datetime="2013-05-11T20:27:11+00:00">May 11, 2013 at 8:27 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I&#8217;d Say Nice improvement. I look forward for mor updates :D , And Keep up the good work roblox :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215906#respond' onclick='return addComment.moveForm("comment-215906", "215906", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215900">
+		<article id="comment-215900" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Terrabytes</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215900"><time pubdate datetime="2013-05-11T20:09:47+00:00">May 11, 2013 at 8:09 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215900#respond' onclick='return addComment.moveForm("comment-215900", "215900", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215897">
+		<article id="comment-215897" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">flashwind</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215897"><time pubdate datetime="2013-05-11T19:59:18+00:00">May 11, 2013 at 7:59 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Have not played Call of Robloxia but will have to. love athority.(Good work)</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215897#respond' onclick='return addComment.moveForm("comment-215897", "215897", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215896">
+		<article id="comment-215896" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Tesouro</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215896"><time pubdate datetime="2013-05-11T19:56:09+00:00">May 11, 2013 at 7:56 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Nice interview, of course Authority &gt; Call of Robloxia.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215896#respond' onclick='return addComment.moveForm("comment-215896", "215896", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215893">
+		<article id="comment-215893" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">MeshHQ</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215893"><time pubdate datetime="2013-05-11T19:49:17+00:00">May 11, 2013 at 7:49 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>:o</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215893#respond' onclick='return addComment.moveForm("comment-215893", "215893", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215891">
+		<article id="comment-215891" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">meteotempo24</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215891"><time pubdate datetime="2013-05-11T19:47:24+00:00">May 11, 2013 at 7:47 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>cool</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215891#respond' onclick='return addComment.moveForm("comment-215891", "215891", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215890">
+		<article id="comment-215890" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Mgt7374</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215890"><time pubdate datetime="2013-05-11T19:46:05+00:00">May 11, 2013 at 7:46 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>ROBLOX, give Litozinnamon a free console! :D Then he can discover the game for himself to make his game even better!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215890#respond' onclick='return addComment.moveForm("comment-215890", "215890", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215889">
+		<article id="comment-215889" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">AzorAuthor</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215889"><time pubdate datetime="2013-05-11T19:45:10+00:00">May 11, 2013 at 7:45 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Three years? Could hardly stand it, but it obviously is worth it.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215889#respond' onclick='return addComment.moveForm("comment-215889", "215889", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215887">
+		<article id="comment-215887" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://1.gravatar.com/avatar/95eecb0ce1f2d36f4b264a0c311a3845?s=68&amp;d=http%3A%2F%2F1.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D68&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' /><span class="fn"><a href="http://sd10099.webs.com" onclick="javascript:_gaq.push(['_trackEvent','outbound-commentauthor','http://sd10099.webs.com']);"  rel='external nofollow' class='url'>Sd10099</a></span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215887"><time pubdate datetime="2013-05-11T19:37:43+00:00">May 11, 2013 at 7:37 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Both of these games are epic!!! my sword fight game is coming out soon :3 it&#8217;s gonna be awesome!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215887#respond' onclick='return addComment.moveForm("comment-215887", "215887", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215886">
+		<article id="comment-215886" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Austrias</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215886"><time pubdate datetime="2013-05-11T19:33:07+00:00">May 11, 2013 at 7:33 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool to know they both like each others game.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215886#respond' onclick='return addComment.moveForm("comment-215886", "215886", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215885">
+		<article id="comment-215885" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">jeffstewert</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215885"><time pubdate datetime="2013-05-11T19:32:24+00:00">May 11, 2013 at 7:32 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I like to see these interviews. Really a good way to see the creator&#8217;s side of things.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215885#respond' onclick='return addComment.moveForm("comment-215885", "215885", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215882">
+		<article id="comment-215882" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">cman1001000</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215882"><time pubdate datetime="2013-05-11T19:27:17+00:00">May 11, 2013 at 7:27 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Nice.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215882#respond' onclick='return addComment.moveForm("comment-215882", "215882", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215877">
+		<article id="comment-215877" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Mitsome</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215877"><time pubdate datetime="2013-05-11T19:15:34+00:00">May 11, 2013 at 7:15 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215877#respond' onclick='return addComment.moveForm("comment-215877", "215877", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215876">
+		<article id="comment-215876" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Chuy171</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215876"><time pubdate datetime="2013-05-11T19:14:09+00:00">May 11, 2013 at 7:14 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Nice one</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215876#respond' onclick='return addComment.moveForm("comment-215876", "215876", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215869">
+		<article id="comment-215869" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Check my Youtube channel: xRepublicGaming</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215869"><time pubdate datetime="2013-05-11T18:59:37+00:00">May 11, 2013 at 6:59 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>That is amazing. Epic video. Im very glad roblox has come this far. I don&#8217;t think I want the old one!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215869#respond' onclick='return addComment.moveForm("comment-215869", "215869", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215868">
+		<article id="comment-215868" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">shvoile</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215868"><time pubdate datetime="2013-05-11T18:58:49+00:00">May 11, 2013 at 6:58 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>cool</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215868#respond' onclick='return addComment.moveForm("comment-215868", "215868", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215866">
+		<article id="comment-215866" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Epiccallofdutyfanboy</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215866"><time pubdate datetime="2013-05-11T18:54:47+00:00">May 11, 2013 at 6:54 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Wow, i never knew  one of these would come up.I am amazed of their replys, probably best CrossFire ever DO CoR vs Base Wars</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215866#respond' onclick='return addComment.moveForm("comment-215866", "215866", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215865">
+		<article id="comment-215865" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">benbenblox</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215865"><time pubdate datetime="2013-05-11T18:53:45+00:00">May 11, 2013 at 6:53 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Wow. I can&#8217;t believe they got reviwed!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215865#respond' onclick='return addComment.moveForm("comment-215865", "215865", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215857">
+		<article id="comment-215857" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">trusthacker</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215857"><time pubdate datetime="2013-05-11T18:43:23+00:00">May 11, 2013 at 6:43 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Its cool knowing what they think</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215857#respond' onclick='return addComment.moveForm("comment-215857", "215857", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215853">
+		<article id="comment-215853" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Mephitical</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215853"><time pubdate datetime="2013-05-11T18:26:01+00:00">May 11, 2013 at 6:26 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Neat.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215853#respond' onclick='return addComment.moveForm("comment-215853", "215853", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215852">
+		<article id="comment-215852" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">MUDDMUTT</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215852"><time pubdate datetime="2013-05-11T18:24:14+00:00">May 11, 2013 at 6:24 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This game is cooler now with the dynamic lighting! :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215852#respond' onclick='return addComment.moveForm("comment-215852", "215852", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215848">
+		<article id="comment-215848" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Wow</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215848"><time pubdate datetime="2013-05-11T18:20:06+00:00">May 11, 2013 at 6:20 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Its Relly Good</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215848#respond' onclick='return addComment.moveForm("comment-215848", "215848", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215847">
+		<article id="comment-215847" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">TALLNOOBEY</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215847"><time pubdate datetime="2013-05-11T18:19:10+00:00">May 11, 2013 at 6:19 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I love your games guys. Both of them are epic.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215847#respond' onclick='return addComment.moveForm("comment-215847", "215847", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215846">
+		<article id="comment-215846" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">iJJamAwesome</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215846"><time pubdate datetime="2013-05-11T18:18:23+00:00">May 11, 2013 at 6:18 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Legit</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215846#respond' onclick='return addComment.moveForm("comment-215846", "215846", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215845">
+		<article id="comment-215845" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">blast1617</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215845"><time pubdate datetime="2013-05-11T18:17:54+00:00">May 11, 2013 at 6:17 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>1st comment</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215845#respond' onclick='return addComment.moveForm("comment-215845", "215845", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215838">
+		<article id="comment-215838" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Morniratu</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215838"><time pubdate datetime="2013-05-11T17:57:40+00:00">May 11, 2013 at 5:57 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It should be litozainamon and deadzack creator of battlefield pre³ alpha</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215838#respond' onclick='return addComment.moveForm("comment-215838", "215838", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215833">
+		<article id="comment-215833" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Noobly50</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215833"><time pubdate datetime="2013-05-11T17:50:40+00:00">May 11, 2013 at 5:50 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I like both Authority and Call of Robloxia I love the reload animation in both the flames coming from the barrel is old maybe you can add the dynamic effects to the flames so it flashes and shines<br />
+Spookyfox and Litozinnamon are both great creators love both of their games and they should keep up the AWESOME work they have created</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215833#respond' onclick='return addComment.moveForm("comment-215833", "215833", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215829">
+		<article id="comment-215829" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">lol4242</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215829"><time pubdate datetime="2013-05-11T17:48:15+00:00">May 11, 2013 at 5:48 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Awesome&#8230;.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215829#respond' onclick='return addComment.moveForm("comment-215829", "215829", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215826">
+		<article id="comment-215826" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Georgeba</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215826"><time pubdate datetime="2013-05-11T17:43:44+00:00">May 11, 2013 at 5:43 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Hi! How did you learn how to script?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215826#respond' onclick='return addComment.moveForm("comment-215826", "215826", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215824">
+		<article id="comment-215824" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Duncata2</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215824"><time pubdate datetime="2013-05-11T17:40:59+00:00">May 11, 2013 at 5:40 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>As a gametester for Authority, congrats Spooky!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215824#respond' onclick='return addComment.moveForm("comment-215824", "215824", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215823">
+		<article id="comment-215823" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">maticus1</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215823"><time pubdate datetime="2013-05-11T17:40:36+00:00">May 11, 2013 at 5:40 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Wow looks cool</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215823#respond' onclick='return addComment.moveForm("comment-215823", "215823", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-215821">
+		<article id="comment-215821" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">EverlastingValcon</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215821"><time pubdate datetime="2013-05-11T17:37:11+00:00">May 11, 2013 at 5:37 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I pefere Authority more now, However Call of robloxia was addictive.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215821#respond' onclick='return addComment.moveForm("comment-215821", "215821", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-215819">
+		<article id="comment-215819" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/ad516503a11cd5ca435acc9bb6523536?s=68' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Daltontheman11</span> on <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-2/#comment-215819"><time pubdate datetime="2013-05-11T17:33:12+00:00">May 11, 2013 at 5:33 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Yeah Spooky! He definitely deserves some credit for Authority!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?replytocom=215819#respond' onclick='return addComment.moveForm("comment-215819", "215819", "respond", "23015")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+		</ol>
+
+				<nav id="comment-nav-below">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/comment-page-1/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+	
+											<div id="respond">
+				<h3 id="reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/#respond" style="display:none;">Cancel reply</a></small></h3>
+									<form action="http://blog.roblox.com/wp-comments-post.php" method="post" id="commentform">
+																										<p class="comment-form-author"><label for="author">Name</label> <input id="author" name="author" type="text" value="" size="30" /></p>
+
+
+
+												<p class="comment-form-comment"><label for="comment">Comment</label><textarea id="comment" name="comment" cols="45" rows="8" aria-required="true"></textarea></p>						<p class="form-allowed-tags">You may use these <abbr title="HyperText Markup Language">HTML</abbr> tags and attributes:  <code>&lt;a href=&quot;&quot; title=&quot;&quot;&gt; &lt;abbr title=&quot;&quot;&gt; &lt;acronym title=&quot;&quot;&gt; &lt;b&gt; &lt;blockquote cite=&quot;&quot;&gt; &lt;cite&gt; &lt;code&gt; &lt;del datetime=&quot;&quot;&gt; &lt;em&gt; &lt;i&gt; &lt;q cite=&quot;&quot;&gt; &lt;strike&gt; &lt;strong&gt; </code></p>						<p class="form-submit">
+							<input name="submit" type="submit" id="submit" value="Post Comment" />
+							<input type='hidden' name='comment_post_ID' value='23015' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+						</p>
+						<p style="display: none;"><input type="hidden" id="akismet_comment_nonce" name="akismet_comment_nonce" value="d7c5bcf7b4" /></p>					</form>
+							</div><!-- #respond -->
+			        <script type="text/javascript">
+            jQuery(document).ready(function () {
+                jQuery('#commentform').submit(function () {
+                    _gaq.push(
+                            ['_setAccount', 'UA-486632-6'],
+                            ['_trackEvent', 'comment', 'submit']
+                    );
+                });
+            });
+        </script>
+					
+
+</div><!-- #comments -->
+
+				
+			</div><!-- #content -->
+		</div><!-- #primary -->
+		<div id="secondary" class="widget-area" role="complementary">
+			<aside id="search-3" class="widget widget_search"><div class="aside widget_search"><h3 class="widget-title">Search</h3>	<form method="get" id="searchform" action="http://blog.roblox.com/">
+		<label for="s" class="assistive-text">Search</label>
+		<input type="text" class="field" name="s" id="s" placeholder="Search" />
+		<input type="submit" class="submit" name="submit" id="searchsubmit" value="Search" />
+	</form>
+</div></aside><aside id="text-12" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><a href="http://bloxcon.roblox.com"  target="blank"><img src="http://blog.roblox.com/wp-content/uploads/2013/03/bloxcon_200x67.png"></a></div>
+		</div></aside><aside id="social-widget-2" class="widget Social_Widget"><div class="aside Social_Widget"><h3 class="widget-title">Connect with ROBLOX</h3><div class="socialmedia-buttons smw_left"><a href="http://on.fb.me/Qep9Dq" rel="nofollow" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/facebook.png" 
+				alt="ROBLOX on Facebook" 
+				title="ROBLOX on Facebook" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://bit.ly/UzrZFu" rel="nofollow" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/youtube.png" 
+				alt="ROBLOX on YouTube" 
+				title="ROBLOX on YouTube" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://bit.ly/PS8gw8" rel="nofollow" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/twitter.png" 
+				alt="ROBLOX on Twitter" 
+				title="ROBLOX on Twitter" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://bit.ly/S2aR68" rel="publisher" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/googleplus.png" 
+				alt="ROBLOX on Google+" 
+				title="ROBLOX on Google+" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://blog.roblox.com/feed/" rel="nofollow" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/rss.png" 
+				alt="Blog RSS Feed" 
+				title="Blog RSS Feed" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://linkd.in/OXvYFa" rel="nofollow" target="_blank"><img width="32" height="32" src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/linkedin.png" 
+				alt="ROBLOX on LinkedIn" 
+				title="ROBLOX on LinkedIn" style="opacity: 1; -moz-opacity: 1;" class="fade" /></a></div></div></aside><aside id="advancedrecentposts-2" class="widget widget_advancedrecentposts"><div class="aside widget_advancedrecentposts"><h3 class="widget-title"><a href="http://blog.roblox.com/blog/">Recent Articles</a></h3><ul class="advanced-recent-posts"><li><span class="date"></span> <a href="http://blog.roblox.com/2013/06/scaling-thumbnail-dependencies-with-a-rapidly-growing-user-base/" title="Scaling Thumbnail Dependencies with a Rapidly Growing User Base " class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/06/cardboard.png" title="Scaling Thumbnail Dependencies with a Rapidly Growing User Base " class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/06/scaling-thumbnail-dependencies-with-a-rapidly-growing-user-base/" title="Scaling Thumbnail Dependencies with a Rapidly Growing User Base " >Scaling Thumbnail Dependencies with a Rapidly Growing User Base </a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/06/bay-area-after-school-initiative-stem-goes-behind-the-blox/" title="Bay Area After School Initiative STEM Goes Behind the BLOX" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/06/BTB1.jpg" title="Bay Area After School Initiative STEM Goes Behind the BLOX" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/06/bay-area-after-school-initiative-stem-goes-behind-the-blox/" title="Bay Area After School Initiative STEM Goes Behind the BLOX" >Bay Area After School Initiative STEM Goes Behind the BLOX</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/06/six-roblox-places-thatll-make-you-say-whoa/" title="Six ROBLOX Places That'll Make You Say "Whoa" " class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/06/Whoa.png" title="Six ROBLOX Places That'll Make You Say "Whoa" " class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/06/six-roblox-places-thatll-make-you-say-whoa/" title="Six ROBLOX Places That'll Make You Say "Whoa" " >Six ROBLOX Places That'll Make You Say "Whoa" </a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/06/get-summer-hats-when-you-redeem-roblox-cards-in-june/" title="Get Summer Hats When You Redeem ROBLOX Cards in June" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/06/ROBLOXian-on-the-Beach-Sun.jpg" title="Get Summer Hats When You Redeem ROBLOX Cards in June" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/06/get-summer-hats-when-you-redeem-roblox-cards-in-june/" title="Get Summer Hats When You Redeem ROBLOX Cards in June" >Get Summer Hats When You Redeem ROBLOX Cards in June</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2013/06/weekly-roblox-roundup-june-2nd-2013/" title="Weekly ROBLOX Roundup: June 2nd, 2013" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2013/01/Weekly-ROBLOX-Roundup-V2.jpg" title="Weekly ROBLOX Roundup: June 2nd, 2013" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2013/06/weekly-roblox-roundup-june-2nd-2013/" title="Weekly ROBLOX Roundup: June 2nd, 2013" >Weekly ROBLOX Roundup: June 2nd, 2013</a></li></ul></div></aside><aside id="text-5" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><h2><a href="http://blog.roblox.com/fanart/" ><img src="http://blog.roblox.com/wp-content/uploads/2013/05/Fan-Art-Ad.jpg" width="240" height="75"></a> </h2>
+
+<h2 style="padding-top:5px;"><a href="http://blog.roblox.com/blog-mailing-list-signup-form/" ><img src="http://blog.roblox.com/wp-content/uploads/2012/07/Blog-Subscription.jpg" width="240" height="75"></a> </h2>
+
+<h2 style="padding-top:5px;"><a href="http://corp.roblox.com/visit-roblox"  target="blank"><img src="http://blog.roblox.com/wp-content/uploads/2013/03/Behind-the-BLOX-Ad.jpg"></a></h2>
+
+</div>
+		</div></aside><aside id="roblox_tweets" class="widget widget_text">
+	<div class="aside widget_text">	<h3 class="widget-title"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/icon-twitter.png"> Twitter</h3>
+			<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" data-cards="hidden"><p>Dynamic Lighting gets positive feedback from @<a href="https://twitter.com/gamezebo">gamezebo</a>: <a href="http://t.co/yyDZmIDhrD" title="http://ow.ly/l9uKG">ow.ly/l9uKG</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=gamasutra"><img src="https://si0.twimg.com/profile_images/2182017292/gotysmall_normal.jpg" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=gamasutra">gamasutra</a>
+ <blockquote class="twitter-tweet" data-cards="hidden"><p>Postmortem: Roblox Mobile <a href="http://t.co/LCTjnsXYIm" title="http://bit.ly/1a4G9lu">bit.ly/1a4G9lu</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" data-cards="hidden"><p>We're building a photo gallery of this weekend's <a href="https://twitter.com/search/%23MakerFaire">#MakerFaire</a>! Check it out so far: <a href="http://t.co/6Pq4RidLFb" title="http://ow.ly/laymy">ow.ly/laymy</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" data-cards="hidden"><p>Awesome dynamic lighting tips, techniques and resources, straight from experienced builders: <a href="http://t.co/UQnRjfHiKF" title="http://ow.ly/l4Dsm">ow.ly/l4Dsm</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" data-cards="hidden"><p>Constructed the signs today for our booth at <a href="https://twitter.com/search/%23MakerFaire">#MakerFaire</a>! <a href="http://t.co/gaJ7MNadmK" title="http://twitter.com/ROBLOX/status/334768396048687104/photo/1">twitter.com/ROBLOX/status/…</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+</div></aside>
+<aside id="categories-3" class="widget widget_categories"><div class="aside widget_categories"><h3 class="widget-title">Categories</h3>		<ul>
+	<li class="cat-item cat-item-28"><a href="http://blog.roblox.com/category/announcements/" title="View all posts filed under Announcements">Announcements</a>
+</li>
+	<li class="cat-item cat-item-2"><a href="http://blog.roblox.com/category/news/tales-from-the-pixel-mines/" title="Discussion of technical issues related to the development of Roblox">Bits and Bytes</a>
+</li>
+	<li class="cat-item cat-item-8"><a href="http://blog.roblox.com/category/news/contests/" title="Announcements, updates, and results of official ROBLOX contests.">Contests</a>
+</li>
+	<li class="cat-item cat-item-5"><a href="http://blog.roblox.com/category/news/deep-alpha/" title="Discussion of features so new they haven&#039;t even made it to alpha status">Deep Alpha</a>
+</li>
+	<li class="cat-item cat-item-3"><a href="http://blog.roblox.com/category/news/design-docs/" title="Discussion relating to Roblox design decisions">Design Docs</a>
+</li>
+	<li class="cat-item cat-item-35"><a href="http://blog.roblox.com/category/education/" title="View all posts filed under Education">Education</a>
+</li>
+	<li class="cat-item cat-item-36"><a href="http://blog.roblox.com/category/gaming/" title="View all posts filed under Gaming">Gaming</a>
+</li>
+	<li class="cat-item cat-item-1"><a href="http://blog.roblox.com/category/news/" title="General Roblox news">News</a>
+</li>
+	<li class="cat-item cat-item-4"><a href="http://blog.roblox.com/category/news/release-notes/" title="Find out what is new in the current release of Roblox">Release Notes</a>
+</li>
+	<li class="cat-item cat-item-6"><a href="http://blog.roblox.com/category/news/reports-from-robloxia/" title="Articles about our players and staff members.">Reports From Robloxia</a>
+</li>
+	<li class="cat-item cat-item-33"><a href="http://blog.roblox.com/category/news/reviews/" title="View all posts filed under Reviews">Reviews</a>
+</li>
+	<li class="cat-item cat-item-34"><a href="http://blog.roblox.com/category/tech/" title="View all posts filed under Tech">Tech</a>
+</li>
+	<li class="cat-item cat-item-14"><a href="http://blog.roblox.com/category/news/tutorials/" title="Videos and articles about how to do almost everything on ROBLOX.">Tutorials</a>
+</li>
+	<li class="cat-item cat-item-21"><a href="http://blog.roblox.com/category/uncategorized/" title="View all posts filed under Uncategorized">Uncategorized</a>
+</li>
+		</ul>
+</div></aside><aside id="linkcat-9" class="widget widget_links"><div class="aside widget_links"><h3 class="widget-title">ROBLOX</h3>
+	<ul class='xoxo blogroll'>
+<li><a href="http://wiki.roblox.com" title="Articles for Lua scripting and building in ROBLOX Studio." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com']);">Building/Scripting Wiki</a></li>
+<li><a href="http://www.facebook.com/roblox" rel="me" title="ROBLOX Facebook Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.facebook.com']);">Facebook</a></li>
+<li><a href="http://google.com/+roblox" rel="me" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://google.com']);">Google+</a></li>
+<li><a href="http://www.roblox.com/Parents.aspx" rel="me" title="The Parent&#8217;s section of the ROBLOX website." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.roblox.com']);">Parents</a></li>
+<li><a href="http://wiki.roblox.com/index.php/Change_Log" rel="me" title="A list of changes in each update of ROBLOX." target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com']);">Product Change Log</a></li>
+<li><a href="http://blog.roblox.com/?feed=rss" rel="me" title="RSS feed of this blog.">RSS Feed</a></li>
+<li><a href="http://www.twitter.com/roblox" rel="me" title="ROBLOX Twitter Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.twitter.com']);">Twitter</a></li>
+<li><a href="http://community.roblox.com/wallpapers" title="ROBLOX wallpapers for your computer desktop." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://community.roblox.com']);">Wallpapers</a></li>
+<li><a href="http://www.youtube.com/roblox" rel="me" title="ROBLOX YouTube Channel" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.youtube.com']);">YouTube</a></li>
+
+	</ul>
+</div></aside>
+<aside id="archives-3" class="widget widget_archive"><div class="aside widget_archive"><h3 class="widget-title">Archives</h3>		<select name="archive-dropdown" onchange='document.location.href=this.options[this.selectedIndex].value;'> <option value="">Select Month</option> 	<option value='http://blog.roblox.com/2013/06/'> June 2013 </option>
+	<option value='http://blog.roblox.com/2013/05/'> May 2013 </option>
+	<option value='http://blog.roblox.com/2013/04/'> April 2013 </option>
+	<option value='http://blog.roblox.com/2013/03/'> March 2013 </option>
+	<option value='http://blog.roblox.com/2013/02/'> February 2013 </option>
+	<option value='http://blog.roblox.com/2013/01/'> January 2013 </option>
+	<option value='http://blog.roblox.com/2012/12/'> December 2012 </option>
+	<option value='http://blog.roblox.com/2012/11/'> November 2012 </option>
+	<option value='http://blog.roblox.com/2012/10/'> October 2012 </option>
+	<option value='http://blog.roblox.com/2012/09/'> September 2012 </option>
+	<option value='http://blog.roblox.com/2012/08/'> August 2012 </option>
+	<option value='http://blog.roblox.com/2012/07/'> July 2012 </option>
+	<option value='http://blog.roblox.com/2012/06/'> June 2012 </option>
+	<option value='http://blog.roblox.com/2012/05/'> May 2012 </option>
+	<option value='http://blog.roblox.com/2012/04/'> April 2012 </option>
+	<option value='http://blog.roblox.com/2012/03/'> March 2012 </option>
+	<option value='http://blog.roblox.com/2012/02/'> February 2012 </option>
+	<option value='http://blog.roblox.com/2012/01/'> January 2012 </option>
+	<option value='http://blog.roblox.com/2011/12/'> December 2011 </option>
+	<option value='http://blog.roblox.com/2011/11/'> November 2011 </option>
+	<option value='http://blog.roblox.com/2011/10/'> October 2011 </option>
+	<option value='http://blog.roblox.com/2011/09/'> September 2011 </option>
+	<option value='http://blog.roblox.com/2011/08/'> August 2011 </option>
+	<option value='http://blog.roblox.com/2011/07/'> July 2011 </option>
+	<option value='http://blog.roblox.com/2011/06/'> June 2011 </option>
+	<option value='http://blog.roblox.com/2011/05/'> May 2011 </option>
+	<option value='http://blog.roblox.com/2011/04/'> April 2011 </option>
+	<option value='http://blog.roblox.com/2011/03/'> March 2011 </option>
+	<option value='http://blog.roblox.com/2011/02/'> February 2011 </option>
+	<option value='http://blog.roblox.com/2011/01/'> January 2011 </option>
+	<option value='http://blog.roblox.com/2010/12/'> December 2010 </option>
+	<option value='http://blog.roblox.com/2010/11/'> November 2010 </option>
+	<option value='http://blog.roblox.com/2010/10/'> October 2010 </option>
+	<option value='http://blog.roblox.com/2010/09/'> September 2010 </option>
+	<option value='http://blog.roblox.com/2010/08/'> August 2010 </option>
+	<option value='http://blog.roblox.com/2010/07/'> July 2010 </option>
+	<option value='http://blog.roblox.com/2010/06/'> June 2010 </option>
+	<option value='http://blog.roblox.com/2010/05/'> May 2010 </option>
+	<option value='http://blog.roblox.com/2010/04/'> April 2010 </option>
+	<option value='http://blog.roblox.com/2010/03/'> March 2010 </option>
+	<option value='http://blog.roblox.com/2010/02/'> February 2010 </option>
+	<option value='http://blog.roblox.com/2010/01/'> January 2010 </option>
+	<option value='http://blog.roblox.com/2009/12/'> December 2009 </option>
+	<option value='http://blog.roblox.com/2009/11/'> November 2009 </option>
+	<option value='http://blog.roblox.com/2009/10/'> October 2009 </option>
+	<option value='http://blog.roblox.com/2009/09/'> September 2009 </option>
+	<option value='http://blog.roblox.com/2009/08/'> August 2009 </option>
+	<option value='http://blog.roblox.com/2009/07/'> July 2009 </option>
+	<option value='http://blog.roblox.com/2009/06/'> June 2009 </option>
+	<option value='http://blog.roblox.com/2009/05/'> May 2009 </option>
+	<option value='http://blog.roblox.com/2009/04/'> April 2009 </option>
+	<option value='http://blog.roblox.com/2009/03/'> March 2009 </option>
+	<option value='http://blog.roblox.com/2009/02/'> February 2009 </option>
+	<option value='http://blog.roblox.com/2009/01/'> January 2009 </option>
+	<option value='http://blog.roblox.com/2008/12/'> December 2008 </option>
+	<option value='http://blog.roblox.com/2008/11/'> November 2008 </option>
+	<option value='http://blog.roblox.com/2008/10/'> October 2008 </option>
+	<option value='http://blog.roblox.com/2008/09/'> September 2008 </option>
+	<option value='http://blog.roblox.com/2008/08/'> August 2008 </option>
+	<option value='http://blog.roblox.com/2008/07/'> July 2008 </option>
+	<option value='http://blog.roblox.com/2008/06/'> June 2008 </option>
+	<option value='http://blog.roblox.com/2008/05/'> May 2008 </option>
+	<option value='http://blog.roblox.com/2008/04/'> April 2008 </option>
+	<option value='http://blog.roblox.com/2008/03/'> March 2008 </option>
+	<option value='http://blog.roblox.com/2008/02/'> February 2008 </option>
+	<option value='http://blog.roblox.com/2008/01/'> January 2008 </option>
+	<option value='http://blog.roblox.com/2007/12/'> December 2007 </option>
+	<option value='http://blog.roblox.com/2007/11/'> November 2007 </option>
+	<option value='http://blog.roblox.com/2007/10/'> October 2007 </option>
+	<option value='http://blog.roblox.com/2007/09/'> September 2007 </option>
+	<option value='http://blog.roblox.com/2007/08/'> August 2007 </option>
+	<option value='http://blog.roblox.com/2007/07/'> July 2007 </option>
+	<option value='http://blog.roblox.com/2007/06/'> June 2007 </option>
+	<option value='http://blog.roblox.com/2007/05/'> May 2007 </option>
+	<option value='http://blog.roblox.com/2007/04/'> April 2007 </option>
+	<option value='http://blog.roblox.com/2007/03/'> March 2007 </option>
+	<option value='http://blog.roblox.com/2007/02/'> February 2007 </option>
+	<option value='http://blog.roblox.com/2007/01/'> January 2007 </option>
+	<option value='http://blog.roblox.com/2006/12/'> December 2006 </option>
+ </select>
+</div></aside>		</div><!-- #secondary .widget-area -->
+		<div class="clearBreak"></div>
+	</div><!-- #main -->
+	<div class="clearBreak"></div>
+</div><!-- #page -->
+	<footer id="colophon" role="contentinfo">
+		<div id="bottomFooter">
+			<div class="inner">
+				
+				
+<div id="supplementary" class="two">
+		<div id="first" class="widget-area" role="complementary">
+		<aside id="text-8" class="widget widget_text">			<div class="textwidget"><p class="logo">
+    	<a href="http://roblox.com">
+      	<span style="font-weight:900;">ROBLOX</span>
+        <span style="font-family:Arial, Helvetica, sans-serif">.com</span>
+      </a>
+    </p></div>
+		</aside>	</div><!-- #first .widget-area -->
+	
+		<div id="second" class="widget-area" role="complementary">
+		<aside id="nav_menu-3" class="widget widget_nav_menu"><div class="menu-main-footer-container"><ul id="menu-main-footer" class="menu"><li id="menu-item-6513" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6513"><a href="http://blog.roblox.com" >Blog Home</a></li>
+<li id="menu-item-8138" class="copyright menu-item menu-item-type-custom menu-item-object-custom menu-item-8138"><a href="#">©2013 ROBLOX Corporation</a></li>
+</ul></div></aside>	</div><!-- #second .widget-area -->
+	
+	</div><!-- #supplementary -->	
+				<div id="site-generator">
+										
+				</div>
+			</div>
+		</div>
+	</footer><!-- #colophon -->
+
+
+<!-- Lightbox Plus ColorBox v2.6/1.3.32 - 2013.01.24 - Message: 0-->
+<script type="text/javascript">
+jQuery(document).ready(function($){
+  $("a[rel*=lightbox]").colorbox({speed:200,initialWidth:"300",initialHeight:"100",maxWidth:"100%",maxHeight:"100%",opacity:0.8,current:"(current) {current} (total) {total}",previous:"",next:"",close:"",scrolling:false,top:false,right:false});
+});
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/lightbox-plus/js/jquery.colorbox.1.3.32.js?ver=1.3.32'></script>
+
+</body>
+</html>

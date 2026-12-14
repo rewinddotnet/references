@@ -14071,6 +14071,55 @@
       "originalFile": "d510604ee0f9d75b22b14c2fcb5eb5e9",
       "originalUrl": "http://t4.rbxcdn.com/d510604ee0f9d75b22b14c2fcb5eb5e9",
       "role": "February 2015 Game Cards prize 211197119. Matches the thumbnail identifier in gamecards.html."
+    },
+    {
+      "file": "wiki/change-log-20150214053819.html",
+      "originalFile": "wiki-change-log-20150214053819.source.html",
+      "originalUrl": "http://wiki.roblox.com:80/index.php/Change_Log",
+      "capture": "20150214053819",
+      "archiveUrl": "https://web.archive.org/web/20150214053819id_/http://wiki.roblox.com:80/index.php/Change_Log",
+      "role": "February 2015 Change log, revision 77038. The xblock skin presents the updates in a table.",
+      "sha256": "91e19938dda37ba0e9864eb11af8d860191c67352573b44bc07aff1ce026086d"
+    },
+    {
+      "file": "wiki/styles/bootstrap.min.css",
+      "originalFile": "bootstrap.min.css",
+      "originalUrl": "http://wiki.roblox.com/skins/xblock/bootstrap/css/bootstrap.min.css?303",
+      "capture": "20150224063150",
+      "archiveUrl": "https://web.archive.org/web/20150224063150id_/http://wiki.roblox.com/skins/xblock/bootstrap/css/bootstrap.min.css?303",
+      "role": "Linked by the February 2015 Change log in the xblock skin.",
+      "sha256": "5bfd0bb08a1f08fe21d76e5e402cb1b7da2654ddfa18fbb462cb8dbf627cb3e7",
+      "linkedFrom": "wiki/change-log-20150214053819.html"
+    },
+    {
+      "file": "wiki/styles/main.css",
+      "originalFile": "main.css",
+      "originalUrl": "http://wiki.roblox.com/skins/xblock/css/main.css?303",
+      "capture": "20150224063150",
+      "archiveUrl": "https://web.archive.org/web/20150224063150id_/http://wiki.roblox.com/skins/xblock/css/main.css?303",
+      "role": "Linked by the February 2015 Change log in the xblock skin.",
+      "sha256": "e8bccad2ae615e404b894623d24c4c429b47ca36d475b68c62fd2f05555d527e",
+      "linkedFrom": "wiki/change-log-20150214053819.html"
+    },
+    {
+      "file": "wiki/styles/site.css",
+      "originalFile": "site.css",
+      "originalUrl": "http://wiki.roblox.com/load.php?debug=false&lang=en&modules=site&only=styles&skin=xblock&*",
+      "capture": "20150224063150",
+      "archiveUrl": "https://web.archive.org/web/20150224063150id_/http://wiki.roblox.com/load.php?debug=false&lang=en&modules=site&only=styles&skin=xblock&*",
+      "role": "Linked by the February 2015 Change log in the xblock skin.",
+      "sha256": "57e5549b0f7163bb526c3b13398453c82c19e5b7c79062775b009e007a426045",
+      "linkedFrom": "wiki/change-log-20150214053819.html"
+    },
+    {
+      "file": "wiki/styles/vector.css",
+      "originalFile": "vector.css",
+      "originalUrl": "http://wiki.roblox.com/load.php?debug=false&lang=en&modules=ext.flaggedRevs.basic%7Cmediawiki.legacy.commonPrint%2Cshared%7Cskins.vector&only=styles&skin=xblock&*",
+      "capture": "20150224063150",
+      "archiveUrl": "https://web.archive.org/web/20150224063150id_/http://wiki.roblox.com/load.php?debug=false&lang=en&modules=ext.flaggedRevs.basic%7Cmediawiki.legacy.commonPrint%2Cshared%7Cskins.vector&only=styles&skin=xblock&*",
+      "role": "Linked by the February 2015 Change log in the xblock skin.",
+      "sha256": "d565c01cf05fc39889707a1781922328c574d71e4a99e74582b34d2a547adbd8",
+      "linkedFrom": "wiki/change-log-20150214053819.html"
     }
   ],
   "notes": {
@@ -14159,6 +14208,8 @@
     "forums/whitespace": "The editor copy of topic 12321 preserves the same nine post IDs and bodies as forums/2015F-whitespace/topic-12321.json. Profile metadata differs.",
     "duplicates/membership/gamecards/main.css": "{\"file\":\"sets/feb/sets-main-css.css\",\"originalUrl\":\"http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___cf93d63f7f493ce04b4cf71d1a81a082_m.css\",\"role\":\"The versioned stylesheet URL in the February 7 Game Cards page also appears in the February 2015 login and people search captures.\"}",
     "frame/holidays/scope": "Samples near Halloween, Thanksgiving and Christmas. Each page links the ordinary site and page bundles. No separate /CSS/Themes/ holiday stylesheet appears in these captures. The samples establish only the recorded page states.",
-    "membership/gamecards/scope": "The February 7 document identifies the country, retailer and prize images. Shared art is under shared/gamecards at the repository root. Only prize images matching period CDN identifiers are included here. Current replacements for missing thumbnails do not establish their historical appearance."
+    "membership/gamecards/scope": "The February 7 document identifies the country, retailer and prize images. Shared art is under shared/gamecards at the repository root. Only prize images matching period CDN identifiers are included here. Current replacements for missing thumbnails do not establish their historical appearance.",
+    "duplicates/wiki/media/RobloxWikiLogo.png": "{\"file\":\"site-pages/pages/media/29ceffa3cfd06d19b8bb.png\",\"originalUrl\":\"http://wiki.roblox.com/images/1/13/RobloxWikiLogo.png\",\"capture\":\"20150224063150\",\"archiveUrl\":\"https://web.archive.org/web/20150224063150id_/http://wiki.roblox.com/images/1/13/RobloxWikiLogo.png\",\"role\":\"Linked by the February 2015 Change log in the xblock skin.\",\"sha256\":\"217d925ffdf0d65c3aba99e69dc6202804f9ea21533f9afcdedb75c647a57968\",\"linkedFrom\":\"wiki/change-log-20150214053819.html\"}",
+    "wiki/change-log": "February 14, 2015 article, with the four linked stylesheet responses and the same logo preserved on February 24. The logo is stored once under site-pages/pages/media."
   }
 }

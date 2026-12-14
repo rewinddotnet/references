@@ -7717,6 +7717,15 @@
       "linkedFrom": "site-pages/june/june-cache/pizza-place.html",
       "sha256": "ca5142b3dd4074b70c9caf9206ad36f2c3ef9fca2a68ced622b2d8d39d57bc52",
       "sourceUrl": "https://github.com/rewinddotnet/rewind/blob/6910463e059521db02b2f8ed633d066da27ba64d/static/archive/2014/site-pages/WorkAtPizza3.png"
+    },
+    {
+      "file": "wiki/change-log-20131015145522.html",
+      "originalFile": "wiki-change-log-20131015145522.source.html",
+      "originalUrl": "http://wiki.roblox.com/index.php/Change_Log",
+      "capture": "20131015145522",
+      "archiveUrl": "https://web.archive.org/web/20131015145522id_/http://wiki.roblox.com/index.php/Change_Log",
+      "role": "October 2013 MonoBook donor for the June 2014 Change Log. Revision 65903, modified September 18, 2013. The February and September 2014 requests yielded cookie checks.",
+      "sha256": "d1f3f4b725d5996261c319d3694063d0e2a71828f9168ca63b9a90e9ff516b96"
     }
   ],
   "notes": {
@@ -8591,6 +8600,7 @@
     "duplicates/settings/2014M/account-page.source.css": "{\"file\":\"frame/june/page-account.css\",\"role\":\"Account-page stylesheet linked by the June 2014 account page (AccountPage.css content)\"}",
     "frame/holidays/scope": "Samples near Halloween, Thanksgiving and Christmas. Each page links the ordinary site and page bundles. No separate /CSS/Themes/ holiday stylesheet appears in these captures. The samples establish only the recorded page states.",
     "duplicates/corp/media/roblox-faire.jpg": "{\"file\":\"../2015/corp/media/67da67e97a5293391fe0.jpg\",\"originalUrl\":\"http://corp.roblox.com/wp-content/uploads/2014/05/roblox-faire.jpg\",\"capture\":\"20141204003517\",\"archiveUrl\":\"https://web.archive.org/web/20141204003517id_/http://corp.roblox.com/wp-content/uploads/2014/05/roblox-faire.jpg\",\"role\":\"Exact captured media URL from the 2014 Maker Faires tab.\",\"linkedFrom\":\"corp/captures/events-tours.html\",\"servedPath\":\"/2014/hosts/media/roblox-faire.jpg\"}",
-    "site-pages/june/june-cache/media": "June 2014 browser cache. The three WorkAtPizza screenshots and two sidebar thumbnails have original URLs in pizza-place.html. No exact response time is available. The header logos and other matching images are in blog/media. The blog stylesheet is the same file as blog/styles/style-2014.css."
+    "site-pages/june/june-cache/media": "June 2014 browser cache. The three WorkAtPizza screenshots and two sidebar thumbnails have original URLs in pizza-place.html. No exact response time is available. The header logos and other matching images are in blog/media. The blog stylesheet is the same file as blog/styles/style-2014.css.",
+    "wiki/change-log": "The October 15, 2013 Change Log preserves the MonoBook generation. The February 2015 page uses the later xblock skin."
   }
 }

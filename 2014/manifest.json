@@ -7222,7 +7222,9 @@
     },
     {
       "file": "settings/account/change-email-opener.md",
-      "originalFile": "settings/2014M/change-email-opener.md"
+      "originalFile": "settings/2014M/change-email-opener.md",
+      "sha256": "6a37f44693f4108e822576e7ced8011bde0f31a8cf1a4a125f15d1b809998222",
+      "role": "Opener eligibility and the two dialog controllers for the archived June 20 account page."
     },
     {
       "file": "settings/account/change-username.reference.html",
@@ -7233,25 +7235,35 @@
       "file": "settings/change-password-video/change-password-125s.png",
       "originalFile": "settings/2014M-change-password-video/0SsyemNOQlI-125.png",
       "originalUrl": "https://www.youtube.com/watch?v=0SsyemNOQlI",
-      "role": "web.roblox.com/Login/ChangePassword.aspx, a page of its own: bold Change Your Password, red rule (6-20 characters, 2 digits, 4 letters, no spaces), right-aligned Password / New Password / Confirm New Password labels, Change Password and Cancel buttons."
+      "role": "web.roblox.com/Login/ChangePassword.aspx, a page of its own: bold Change Your Password, red rule (6-20 characters, 2 digits, 4 letters, no spaces), right-aligned Password / New Password / Confirm New Password labels, Change Password and Cancel buttons.",
+      "published": "2014-07-09T16:43:27-07:00",
+      "publishedUtc": "2014-07-09T23:43:27Z"
     },
     {
       "file": "settings/change-password-video/change-password-160s.png",
       "originalFile": "settings/2014M-change-password-video/0SsyemNOQlI-160.png",
       "originalUrl": "https://www.youtube.com/watch?v=0SsyemNOQlI",
-      "role": "The red message The Confirm New Password must match the New Password entry. under the fields, and red asterisks for empty fields."
+      "role": "The red message The Confirm New Password must match the New Password entry. under the fields, and red asterisks for empty fields.",
+      "published": "2014-07-09T16:43:27-07:00",
+      "publishedUtc": "2014-07-09T23:43:27Z"
     },
     {
       "file": "settings/change-password-video/change-password-70s.png",
       "originalFile": "settings/2014M-change-password-video/0SsyemNOQlI-70.png",
       "originalUrl": "https://www.youtube.com/watch?v=0SsyemNOQlI",
-      "role": "web.roblox.com/My/Account.aspx: Password ******** with a Change Password button."
+      "role": "Change Password and a direction for a parent to contact Customer Service appear on a single-page account. The taskbar reads 2/05/2014. Publication on July 9 does not resolve that ambiguous screen date.",
+      "published": "2014-07-09T16:43:27-07:00",
+      "publishedUtc": "2014-07-09T23:43:27Z",
+      "sha256": "2c6c1a660ae28306ef752289aea4a317b9be7d18940cabaa204a438bfb075dde"
     },
     {
       "file": "settings/email-verification/email-verification-98s.png",
       "originalFile": "settings/2014L-email-verification/4aEkQ8WjZr0-current98.png",
       "originalUrl": "https://www.youtube.com/watch?v=4aEkQ8WjZr0",
-      "role": "Paused full-browser video screenshot at observed currentTime 98.906558; unobscured native lower Credentials controls and parent-email note"
+      "role": "At 98.906558s, this viewer sees Verify Email, a masked address and a parent-contact direction without a visible Change Email opener. The December 4 upload falls in the winter 2015 window.",
+      "published": "2014-12-04T06:23:14-08:00",
+      "publishedUtc": "2014-12-04T14:23:14Z",
+      "sha256": "f0051b8da85db4ec73de62138843b362eabf257d79587b13bf9d398ed73a0596"
     },
     {
       "file": "site-pages/june/about.html",
@@ -8304,7 +8316,9 @@
       "viewer": "Signed-in 13+ desktop account, free membership. An unverified address and a Facebook connection are visible in this session.",
       "role": "A blue Update button with the Moderation History link directly below it at the end of the single-page My/Account.aspx layout. This is the lower area mentioned but not preserved with 2013/settings/username-videos/username-change-02-44s.png.",
       "limits": "This is the pre-tab May layout, before the tabbed account page preserved for June. No action on the link is shown.",
-      "sha256": "aeb9f2430405b55f1e09ca450da03c8426275db21eb531886058f15d830546f9"
+      "sha256": "aeb9f2430405b55f1e09ca450da03c8426275db21eb531886058f15d830546f9",
+      "published": "2014-05-14T04:04:32-07:00",
+      "publishedUtc": "2014-05-14T11:04:32Z"
     },
     {
       "file": "settings/july/account-tabs-first-viewer-20140730-134.5s.png",
@@ -8331,7 +8345,9 @@
       "limits": "July 30, 2014, 30 days after the June window. The lower Credentials section differs from the preserved June 20 account layout. A second account in the same recording has another tab. These frames do not establish the visibility rule.",
       "evidenceKind": "later donor",
       "target": "2014",
-      "sha256": "7593c76e964b356db6b8522584e5baeb0412d4128c43e19e7b397a056335f18d"
+      "sha256": "7593c76e964b356db6b8522584e5baeb0412d4128c43e19e7b397a056335f18d",
+      "published": "2014-07-30T13:37:20-07:00",
+      "publishedUtc": "2014-07-30T20:37:20Z"
     },
     {
       "file": "settings/july/account-tabs-second-viewer-20140730-250.1s.png",
@@ -8358,7 +8374,9 @@
       "limits": "July 30, 2014, 30 days after the June window. The lower Credentials section differs from the preserved June 20 account layout. The first account in this recording had three visible tabs. No rule for showing Moderation History can be inferred from this comparison alone.",
       "evidenceKind": "later donor",
       "target": "2014",
-      "sha256": "574f2bfdb408ec7ebccfc38efd2c48cded4a85e97d7d285c14df8ab5ff5ae956"
+      "sha256": "574f2bfdb408ec7ebccfc38efd2c48cded4a85e97d7d285c14df8ab5ff5ae956",
+      "published": "2014-07-30T13:37:20-07:00",
+      "publishedUtc": "2014-07-30T20:37:20Z"
     },
     {
       "file": "settings/july/account-verified-change-email-20140730-139.5s.png",
@@ -8385,7 +8403,9 @@
       "limits": "July 30, 2014, 30 days after the June window. The lower Credentials section differs from the preserved June 20 account layout. This captures the opener, not its dialog. The checked newsletter option is a viewer state.",
       "evidenceKind": "later donor",
       "target": "2014",
-      "sha256": "ea2816a1f788cdba1f7e61d59be7a1193feb91b3f35993b4242e38a72051a900"
+      "sha256": "ea2816a1f788cdba1f7e61d59be7a1193feb91b3f35993b4242e38a72051a900",
+      "published": "2014-07-30T13:37:20-07:00",
+      "publishedUtc": "2014-07-30T20:37:20Z"
     },
     {
       "file": "forums/video/20140405-forum-index-9s.png",
@@ -8691,6 +8711,28 @@
       "limits": "System message only. The lower portion is outside the viewport. The browser address is cropped. The separate ad control cannot identify any message report address.",
       "scope": "direct message variant",
       "sha256": "7fc77ca940711bde7dd411d324453c693fd724c219f0ab3adda06a54c2c76883"
+    },
+    {
+      "file": "settings/account/GenericConfirmation.js",
+      "originalFile": "GenericConfirmation.js",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/GenericConfirmation.js",
+      "resourcePath": "/js/GenericConfirmation.js",
+      "period": "June 2014",
+      "archiveSource": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/",
+      "role": "The active AddEmail.js calls GenericConfirmation.open with dismissable false and fieldValidationRequired true. This controller supplies large blue and gray controls, an 80% black overlay and no X by default. In this call, Escape and overlay clicks do not dismiss the form. The acceptance callback runs before closing. The success call can omit the decline button.",
+      "limits": "Both AddEmail.js and AccountMVC.js match the June 2014 Hamblox cache byte for byte. The date of this individual script within the month and the account states eligible to open the dialog are unverified.",
+      "sha256": "0fdf9218c706e95580cab72b22612dab6ab39c70150acefd880d57e0cda249ba"
+    },
+    {
+      "file": "settings/account/GenericModal.js",
+      "originalFile": "GenericModal.js",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/GenericModal.js",
+      "resourcePath": "/js/GenericModal.js",
+      "period": "June 2014",
+      "archiveSource": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/",
+      "role": "AccountMVC.js calls GenericModal.open for the Verify Email response. The message uses a small, image-free panel with OK, an 80% black overlay, and overlay and Escape dismissal enabled. This separate controller is not the Change Email dialog.",
+      "limits": "Both AddEmail.js and AccountMVC.js match the June 2014 Hamblox cache byte for byte. The date of this individual script within the month and the account states eligible to open the dialog are unverified.",
+      "sha256": "b5d7a7232b42344d45ac9d5d320ea29a2e6b9a09429476500117f2af8d2b41c7"
     }
   ],
   "notes": {

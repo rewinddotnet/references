@@ -7672,6 +7672,51 @@
       "sha256": "df56ed0627c9859d8903c61c097cfd776cf152e9fdfcc491019b6e77a3c7985d",
       "viewer": "signed out (crawler)",
       "role": "January 22, 2014 plural /gamecards directory listing rewards by retailer and country."
+    },
+    {
+      "file": "site-pages/june/june-cache/media/HackWeek2013-150x150.png",
+      "originalFile": "HackWeek2013-150x150.png",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2014/06/HackWeek2013-150x150.png",
+      "role": "Sidebar thumbnail from the June 2014 browser cache. The captured article identifies the original URL. The image matches the original Rewind cache import byte for byte.",
+      "linkedFrom": "site-pages/june/june-cache/pizza-place.html",
+      "sha256": "6f068d77b26d107370a6017a676c2c1d3d6db837a0a2176a0678c129ca77c16b",
+      "sourceUrl": "https://github.com/rewinddotnet/rewind/blob/6910463e059521db02b2f8ed633d066da27ba64d/static/archive/2014/site-pages/HackWeek2013-150x150.png"
+    },
+    {
+      "file": "site-pages/june/june-cache/media/WorkAtPizza1-150x150.png",
+      "originalFile": "WorkAtPizza1-150x150.png",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2014/06/WorkAtPizza1-150x150.png",
+      "role": "Sidebar thumbnail from the June 2014 browser cache. The captured article identifies the original URL. The image matches the original Rewind cache import byte for byte.",
+      "linkedFrom": "site-pages/june/june-cache/pizza-place.html",
+      "sha256": "9d1cd2dde92243ed2cf01c7df257c3a97b84b283a7bd9907fecff0293e30eab5",
+      "sourceUrl": "https://github.com/rewinddotnet/rewind/blob/6910463e059521db02b2f8ed633d066da27ba64d/static/archive/2014/site-pages/WorkAtPizza1-150x150.png"
+    },
+    {
+      "file": "site-pages/june/june-cache/media/WorkAtPizza1.png",
+      "originalFile": "WorkAtPizza1.png",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2014/06/WorkAtPizza1.png",
+      "role": "Article screenshot from the June 2014 browser cache. The captured article identifies the original URL. The image matches the original Rewind cache import byte for byte.",
+      "linkedFrom": "site-pages/june/june-cache/pizza-place.html",
+      "sha256": "88866821bdde6f9dec2ee5a128888cf6494a0aba366b71cc01d4904cf716dd2e",
+      "sourceUrl": "https://github.com/rewinddotnet/rewind/blob/6910463e059521db02b2f8ed633d066da27ba64d/static/archive/2014/site-pages/WorkAtPizza1.png"
+    },
+    {
+      "file": "site-pages/june/june-cache/media/WorkAtPizza2.png",
+      "originalFile": "WorkAtPizza2.png",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2014/06/WorkAtPizza2.png",
+      "role": "Article screenshot from the June 2014 browser cache. The captured article identifies the original URL. The image matches the original Rewind cache import byte for byte.",
+      "linkedFrom": "site-pages/june/june-cache/pizza-place.html",
+      "sha256": "638349f8e96487b364df6ce07e2cebe81cb2106adc0fc0028e7dce55f693cae5",
+      "sourceUrl": "https://github.com/rewinddotnet/rewind/blob/6910463e059521db02b2f8ed633d066da27ba64d/static/archive/2014/site-pages/WorkAtPizza2.png"
+    },
+    {
+      "file": "site-pages/june/june-cache/media/WorkAtPizza3.png",
+      "originalFile": "WorkAtPizza3.png",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2014/06/WorkAtPizza3.png",
+      "role": "Article screenshot from the June 2014 browser cache. The captured article identifies the original URL. The image matches the original Rewind cache import byte for byte.",
+      "linkedFrom": "site-pages/june/june-cache/pizza-place.html",
+      "sha256": "ca5142b3dd4074b70c9caf9206ad36f2c3ef9fca2a68ced622b2d8d39d57bc52",
+      "sourceUrl": "https://github.com/rewinddotnet/rewind/blob/6910463e059521db02b2f8ed633d066da27ba64d/static/archive/2014/site-pages/WorkAtPizza3.png"
     }
   ],
   "notes": {
@@ -8538,13 +8583,14 @@
     "duplicates/corp/media/b51c5fa66036e8b219d7.png": "{\"file\":\"blog/media/b51c5fa66036e8b219d7.png\",\"capture\":\"20131015162335\",\"originalUrl\":\"http://corp.roblox.com/wp-content/themes/robloxCorp2012/_images/comment-arrow.png\",\"archiveUrl\":\"https://web.archive.org/web/20131015162335id_/http://corp.roblox.com/wp-content/themes/robloxCorp2012/_images/comment-arrow.png\"}",
     "duplicates/corp/media/bc346536f18b6301b9f3.png": "{\"file\":\"blog/media/bc346536f18b6301b9f3.png\",\"capture\":\"20131015162432\",\"originalUrl\":\"http://corp.roblox.com/wp-content/plugins/thethe-image-slider/style/images/white-50.png\",\"archiveUrl\":\"https://web.archive.org/web/20131015162432id_/http://corp.roblox.com/wp-content/plugins/thethe-image-slider/style/images/white-50.png\"}",
     "duplicates/corp/media/d99aca96d81ed52f244e.png": "{\"file\":\"blog/media/d99aca96d81ed52f244e.png\",\"capture\":\"20131015162436\",\"originalUrl\":\"http://corp.roblox.com/wp-content/plugins/thethe-image-slider/style/images/caption-black.png\",\"archiveUrl\":\"https://web.archive.org/web/20131015162436id_/http://corp.roblox.com/wp-content/plugins/thethe-image-slider/style/images/caption-black.png\"}",
-    "duplicates/site-pages/2014-june/june-cache/roblox-blog.source.css": "{\"file\":\"blog/styles/style-53a33ac05ac6.css\"}",
-    "duplicates/corp/styles/thethe-image-slider-5f181337ccd8.source.css": "{\"file\":\"blog/styles/thethe-image-slider-5f181337ccd8.css\",\"capture\":\"20131229050347\",\"originalUrl\":\"http://corp.roblox.com/wp-content/plugins/thethe-image-slider/style/css/thethe-image-slider.css?ver=3.5.1\",\"archiveUrl\":\"https://web.archive.org/web/20131229050347id_/http://corp.roblox.com/wp-content/plugins/thethe-image-slider/style/css/thethe-image-slider.css?ver=3.5.1\"}",
+    "duplicates/site-pages/2014-june/june-cache/roblox-blog.source.css": "{\"file\":\"blog/styles/style-2014.css\"}",
+    "duplicates/corp/styles/thethe-image-slider-5f181337ccd8.source.css": "{\"file\":\"blog/styles/thethe-image-slider.css\",\"capture\":\"20131229050347\",\"originalUrl\":\"http://corp.roblox.com/wp-content/plugins/thethe-image-slider/style/css/thethe-image-slider.css?ver=3.5.1\",\"archiveUrl\":\"https://web.archive.org/web/20131229050347id_/http://corp.roblox.com/wp-content/plugins/thethe-image-slider/style/css/thethe-image-slider.css?ver=3.5.1\"}",
     "duplicates/catalog/auth-november-home.source.html": "{\"file\":\"frame/june/home-november-donor.html\"}",
     "duplicates/catalog/public-style-main.source.css": "{\"file\":\"game-detail/september/style-0.css\",\"capture\":\"20141201045626\",\"originalUrl\":\"http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___ccb0870e5c356f13245dc096ba3df9ae_m.css\",\"archiveUrl\":\"https://web.archive.org/web/20141201045626id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___ccb0870e5c356f13245dc096ba3df9ae_m.css\"}",
     "duplicates/develop/2014M-add-gear/game-192800-june-2014.source.html": "{\"file\":\"frame/june/place-192800.html\",\"originalUrl\":\"http://web.roblox.com/PlaceItem.aspx?seoname=Work-at-a-Pizza-Place&id=192800\",\"role\":\"Add Gear to Game: a June 2014 signed-in game page's Store gear section and the October 2012 announcement, with the February 2015 sources already preserved elsewhere\"}",
     "duplicates/settings/2014M/account-page.source.css": "{\"file\":\"frame/june/page-account.css\",\"role\":\"Account-page stylesheet linked by the June 2014 account page (AccountPage.css content)\"}",
     "frame/holidays/scope": "Samples near Halloween, Thanksgiving and Christmas. Each page links the ordinary site and page bundles. No separate /CSS/Themes/ holiday stylesheet appears in these captures. The samples establish only the recorded page states.",
-    "duplicates/corp/media/roblox-faire.jpg": "{\"file\":\"../2015/corp/media/67da67e97a5293391fe0.jpg\",\"originalUrl\":\"http://corp.roblox.com/wp-content/uploads/2014/05/roblox-faire.jpg\",\"capture\":\"20141204003517\",\"archiveUrl\":\"https://web.archive.org/web/20141204003517id_/http://corp.roblox.com/wp-content/uploads/2014/05/roblox-faire.jpg\",\"role\":\"Exact captured media URL from the 2014 Maker Faires tab.\",\"linkedFrom\":\"corp/captures/events-tours.html\",\"servedPath\":\"/2014/hosts/media/roblox-faire.jpg\"}"
+    "duplicates/corp/media/roblox-faire.jpg": "{\"file\":\"../2015/corp/media/67da67e97a5293391fe0.jpg\",\"originalUrl\":\"http://corp.roblox.com/wp-content/uploads/2014/05/roblox-faire.jpg\",\"capture\":\"20141204003517\",\"archiveUrl\":\"https://web.archive.org/web/20141204003517id_/http://corp.roblox.com/wp-content/uploads/2014/05/roblox-faire.jpg\",\"role\":\"Exact captured media URL from the 2014 Maker Faires tab.\",\"linkedFrom\":\"corp/captures/events-tours.html\",\"servedPath\":\"/2014/hosts/media/roblox-faire.jpg\"}",
+    "site-pages/june/june-cache/media": "June 2014 browser cache. The three WorkAtPizza screenshots and two sidebar thumbnails have original URLs in pizza-place.html. No exact response time is available. The header logos and other matching images are in blog/media. The blog stylesheet is the same file as blog/styles/style-2014.css."
   }
 }

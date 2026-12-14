@@ -1378,6 +1378,27 @@
       "sha256": "bb635f524e9338a79569d712dbae1e5255bc8f557e063a11f82bffb12cd0fd3a",
       "linkedFrom": "../2013/spring/miikart/html/2013-mid-building-tools-authed.html",
       "role": "Website chat notification. Saved signed-in pages set ChatBar.ChatReceivedSoundFile to /chat/sound/chatsound.mp3. The January 12, 2016 audio capture matches the copy used by all three editions. The precise Spring 2013 sound is unverified."
+    },
+    {
+      "file": "donors/profile-report/2012-06-20-profile-report-form.png",
+      "originalFile": "2FaGz84fX30-301s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=2FaGz84fX30",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=2FaGz84fX30&t=301s",
+      "title": "Reporting Seeman the hacker from roblox",
+      "channel": "Zen",
+      "publishedUtc": "2012-06-20T23:56:42Z",
+      "frameSeconds": 301,
+      "frameSize": [
+        1276,
+        720
+      ],
+      "sourceFormat": "136",
+      "dateBasis": "Published June 20, 2012 UTC. No verified recording date.",
+      "viewer": "Signed-in visitor reporting another profile in the desktop ROBLOX browser.",
+      "role": "Address starts /AbuseReport/UserProfile.aspx?UserID=. A narrow blue bar carries the ROBLOX logo. A centered black-bordered panel contains a short profile-specific prompt, Comment text area, Submit, Cancel, four rules, a rules link and a closing paragraph. No subject chooser is visible.",
+      "limits": "The watermark overlaps part of the RedirectUrl value. The complete address pattern is in 2013/spring/miikart/html/2012-mid-profile-authed.html. This recording predates the Spring 2013 target and only shows the profile variant.",
+      "scope": "earlier donor",
+      "sha256": "3feeec06870bb782a4fd1b89557170e423a6e96a540534d852f8d01197b03fab"
     }
   ],
   "notes": {

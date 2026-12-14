@@ -6996,8 +6996,9 @@
       "originalFile": "friends/2015F/owner-states-2026-10-06/empty-requests.reference.html",
       "originalUrl": "https://www.youtube.com/watch?v=B5BflfB4Vgc",
       "evidenceKind": "derived comparison fixture",
-      "role": "Reconstruction using a February public body wrapper, owner tab labels corroborated on February 6 and a November 2014 empty-request fragment. A complete authenticated February response remains unverified.",
-      "sha256": "b9e92d15d4e98a47ef724dc1be10599136a51fc953fb483de4fff32d4f0b6953"
+      "role": "Reconstruction using a February public body wrapper and a November 2014 empty-request fragment. The February 6 recording at 23 seconds independently shows the owner tab labels, selected tab and empty-state link. A complete authenticated February response remains unverified.",
+      "sha256": "b9e92d15d4e98a47ef724dc1be10599136a51fc953fb483de4fff32d4f0b6953",
+      "recordedState": "2015/friends/feb/owner-video/20150206-empty-requests-23s.png"
     },
     {
       "file": "friends/feb/page.js",
@@ -17756,6 +17757,262 @@
       "role": "A payment maintenance notice appears in red beside a builder against an outdoor backdrop. A green Back to ROBLOX button sits below the notice.",
       "limits": "The panel is associated with the payment outage on February 18. This image does not establish the URL, normal checkout or Developer Exchange page.",
       "sha256": "1c4355cd6b5be739006e7fc5636262e0dfdf065eeb2c1eacd0ec67d3791c6285"
+    },
+    {
+      "file": "friends/feb/owner-video/20150206-friends-12s.png",
+      "originalFile": "B5BflfB4Vgc-12s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=B5BflfB4Vgc",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=B5BflfB4Vgc&t=12s",
+      "title": "how to make friends on ROBLOX",
+      "channel": "Un Known",
+      "published": "2015-02-06T15:50:03-08:00",
+      "publishedUtc": "2015-02-06T23:50:03Z",
+      "videoDurationSeconds": 105,
+      "frameSeconds": 12,
+      "frameSize": [
+        1920,
+        1080
+      ],
+      "sourceFormat": "137",
+      "sourceSha256": "466595e7736d437d05441db3dffb70c42581951cb431f1da6cf319ffef33724c",
+      "viewer": "Signed-in account owner on the desktop My Friends page in Chrome.",
+      "role": "My Friends has the selected Friends tab followed by Followers, Following and Friend Requests. Four avatars appear in one row. The first has a BC ribbon.",
+      "limits": "This is a recorded desktop view, without the server response. The populated Friend Requests pane and menu behavior remain unverified.",
+      "visibleUrl": "web.roblox.com/friends.aspx",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1920,
+        "height": 1039
+      },
+      "frameSha256": "8b756ff06eecf0bb7e2d489907053c65d12d553b51ea769f6b31a20316622a89",
+      "width": 1920,
+      "height": 1039,
+      "sha256": "7c84b24ca4c651e7289d4a70067dfb372b783aa0196a14ca5723467275bc0136"
+    },
+    {
+      "file": "friends/feb/owner-video/20150206-followers-14s.png",
+      "originalFile": "B5BflfB4Vgc-14s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=B5BflfB4Vgc",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=B5BflfB4Vgc&t=14s",
+      "title": "how to make friends on ROBLOX",
+      "channel": "Un Known",
+      "published": "2015-02-06T15:50:03-08:00",
+      "publishedUtc": "2015-02-06T23:50:03Z",
+      "videoDurationSeconds": 105,
+      "frameSeconds": 14,
+      "frameSize": [
+        1920,
+        1080
+      ],
+      "sourceFormat": "137",
+      "sourceSha256": "466595e7736d437d05441db3dffb70c42581951cb431f1da6cf319ffef33724c",
+      "viewer": "Signed-in account owner on the desktop My Friends page in Chrome.",
+      "role": "Followers is selected. Five rows of seven people with dots, truncated names, a membership ribbon, several placeholders and a 1 of 15 pager are visible.",
+      "limits": "This is a recorded desktop view, without the server response. The populated Friend Requests pane and menu behavior remain unverified.",
+      "visibleUrl": "web.roblox.com/friends.aspx#FollowersTab",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1920,
+        "height": 1039
+      },
+      "frameSha256": "039aed9768863d28059967b1b0ff46fe4a4f4d9ddc2ce0102f6ff077ad41c24e",
+      "width": 1920,
+      "height": 1039,
+      "sha256": "66d32f958ba8d94949b5888d94baeda30ed7d9cfe1007fedde1e7bbbd1992f0b"
+    },
+    {
+      "file": "friends/feb/owner-video/20150206-following-17s.png",
+      "originalFile": "B5BflfB4Vgc-17s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=B5BflfB4Vgc",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=B5BflfB4Vgc&t=17s",
+      "title": "how to make friends on ROBLOX",
+      "channel": "Un Known",
+      "published": "2015-02-06T15:50:03-08:00",
+      "publishedUtc": "2015-02-06T23:50:03Z",
+      "videoDurationSeconds": 105,
+      "frameSeconds": 17,
+      "frameSize": [
+        1920,
+        1080
+      ],
+      "sourceFormat": "137",
+      "sourceSha256": "466595e7736d437d05441db3dffb70c42581951cb431f1da6cf319ffef33724c",
+      "viewer": "Signed-in account owner on the desktop My Friends page in Chrome.",
+      "role": "Following is selected. The grid still contains many of the same users as the preceding Followers view.",
+      "limits": "This is a recorded desktop view, without the server response. The populated Friend Requests pane and menu behavior remain unverified.",
+      "visibleUrl": "web.roblox.com/friends.aspx#FollowingTab",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1920,
+        "height": 1039
+      },
+      "frameSha256": "0714fd560b33c229a20f7fb641537e6c3f65f8ee0a16eb248440ccd574fd4d0a",
+      "width": 1920,
+      "height": 1039,
+      "sha256": "dd1af3cab59eb13b4fb140606c290545f1007708991738c3f555b8e3a748aeb0"
+    },
+    {
+      "file": "friends/feb/owner-video/20150206-empty-requests-23s.png",
+      "originalFile": "B5BflfB4Vgc-23s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=B5BflfB4Vgc",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=B5BflfB4Vgc&t=23s",
+      "title": "how to make friends on ROBLOX",
+      "channel": "Un Known",
+      "published": "2015-02-06T15:50:03-08:00",
+      "publishedUtc": "2015-02-06T23:50:03Z",
+      "videoDurationSeconds": 105,
+      "frameSeconds": 23,
+      "frameSize": [
+        1920,
+        1080
+      ],
+      "sourceFormat": "137",
+      "sourceSha256": "466595e7736d437d05441db3dffb70c42581951cb431f1da6cf319ffef33724c",
+      "viewer": "Signed-in account owner on the desktop My Friends page in Chrome.",
+      "role": "Friend Requests is selected with a Find your friends link followed by on ROBLOX. There are no request cards or pager and no Accept All action visible. The footer is visible below the empty panel.",
+      "limits": "This is a recorded desktop view, without the server response. The populated Friend Requests pane and menu behavior remain unverified.",
+      "visibleUrl": "web.roblox.com/friends.aspx#FriendRequestsTab",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1920,
+        "height": 1039
+      },
+      "frameSha256": "54ba2dbf84f6950fbb02321e4ec4bc8fdbad2c6081ab527abe26b1f06edcadde",
+      "width": 1920,
+      "height": 1039,
+      "sha256": "9751a327372b14e6884b07c4305e9b48c1ee707416a997c6820ebe8963cda661"
+    },
+    {
+      "file": "inventory/owner-video/20150215-hats-465s.png",
+      "originalFile": "QZE6bXoGE1M-465s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=QZE6bXoGE1M",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=QZE6bXoGE1M&t=465s",
+      "title": "ROBLOX: Account Tour.",
+      "channel": "SvSx UltrA",
+      "published": "2015-02-15T08:32:01-08:00",
+      "publishedUtc": "2015-02-15T16:32:01Z",
+      "videoDurationSeconds": 519,
+      "frameSeconds": 465,
+      "frameSize": [
+        1152,
+        720
+      ],
+      "sourceFormat": "136",
+      "sourceSha256": "6833c2d7f7c0cf67914207a87626ed4424624c9f158ee6106fed51ab82caa513",
+      "viewer": "Signed-in viewer of My Inventory in Chrome.",
+      "role": "The URL is web.roblox.com/My/Stuff.aspx. My Inventory and the category list are at left. The Hats grid has six columns, Shop above it and names and creators below each image.",
+      "limits": "The cursor is near Heads. The Hats row is outlined. The crop omits a webcam overlay and browser downloads. The lower categories and additional rows are outside this crop.",
+      "visibleUrl": "web.roblox.com/My/Stuff.aspx",
+      "crop": {
+        "left": 0,
+        "top": 26,
+        "width": 1150,
+        "height": 474
+      },
+      "frameSha256": "d083095222035f39852fdd79547529bfcc6f0c074dee445b013c0d766726d35e",
+      "width": 1150,
+      "height": 474,
+      "sha256": "9601e2bf8e7739745727381a607cc2a18208c424fdf013f53e82a7f83364153b"
+    },
+    {
+      "file": "frame/user-styles/20150116-installed-80s.png",
+      "originalFile": "tc8plYUYv3c-80s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=tc8plYUYv3c",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=tc8plYUYv3c&t=80s",
+      "title": "[ROBLOX Tutorial]: How To Change Your Theme (UPDATED VERSION)",
+      "channel": "randy",
+      "published": "2015-01-16T22:52:16-08:00",
+      "publishedUtc": "2015-01-17T06:52:16Z",
+      "videoDurationSeconds": 136,
+      "frameSeconds": 80,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "sourceFormat": "136",
+      "sourceSha256": "82b760f784e222a765d780555c18e0f2beb8a8964d1fdeb7bd4f2ad9e0e03e3b",
+      "viewer": "Chrome user demonstrating a third-party Stylish theme.",
+      "role": "The userstyles.org page identifies the installed style as Roblox NavBar - Red Color (v1.0.3).",
+      "limits": "The browser extension controls this particular color scheme. This example cannot establish whether Roblox offered a built-in selector or when any such option changed. Published on January 16 Pacific time and January 17 UTC.",
+      "visibleUrl": "https://userstyles.org/styles/108334/roblox-navbar-red-color-v1-0-3",
+      "crop": {
+        "left": 0,
+        "top": 18,
+        "width": 1280,
+        "height": 185
+      },
+      "frameSha256": "582ca6172f750936569a9aae8311324eba98251ef1719ced7f08878c88cfedfb",
+      "width": 1280,
+      "height": 185,
+      "sha256": "0f69e0f37318b82a2fae3ce6ee4d3f2642b5193a1348f88cc7fcaf85d0bf4474"
+    },
+    {
+      "file": "frame/user-styles/20150116-home-styled-127s.png",
+      "originalFile": "tc8plYUYv3c-127s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=tc8plYUYv3c",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=tc8plYUYv3c&t=127s",
+      "title": "[ROBLOX Tutorial]: How To Change Your Theme (UPDATED VERSION)",
+      "channel": "randy",
+      "published": "2015-01-16T22:52:16-08:00",
+      "publishedUtc": "2015-01-17T06:52:16Z",
+      "videoDurationSeconds": 136,
+      "frameSeconds": 127,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "sourceFormat": "136",
+      "sourceSha256": "82b760f784e222a765d780555c18e0f2beb8a8964d1fdeb7bd4f2ad9e0e03e3b",
+      "viewer": "Chrome user demonstrating a third-party Stylish theme.",
+      "role": "The red header is visible while the Stylish menu shows that style and the pointer over Delete.",
+      "limits": "The browser extension controls this particular color scheme. This example cannot establish whether Roblox offered a built-in selector or when any such option changed. Published on January 16 Pacific time and January 17 UTC.",
+      "visibleUrl": "www.roblox.com/home",
+      "crop": {
+        "left": 0,
+        "top": 18,
+        "width": 1280,
+        "height": 185
+      },
+      "frameSha256": "be234cbdc96b88f0f63c3bcb6b546d40e62c33acd40dafaf53fb5fb458c617e8",
+      "width": 1280,
+      "height": 185,
+      "sha256": "db3fc3eef3db85636eb2b873021aec6cb942a32106749241917b157632da02e1"
+    },
+    {
+      "file": "frame/user-styles/20150116-home-original-128s.png",
+      "originalFile": "tc8plYUYv3c-128s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=tc8plYUYv3c",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=tc8plYUYv3c&t=128s",
+      "title": "[ROBLOX Tutorial]: How To Change Your Theme (UPDATED VERSION)",
+      "channel": "randy",
+      "published": "2015-01-16T22:52:16-08:00",
+      "publishedUtc": "2015-01-17T06:52:16Z",
+      "videoDurationSeconds": 136,
+      "frameSeconds": 128,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "sourceFormat": "136",
+      "sourceSha256": "82b760f784e222a765d780555c18e0f2beb8a8964d1fdeb7bd4f2ad9e0e03e3b",
+      "viewer": "Chrome user demonstrating a third-party Stylish theme.",
+      "role": "The same Home page has a blue header one second later. Stylish reports no installed styles for the site.",
+      "limits": "The browser extension controls this particular color scheme. This example cannot establish whether Roblox offered a built-in selector or when any such option changed. Published on January 16 Pacific time and January 17 UTC.",
+      "visibleUrl": "www.roblox.com/home",
+      "crop": {
+        "left": 0,
+        "top": 18,
+        "width": 1280,
+        "height": 185
+      },
+      "frameSha256": "3fd0188298e8b672d97a4f048fdd9203adbeaa6b3c456ae92a24de190ec2581f",
+      "width": 1280,
+      "height": 185,
+      "sha256": "2622b5027de3947a60ddb4e2bf3451e5c92ec57d09f5c1589c45a7763daa37df"
     }
   ],
   "notes": {

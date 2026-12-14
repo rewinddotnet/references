@@ -15492,6 +15492,194 @@
       "limits": "The file comes from 2015-05-19. The linked sources cite this asset path but cannot establish identical bytes on intervening dates.",
       "role": "Later 2015 badge detail artwork. The April date in the filename and May capture both postdate February.",
       "sha256": "216646523dc1d15312237463b3b64f8e25bd9ff3c3a3f284866effe1fbcdde5d"
+    },
+    {
+      "file": "frame/content-media/thumbnail-unavailable.jpg",
+      "originalFile": "7622437727bfe45aff684632abc2f3be.jpg",
+      "originalUrl": "http://images.rbxcdn.com/7622437727bfe45aff684632abc2f3be.jpg",
+      "referencedBy": [
+        "2015/sets/image-editor/image-editor-replay.html"
+      ],
+      "sourceUrl": "https://images.rbxcdn.com/7622437727bfe45aff684632abc2f3be.jpg",
+      "sourceMd5": "7622437727bfe45aff684632abc2f3be",
+      "role": "The MD5 of the recovered image matches its content key in the referenced sources. The original date of the image itself is unverified.",
+      "sha256": "c430e9fd317317cf18e5361805ceb01292674e2afc2202276275b9410728a63a"
+    },
+    {
+      "file": "frame/thumbnail-donors/unavail-48x48.png",
+      "originalFile": "unavail-48x48.Png",
+      "originalUrl": "http://t5ak.roblox.com/unavail-48x48.Png",
+      "archiveUrl": "https://web.archive.org/web/20110617012537id_/http://t5ak.roblox.com/unavail-48x48.Png",
+      "capture": "20110617012537",
+      "role": "Earlier size-specific unavailable thumbnail returned by the Roblox thumbnail service.",
+      "sha256": "75c2435b0b0bfbea025de1690c137e9729935a645146ab8e7925dc38abcdcfbf"
+    },
+    {
+      "file": "frame/thumbnail-donors/unavail-100x100.png",
+      "originalFile": "unavail-100x100.Png",
+      "originalUrl": "http://t5ak.roblox.com/unavail-100x100.Png",
+      "archiveUrl": "https://web.archive.org/web/20110410114505id_/http://t5ak.roblox.com/unavail-100x100.Png",
+      "capture": "20110410114505",
+      "role": "Earlier size-specific unavailable thumbnail returned by the Roblox thumbnail service.",
+      "sha256": "56e314d2201f7b91b7042c6c4dd3777314aee62447c2c05e106c95fe98a799fb"
+    },
+    {
+      "file": "frame/thumbnail-donors/unavail-110x110.png",
+      "originalFile": "unavail-110x110.Png",
+      "originalUrl": "http://t5ak.roblox.com/unavail-110x110.Png",
+      "archiveUrl": "https://web.archive.org/web/20110413213716id_/http://t5ak.roblox.com/unavail-110x110.Png",
+      "capture": "20110413213716",
+      "role": "Earlier size-specific unavailable thumbnail returned by the Roblox thumbnail service.",
+      "sha256": "6a41df8c31d824ec61800082be11758dd269f7b1d8abb024835333735dea05b9"
+    },
+    {
+      "file": "frame/thumbnail-donors/unavail-160x100.png",
+      "originalFile": "unavail-160x100.Png",
+      "originalUrl": "http://t3ak.roblox.com/unavail-160x100.Png",
+      "archiveUrl": "https://web.archive.org/web/20130601191212id_/http://t3ak.roblox.com/unavail-160x100.Png",
+      "capture": "20130601191212",
+      "role": "Earlier size-specific unavailable thumbnail returned by the Roblox thumbnail service.",
+      "archiveDigest": "XRUD3YGFXKLDCJXELCTCWUMYHAHJSTH3",
+      "indexUrl": "https://web.archive.org/cdx/search/cdx?url=t3ak.roblox.com%2Funavail-160x100.Png&output=json&fl=timestamp,original,statuscode,digest&filter=statuscode:200",
+      "sourceUrl": "https://github.com/rewinddotnet/rewind/blob/94318767315adf001d8ee85736b22585eb9a5cd7/references/thumbs-unavailable/unavail-160x100.png",
+      "limits": "The replay was unavailable during recheck. The preserved file matches both the original SHA-256 and the independent June 1, 2013 CDX digest.",
+      "sha256": "fea3b7282a8f411cb6d3eeec209b0c3252fc475e246f95bce7242c2d0f21a250"
+    },
+    {
+      "file": "frame/thumbnail-donors/unavail-420x230.png",
+      "originalFile": "unavail-420x230.Png",
+      "originalUrl": "http://t2ak.roblox.com/unavail-420x230.Png",
+      "archiveUrl": "https://web.archive.org/web/20110524023105id_/http://t2ak.roblox.com/unavail-420x230.Png",
+      "capture": "20110524023105",
+      "role": "Earlier size-specific unavailable thumbnail returned by the Roblox thumbnail service.",
+      "sha256": "56722657ad21115511c12ccc797808796dbf4a59864bdd775330c38bedf34203"
+    },
+    {
+      "file": "frame/thumbnail-donors/unavail-420x420.png",
+      "originalFile": "unavail-420x420.Png",
+      "originalUrl": "http://t5ak.roblox.com/unavail-420x420.Png",
+      "archiveUrl": "https://web.archive.org/web/20110616005313id_/http://t5ak.roblox.com/unavail-420x420.Png",
+      "capture": "20110616005313",
+      "role": "Earlier size-specific unavailable thumbnail returned by the Roblox thumbnail service.",
+      "sha256": "1a6692175deb692eb9ef1e927223fe7f40224873f7d549df0d69977058a8b2f9"
+    },
+    {
+      "file": "develop/upload-wiki/wiki-how-to-make-shirts-and-pants-20150207.html",
+      "originalFile": "How_to_Make_Shirts_and_Pants",
+      "originalUrl": "http://wiki.roblox.com:80/index.php/How_to_Make_Shirts_and_Pants",
+      "archiveUrl": "https://web.archive.org/web/20150207184621id_/http://wiki.roblox.com:80/index.php/How_to_Make_Shirts_and_Pants",
+      "capture": "20150207184621",
+      "role": "The February 7 article embeds UploadShirtPageNew.png at 810 by 495 pixels and links to ShirtTemplate.png.",
+      "sha256": "5727ec1d1ca563ab84874ce209209d5bf20aacb4022d27a295616cdba537d63a"
+    },
+    {
+      "file": "develop/upload-wiki/wiki-how-to-upload-a-decal-20150208.html",
+      "originalFile": "How_to_upload_a_Decal",
+      "originalUrl": "http://wiki.roblox.com:80/index.php/How_to_upload_a_Decal",
+      "archiveUrl": "https://web.archive.org/web/20150208053951id_/http://wiki.roblox.com:80/index.php/How_to_upload_a_Decal",
+      "capture": "20150208053951",
+      "role": "The February 8 instructions embed WebsiteCreateDecal.png at 339 by 146 pixels.",
+      "sha256": "2f3ecbe3ae5d63ac8526a07194c40518afa804ccfaf38caa8fa9157a08b8314c"
+    },
+    {
+      "file": "develop/upload-wiki/wiki-file-uploadshirtpagenew-20150302.html",
+      "originalFile": "index.php",
+      "originalUrl": "http://wiki.roblox.com:80/index.php?title=File:UploadShirtPageNew.png",
+      "archiveUrl": "https://web.archive.org/web/20150302045927id_/http://wiki.roblox.com:80/index.php?title=File:UploadShirtPageNew.png",
+      "capture": "20150302045927",
+      "role": "The file history identifies a single upload dated November 19, 2013.",
+      "sha256": "4026122f5f9887950e8d514a0a8d7cd06bfba1bf3554c5d406fc6ab954608e94"
+    },
+    {
+      "file": "develop/upload-wiki/upload-shirt-page-20131119.png",
+      "originalFile": "UploadShirtPageNew.png",
+      "originalUrl": "http://wiki.roblox.com/images/3/37/UploadShirtPageNew.png",
+      "archiveUrl": "https://web.archive.org/web/20151107014819id_/http://wiki.roblox.com/images/3/37/UploadShirtPageNew.png",
+      "capture": "20151107014819",
+      "role": "Authenticated shirt upload screenshot showing Build New and the green Upload button. The November 2013 image is still embedded in the February 2015 instructions.",
+      "sha256": "dca454618e0de22ba5693148185c8e0d7cc068dd774978fdae823d540004b535"
+    },
+    {
+      "file": "develop/upload-wiki/website-create-decal.png",
+      "originalFile": "WebsiteCreateDecal.png",
+      "originalUrl": "http://wiki.roblox.com/images/7/78/WebsiteCreateDecal.png",
+      "archiveUrl": "https://web.archive.org/web/20150619154130id_/http://wiki.roblox.com/images/7/78/WebsiteCreateDecal.png",
+      "capture": "20150619154130",
+      "role": "Create a Decal form with a file picker, Decal Name input and green Upload button. The February 2015 instructions embed this image.",
+      "sha256": "af400cc5fa58a8dc2745cf7e4f2340f2e28f72b6646cb39754c48b73ffc8809d"
+    },
+    {
+      "file": "develop/upload-wiki/shirt-template-20150527.png",
+      "originalFile": "ShirtTemplate.png",
+      "originalUrl": "http://www.roblox.com/images/ShirtTemplate.png",
+      "archiveUrl": "https://web.archive.org/web/20150527190452id_/http://www.roblox.com/images/ShirtTemplate.png",
+      "capture": "20150527190452",
+      "role": "Later copy of the 585 by 559 template linked from the February 7 article. The original bytes served in February are unverified.",
+      "sha256": "3d3fdded28b83ad7624d04014f026dcbe062fa54ef9da4bf06d1b6b3999ad9dd"
+    },
+    {
+      "file": "frame/font-donors/source-sans-pro-v9-latin-300.woff",
+      "originalFile": "source-sans-pro-v9-latin-300.woff",
+      "originalUrl": "https://static.rbxcdn.com/fonts/source-sans-pro-v9-latin-300.woff",
+      "archiveUrl": "https://web.archive.org/web/20170831232002id_/https://static.rbxcdn.com/fonts/source-sans-pro-v9-latin-300.woff",
+      "capture": "20170831232002",
+      "role": "Source Sans Pro webfont from August 2017. This later font file does not establish the exact font bytes served in early 2015.",
+      "sha256": "205a3d073b11d53787f840431b237c87f2febae30af2e7d62bd10816cb506704"
+    },
+    {
+      "file": "frame/font-donors/source-sans-pro-v9-latin-600.woff",
+      "originalFile": "source-sans-pro-v9-latin-600.woff",
+      "originalUrl": "https://static.rbxcdn.com/fonts/source-sans-pro-v9-latin-600.woff",
+      "archiveUrl": "https://web.archive.org/web/20170831232002id_/https://static.rbxcdn.com/fonts/source-sans-pro-v9-latin-600.woff",
+      "capture": "20170831232002",
+      "role": "Source Sans Pro webfont from August 2017. This later font file does not establish the exact font bytes served in early 2015.",
+      "sha256": "d4baa84c5bb927222aee6bcebcb29510b33b6de1a7ec71acbb2a4921d9f6ff22"
+    },
+    {
+      "file": "frame/font-donors/source-sans-pro-v9-latin-regular.woff",
+      "originalFile": "source-sans-pro-v9-latin-regular.woff",
+      "originalUrl": "https://static.rbxcdn.com/fonts/source-sans-pro-v9-latin-regular.woff",
+      "archiveUrl": "https://web.archive.org/web/20170831232002id_/https://static.rbxcdn.com/fonts/source-sans-pro-v9-latin-regular.woff",
+      "capture": "20170831232002",
+      "role": "Source Sans Pro webfont from August 2017. This later font file does not establish the exact font bytes served in early 2015.",
+      "sha256": "760a5ecb51ae9bee28469d621b6604d62c8c7c4685c307aa36bcd2d7d28763b6"
+    },
+    {
+      "file": "develop/miikart/develop-june-studio-2015.png",
+      "originalFile": "vlcsnap-2026-03-20-23h20m20s355-218b5976c9f42b68.png",
+      "originalUrl": "https://www.dailymotion.com/video/x2tv2fr",
+      "sourceUrl": "https://archive.miikart.co/2015/2015.html_Files/vlcsnap-2026-03-20-23h20m20s355-218b5976c9f42b68.png",
+      "discoveryUrl": "https://archive.miikart.co/2015/2015.html",
+      "period": "June 2015",
+      "role": "Miikart export 2015, entry 5. The signed-in Develop page in Studio shows the Places list, Active and Inactive icons and the ROBLOX Studio box. This later layout uses Create New Place.",
+      "limits": "Later donor for the icons and layout. The day of the recording remains unverified.",
+      "regions": [
+        {
+          "name": "roblox-studio",
+          "left": 499,
+          "top": 856,
+          "width": 47,
+          "height": 48,
+          "rgbaSha256": "a421e4b12a0e0310e0ffca6e56b7b15641b6a3815d7eba92602ece6ee0a025cf"
+        },
+        {
+          "name": "place-active",
+          "left": 764,
+          "top": 882,
+          "width": 14,
+          "height": 14,
+          "rgbaSha256": "8b5119eb41ef759f5aa4ceaba6a59355daf35567c9932987dd1004934c7dc9b4"
+        },
+        {
+          "name": "place-inactive",
+          "left": 764,
+          "top": 612,
+          "width": 14,
+          "height": 14,
+          "rgbaSha256": "af4d151173cda05d8d6a781a284dafc1bdea82047dcd7dace2ba5e41e961d35a"
+        }
+      ],
+      "sha256": "900a5c588d18389899deb37b07116b387ab7c02c123923983056fcdeb84af103"
     }
   ],
   "notes": {

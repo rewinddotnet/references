@@ -1,0 +1,599 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Roblox Blog</title>
+	<atom:link href="http://blog.roblox.com/feed/" rel="self" type="application/rss+xml" />
+	<link>http://blog.roblox.com</link>
+	<description>Free Games at Roblox.com</description>
+	<lastBuildDate>Fri, 17 May 2013 01:13:12 +0000</lastBuildDate>
+	<language>en</language>
+	<sy:updatePeriod>hourly</sy:updatePeriod>
+	<sy:updateFrequency>1</sy:updateFrequency>
+	<generator>http://wordpress.org/?v=3.3.1</generator>
+		<item>
+		<title>A Day in the Life of the ROBLOX Client Team</title>
+		<link>http://blog.roblox.com/2013/05/a-day-in-the-life-of-the-roblox-client-team/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=a-day-in-the-life-of-the-roblox-client-team</link>
+		<comments>http://blog.roblox.com/2013/05/a-day-in-the-life-of-the-roblox-client-team/#comments</comments>
+		<pubDate>Wed, 15 May 2013 21:59:07 +0000</pubDate>
+		<dc:creator>Alan Fackler</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[behind the scenes]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=23288</guid>
+		<description><![CDATA[ROBLOX is about 70 people strong, with teams specializing in everything from web and client development to customer service and marketing. While each team executes starkly contrasting projects, we’re united by our shared values and the ultimate goal of making &#8230; <a href="http://blog.roblox.com/2013/05/a-day-in-the-life-of-the-roblox-client-team/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><em>ROBLOX is about 70 people strong, with teams specializing in everything from web and client development to customer service and marketing. While each team executes starkly contrasting projects, we’re united by our shared values and the ultimate goal of making ROBLOX the best digital-creation experience. We’re going behind the scenes with teams across ROBLOX to provide some insight into the tasks and challenges associated with achieving that goal. So far, we&#8217;ve dissected the day of a ROBLOX web developer and Content Team member. Today, we shift our focus to the ROBLOX Client Team.</em></p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Data-StreamLogo.png" rel="lightbox[23288]" title="Data-StreamLogo"><img class="wp-image-23377 alignnone" title="Data-StreamLogo" src="http://blog.roblox.com/wp-content/uploads/2013/05/Data-StreamLogo.png" alt="" width="614" height="130" /><span id="more-23288"></span></a></p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/scrummeeting4.jpg" rel="lightbox[23288]" title="scrummeeting"><img class="alignright  wp-image-23382" title="scrummeeting" src="http://blog.roblox.com/wp-content/uploads/2013/05/scrummeeting4.jpg" alt="" width="336" height="169" /></a>It&#8217;s Thursday morning, and a wide range of people are gathered in the one of the many ROBLOX meeting rooms here at HQ. A projection of a list is beamed onto the board in the center of the room, and a fast-paced conversation is taking place between physicists, graphics specialists, and other generally <em>smart </em>individuals.They&#8217;re talking about changes that are happening to our platform, which makes sense. They&#8217;re the ones tasked with planning, implementing, and monitoring each change made to the ROBLOX client engine, after all. Big and small, they cover everything. Where are we with our new look? How far along is the prototype for streaming parts? What are the pros and cons of an overlay data model? The jargon, even for a seasoned tech journalist, can be difficult to follow. Everything is abbreviated, consolidated, and the topics of discussion change at the drop of a hat.</p>
+<p>The Client Team consists of the most <em>technically diverse</em> members of ROBLOX&#8211;to understand how they work, it&#8217;s easiest to split the members of the team into three sub-teams: rendering, physics, and networking. At its core, the Client Team works to ensure that your gameplay experience is stable. This sounds like a simple notion. Spend five minutes in a meeting with these guys, and you realize, <em>it&#8217;s not. </em></p>
+<h2>Rendering</h2>
+<p>The Rendering Team focuses on the look of ROBLOX, and they&#8217;re always busy tweaking and enhancing the appearance of our platform (these were the guys responsible for a small, minor change we recently made that you may have heard of called <em>dynamic lighting</em>). As we mentioned in the blog article, dynamic lighting marks the first of many steps we&#8217;ll be taking to overhaul ROBLOX&#8217;s look. From a visual perspective, ROBLOX is constantly evolving. The rendering sub-team is responsible for not only making sure that everyone is satisfied with major or minor evolutionary steps, but that the user experience remains stable after the changes take effect. They&#8217;re prototyping another major visual change that we&#8217;re not quite ready to mention here, and are currently working to ensure that these changes will work on <em>any machine</em>.</p>
+<div id="attachment_23374" class="wp-caption alignnone" style="width: 623px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/discussion1.jpg" rel="lightbox[23288]" title="discussion"><img class="wp-image-23374" title="discussion" src="http://blog.roblox.com/wp-content/uploads/2013/05/discussion1.jpg" alt="" width="613" height="278" /></a><p class="wp-caption-text">Technical Director Nachi Lau and Rendering Specialist Arseny Kapoulkine kick around some ideas on their whiteboard.</p></div>
+<h2 style="text-align: left;">Physics</h2>
+<p>ROBLOX runs a realistic, distributed physics simulation, so it probably comes as no surprise that there is a dedicated sub-team that focuses on a course I struggled with in high school (I got a C-, it was an AP course<em>, don&#8217;t judge me</em>). The members of this team work tirelessly to ensure that our physics system is as accurate and efficient as possible. Currently, the Physics sub-team is working on improving physics performance on ROBLOX terrain, and ironing out bugs that have to do with object collisions. They&#8217;re also working on implementing a new addition to our physics engine that focuses on articulated bodies and realistic mechanical creations.</p>
+<h2>Networking</h2>
+<p>Every time you join a game, your client connects to a server, figures out the state of the virtual world you want to inhabit, loads all aspects of the level, then drops you in it. The Networking sub-team works to make sure this process is bug free, and just as important, <em>fast. </em>Currently, they&#8217;re experimenting with a &#8220;streaming&#8221; system, which means any level that you join will load as you play in it. Conceivably, this would make &#8220;join times&#8221; a thing of the past. Joining would be instant, and the level would load as you explored it, seamlessly and in real time. This has been an ongoing project the Networking sub-team has been working on, and they&#8217;re currently in the process of testing a nearly finished prototype. You&#8217;ll learn more about this soon.</p>
+<h2>Getting to it<strong><br />
+</strong></h2>
+<p><strong></strong>Watching the Client Team work throughout the day is revealing&#8211;the majority of them are neck deep in code, or in ROBLOX testing environments (it seems like every time I walk by Kevin He&#8217;s desk, ROBLOX is open and something is exploding). This isn&#8217;t to say that it&#8217;s quiet; there is a high amount of in-person collaboration. Members meet individually to discuss solutions, and can often be found at grouped around single desks pointing at screens or jotting down thoughts on one of the many whiteboards found throughout the office. These are the people making big changes to a platform based on collaboration and teamwork, so it&#8217;s fitting that these qualities find their way into their work days.</p>
+<h2>The end of the day</h2>
+<p><strong></strong>It&#8217;s 5:49 PM, and Engineering Director Adam Miller adjusts his glasses and glances at his iPhone. Leading up the Client Team, Adam is very specific about the types of people who populate his growing division. He explains:</p>
+<p><em>Every member of the Client Team can&#8217;t just have opinions, they have to be able to make those opinions into a reality. We have a healthy level of debates, but each idea is backed up with data and implementation. You can&#8217;t just say, &#8220;I think A is better than B,&#8221; because we&#8217;ll immediately ask you, &#8220;Can you prove that?&#8221; We don&#8217;t accept theories, ever. We demand data.</em></p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/a-day-in-the-life-of-the-roblox-client-team/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+		</item>
+		<item>
+		<title>Builders&#8217; Tips for Beautiful Uses of Dynamic Lighting</title>
+		<link>http://blog.roblox.com/2013/05/builders-tips-for-beautiful-uses-of-dynamic-lighting/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=builders-tips-for-beautiful-uses-of-dynamic-lighting</link>
+		<comments>http://blog.roblox.com/2013/05/builders-tips-for-beautiful-uses-of-dynamic-lighting/#comments</comments>
+		<pubDate>Wed, 15 May 2013 20:21:59 +0000</pubDate>
+		<dc:creator>Andrew Haak</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[building]]></category>
+		<category><![CDATA[dynamic lighting]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=23216</guid>
+		<description><![CDATA[Dynamic lighting has been available on ROBLOX for almost one week, meaning intrepid builders have had time to explore the depth of the feature and devise tips, tricks and techniques for harnessing its beauty. In this article, a pair of &#8230; <a href="http://blog.roblox.com/2013/05/builders-tips-for-beautiful-uses-of-dynamic-lighting/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Dynamic-Lighting-Explorer1.jpg" rel="lightbox[23216]" title="Dynamic Lighting Explorer"><img class="alignleft  wp-image-23036" title="Dynamic Lighting Explorer" src="http://blog.roblox.com/wp-content/uploads/2013/05/Dynamic-Lighting-Explorer1.jpg" alt="Dynamic Lighting Explorer" width="381" height="225" /></a>Dynamic lighting has been available on ROBLOX for almost one week, meaning intrepid builders have had time to explore the depth of the feature and devise tips, tricks and techniques for harnessing its beauty. In this article, a pair of winners of our dynamic lighting video contest and a pair of builders who have demonstrated an understanding of dynamic lighting describe what they&#8217;ve learned in week one. If you&#8217;re an up-and-coming dynamic lighting aficionado, you shouldn&#8217;t miss these 100% builder-provided techniques.</p>
+<p><em>We recommend you read our <a title="Lights On: Dynamic Lighting and Shadows are Here" href="http://blog.roblox.com/2013/05/lights-on-dynamic-lighting-and-shadows-are-here/" target="_blank">introduction to dynamic lighting</a> to learn how to manipulate basic dynamic lighting variables before going deeper into this article. Here, we&#8217;ll gradually move from beginner techniques to more advanced practices. <a href="http://www.roblox.com/User.aspx?ID=100519" target="_blank">Ravenshield</a>, one of the winners of our <a title="Presenting the Winners of the Dynamic Lighting Video Contest" href="http://blog.roblox.com/2013/05/presenting-the-winners-of-the-dynamic-lighting-video-contest/" target="_blank">dynamic lighting video contest</a>, kicks things off with a foundational consideration: the overall level of brightness in your place.<span id="more-23216"></span></em></p>
+<h2><span style="color: #000000; font-weight: bold;"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Ravenshield-Brightness.png" rel="lightbox[23216]" title="Ravenshield on Brightness"><img class="alignright  wp-image-23227" style="border-left-width: 2px; border-left-style: solid; border-left-color: #cccccc; margin-top: 15px;" title="Ravenshield on Brightness" src="http://blog.roblox.com/wp-content/uploads/2013/05/Ravenshield-Brightness.png" alt="Ravenshield on Brightness" width="154" height="312" /></a>Ravenshield: cross-check place brightness</span></h2>
+<p>During the creation of my dynamic lighting video trailer, I discovered that, when it comes to brightness, no two monitors are exactly alike. My primary monitor is an LED monitor, which is very bright. That was where I set up the atmosphere and recorded my dynamic lighting video contest entry. However, when I shared the video, viewers told me it was too dark &#8212; they &#8220;barely saw anything.&#8221; I saw the details very clearly on my screen but, when I watched the video on my other monitor, I noticed the visual problem for myself. My second screen was way darker. I should have cross-checked.</p>
+<p>My tip for you is to get a friend to launch your place on their computer and see if there is a difference. If it’s dark on either machine, tweak your lighting settings. Make things a touch brighter in your place. Personally, I would rather make my things a bit too bright than so dark that other players can&#8217;t see anything!</p>
+<p style="text-align: center;"><iframe src="http://www.youtube.com/embed/-Lxs5V6PwrY?rel=0" frameborder="0" width="530" height="350" allowfullscreen></iframe></p>
+<p><em>Once you&#8217;ve established a level of brightness that fits your place and makes it playable across displays, it&#8217;s time to start considering the more dramatic effects of dynamic lighting, such as the color of lighting and vivid shadows that pop.</em></p>
+<h2>Ravenshield: g<span style="color: #000000; font-weight: bold;">ive your lighting some color</span></h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Ravenshield-Color.png" rel="lightbox[23216]" title="Ravenshield on Color"><img class="alignleft" style="border-right-width: 2px; border-right-style: solid; border-right-color: #cccccc; margin-top: 16px; margin-bottom: 4px;" title="Ravenshield on Color" src="http://blog.roblox.com/wp-content/uploads/2013/05/Ravenshield-Color.png" alt="Ravenshield on Color" width="199" height="311" /></a></h2>
+<p>I find realism to be a focal point of my creations. I want the light to feel real. To achieve that, I carefully consider the spaces I want to light. I spend a lot of time tweaking each light &#8212; moving it up and down, and changing the brightness and radius. But the most important variable, in my opinion, is the color of the light.</p>
+<p>The color of the light is essential for making your creation either realistic or very cartoony, depending on your goals. If you were to draw lights on a piece of paper, you’d usually color them yellow. In ROBLOX, I have determined that a light tone of yellow – almost white – is a better option for realistic-looking places. This especially applies to candles and other flaming objects.</p>
+<p>Try to observe your surroundings in the real world! Catch the color-tone of your lamp, or perhaps light a candle in a dark room to see the way it lights up the surrounding space and walls.</p>
+<h2><a href="http://www.roblox.com/User.aspx?id=78114" target="_blank">Spacek531</a>: make your shadows <em>pop</em></h2>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Cold-Fusion-by-Spacek531.jpg" rel="lightbox[23216]" title="Cold Fusion by Spacek531"><img class="alignnone" title="Cold Fusion by Spacek531" src="http://blog.roblox.com/wp-content/uploads/2013/05/Cold-Fusion-by-Spacek531.jpg" alt="Cold Fusion by Spacek531" width="614" height="287" /></a></p>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Spacek531-Shadows.png" rel="lightbox[23216]" title="Spacek531 on Shadows"><img class="alignright" style="border-left-width: 2px; border-left-style: solid; border-left-color: #cccccc;" title="Spacek531 on Shadows" src="http://blog.roblox.com/wp-content/uploads/2013/05/Spacek531-Shadows.png" alt="Spacek531 on Shadows" width="154" height="400" /></a></h2>
+<p>One of the neat things about dynamic lighting is the shadows. Shadows add a sense of realism to a place and, when coupled with fog, can truly make a place look like a clone of real life. When thinking about dynamic lighting, think about the shadows first and worry about the light that will shine down later.</p>
+<p>Do you want the shadows to be dark? Usually, dark shadows give a better contrast between the light and dark areas, and make the lighting feel more realistic. In my place, <a href="http://www.roblox.com/Cold-Fusion-the-Power-of-Dynamic-Lighting-place?id=2169503" target="_blank">Cold Fusion</a>, I am using a very dark Ambient setting (31,45,47) and a high Brightness setting (1.5). In order to make your shadows really pop, you need to have low, low Ambient and high Brightness.</p>
+<p>Another thing to keep in mind when designing your lighting is that you do not need to have a gray Ambient setting. For example, if your place is supposed to be warm and sunny, try making the lighting slightly yellow. If the place is supposed to be cold or rainy, adjust the lighting to be blue or indigo. Dynamic Lighting is more than flashlights and headlights and table lamps; you can set the mood of the place just by tweaking the Ambient lighting settings.</p>
+<div id="attachment_23276" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Cold-Fusion-Ambient-Settings.jpg" rel="lightbox[23216]" title="Cold Fusion Ambient Settings"><img class="wp-image-23276" title="Cold Fusion Ambient Settings" src="http://blog.roblox.com/wp-content/uploads/2013/05/Cold-Fusion-Ambient-Settings.jpg" alt="Cold Fusion Ambient Settings" width="614" height="226" /></a><p class="wp-caption-text">An example of how different Ambient settings affect the look of a place (click to enlarge).</p></div>
+<p><em><a href="http://www.roblox.com/User.aspx?ID=1141336" target="_blank">TheAmazeman</a>, best known for his long-popular <a href="http://www.roblox.com/ROBLOX-Titanic-Lights-place?id=4458424" target="_blank">ROBLOX Titanic</a> and <a href="http://www.roblox.com/Survive-The-End-of-ROBLOX-Dynamic-Lighting-place?id=5462664" target="_blank">Survive the End of ROBLOX</a> games, has been working with dynamic lighting since it was available for testing in April. He offers a couple tips, covering lighting inspiration and an efficient method for implementing lights in an existing place or model (for advanced builders).</em></p>
+<h2>TheAmazeman: find your lighting inspiration</h2>
+<p>I acquired experience with dynamic lighting when it was available on ROBLOX&#8217;s test environment. When it was released to the official site, I put on the second half of the Titanic movie by James Cameron and got to work &#8212; coding and testing while watching the movie. I did more with dynamic lighting than create a stationary lit level. I set the light shining from the windows of the ROBLOX Titanic to turn from yellow to blue-green upon going beneath the water surface. Shortly after, the lights completely dissipate. I took advantage of the voxel lighting to light multiple decks of Roblox Titanic with one brick; you can do the same with floors of an office building, for example. Increase and experiment with the range of lights.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-Titanic-Sinking.jpg" rel="lightbox[23216]" title="ROBLOX Titanic Sinking"><img class="alignnone" title="ROBLOX Titanic Sinking" src="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-Titanic-Sinking.jpg" alt="ROBLOX Titanic Sinking" width="614" height="267" /></a></p>
+<h2>TheAmazeman: light an existing model quickly</h2>
+<p>If you have a bunch of bricks within one model that have yet to receive the dynamic lighting treatment (PointLights), don’t waste time copying and pasting PointLights into every single part. Use this for loop:</p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/TheAmazemans-Lighting-Script.png" rel="lightbox[23216]" title="TheAmazeman's Lighting Loop"><img class="aligncenter size-full wp-image-23253" style="border: 2px solid #cccccc;" title="TheAmazeman's Lighting Loop" src="http://blog.roblox.com/wp-content/uploads/2013/05/TheAmazemans-Lighting-Script.png" alt="TheAmazeman's Lighting Loop" width="452" height="198" /></a></p>
+<p>The script finds all bricks within a model you specify (lines 1-2), and clones a PointLight into every brick that passes your if/then statement test (line 3). It doesn’t double-copy because it checks for a light (line 4) before cloning (lines 5-9).</p>
+<p>Line 7 allows you to change the color of the lighting (all Color3 values are on a scale of 0 to 1). To change your game’s Ambient setting (e.g., 100,100,100) in a script, you ultimately have to determine your desired <a href="http://cloford.com/resources/colours/500col.htm" target="_blank">color&#8217;s Hex value</a> (maximum of 255). You can have the script calculate the Hex value via division:</p>
+<pre style="padding-left: 30px;">Color3.new(100/255,100/255,100/255)</pre>
+<p>Or manually calculate the Hex value and insert it in the script:</p>
+<pre style="padding-left: 30px;">Color3.new(.392,.392,.392)</pre>
+<p><em>Finally, <a href="http://www.roblox.com/User.aspx?id=235377" target="_blank">ninjabart122</a>, the creator of the beautiful <a href="http://www.roblox.com/%E5%B7%AB%E5%A5%B3%E7%A5%9E%E7%A4%BE-the-Unicode-Dojo-place?id=1940901" target="_blank">Unicode Dojo</a>, offers his thoughts on the importance of making dynamic lighting life-like and interactive. These tips, too, are geared toward advanced builders.</em></p>
+<h2>ninjabart122: make dynamic lighting&#8230; dynamic!</h2>
+<p>There are many ways to incorporate dynamic lighting into your place or creation, but the best way, in my opinion, is by giving it a breath of life. Even an interactive light switch can make the feature much more immersive than simply installing it in a brick.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Unicode-Dojo-by-ninjabart122.jpg" rel="lightbox[23216]" title="Unicode Dojo by ninjabart122"><img class="alignnone  wp-image-23266" title="Unicode Dojo by ninjabart122" src="http://blog.roblox.com/wp-content/uploads/2013/05/Unicode-Dojo-by-ninjabart122.jpg" alt="Unicode Dojo by ninjabart122" width="614" height="293" /></a></p>
+<p>For example, I used the new dynamic lighting to create a more vivid experience in one of my places. In it, the lanterns are off during the day and on at night, lighting the entire place. I&#8217;ve <a href="http://www.roblox.com/Timed-Lighting-Demo-item?id=115902277" target="_blank">published a model</a> that turns a red light into a green light when the game time is within 6:00 p.m. and 7:30 a.m. as a demonstration of this technique.</p>
+<p>You don&#8217;t have to stop there; for example, think about how flames work. Fire doesn’t have a consistent glow; it flickers and the light has varying depth. Another example is street lamps; they, of course, aren’t on during the day, so it&#8217;s worth the time to script them so they&#8217;re only on when necessary. Muzzle flares, fireflies, and many other small details, I believe, bring out the full potential of dynamic lighting.</p>
+<p><em>The possibilities of dynamic lighting are endless, and we&#8217;d love to have you contribute your thoughts and techniques in the comments of this article. You can also discuss all aspects of dynamic lighting and other ROBLOX creations in the <a href="http://www.roblox.com/Forum/ShowForumGroup.aspx?ForumGroupID=9" target="_blank">Game Creation and Development</a> section of the <a href="http://www.roblox.com/Forum/Default.aspx" target="_blank">ROBLOX Forum</a>.</em></p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/builders-tips-for-beautiful-uses-of-dynamic-lighting/feed/</wfw:commentRss>
+		<slash:comments>51</slash:comments>
+		</item>
+		<item>
+		<title>Build and Battle with the ROBLOX Team This Weekend at Maker Faire</title>
+		<link>http://blog.roblox.com/2013/05/build-and-battle-with-the-roblox-team-this-weekend-at-maker-faire/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=build-and-battle-with-the-roblox-team-this-weekend-at-maker-faire</link>
+		<comments>http://blog.roblox.com/2013/05/build-and-battle-with-the-roblox-team-this-weekend-at-maker-faire/#comments</comments>
+		<pubDate>Wed, 15 May 2013 00:10:09 +0000</pubDate>
+		<dc:creator>Andrew Haak</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Maker Faire]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=23185</guid>
+		<description><![CDATA[The time is nigh! This weekend – the 18th and 19th of May, to be exact – the entire ROBLOX team will be descending upon the San Mateo County Event Center for one of the Bay Area’s biggest events of &#8230; <a href="http://blog.roblox.com/2013/05/build-and-battle-with-the-roblox-team-this-weekend-at-maker-faire/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-at-Maker-Faire-Bay-Area-2013.png" rel="lightbox[23185]" title="ROBLOX at Maker Faire Bay Area 2013"><img class="alignleft  wp-image-23187" style="margin-bottom: 12px;" title="ROBLOX at Maker Faire Bay Area 2013" src="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-at-Maker-Faire-Bay-Area-2013.png" alt="ROBLOX at Maker Faire Bay Area 2013" width="614" height="126" /></a></p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/What-is-Maker-Faire.jpg"><br />
+</a>The time is nigh! This weekend – the 18th and 19th of May, to be exact – the entire ROBLOX team will be descending upon the San Mateo County Event Center for one of the Bay Area’s biggest events of the year: <a href="http://makerfaire.com/" target="_blank">Maker Faire Bay Area</a>. The Maker Faire figures to draw more than 100,000 attendees and hundreds of Makers &#8212; ROBLOX builders included. We will be showcasing the digital side of Maker culture right in the center of the Expo Hall and we&#8217;d love for you to join us at Booth 338.<span id="more-23185"></span></p>
+<p>With <a href="http://bloxcon.roblox.com" target="_blank">BLOXcon</a> heading to Chicago, London and New York City this summer, we decided to overhaul our Maker Faire presence so we can still have an equally awesome time with our hometown crowd. We’re looking for as many of you California natives (and willing travelers) as possible to join us at the event. Think of it like a “mini-BLOXcon.”</p>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/What-is-Maker-Faire.jpg" rel="lightbox[23185]" title="What is Maker Faire?"><img class="alignright size-full wp-image-23194" style="margin-top: 8px;" title="What is Maker Faire?" src="http://blog.roblox.com/wp-content/uploads/2013/05/What-is-Maker-Faire.jpg" alt="What is Maker Faire?" width="160" height="270" /></a>There’s going to be a lot of awesome stuff to do.</h2>
+<ul>
+<li>Be among the first to see pieces of our summer BLOXcon content</li>
+<li>Meet, build with and battle against ROBLOX admins (all of whom will be appearing in the booth at some point during the weekend, so keep an eye out) and fellow ROBLOXians</li>
+<li>Get up close and personal with dynamic lighting (and take away tips and tricks that give you a competitive edge)</li>
+<li>Play-test, experiment with and provide feedback on brand-new ROBLOX features and product development</li>
+<li>Participate in collaborative, in-person building and playing</li>
+</ul>
+<h2>While you&#8217;re there, get your hands on nifty new schwag!</h2>
+<ul>
+<li>ROBLOX World Tour 2013 t-shirts</li>
+<li>Real (as in, non-virtual) black pinstripe fedoras with ROBLOX logo hat pins</li>
+<li>Discounted <a href="https://www.roblox.com/Gamecard/" target="_blank">ROBLOX cards</a> ($25 cards for $20)</li>
+<li>Exclusive, virtual <a href="http://www.roblox.com/The-Maker-Fedora-item?id=115363212" target="_blank">Maker Faire Fedora</a> (<em>only</em> available if you redeem a Maker Faire ROBLOX card by June 3rd, 2013)</li>
+<li>ROBLOX earbuds</li>
+</ul>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Block-Town-Render.jpg" rel="lightbox[23185]" title="Block Town Render"><img class="alignnone size-full wp-image-23189" title="Block Town Render" src="http://blog.roblox.com/wp-content/uploads/2013/05/Block-Town-Render.jpg" alt="Block Town Render" width="614" height="213" /></a></p>
+<p>Of course, your ticket also gets you access to <a href="http://makerfaire.com/bayarea-2013/maker-info/" target="_blank">hundreds of other exhibitors</a>, many of which are doing exciting things – digital and physical – to promote the <a href="http://en.wikipedia.org/wiki/Maker_culture" target="_blank">Maker</a> movement. All-day advance tickets start at $15 (12 and under) and $20 (13-21). Click <a href="http://makerfaire2013.eventbrite.com/" target="_blank">here</a> to see all the available options. You may be able to purchase tickets at the gate on the day(s) of the event, but the prices rise and rumor has it the number of available tickets is dwindling.</p>
+<p>Whether you’re in the neighborhood or thinking about making the trek from afar, we really hope to see you there. Again, look for Booth 338 in the center of the Expo Hall.</p>
+<h2>Important links</h2>
+<ul>
+<li><a href="http://makerfaire2013.eventbrite.com/" target="_blank">Buy tickets</a> / <a href="http://makerfaire.com/bayarea-2013-ticketinfo/" target="_blank">ticket information</a></li>
+<li><a href="http://makerfaire.com/">Maker Faire Bay Area 2013 website</a> / <a href="http://makerfaire.com/bayarea-2013/maker-info/" target="_blank">Meet this year&#8217;s Makers</a></li>
+<li><a href="http://goo.gl/maps/OocuU" target="_blank">San Mateo County Events Center</a> (map)</li>
+</ul>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/build-and-battle-with-the-roblox-team-this-weekend-at-maker-faire/feed/</wfw:commentRss>
+		<slash:comments>100</slash:comments>
+		</item>
+		<item>
+		<title>Spotlight: KlamKnights City, by Aaronstone4real &amp; Klamman</title>
+		<link>http://blog.roblox.com/2013/05/spotlight-aaronstone4real-klammans-klamknights-city/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=spotlight-aaronstone4real-klammans-klamknights-city</link>
+		<comments>http://blog.roblox.com/2013/05/spotlight-aaronstone4real-klammans-klamknights-city/#comments</comments>
+		<pubDate>Mon, 13 May 2013 22:58:17 +0000</pubDate>
+		<dc:creator>Alan Fackler</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[building]]></category>
+		<category><![CDATA[Spotlight]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=23155</guid>
+		<description><![CDATA[Klamman and aaronstone4real brought me to a place that was unlike anything I&#8217;d ever seen on ROBLOX before. KlamKnights City is filled to the brim with creativity, and looks like a whacky, gigantic theme park from afar. This is not &#8230; <a href="http://blog.roblox.com/2013/05/spotlight-aaronstone4real-klammans-klamknights-city/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/KlamKnightsCity.jpg" rel="lightbox[23155]" title="KlamKnightsCity"><img class="alignright  wp-image-23163" title="KlamKnightsCity" src="http://blog.roblox.com/wp-content/uploads/2013/05/KlamKnightsCity.jpg" alt="" width="370" height="238" /></a><a href="http://www.roblox.com/User.aspx?ID=6434284">Klamman</a> and <a href="http://www.roblox.com/User.aspx?ID=5229742">aaronstone4real</a> brought me to a place that was unlike anything I&#8217;d ever seen on ROBLOX before. <a href="http://www.roblox.com/KlamKnights-City-place?id=24851753">KlamKnights City</a> is filled to the brim with creativity, and looks like a whacky, gigantic theme park from afar. This is not an insult&#8211;to the contrary. The reason each section of the city looks different is because each of the sections were built by different users. Klamman and aaronestone4real are selling digital &#8220;plots&#8221; of land, and encouraging buyers to build big. I got the chance to chat with the two of them about the creation and the future of their massive virtual world.<span id="more-23155"></span></p>
+<p>This &#8220;land plot&#8221; system is what initially piqued my interest&#8211;but I grew more intrigued after I paid the place a visit and looked at all the marvelous and unique creations. I was equally startled by the sheer <em>size </em>of the place. I&#8217;d try to explain the scope of it all, but sometimes pictures speak more concisely than words.</p>
+<div id="attachment_23156" class="wp-caption aligncenter" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/klamknightswide.png" rel="lightbox[23155]" title="klamknightswide"><img class="wp-image-23156" title="klamknightswide" src="http://blog.roblox.com/wp-content/uploads/2013/05/klamknightswide.png" alt="" width="614" height="284" /></a><p class="wp-caption-text">Just for a frame of reference, see that tiny black spot in the middle-left of the image? Yeah, that&#39;s me. Place is huge.</p></div>
+<p style="text-align: left;">&#8220;The whole point of building KlamKnights City was to allow people to express their creativity through building,&#8221; recalls aaronstone4real. &#8220;As the place began to grow, we noticed more lag, particularly on lower-end machines. We wanted everyone to be able to experience the level, so we came to the conclusion that terrain and voxels were the best way to go,&#8221; adds klamman.</p>
+<p>The two enthusiastic users go on to tell me that KlamKnights City launched shortly after ROBLOX&#8217;s release of Personal Build Servers in 2011. After several iterations, the two had decided on a few overall rules of thumb for KlamKnight City: all terrain, all voxels, and only the biggest and most creative structures.</p>
+<p>&#8220;We are constantly amazed at how builders are utilizing voxels,&#8221; says aaronstone4real. &#8220;They&#8217;re building things I could never even imagine.&#8221;</p>
+<p>As with many large-scale and ambitious ideas in ROBLOX, KlamKnights City was a group effort. The KlamKnights are an emerging group dedicated to being a unique entity on ROBLOX&#8211;their focus is on innovation, according to Klamman and aaronstone4real, who are two of the founding members.  The KlamKnights Group page proudly declares, &#8220;We are like no other group before, built on innovation, kindness, and awesome members.&#8221;</p>
+<div id="attachment_23157" class="wp-caption aligncenter" style="width: 623px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/klamknights2.png" rel="lightbox[23155]" title="klamknights2"><img class="wp-image-23157" title="klamknights2" src="http://blog.roblox.com/wp-content/uploads/2013/05/klamknights2.png" alt="" width="613" height="410" /></a><p class="wp-caption-text">Each unique &quot;plot&quot; of land is populated by custom made user creations</p></div>
+<p style="text-align: left;">&#8220;The purpose of the group was to build a strong community,&#8221; says Klamman. &#8220;We didn&#8217;t want to create a group that just focused on one major thing. That&#8217;s boring.&#8221;</p>
+<p>In order to own an exclusive virtual &#8220;plot&#8221; of land, you&#8217;ve got to join the <a href="http://www.roblox.com/My/Groups.aspx">KlamKnights</a>, and rank your way up by being active in the community. This can be done in a number of ways, such as commenting on the groups&#8217; wall, participating in training exercises, or leaving comments related to the groups&#8217; activities. Each of these earn you points that can eventually get you to the &#8220;Normal Knight&#8221; tier, where you&#8217;re then eligible to purchase a plot of land in KlamKnights City.</p>
+<p>Today, klamman and aaronstone4real have implemented dynamic lighting into their game, and it looks phenomenal. Roads are lit up, ponds and streams have a faint glow, and the insides of the some of the structures feature some stark and dramatic lighting. We&#8217;re beginning to notice subtle nuances with our dynamic lighting system as well, like the simplistic beauty of sunlight filtering through long and shadowed columns.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/klamknights1.png" rel="lightbox[23155]" title="klamknights1"><img class="aligncenter  wp-image-23158" title="klamknights1" src="http://blog.roblox.com/wp-content/uploads/2013/05/klamknights1.png" alt="" width="613" height="446" /></a>When asked about the future of this remarkable place, both users jokingly boasted that with the inclusion of dynamic lighting, the future is already here. Yet, there&#8217;s more to come.</p>
+<p>The two builders want to utilize our recently released<a href="http://blog.roblox.com/2013/05/sell-game-passes-and-gear-in-your-game-today/"> in-game purchasing API</a> so group members can buy plots of land inside their server, in real time. They want to continue to explore the possibilities of dynamic lighting. They want their group to grow, and for other projects to take off (for example, members of the group recently released KlamBall, a sports game). &#8220;We want to do big things that most people probably wouldn&#8217;t expect,&#8221; they tell me.</p>
+<p>&#8220;We&#8217;re planning new and even more innovative places, and a wider range of ways for KlamKnights to interact with one another,&#8221; says klamman. &#8220;We want to make our group bigger and even more innovative than ever before.&#8221;</p>
+<p>Oh, and if aaronstone4real is reading this? I have to say, you&#8217;ve got <em>impeccable style</em>.</p>
+<div id="attachment_23159" class="wp-caption aligncenter" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/coolduds.png" rel="lightbox[23155]" title="coolduds"><img class="wp-image-23159" title="coolduds" src="http://blog.roblox.com/wp-content/uploads/2013/05/coolduds.png" alt="" width="614" height="389" /></a><p class="wp-caption-text">Yes, we were dressed nearly identically. No, it wasn&#39;t planned.</p></div>
+<p style="text-align: left;">
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/spotlight-aaronstone4real-klammans-klamknights-city/feed/</wfw:commentRss>
+		<slash:comments>54</slash:comments>
+		</item>
+		<item>
+		<title>Weekly ROBLOX Roundup: May 12th, 2013</title>
+		<link>http://blog.roblox.com/2013/05/weekly-roblox-roundup-may-12th-2013/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=weekly-roblox-roundup-may-12th-2013</link>
+		<comments>http://blog.roblox.com/2013/05/weekly-roblox-roundup-may-12th-2013/#comments</comments>
+		<pubDate>Sun, 12 May 2013 22:00:04 +0000</pubDate>
+		<dc:creator>Andrew Haak</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Weekly ROBLOX Roundup]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=23070</guid>
+		<description><![CDATA[Every week, we’re busy telling the stories behind our platform, our technology and our place in the gaming and technology industries. For those of you who catch up with ROBLOX over the weekend, the Weekly ROBLOX Roundup collects the best &#8230; <a href="http://blog.roblox.com/2013/05/weekly-roblox-roundup-may-12th-2013/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2013/01/Weekly-ROBLOX-Roundup-V2.jpg" rel="lightbox[23070]" title="Weekly ROBLOX Roundup Logo, V2"><img class="alignright" title="Weekly ROBLOX Roundup Logo, V2" src="http://blog.roblox.com/wp-content/uploads/2013/01/Weekly-ROBLOX-Roundup-V2.jpg" alt="Weekly ROBLOX Roundup Logo, V2" width="326" height="132" /></a>Every week, we’re busy telling the stories behind our platform, our technology and our place in the gaming and technology industries. For those of you who catch up with ROBLOX over the weekend, the Weekly ROBLOX Roundup collects the best stuff to hit our various avenues of publication in the last week. This time: a whole bunch of <strong>dynamic lighting coverage</strong>, a day in the <strong>life of the Content Team</strong>, the development of <strong>Strobe</strong> (one of ROBLOX&#8217;s hippest games), a game-design showdown between competing FPS developers <strong>litozinnamon and Spookyfox</strong>, free gear bundled with ROBLOX cards for May, <strong>The Old Town</strong> by Aonux, and other bits and pieces. Enjoy.<span id="more-23070"></span></p>
+<hr size="1" />
+<h1>Seven-day Blog Recap</h1>
+<h2>Dynamic lighting has arrived (and is quickly changing the look of ROBLOX)!</h2>
+<p>This week&#8217;s top story, by a long shot, was the official release of dynamic lighting. That&#8217;s not a surprise; dynamic lighting is a feature you&#8217;ve been requesting for years and we&#8217;ve been prototyping and developing for several months. Our announcement provides a <strong><a title="Lights On: Dynamic Lighting and Shadows are Here" href="http://blog.roblox.com/2013/05/lights-on-dynamic-lighting-and-shadows-are-here/">detailed guide to enabling and implementing dynamic lighting</a></strong> in your ROBLOX place, so it&#8217;s worth taking a few minutes to learn the steps. The payoff is huge &#8212; in just the first 24 hours of dynamic lighting&#8217;s official existence, <strong><a title="A Journey Through Day One of Dynamic Lighting" href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/">many cunning ROBLOX builders harnessed the feature</a></strong> to breathe new life, style and dynamics into their games and places. Keep up the great work and don&#8217;t hesitate to share your dynamic lighting creation with us and others &#8212; here or via <a href="http://www.twitter.com/roblox" target="_blank">ROBLOX on Twitter</a>.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Dynamic-Lighting-Explorer1.jpg" rel="lightbox[23070]" title="Dynamic-Lighting-Explorer"><img class="alignnone  wp-image-23036" title="Dynamic-Lighting-Explorer" src="http://blog.roblox.com/wp-content/uploads/2013/05/Dynamic-Lighting-Explorer1.jpg" alt="" width="614" height="363" /></a></p>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/KipDan.png" rel="lightbox[23070]" title="KipDan"><img class="alignright size-medium wp-image-22925" style="margin-bottom: 12px;" title="KipDan" src="http://blog.roblox.com/wp-content/uploads/2013/05/KipDan-300x200.png" alt="" width="300" height="200" /></a>A day in the life of the ROBLOX Content Team</h2>
+<p>In the second edition of our &#8220;day in the life&#8221; series, Alan followed members of the ROBLOX Content Team &#8212; you know, the group responsible for creating internally developed games, inventing and scripting gear, working on ROBLOX&#8217;s back end, and much more &#8212; to find out how a typical day on the job looks. <strong><a title="A Day in the Life of the ROBLOX Content Team" href="http://blog.roblox.com/2013/05/a-day-in-the-life-of-the-roblox-content-team-2/" target="_blank">Read through the article for insight</a></strong> on the importance of communication, the variety of projects tackled, the challenges that come with the territory, and more. Plus, you&#8217;ll get to see a few photos of this good-looking bunch.</p>
+<h2>Top first-person-shooter developers talk game design</h2>
+<p>In our third edition of Crossfire, we had two of ROBLOX&#8217;s most seasoned FPS developers sit down and talk about why their game is the way it is. Litozinnamon and Spookyfox, builders of Call of ROBLOXia 5 and Authority, respectively, <strong><a title="Crossfire: Litozinnamon and Spookyfox Talk FPS Development" href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/">discuss such topics as the possibilities of dynamic lighting, what features and techniques keep players coming back, and their favorite parts of one another&#8217;s games</a></strong>. As with every Crossfire article so far, it&#8217;s an in-depth conversation packed with information that should be useful to every ROBLOX game developer.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/logo.png" rel="lightbox[23070]" title="Strobe Logo"><img class="wp-image-22828 alignnone" title="Strobe Logo" src="http://blog.roblox.com/wp-content/uploads/2013/05/logo.png" alt="Strobe Logo" width="614" height="345" /></a></p>
+<h2><span style="color: #000000; font-weight: bold;"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Fundroid-Image.jpg" rel="lightbox[23070]" title="Fundroid"><img class="size-medium wp-image-22981 alignleft" title="Fundroid" src="http://blog.roblox.com/wp-content/uploads/2013/05/Fundroid-Image-300x147.jpg" alt="Fundroid" width="300" height="147" /></a>Have you played Strobe?</span></h2>
+<p>If not, you should. It&#8217;s one of the fastest, most stylish ROBLOX shooters on the market. We got a few of the builders behind the project to sit down with us for a conversation about the design and development of the game, which <strong><a title="Members of Team Rudimentality Talk Strobe Game Development" href="http://blog.roblox.com/2013/05/members-of-team-rudimentality-talk-strobe-game-development/">you can read in full by checking out our report</a></strong>.</p>
+<h2>Robot-themed hats bundled with ROBLOX cards in May</h2>
+<p>As is the case every month, we recently swapped in a new set of hats that you can only obtain by redeeming ROBLOX cards from specific retailers. This time, they&#8217;re robot-themed; <strong><a title="Get Robot-themed Hats for Redeeming ROBLOX Cards in May" href="http://blog.roblox.com/2013/05/get-robot-themed-hats-for-redeeming-roblox-cards-in-may/">you can see a complete list in this blog post</a></strong>.</p>
+<hr size="1" />
+<h1>You should see this ROBLOX place</h1>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/The-Old-Town-by-Aonux.jpg" rel="lightbox[23070]" title="The Old Town by Aonux"><img class="wp-image-23104 alignnone" title="The Old Town by Aonux" src="http://blog.roblox.com/wp-content/uploads/2013/05/The-Old-Town-by-Aonux.jpg" alt="The Old Town by Aonux" width="614" height="295" /></a></p>
+<p>In a move surprising to absolutely no one, this week&#8217;s featured place is a dynamic lighting showcase! What I like about <strong><a href="http://www.roblox.com/The-Old-Town-v0-8-5-DYNAMIC-LIGHTING-TEST-place?id=113299441" target="_blank">The Old Town</a></strong> by <a id="ctl00_cphRoblox_CreatorHyperLink" href="http://www.roblox.com/User.aspx?ID=9371048" target="_blank">Aonux</a> is how it demonstrates the flexibility of dynamic lighting and shadows: the outside environment features the ambient lighting of an evening sky, while the insides of houses are shrouded and shadows and dimly lit by candles. Not only is it well built, it makes effective, tasteful use of a hot new feature. Well done, Aonux. You deserve some place visits.</p>
+<hr size="1" />
+<h1>Bits</h1>
+<ul>
+<li> We&#8217;ve received more than 150 entries to the <a title="The ROBLOX Film Festival Is Now Accepting Submissions!" href="http://blog.roblox.com/2013/05/the-roblox-film-festival-is-now-accepting-submissions/" target="_blank">ROBLOX Film Festival</a>. You&#8217;ve got until June 2nd at 11:59 p.m. PT to submit your film for a BLOXY Award!</li>
+<li>ROBLOX will be present at <a href="http://bloxcon.roblox.com/makerfaire" target="_blank">Maker Faire Bay Area 2013</a> next weekend (May 18th and 19th). Stop by booth 338 in the Expo Hall to hang out with ROBLOX admins and join us in playing and building!</li>
+<li>RoGo Magazine recently released its <a href="http://www.rogomagazine.com/previous-issues/previous-issues-3/issue-18" target="_blank">18th issue</a>, covering a bunch of recent ROBLOX features, games and gear.</li>
+</ul>
+<h2>Find us on social media:</h2>
+<p style="text-align: center;"><a href="http://www.facebook.com/roblox"><img style="margin-right: 10px;" title="facebook_logo" src="http://blog.roblox.com/wp-content/uploads/2011/09/f_logo1.jpg" alt="Facebook Logo" width="100" height="100" /></a>   <a href="http://www.twitter.com/roblox"><img style="margin-right: 10px;" title="Twitter Icon" src="http://blog.roblox.com/wp-content/uploads/2013/02/twitter-bird-white-on-blue.png" alt="Twitter Icon" width="100" height="100" /></a>  <a href="http://www.youtube.com/roblox"><img style="margin-right: 10px;" title="YouTube Icon" src="http://blog.roblox.com/wp-content/uploads/2013/02/YouTube-Icon.png" alt="YouTube Icon" width="100" height="100" /></a>  <a href="http://google.com/+roblox"><img title="Google Plus Icon" src="http://blog.roblox.com/wp-content/uploads/2013/02/GooglePlus-256-Gloss-Red.png" alt="Google Plus Icon" width="100" height="100" /></a></p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/weekly-roblox-roundup-may-12th-2013/feed/</wfw:commentRss>
+		<slash:comments>34</slash:comments>
+		</item>
+		<item>
+		<title>Crossfire: Litozinnamon and Spookyfox Talk FPS Development</title>
+		<link>http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=crossfire-litozinnamon-and-spookyfox-talk-fps-development</link>
+		<comments>http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/#comments</comments>
+		<pubDate>Sat, 11 May 2013 20:00:41 +0000</pubDate>
+		<dc:creator>Alan Fackler</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Crossfire]]></category>
+		<category><![CDATA[game design]]></category>
+		<category><![CDATA[game development]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=23015</guid>
+		<description><![CDATA[Creativity and sharing are two qualities that fuel ROBLOX, and it’s in that spirit that we created Crossfire, a series where we chat with ROBLOX game developers about their game design choices. For this outing, we interviewed users litozinnamon and &#8230; <a href="http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/CloneOzzyCrossFire1.png" rel="lightbox[23015]" title="CloneOzzyCrossFire1"><img class="alignright  wp-image-23019" title="CloneOzzyCrossFire1" src="http://blog.roblox.com/wp-content/uploads/2013/05/CloneOzzyCrossFire1.png" alt="" width="291" height="197" /></a>Creativity and sharing are two qualities that fuel ROBLOX, and it’s in that spirit that we created Crossfire, a series where we chat with ROBLOX game developers about their game design choices. For this outing, we interviewed users <a href="http://www.roblox.com/User.aspx?ID=5725475">litozinnamon</a> and <a href="http://www.roblox.com/User.aspx?ID=9141983">Spookyfox</a> to compare and contrast design decisions made in their games: <a href="http://www.roblox.com/Call-of-Robloxia-5-Roblox-At-War-place?id=19549795">Call of ROBLOXia 5: ROBLOX at War</a>, and <a href="http://www.roblox.com/Authority-v0-47-INTERVENTION-Fixes-place?id=78228557">Authority</a>, respectively. Both are massively popular first person shooters on ROBLOX, so we jumped at the chance to discuss game design, dynamic lighting, and more with the two developers.<span id="more-23015"></span></p>
+<p><em>ROBLOX: Thank you guys for doing this. We were digging around and noticed that Authority has a version of the game that includes dynamic lighting. Is Call of ROBLOXia planning on utilizing our new lighting system?</em></p>
+<p><strong>litozinnamon</strong>: I plan on utilizing the shadows, making dark places on maps where people could snipe from. Muzzle flashes are also an obvious thing to include. Flash grenades will look way different. Imagine what a night time battle would be like in Call of ROBLOXia. That would be interesting to watch. A ton of night time battles took place in World War 2.</p>
+<p><strong>Spookyfox</strong>: We&#8217;ve started to mess with it, but we didn&#8217;t go too deep because we didn&#8217;t know when dynamic lighting was going to release. We&#8217;re really excited to see that it&#8217;s out, and will be adding effects to Authority very soon.</p>
+<p style="text-align: center;"><iframe src="http://www.youtube.com/embed/m8gFKThF7BM?rel=0" frameborder="0" width="530" height="350" allowfullscreen></iframe></p>
+<p><em>ROBLOX: What kind of time investment did you guys put into each of your games?</em></p>
+<p><strong>litozinnamon</strong>: That&#8217;s a tough question. I started building it in 2010, but I wasn&#8217;t really focused on any one particular thing. I put a bunch of free gun models in it in the beginning. At that time, I was studying World War 2 in my history class, and found it fascinating. Of all the Call of Duty games, World at War was the best one in my opinion. Since then, I&#8217;ve spent two to three hours a day <em>for three years. </em></p>
+<p><em>ROBLOX: That&#8217;s many more hours than it took to build the actual Call of Duty. What about you Spookyfox?</em></p>
+<p><strong>Spookyfox</strong>: When I first started, the game took a lot of time and a lot of updates. People are always stoked more about major updates to the game than the game itself. So that&#8217;s what we began to focus on. Big, substantial updates. We&#8217;ve got a lot planned too: iron sights, new game modes, bigger maps, lighting effects. We&#8217;ve got a lot of plans for the future.</p>
+</div>
+</div>
+<p><em>ROBLOX: You&#8217;re both expert level ROBLOX developers. If you were in charge of ROBLOX, what one thing would you add or change to make it a better platform for game developers?</em></p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/corauthority.png" rel="lightbox[23015]" title="corauthority"><img class="aligncenter  wp-image-23021" title="corauthority" src="http://blog.roblox.com/wp-content/uploads/2013/05/corauthority.png" alt="" width="614" height="553" /></a><strong>litozinnamon</strong>: I would add ROBLOX Studio in multiplayer just to be able to see the explorer and de-bug it. I think it&#8217;d be way easier to debug scripts that way. I&#8217;d also add data persistence in all the test servers. A lot of my menu items eventually break when I test offline because there&#8217;s no data persistence.</p>
+<p><strong>Spookyfox</strong>: I would add more types of meshes in order to make guns with lots of parts stop your game from lagging. I&#8217;m always trying to find ways to reduce lag by making games out of as few parts as possible.</p>
+<p><em>ROBLOX: Is lag a problem for you too, litozinnamon? </em></p>
+<p><em></em><strong>litozinnamon: </strong>Absolutely. I have to think about lag every time I make an update. When my partner makes the guns and sends them to me, they&#8217;re typically 50-60 parts. I have to work through each model and delete unnecessary details. It&#8217;s tedious, but it stops lag from happening.</p>
+<p><em>ROBLOX: Animating a weapon with 50-60 parts is causing you lag? Hm. We&#8217;re going to do something about that. Here&#8217;s a gameplay design question: both of your games have a great deal of unlockable stuff that you earn as you play the game. What&#8217;s your take on creating unlockable weapons and gear?</em></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p><strong>litozinnamon</strong>: When I started designing Call of ROBLOXia I didn&#8217;t have unlockables in mind. I just didn&#8217;t have the high-level scripting know-how I do now. Now, I see so many possibilities with my new ranking system. I also want to add attachments to each gun, which is something my partner has been working on. He&#8217;s going to add different types of attachments, like scopes, bayonets, and grenade launchers. Each of these will be unlocked based on the amount of KOs a player is able to get.</p>
+<div id="attachment_23071" class="wp-caption aligncenter" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/corlighting.png" rel="lightbox[23015]" title="corlighting"><img class="wp-image-23071" title="corlighting" src="http://blog.roblox.com/wp-content/uploads/2013/05/corlighting.png" alt="" width="614" height="332" /></a><p class="wp-caption-text">Litozinnamon is in the early stages of adding Dynamic Lighting to Call of ROBLOXia 5</p></div>
+<p style="text-align: left;"><strong>Spookyfox</strong>: I think unlockables make players come back, which is important. As a developer, you should reward those who invest time and continue to play your game. I made it so that the lower level guns are more versatile and generally easier to use. High level guns serve a very specific purpose in my game. That way it&#8217;s rewarding, but not needed to enjoy the game itself.</p>
+</div>
+<p><em>ROBLOX: Would you say that adding unlockable weapons caused more people to return to your game?</em></p>
+</div>
+<p><strong>Spookyfox</strong>: When Authority first came out, all the guns were unlocked. There was a massive backlash when we added the unlock system. People didn&#8217;t like it at first. Think about it, all these users were using these massive high level guns with attachments and camos, and all of a sudden they couldn&#8217;t use them anymore. It took them awhile to understand that we were trying to say. The message wasn&#8217;t, &#8220;hey, we&#8217;re taking these from you.&#8221; It was, &#8220;hey, you can earn this weapon back. You&#8217;ve just got to keep playing.&#8221;</p>
+</div>
+</div>
+<p><em>Was that the least popular update you&#8217;ve ever made?</em></p>
+</div>
+<p><strong>Spookyfox</strong>: There was a pretty huge backlash, yeah. But the level system is a huge part of Authority now. In the end, it was one of the most important changes we made.</p>
+<div id="attachment_23139" class="wp-caption aligncenter" style="width: 623px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/authority.png" rel="lightbox[23015]" title="authority"><img class="wp-image-23139" title="authority" src="http://blog.roblox.com/wp-content/uploads/2013/05/authority.png" alt="" width="613" height="460" /></a><p class="wp-caption-text">Freeze!</p></div>
+<p style="text-align: center;"><em>What&#8217;s the least popular update you ever made, litozinnamon?</em></p>
+</div>
+<p><strong>litozinnamon</strong>: I had two really big updates that caused a lot of controversy. The first was when I implemented raycasting for bullet simulation. That made the hit detection very different than it was originally, and the feel of the game kind of changed. I got a lot of criticism from the community, who started to say that the hit detection got worst, which was simply not the case. I could hit way more things, and a lot faster, by using raycasting. Everyone came around eventually, of course.</p>
+<p>There was a lot of controversy over my updated first-person view as well. Now, the arms follow your plane of site, in order to shoot more accurately. A lot of people thought it wasn&#8217;t a good look, and that it would cause more lag on top of that. This new perspective also forced players to aim through the crosshairs on their gun. It took a bit, but everyone eventually got used to these changes.</p>
+<p><em>ROBLOX: As place and game builders, you have to believe in your vision, despite the criticism. As developers here at ROBLOX, we put out unpopular releases that require a short term adjustment period. But you just got to stay the course, and believe in what you&#8217;re doing in the long term.</em></p>
+<p><strong>litozinnamon</strong>: Right. Totally.</p>
+<p><em>ROBLOX: Call of ROBLOXia is clearly somewhat inspired by Call of Duty. Are the names the only similarities, or did you try to capture the play style as well?</em></p>
+<p><strong>litozinnamon</strong>: I borrowed a few things. My game has over 140 weapons, a lot of which were from World War 1, and were in Call of Duty: World at War. I also borrowed some of the UI and HUD elements. I&#8217;m really pleased with the design of my HUD.</p>
+<p><em>ROBLOX: What games do you borrow inspiration from Spookyfox?</em></p>
+<p><strong>Spookyfox</strong>: No game comes close to the smoothness of the first person experience in the Battlefield games. Walking around and aiming feels organic and responsive, and I try to emulate that feeling in Authority.</p>
+<p><em>ROBLOX: Litozinnamon, your game has close to 20 million plays. Call of Duty was built with millions of dollars and a huge team of programmers. You&#8217;ve built this game on your own, and it&#8217;s gained an insane amount of traction.</em></p>
+</div>
+<p><strong>litozinnamon</strong>: It&#8217;s pretty amazing, and I really didn&#8217;t expect that to happen. Over time I started to see the place visits grow, and it&#8217;s really amazing what my team and I were able to accomplish. [Laughs] Definitely something I&#8217;ll be putting on my college application.</p>
+</div>
+<p><em>ROBLOX: Spookyfox, your game is much newer, and already you&#8217;ve got, what, close to a million plays? What&#8217;s your strategy for making your game popular?</em></p>
+</div>
+<p><strong>Spookyfox</strong>: We&#8217;re at just over 950,000 plays. I think releasing major updates is what gets people excited to replay your game. Like when I added dynamic movement. That update caused humanoids to behave much more realistically. We&#8217;re also always trying to add new weapons and upgrades to keep people playing.</p>
+</div>
+</div>
+</div>
+<p><em>ROBLOX: We got a chance to play your Call of ROBLOXia Zombies mod&#8211;we&#8217;re fans of the zombies mode in the Call of Duty games. What was really amazing to us, is how much it felt like the actual map. The escalating difficulty, amounts of zombies, focus on rebuilding&#8211;it was all there.</em></p>
+<div id="attachment_23022" class="wp-caption aligncenter" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/icecastle.png" rel="lightbox[23015]" title="Crossfire: Litozinnamon and Spookyfox Talk FPS Development "><img class="wp-image-23022" src="http://blog.roblox.com/wp-content/uploads/2013/05/icecastle.png" alt="" width="614" height="339" /></a><p class="wp-caption-text">Call of ROBLOXia 5: The Zombies is just as crazy and frantic as the actual title</p></div>
+<p style="text-align: left;"><strong>litozinnamon</strong>: Yeah. The really crazy thing is I don&#8217;t own any consoles, so I never actually played the game. I started by watching videos on YouTube to get a feel for how the zombie mod is played. Like in Call of ROBLOXia, I borrowed GUI elements from the actual game as well. The zombies were interesting to program. They know who to chase in differing elevations, so they learn to follow players up and down stairs as well.</p>
+<p><em>ROBLOX: We&#8217;ve been making it a habit to close these interviews by asking this: What&#8217;s your favorite part of eachother&#8217;s game?</em></p>
+<p><strong>Spookyfox</strong>: The gameplay in Call of ROBLOXia is extremely smooth. It&#8217;s also awesome that there are so many guns to experiment with. People take it for granted, but it&#8217;s extremely difficult to make guns feel like they&#8217;re shooting realistically. When you shoot the guns in Call of ROBLOXia, you get a very satisfying feeling.</p>
+<p><strong>litozinnamon</strong>: Authority is just clean, through and through. The custom reloading animation and the movement in general is very tight and easy to control. I also really like the way the characters pull weapons out&#8211;I&#8217;ve found that I like to swap out to my pistol instead of reloading. It&#8217;s a very smooth experience.</p>
+<div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/crossfire-litozinnamon-and-spookyfox-talk-fps-development/feed/</wfw:commentRss>
+		<slash:comments>142</slash:comments>
+		</item>
+		<item>
+		<title>A Journey Through Day One of Dynamic Lighting</title>
+		<link>http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=a-journey-through-day-one-of-dynamic-lighting</link>
+		<comments>http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/#comments</comments>
+		<pubDate>Fri, 10 May 2013 18:48:28 +0000</pubDate>
+		<dc:creator>Alan Fackler</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[dynamic lighting]]></category>
+		<category><![CDATA[game development]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=23051</guid>
+		<description><![CDATA[This morning, I woke up, ate breakfast, then stepped into a ROBLOX that was different than it was yesterday. Alas, the release of dynamic lighting lead to a sudden surge of creative thoughts and ideas all throughout ROBLOX&#8211;and within less &#8230; <a href="http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p>This morning, I woke up, ate breakfast, then stepped into a ROBLOX that was different than it was yesterday. Alas, the release of dynamic lighting lead to a sudden surge of creative thoughts and ideas all throughout ROBLOX&#8211;and within less than 24 hours of the release, no less! Lights and shadows are everywhere. It&#8217;s like seeing ROBLOX through a new set of eyes. I decided to take a look around our dynamically lit platform and document my journey. Check out some of the places and things I saw.</p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/dynamiclightingwithoutglow.png" rel="lightbox[23051]" title="dynamiclightingwithoutglow"><img class="wp-image-23053 aligncenter" style="margin-bottom: 12px;" title="dynamiclightingwithoutglow" src="http://blog.roblox.com/wp-content/uploads/2013/05/dynamiclightingwithoutglow.png" alt="" width="491" height="182" /><span id="more-23051"></span></a></p>
+<h2 style="text-align: left;"><a href="http://www.roblox.com/XZENI-Mountains-Battlefield-V-1-55-place?id=487790">XZENI Mountains Battlefield V </a>by vv45689</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/xzeni.png" rel="lightbox[23051]" title="xzeni"><img class="wp-image-23054 alignnone" style="margin-bottom: 12px;" title="xzeni" src="http://blog.roblox.com/wp-content/uploads/2013/05/xzeni.png" alt="" width="614" height="292" /></a></h2>
+<h2><a href="http://www.roblox.com/Dynamic-Castle-place?id=115324493">Dynamic Castle!</a> by Himelanthony10 (castle originally built by <a href="http://www.roblox.com/User.aspx?ID=1648925" target="_blank">ZeroVelocity</a>)</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/DynamicCastle1.png" rel="lightbox[23051]" title="DynamicCastle"><img class="wp-image-23056 alignnone" style="margin-bottom: 12px;" title="DynamicCastle" src="http://blog.roblox.com/wp-content/uploads/2013/05/DynamicCastle1.png" alt="" width="614" height="367" /></a></h2>
+<h2><a href="http://www.roblox.com/Autumn-Town-place?id=99661177">Autumn Town </a>by EBR</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/AutumnPlace1.png" rel="lightbox[23051]" title="AutumnPlace"><img class="wp-image-23058 alignnone" style="margin-bottom: 12px;" title="AutumnPlace" src="http://blog.roblox.com/wp-content/uploads/2013/05/AutumnPlace1.png" alt="" width="614" height="285" /></a></h2>
+<h2><a href="http://www.roblox.com/Everlast-place?id=111157393">Everlast </a>by DarkGenex</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/everlast.png" rel="lightbox[23051]" title="everlast"><img class="wp-image-23059 alignnone" style="margin-bottom: 12px;" title="everlast" src="http://blog.roblox.com/wp-content/uploads/2013/05/everlast.png" alt="" width="613" height="337" /></a></h2>
+<h2><a href="http://www.roblox.com/%E5%B7%AB%E5%A5%B3%E7%A5%9E%E7%A4%BE-place?id=1940901">Miko Shrine</a> by ninjabart122</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/dojo.png" rel="lightbox[23051]" title="dojo"><img class="wp-image-23061 alignnone" style="margin-bottom: 12px;" title="dojo" src="http://blog.roblox.com/wp-content/uploads/2013/05/dojo.png" alt="" width="614" height="252" /></a></h2>
+<h2><a href="http://www.roblox.com/The-Stalker-V2-43-DYNAMIC-LIGHTING-place?id=22865026">The Stalker </a>by CloneTrooper1019</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/TheStalker.png" rel="lightbox[23051]" title="TheStalker"><img class="wp-image-23062 alignnone" style="margin-bottom: 12px;" title="TheStalker" src="http://blog.roblox.com/wp-content/uploads/2013/05/TheStalker.png" alt="" width="614" height="351" /></a></h2>
+<h2><a href="http://www.roblox.com/Tunnels-of-Baratka-Beta-Dynamic-Lighting-place?id=99754620">Tunnels of Baratka</a> by M0RGOTH</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/TunnelsofBaratka.png" rel="lightbox[23051]" title="TunnelsofBaratka"><img class="wp-image-23063 alignnone" style="margin-bottom: 12px;" title="TunnelsofBaratka" src="http://blog.roblox.com/wp-content/uploads/2013/05/TunnelsofBaratka.png" alt="" width="614" height="355" /></a></h2>
+<h2><a href="http://www.roblox.com/Zeta-wip-place?id=110808374">Zeta </a>by Darwin12</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Zeta.png" rel="lightbox[23051]" title="Zeta"><img class="wp-image-23064 alignnone" style="margin-bottom: 12px;" title="Zeta" src="http://blog.roblox.com/wp-content/uploads/2013/05/Zeta.png" alt="" width="614" height="459" /></a></h2>
+<h2><a href="http://www.roblox.com/09MAY13-Strobe-Work-in-Progress-place?id=75503073">Strobe </a>by Redditor</h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Strobe.png" rel="lightbox[23051]" title="Strobe"><img class="wp-image-23068 alignnone" style="margin-bottom: 12px;" title="Strobe" src="http://blog.roblox.com/wp-content/uploads/2013/05/Strobe.png" alt="" width="613" height="326" /></a></h2>
+<h2><a href="http://www.roblox.com/Zombiesdale-place?id=64434755">Zombiesdale</a> by um3k <a href="http://blog.roblox.com/wp-content/uploads/2013/05/Zombiesdale.png" rel="lightbox[23051]" title="Zombiesdale"><img class="wp-image-23080 alignnone" style="margin-bottom: 12px;" title="Zombiesdale" src="http://blog.roblox.com/wp-content/uploads/2013/05/Zombiesdale.png" alt="" width="613" height="400" /></a><strong></strong></h2>
+<h2><strong>Cheeeeeeeese(its)! </strong></h2>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/cheese.png" rel="lightbox[23051]" title="cheese"><img class="wp-image-23100 alignnone" style="margin-bottom: 12px;" title="cheese" src="http://blog.roblox.com/wp-content/uploads/2013/05/cheese.png" alt="" width="614" height="330" /></a></p>
+<p>That was my journey through ROBLOX the day after dynamic lighting was released. I can only imagine what this trip will look like in a month. Or in a year. And I can&#8217;t wait to find out.</p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/a-journey-through-day-one-of-dynamic-lighting/feed/</wfw:commentRss>
+		<slash:comments>123</slash:comments>
+		</item>
+		<item>
+		<title>Lights On: Dynamic Lighting and Shadows are Here</title>
+		<link>http://blog.roblox.com/2013/05/lights-on-dynamic-lighting-and-shadows-are-here/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=lights-on-dynamic-lighting-and-shadows-are-here</link>
+		<comments>http://blog.roblox.com/2013/05/lights-on-dynamic-lighting-and-shadows-are-here/#comments</comments>
+		<pubDate>Thu, 09 May 2013 18:59:10 +0000</pubDate>
+		<dc:creator>Arseny Kapoulkine</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[dynamic lighting]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=22958</guid>
+		<description><![CDATA[No more previews, contests, or prototype videos. Today, we officially flipped the switch on dynamic lighting&#8211;and we can&#8217;t wait to see what our builders do with it. Dynamic lighting is a smart voxel solution that not only lets builders control &#8230; <a href="http://blog.roblox.com/2013/05/lights-on-dynamic-lighting-and-shadows-are-here/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><em>No more previews, contests, or prototype videos. Today, we officially flipped the switch on dynamic lighting&#8211;and we can&#8217;t wait to see what our builders do with it. Dynamic lighting is a smart voxel solution that not only lets builders control the ambient light and resulting shadows in the worlds they create, but place customizable light sources for aesthetic and gameplay purposes. Torches, flashlights, lamps&#8211;the future is a bright one. </em></p>
+<p><em><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Dynamic-Lighting-Explorer.jpg" rel="lightbox[22958]" title="Dynamic-Lighting-Explorer"><img class="aligncenter  wp-image-23017" title="Dynamic-Lighting-Explorer" src="http://blog.roblox.com/wp-content/uploads/2013/05/Dynamic-Lighting-Explorer.jpg" alt="" width="614" height="369" /><span id="more-22958"></span></a></em></p>
+<p><em>We&#8217;ve covered the development and testing of this massive undertaking in <a href="http://blog.roblox.com/?s=%22dynamic+lighting%22+&amp;submit=Search">several blog articles</a>, so with the actual release we decided to walk you through the impact of dynamic lighting, and the new, dynamically lit ROBLOX. To do this, we tapped Client Engineer Arseny Kapoulkine, who was a pivotal cog in this project, and asked him, &#8220;what now?&#8221; He explains:</em></p>
+<p>Welcome to the new, dynamically lit ROBLOX. We imagine, based on the curious and excited feedback we&#8217;ve received on the forums and on the blog, that you&#8217;ve got some questions. With this article, I&#8217;ll walk you through the basics of implementing lights in a new or existing place or game. Before we get into that, allow me to officially answer two of the most-asked questions about dynamic lighting.</p>
+<h2><em>Now that the lights are on, are my indoor places going to go dark? </em></h2>
+<p>With this release, <em><strong>none of your existing places or creations on ROBLOX will change at all</strong>, unless you choose to change them </em>(which we encourage you to do)<em>.</em> To enable lighting in one of your current places, open the place in ROBLOX Studio, and click on &#8220;Lighting&#8221; in the explorer pane. Check the &#8220;Global Shadows&#8221; box to gain access to new variables that we&#8217;ll discuss later in the article.</p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/lsshot1.png" rel="lightbox[22958]" title="lsshot1"><img class="aligncenter  wp-image-22961" style="border: 1px solid #cccccc;" title="lsshot1" src="http://blog.roblox.com/wp-content/uploads/2013/05/lsshot1.png" alt="" width="614" height="363" /></a></p>
+<p>Soon, any new place that you create in ROBLOX will have realistic shadows enabled by default. For now, these settings only auto-apply when you create a new project within Studio (as opposed to the “Build New” button on Roblox.com&#8217;s Build page). We’re working on a fix for this now.</p>
+<h2><em>Will my computer be able to handle dynamic lighting?</em></h2>
+<p>One of the most important aspects of developing ROBLOX&#8217;s dynamic lighting system was scaling it to all the hardware we currently support. 95% of computers should be able to handle the inclusion of lights with no problem whatsoever. Though dynamic lighting is supported across platform (Mac &amp; PC), we&#8217;re currently working on our implementation of OpenGL ES, which will allow us to enable dynamic lighting on ROBLOX Mobile without a serious performance drop.</p>
+<p>Now that we&#8217;ve got that out of the way, let&#8217;s talk about experimenting with dynamic lighting.</p>
+<h2><strong>Turning the Lights Off </strong><em><br />
+</em></h2>
+<p><em></em>This is actually a good place to start, as a completely dark place drastically changes once you start adding lights. There are two components to dynamic lighting: lighting, and shadows. Before we get to lights, let&#8217;s talk about how shadows will be different, and how to completely darken your virtual world.</p>
+<p>Shadows are controlled by three parameters in our new lighting service (as opposed to just the sun). There has always been an object in your Explorer window called &#8220;Lighting&#8221;&#8211;this object now has two new properties. Before we get to those, make sure the &#8220;Global Shadows&#8221; box is checked to enable both properties.</p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/globalshadows.png" rel="lightbox[22958]" title="globalshadows"><img class="aligncenter size-full wp-image-23016" style="border: 1px solid #cccccc;" title="globalshadows" src="http://blog.roblox.com/wp-content/uploads/2013/05/globalshadows.png" alt="" width="333" height="265" /></a></p>
+<p>Whereas before, &#8220;Ambient&#8221; settings let you choose the darkest color you can see in your virtual world, there&#8217;s now another component called &#8220;Outdoor Ambient.&#8221;<strong> Setting the color in &#8220;Outdoor Ambient&#8221; will choose the darkest color you can see <em>outside</em>, while setting the &#8220;Ambient&#8221; color will set the darkest colors you can see <em>inside</em>.</strong></p>
+<p>By default, &#8220;Ambient&#8221; is set to black in any new place you create. This means that the insides of caves and indoor structures will be black. The &#8220;Outdoor Ambient&#8221; parameter will be middle-gray by default. These default settings will provide you with the most realistic shading system upfront, though they can be tweaked to any color you&#8217;d like. Here&#8217;s a before-and-after look at one of our test places. Default settings are on the left, and on the right we&#8217;ve made the &#8220;Outdoor Ambient&#8221; color bright red.</p>
+<div id="attachment_22960" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/dynamiclightingcomparison.png" rel="lightbox[22958]" title="Dynamic Lighting Comparison"><img class="wp-image-22960" title="Dynamic Lighting Comparison" src="http://blog.roblox.com/wp-content/uploads/2013/05/dynamiclightingcomparison.png" alt="" width="614" height="231" /></a><p class="wp-caption-text">Pretty dramatic difference, right?</p></div>
+<p style="text-align: left;">There are a few additional steps you&#8217;ll need to take to fully darken your world. First, set the brightness of the sun to zero (as opposed to switching to night time&#8211;the moon still emits light, just not as much). Second, set &#8220;Ambient&#8221; and &#8220;Outdoor Ambient&#8221; colors to black.</p>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<p>Keep in mind, you don&#8217;t have to completely darken your world to leverage dynamic lighting.  Doing so will simply show you the most dramatic environmental effect. Regardless of the light coming from the sky&#8211;be it from the sun or the moon&#8211;you can still integrate dynamic lights, as described in the next section.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<h2 style="text-align: left;"><strong>Turning New Lights On </strong></h2>
+<p>We&#8217;ve provided you with two different types of lights to experiment with: point lights, which emit from one specific point in the shape of a sphere, and spotlights that take the shape of a cone. Both of these lights are now objects that you can place in Studio. To find them, click Insert &gt; Basic Objects and find either the SpotLight or PointLight objects. <strong>Each light must be parented to a part in order to work. </strong>Similar to our fire, smoke, and particle systems in general, dynamic light takes its position from the part that parents it. A great first experiment would be to take a model of a lamp (or a car, or anything that emits light really), insert the model into your world, then insert the lighting object into the model.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/pointlight.png" rel="lightbox[22958]" title="pointlight"><img class="alignright  wp-image-23041" style="border: 1px solid #cccccc;" title="pointlight" src="http://blog.roblox.com/wp-content/uploads/2013/05/pointlight.png" alt="" width="214" height="497" /></a>If you want to add lights with no objects or parts whatsoever, make the part invisible. You&#8217;ll have full control of the color, brightness and range of the lights. Point lights, for example, allow you to control the maximum distance of influence from a single light. Spotlights not only allow you to control the range of the light, but also the angle of the cone.</p>
+<h2><strong>Looking Ahead </strong></h2>
+<p><strong></strong>As with any new feature, we&#8217;ll be working to enhance our dynamic lighting system as we go along. We were awestruck by the amount of creativity and invention we received when <a href="http://blog.roblox.com/2013/05/presenting-the-winners-of-the-dynamic-lighting-video-contest/">we asked our users to create videos showing off dynamic lighting</a>. We were equally blown away by the amount of feedback we received from our builders&#8211;you deserve credit for helping to shape the foundation of our new look.</p>
+<p>Looking ahead, we want our dynamic lighting system to be able to create realistic shadows based on the angle and size of the lights, on <em>any part </em>imaginable. This is a huge undertaking that we&#8217;re currently developing. As mentioned before, we&#8217;re also working on porting this system to ROBLOX Mobile, and estimate (but don&#8217;t promise!) that we&#8217;ll have that out mid to late June. For now, builders should share feedback in the <a href="http://www.roblox.com/Forum/ShowForum.aspx?ForumID=44">I Made That Forum</a>. If you want to talk game design around dynamic lighting, check out the <a href="http://www.roblox.com/Forum/ShowForum.aspx?ForumID=40">Game Design Forum</a>. If you want to talk about specific building techniques and see how others are leveraging dynamic lighting, check out the <a href="http://www1.roblox.com/Forum/ShowForum.aspx?ForumID=39">ROBLOX Studio Forum</a>. Lastly, keep an eye out for this week&#8217;s gear, which will have a dynamic lighting theme.</p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/lights-on-dynamic-lighting-and-shadows-are-here/feed/</wfw:commentRss>
+		<slash:comments>477</slash:comments>
+		</item>
+		<item>
+		<title>Get Robot-themed Hats for Redeeming ROBLOX Cards in May</title>
+		<link>http://blog.roblox.com/2013/05/get-robot-themed-hats-for-redeeming-roblox-cards-in-may/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=get-robot-themed-hats-for-redeeming-roblox-cards-in-may</link>
+		<comments>http://blog.roblox.com/2013/05/get-robot-themed-hats-for-redeeming-roblox-cards-in-may/#comments</comments>
+		<pubDate>Wed, 08 May 2013 19:56:40 +0000</pubDate>
+		<dc:creator>Christina McGrath</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[gear]]></category>
+		<category><![CDATA[ROBLOX cards]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=22976</guid>
+		<description><![CDATA[Every month, we release a new set of gear and hats you can only obtain by redeeming ROBLOX cards from particular retailers around the world. That means when you&#8217;re turning your prized red slice of ROBLOXia into Builders Club subscriptions &#8230; <a href="http://blog.roblox.com/2013/05/get-robot-themed-hats-for-redeeming-roblox-cards-in-may/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Fundroid-Image.jpg" rel="lightbox[22976]" title="Fundroid"><img class="alignleft  wp-image-22981" style="margin-bottom: 12px;" title="Fundroid" src="http://blog.roblox.com/wp-content/uploads/2013/05/Fundroid-Image.jpg" alt="Fundroid" width="422" height="208" /></a>Every month, we release a new set of gear and hats you can only obtain by redeeming ROBLOX cards from particular retailers around the world. That means when you&#8217;re turning your prized red slice of ROBLOXia into Builders Club subscriptions or Robux, you&#8217;re snagging yourself some stylish virtual goods at no extra cost. We just swapped in a whole new selection of personality-rich robot-themed hats for May, and we&#8217;re sure at least one of these will push your buttons!<span id="more-22976"></span></p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Robot-Hats-for-May.jpg" rel="lightbox[22976]" title="Robot Hats for May"><img class="alignnone size-full wp-image-22985" title="Robot Hats for May" src="http://blog.roblox.com/wp-content/uploads/2013/05/Robot-Hats-for-May.jpg" alt="Robot Hats for May" width="614" height="100" /></a></p>
+<table>
+<tbody>
+<tr>
+<td style="padding-right: 10px;" valign="top" width="50%">
+<h2>GameStop</h2>
+<p><a id="ctl00_cphRoblox_GameStopAwards_AwardListView_ctrl0_DescriptionLink" href="https://www.roblox.com/Electrotech-item?id=114385133" target="_blank">Electrotech</a>: &#8220;He&#8217;ll repair your gadgets or you can punch him. He&#8217;s got a steel stomach though &#8212; so maybe it&#8217;s not the deal you thought it was.&#8221;<br />
+<a id="ctl00_cphRoblox_GameStopAwards_GameStop40DollarDescriptionLink" href="https://www.roblox.com/Fundroid-item?id=114552623" target="_blank">Fundroid</a>: &#8220;Obeying the iron laws&#8230; of fun!&#8221; (Body package with $40 card)</p>
+<h2>Walmart</h2>
+<p><a id="ctl00_cphRoblox_WalmartAwards_AwardListView_ctrl0_DescriptionLink" href="https://www.roblox.com/Bolt-Biter-item?id=114385254">Bolt Biter</a>: &#8220;He can smell those delicious bolts you have hidden in your car&#8230; and he wants to eat them.&#8221;<br />
+<a href="https://www.roblox.com/Zip-Zap-Zorg-item?id=114385100">Zip Zap Zorg</a>: &#8220;If you are gonna mess with the static electricity powered robot, you&#8217;re going to get the horns&#8230; .&#8221; ($25 card)</p>
+<h2>Target</h2>
+<p><a id="ctl00_cphRoblox_TargetAwards_AwardListView_ctrl0_DescriptionLink" href="https://www.roblox.com/Android-Andrew-item?id=114385173">Android Andrew</a>: &#8220;What&#8217;s Android Andrew&#8217;s favorite type of music? Heavy Metal!&#8221;</p>
+<h2>7-Eleven</h2>
+<p><a id="ctl00_cphRoblox_SevenElevenAwards_AwardListView_ctrl0_DescriptionLink" href="https://www.roblox.com/Motorman-item?id=114385002">Motorman</a>: &#8220;Motorman does not compute.&#8221;</p>
+<h2>Best Buy</h2>
+<p><a id="ctl00_cphRoblox_BestBuyAwards_AwardListView_ctrl0_DescriptionLink" href="https://www.roblox.com/Mechidroid-item?id=114385226">Mechidroid</a>: &#8220;Is he smiling or about to eat you?&#8221;</p>
+<h2>Toys R Us</h2>
+<p><a id="ctl00_cphRoblox_ToysRUsAwards_AwardListView_ctrl0_DescriptionLink" href="https://www.roblox.com/Dr-Crazybot-item?id=114384958">Dr. Crazybot</a>: &#8220;I don&#8217;t know where he went to med school, but I don&#8217;t want him getting within two feet of me with a scalpel.&#8221;</p>
+<h2>Future Shop</h2>
+<p><a id="ctl00_cphRoblox_BestBuyAwards_AwardListView_ctrl0_DescriptionLink" href="https://www.roblox.com/Mechidroid-item?id=114385226">Mechidroid</a>: &#8220;Is he smiling or about to eat you?&#8221;</td>
+<td valign="top" width="50%">
+<h2>CVS</h2>
+<p><a id="ctl00_cphRoblox_CVSAwards_AwardListView_ctrl0_DescriptionLink" href="https://www.roblox.com/Friendbot-20-700-item?id=114384774">Friendbot 20-700</a>: &#8220;His eyes light up when he sees you!&#8221;</p>
+<h2><span style="color: #000000; font-weight: bold;">Sainsbury&#8217;s</span></h2>
+<p><a id="ctl00_cphRoblox_SainsburyAwards_AwardListView_ctrl0_DescriptionLink" href="https://www.roblox.com/Radioactive-Robot-item?id=114385449">Radioactive Robot</a>: &#8220;A couple years in a chemical dumping ground would make you radioactive too.&#8221;</p>
+<h2>F.Y.E.</h2>
+<p><a id="ctl00_cphRoblox_FYEAwards_AwardListView_ctrl0_DescriptionLink" href="https://www.roblox.com/Redspybot-item?id=114385498">Redspybot</a>: &#8220;How could something so conspicuous be a spy? Beats me!&#8221;</p>
+<h2>EB Games</h2>
+<p><a id="ctl00_cphRoblox_GameStopAwards_AwardListView_ctrl0_DescriptionLink" href="https://www.roblox.com/Electrotech-item?id=114385133">Electrotech</a>: &#8220;He&#8217;ll repair your gadgets or you can punch him. He&#8217;s got a steel stomach though &#8212; so maybe it&#8217;s not the deal you thought it was.&#8221;</p>
+<h2>GAME</h2>
+<p><a id="ctl00_cphRoblox_GameUKAwards_AwardListView_ctrl0_DescriptionLink" href="https://www.roblox.com/Thoughtbot-item?id=114384893">Thoughtbot</a>: &#8220;He can read your thoughts&#8230; and he&#8217;s not sure he likes them.&#8221;</p>
+<h2>Shoppers Drug Mart</h2>
+<p><a id="ctl00_cphRoblox_ShoppersDrugMartAwards_AwardListView_ctrl0_DescriptionLink" href="https://www.roblox.com/Special-Ops-Robotrooper-item?id=114385404">Special Ops Robotrooper</a>: &#8220;He&#8217;s prepared for any mission you send his way.&#8221;</p>
+<h2>ASDA</h2>
+<p><a id="ctl00_cphRoblox_ASDAAwards_AwardListView_ctrl0_DescriptionLink" href="https://www.roblox.com/Bolt-Biter-item?id=114385254">Bolt Biter</a>: &#8220;He can smell those delicious bolts you have hidden in your car&#8230; and he wants to eat them.&#8221;</td>
+</tr>
+</tbody>
+</table>
+<hr size="1" />
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Zip-Zap-Zorg.jpg" rel="lightbox[22976]" title="Zip Zap Zorg"><img class="alignright  wp-image-22986" title="Zip Zap Zorg" src="http://blog.roblox.com/wp-content/uploads/2013/05/Zip-Zap-Zorg.jpg" alt="Zip Zap Zorg" width="315" height="275" /></a>As you can see, all of the hats listed above are only available with a ROBLOX card. If you&#8217;re into the robotic ROBLOX look, at least one of these hats is a must-have. Not only will you look great, you&#8217;ll take comfort knowing that only a select group of ROBLOX builders will ever have a robot style quite like yours.</p>
+<p>For a complete worldwide listing of stores that sell ROBLOX cards, see <a href="https://www.roblox.com/Gamecard/" target="_blank">this page</a> (and scroll down once you arrive).</p>
+<h2>How to redeem ROBLOX cards:</h2>
+<p>After purchasing a ROBLOX card, log into ROBLOX and go to <a href="http://www.roblox.com/gamecard" target="_blank">roblox.com/gamecard</a>. Scratch off the section on the back of the card that hides the secret code needed to activate your card. The code on the back of the card can only be used once so be sure not to purchase a card if the code is already exposed. Enter the code and click redeem. You’re then ready to spend your ROBLOX credits on Robux or Builders Club.</p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/get-robot-themed-hats-for-redeeming-roblox-cards-in-may/feed/</wfw:commentRss>
+		<slash:comments>52</slash:comments>
+		</item>
+		<item>
+		<title>Members of Team Rudimentality Talk Strobe Game Development</title>
+		<link>http://blog.roblox.com/2013/05/members-of-team-rudimentality-talk-strobe-game-development/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=members-of-team-rudimentality-talk-strobe-game-development</link>
+		<comments>http://blog.roblox.com/2013/05/members-of-team-rudimentality-talk-strobe-game-development/#comments</comments>
+		<pubDate>Tue, 07 May 2013 18:48:24 +0000</pubDate>
+		<dc:creator>Alan Fackler</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[game development]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=22813</guid>
+		<description><![CDATA[Sometimes we stumble across a user creation that elicits a double-take, a squint, and a what-is-that? moment. Such was the case when we first laid our eyes on Strobe, a game in early development from Team Rudimentality. Working here, I&#8217;d &#8230; <a href="http://blog.roblox.com/2013/05/members-of-team-rudimentality-talk-strobe-game-development/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/logo.png" rel="lightbox[22813]" title="logo"><img class="alignright  wp-image-22828" title="logo" src="http://blog.roblox.com/wp-content/uploads/2013/05/logo.png" alt="" width="309" height="177" /></a>Sometimes we stumble across a user creation that elicits a double-take, a squint, and a what<em>-is-that? </em>moment. Such was the case when we first laid our eyes on <a href="http://www.roblox.com/20APR13-Strobe-Work-in-Progress-place?id=75503073">Strobe</a>, a game in early development from <a href="http://www.roblox.com/Groups/group.aspx?gid=601203">Team Rudimentality</a>. Working here, I&#8217;d like to think I&#8217;ve seen my fair share of <em>different </em>looking titles. But this easily took the cake. Check out the screenshots below, but do yourself a favor and play the game to see it in motion. Strobe has &#8220;innovation&#8221; written all over it. <span id="more-22813"></span></p>
+<p>The first thing you&#8217;ll immediately notice about Strobe is the eye-popping visuals, which are sure to be even more attention-grabbing with dynamic lighting&#8211;something the team has already tinkered with (more on this later). The overall look of game reminded me of Tron. The majority of the game is coated in blacks and dark shades of gray, which is in direct contrast to the glowing dramatic yellow and blue lines that cover the maps and parts of players.</p>
+<p>The second thing you&#8217;ll notice is how fast this game is, in every respect. It&#8217;s a third-person shooter that seamlessly transitions to a first person shooter with the click of a mouse button. It&#8217;s a neat trick, and actually helps immeasurably when trying to hit targets from a distance. And don&#8217;t blink. Seriously, this is one of the faster-paced games on ROBLOX&#8211;you can zip around the map using your standard controls, and go into a full sprint using the shift key. Your health, stamina and energy are tracked by three meters on the bottom right corner of the screen. You can run out of stamina by sprinting too much, and run out of energy by shooting too much. Each of the three recharge, but at different speeds. These meters really add an interesting core element to the gameplay in Strobe.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/strobemouse1.png" rel="lightbox[22813]" title="strobemouse"><img class="wp-image-22889 alignnone" title="strobemouse" src="http://blog.roblox.com/wp-content/uploads/2013/05/strobemouse1.png" alt="" width="614" height="195" /></a></p>
+<p>The first time I experienced both an intuitive camera system and a similar sense of speed, I was playing a game called <a href="http://www.roblox.com/Top-Down-Shooter-OPENSOURCE-I-DONT-WORK-ON-THIS-place?id=89896219">Underscore</a>, which I featured on the blog a couple of months ago. The game was created by power-user <a href="http://www.roblox.com/User.aspx?ID=18737933">Nytraulics</a>, and it was also a spin off of a game called Bracket, which was being developed by another Team Rudimentality member named <a href="http://www.roblox.com/User.aspx?ID=18659509">Redditor</a>. Redditor went on to design Strobe, with some new partners from Team Rudimentality: <a href="http://www.roblox.com/User.aspx?ID=2596467">WhoBloxedWho</a> and <a href="http://www.roblox.com/User.aspx?ID=9504294">3DShooter</a>. Small world, eh?</p>
+<p>&#8220;All of us have been ROBLOX users for a long time, and now I think it&#8217;s like we&#8217;ve seen everything there is to see,&#8221; said 3DShooter. &#8220;So we decided it was time to focus on making things that are different&#8221;</p>
+<p>I got the chance to chat with the three of them via Google Hangout about the creation of Strobe, and the direction they&#8217;re steering it in the future.</p>
+<p><em>ROBLOX: What would you say was the biggest challenge developing Strobe? How did you settle on such a unique look?<br />
+</em></p>
+<p><strong>Redditor</strong>: Working around ROBLOX humanoids, specifically the head and torso. Also, handling physics for humanoids. We had to figure out a way to keep all the physics local while keeping them stable for players. These were all new problems, the rest were easily solved, as we&#8217;d formulated solutions to them in other projects.</p>
+<p><strong>WhoBloxedWho</strong>: I wanted the base of the game to feature a minimalistic, low-detail kind of look. Once we had that, we thought it&#8217;d be cool to add some really vibrant, dynamic colors that pop off the screen. The characters and selection boxes feature very high lighting, and the look turned out really unique.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/strobe2.png" rel="lightbox[22813]" title="strobe2"><img class="aligncenter  wp-image-22886" title="strobe2" src="http://blog.roblox.com/wp-content/uploads/2013/05/strobe2.png" alt="" width="614" height="165" /></a><em></em></p>
+<p><em>ROBLOX: Imagine the possibilities with dynamic lighting.</em></p>
+<p><strong>Redditor</strong>: We already have. As soon as the gametest was available, whobloxedwho and 3Dshooter jumped on it. In about an hour they already had lighting working with the bullets and on all the different checkpoints throughout the map. Bullets and check points will be the main focal points of light.<strong></strong></p>
+<p><strong>WhoBloxedWho</strong>: I also had to spend a lot of time tweaking fog and ambient light. Depending on which team you&#8217;re on (blue or yellow), the ambient light will shift toward that color. [Laughs] That was kind of a happy accident, mind you.</p>
+<p style="text-align: center;"><iframe src="http://www.youtube.com/embed/0aISXLteMb8?rel=0" frameborder="0" width="530" height="350" allowfullscreen></iframe></p>
+<p><em>ROBLOX: You&#8217;ve got a heck of a starting point with Strobe. What&#8217;s next? </em></p>
+<p><strong>Redditor</strong>: Extra game modes. None of us are huge fans of &#8220;Team Deathmatch.&#8221; We want to focus Strobe on being objective-based. In that regard, we&#8217;re developing a Capture the Flag mode, King of the Hill, and a Heist mode, which is essentially CTF with only one flag. This mode is exciting because players will have to adopt some interesting strategies. When you capture this flag, you basically become a duck. You move incredibly slowly, so your team mates have to surround and protect you. If you get taken out, it&#8217;s up to one of your team members to grab the flag and keep it moving.</p>
+<p><strong>3DShooter</strong>: We&#8217;re also sorting through maps we&#8217;ve received from the community. When we see a good one, we have to modify it to fit our game&#8217;s visual aesthetic. We&#8217;re also tinkering with the idea of small defense tools, like turrets. It&#8217;s all down the pipeline, but development is a little slow. This is a side project for all of us.</p>
+<p><strong>Redditor</strong>: I&#8217;ve also messed with the idea of &#8220;buildable guns&#8221; that have attachments that change or alter the way they&#8217;re fired. I have something there, but I don&#8217;t know if it&#8217;s right for Strobe.</p>
+<p><em>ROBLOX: We just have to ask based on your track record: are you going to finish Strobe? You guys are famously known for starting really cool titles then abandoning them for something new.</em></p>
+<div id="attachment_17876" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2012/12/underscorebattle.png" rel="lightbox[22813]" title="Bracket "><img class="wp-image-17876" title="Bracket " src="http://blog.roblox.com/wp-content/uploads/2012/12/underscorebattle.png" alt="" width="614" height="209" /></a><p class="wp-caption-text">Redditor is using the camera system and quick gameplay style from Bracket, an earlier effort</p></div>
+<p><strong>Redditor</strong>: [Laughs] We get bored really easily! Yes, yes, we&#8217;re planning on finishing Strobe, mainly because we haven&#8217;t finished anything on ROBLOX. But yeah, in the past, time restrictions would pop up. One member gets caught up in something else, another loses some free time. It&#8217;s difficult for a group of developers to stay focused. We&#8217;re proud of what we got so far, and we&#8217;re glad we got to implement the camera system from Bracket into something a little more innovative.</p>
+<p><em>ROBLOX: Guys, thanks so much for hanging out. Good luck with Strobe.</em></p>
+<p><strong>All</strong>: Thank you.</p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/members-of-team-rudimentality-talk-strobe-game-development/feed/</wfw:commentRss>
+		<slash:comments>73</slash:comments>
+		</item>
+	</channel>
+</rss>

@@ -14098,7 +14098,25 @@
       "originalUrl": "https://www.youtube.com/watch?v=w-zrNTiF3Jo",
       "published": "2015-02-14T12:54:44-08:00",
       "publishedUtc": "2015-02-14T20:54:44Z",
-      "videoDurationSeconds": 353
+      "videoDurationSeconds": 353,
+      "frameSeconds": 124.0,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=w-zrNTiF3Jo&t=124s",
+      "frameSize": [
+        1152,
+        720
+      ],
+      "role": "The Studio publish window includes the tile for creating a new place.",
+      "regions": [
+        {
+          "name": "ide-new-place",
+          "left": 319,
+          "top": 183,
+          "width": 167,
+          "height": 91,
+          "rgbaSha256": "3091e5495148b596ec71cb7d7d1bd327e644773efebc4dfb0780a9ab4b8d163c"
+        }
+      ],
+      "sha256": "4773354358b09744646acae4318e40f7c910528c371a240c8159c5fa355b2e3e"
     },
     {
       "file": "studio/publish-dialog/publish-dialog-140s.png",
@@ -14114,7 +14132,25 @@
       "originalUrl": "https://www.youtube.com/watch?v=w-zrNTiF3Jo",
       "published": "2015-02-14T12:54:44-08:00",
       "publishedUtc": "2015-02-14T20:54:44Z",
-      "videoDurationSeconds": 353
+      "videoDurationSeconds": 353,
+      "frameSeconds": 173.0,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=w-zrNTiF3Jo&t=173s",
+      "frameSize": [
+        1152,
+        720
+      ],
+      "role": "The Thumbnails tab shows the large gray placeholder above the Take Snapshot button.",
+      "regions": [
+        {
+          "name": "ide-thumbnail-placeholder",
+          "left": 486,
+          "top": 183,
+          "width": 336,
+          "height": 184,
+          "rgbaSha256": "4dc9e1ea88d222ddd0c6123cd3d36d2b67bcf0dd09153f8e3333fefd7cedb485"
+        }
+      ],
+      "sha256": "e6330ea5fac1f8b874f44a4ce5f0797215d79999c3877dcbdda25796e6ccb730"
     },
     {
       "file": "studio/publish-dialog/publish-dialog-188s.png",

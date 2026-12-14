@@ -1685,7 +1685,26 @@
     {
       "file": "spring/verified-screenshots/create/build-places-201305.png",
       "originalFile": "spring/verified-screenshots/create/build-places-201305.png",
-      "role": "Build, My Places, showing a Build New menu, sort and active filters, Edit and Build controls, and a Building Games sidebar. The active and inactive place icons are 14 by 15 pixels at (328, 180) and (328, 255) from the upper left."
+      "role": "Build, My Places, showing a Build New menu, sort and active filters, Edit and Build controls, and a Building Games sidebar. The active and inactive place icons are 14 by 15 pixels at (328, 180) and (328, 255) from the upper left.",
+      "regions": [
+        {
+          "name": "place-active",
+          "left": 328,
+          "top": 180,
+          "width": 14,
+          "height": 15,
+          "rgbaSha256": "c77afd8482984a3ef71184503a6532a4b159c432d5ede125f7dfb98352c6f9c2"
+        },
+        {
+          "name": "place-inactive",
+          "left": 328,
+          "top": 255,
+          "width": 14,
+          "height": 15,
+          "rgbaSha256": "2c57e714e301ddb1d67d504f50319eb86da28a548c82087a6d3e2141ef7e6b38"
+        }
+      ],
+      "sha256": "15be7acbe54d20d559a9ce89b0b6eb6391e68055694e14ade3f198200af86bbb"
     },
     {
       "file": "spring/verified-screenshots/create/create-audio-720p-201310.png",

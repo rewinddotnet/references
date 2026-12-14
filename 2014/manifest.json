@@ -8085,7 +8085,18 @@
       "capture": "20150210223301",
       "originalUrl": "http://blog.roblox.com/wp-content/uploads/2014/12/Endorsed-Assets-in-Studio.png",
       "archiveUrl": "https://web.archive.org/web/20150210223301id_/http://blog.roblox.com/wp-content/uploads/2014/12/Endorsed-Assets-in-Studio.png",
-      "role": "ROBLOX's own 1920px Studio screenshot: the Toolbox's #EEE header (46px, #CCC rule) with a 117x26 Models menu and a search box with its magnifier, a centered 15px bold 'Sort by' and a 104px Relevance menu, 64px images in 85px columns centered in the dock, two-line #4169E1 (royal blue) names clipped at 64-70px, endorsed shields and thumbs on some items. Viewer: ROBLOX staff; the signed-in state is not visible."
+      "role": "ROBLOX's own 1920px Studio screenshot: the Toolbox's #EEE header (46px, #CCC rule) with a 117x26 Models menu and a search box with its magnifier, a centered 15px bold 'Sort by' and a 104px Relevance menu, 64px images in 85px columns centered in the dock, two-line #4169E1 (royal blue) names clipped at 64-70px, endorsed shields and thumbs on some items. Viewer: ROBLOX staff; the signed-in state is not visible.",
+      "regions": [
+        {
+          "name": "toolbox-search",
+          "left": 235,
+          "top": 84,
+          "width": 18,
+          "height": 18,
+          "rgbaSha256": "7753163d378f3b71ebacf765bd25acf15cbbc3561d508846ac9ec9557b14bba0"
+        }
+      ],
+      "sha256": "2e71c754cf0d46ea45ec16d73ba4fad0aeeb12c545580509980d6380def8ef7d"
     },
     {
       "file": "studio/iframe-login/iframe-login.html",
@@ -8119,7 +8130,31 @@
       "role": "Chooser 'Choose an existing model to overwrite, or create a new model.': the gray wrench (Create New) tile unhovered, model tiles with bold centered names (unrendered thumbnails draw an empty white box), gray Cancel in the footer.",
       "published": "2014-12-19T21:16:19-08:00",
       "publishedUtc": "2014-12-20T05:16:19Z",
-      "videoDurationSeconds": 283
+      "videoDurationSeconds": 283,
+      "frameSeconds": 133.25,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=6nRU9YADeeo&t=133s",
+      "frameSize": [
+        1202,
+        720
+      ],
+      "regions": [
+        {
+          "name": "ide-new-model",
+          "left": 301,
+          "top": 211,
+          "width": 73,
+          "height": 63,
+          "rgbaSha256": "db58ba1eeb756cb29630b729e6319e1e4317fabf3df3cb31d9fb46005e27dbc7",
+          "resampled": {
+            "width": 84,
+            "height": 70,
+            "method": "FFmpeg bicubic",
+            "filter": "crop=73:63:301:211,scale=84:70:flags=bicubic",
+            "rgbaSha256": "924fe92f1fb83c13c22255c99f1e90b1edb4555d32af383aeb7404be1f75625f"
+          }
+        }
+      ],
+      "sha256": "3dc16fe863dc8fa73b568fabecc9950e1efc7b50b28606b947a7b49226021d7e"
     },
     {
       "file": "studio/save-dialog/save-dialog-135s.png",

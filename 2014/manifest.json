@@ -2770,7 +2770,10 @@
       "file": "catalog-item/wear-item/wear-item-25s.png",
       "originalFile": "catalog-item/2014N-wear-item/s8EiBAbORqU-25.png",
       "role": "November 21, 2014 donor: owned-hat item menu with Wear Item",
-      "originalUrl": "https://www.youtube.com/watch?v=s8EiBAbORqU"
+      "originalUrl": "https://www.youtube.com/watch?v=s8EiBAbORqU",
+      "published": "2014-11-21T16:07:18-08:00",
+      "publishedUtc": "2014-11-22T00:07:18Z",
+      "videoDurationSeconds": 59
     },
     {
       "file": "catalog/june-overlays/item-thumbnails-2014-06-03-39.json",
@@ -2943,21 +2946,30 @@
       "originalFile": "character/2014F-customization/mu3x4kVwT10-storyboard-0.jpg",
       "originalUrl": "https://www.youtube.com/watch?v=mu3x4kVwT10&t=0s",
       "viewer": "Signed-in desktop browser",
-      "role": "Character Customizer with Avatar at left and Wardrobe and Outfits at right. No 3D toggle is visible."
+      "role": "Character Customizer with Avatar at left and Wardrobe and Outfits at right. No 3D toggle is visible.",
+      "published": "2014-06-14T03:26:59-07:00",
+      "publishedUtc": "2014-06-14T10:26:59Z",
+      "videoDurationSeconds": 359
     },
     {
       "file": "character/tshirt-wardrobe/tshirt-wardrobe-01-24s.png",
       "originalFile": "character/2014F-tshirt-wardrobe/_4dd7UolcnA-24.png",
       "originalUrl": "https://www.youtube.com/watch?v=_4dd7UolcnA&t=24s",
       "viewer": "Signed-in desktop viewer demonstrating non-BC T-shirt creation. No membership badge is visible beneath the avatar.",
-      "role": "With T-Shirts selected the pointer is over Create, next to Shop."
+      "role": "With T-Shirts selected the pointer is over Create, next to Shop.",
+      "published": "2014-05-23T04:29:29-07:00",
+      "publishedUtc": "2014-05-23T11:29:29Z",
+      "videoDurationSeconds": 200
     },
     {
       "file": "character/tshirt-wardrobe/tshirt-wardrobe-01-34s.png",
       "originalFile": "character/2014F-tshirt-wardrobe/_4dd7UolcnA-34.png",
       "originalUrl": "https://www.youtube.com/watch?v=_4dd7UolcnA&t=34s",
       "viewer": "Signed-in desktop viewer demonstrating non-BC T-shirt creation. No membership badge is visible beneath the avatar.",
-      "role": "Following Create loads /develop?View=2 with T-Shirts selected, the image chooser, T-Shirt Name and Upload."
+      "role": "Following Create loads /develop?View=2 with T-Shirts selected, the image chooser, T-Shirt Name and Upload.",
+      "published": "2014-05-23T04:29:29-07:00",
+      "publishedUtc": "2014-05-23T11:29:29Z",
+      "videoDurationSeconds": 200
     },
     {
       "file": "character/tshirt-wardrobe/tshirt-wardrobe-02-179s.png",
@@ -2990,105 +3002,156 @@
       "file": "client-media/screenshot-dialog-101s.png",
       "originalFile": "client-media/2014-post-screenshot/rELsIL7WwHw-101.png",
       "role": "Clearest frame. Heading 'ROBLOX Screenshot' (large, regular weight, dark gray, sans-serif); 'Hey, you just took a screenshot in ROBLOX! You could:'; a bulleted list 'Go to My Pictures folder to check it out!' (My Pictures a blue link) and 'Paste it to your favorite painting software'; a 1px gray rule; 'The image uploading feature is disabled.'; a blue link 'Never show this again'; then the dark slate band. A vertical scrollbar arrow shows at the top right. No buttons.",
-      "originalUrl": "https://www.youtube.com/watch?v=rELsIL7WwHw"
+      "originalUrl": "https://www.youtube.com/watch?v=rELsIL7WwHw",
+      "published": "2014-06-03T12:41:20-07:00",
+      "publishedUtc": "2014-06-03T19:41:20Z",
+      "videoDurationSeconds": 133
     },
     {
       "file": "client-media/screenshot-dialog-fade-in-48s.png",
       "originalFile": "client-media/2014-post-screenshot/rELsIL7WwHw-48.png",
       "role": "Right after Print Screen: the dialog fading in over the game (Windows 8 window animation).",
-      "originalUrl": "https://www.youtube.com/watch?v=rELsIL7WwHw"
+      "originalUrl": "https://www.youtube.com/watch?v=rELsIL7WwHw",
+      "published": "2014-06-03T12:41:20-07:00",
+      "publishedUtc": "2014-06-03T19:41:20Z",
+      "videoDurationSeconds": 133
     },
     {
       "file": "client-media/screenshot-dialog-50s.png",
       "originalFile": "client-media/2014-post-screenshot/rELsIL7WwHw-50.png",
       "role": "The whole dialog over the Player: a Windows 8 window titled ROBLOX with the IE page icon at the left and a red close button, no menu or address bar, about 70% of the Player's width, centered. Inside, a white page whose content block is indented from the left; under it a dark slate band fills the rest of the window.",
-      "originalUrl": "https://www.youtube.com/watch?v=rELsIL7WwHw"
+      "originalUrl": "https://www.youtube.com/watch?v=rELsIL7WwHw",
+      "published": "2014-06-03T12:41:20-07:00",
+      "publishedUtc": "2014-06-03T19:41:20Z",
+      "videoDurationSeconds": 133
     },
     {
       "file": "client-media/screenshot-dialog-closeup-94s.png",
       "originalFile": "client-media/2014-post-screenshot/rELsIL7WwHw-94.png",
       "role": "Close-up (blurred): same text; a light rule spans the content width; the band starts right under 'Never show this again'.",
-      "originalUrl": "https://www.youtube.com/watch?v=rELsIL7WwHw"
+      "originalUrl": "https://www.youtube.com/watch?v=rELsIL7WwHw",
+      "published": "2014-06-03T12:41:20-07:00",
+      "publishedUtc": "2014-06-03T19:41:20Z",
+      "videoDurationSeconds": 133
     },
     {
       "file": "configure-place/basic/configure-place-basic-193s.png",
       "originalFile": "configure-place/2014E-basic/P3mlUzjIbuE-193.png",
       "originalUrl": "https://www.youtube.com/watch?v=P3mlUzjIbuE&t=193s",
       "viewer": "Signed-in owner editing a place in desktop Chrome; a recorder watermark covers part of the bottom of the form.",
-      "role": "Basic Settings, Thumbnails, Access, Permissions, Version History, Developer Products, Games. Basic Settings has Name, Description, Genre, Save and Cancel."
+      "role": "Basic Settings, Thumbnails, Access, Permissions, Version History, Developer Products, Games. Basic Settings has Name, Description, Genre, Save and Cancel.",
+      "published": "2014-05-13T02:38:03-07:00",
+      "publishedUtc": "2014-05-13T09:38:03Z",
+      "videoDurationSeconds": 406
     },
     {
       "file": "configure-place/basic/configure-place-basic-253s.png",
       "originalFile": "configure-place/2014E-basic/P3mlUzjIbuE-253.png",
       "originalUrl": "https://www.youtube.com/watch?v=P3mlUzjIbuE&t=253s",
       "viewer": "Signed-in owner editing a place in desktop Chrome; a recorder watermark covers part of the bottom of the form.",
-      "role": "The owner opens the Genre selector on Basic Settings."
+      "role": "The owner opens the Genre selector on Basic Settings.",
+      "published": "2014-05-13T02:38:03-07:00",
+      "publishedUtc": "2014-05-13T09:38:03Z",
+      "videoDurationSeconds": 406
     },
     {
       "file": "configure-place/configure-game-video/configure-game-01-121s.png",
       "originalFile": "configure-place/2014C-configure-game-video/mtuiW8SJ90s-stream-121.png",
       "role": "Configure Game, Places tab for a game with no other places: Add Place and the empty-state box 'You can add more places to your game.'; full classic footer below.",
-      "originalUrl": "https://www.youtube.com/watch?v=mtuiW8SJ90s"
+      "originalUrl": "https://www.youtube.com/watch?v=mtuiW8SJ90s",
+      "published": "2014-03-04T12:54:56-08:00",
+      "publishedUtc": "2014-03-04T20:54:56Z",
+      "videoDurationSeconds": 231
     },
     {
       "file": "configure-place/configure-game-video/configure-game-01-140s.png",
       "originalFile": "configure-place/2014C-configure-game-video/mtuiW8SJ90s-stream-140.png",
       "role": "The Select Place modal over the darkened page: thumbnails with place name and 'Game:' line, a pager 'Page 1 of 26' with arrow. A WordPad window covers the right of the page.",
-      "originalUrl": "https://www.youtube.com/watch?v=mtuiW8SJ90s"
+      "originalUrl": "https://www.youtube.com/watch?v=mtuiW8SJ90s",
+      "published": "2014-03-04T12:54:56-08:00",
+      "publishedUtc": "2014-03-04T20:54:56Z",
+      "videoDurationSeconds": 231
     },
     {
       "file": "configure-place/configure-game-video/configure-game-01-80s.png",
       "originalFile": "configure-place/2014C-configure-game-video/mtuiW8SJ90s-stream-80.png",
       "role": "www.roblox.com/develop?Page=universes: Build New, the left menu with Games selected and the ROBLOX Studio box, Games list rows (thumbnail, game name link, 'Start Place:' line with a help icon, gear menu), skyscraper ad.",
-      "originalUrl": "https://www.youtube.com/watch?v=mtuiW8SJ90s"
+      "originalUrl": "https://www.youtube.com/watch?v=mtuiW8SJ90s",
+      "published": "2014-03-04T12:54:56-08:00",
+      "publishedUtc": "2014-03-04T20:54:56Z",
+      "videoDurationSeconds": 231
     },
     {
       "file": "configure-place/configure-game-video/configure-game-02-34s.png",
       "originalFile": "configure-place/2014C-configure-game-video/zI69wPJ913c-stream-34.png",
       "role": "www.roblox.com/places/148104050/update#: Configure Place, Developer Products tab selected (tabs Basic Settings, Thumbnails, Access, Permissions, Version History, Developer Products, Games); heading Developer Products with a blue Create new button; table ID, Name, Price in ROBUX, Price in Tickets, Edit with one row and an Edit link; Save / Cancel below.",
-      "originalUrl": "https://www.youtube.com/watch?v=zI69wPJ913c"
+      "originalUrl": "https://www.youtube.com/watch?v=zI69wPJ913c",
+      "published": "2014-03-01T18:11:33-08:00",
+      "publishedUtc": "2014-03-02T02:11:33Z",
+      "videoDurationSeconds": 262
     },
     {
       "file": "configure-place/configure-game-video/configure-game-02-50s.png",
       "originalFile": "configure-place/2014C-configure-game-video/zI69wPJ913c-stream-50.png",
       "role": "www.roblox.com/universes/configure?id=69673566#: Configure Game, Places tab (tabs Basic Settings, Places, Created Places); Start Place with help icon, thumbnail, name link and green Remove; Other Places with help icon, green Add Place, and three place rows each with a green Remove.",
-      "originalUrl": "https://www.youtube.com/watch?v=zI69wPJ913c"
+      "originalUrl": "https://www.youtube.com/watch?v=zI69wPJ913c",
+      "published": "2014-03-01T18:11:33-08:00",
+      "publishedUtc": "2014-03-02T02:11:33Z",
+      "videoDurationSeconds": 262
     },
     {
       "file": "configure-place/configure-game-video/configure-game-02-58s.png",
       "originalFile": "configure-place/2014C-configure-game-video/zI69wPJ913c-stream-58.png",
       "role": "Configure Game, Basic Settings: Name field (with the browser's autocomplete suggestion under it) and blue Save / grey Cancel.",
-      "originalUrl": "https://www.youtube.com/watch?v=zI69wPJ913c"
+      "originalUrl": "https://www.youtube.com/watch?v=zI69wPJ913c",
+      "published": "2014-03-01T18:11:33-08:00",
+      "publishedUtc": "2014-03-02T02:11:33Z",
+      "videoDurationSeconds": 262
     },
     {
       "file": "configure-place/personal-server-access/personal-server-access-155s.png",
       "originalFile": "configure-place/2014C-personal-server-access/hLrUL270h0E-155.png",
       "role": "Configure Place > Access for a personal server, March 2014 donor",
-      "originalUrl": "https://www.youtube.com/watch?v=hLrUL270h0E"
+      "originalUrl": "https://www.youtube.com/watch?v=hLrUL270h0E",
+      "published": "2014-03-08T18:27:11-08:00",
+      "publishedUtc": "2014-03-09T02:27:11Z",
+      "videoDurationSeconds": 394
     },
     {
       "file": "configure-place/personal-server-access/personal-server-access-170s.png",
       "originalFile": "configure-place/2014C-personal-server-access/hLrUL270h0E-170.png",
       "role": "Configure Place > Access for a personal server, March 2014 donor",
-      "originalUrl": "https://www.youtube.com/watch?v=hLrUL270h0E"
+      "originalUrl": "https://www.youtube.com/watch?v=hLrUL270h0E",
+      "published": "2014-03-08T18:27:11-08:00",
+      "publishedUtc": "2014-03-09T02:27:11Z",
+      "videoDurationSeconds": 394
     },
     {
       "file": "configure-place/personal-server-access/personal-server-access-176s.png",
       "originalFile": "configure-place/2014C-personal-server-access/hLrUL270h0E-176.png",
       "role": "Configure Place > Access for a personal server, March 2014 donor",
-      "originalUrl": "https://www.youtube.com/watch?v=hLrUL270h0E"
+      "originalUrl": "https://www.youtube.com/watch?v=hLrUL270h0E",
+      "published": "2014-03-08T18:27:11-08:00",
+      "publishedUtc": "2014-03-09T02:27:11Z",
+      "videoDurationSeconds": 394
     },
     {
       "file": "configure-place/personal-server-access/personal-server-access-191s.png",
       "originalFile": "configure-place/2014C-personal-server-access/hLrUL270h0E-191.png",
       "role": "Configure Place > Access for a personal server, March 2014 donor",
-      "originalUrl": "https://www.youtube.com/watch?v=hLrUL270h0E"
+      "originalUrl": "https://www.youtube.com/watch?v=hLrUL270h0E",
+      "published": "2014-03-08T18:27:11-08:00",
+      "publishedUtc": "2014-03-09T02:27:11Z",
+      "videoDurationSeconds": 394
     },
     {
       "file": "configure-place/personal-server-access/personal-server-access-206s.png",
       "originalFile": "configure-place/2014C-personal-server-access/hLrUL270h0E-206.png",
       "role": "Configure Place > Access for a personal server, March 2014 donor",
-      "originalUrl": "https://www.youtube.com/watch?v=hLrUL270h0E"
+      "originalUrl": "https://www.youtube.com/watch?v=hLrUL270h0E",
+      "published": "2014-03-08T18:27:11-08:00",
+      "publishedUtc": "2014-03-09T02:27:11Z",
+      "videoDurationSeconds": 394
     },
     {
       "file": "configure-place/personal-server/pbs-saving-11477-posts.json",
@@ -3119,28 +3182,40 @@
       "originalFile": "configure-place/2014A-thumbnails-video/sR2800_6hWk-stream-202.png",
       "originalUrl": "https://www.youtube.com/watch?v=sR2800_6hWk",
       "viewer": "Signed in as the place owner (iCoolKidxD), 13+ account, Builders Club (BC badge on the creator avatar of the decal page). Chrome; a Bandicam watermark overlays the address bar and the in-page Party panel sits at the bottom right. No extension or zoom is visible.",
-      "role": "www.roblox.com/develop, Places list scrolled: left menu (Shirts, T-Shirts, Pants, Models, Decals, Audio, Plugins, Animations, Ads, Games) and the ROBLOX Studio box (Download, Forum, Wiki); place rows with thumbnail, name link, Active/Inactive dot, Updated date, Total Visitors, Last 7 days, and Edit, Build and gear-menu buttons."
+      "role": "www.roblox.com/develop, Places list scrolled: left menu (Shirts, T-Shirts, Pants, Models, Decals, Audio, Plugins, Animations, Ads, Games) and the ROBLOX Studio box (Download, Forum, Wiki); place rows with thumbnail, name link, Active/Inactive dot, Updated date, Total Visitors, Last 7 days, and Edit, Build and gear-menu buttons.",
+      "published": "2014-04-18T13:05:18-07:00",
+      "publishedUtc": "2014-04-18T20:05:18Z",
+      "videoDurationSeconds": 317
     },
     {
       "file": "configure-place/thumbnails-video/thumbnails-206s.png",
       "originalFile": "configure-place/2014A-thumbnails-video/sR2800_6hWk-stream-206.png",
       "originalUrl": "https://www.youtube.com/watch?v=sR2800_6hWk",
       "viewer": "Signed in as the place owner (iCoolKidxD), 13+ account, Builders Club (BC badge on the creator avatar of the decal page). Chrome; a Bandicam watermark overlays the address bar and the in-page Party panel sits at the bottom right. No extension or zoom is visible.",
-      "role": "The owner's view of a closed place page (MoonTravelGiant): 'Sorry, this place is currently closed to visitors.', Created, Updated, Favorited, Visited, Max Players, Genres, Allowed Gear Types, and the owner Options list (Configure this Place, Advertise this Place, Create a Badge for this Place, Create a Game Pass, Configure this Game, Developer Stats)."
+      "role": "The owner's view of a closed place page (MoonTravelGiant): 'Sorry, this place is currently closed to visitors.', Created, Updated, Favorited, Visited, Max Players, Genres, Allowed Gear Types, and the owner Options list (Configure this Place, Advertise this Place, Create a Badge for this Place, Create a Game Pass, Configure this Game, Developer Stats).",
+      "published": "2014-04-18T13:05:18-07:00",
+      "publishedUtc": "2014-04-18T20:05:18Z",
+      "videoDurationSeconds": 317
     },
     {
       "file": "configure-place/thumbnails-video/thumbnails-234s.png",
       "originalFile": "configure-place/2014A-thumbnails-video/sR2800_6hWk-stream-234.png",
       "originalUrl": "https://www.youtube.com/watch?v=sR2800_6hWk",
       "viewer": "Signed in as the place owner (iCoolKidxD), 13+ account, Builders Club (BC badge on the creator avatar of the decal page). Chrome; a Bandicam watermark overlays the address bar and the in-page Party panel sits at the bottom right. No extension or zoom is visible.",
-      "role": "www.roblox.com/places/153650613/update#: Configure Place heading; left tabs Basic Settings, Thumbnails (selected), Access, Permissions, Version History, Developer Products, Games; Thumbnails panel with the current image, Add a New Thumbnail (Media type Image R$20 / Video R$500 radios, Select image Choose File, blue Upload Image), blue Save and grey Cancel. A sticky note covers part of the panel."
+      "role": "www.roblox.com/places/153650613/update#: Configure Place heading; left tabs Basic Settings, Thumbnails (selected), Access, Permissions, Version History, Developer Products, Games; Thumbnails panel with the current image, Add a New Thumbnail (Media type Image R$20 / Video R$500 radios, Select image Choose File, blue Upload Image), blue Save and grey Cancel. A sticky note covers part of the panel.",
+      "published": "2014-04-18T13:05:18-07:00",
+      "publishedUtc": "2014-04-18T20:05:18Z",
+      "videoDurationSeconds": 317
     },
     {
       "file": "configure-place/thumbnails-video/thumbnails-270s.png",
       "originalFile": "configure-place/2014A-thumbnails-video/sR2800_6hWk-stream-270.png",
       "originalUrl": "https://www.youtube.com/watch?v=sR2800_6hWk",
       "viewer": "Signed in as the place owner (iCoolKidxD), 13+ account, Builders Club (BC badge on the creator avatar of the decal page). Chrome; a Bandicam watermark overlays the address bar and the in-page Party panel sits at the bottom right. No extension or zoom is visible.",
-      "role": "Same Thumbnails tab later in the upload, sticky note moved."
+      "role": "Same Thumbnails tab later in the upload, sticky note moved.",
+      "published": "2014-04-18T13:05:18-07:00",
+      "publishedUtc": "2014-04-18T20:05:18Z",
+      "videoDurationSeconds": 317
     },
     {
       "file": "configure-place/universe-places/devforum-8304-configure-game-places.png",
@@ -3191,13 +3266,19 @@
       "originalFile": "configure-place/2014-universe-places/mtuiW8SJ90s-stream-158.png",
       "originalUrl": "https://www.youtube.com/watch?v=mtuiW8SJ90s",
       "viewer": "Signed in as the game's owner (13+), Chrome on Windows 7; a WordPad window covers part of the page.",
-      "role": "158 s: the Select Place modal, page 2 of 26: five of the owner's places, each with a 'Game:' line naming a game (truncated 'DippPines's Place Number:'), none reading None. The owner's places each became the start place of its own game when universes launched, so these are places of other games."
+      "role": "158 s: the Select Place modal, page 2 of 26: five of the owner's places, each with a 'Game:' line naming a game (truncated 'DippPines's Place Number:'), none reading None. The owner's places each became the start place of its own game when universes launched, so these are places of other games.",
+      "published": "2014-03-04T12:54:56-08:00",
+      "publishedUtc": "2014-03-04T20:54:56Z",
+      "videoDurationSeconds": 231
     },
     {
       "file": "configure-place/universe-places/universe-places-166s.png",
       "originalFile": "configure-place/2014-universe-places/mtuiW8SJ90s-stream-166.png",
       "role": "After clicking '~*Brand new Project Coming Out In March*~' (a card whose Game: line named another game): Configure Game > Places lists it under Other Places with a green Remove, no error shown. The place's former game is not shown afterwards.",
-      "originalUrl": "https://www.youtube.com/watch?v=mtuiW8SJ90s"
+      "originalUrl": "https://www.youtube.com/watch?v=mtuiW8SJ90s",
+      "published": "2014-03-04T12:54:56-08:00",
+      "publishedUtc": "2014-03-04T20:54:56Z",
+      "videoDurationSeconds": 231
     },
     {
       "file": "configure-place/universe-places/PlaceSelectorModal-2014-07-08.js",
@@ -3658,35 +3739,50 @@
       "originalFile": "develop/2014G-configure-decal-video/y4pt9rand0Q-stream-321.png",
       "originalUrl": "https://www.youtube.com/watch?v=y4pt9rand0Q",
       "viewer": "Signed in as the decal's creator (ClaireTheHedgehog per the home greeting earlier in the video), Firefox on Windows 7 with a Yahoo toolbar extension above the page; the toolbar sits outside the page and does not restyle it, but is disclosed. Membership not legible.",
-      "role": "Scrolled: Description, blue Save and grey Cancel, then fieldsets 'Turn comments on/off' (Allow Comments) and 'Genre' (Classify your Decal to help people find it: All, Town and City, Medieval, Naval, Sports, Building, Military, Adventure, FPS, Fighting, Horror, Comedy, Sci-Fi, RPG, Western with icons). Notepad beside the browser in a split screen."
+      "role": "Scrolled: Description, blue Save and grey Cancel, then fieldsets 'Turn comments on/off' (Allow Comments) and 'Genre' (Classify your Decal to help people find it: All, Town and City, Medieval, Naval, Sports, Building, Military, Adventure, FPS, Fighting, Horror, Comedy, Sci-Fi, RPG, Western with icons). Notepad beside the browser in a split screen.",
+      "published": "2014-07-28T08:54:52-07:00",
+      "publishedUtc": "2014-07-28T15:54:52Z",
+      "videoDurationSeconds": 377
     },
     {
       "file": "develop/configure-decal-video/configure-decal-324s.png",
       "originalFile": "develop/2014G-configure-decal-video/y4pt9rand0Q-stream-324.png",
       "originalUrl": "https://www.youtube.com/watch?v=y4pt9rand0Q",
       "viewer": "Signed in as the decal's creator (ClaireTheHedgehog per the home greeting earlier in the video), Firefox on Windows 7 with a Yahoo toolbar extension above the page; the toolbar sits outside the page and does not restyle it, but is disclosed. Membership not legible.",
-      "role": "Lower fieldsets: Genre, 'Make Free' (Choose whether or not this item is freely available; Free Item checkbox), 'Version History' (Click one of the buttons below to revert to a previous version of this item; Version / Created table with [ Make Current ], First Previous 1 Next Last), then Save / Cancel and Back."
+      "role": "Lower fieldsets: Genre, 'Make Free' (Choose whether or not this item is freely available; Free Item checkbox), 'Version History' (Click one of the buttons below to revert to a previous version of this item; Version / Created table with [ Make Current ], First Previous 1 Next Last), then Save / Cancel and Back.",
+      "published": "2014-07-28T08:54:52-07:00",
+      "publishedUtc": "2014-07-28T15:54:52Z",
+      "videoDurationSeconds": 377
     },
     {
       "file": "develop/configure-decal-video/configure-decal-329s.png",
       "originalFile": "develop/2014G-configure-decal-video/y4pt9rand0Q-stream-329.png",
       "originalUrl": "https://www.youtube.com/watch?v=y4pt9rand0Q",
       "viewer": "Signed in as the decal's creator (ClaireTheHedgehog per the home greeting earlier in the video), Firefox on Windows 7 with a Yahoo toolbar extension above the page; the toolbar sits outside the page and does not restyle it, but is disclosed. Membership not legible.",
-      "role": "Window title ROBLOX: Configure Decal, address /My/Item.aspx?id=...; Configure Decal heading, Back link, the saved-changes notice box ('Your changes to the item have been saved. [time]'), Name field, the decal image with a Version History control, Description box. Old banner with sub-navigation; the Best Friends / Online Friends / Recent / Chats and Party / Settings bar along the bottom."
+      "role": "Window title ROBLOX: Configure Decal, address /My/Item.aspx?id=...; Configure Decal heading, Back link, the saved-changes notice box ('Your changes to the item have been saved. [time]'), Name field, the decal image with a Version History control, Description box. Old banner with sub-navigation; the Best Friends / Online Friends / Recent / Chats and Party / Settings bar along the bottom.",
+      "published": "2014-07-28T08:54:52-07:00",
+      "publishedUtc": "2014-07-28T15:54:52Z",
+      "videoDurationSeconds": 377
     },
     {
       "file": "develop/create-decal-video/create-decal-276s.png",
       "originalFile": "develop/2014F-create-decal-video/d-QIGmFo56Y-stream-276.png",
       "originalUrl": "https://www.youtube.com/watch?v=d-QIGmFo56Y",
       "viewer": "Signed in (freshkid1588 per the home greeting), own Develop page. Firefox-style browser on a Linux desktop (GTK file dialog), Bandicam watermark. Membership not visible. Low resolution: layout and labels only.",
-      "role": "www.roblox.com/develop?View=13: My Creations and Developer Exchange tabs under a leaderboard ad, green Build New button, left menu (Places, Shirts, T-Shirts, Pants, Models, Decals selected, Audio, Plugins, Animations, Ads, Games), 'Create a Decal' heading with a 'Don't know how? Click here' link, file field with Browse..., green Upload button, then the Decals list (thumbnail, name, Created date, Total Takes / Last 7 days, gear menu) and a right skyscraper ad."
+      "role": "www.roblox.com/develop?View=13: My Creations and Developer Exchange tabs under a leaderboard ad, green Build New button, left menu (Places, Shirts, T-Shirts, Pants, Models, Decals selected, Audio, Plugins, Animations, Ads, Games), 'Create a Decal' heading with a 'Don't know how? Click here' link, file field with Browse..., green Upload button, then the Decals list (thumbnail, name, Created date, Total Takes / Last 7 days, gear menu) and a right skyscraper ad.",
+      "published": "2014-06-08T19:52:56-07:00",
+      "publishedUtc": "2014-06-09T02:52:56Z",
+      "videoDurationSeconds": 426
     },
     {
       "file": "develop/create-decal-video/create-decal-324s.png",
       "originalFile": "develop/2014F-create-decal-video/d-QIGmFo56Y-stream-324.png",
       "originalUrl": "https://www.youtube.com/watch?v=d-QIGmFo56Y",
       "viewer": "Signed in (freshkid1588 per the home greeting), own Develop page. Firefox-style browser on a Linux desktop (GTK file dialog), Bandicam watermark. Membership not visible. Low resolution: layout and labels only.",
-      "role": "Same form after Upload: the green button and a progress field beside it, the new decal at the top of the list."
+      "role": "Same form after Upload: the green button and a progress field beside it, the new decal at the top of the list.",
+      "published": "2014-06-08T19:52:56-07:00",
+      "publishedUtc": "2014-06-09T02:52:56Z",
+      "videoDurationSeconds": 426
     },
     {
       "file": "develop/develop-video/develop-storyboard-5.jpg",
@@ -3707,28 +3803,40 @@
       "file": "develop/developer-exchange-video/developer-exchange-72s.png",
       "originalFile": "develop/2014N-developer-exchange-video/zYBpjeBAKVA-72.png",
       "originalUrl": "https://www.youtube.com/watch?v=zYBpjeBAKVA",
-      "role": "Body copy identical to January 3, 2015, except the first requirement ends 'Get it now.' as a link (the recorder is not OBC). The right panel's heading reads 'Developer Exchange: Trade ROBUX for cash!' over 'Current Exchange Rates:' with the same seven rates; there is no 'Your Update' block and no Cash Out button."
+      "role": "Body copy identical to January 3, 2015, except the first requirement ends 'Get it now.' as a link (the recorder is not OBC). The right panel's heading reads 'Developer Exchange: Trade ROBUX for cash!' over 'Current Exchange Rates:' with the same seven rates; there is no 'Your Update' block and no Cash Out button.",
+      "published": "2014-11-09T22:28:53-08:00",
+      "publishedUtc": "2014-11-10T06:28:53Z",
+      "videoDurationSeconds": 153
     },
     {
       "file": "develop/developer-products-video/developer-products-100s.png",
       "originalFile": "develop/2014E-developer-products-video/XBwWY10nzc-stream-100.png",
       "originalUrl": "https://www.youtube.com/watch?v=-XBwWY10nzc",
       "viewer": "Signed in as the place owner, own Develop and Configure Place pages. Safari on OS X (the recording is downscaled from a 16:10 desktop). Membership not legible. No extension or zoom visible.",
-      "role": "www.roblox.com/develop: My Creations and Developer Exchange tabs, green Build New button, Places heading with an active-count line, Created by select and Show Active Only checkbox, place rows (thumbnail, name, Active/Inactive, Updated, Total Visitors, Last 7 days, Edit, Build, gear menu), left menu ending with the ROBLOX Studio box, and a skyscraper ad."
+      "role": "www.roblox.com/develop: My Creations and Developer Exchange tabs, green Build New button, Places heading with an active-count line, Created by select and Show Active Only checkbox, place rows (thumbnail, name, Active/Inactive, Updated, Total Visitors, Last 7 days, Edit, Build, gear menu), left menu ending with the ROBLOX Studio box, and a skyscraper ad.",
+      "published": "2014-05-25T16:34:50-07:00",
+      "publishedUtc": "2014-05-25T23:34:50Z",
+      "videoDurationSeconds": 1378
     },
     {
       "file": "develop/developer-products-video/developer-products-125s.png",
       "originalFile": "develop/2014E-developer-products-video/XBwWY10nzc-stream-125.png",
       "originalUrl": "https://www.youtube.com/watch?v=-XBwWY10nzc",
       "viewer": "Signed in as the place owner, own Develop and Configure Place pages. Safari on OS X (the recording is downscaled from a 16:10 desktop). Membership not legible. No extension or zoom visible.",
-      "role": "www.roblox.com/places/<id>/update: Configure Place with Developer Products selected in the left tabs (Basic Settings, Thumbnails, Access, Permissions, Version History, Developer Products, Games); Create Developer Product with Name, Description, Price in ROBUX, Price in Tickets, Select image (Choose File) and blue Create / grey Cancel; the classic blue footer below."
+      "role": "www.roblox.com/places/<id>/update: Configure Place with Developer Products selected in the left tabs (Basic Settings, Thumbnails, Access, Permissions, Version History, Developer Products, Games); Create Developer Product with Name, Description, Price in ROBUX, Price in Tickets, Select image (Choose File) and blue Create / grey Cancel; the classic blue footer below.",
+      "published": "2014-05-25T16:34:50-07:00",
+      "publishedUtc": "2014-05-25T23:34:50Z",
+      "videoDurationSeconds": 1378
     },
     {
       "file": "develop/developer-products-video/developer-products-165s.png",
       "originalFile": "develop/2014E-developer-products-video/XBwWY10nzc-stream-165.png",
       "originalUrl": "https://www.youtube.com/watch?v=-XBwWY10nzc",
       "viewer": "Signed in as the place owner, own Develop and Configure Place pages. Safari on OS X (the recording is downscaled from a 16:10 desktop). Membership not legible. No extension or zoom visible.",
-      "role": "The same form filled in (name, description, prices) before Create."
+      "role": "The same form filled in (name, description, prices) before Create.",
+      "published": "2014-05-25T16:34:50-07:00",
+      "publishedUtc": "2014-05-25T23:34:50Z",
+      "videoDurationSeconds": 1378
     },
     {
       "file": "develop/game-pass-builder/btn-blue-download_m-20140909.png",
@@ -3758,82 +3866,121 @@
       "file": "develop/game-pass-builder/game-pass-builder-01-106s.png",
       "originalFile": "develop/2014D-game-pass-builder/Q8rgnObhV1E-106.png",
       "role": "Game Pass Builder heading above the complete HOW TO CREATE A GAME PASS graphic (identical to img-instructions-20140909.source.png) with the Download sprite, then Create a Game Pass and the upper form. The classic left menu is open; the Party panel is the chat dock.",
-      "originalUrl": "https://www.youtube.com/watch?v=Q8rgnObhV1E"
+      "originalUrl": "https://www.youtube.com/watch?v=Q8rgnObhV1E",
+      "published": "2015-01-22T18:25:17-08:00",
+      "publishedUtc": "2015-01-23T02:25:17Z",
+      "videoDurationSeconds": 675
     },
     {
       "file": "develop/game-pass-builder/game-pass-builder-01-142s.png",
       "originalFile": "develop/2014D-game-pass-builder/Q8rgnObhV1E-142.png",
       "role": "Unobstructed preview stage: user ad, Game Pass Builder, Preview Your Game Pass, the uploaded artwork cut to a circle, Name / Place (linked place title) / Description, Confirm / Cancel and If our moderators find your Game Pass offensive, it will be deleted.",
-      "originalUrl": "https://www.youtube.com/watch?v=Q8rgnObhV1E"
+      "originalUrl": "https://www.youtube.com/watch?v=Q8rgnObhV1E",
+      "published": "2015-01-22T18:25:17-08:00",
+      "publishedUtc": "2015-01-23T02:25:17Z",
+      "videoDurationSeconds": 675
     },
     {
       "file": "develop/game-pass-builder/game-pass-builder-01-146s.png",
       "originalFile": "develop/2014D-game-pass-builder/Q8rgnObhV1E-146.png",
       "role": "Confirm opened the new pass's item page (Test-item?id=...): ROBLOX Game Pass, Use this Game Pass at:, Buy Now (0 Sold), owner gear menu.",
-      "originalUrl": "https://www.youtube.com/watch?v=Q8rgnObhV1E"
+      "originalUrl": "https://www.youtube.com/watch?v=Q8rgnObhV1E",
+      "published": "2015-01-22T18:25:17-08:00",
+      "publishedUtc": "2015-01-23T02:25:17Z",
+      "videoDurationSeconds": 675
     },
     {
       "file": "develop/game-pass-builder/game-pass-builder-01-160s.png",
       "originalFile": "develop/2014D-game-pass-builder/Q8rgnObhV1E-160.png",
       "role": "Configure Game Pass below Comments: ruled Genre and Version History headings, Classify your Game Pass to help people find it., the fifteen genre radios, a version row [ Make Current ] 1 1/22/2015 7:22:23 PM for the new pass, First Previous 1 Next Last, Save / Cancel and Back.",
-      "originalUrl": "https://www.youtube.com/watch?v=Q8rgnObhV1E"
+      "originalUrl": "https://www.youtube.com/watch?v=Q8rgnObhV1E",
+      "published": "2015-01-22T18:25:17-08:00",
+      "publishedUtc": "2015-01-23T02:25:17Z",
+      "videoDurationSeconds": 675
     },
     {
       "file": "develop/game-pass-builder/game-pass-builder-02-424s.png",
       "originalFile": "develop/2014D-game-pass-builder/Qyk3KT7s37Q-424.png",
       "role": "Address bar www.roblox.com/My/ContentBuilder.aspx?ContentType=34&PlaceID=...; tab title ROBLOX Game Pass Builder; lower instructions graphic with the blue Download sprite; Create a Game Pass, the template sentence, bold Find your file: / Name: / Description: labels beside the native picker, text box and textarea, and the 130x51 green Upload sprite.",
-      "originalUrl": "https://www.youtube.com/watch?v=Qyk3KT7s37Q"
+      "originalUrl": "https://www.youtube.com/watch?v=Qyk3KT7s37Q",
+      "published": "2014-12-18T13:42:29-08:00",
+      "publishedUtc": "2014-12-18T21:42:29Z",
+      "videoDurationSeconds": 600
     },
     {
       "file": "develop/game-pass-builder/game-pass-builder-02-440s.png",
       "originalFile": "develop/2014D-game-pass-builder/Qyk3KT7s37Q-440.png",
       "role": "Address bar adds &GamePassImageID=...; leaderboard ad with Advertisement/Report labels; Game Pass Builder; Preview Your Game Pass with a 150x150 image box (gray pending placeholder), bold Name: / Place: / Description:, green Confirm and gray Cancel, and the left-aligned moderation sentence.",
-      "originalUrl": "https://www.youtube.com/watch?v=Qyk3KT7s37Q"
+      "originalUrl": "https://www.youtube.com/watch?v=Qyk3KT7s37Q",
+      "published": "2014-12-18T13:42:29-08:00",
+      "publishedUtc": "2014-12-18T21:42:29Z",
+      "videoDurationSeconds": 600
     },
     {
       "file": "develop/game-pass-video/game-pass-01-162s.png",
       "originalFile": "develop/2014M-game-pass-video/FLdp_T0xc1E-162.png",
       "originalUrl": "https://www.youtube.com/watch?v=FLdp_T0xc1E",
-      "role": "www.roblox.com/My/ContentBuilder.aspx?ContentType=34: Game Pass Builder, the six-step How to create a game pass panel, Create a Game Pass with Find your file, Name, Description and green Upload."
+      "role": "www.roblox.com/My/ContentBuilder.aspx?ContentType=34: Game Pass Builder, the six-step How to create a game pass panel, Create a Game Pass with Find your file, Name, Description and green Upload.",
+      "published": "2014-04-25T08:03:23-07:00",
+      "publishedUtc": "2014-04-25T15:03:23Z",
+      "videoDurationSeconds": 262
     },
     {
       "file": "develop/game-pass-video/game-pass-02-122s.png",
       "originalFile": "develop/2014M-game-pass-video/uWiRDd7_ZOI-122.png",
       "originalUrl": "https://www.youtube.com/watch?v=uWiRDd7_ZOI",
-      "role": "My/ContentBuilder.aspx after Upload: Game Pass Builder, Preview Your Game Pass with Name, Place and Description beside the image, green Confirm and grey Cancel, and the note If our moderators find your Game Pass offensive, it will be deleted."
+      "role": "My/ContentBuilder.aspx after Upload: Game Pass Builder, Preview Your Game Pass with Name, Place and Description beside the image, green Confirm and grey Cancel, and the note If our moderators find your Game Pass offensive, it will be deleted.",
+      "published": "2014-08-08T19:45:54-07:00",
+      "publishedUtc": "2014-08-09T02:45:54Z",
+      "videoDurationSeconds": 162
     },
     {
       "file": "develop/game-pass/game-pass-storyboard-5.jpg",
       "originalFile": "develop/2014F-game-pass/EgpMrLm-ZP8-storyboard-5.jpg",
       "originalUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8&t=220s",
       "viewer": "Signed-in desktop browser",
-      "role": "Signed-in Game Pass Builder shows the horizontal illustrated instruction panel, file, name and description fields and green upload action."
+      "role": "Signed-in Game Pass Builder shows the horizontal illustrated instruction panel, file, name and description fields and green upload action.",
+      "published": "2014-06-01T16:06:10-07:00",
+      "publishedUtc": "2014-06-01T23:06:10Z",
+      "videoDurationSeconds": 328
     },
     {
       "file": "develop/game-pass/game-pass-storyboard-6.jpg",
       "originalFile": "develop/2014F-game-pass/EgpMrLm-ZP8-storyboard-6.jpg",
       "originalUrl": "https://www.youtube.com/watch?v=EgpMrLm-ZP8&t=264s",
       "viewer": "Signed-in desktop browser",
-      "role": "Owner Develop page with place list, left navigation and right-side ad."
+      "role": "Owner Develop page with place list, left navigation and right-side ad.",
+      "published": "2014-06-01T16:06:10-07:00",
+      "publishedUtc": "2014-06-01T23:06:10Z",
+      "videoDurationSeconds": 328
     },
     {
       "file": "develop/getting-started-video/getting-started-384s.png",
       "originalFile": "develop/2014F-getting-started-video/B9OWouiRFu0-384.png",
       "originalUrl": "https://www.youtube.com/watch?v=B9OWouiRFu0",
       "viewer": "Signed in as DjRobloxRoblox (the home page greeting, about 268 s; \"DjRobloxRoblox's Place Number: 29\"), the places' creator; membership not legible. A screen capture of Chrome on Windows with many toolbar icons; the page is not restyled (June 2014 header, sub-navigation and white body as in references/frame/2014-june), zoom about 100%.",
-      "role": "Develop, My Creations tab: green Build New, the section list (Places, Shirts, T-Shirts, Pants, Models, Decals, Audio, Plugins, Animations, Ads, Games) and Places rows with Edit, Build and gear menus."
+      "role": "Develop, My Creations tab: green Build New, the section list (Places, Shirts, T-Shirts, Pants, Models, Decals, Audio, Plugins, Animations, Ads, Games) and Places rows with Edit, Build and gear menus.",
+      "published": "2014-06-05T17:41:36-07:00",
+      "publishedUtc": "2014-06-06T00:41:36Z",
+      "videoDurationSeconds": 566
     },
     {
       "file": "develop/getting-started-video/getting-started-400s.png",
       "originalFile": "develop/2014F-getting-started-video/B9OWouiRFu0-400.png",
       "originalUrl": "https://www.youtube.com/watch?v=B9OWouiRFu0",
       "viewer": "Signed in as DjRobloxRoblox (the home page greeting, about 268 s; \"DjRobloxRoblox's Place Number: 29\"), the places' creator; membership not legible. A screen capture of Chrome on Windows with many toolbar icons; the page is not restyled (June 2014 header, sub-navigation and white body as in references/frame/2014-june), zoom about 100%.",
-      "role": "Places heading followed by a grey \"2 of 5 active places used\" note; at the right \"Created by:\" with a Me drop-down and, under it, a Show Active Only checkbox; rows with Active / Inactive, Updated date, Total Visitors and Last 7 days."
+      "role": "Places heading followed by a grey \"2 of 5 active places used\" note; at the right \"Created by:\" with a Me drop-down and, under it, a Show Active Only checkbox; rows with Active / Inactive, Updated date, Total Visitors and Last 7 days.",
+      "published": "2014-06-05T17:41:36-07:00",
+      "publishedUtc": "2014-06-06T00:41:36Z",
+      "videoDurationSeconds": 566
     },
     {
       "file": "develop/place-actions/place-actions-182s.png",
       "originalFile": "develop/2014D-place-actions/dgGRF6kmgRk-decoded-182.png",
-      "originalUrl": "https://www.youtube.com/watch?v=dgGRF6kmgRk"
+      "originalUrl": "https://www.youtube.com/watch?v=dgGRF6kmgRk",
+      "published": "2014-12-23T19:13:31-08:00",
+      "publishedUtc": "2014-12-24T03:13:31Z",
+      "videoDurationSeconds": 274
     },
     {
       "file": "develop/place-create/basic-controls.reconstruction.html",
@@ -3850,18 +3997,27 @@
     {
       "file": "develop/place-create/place-create-145s.png",
       "originalFile": "develop/2014D-place-create/u5M3wfXJB3g-145.png",
-      "originalUrl": "https://www.youtube.com/watch?v=u5M3wfXJB3g"
+      "originalUrl": "https://www.youtube.com/watch?v=u5M3wfXJB3g",
+      "published": "2014-12-21T11:29:16-08:00",
+      "publishedUtc": "2014-12-21T19:29:16Z",
+      "videoDurationSeconds": 528
     },
     {
       "file": "develop/place-create/place-create-510s.png",
       "originalFile": "develop/2014D-place-create/u5M3wfXJB3g-510.png",
-      "originalUrl": "https://www.youtube.com/watch?v=u5M3wfXJB3g"
+      "originalUrl": "https://www.youtube.com/watch?v=u5M3wfXJB3g",
+      "published": "2014-12-21T11:29:16-08:00",
+      "publishedUtc": "2014-12-21T19:29:16Z",
+      "videoDurationSeconds": 528
     },
     {
       "file": "develop/tshirt-video/create-tshirt-275s.png",
       "originalFile": "develop/2014M-tshirt-video/PGynblRUe_I-275.png",
       "originalUrl": "https://www.youtube.com/watch?v=PGynblRUe_I",
-      "role": "Develop (/develop?View=2) inside ROBLOX Studio's start page: My Creations and Developer Exchange tabs, Build New, the category list (Places, Shirts, T-Shirts, Pants, Models, Decals, Audio, Plugins, Animations, Ads, Games) and the ROBLOX Studio box; Create a T-Shirt with Find your image, T-Shirt Name and Upload; T-Shirts rows reading Created 5/3/2014 with Total Sales, Last 7 days and a gear menu; a skyscraper ad on the right."
+      "role": "Develop (/develop?View=2) inside ROBLOX Studio's start page: My Creations and Developer Exchange tabs, Build New, the category list (Places, Shirts, T-Shirts, Pants, Models, Decals, Audio, Plugins, Animations, Ads, Games) and the ROBLOX Studio box; Create a T-Shirt with Find your image, T-Shirt Name and Upload; T-Shirts rows reading Created 5/3/2014 with Total Sales, Last 7 days and a gear menu; a skyscraper ad on the right.",
+      "published": "2014-05-04T13:23:29-07:00",
+      "publishedUtc": "2014-05-04T20:23:29Z",
+      "videoDurationSeconds": 346
     },
     {
       "file": "developer-stats/february/media/39ab7ccd9f4e82579da7.png",
@@ -4076,28 +4232,40 @@
       "originalFile": "forums/2014L-editor-video/20PD6FwDZnc-111.png",
       "originalUrl": "https://www.youtube.com/watch?v=20PD6FwDZnc",
       "viewer": "Signed in as XxHaterTraderXx (Turbo Builders Club badge on the post, joined 05 Jun 2014), posting to Club Houses > Let's Make a Deal. The page is filmed with a handheld camera pointed at the monitor, not screen-captured: the frames are blurred, keystoned and moire-striped, so sizes and colours cannot be measured; no browser chrome or extension is legible. A camera rules out a capture tool restyling the page but not browser zoom.",
-      "role": "Below the message: grey Cancel, Preview and Post buttons in one row at the right, Preview without a chevron."
+      "role": "Below the message: grey Cancel, Preview and Post buttons in one row at the right, Preview without a chevron.",
+      "published": "2014-07-06T17:51:02-07:00",
+      "publishedUtc": "2014-07-07T00:51:02Z",
+      "videoDurationSeconds": 166
     },
     {
       "file": "forums/editor-video/forum-editor-122s.png",
       "originalFile": "forums/2014L-editor-video/20PD6FwDZnc-122.png",
       "originalUrl": "https://www.youtube.com/watch?v=20PD6FwDZnc",
       "viewer": "Signed in as XxHaterTraderXx (Turbo Builders Club badge on the post, joined 05 Jun 2014), posting to Club Houses > Let's Make a Deal. The page is filmed with a handheld camera pointed at the monitor, not screen-captured: the frames are blurred, keystoned and moire-striped, so sizes and colours cannot be measured; no browser chrome or extension is legible. A camera rules out a capture tool restyling the page but not browser zoom.",
-      "role": "The thread after posting: breadcrumb with Home | Search | MyForums at right, Track Thread, Sort: Oldest to newest, blue bars with Previous Thread / Next Thread, the post dated 07-06-2014 05:52 PM, Page 1 of 1, Add a Reply."
+      "role": "The thread after posting: breadcrumb with Home | Search | MyForums at right, Track Thread, Sort: Oldest to newest, blue bars with Previous Thread / Next Thread, the post dated 07-06-2014 05:52 PM, Page 1 of 1, Add a Reply.",
+      "published": "2014-07-06T17:51:02-07:00",
+      "publishedUtc": "2014-07-07T00:51:02Z",
+      "videoDurationSeconds": 166
     },
     {
       "file": "forums/editor-video/forum-editor-63s.png",
       "originalFile": "forums/2014L-editor-video/20PD6FwDZnc-63.png",
       "originalUrl": "https://www.youtube.com/watch?v=20PD6FwDZnc",
       "viewer": "Signed in as XxHaterTraderXx (Turbo Builders Club badge on the post, joined 05 Jun 2014), posting to Club Houses > Let's Make a Deal. The page is filmed with a handheld camera pointed at the monitor, not screen-captured: the frames are blurred, keystoned and moire-striped, so sizes and colours cannot be measured; no browser chrome or extension is legible. A camera rules out a capture tool restyling the page but not browser zoom.",
-      "role": "Upper breadcrumb ROBLOX Forum » Club Houses » Let's Make a Deal in bold blue, the plain New Post heading, bold right-aligned Subject: and Message: labels beside an empty text box and textarea."
+      "role": "Upper breadcrumb ROBLOX Forum » Club Houses » Let's Make a Deal in bold blue, the plain New Post heading, bold right-aligned Subject: and Message: labels beside an empty text box and textarea.",
+      "published": "2014-07-06T17:51:02-07:00",
+      "publishedUtc": "2014-07-07T00:51:02Z",
+      "videoDurationSeconds": 166
     },
     {
       "file": "forums/editor-video/forum-editor-79s.png",
       "originalFile": "forums/2014L-editor-video/20PD6FwDZnc-79.png",
       "originalUrl": "https://www.youtube.com/watch?v=20PD6FwDZnc",
       "viewer": "Signed in as XxHaterTraderXx (Turbo Builders Club badge on the post, joined 05 Jun 2014), posting to Club Houses > Let's Make a Deal. The page is filmed with a handheld camera pointed at the monitor, not screen-captured: the frames are blurred, keystoned and moire-striped, so sizes and colours cannot be measured; no browser chrome or extension is legible. A camera rules out a capture tool restyling the page but not browser zoom.",
-      "role": "The same with the Advertisement label above the breadcrumb; the textarea's text is in a monospace face (\"this is where you will post\")."
+      "role": "The same with the Advertisement label above the breadcrumb; the textarea's text is in a monospace face (\"this is where you will post\").",
+      "published": "2014-07-06T17:51:02-07:00",
+      "publishedUtc": "2014-07-07T00:51:02Z",
+      "videoDurationSeconds": 166
     },
     {
       "file": "forums/myforums-script/grab_tracked.lua",
@@ -4601,72 +4769,105 @@
       "originalFile": "groups/2014C-2014G-admin/98fx2x7JyUA-29.15.png",
       "originalUrl": "https://www.youtube.com/watch?v=98fx2x7JyUA&t=29s",
       "viewer": "Signed-in group administrator. The group owner shown at 29.15s is a different account from the signed-in account. Exact role permissions are unknown.",
-      "role": "Group title and Owned By, then the emblem and description. The recorder is scrolling while the page populates."
+      "role": "Group title and Owned By, then the emblem and description. The recorder is scrolling while the page populates.",
+      "published": "2014-03-22T06:16:23-07:00",
+      "publishedUtc": "2014-03-22T13:16:23Z",
+      "videoDurationSeconds": 161
     },
     {
       "file": "groups/admin/member-search-29.7s.png",
       "originalFile": "groups/2014C-2014G-admin/98fx2x7JyUA-29.7.png",
       "originalUrl": "https://www.youtube.com/watch?v=98fx2x7JyUA&t=29s",
       "viewer": "Signed-in group administrator. The group owner shown at 29.15s is a different account from the signed-in account. Exact role permissions are unknown.",
-      "role": "Member search, rank filter, Show All Members, rank selectors and Exile User actions. The treasury is in the right column of the same document."
+      "role": "Member search, rank filter, Show All Members, rank selectors and Exile User actions. The treasury is in the right column of the same document.",
+      "published": "2014-03-22T06:16:23-07:00",
+      "publishedUtc": "2014-03-22T13:16:23Z",
+      "videoDurationSeconds": 161
     },
     {
       "file": "groups/admin/role-permissions-37s.png",
       "originalFile": "groups/2014C-2014G-admin/98fx2x7JyUA-37.png",
       "originalUrl": "https://www.youtube.com/watch?v=98fx2x7JyUA&t=37s",
       "viewer": "Signed-in group administrator. The group owner shown at 29.15s is a different account from the signed-in account. Exact role permissions are unknown.",
-      "role": "Below relationships is a roles/permissions grid with editable name, description and rank, checkmarks and a color legend. The recorder overlays a caption along the bottom."
+      "role": "Below relationships is a roles/permissions grid with editable name, description and rank, checkmarks and a color legend. The recorder overlays a caption along the bottom.",
+      "published": "2014-03-22T06:16:23-07:00",
+      "publishedUtc": "2014-03-22T13:16:23Z",
+      "videoDurationSeconds": 161
     },
     {
       "file": "groups/admin/join-requests-40.2s.png",
       "originalFile": "groups/2014C-2014G-admin/98fx2x7JyUA-40.2.png",
       "originalUrl": "https://www.youtube.com/watch?v=98fx2x7JyUA&t=40s",
       "viewer": "Signed-in group administrator. The group owner shown at 29.15s is a different account from the signed-in account. Exact role permissions are unknown.",
-      "role": "Below Members, Join Requests with Search and Show All Join Requests, then Allies and Enemies side by side. Empty requests and existing allies have different controls."
+      "role": "Below Members, Join Requests with Search and Show All Join Requests, then Allies and Enemies side by side. Empty requests and existing allies have different controls.",
+      "published": "2014-03-22T06:16:23-07:00",
+      "publishedUtc": "2014-03-22T13:16:23Z",
+      "videoDurationSeconds": 161
     },
     {
       "file": "groups/admin/group-admin-settings-23s.png",
       "originalFile": "groups/2014C-2014G-admin/rU88GNdJgS0-23.png",
       "originalUrl": "https://www.youtube.com/watch?v=rU88GNdJgS0&t=23s",
       "viewer": "Signed-in group owner. The account at the top matches Owned By. Buy Clan is offered.",
-      "role": "/My/GroupAdmin.aspx. Emblem/file picker at left, Description in the middle, Settings at right. Buy Clan, Change Group Owner and Group Treasury funds sit down the right side; Members starts below the emblem and description. The pointer is in the ownership field."
+      "role": "/My/GroupAdmin.aspx. Emblem/file picker at left, Description in the middle, Settings at right. Buy Clan, Change Group Owner and Group Treasury funds sit down the right side; Members starts below the emblem and description. The pointer is in the ownership field.",
+      "published": "2014-07-12T04:57:42-07:00",
+      "publishedUtc": "2014-07-12T11:57:42Z",
+      "videoDurationSeconds": 54
     },
     {
       "file": "groups/create-group-video/create-group-75s.png",
       "originalFile": "groups/2014G-create-group-video/xWI0cypGl5Q-stream-75.png",
       "originalUrl": "https://www.youtube.com/watch?v=xWI0cypGl5Q",
       "viewer": "Signed in (TheDaftPunkG..., 13+, R$84 / 169 tickets), Chrome, Bandicam recording at 1920x1080. A user theme or extension restyles the site: black top banner and a black patterned page background outside the white content column. ROBLOX's served 2014 stylesheets (references/frame/2014-june/main.source.css) draw the blue banner, so colors, banner and background here are the user's, not ROBLOX's. Use the frame for the form's content and order only.",
-      "role": "Address ...CreateGroup.aspx; Create A Group heading; Name field; Description textarea; Emblem with Choose File / No file chosen; 'Creating a group costs R$100. By clicking Purchase, your account will be charged R$100.'; 'Need more ROBUX? Buy some here.'; Purchase and Cancel buttons; a right Settings box with Group Entry radios (Anyone can join, Manual Approval) and a 'User must have Builders Club' checkbox (cut off at the frame edge); classic footer with the TRUSTe seal; chat bar along the bottom."
+      "role": "Address ...CreateGroup.aspx; Create A Group heading; Name field; Description textarea; Emblem with Choose File / No file chosen; 'Creating a group costs R$100. By clicking Purchase, your account will be charged R$100.'; 'Need more ROBUX? Buy some here.'; Purchase and Cancel buttons; a right Settings box with Group Entry radios (Anyone can join, Manual Approval) and a 'User must have Builders Club' checkbox (cut off at the frame edge); classic footer with the TRUSTe seal; chat bar along the bottom.",
+      "published": "2014-07-19T12:06:27-07:00",
+      "publishedUtc": "2014-07-19T19:06:27Z",
+      "videoDurationSeconds": 322
     },
     {
       "file": "groups/group-admin-video/group-admin-12s.png",
       "originalFile": "groups/2014N-group-admin-video/BlouxptVEp0-12.png",
       "originalUrl": "https://www.youtube.com/watch?v=BlouxptVEp0",
-      "role": "The group page for its owner: a Funds: R$0 [ticket] 0 box above Controls with Group Admin, Advertise Group, Make Primary, Leave Group, Audit Log. That right column belongs to My Groups (another agent's surface); Rewind uses only the Audit Log button's existence: the audit log is a page of its own, /Groups/Audit.aspx?groupid=N in later Wayback captures."
+      "role": "The group page for its owner: a Funds: R$0 [ticket] 0 box above Controls with Group Admin, Advertise Group, Make Primary, Leave Group, Audit Log. That right column belongs to My Groups (another agent's surface); Rewind uses only the Audit Log button's existence: the audit log is a page of its own, /Groups/Audit.aspx?groupid=N in later Wayback captures.",
+      "published": "2014-11-16T12:25:08-08:00",
+      "publishedUtc": "2014-11-16T20:25:08Z",
+      "videoDurationSeconds": 60
     },
     {
       "file": "groups/group-admin-video/group-admin-18s.png",
       "originalFile": "groups/2014N-group-admin-video/BlouxptVEp0-18.png",
       "originalUrl": "https://www.youtube.com/watch?v=BlouxptVEp0",
-      "role": "Group Admin, Members: header with Group Funds as an underlined link, the menu Members, Group Info, Settings, Relationships, Places, Roles and Back To My Groups (no Revenue, Group Items or Audit Log entries); the Members heading; a left-aligned row of search box, Filter by rank, Search and Show All Members with no member count; one member card; Join Requests with No results...; no pager on one page. The status bar shows the menu links as GroupAdmin.aspx?gid=N#nav-roles."
+      "role": "Group Admin, Members: header with Group Funds as an underlined link, the menu Members, Group Info, Settings, Relationships, Places, Roles and Back To My Groups (no Revenue, Group Items or Audit Log entries); the Members heading; a left-aligned row of search box, Filter by rank, Search and Show All Members with no member count; one member card; Join Requests with No results...; no pager on one page. The status bar shows the menu links as GroupAdmin.aspx?gid=N#nav-roles.",
+      "published": "2014-11-16T12:25:08-08:00",
+      "publishedUtc": "2014-11-16T20:25:08Z",
+      "videoDurationSeconds": 60
     },
     {
       "file": "groups/group-admin-video/group-admin-20s.png",
       "originalFile": "groups/2014N-group-admin-video/BlouxptVEp0-20.png",
       "originalUrl": "https://www.youtube.com/watch?v=BlouxptVEp0",
-      "role": "Roles: one table with a grey header row (Name, Description, Rank (0-255), View All Permissions), each role's name, description and rank in boxes (owner's rank and Guest's row grey and fixed), a Permissions button and a red delete X beside custom roles; green Create New at the left and Save under the table; the italic note Use RoleSets to grant status and administrative permissions to valued group members."
+      "role": "Roles: one table with a grey header row (Name, Description, Rank (0-255), View All Permissions), each role's name, description and rank in boxes (owner's rank and Guest's row grey and fixed), a Permissions button and a red delete X beside custom roles; green Create New at the left and Save under the table; the italic note Use RoleSets to grant status and administrative permissions to valued group members.",
+      "published": "2014-11-16T12:25:08-08:00",
+      "publishedUtc": "2014-11-16T20:25:08Z",
+      "videoDurationSeconds": 60
     },
     {
       "file": "groups/group-admin-video/group-admin-31s.png",
       "originalFile": "groups/2014N-group-admin-video/BlouxptVEp0-31.png",
       "originalUrl": "https://www.youtube.com/watch?v=BlouxptVEp0",
-      "role": "Create New Roleset dialog: Purchasing a new RoleSet will cost R$25., Name:, Description:, Rank (1-254):, green Purchase and grey Cancel, and Your balance after this transaction will be R$175."
+      "role": "Create New Roleset dialog: Purchasing a new RoleSet will cost R$25., Name:, Description:, Rank (1-254):, green Purchase and grey Cancel, and Your balance after this transaction will be R$175.",
+      "published": "2014-11-16T12:25:08-08:00",
+      "publishedUtc": "2014-11-16T20:25:08Z",
+      "videoDurationSeconds": 60
     },
     {
       "file": "groups/group-admin-video/group-admin-45s.png",
       "originalFile": "groups/2014N-group-admin-video/BlouxptVEp0-45.png",
       "originalUrl": "https://www.youtube.com/watch?v=BlouxptVEp0",
-      "role": "The Roles table with a red error panel (A roleset with that name already exists! Your account has not been charged.) under a 728x90 user ad: the scale reference."
+      "role": "The Roles table with a red error panel (A roleset with that name already exists! Your account has not been charged.) under a 728x90 user ad: the scale reference.",
+      "published": "2014-11-16T12:25:08-08:00",
+      "publishedUtc": "2014-11-16T20:25:08Z",
+      "videoDurationSeconds": 60
     },
     {
       "file": "groups/group-search/group-search-20140421.html",
@@ -4699,7 +4900,10 @@
       "file": "groups/my-groups-video/my-groups-346s.png",
       "originalFile": "groups/2014C-my-groups-video/hLrUL270h0E-346.png",
       "originalUrl": "https://www.youtube.com/watch?v=hLrUL270h0E",
-      "role": "www.roblox.com/My/Groups.aspx, owner view (rank Admiral, 13+ account): Create and the group list, emblem, Owned By, My Rank, shout, Personal Servers / Members / Enemies / Store tabs (no Allies), Controls with Group Admin, Advertise Group, Remove Primary, Leave Group, Audit Log, and a skyscraper."
+      "role": "www.roblox.com/My/Groups.aspx, owner view (rank Admiral, 13+ account): Create and the group list, emblem, Owned By, My Rank, shout, Personal Servers / Members / Enemies / Store tabs (no Allies), Controls with Group Admin, Advertise Group, Remove Primary, Leave Group, Audit Log, and a skyscraper.",
+      "published": "2014-03-08T18:27:11-08:00",
+      "publishedUtc": "2014-03-09T02:27:11Z",
+      "videoDurationSeconds": 394
     },
     {
       "file": "help/community-guidelines-wiki.html",
@@ -4803,116 +5007,170 @@
       "file": "messages/builderman-welcome-2014-05-donor/builderman-welcome-39s.png",
       "originalFile": "messages/builderman-welcome-2014-05-donor/D0T0RS9q15M-39.0.png",
       "originalUrl": "https://www.youtube.com/watch?v=D0T0RS9q15M",
-      "role": "ROBLOX's 'The simple rules of ROBLOX, getting started!' opened, top: 'Hello, and welcome to ROBLOX!', the opening paragraph (a line break after 'a few'), rules 1–3 with 'Never give out your password!' in bold, and 'Those are the main rules--you can read the rest of them here [link].'"
+      "role": "ROBLOX's 'The simple rules of ROBLOX, getting started!' opened, top: 'Hello, and welcome to ROBLOX!', the opening paragraph (a line break after 'a few'), rules 1–3 with 'Never give out your password!' in bold, and 'Those are the main rules--you can read the rest of them here [link].'",
+      "published": "2020-11-03T10:51:15-08:00",
+      "publishedUtc": "2020-11-03T18:51:15Z",
+      "videoDurationSeconds": 48
     },
     {
       "file": "messages/builderman-welcome-2014-05-donor/builderman-welcome-42.5s.png",
       "originalFile": "messages/builderman-welcome-2014-05-donor/D0T0RS9q15M-42.5.png",
       "originalUrl": "https://www.youtube.com/watch?v=D0T0RS9q15M",
-      "role": "The same message scrolled to its end: 'Oh, and the final rule? Have fun. …' and '-The ROBLOX Team'."
+      "role": "The same message scrolled to its end: 'Oh, and the final rule? Have fun. …' and '-The ROBLOX Team'.",
+      "published": "2020-11-03T10:51:15-08:00",
+      "publishedUtc": "2020-11-03T18:51:15Z",
+      "videoDurationSeconds": 48
     },
     {
       "file": "messages/builderman-welcome-2014-05-donor/builderman-welcome-45s.png",
       "originalFile": "messages/builderman-welcome-2014-05-donor/D0T0RS9q15M-45.0.png",
       "originalUrl": "https://www.youtube.com/watch?v=D0T0RS9q15M",
-      "role": "The Inbox list: ROBLOX, 'The simple rules of ROBLOX, getting started!', and builderman, 'Welcome to ROBLOX', both May 16, 2014."
+      "role": "The Inbox list: ROBLOX, 'The simple rules of ROBLOX, getting started!', and builderman, 'Welcome to ROBLOX', both May 16, 2014.",
+      "published": "2020-11-03T10:51:15-08:00",
+      "publishedUtc": "2020-11-03T18:51:15Z",
+      "videoDurationSeconds": 48
     },
     {
       "file": "messages/builderman-welcome-2014-05-donor/builderman-welcome-46.92s.png",
       "originalFile": "messages/builderman-welcome-2014-05-donor/D0T0RS9q15M-46.92.png",
       "originalUrl": "https://www.youtube.com/watch?v=D0T0RS9q15M",
-      "role": "builderman's 'Welcome to ROBLOX' opened, complete with the signature. Seven paragraphs, a blank line between each: 'Hello, and welcome!' / 'ROBLOX is an ever-evolving place, where we're on anever ending quest to keep ROBLOX fun, safe, and creative for all of our builders. To that effect, we're constantly updating ROBLOX.' / 'Keep an eye on our company Blog for all of latest news and current happenings.' / 'If you're curious about how something works, our Help section is a great place to start.' / 'For a deeper look at some of the discussions that fuel our platform, jump into our Forums, ask questions and give feedback.' / 'Thanks again for stopping by, we can't wait to see what you can build!' / '-Builderman, CEO of ROBLOX'. 'anever ending' (one word, no hyphen) and 'all of latest' are in the stored text; Blog, Help and Forums are plain text."
+      "role": "builderman's 'Welcome to ROBLOX' opened, complete with the signature. Seven paragraphs, a blank line between each: 'Hello, and welcome!' / 'ROBLOX is an ever-evolving place, where we're on anever ending quest to keep ROBLOX fun, safe, and creative for all of our builders. To that effect, we're constantly updating ROBLOX.' / 'Keep an eye on our company Blog for all of latest news and current happenings.' / 'If you're curious about how something works, our Help section is a great place to start.' / 'For a deeper look at some of the discussions that fuel our platform, jump into our Forums, ask questions and give feedback.' / 'Thanks again for stopping by, we can't wait to see what you can build!' / '-Builderman, CEO of ROBLOX'. 'anever ending' (one word, no hyphen) and 'all of latest' are in the stored text; Blog, Help and Forums are plain text.",
+      "published": "2020-11-03T10:51:15-08:00",
+      "publishedUtc": "2020-11-03T18:51:15Z",
+      "videoDurationSeconds": 48
     },
     {
       "file": "messages/compose-reply/compose-reply-153s.png",
       "originalFile": "messages/2014F-compose-reply/LqqZh_E75os-153.png",
       "originalUrl": "https://www.youtube.com/watch?v=LqqZh_E75os&t=153s",
       "viewer": "Signed-in desktop Chrome sender on a named recipient profile, and reader of a received message. Taskbar reads June 17, 2014. Sticky notes, recording highlights, keyboard indicator and chat panels occlude parts of some frames.",
-      "role": "Reading a received message with sender, date and Report Abuse. The inline reply editor below contains quoted earlier text."
+      "role": "Reading a received message with sender, date and Report Abuse. The inline reply editor below contains quoted earlier text.",
+      "published": "2014-06-17T10:46:31-07:00",
+      "publishedUtc": "2014-06-17T17:46:31Z",
+      "videoDurationSeconds": 433
     },
     {
       "file": "messages/compose-reply/compose-reply-337s.png",
       "originalFile": "messages/2014F-compose-reply/LqqZh_E75os-337.png",
       "originalUrl": "https://www.youtube.com/watch?v=LqqZh_E75os&t=337s",
       "viewer": "Signed-in desktop Chrome sender on a named recipient profile, and reader of a received message. Taskbar reads June 17, 2014. Sticky notes, recording highlights, keyboard indicator and chat panels occlude parts of some frames.",
-      "role": "/My/NewMessage.aspx?RecipientID=… shows Send New Message, From and To profile names, Subject above Body, top leaderboard and right skyscraper. The subject is being edited."
+      "role": "/My/NewMessage.aspx?RecipientID=… shows Send New Message, From and To profile names, Subject above Body, top leaderboard and right skyscraper. The subject is being edited.",
+      "published": "2014-06-17T10:46:31-07:00",
+      "publishedUtc": "2014-06-17T17:46:31Z",
+      "videoDurationSeconds": 433
     },
     {
       "file": "messages/compose-reply/compose-reply-347.5s.png",
       "originalFile": "messages/2014F-compose-reply/LqqZh_E75os-347.5.png",
       "originalUrl": "https://www.youtube.com/watch?v=LqqZh_E75os&t=347s",
       "viewer": "Signed-in desktop Chrome sender on a named recipient profile, and reader of a received message. Taskbar reads June 17, 2014. Sticky notes, recording highlights, keyboard indicator and chat panels occlude parts of some frames.",
-      "role": "Bottom of the compose form with a red italic password warning and blue Send button aligned right."
+      "role": "Bottom of the compose form with a red italic password warning and blue Send button aligned right.",
+      "published": "2014-06-17T10:46:31-07:00",
+      "publishedUtc": "2014-06-17T17:46:31Z",
+      "videoDurationSeconds": 433
     },
     {
       "file": "messages/compose-reply/compose-reply-355s.png",
       "originalFile": "messages/2014F-compose-reply/LqqZh_E75os-355.png",
       "originalUrl": "https://www.youtube.com/watch?v=LqqZh_E75os&t=355s",
       "viewer": "Signed-in desktop Chrome sender on a named recipient profile, and reader of a received message. Taskbar reads June 17, 2014. Sticky notes, recording highlights, keyboard indicator and chat panels occlude parts of some frames.",
-      "role": "After Send the heading remains, with Successfully sent message., Go to Previous Page and Return Home."
+      "role": "After Send the heading remains, with Successfully sent message., Go to Previous Page and Return Home.",
+      "published": "2014-06-17T10:46:31-07:00",
+      "publishedUtc": "2014-06-17T17:46:31Z",
+      "videoDurationSeconds": 433
     },
     {
       "file": "messages/compose-reply/compose-reply-720p-150s.png",
       "originalFile": "messages/2014F-compose-reply/LqqZh_E75os-720p-150.png",
       "originalUrl": "https://www.youtube.com/watch?v=LqqZh_E75os&t=150s",
       "viewer": "Signed-in desktop Chrome sender on a named recipient profile, and reader of a received message. Taskbar reads June 17, 2014. Sticky notes, recording highlights, keyboard indicator and chat panels occlude parts of some frames.",
-      "role": "The 720p stream (format 136, player client web_embedded, retrieved November 15, 2026): the received message read by its recipient, the avatar above the bold subject, the byline 'EliteGamingChicken wrote at 6/17/2014 10:14:12 AM:' flush with the subject, Report Abuse in pale red at the right, and the body text about 19 CSS px left of the avatar, subject and byline (0.937 recorded px per CSS px)."
+      "role": "The 720p stream (format 136, player client web_embedded, retrieved November 15, 2026): the received message read by its recipient, the avatar above the bold subject, the byline 'EliteGamingChicken wrote at 6/17/2014 10:14:12 AM:' flush with the subject, Report Abuse in pale red at the right, and the body text about 19 CSS px left of the avatar, subject and byline (0.937 recorded px per CSS px).",
+      "published": "2014-06-17T10:46:31-07:00",
+      "publishedUtc": "2014-06-17T17:46:31Z",
+      "videoDurationSeconds": 433
     },
     {
       "file": "messages/inbox-video/inbox-01-115s.png",
       "originalFile": "messages/2014E-inbox-video/i9eKPJEZGM8-115.png",
       "originalUrl": "https://www.youtube.com/watch?v=i9eKPJEZGM8&t=115s",
       "viewer": "Signed-in desktop inbox. May 19 is the publication date, not a verified recording date.",
-      "role": "ROBLOX - How to check your messages (by steps)"
+      "role": "ROBLOX - How to check your messages (by steps)",
+      "published": "2014-05-19T06:32:53-07:00",
+      "publishedUtc": "2014-05-19T13:32:53Z",
+      "videoDurationSeconds": 119
     },
     {
       "file": "messages/inbox-video/inbox-01-720p-115s.png",
       "originalFile": "messages/2014E-inbox-video/i9eKPJEZGM8-720p-115.png",
       "originalUrl": "https://www.youtube.com/watch?v=i9eKPJEZGM8&t=115s",
       "viewer": "Signed-in desktop inbox. May 19 is the publication date, not a verified recording date.",
-      "role": "ROBLOX - How to check your messages (by steps)"
+      "role": "ROBLOX - How to check your messages (by steps)",
+      "published": "2014-05-19T06:32:53-07:00",
+      "publishedUtc": "2014-05-19T13:32:53Z",
+      "videoDurationSeconds": 119
     },
     {
       "file": "messages/inbox-video/inbox-02-10s.png",
       "originalFile": "messages/2014M-inbox-video/qx_gipFJyTM-10.png",
       "originalUrl": "https://www.youtube.com/watch?v=qx_gipFJyTM",
-      "role": "June-generation banner with the My ROBLOX submenu; a 728x90 ad with Advertisement and Report above the page; Inbox, Sent, Notifications (count) and Archive tabs; a toolbar of select-all, Archive, Mark As Read and Mark As Unread with the Page 3 of 4 pager at its right; rows of sender, subject - preview and date (dated 5/30/2014); a 160x600 skyscraper beside the list."
+      "role": "June-generation banner with the My ROBLOX submenu; a 728x90 ad with Advertisement and Report above the page; Inbox, Sent, Notifications (count) and Archive tabs; a toolbar of select-all, Archive, Mark As Read and Mark As Unread with the Page 3 of 4 pager at its right; rows of sender, subject - preview and date (dated 5/30/2014); a 160x600 skyscraper beside the list.",
+      "published": "2014-05-31T14:05:57-07:00",
+      "publishedUtc": "2014-05-31T21:05:57Z",
+      "videoDurationSeconds": 40
     },
     {
       "file": "messages/inbox-video/inbox-03-storyboard-2.png",
       "originalFile": "messages/2014M-inbox-video/ZcNXbjsu8V8-storyboard-2.png",
       "originalUrl": "https://www.youtube.com/watch?v=ZcNXbjsu8V8",
-      "role": "Inbox rows with sender avatars; the message view: back arrow and Delete, the avatar with the bold subject and \"[Roblox System Message] was sent at 7/26/2014\" beside it, the body below; Money My Transactions (Transaction Type: Purchases) and Trade Items (Trade Type: Inbound, How do I send a trade?, Date, Expires, Trade Partner, Status)."
+      "role": "Inbox rows with sender avatars; the message view: back arrow and Delete, the avatar with the bold subject and \"[Roblox System Message] was sent at 7/26/2014\" beside it, the body below; Money My Transactions (Transaction Type: Purchases) and Trade Items (Trade Type: Inbound, How do I send a trade?, Date, Expires, Trade Partner, Status).",
+      "published": "2014-07-27T07:37:21-07:00",
+      "publishedUtc": "2014-07-27T14:37:21Z",
+      "videoDurationSeconds": 146
     },
     {
       "file": "messages/notification-count/notification-count-11s.png",
       "originalFile": "messages/2014D-notification-count/yt-2l_f9C0c6g-stream-11.00.png",
       "originalUrl": "https://www.youtube.com/watch?v=-2l_f9C0c6g",
-      "role": "Reader (#!/inbox?messageIdx=0): the same four tabs with the Notifications count still shown; back arrow, Archive, Reply; avatar above the bold subject; inset 'name wrote at 12/16/2014 10:05 PM' byline; Report Abuse at right; body."
+      "role": "Reader (#!/inbox?messageIdx=0): the same four tabs with the Notifications count still shown; back arrow, Archive, Reply; avatar above the bold subject; inset 'name wrote at 12/16/2014 10:05 PM' byline; Report Abuse at right; body.",
+      "published": "2014-12-16T20:13:46-08:00",
+      "publishedUtc": "2014-12-17T04:13:46Z",
+      "videoDurationSeconds": 109
     },
     {
       "file": "messages/notification-count/notification-count-5s.png",
       "originalFile": "messages/2014D-notification-count/yt-2l_f9C0c6g-stream-5.00.png",
       "originalUrl": "https://www.youtube.com/watch?v=-2l_f9C0c6g",
-      "role": "Inbox selected; Inbox, Sent, Notifications with a count box reading 2, Archive; select-all, Archive, Mark As Read, Mark As Unread; Page 1 of 226 pager; rows with full-body avatars, bold grey senders, subject - preview and dated times, including a ROBLOX 'Friend Request: Accepted' row; leaderboard above and skyscraper beside the list."
+      "role": "Inbox selected; Inbox, Sent, Notifications with a count box reading 2, Archive; select-all, Archive, Mark As Read, Mark As Unread; Page 1 of 226 pager; rows with full-body avatars, bold grey senders, subject - preview and dated times, including a ROBLOX 'Friend Request: Accepted' row; leaderboard above and skyscraper beside the list.",
+      "published": "2014-12-16T20:13:46-08:00",
+      "publishedUtc": "2014-12-17T04:13:46Z",
+      "videoDurationSeconds": 109
     },
     {
       "file": "messages/notification-count/notification-count-69s.png",
       "originalFile": "messages/2014D-notification-count/yt-2l_f9C0c6g-stream-69.00.png",
       "originalUrl": "https://www.youtube.com/watch?v=-2l_f9C0c6g",
-      "role": "Reply editor below the body: textarea, red italic password warning, checked Include Previous Message, Send reply below. Corroborates the December 8-9, 2014 discussion already recorded in references/messages/early-2015/manifest.json."
+      "role": "Reply editor below the body: textarea, red italic password warning, checked Include Previous Message, Send reply below. Corroborates the December 8-9, 2014 discussion already recorded in references/messages/early-2015/manifest.json.",
+      "published": "2014-12-16T20:13:46-08:00",
+      "publishedUtc": "2014-12-17T04:13:46Z",
+      "videoDurationSeconds": 109
     },
     {
       "file": "messages/received-video/received-2s.png",
       "originalFile": "messages/2014F-received-video/B3EB4WRb8xc-2.png",
       "originalUrl": "https://www.youtube.com/watch?v=B3EB4WRb8xc&t=2s",
-      "viewer": "The signed-in recipient, browser zoomed in (the 970px column fills about 1000 recorded px). The byline's own date is June 23, 2014. The party panel covers the right column."
+      "viewer": "The signed-in recipient, browser zoomed in (the 970px column fills about 1000 recorded px). The byline's own date is June 23, 2014. The party panel covers the right column.",
+      "published": "2014-06-24T13:43:21-07:00",
+      "publishedUtc": "2014-06-24T20:43:21Z",
+      "videoDurationSeconds": 8
     },
     {
       "file": "moderation/warning-3s.png",
       "originalFile": "moderation/2014D-not-approved/9qCWgYBoxNo-t3-warning.png",
       "originalUrl": "https://www.youtube.com/watch?v=9qCWgYBoxNo",
-      "role": "Warning heading; same intro, Reviewed:, Moderator Note: and Reason/Offensive Item box; then 'You may re-activate your account by agreeing to our Terms of Service.' (Terms of Service underlined link), an unchecked checkbox labelled I Agree, a grayed (disabled) Reactivate My Account button, and a Logout button. No appeals line, no disabled-for line."
+      "role": "Warning heading; same intro, Reviewed:, Moderator Note: and Reason/Offensive Item box; then 'You may re-activate your account by agreeing to our Terms of Service.' (Terms of Service underlined link), an unchecked checkbox labelled I Agree, a grayed (disabled) Reactivate My Account button, and a Logout button. No appeals line, no disabled-for line.",
+      "published": "2015-04-22T21:02:44-07:00",
+      "publishedUtc": "2015-04-23T04:02:44Z",
+      "videoDurationSeconds": 6
     },
     {
       "file": "moderation/banned-one-day-6s.png",
@@ -4924,7 +5182,10 @@
       "file": "moderation/banned-one-day-1s.png",
       "originalFile": "moderation/2014D-not-approved/i7ye_xYDKHY-t1-banned-1-day.png",
       "originalUrl": "https://www.youtube.com/watch?v=i7ye_xYDKHY",
-      "role": "Banned for 1 Day with Reason: Inappropriate and a multi-line Offensive Item (Subject: ... | Body: ...), re-activate after 5/26/2015 8:39:29 PM, appeals line, Logout."
+      "role": "Banned for 1 Day with Reason: Inappropriate and a multi-line Offensive Item (Subject: ... | Body: ...), re-activate after 5/26/2015 8:39:29 PM, appeals line, Logout.",
+      "published": "2015-05-26T12:24:37-07:00",
+      "publishedUtc": "2015-05-26T19:24:37Z",
+      "videoDurationSeconds": 227
     },
     {
       "file": "moderation/wayback-2015-01-18-NotApproved-ID-13167439.body.html",
@@ -4944,63 +5205,90 @@
       "file": "moderation/banned-seven-days-10s.png",
       "originalFile": "moderation/2014D-not-approved/xeFtsDJRVhc-t10-banned-7-days.png",
       "originalUrl": "https://www.youtube.com/watch?v=xeFtsDJRVhc",
-      "role": "URL www.roblox.com/Membership/NotApproved.aspx?ID=89156720, tab ROBLOX | Disabled Ac..., Banned for 7 Days, no Reason/Offensive Item box when the moderation targeted an image (Moderator Note: This image is inappropriate for ROBLOX.), 'Your account has been disabled for 7 days. You may re-activate it after 9/5/2015 2:15:56 PM.', appeals line, Logout. Earlier frames show the page loading first as a bare panel before the site chrome appears."
+      "role": "URL www.roblox.com/Membership/NotApproved.aspx?ID=89156720, tab ROBLOX | Disabled Ac..., Banned for 7 Days, no Reason/Offensive Item box when the moderation targeted an image (Moderator Note: This image is inappropriate for ROBLOX.), 'Your account has been disabled for 7 days. You may re-activate it after 9/5/2015 2:15:56 PM.', appeals line, Logout. Earlier frames show the page loading first as a bare panel before the site chrome appears.",
+      "published": "2015-08-29T23:05:41-07:00",
+      "publishedUtc": "2015-08-30T06:05:41Z",
+      "videoDurationSeconds": 30
     },
     {
       "file": "money/members-video/money-members-storyboard-14.jpg",
       "originalFile": "money/2014F-members-video/iYHrTW4T6f4-storyboard-14.jpg",
       "originalUrl": "https://www.youtube.com/watch?v=iYHrTW4T6f4&t=625s",
       "viewer": "Signed-in desktop browser",
-      "role": "Catalog audio detail with a speaker image and playback affordance, creator information in the center and right-side action and ad."
+      "role": "Catalog audio detail with a speaker image and playback affordance, creator information in the center and right-side action and ad.",
+      "published": "2014-06-08T06:58:46-07:00",
+      "publishedUtc": "2014-06-08T13:58:46Z",
+      "videoDurationSeconds": 709
     },
     {
       "file": "money/members-video/money-members-storyboard-6.jpg",
       "originalFile": "money/2014F-members-video/iYHrTW4T6f4-storyboard-6.jpg",
       "originalUrl": "https://www.youtube.com/watch?v=iYHrTW4T6f4&t=268s",
       "viewer": "Signed-in desktop browser",
-      "role": "Signed-in Trade Currency confirmation over the darkened balance page."
+      "role": "Signed-in Trade Currency confirmation over the darkened balance page.",
+      "published": "2014-06-08T06:58:46-07:00",
+      "publishedUtc": "2014-06-08T13:58:46Z",
+      "videoDurationSeconds": 709
     },
     {
       "file": "money/members-video/money-members-storyboard-7.jpg",
       "originalFile": "money/2014F-members-video/iYHrTW4T6f4-storyboard-7.jpg",
       "originalUrl": "https://www.youtube.com/watch?v=iYHrTW4T6f4&t=312s",
       "viewer": "Signed-in desktop browser",
-      "role": "Currency exchange with four tabs, stacked position/history links, two rate columns, a buy control, leaderboard and right-side ad."
+      "role": "Currency exchange with four tabs, stacked position/history links, two rate columns, a buy control, leaderboard and right-side ad.",
+      "published": "2014-06-08T06:58:46-07:00",
+      "publishedUtc": "2014-06-08T13:58:46Z",
+      "videoDurationSeconds": 709
     },
     {
       "file": "money/trade-currency-video/trade-currency-01-1s.png",
       "originalFile": "money/2014E-trade-currency-video/9fqKqhl9ioE-stream-1.png",
       "originalUrl": "https://www.youtube.com/watch?v=9fqKqhl9ioE",
       "viewer": "Signed in, own Money page (/My/Money.aspx), 13+ account (13+ badge in the banner). Builders Club level not visible. Chrome on a Windows 7-style taskbar; a screen-recorder overlay at the top left reads 1360x768. No browser extension or zoom is visible; page zoom is not verifiable.",
-      "role": "Address bar /My/Money.aspx#/#MyTransactions_tab. Old banner (Home, Games, Catalog, Leaderboards, Builders Club, Forum, More) with the sub-navigation Profile, Character, Friends, Groups, Inventory, Develop, Sets, Trade, Money, Advertising, Account. Leaderboard ad above four tabs (My Transactions, Summary, Trade Currency, Trade Items); Transaction Type select (Purchases); Date, Member, Description columns with avatar heads and ROBUX amounts. Notepad covers the right half."
+      "role": "Address bar /My/Money.aspx#/#MyTransactions_tab. Old banner (Home, Games, Catalog, Leaderboards, Builders Club, Forum, More) with the sub-navigation Profile, Character, Friends, Groups, Inventory, Develop, Sets, Trade, Money, Advertising, Account. Leaderboard ad above four tabs (My Transactions, Summary, Trade Currency, Trade Items); Transaction Type select (Purchases); Date, Member, Description columns with avatar heads and ROBUX amounts. Notepad covers the right half.",
+      "published": "2014-05-03T13:01:56-07:00",
+      "publishedUtc": "2014-05-03T20:01:56Z",
+      "videoDurationSeconds": 270
     },
     {
       "file": "money/trade-currency-video/trade-currency-01-11s.png",
       "originalFile": "money/2014E-trade-currency-video/9fqKqhl9ioE-stream-11.png",
       "originalUrl": "https://www.youtube.com/watch?v=9fqKqhl9ioE",
       "viewer": "Signed in, own Money page (/My/Money.aspx), 13+ account (13+ badge in the banner). Builders Club level not visible. Chrome on a Windows 7-style taskbar; a screen-recorder overlay at the top left reads 1360x768. No browser extension or zoom is visible; page zoom is not verifiable.",
-      "role": "Same My Transactions tab, more rows visible beside the Notepad."
+      "role": "Same My Transactions tab, more rows visible beside the Notepad.",
+      "published": "2014-05-03T13:01:56-07:00",
+      "publishedUtc": "2014-05-03T20:01:56Z",
+      "videoDurationSeconds": 270
     },
     {
       "file": "money/trade-currency-video/trade-currency-01-207s.png",
       "originalFile": "money/2014E-trade-currency-video/9fqKqhl9ioE-stream-207.png",
       "originalUrl": "https://www.youtube.com/watch?v=9fqKqhl9ioE",
       "viewer": "Signed in, own Money page (/My/Money.aspx), 13+ account (13+ badge in the banner). Builders Club level not visible. Chrome on a Windows 7-style taskbar; a screen-recorder overlay at the top left reads 1360x768. No browser extension or zoom is visible; page zoom is not verifiable.",
-      "role": "Address bar /My/Money.aspx#/#TradeCurrency_tab. Green Trade button, left menu (My ROBUX Positions, My Positions, Trade History, Trade History), 'You do not have any open ROBUX trades.' with First Previous Next Last, Pair BUX/TIX, Rate, Spread, High/Low, Available Tickets and Available Robux columns, green Buy Robux button and a skyscraper ad."
+      "role": "Address bar /My/Money.aspx#/#TradeCurrency_tab. Green Trade button, left menu (My ROBUX Positions, My Positions, Trade History, Trade History), 'You do not have any open ROBUX trades.' with First Previous Next Last, Pair BUX/TIX, Rate, Spread, High/Low, Available Tickets and Available Robux columns, green Buy Robux button and a skyscraper ad.",
+      "published": "2014-05-03T13:01:56-07:00",
+      "publishedUtc": "2014-05-03T20:01:56Z",
+      "videoDurationSeconds": 270
     },
     {
       "file": "money/trade-currency-video/trade-currency-01-213s.png",
       "originalFile": "money/2014E-trade-currency-video/9fqKqhl9ioE-stream-213.png",
       "originalUrl": "https://www.youtube.com/watch?v=9fqKqhl9ioE",
       "viewer": "Signed in, own Money page (/My/Money.aspx), 13+ account (13+ badge in the banner). Builders Club level not visible. Chrome on a Windows 7-style taskbar; a screen-recorder overlay at the top left reads 1360x768. No browser extension or zoom is visible; page zoom is not verifiable.",
-      "role": "Trade Currency modal over the darkened page: Trade Type (Market Order / Limit Order radios with help icons), What I'll give (amount + Robux select), What I want (amount + Tickets select), Allow Split Trades checkbox, green Trade and grey Cancel, and the note 'Your money will be held for safe-keeping until either the trade executes or you cancel your position.'"
+      "role": "Trade Currency modal over the darkened page: Trade Type (Market Order / Limit Order radios with help icons), What I'll give (amount + Robux select), What I want (amount + Tickets select), Allow Split Trades checkbox, green Trade and grey Cancel, and the note 'Your money will be held for safe-keeping until either the trade executes or you cancel your position.'",
+      "published": "2014-05-03T13:01:56-07:00",
+      "publishedUtc": "2014-05-03T20:01:56Z",
+      "videoDurationSeconds": 270
     },
     {
       "file": "money/trade-currency-video/trade-currency-02-180s.png",
       "originalFile": "money/2014D-trade-currency-video/B8UVeVwHmqI-180.png",
       "originalUrl": "https://www.youtube.com/watch?v=B8UVeVwHmqI",
       "viewer": "Signed in, own Money page (address bar www.roblox.com/My/Money.aspx#/#TradeCurrency_tab), 0 R$ and 10 Tickets, Upgrade Now in the rail (no Builders Club shown). Chrome on Windows; the one toolbar extension is Avira Browser Safety (red icon), not a page styler. The frame is the screen scaled to about two thirds (the 238px 'You do not have any open ROBUX trades.' line measures 160px), so sizes are not read from it.",
-      "role": "My R$ Positions selected with no open trades: 'You do not have any open ROBUX trades.' over a pager reading 'First Previous Next Last' with no page number. Pair BUX/TIX, Rate 17.042/0.0000, Spread -17042, High/Low 759.00/0.0027, Available Tickets rows 'N @ 17.042:1' and Available Robux rows from '60 @ Market' then 'N @ 1:17.024'."
+      "role": "My R$ Positions selected with no open trades: 'You do not have any open ROBUX trades.' over a pager reading 'First Previous Next Last' with no page number. Pair BUX/TIX, Rate 17.042/0.0000, Spread -17042, High/Low 759.00/0.0027, Available Tickets rows 'N @ 17.042:1' and Available Robux rows from '60 @ Market' then 'N @ 1:17.024'.",
+      "published": "2014-12-23T07:20:12-08:00",
+      "publishedUtc": "2014-12-23T15:20:12Z",
+      "videoDurationSeconds": 348
     },
     {
       "file": "profiles/november/profile-own.css",
@@ -5019,35 +5307,50 @@
       "file": "profiles/own-profile-video/own-profile-01-72s.png",
       "originalFile": "profiles/2014F-own-profile-video/LqqZh_E75os-72.png",
       "originalUrl": "https://www.youtube.com/watch?v=LqqZh_E75os&t=72s",
-      "viewer": "the signed-in account owner on web.roblox.com/User.aspx (no ID). A Rewind-unrelated sticky note, a recording highlight, a keyboard indicator, the website chat and the party panel cover parts of the page."
+      "viewer": "the signed-in account owner on web.roblox.com/User.aspx (no ID). A Rewind-unrelated sticky note, a recording highlight, a keyboard indicator, the website chat and the party panel cover parts of the page.",
+      "published": "2014-06-17T10:46:31-07:00",
+      "publishedUtc": "2014-06-17T17:46:31Z",
+      "videoDurationSeconds": 433
     },
     {
       "file": "profiles/own-profile-video/own-profile-02-100s.png",
       "originalFile": "profiles/2014A-own-profile-video/xdnUvUKC1Sc-100.png",
       "originalUrl": "https://www.youtube.com/watch?v=xdnUvUKC1Sc",
       "viewer": "The signed-in owner Gummyyyyyy (13+, R$2, 175 tickets) on www.roblox.com/User.aspx?submenu=true, Chrome with Chinese-language bookmarks and toolbar extension icons, which sit outside the page; sticky-note overlays cover parts of the left column. Page zoom about 100% (the 970px column fills about half the 1920px frame).",
-      "role": "Active Places: the place's accordion header, the grey gear button with its arrow at the right above 'Visited 21 times (1 last week)', and the place image."
+      "role": "Active Places: the place's accordion header, the grey gear button with its arrow at the right above 'Visited 21 times (1 last week)', and the place image.",
+      "published": "2014-04-27T13:41:07-07:00",
+      "publishedUtc": "2014-04-27T20:41:07Z",
+      "videoDurationSeconds": 678
     },
     {
       "file": "profiles/own-profile-video/own-profile-02-120s.png",
       "originalFile": "profiles/2014A-own-profile-video/xdnUvUKC1Sc-120.png",
       "originalUrl": "https://www.youtube.com/watch?v=xdnUvUKC1Sc",
       "viewer": "The signed-in owner Gummyyyyyy (13+, R$2, 175 tickets) on www.roblox.com/User.aspx?submenu=true, Chrome with Chinese-language bookmarks and toolbar extension icons, which sit outside the page; sticky-note overlays cover parts of the left column. Page zoom about 100% (the 970px column fills about half the 1920px frame).",
-      "role": "Under the place, the green Play, Build and Edit buttons and the footer link 'Manage My Places'; then My Friends with the blue Edit button."
+      "role": "Under the place, the green Play, Build and Edit buttons and the footer link 'Manage My Places'; then My Friends with the blue Edit button.",
+      "published": "2014-04-27T13:41:07-07:00",
+      "publishedUtc": "2014-04-27T20:41:07Z",
+      "videoDurationSeconds": 678
     },
     {
       "file": "profiles/own-profile-video/own-profile-02-238s.png",
       "originalFile": "profiles/2014A-own-profile-video/xdnUvUKC1Sc-238.png",
       "originalUrl": "https://www.youtube.com/watch?v=xdnUvUKC1Sc",
       "viewer": "The signed-in owner Gummyyyyyy (13+, R$2, 175 tickets) on www.roblox.com/User.aspx?submenu=true, Chrome with Chinese-language bookmarks and toolbar extension icons, which sit outside the page; sticky-note overlays cover parts of the left column. Page zoom about 100% (the 970px column fills about half the 1920px frame).",
-      "role": "Statistics for the owner: Friends 58, Friends Invited 0, Forum Posts 0, Place Visits 21, Knockouts 4, Wipeouts 293, Highest Ever Voting Accuracy 50%, right-aligned bold labels in one column, then Gummyyyyyy's Sets with View Subscribed and Inventory."
+      "role": "Statistics for the owner: Friends 58, Friends Invited 0, Forum Posts 0, Place Visits 21, Knockouts 4, Wipeouts 293, Highest Ever Voting Accuracy 50%, right-aligned bold labels in one column, then Gummyyyyyy's Sets with View Subscribed and Inventory.",
+      "published": "2014-04-27T13:41:07-07:00",
+      "publishedUtc": "2014-04-27T20:41:07Z",
+      "videoDurationSeconds": 678
     },
     {
       "file": "profiles/owner-inventory-shop/owner-inventory-shop-300s.png",
       "originalFile": "profiles/2014D-owner-inventory-shop/lafnseA4Iww-300.png",
       "originalUrl": "https://www.youtube.com/watch?v=lafnseA4Iww",
       "viewer": "The profile's owner (Scectix), signed in, without Builders Club (0 ROBUX, 188 Tickets, no membership ribbon), in Chrome on www.roblox.com/User.aspx at a 1360x768 recording. The page is at 100% zoom: the 40px navbar and 1276px-wide frame match the served layout. No user style or translation; the Chrome extension icons at the address bar's end draw nothing in the page.",
-      "role": "Scectix's Sets ('This user has no sets.', View Subscribed), then Inventory with Hats selected: a centred blue 'Shop' link above the six-column item rows. Other frames of the same recording (about 306 to 318 s, not saved) show the same Shop link with Faces selected."
+      "role": "Scectix's Sets ('This user has no sets.', View Subscribed), then Inventory with Hats selected: a centred blue 'Shop' link above the six-column item rows. Other frames of the same recording (about 306 to 318 s, not saved) show the same Shop link with Faces selected.",
+      "published": "2014-12-16T18:29:44-08:00",
+      "publishedUtc": "2014-12-17T02:29:44Z",
+      "videoDurationSeconds": 428
     },
     {
       "file": "renders/avatar/avatar-1-1b43eb63-2014-09-08.png",
@@ -7136,19 +7439,28 @@
       "file": "runtime/bootstrapper/studio-bootstrapper-42s.png",
       "originalFile": "runtime/bootstrapper-2014/9QoF7nZUJqc-stream-42.png",
       "role": "Captioned window titled ROBLOX Studio 2013 with its small icon and a red close box; the ROBLOX Studio R icon at the left of the client area; Installing ROBLOX Studio 2013 ... above a green progress bar on a light grey track; no Cancel button.",
-      "originalUrl": "https://www.youtube.com/watch?v=9QoF7nZUJqc"
+      "originalUrl": "https://www.youtube.com/watch?v=9QoF7nZUJqc",
+      "published": "2014-04-13T18:13:35-07:00",
+      "publishedUtc": "2014-04-14T01:13:35Z",
+      "videoDurationSeconds": 82
     },
     {
       "file": "runtime/bootstrapper/studio-configuring-46.5s.png",
       "originalFile": "runtime/bootstrapper-2014/9QoF7nZUJqc-stream-46_5.png",
       "role": "Configuring Roblox... with the bar restarted from the left.",
-      "originalUrl": "https://www.youtube.com/watch?v=9QoF7nZUJqc"
+      "originalUrl": "https://www.youtube.com/watch?v=9QoF7nZUJqc",
+      "published": "2014-04-13T18:13:35-07:00",
+      "publishedUtc": "2014-04-14T01:13:35Z",
+      "videoDurationSeconds": 82
     },
     {
       "file": "runtime/bootstrapper/studio-up-to-date-47.5s.png",
       "originalFile": "runtime/bootstrapper-2014/9QoF7nZUJqc-stream-47_5.png",
       "role": "ROBLOX Studio 2013 is up-to-date with a moving (marquee) green segment, held until the Studio splash screen appears.",
-      "originalUrl": "https://www.youtube.com/watch?v=9QoF7nZUJqc"
+      "originalUrl": "https://www.youtube.com/watch?v=9QoF7nZUJqc",
+      "published": "2014-04-13T18:13:35-07:00",
+      "publishedUtc": "2014-04-14T01:13:35Z",
+      "videoDurationSeconds": 82
     },
     {
       "file": "runtime/bootstrapper/bootstrapper-0.285-dialog-130.bin",
@@ -7164,19 +7476,28 @@
       "file": "runtime/bootstrapper/bootstrapper-connecting-frame-14.png",
       "originalFile": "runtime/bootstrapper-2014/jevvimWOnpk-fps2-frame014.png",
       "role": "The redesigned window with Connecting to ROBLOX... above the green bar; the cursor covers RO.",
-      "originalUrl": "https://www.youtube.com/watch?v=jevvimWOnpk"
+      "originalUrl": "https://www.youtube.com/watch?v=jevvimWOnpk",
+      "published": "2015-06-28T06:27:22-07:00",
+      "publishedUtc": "2015-06-28T13:27:22Z",
+      "videoDurationSeconds": 35
     },
     {
       "file": "runtime/bootstrapper/bootstrapper-window-4.5s.png",
       "originalFile": "runtime/bootstrapper-2014/jevvimWOnpk-stream-4_5.png",
       "role": "Borderless white window over the game page, centered red R logo, Getting the latest Roblox... above a green marquee bar; the download bar names RobloxPlayerLauncher.exe (846 KB) from setup.roblox.com.",
-      "originalUrl": "https://www.youtube.com/watch?v=jevvimWOnpk"
+      "originalUrl": "https://www.youtube.com/watch?v=jevvimWOnpk",
+      "published": "2015-06-28T06:27:22-07:00",
+      "publishedUtc": "2015-06-28T13:27:22Z",
+      "videoDurationSeconds": 35
     },
     {
       "file": "runtime/bootstrapper/bootstrapper-file-check-7.5s.png",
       "originalFile": "runtime/bootstrapper-2014/jevvimWOnpk-stream-7_5.png",
       "role": "The same window with Performing file check...",
-      "originalUrl": "https://www.youtube.com/watch?v=jevvimWOnpk"
+      "originalUrl": "https://www.youtube.com/watch?v=jevvimWOnpk",
+      "published": "2015-06-28T06:27:22-07:00",
+      "publishedUtc": "2015-06-28T13:27:22Z",
+      "videoDurationSeconds": 35
     },
     {
       "file": "sets/main.css",
@@ -7591,49 +7912,70 @@
       "originalFile": "studio/2014D-save-dialog/6nRU9YADeeo-133.25.png",
       "originalUrl": "https://www.youtube.com/watch?v=6nRU9YADeeo",
       "viewer": "The uploader, signed in (My Models lists their own models).",
-      "role": "Chooser 'Choose an existing model to overwrite, or create a new model.': the gray wrench (Create New) tile unhovered, model tiles with bold centered names (unrendered thumbnails draw an empty white box), gray Cancel in the footer."
+      "role": "Chooser 'Choose an existing model to overwrite, or create a new model.': the gray wrench (Create New) tile unhovered, model tiles with bold centered names (unrendered thumbnails draw an empty white box), gray Cancel in the footer.",
+      "published": "2014-12-19T21:16:19-08:00",
+      "publishedUtc": "2014-12-20T05:16:19Z",
+      "videoDurationSeconds": 283
     },
     {
       "file": "studio/save-dialog/save-dialog-135s.png",
       "originalFile": "studio/2014D-save-dialog/6nRU9YADeeo-135.png",
       "originalUrl": "https://www.youtube.com/watch?v=6nRU9YADeeo",
       "viewer": "The uploader, signed in (My Models lists their own models).",
-      "role": "The same chooser with the wrench tile hovered (bg-selected_thumb gradient, #A7A7A7 border)."
+      "role": "The same chooser with the wrench tile hovered (bg-selected_thumb gradient, #A7A7A7 border).",
+      "published": "2014-12-19T21:16:19-08:00",
+      "publishedUtc": "2014-12-20T05:16:19Z",
+      "videoDurationSeconds": 283
     },
     {
       "file": "studio/save-dialog/save-dialog-140s.png",
       "originalFile": "studio/2014D-save-dialog/6nRU9YADeeo-140.png",
       "originalUrl": "https://www.youtube.com/watch?v=6nRU9YADeeo",
       "viewer": "The uploader, signed in (My Models lists their own models).",
-      "role": "Basic Settings: Name:, Description:, Genre: All, 'Copy-Lock' with a checked 'Locked' and a help icon, 'Comments:' with a checked 'Allow comments', green Finish and gray Cancel. The Toolbox at the left: My Models, the search box, a centered bold 'Sort by Relevance', and 'by <creator>' on the hovered item."
+      "role": "Basic Settings: Name:, Description:, Genre: All, 'Copy-Lock' with a checked 'Locked' and a help icon, 'Comments:' with a checked 'Allow comments', green Finish and gray Cancel. The Toolbox at the left: My Models, the search box, a centered bold 'Sort by Relevance', and 'by <creator>' on the hovered item.",
+      "published": "2014-12-19T21:16:19-08:00",
+      "publishedUtc": "2014-12-20T05:16:19Z",
+      "videoDurationSeconds": 283
     },
     {
       "file": "studio/save-dialog/save-dialog-176s.png",
       "originalFile": "studio/2014D-save-dialog/6nRU9YADeeo-176.png",
       "originalUrl": "https://www.youtube.com/watch?v=6nRU9YADeeo",
       "viewer": "The uploader, signed in (My Models lists their own models).",
-      "role": "Upload: 'Uploading to \"Lava jumps\"', the blue bar, a blue OK button and '100% Completed'; no footer buttons."
+      "role": "Upload: 'Uploading to \"Lava jumps\"', the blue bar, a blue OK button and '100% Completed'; no footer buttons.",
+      "published": "2014-12-19T21:16:19-08:00",
+      "publishedUtc": "2014-12-20T05:16:19Z",
+      "videoDurationSeconds": 283
     },
     {
       "file": "studio/save-dialog/save-dialog-228s.png",
       "originalFile": "studio/2014D-save-dialog/6nRU9YADeeo-228.png",
       "originalUrl": "https://www.youtube.com/watch?v=6nRU9YADeeo",
       "viewer": "The uploader, signed in (My Models lists their own models).",
-      "role": "The Toolbox menu open: Decals, Models, My Decals, My Models, Recent decals, Recent models, ROBLOX Sets."
+      "role": "The Toolbox menu open: Decals, Models, My Decals, My Models, Recent decals, Recent models, ROBLOX Sets.",
+      "published": "2014-12-19T21:16:19-08:00",
+      "publishedUtc": "2014-12-20T05:16:19Z",
+      "videoDurationSeconds": 283
     },
     {
       "file": "studio/save-dialog/save-dialog-229s.png",
       "originalFile": "studio/2014D-save-dialog/6nRU9YADeeo-229.png",
       "originalUrl": "https://www.youtube.com/watch?v=6nRU9YADeeo",
       "viewer": "The uploader, signed in (My Models lists their own models).",
-      "role": "The same menu with My Models highlighted."
+      "role": "The same menu with My Models highlighted.",
+      "published": "2014-12-19T21:16:19-08:00",
+      "publishedUtc": "2014-12-20T05:16:19Z",
+      "videoDurationSeconds": 283
     },
     {
       "file": "studio/save-dialog/save-dialog-232s.png",
       "originalFile": "studio/2014D-save-dialog/6nRU9YADeeo-232.png",
       "originalUrl": "https://www.youtube.com/watch?v=6nRU9YADeeo",
       "viewer": "The uploader, signed in (My Models lists their own models).",
-      "role": "My Models after the upload: three 85px columns in the 285px dock, royal-blue two-line names."
+      "role": "My Models after the upload: three 85px columns in the 285px dock, royal-blue two-line names.",
+      "published": "2014-12-19T21:16:19-08:00",
+      "publishedUtc": "2014-12-20T05:16:19Z",
+      "videoDurationSeconds": 283
     },
     {
       "file": "studio/welcome/page-2015-09-18.css",
@@ -7663,26 +8005,38 @@
       "file": "trade/window-video/trade-window-storyboard-3.png",
       "originalFile": "trade/2014L-window-video/ZcNXbjsu8V8-storyboard-3.png",
       "originalUrl": "https://www.youtube.com/watch?v=ZcNXbjsu8V8",
-      "role": "The trade window: the partner's avatar with \"Trade was opened with Shedletsky\" and \"Expires in 4 days\", ITEMS YOU WILL GIVE and ITEMS YOU WILL RECEIVE with Value in R$, item tiles named above their images, and an item tooltip with Avg. Price and Orig. Price. Same layout as the November 2013-March 2014 donors and the January 2015 recording the 2014 theme's trade window follows."
+      "role": "The trade window: the partner's avatar with \"Trade was opened with Shedletsky\" and \"Expires in 4 days\", ITEMS YOU WILL GIVE and ITEMS YOU WILL RECEIVE with Value in R$, item tiles named above their images, and an item tooltip with Avg. Price and Orig. Price. Same layout as the November 2013-March 2014 donors and the January 2015 recording the 2014 theme's trade window follows.",
+      "published": "2014-07-27T07:37:21-07:00",
+      "publishedUtc": "2014-07-27T14:37:21Z",
+      "videoDurationSeconds": 146
     },
     {
       "file": "user-ads/create-video/create-user-ad-storyboard-1.png",
       "originalFile": "user-ads/2014M-create-video/6fzvc80noQg-storyboard-1.png",
       "originalUrl": "https://www.youtube.com/watch?v=6fzvc80noQg",
-      "role": "The standalone Create a User Ad page under the June-generation banner: a 728x90 ad, Create a User Ad, Instructions, the three template rows with blue Download buttons, Upload an Ad and Name your Ad fields, green Upload and a closing note. Same arrangement as the 2014 theme's /My/NewUserAd.aspx page."
+      "role": "The standalone Create a User Ad page under the June-generation banner: a 728x90 ad, Create a User Ad, Instructions, the three template rows with blue Download buttons, Upload an Ad and Name your Ad fields, green Upload and a closing note. Same arrangement as the 2014 theme's /My/NewUserAd.aspx page.",
+      "published": "2014-05-23T19:31:57-07:00",
+      "publishedUtc": "2014-05-24T02:31:57Z",
+      "videoDurationSeconds": 237
     },
     {
       "file": "user-ads/create-video/create-user-ad-storyboard-7.png",
       "originalFile": "user-ads/2014M-create-video/6fzvc80noQg-storyboard-7.png",
       "originalUrl": "https://www.youtube.com/watch?v=6fzvc80noQg",
-      "role": "Develop's Ads tab: Build New and the category list, ad rows with thumbnail, name, statistics columns and a gear menu, a skyscraper ad at right. Same arrangement as the 2014 theme's Ads tab; too small for finer detail."
+      "role": "Develop's Ads tab: Build New and the category list, ad rows with thumbnail, name, statistics columns and a gear menu, a skyscraper ad at right. Same arrangement as the 2014 theme's Ads tab; too small for finer detail.",
+      "published": "2014-05-23T19:31:57-07:00",
+      "publishedUtc": "2014-05-24T02:31:57Z",
+      "videoDurationSeconds": 237
     },
     {
       "file": "user-ads/create/create-user-ad-149s.png",
       "originalFile": "user-ads/2014F-create/-Pq68Q0Q-MM-149.png",
       "originalUrl": "https://www.youtube.com/watch?v=-Pq68Q0Q-MM&t=149s",
       "viewer": "Signed-in desktop Internet Explorer viewer at /My/NewUserAd.aspx with targetID; Bandicam watermark overlays the browser toolbar.",
-      "role": "Create a User Ad. Instructions list 728×90 Banner, 160×600 Skyscraper and 300×250 Rectangle with Download buttons. Below are Upload an Ad, Name Your Ad, green Upload and the moderator-approval note."
+      "role": "Create a User Ad. Instructions list 728×90 Banner, 160×600 Skyscraper and 300×250 Rectangle with Download buttons. Below are Upload an Ad, Name Your Ad, green Upload and the moderator-approval note.",
+      "published": "2014-06-18T19:34:53-07:00",
+      "publishedUtc": "2014-06-19T02:34:53Z",
+      "videoDurationSeconds": 600
     },
     {
       "file": "frame/holidays/christmas-catalog-20141218.html",

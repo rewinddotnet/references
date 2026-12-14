@@ -14120,6 +14120,36 @@
       "role": "Linked by the February 2015 Change log in the xblock skin.",
       "sha256": "d565c01cf05fc39889707a1781922328c574d71e4a99e74582b34d2a547adbd8",
       "linkedFrom": "wiki/change-log-20150214053819.html"
+    },
+    {
+      "file": "blog/captures/2014-04-three-devs-make-a-game-in-mere-hours-at-the-first-blox-faire.html",
+      "originalFile": "three-devs-make-a-game-in-mere-hours-at-the-first-blox-faire-20150223153557.source.html",
+      "originalUrl": "http://blog.roblox.com:80/2014/04/three-devs-make-a-game-in-mere-hours-at-the-first-blox-faire/",
+      "capture": "20150223153557",
+      "archiveUrl": "https://web.archive.org/web/20150223153557id_/http://blog.roblox.com:80/2014/04/three-devs-make-a-game-in-mere-hours-at-the-first-blox-faire/",
+      "role": "February 23, 2015 article linked by Events & Tours. The earlier April 13, 2014 response did not contain the post.",
+      "sha256": "daf1ad5c96e6d11625a1d488db1e09f26f7f4a322a96f1015ea7f6929ade8737",
+      "linkedFrom": "corp/captures/events-tours-2015-02-28.html"
+    },
+    {
+      "file": "blog/media/BLOXFaire2.jpg",
+      "originalFile": "BLOXFaire2.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2014/04/BLOXFaire2.jpg",
+      "capture": "20150210172222",
+      "archiveUrl": "https://web.archive.org/web/20150210172222id_/http://blog.roblox.com/wp-content/uploads/2014/04/BLOXFaire2.jpg",
+      "role": "Original image address in the Blog article.",
+      "sha256": "a683524339564b73ed86e076865cb85368f3bc4098d4fba897ddaddec033ef4c",
+      "linkedFrom": "blog/captures/2014-04-three-devs-make-a-game-in-mere-hours-at-the-first-blox-faire.html"
+    },
+    {
+      "file": "blog/media/BLOXFaireLead.jpg",
+      "originalFile": "BLOXFaireLead.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2014/04/BLOXFaireLead.jpg",
+      "capture": "20150210170641",
+      "archiveUrl": "https://web.archive.org/web/20150210170641id_/http://blog.roblox.com/wp-content/uploads/2014/04/BLOXFaireLead.jpg",
+      "role": "Original image address in the Blog article.",
+      "sha256": "a0d13456d7255f20a0cfd01dc79b82789eb5b5076450192bd8c450de4a414d2a",
+      "linkedFrom": "blog/captures/2014-04-three-devs-make-a-game-in-mere-hours-at-the-first-blox-faire.html"
     }
   ],
   "notes": {
@@ -14210,6 +14240,7 @@
     "frame/holidays/scope": "Samples near Halloween, Thanksgiving and Christmas. Each page links the ordinary site and page bundles. No separate /CSS/Themes/ holiday stylesheet appears in these captures. The samples establish only the recorded page states.",
     "membership/gamecards/scope": "The February 7 document identifies the country, retailer and prize images. Shared art is under shared/gamecards at the repository root. Only prize images matching period CDN identifiers are included here. Current replacements for missing thumbnails do not establish their historical appearance.",
     "duplicates/wiki/media/RobloxWikiLogo.png": "{\"file\":\"site-pages/pages/media/29ceffa3cfd06d19b8bb.png\",\"originalUrl\":\"http://wiki.roblox.com/images/1/13/RobloxWikiLogo.png\",\"capture\":\"20150224063150\",\"archiveUrl\":\"https://web.archive.org/web/20150224063150id_/http://wiki.roblox.com/images/1/13/RobloxWikiLogo.png\",\"role\":\"Linked by the February 2015 Change log in the xblock skin.\",\"sha256\":\"217d925ffdf0d65c3aba99e69dc6202804f9ea21533f9afcdedb75c647a57968\",\"linkedFrom\":\"wiki/change-log-20150214053819.html\"}",
-    "wiki/change-log": "February 14, 2015 article, with the four linked stylesheet responses and the same logo preserved on February 24. The logo is stored once under site-pages/pages/media."
+    "wiki/change-log": "February 14, 2015 article, with the four linked stylesheet responses and the same logo preserved on February 24. The logo is stored once under site-pages/pages/media.",
+    "blog/blox-faire": "The February 23 article and the February 10 image responses establish the link from Events & Tours and both embedded pictures. The served HTML contains a video shortcode. Video playback is unverified."
   }
 }

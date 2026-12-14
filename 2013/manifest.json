@@ -17739,6 +17739,386 @@
       "role": "Corporate press attachment linked from both Information/Assets and the ROBLOX Press Kit. October 2012 donor.",
       "sha256": "c2fc1de55a3332cee541b9b1b1a34dbdb1e142ac8a85d5176b7c047e728f1350",
       "linkedFrom": "spring/corp/information-assets.html"
+    },
+    {
+      "file": "spring/blog/2008-11-its-the-economy-2.html",
+      "originalFile": "its-the-economy-2-20130308223616.source.html",
+      "originalUrl": "http://blog.roblox.com/2008/11/its-the-economy-2/",
+      "capture": "20130308223616",
+      "archiveUrl": "https://web.archive.org/web/20130308223616id_/http://blog.roblox.com/2008/11/its-the-economy-2/",
+      "role": "March 8, 2013 capture linked by the corporate Information/Assets pages in the Spring and June editions.",
+      "sha256": "661a2c331e10762307c5c6638018ce051bf7f6e3cfc2ae4b36d57a11f5f0907e",
+      "linkedFrom": "spring/corp/information-assets.html"
+    },
+    {
+      "file": "spring/blog/2012-05-roblox-studio-2-0-nearing-beta-testing.html",
+      "originalFile": "roblox-studio-2-0-nearing-beta-testing-20130308220446.source.html",
+      "originalUrl": "http://blog.roblox.com/2012/05/roblox-studio-2-0-nearing-beta-testing/",
+      "capture": "20130308220446",
+      "archiveUrl": "https://web.archive.org/web/20130308220446id_/http://blog.roblox.com/2012/05/roblox-studio-2-0-nearing-beta-testing/",
+      "role": "Spring 2013 capture of the Studio 2.0 article linked from revision 64777 of the Studio Wiki tour.",
+      "sha256": "711cf690b7bb5848481b0fa6b581285e5530baa45340ba8de079455d7b381e47",
+      "linkedFrom": "wiki/studio-20130530012553.html"
+    },
+    {
+      "file": "spring/blog/2012-08-the-beginners-guide-to-the-roblox-economy.html",
+      "originalFile": "12978-20120909121107.source.html",
+      "originalUrl": "http://blog.roblox.com:80/2012/08/12978/?",
+      "capture": "20120909121107",
+      "archiveUrl": "https://web.archive.org/web/20120909121107id_/http://blog.roblox.com:80/2012/08/12978/?",
+      "role": "September 9, 2012 donor for the introduction to the economy linked by Information/Assets. The article uses the roblox2012 WordPress theme.",
+      "sha256": "ac2d94fa1eaf73aa846e05a20c1ebb1e405b407fee1eaf43315b549937b75a2f",
+      "linkedFrom": "spring/corp/information-assets.html"
+    },
+    {
+      "file": "spring/blog/2012-08-the-revamped-roblox-catalog-arrives.html",
+      "originalFile": "the-revamped-roblox-catalog-arrives-20130308204928.source.html",
+      "originalUrl": "http://blog.roblox.com/2012/08/the-revamped-roblox-catalog-arrives/",
+      "capture": "20130308204928",
+      "archiveUrl": "https://web.archive.org/web/20130308204928id_/http://blog.roblox.com/2012/08/the-revamped-roblox-catalog-arrives/",
+      "role": "March 8, 2013 capture linked by the corporate Information/Assets pages in the Spring and June editions.",
+      "sha256": "752cc6fc079cc50c97a6cd28f83c05c7670d42f278f40b26c6b1737d522e767d",
+      "linkedFrom": "spring/corp/information-assets.html"
+    },
+    {
+      "file": "spring/blog/2012-09-groups-the-armies-organizations-think-tanks-and-clubs-of-roblox.html",
+      "originalFile": "groups-the-armies-organizations-think-tanks-and-clubs-of-roblox-20130308215138.source.html",
+      "originalUrl": "http://blog.roblox.com/2012/09/groups-the-armies-organizations-think-tanks-and-clubs-of-roblox/",
+      "capture": "20130308215138",
+      "archiveUrl": "https://web.archive.org/web/20130308215138id_/http://blog.roblox.com/2012/09/groups-the-armies-organizations-think-tanks-and-clubs-of-roblox/",
+      "role": "March 8, 2013 capture linked by the corporate Information/Assets pages in the Spring and June editions.",
+      "sha256": "a21343f6f52f172f8f4bdea8edd485d136fb38dd8bc5548b093e625674e4d0d0",
+      "linkedFrom": "spring/corp/information-assets.html"
+    },
+    {
+      "file": "spring/blog/2012-09-user-ads-on-roblox-how-they-work.html",
+      "originalFile": "user-ads-on-roblox-how-they-work-20130308213336.source.html",
+      "originalUrl": "http://blog.roblox.com/2012/09/user-ads-on-roblox-how-they-work/",
+      "capture": "20130308213336",
+      "archiveUrl": "https://web.archive.org/web/20130308213336id_/http://blog.roblox.com/2012/09/user-ads-on-roblox-how-they-work/",
+      "role": "March 8, 2013 capture linked by the corporate Information/Assets pages in the Spring and June editions.",
+      "sha256": "3db8ccfd3a90fe42b338ba4447481df6b1d7a081b1a06a7e94c22b79f3ebf1fc",
+      "linkedFrom": "spring/corp/information-assets.html"
+    },
+    {
+      "file": "spring/blog/media-sources/2012-08-the-revamped-roblox-catalog-arrives.html",
+      "originalFile": "migrated-the-revamped-roblox-catalog-arrives-20211007122114.source.html",
+      "originalUrl": "https://blog.roblox.com/2012/08/the-revamped-roblox-catalog-arrives/",
+      "capture": "20211007122114",
+      "archiveUrl": "https://web.archive.org/web/20211007122114id_/https://blog.roblox.com/2012/08/the-revamped-roblox-catalog-arrives/",
+      "role": "Later WordPress article used to identify migrated images. The body and layout are outside the target window.",
+      "sha256": "73cab5499bbaaf36625a39eb676d3be5746fbd9d7404b1eeb6b6d497474ba8ba",
+      "linkedFrom": "spring/blog/2012-08-the-revamped-roblox-catalog-arrives.html"
+    },
+    {
+      "file": "spring/blog/media-sources/2012-09-groups-the-armies-organizations-think-tanks-and-clubs-of-roblox.html",
+      "originalFile": "migrated-groups-the-armies-organizations-think-tanks-and-clubs-of-roblox-20211028141652.source.html",
+      "originalUrl": "https://blog.roblox.com/2012/09/groups-the-armies-organizations-think-tanks-and-clubs-of-roblox/",
+      "capture": "20211028141652",
+      "archiveUrl": "https://web.archive.org/web/20211028141652id_/https://blog.roblox.com/2012/09/groups-the-armies-organizations-think-tanks-and-clubs-of-roblox/",
+      "role": "Later WordPress article used to identify migrated images. The body and layout are outside the target window.",
+      "sha256": "2a6922abfa97e43a95da90fe5c8a306e934c47553a76d439310c98c3783a2d3b",
+      "linkedFrom": "spring/blog/2012-09-groups-the-armies-organizations-think-tanks-and-clubs-of-roblox.html"
+    },
+    {
+      "file": "spring/blog/media-sources/2012-09-user-ads-on-roblox-how-they-work.html",
+      "originalFile": "migrated-user-ads-on-roblox-how-they-work-20190825053851.source.html",
+      "originalUrl": "https://blog.roblox.com/2012/09/user-ads-on-roblox-how-they-work/",
+      "capture": "20190825053851",
+      "archiveUrl": "https://web.archive.org/web/20190825053851id_/https://blog.roblox.com/2012/09/user-ads-on-roblox-how-they-work/",
+      "role": "Later WordPress article used to identify migrated images. The body and layout are outside the target window.",
+      "sha256": "cebacb116da599fd548d466f5f67c3a52fccc9c771cf0769ad5ed4961d95f6a9",
+      "linkedFrom": "spring/blog/2012-09-user-ads-on-roblox-how-they-work.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2008-11-image.png",
+      "originalFile": "image.png",
+      "originalUrl": "http://community.roblox.com/wp-content/uploads/2008/11/image.png",
+      "capture": "20150706085155",
+      "archiveUrl": "https://web.archive.org/web/20150706085155id_/http://community.roblox.com/wp-content/uploads/2008/11/image.png",
+      "role": "Original image address in the Blog article.",
+      "sha256": "6f3eb3b233ebbbfeada64894a7c646109d8c67bc1b53d14aaa02927693d22a71",
+      "linkedFrom": "spring/blog/2008-11-its-the-economy-2.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2008-11-image1.png",
+      "originalFile": "image1.png",
+      "originalUrl": "http://community.roblox.com/wp-content/uploads/2008/11/image1.png",
+      "capture": "20150706074808",
+      "archiveUrl": "https://web.archive.org/web/20150706074808id_/http://community.roblox.com/wp-content/uploads/2008/11/image1.png",
+      "role": "Original image address in the Blog article.",
+      "sha256": "30e42181ac921a9bba54769ead8855b2e3df42995fae42dfe21d7eac2ff83eb9",
+      "linkedFrom": "spring/blog/2008-11-its-the-economy-2.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2008-11-image2.png",
+      "originalFile": "image2.png",
+      "originalUrl": "http://community.roblox.com/wp-content/uploads/2008/11/image2.png",
+      "capture": "20150706071812",
+      "archiveUrl": "https://web.archive.org/web/20150706071812id_/http://community.roblox.com/wp-content/uploads/2008/11/image2.png",
+      "role": "Original image address in the Blog article.",
+      "sha256": "eac476711c5584d277034e1eaed265c5a2c07608d12720e6c3010afcbbe55c9d",
+      "linkedFrom": "spring/blog/2008-11-its-the-economy-2.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-05-ROBLOX-Studio-2.0-1024x392.jpg",
+      "originalFile": "ROBLOX-Studio-2.0-1024x392.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-1024x392.jpg",
+      "capture": "20120525224024",
+      "archiveUrl": "https://web.archive.org/web/20120525224024id_/http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-1024x392.jpg",
+      "role": "Original image address in the Blog article.",
+      "sha256": "2ed178409a3867f66b270ed57da8f0770844a921dfb12b819aaabc099ff8563e",
+      "linkedFrom": "spring/blog/2012-05-roblox-studio-2-0-nearing-beta-testing.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-05-ROBLOX-Studio-2.0-Screenshot-1024x773.png",
+      "originalFile": "ROBLOX-Studio-2.0-Screenshot-1024x773.png",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-Screenshot-1024x773.png",
+      "capture": "20130308220457",
+      "archiveUrl": "https://web.archive.org/web/20130308220457id_/http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-Screenshot-1024x773.png",
+      "role": "Original image address in the Blog article.",
+      "sha256": "0fd416753ade720f24f85116d011fcc6a554e141c68e30af728863e2a00e41a7",
+      "linkedFrom": "spring/blog/2012-05-roblox-studio-2-0-nearing-beta-testing.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-05-ROBLOX-Studio-2.0-Screenshot.png",
+      "originalFile": "ROBLOX-Studio-2.0-Screenshot.png",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-Screenshot.png",
+      "capture": "20160827015819",
+      "archiveUrl": "https://web.archive.org/web/20160827015819id_/http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-Screenshot.png",
+      "role": "Original image address in the link to the full image in the Blog article.",
+      "sha256": "1ddc892938f4268e1de43b6a0583b1fd9fdce9d67e845a2d04435314707c0afc",
+      "linkedFrom": "spring/blog/2012-05-roblox-studio-2-0-nearing-beta-testing.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-05-ROBLOX-Studio-2.0.jpg",
+      "originalFile": "ROBLOX-Studio-2.0.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0.jpg",
+      "capture": "20130308205414",
+      "archiveUrl": "https://web.archive.org/web/20130308205414id_/http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0.jpg",
+      "role": "Original image address in the link to the full image in the Blog article.",
+      "sha256": "38b43aed4d35a3e7853117fadfc9b27f330da3f17fb17b143e3ccdc116f607c3",
+      "linkedFrom": "spring/blog/2012-05-roblox-studio-2-0-nearing-beta-testing.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-05-Trade-System-Screenshot.jpg",
+      "originalFile": "Trade-System-Screenshot.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/05/Trade-System-Screenshot.jpg",
+      "capture": "20120523215008",
+      "archiveUrl": "https://web.archive.org/web/20120523215008id_/http://blog.roblox.com/wp-content/uploads/2012/05/Trade-System-Screenshot.jpg",
+      "role": "Original image address in the Blog article.",
+      "sha256": "8c767987371132a9a6caefa103696a2c8f4cbf561077b34190b91ab1d12ddcf9",
+      "linkedFrom": "spring/blog/tag-trading-system.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-08-Catalog-Collage-300x229.jpg",
+      "originalFile": "Catalog-Collage-300x229.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/08/Catalog-Collage-300x229.jpg",
+      "capture": "20130308191432",
+      "archiveUrl": "https://web.archive.org/web/20130308191432id_/http://blog.roblox.com/wp-content/uploads/2012/08/Catalog-Collage-300x229.jpg",
+      "role": "Original image address in the Blog article.",
+      "sha256": "b2862717e15553157957afe2ad5ae2cdc06713f14c53281443c2a007fedd068d",
+      "linkedFrom": "spring/blog/2012-08-the-revamped-roblox-catalog-arrives.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-08-Catalog-Collage.jpg",
+      "originalFile": "Catalog-Collage.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/08/Catalog-Collage.jpg",
+      "capture": "20130308215447",
+      "archiveUrl": "https://web.archive.org/web/20130308215447id_/http://blog.roblox.com/wp-content/uploads/2012/08/Catalog-Collage.jpg",
+      "role": "Original image address in the link to the full image in the Blog article.",
+      "sha256": "595f0e86f72831cd9109ff85c5b3dabb742ef03c4801b94c2f2fcdfef3076016",
+      "linkedFrom": "spring/blog/2012-08-the-revamped-roblox-catalog-arrives.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-08-Trading-System-One-Week-Challenge.jpg",
+      "originalFile": "Trading-System-One-Week-Challenge.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/08/Trading-System-One-Week-Challenge.jpg",
+      "capture": "20120825134346",
+      "archiveUrl": "https://web.archive.org/web/20120825134346id_/http://blog.roblox.com/wp-content/uploads/2012/08/Trading-System-One-Week-Challenge.jpg",
+      "role": "Original image address in the Blog article.",
+      "sha256": "564d938176602f8e5d48ae172ba0ffc500f0db18eac6d2be7bf78fd3bb1ab0c4",
+      "linkedFrom": "spring/blog/tag-trading-system.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-08-buildersclub.jpg",
+      "originalFile": "buildersclub.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/08/buildersclub.jpg",
+      "capture": "20130823202557",
+      "archiveUrl": "https://web.archive.org/web/20130823202557id_/http://blog.roblox.com/wp-content/uploads/2012/08/buildersclub.jpg",
+      "role": "Original image address in the Blog article.",
+      "sha256": "d0395930622e9a4e2e4ca53652098144fe99d48e6acc048f63270269fc69d970",
+      "linkedFrom": "spring/blog/2012-08-the-beginners-guide-to-the-roblox-economy.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-08-currencyexchange.jpg",
+      "originalFile": "currencyexchange.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/08/currencyexchange.jpg",
+      "capture": "20130823202557",
+      "archiveUrl": "https://web.archive.org/web/20130823202557id_/http://blog.roblox.com/wp-content/uploads/2012/08/currencyexchange.jpg",
+      "role": "Original image address in the Blog article.",
+      "sha256": "e874819aac9b085061f42eb3822a23959389c8ccf8276b3d57decfecc3f57d77",
+      "linkedFrom": "spring/blog/2012-08-the-beginners-guide-to-the-roblox-economy.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-08-groups1.jpg",
+      "originalFile": "groups1.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/08/groups1.jpg",
+      "capture": "20130823202557",
+      "archiveUrl": "https://web.archive.org/web/20130823202557id_/http://blog.roblox.com/wp-content/uploads/2012/08/groups1.jpg",
+      "role": "Original image address in the Blog article.",
+      "sha256": "b0e9e385fe8ad8b58ba10c7a014532599c07ebc84bef581700c2d97928076db1",
+      "linkedFrom": "spring/blog/2012-08-the-beginners-guide-to-the-roblox-economy.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-08-limited-items.jpg",
+      "originalFile": "limited-items.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/08/limited-items.jpg",
+      "capture": "20130823202557",
+      "archiveUrl": "https://web.archive.org/web/20130823202557id_/http://blog.roblox.com/wp-content/uploads/2012/08/limited-items.jpg",
+      "role": "Original image address in the Blog article.",
+      "sha256": "3155db813b2cea8de5b8f95c5648e1855b14482fe4144ce9a4566a95dfde47a7",
+      "linkedFrom": "spring/blog/2012-08-the-beginners-guide-to-the-roblox-economy.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-08-robux1.jpg",
+      "originalFile": "robux1.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/08/robux1.jpg",
+      "capture": "20120806201428",
+      "archiveUrl": "https://web.archive.org/web/20120806201428id_/http://blog.roblox.com/wp-content/uploads/2012/08/robux1.jpg",
+      "role": "Original image address in the Blog article.",
+      "sha256": "2fd377bb4e65f4e8c0d63f2fd834ef8a7b3d14047f3d8d63638d4f0c27a3a95b",
+      "linkedFrom": "spring/blog/2012-08-the-beginners-guide-to-the-roblox-economy.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-08-userad1.jpg",
+      "originalFile": "userad1.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/08/userad1.jpg",
+      "capture": "20130823202557",
+      "archiveUrl": "https://web.archive.org/web/20130823202557id_/http://blog.roblox.com/wp-content/uploads/2012/08/userad1.jpg",
+      "role": "Original image address in the Blog article.",
+      "sha256": "20a06ef827ba0f3079aa63def2e99cfb77f9fbc88ce374480968da4ad954a434",
+      "linkedFrom": "spring/blog/2012-08-the-beginners-guide-to-the-roblox-economy.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-09-ROBLOX-Groups.jpg",
+      "originalFile": "ROBLOX-Groups.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/09/ROBLOX-Groups.jpg",
+      "capture": "20130308215147",
+      "archiveUrl": "https://web.archive.org/web/20130308215147id_/http://blog.roblox.com/wp-content/uploads/2012/09/ROBLOX-Groups.jpg",
+      "role": "Original image address in the Blog article.",
+      "sha256": "ff6f4474697991374732e74f6a0e9055a87a6249d18be10515f5a6ad6ba5fb2d",
+      "linkedFrom": "spring/blog/2012-09-groups-the-armies-organizations-think-tanks-and-clubs-of-roblox.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-09-Top-Groups.png",
+      "originalFile": "Top-Groups.png",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/09/Top-Groups.png",
+      "capture": "20130308200818",
+      "archiveUrl": "https://web.archive.org/web/20130308200818id_/http://blog.roblox.com/wp-content/uploads/2012/09/Top-Groups.png",
+      "role": "Original image address in the Blog article.",
+      "sha256": "08b82eae802d849956b59eacbdc67e417e1864f83dac849baa44a77277ec5bae",
+      "linkedFrom": "spring/blog/2012-09-groups-the-armies-organizations-think-tanks-and-clubs-of-roblox.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-09-groupshot.jpg",
+      "originalFile": "groupshot.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/09/groupshot.jpg",
+      "capture": "20130406023043",
+      "archiveUrl": "https://web.archive.org/web/20130406023043id_/http://blog.roblox.com/wp-content/uploads/2012/09/groupshot.jpg",
+      "role": "Original image address in the Blog sidebar.",
+      "sha256": "054f42cdadb4a41de9c6bd6c554420197a21048ac320707cde32de32c0bd1b2b",
+      "linkedFrom": "spring/blog/2012-08-the-beginners-guide-to-the-roblox-economy.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-09-userads2.jpg",
+      "originalFile": "userads2.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/09/userads2.jpg",
+      "capture": "20130622043127",
+      "archiveUrl": "https://web.archive.org/web/20130622043127id_/http://blog.roblox.com/wp-content/uploads/2012/09/userads2.jpg",
+      "role": "Original image address in the Blog sidebar.",
+      "sha256": "3afc5e5fc631d1ebc539daa4f2b7691ed6571f36fd7619bd3d689bb29bb8de59",
+      "linkedFrom": "spring/blog/2012-08-the-beginners-guide-to-the-roblox-economy.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2012-11-RobloxTradeGraphic2.jpg",
+      "originalFile": "RobloxTradeGraphic2.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2012/11/RobloxTradeGraphic2.jpg",
+      "capture": "20131110193457",
+      "archiveUrl": "https://web.archive.org/web/20131110193457id_/http://blog.roblox.com/wp-content/uploads/2012/11/RobloxTradeGraphic2.jpg",
+      "role": "Original image address in the Blog article.",
+      "sha256": "dc330c4d3e897e6bc976bbcc3f836f605dff7c357f3d1e77955eccd9523e59a1",
+      "linkedFrom": "spring/blog/tag-trading-system.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2017-02-Fort-Borealis.jpg",
+      "originalFile": "Fort-Borealis.jpg",
+      "originalUrl": "https://blog.roblox.com/wp-content/uploads/2017/02/Fort-Borealis.jpg",
+      "capture": "20190905100547",
+      "archiveUrl": "https://web.archive.org/web/20190905100547id_/https://blog.roblox.com/wp-content/uploads/2017/02/Fort-Borealis.jpg",
+      "role": "Image from the February 2017 WordPress uploads directory. The migrated article and earlier capture identify it by filename. The original response is unverified.",
+      "sha256": "0b046c2e7c32c42c09a486445865947c8eeabd9f6247694f1180a6b72d11030f",
+      "linkedFrom": "spring/blog/media-sources/2012-09-groups-the-armies-organizations-think-tanks-and-clubs-of-roblox.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2017-02-Sample-Group-Ranks.png",
+      "originalFile": "Sample-Group-Ranks.png",
+      "originalUrl": "https://blog.roblox.com/wp-content/uploads/2017/02/Sample-Group-Ranks.png",
+      "capture": "20220905145242",
+      "archiveUrl": "https://web.archive.org/web/20220905145242id_/https://blog.roblox.com/wp-content/uploads/2017/02/Sample-Group-Ranks.png",
+      "role": "Image from the February 2017 WordPress uploads directory. The migrated article and earlier capture identify it by filename. The original response is unverified.",
+      "sha256": "5bdaed5c28716f42125ea09a9b8bde3795ddf2460cba9411c8290a7171bb7ae9",
+      "linkedFrom": "spring/blog/media-sources/2012-09-groups-the-armies-organizations-think-tanks-and-clubs-of-roblox.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2017-02-catalog-breadcrumbs.jpg",
+      "originalFile": "catalog-breadcrumbs.jpg",
+      "originalUrl": "https://blog.roblox.com/wp-content/uploads/2017/02/catalog-breadcrumbs.jpg",
+      "capture": "20211011013227",
+      "archiveUrl": "https://web.archive.org/web/20211011013227id_/https://blog.roblox.com/wp-content/uploads/2017/02/catalog-breadcrumbs.jpg",
+      "role": "Image from the February 2017 WordPress uploads directory. The migrated article and earlier capture identify it by filename. The original response is unverified.",
+      "sha256": "dacda8684249de5a19a956c05799d39cc70c942f7fc5fafbdb1145b2362c2f6e",
+      "linkedFrom": "spring/blog/media-sources/2012-08-the-revamped-roblox-catalog-arrives.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2017-02-catalog-collectible-search1.jpg",
+      "originalFile": "catalog-collectible-search1.jpg",
+      "originalUrl": "https://blog.roblox.com/wp-content/uploads/2017/02/catalog-collectible-search1.jpg",
+      "capture": "20200516055720",
+      "archiveUrl": "https://web.archive.org/web/20200516055720id_/https://blog.roblox.com/wp-content/uploads/2017/02/catalog-collectible-search1.jpg",
+      "role": "Image from the February 2017 WordPress uploads directory. The migrated article and earlier capture identify it by filename. The original response is unverified.",
+      "sha256": "6527eb9427fc900906e9b90ab5e970ae1fcc3694190ec261dafba141b53918cf",
+      "linkedFrom": "spring/blog/media-sources/2012-08-the-revamped-roblox-catalog-arrives.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2017-02-useradlogo.jpg",
+      "originalFile": "useradlogo.jpg",
+      "originalUrl": "https://blog.roblox.com/wp-content/uploads/2017/02/useradlogo.jpg",
+      "capture": "20200403165241",
+      "archiveUrl": "https://web.archive.org/web/20200403165241id_/https://blog.roblox.com/wp-content/uploads/2017/02/useradlogo.jpg",
+      "role": "Image from the February 2017 WordPress uploads directory. The migrated article and earlier capture identify it by filename. The original response is unverified.",
+      "sha256": "55157c8ce9c37face1d1bd456411ae3377e9f24748c5f451aabddad70c45fe30",
+      "linkedFrom": "spring/blog/media-sources/2012-09-user-ads-on-roblox-how-they-work.html"
+    },
+    {
+      "file": "spring/blog/media/blog-2017-02-userads3.jpg",
+      "originalFile": "userads3.jpg",
+      "originalUrl": "https://blog.roblox.com/wp-content/uploads/2017/02/userads3.jpg",
+      "capture": "20220905131229",
+      "archiveUrl": "https://web.archive.org/web/20220905131229id_/https://blog.roblox.com/wp-content/uploads/2017/02/userads3.jpg",
+      "role": "Image from the February 2017 WordPress uploads directory. The migrated article and earlier capture identify it by filename. The original response is unverified.",
+      "sha256": "fe2c05f4f9260598b8199195e36b8df15c105041999dc249e0dbc2f4d511816d",
+      "linkedFrom": "spring/blog/media-sources/2012-09-user-ads-on-roblox-how-they-work.html"
+    },
+    {
+      "file": "spring/blog/tag-trading-system.html",
+      "originalFile": "trading-system-20130308215542.source.html",
+      "originalUrl": "http://blog.roblox.com/tag/trading-system/",
+      "capture": "20130308215542",
+      "archiveUrl": "https://web.archive.org/web/20130308215542id_/http://blog.roblox.com/tag/trading-system/",
+      "role": "Spring 2013 listing with five Trading System entries, linked by the corporate Information/Assets pages.",
+      "sha256": "9eb51773760e37f77ef8510f73805bdc473e0204584482e6b99e1ce263e4d900",
+      "linkedFrom": "spring/corp/information-assets.html"
     }
   ],
   "notes": {
@@ -17946,6 +18326,8 @@
     "duplicates/spring/blog/media/blog-2013-02-customerservice11.png": "{\"file\":\"spring/blog/media/blog-2013-02-customerservice1.png\",\"originalUrl\":\"http://blog.roblox.com/wp-content/uploads/2013/02/customerservice11.png\",\"capture\":\"20130308234410\",\"archiveUrl\":\"https://web.archive.org/web/20130308234410id_/http://blog.roblox.com/wp-content/uploads/2013/02/customerservice11.png\",\"role\":\"Archived Blog image from the URL in the Spring 2013 article.\",\"sha256\":\"e0443712913dbf1bb96f1a8006d25d03f3939d6c0c1a29f591e6d1291fa6f2d5\",\"linkedFrom\":\"spring/blog/2013-02-weekly-roblox-roundup-february-24-2013.html\"}",
     "spring/blog/listing-articles": "Each headline for an article published in the target period on the captured home page, second listing page and category pages has a corresponding article source. Articles from other periods and additional pagination are outside this set. Images served from the 2017 migration are identified separately.",
     "duplicates/wiki/media/RobloxWikiLogo.png": "{\"file\":\"../2015/site-pages/pages/media/29ceffa3cfd06d19b8bb.png\",\"originalUrl\":\"http://wiki.roblox.com/images/1/13/RobloxWikiLogo.png\",\"capture\":\"20130318225415\",\"archiveUrl\":\"https://web.archive.org/web/20130318225415id_/http://wiki.roblox.com/images/1/13/RobloxWikiLogo.png\",\"role\":\"Studio Wiki image. The archived URL and CDX digest match the bytes used on the site. Capture dates apply to each image individually.\",\"sha256\":\"217d925ffdf0d65c3aba99e69dc6202804f9ea21533f9afcdedb75c647a57968\",\"linkedFrom\":\"wiki/studio-20130530012553.html\"}",
-    "wiki/studio": "The May 30 article records a May 8 revision. Individual image responses with matching URLs and digests date from 2012, 2013 and 2015. Seventeen toolbar images have matching November 10, 2013 records. The Studio screenshot has a matching March 9, 2012 response."
+    "wiki/studio": "The May 30 article records a May 8 revision. Individual image responses with matching URLs and digests date from 2012, 2013 and 2015. Seventeen toolbar images have matching November 10, 2013 records. The Studio screenshot has a matching March 9, 2012 response.",
+    "spring/blog/press-and-studio": "The Corporate Information/Assets page and the Studio tour lead to six articles and a Trading System tag page. Six responses date to March 8, 2013. The article at /2012/08/12978/ uses an earlier donor. The original application chrome shown in the articles belongs to the publication date of each image.",
+    "spring/blog/catalog-screenshots": "The August 2012 Catalog article captured on March 8, 2013 includes the category filters and collectible search. The latter shows a Limited U ribbon below a Builders Club badge. The two full screenshots were recovered via the later WordPress copies. This illustrates the older Catalog. For the April and May 2013 card alignment see spring/js/facde7fc56e53e1ef9ee75203bc76bb4.js."
   }
 }

@@ -514,13 +514,20 @@
       "archiveDigest": "AHQSA6QRHK2QVJZMZJ56UAZO6X3D2MJW",
       "matchingUploads": [
         {
+          "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/2/2e/AdRectangleTemplate.png/revision/20190402125932?format=original",
+          "descriptionUrl": "https://roblox.fandom.com/wiki/File:AdRectangleTemplate.png",
+          "uploadedUtc": "2017-08-04T08:59:46Z",
+          "sourceSha1": "01e1207a113ab50aa72cca7bea032ef5f63d3136",
+          "archiveName": "20190402125932!AdRectangleTemplate.png"
+        },
+        {
           "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/2/2e/AdRectangleTemplate.png/revision/latest?cb=20190402125933&format=original",
           "descriptionUrl": "https://roblox.fandom.com/wiki/File:AdRectangleTemplate.png",
           "uploadedUtc": "2019-04-02T12:59:33Z",
           "sourceSha1": "01e1207a113ab50aa72cca7bea032ef5f63d3136"
         }
       ],
-      "limits": "The September 9, 2014 archive and the April 2, 2019 wiki upload have identical bytes. The exact Spring 2013 design remains unverified."
+      "limits": "The September 9, 2014 capture and both public uploads from August 4, 2017 and April 2, 2019 have identical bytes. The exact Spring 2013 design is unverified."
     },
     {
       "file": "donors/user-ads/AdSkyscraperTemplate.png",
@@ -1438,6 +1445,21 @@
       "limits": "The watermark overlaps part of the RedirectUrl value. The complete address pattern is in 2013/spring/miikart/html/2012-mid-profile-authed.html. This recording predates the Spring 2013 target and only shows the profile variant.",
       "scope": "earlier donor",
       "sha256": "3feeec06870bb782a4fd1b89557170e423a6e96a540534d852f8d01197b03fab"
+    },
+    {
+      "file": "donors/user-ads/20110524-ad-upload.png",
+      "originalFile": "Ad Upload.png",
+      "width": 361,
+      "height": 120,
+      "originalUrl": "http://wiki.roblox.com/images/f/fd/Ad_Upload.png",
+      "archiveUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z/images%2FAd%20Upload.png",
+      "publishedUtc": "2011-05-24T17:58:36Z",
+      "wikiPageId": 11252,
+      "firstRevisionId": 42324,
+      "dateBasis": "First and sole recorded file-page revision in the May 2018 official ROBLOX wiki dump.",
+      "limits": "May 2011 donor. This image predates Spring 2013 and cannot establish subsequent template designs.",
+      "role": "The official wiki shows a file chooser, a name field with a help icon and an Upload button on the ad form.",
+      "sha256": "0df8953b631d664ce334a5f1b8ab745251c482f4b9bff5fc9d04ce6e3f8115a7"
     }
   ],
   "notes": {

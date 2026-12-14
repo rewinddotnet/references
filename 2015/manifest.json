@@ -6087,7 +6087,17 @@
     {
       "file": "developer-stats/jan/developer-stats-table.jpeg",
       "originalFile": "developer-stats/2015J/developer-stats-table.jpeg",
-      "originalUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/4/4/f/b/44fb12599aa1bb81e8abde02647e72b64980ea77.jpeg"
+      "originalUrl": "https://devforum.roblox.com/t/pending-sales-developer-stats-revenue-discrepancy/12359",
+      "publishedUtc": "2015-01-25T19:10:01.000Z",
+      "postUpdatedUtc": "2024-10-30T06:15:54.293Z",
+      "postId": 134661,
+      "sourceUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/4/4/f/b/44fb12599aa1bb81e8abde02647e72b64980ea77.jpeg",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "f78054efb9318d55a370c199f5cc6d43f53d07cc3d9820713462a53ea4bb3477",
+      "viewer": "Signed-in creator, iPad browser.",
+      "role": "The lower page shows a seven-column daily table through January 24. It does not include the page heading or tab strip.",
+      "limits": "Publication and edit times refer to the discussion post. The current attachment matches the archived copy but its exact bytes on publication day are unverified."
     },
     {
       "file": "error-pages/feb/comparison/missing.html",
@@ -6109,7 +6119,19 @@
       "originalFile": "error-pages/2015F/media/2ee7a03404bbd4836a5b.png",
       "capture": "20141231202355",
       "originalUrl": "http://images.rbxcdn.com/b47ba5565699c01cb4521af3f339b36b.png",
-      "archiveUrl": "https://web.archive.org/web/20141231202355im_/http://images.rbxcdn.com/b47ba5565699c01cb4521af3f339b36b.png"
+      "archiveUrl": "https://web.archive.org/web/20141231202355im_/http://images.rbxcdn.com/b47ba5565699c01cb4521af3f339b36b.png",
+      "sha256": "2ee7a03404bbd4836a5b25e69e4864b09dea0db93868eb54711dff607a6c72df",
+      "width": 600,
+      "height": 440,
+      "matchingUploads": [
+        {
+          "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/a/af/B47ba5565699c01cb4521af3f339b36b.png/revision/latest?cb=20140417162008&format=original",
+          "descriptionUrl": "https://roblox.fandom.com/wiki/File:B47ba5565699c01cb4521af3f339b36b.png",
+          "uploadedUtc": "2014-04-17T16:20:08Z",
+          "sourceSha1": "c983089b433b1f5cb6611e93c4b0df04047ba585",
+          "uploadLogId": 66794
+        }
+      ]
     },
     {
       "file": "error-pages/feb/media/b06d92f4da89e879b0d4.png",
@@ -8732,7 +8754,21 @@
       "capture": "20160118145559",
       "originalUrl": "https://s3.amazonaws.com/images.roblox.com/ba707f47bb20a1f4804da461fb5d3c31.png",
       "archiveUrl": "http://web.archive.org/web/20160118145559id_/https://images.rbxcdn.com/ba707f47bb20a1f4804da461fb5d3c31.png",
-      "role": "Builders Club page image: classic"
+      "role": "Builders Club page image: classic",
+      "sha256": "0d767c7bb1012da37208844f314d728838ea1956d55b831fb221b6e0825705b4",
+      "width": 90,
+      "height": 89,
+      "matchingUploads": [
+        {
+          "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/8/8c/Classic_BC.png/revision/20180914190039?format=original",
+          "descriptionUrl": "https://roblox.fandom.com/wiki/File:Classic_BC.png",
+          "uploadedUtc": "2015-02-24T16:18:04Z",
+          "sourceSha1": "11b0a75f619e0d9e77e99423ee4d9c72312a370d",
+          "uploadLogId": 78210,
+          "archiveName": "20180914190039!Classic_BC.png"
+        }
+      ],
+      "limits": "The February 24, 2015 file upload verifies this image by that date. Placement on specific membership pages requires separate evidence."
     },
     {
       "file": "membership/late/media/bf9f4b65f937ad01f07ae6714eaba723.png",
@@ -8748,7 +8784,20 @@
       "capture": "20160118145559",
       "originalUrl": "https://s3.amazonaws.com/images.roblox.com/ca1d0aef06c5fc06a2d8b23aea5e20d2.png",
       "archiveUrl": "http://web.archive.org/web/20160118145559id_/https://images.rbxcdn.com/ca1d0aef06c5fc06a2d8b23aea5e20d2.png",
-      "role": "Builders Club page image: outrageous"
+      "role": "Builders Club page image: outrageous",
+      "sha256": "14805340f3e90c03f93066ebb16e201a79fd75f26bf7ad39329ffdcb3bd94cd3",
+      "width": 90,
+      "height": 89,
+      "matchingUploads": [
+        {
+          "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/9/9e/Outrageous_BC.png/revision/latest?cb=20150224162211&format=original",
+          "descriptionUrl": "https://roblox.fandom.com/wiki/File:Outrageous_BC.png",
+          "uploadedUtc": "2015-02-24T16:22:11Z",
+          "sourceSha1": "18a0456b2089eb23b40a236a2065b7500410a6d1",
+          "uploadLogId": 78215
+        }
+      ],
+      "limits": "The February 24, 2015 file upload verifies this image by that date. Placement on specific membership pages requires separate evidence."
     },
     {
       "file": "membership/late/media/d7eb3ed186e351d99ce8c11503675721.png",
@@ -8756,7 +8805,20 @@
       "capture": "20160118145559",
       "originalUrl": "https://s3.amazonaws.com/images.roblox.com/d7eb3ed186e351d99ce8c11503675721.png",
       "archiveUrl": "http://web.archive.org/web/20160118145559id_/https://images.rbxcdn.com/d7eb3ed186e351d99ce8c11503675721.png",
-      "role": "Builders Club page image: turbo"
+      "role": "Builders Club page image: turbo",
+      "sha256": "1edbcf7ab0e40236c25e85aa34f7cc26c662d9d9573792acf69711a6d79a6cf2",
+      "width": 90,
+      "height": 89,
+      "matchingUploads": [
+        {
+          "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/e/e7/Turbo_BC.png/revision/latest?cb=20150224162116&format=original",
+          "descriptionUrl": "https://roblox.fandom.com/wiki/File:Turbo_BC.png",
+          "uploadedUtc": "2015-02-24T16:21:16Z",
+          "sourceSha1": "1c5d60fa995ba47ca72b93640c6ab9efed42f0e0",
+          "uploadLogId": 78214
+        }
+      ],
+      "limits": "The February 24, 2015 file upload verifies this image by that date. Placement on specific membership pages requires separate evidence."
     },
     {
       "file": "membership/mid/media/028e16231452041ab6d702ea467e96dd.png",
@@ -8796,7 +8858,21 @@
       "capture": "20160118145559",
       "originalUrl": "https://s3.amazonaws.com/images.roblox.com/ba707f47bb20a1f4804da461fb5d3c31.png",
       "archiveUrl": "https://web.archive.org/web/20160118145559id_/https://images.rbxcdn.com/ba707f47bb20a1f4804da461fb5d3c31.png",
-      "role": "Builders Club page image: classic"
+      "role": "Builders Club page image: classic",
+      "sha256": "0d767c7bb1012da37208844f314d728838ea1956d55b831fb221b6e0825705b4",
+      "width": 90,
+      "height": 89,
+      "matchingUploads": [
+        {
+          "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/8/8c/Classic_BC.png/revision/20180914190039?format=original",
+          "descriptionUrl": "https://roblox.fandom.com/wiki/File:Classic_BC.png",
+          "uploadedUtc": "2015-02-24T16:18:04Z",
+          "sourceSha1": "11b0a75f619e0d9e77e99423ee4d9c72312a370d",
+          "uploadLogId": 78210,
+          "archiveName": "20180914190039!Classic_BC.png"
+        }
+      ],
+      "limits": "The February 24, 2015 file upload verifies this image by that date. Placement on specific membership pages requires separate evidence."
     },
     {
       "file": "membership/mid/media/bf9f4b65f937ad01f07ae6714eaba723.png",
@@ -8820,7 +8896,20 @@
       "capture": "20160118145559",
       "originalUrl": "https://s3.amazonaws.com/images.roblox.com/ca1d0aef06c5fc06a2d8b23aea5e20d2.png",
       "archiveUrl": "https://web.archive.org/web/20160118145559id_/https://images.rbxcdn.com/ca1d0aef06c5fc06a2d8b23aea5e20d2.png",
-      "role": "Builders Club page image: outrageous"
+      "role": "Builders Club page image: outrageous",
+      "sha256": "14805340f3e90c03f93066ebb16e201a79fd75f26bf7ad39329ffdcb3bd94cd3",
+      "width": 90,
+      "height": 89,
+      "matchingUploads": [
+        {
+          "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/9/9e/Outrageous_BC.png/revision/latest?cb=20150224162211&format=original",
+          "descriptionUrl": "https://roblox.fandom.com/wiki/File:Outrageous_BC.png",
+          "uploadedUtc": "2015-02-24T16:22:11Z",
+          "sourceSha1": "18a0456b2089eb23b40a236a2065b7500410a6d1",
+          "uploadLogId": 78215
+        }
+      ],
+      "limits": "The February 24, 2015 file upload verifies this image by that date. Placement on specific membership pages requires separate evidence."
     },
     {
       "file": "membership/mid/media/d7eb3ed186e351d99ce8c11503675721.png",
@@ -8828,7 +8917,20 @@
       "capture": "20160118145559",
       "originalUrl": "https://s3.amazonaws.com/images.roblox.com/d7eb3ed186e351d99ce8c11503675721.png",
       "archiveUrl": "https://web.archive.org/web/20160118145559id_/https://images.rbxcdn.com/d7eb3ed186e351d99ce8c11503675721.png",
-      "role": "Builders Club page image: turbo"
+      "role": "Builders Club page image: turbo",
+      "sha256": "1edbcf7ab0e40236c25e85aa34f7cc26c662d9d9573792acf69711a6d79a6cf2",
+      "width": 90,
+      "height": 89,
+      "matchingUploads": [
+        {
+          "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/e/e7/Turbo_BC.png/revision/latest?cb=20150224162116&format=original",
+          "descriptionUrl": "https://roblox.fandom.com/wiki/File:Turbo_BC.png",
+          "uploadedUtc": "2015-02-24T16:21:16Z",
+          "sourceSha1": "1c5d60fa995ba47ca72b93640c6ab9efed42f0e0",
+          "uploadLogId": 78214
+        }
+      ],
+      "limits": "The February 24, 2015 file upload verifies this image by that date. Placement on specific membership pages requires separate evidence."
     },
     {
       "file": "membership/wiki/builders-club-wiki-2015-02-18.html",
@@ -15764,7 +15866,19 @@
       "archiveUrl": "https://web.archive.org/web/20150527190452id_/http://www.roblox.com/images/ShirtTemplate.png",
       "capture": "20150527190452",
       "role": "Later copy of the 585 by 559 template linked from the February 7 article. The original bytes served in February are unverified.",
-      "sha256": "3d3fdded28b83ad7624d04014f026dcbe062fa54ef9da4bf06d1b6b3999ad9dd"
+      "sha256": "3d3fdded28b83ad7624d04014f026dcbe062fa54ef9da4bf06d1b6b3999ad9dd",
+      "width": 585,
+      "height": 559,
+      "matchingUploads": [
+        {
+          "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/d/da/ShirtTemplata.png/revision/latest?cb=20130416140930&format=original",
+          "descriptionUrl": "https://roblox.fandom.com/wiki/File:ShirtTemplata.png",
+          "uploadedUtc": "2013-04-16T14:09:30Z",
+          "sourceSha1": "13c77dabaa6e69a5b26f3cf95cb1bb9cfcf49169",
+          "uploadLogId": 47259
+        }
+      ],
+      "limits": "The April 2013 public upload is identical to the May 2015 capture. No direct response for February 2015 has been established."
     },
     {
       "file": "frame/font-donors/source-sans-pro-v9-latin-300.woff",
@@ -17298,6 +17412,254 @@
       "width": 1620,
       "height": 911,
       "sha256": "b40ad0b2851c16ac3e106f5cc7e1a4dbf9e7c60ea629fdeccfaf816a3a763ee4"
+    },
+    {
+      "file": "frame/wiki-uploads/20141212-balances.png",
+      "originalFile": "ROBLOX Wikia Robux.png",
+      "width": 147,
+      "height": 35,
+      "originalUrl": "https://roblox.fandom.com/wiki/File:ROBLOX_Wikia_Robux.png",
+      "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/e/e5/ROBLOX_Wikia_Robux.png/revision/latest?cb=20141212214434&format=original",
+      "uploadedUtc": "2014-12-12T21:44:34Z",
+      "publishedUtc": "2014-12-12T21:44:34Z",
+      "dateBasis": "MediaWiki file upload. The exact screenshot date is unverified.",
+      "sourceSha1": "08eda7259d84f4f5b9ba0a11a66e98f2fab5aa83",
+      "uploadLogId": 75576,
+      "role": "White ROBUX and Tickets icons with two balances appear against the blue header.",
+      "limits": "The surrounding navigation is outside this detail.",
+      "sha256": "b790284ab87eae96c3f35f3102819da0cb59d97501e52ad78affcd8fb4b4ea75"
+    },
+    {
+      "file": "error-pages/wiki-uploads/20141226-access-denied.png",
+      "originalFile": "Access Denied.PNG",
+      "width": 578,
+      "height": 577,
+      "originalUrl": "https://roblox.fandom.com/wiki/File:Access_Denied.PNG",
+      "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/e/e2/Access_Denied.PNG/revision/latest?cb=20141226172846&format=original",
+      "uploadedUtc": "2014-12-26T17:28:46Z",
+      "publishedUtc": "2014-12-26T17:28:46Z",
+      "dateBasis": "MediaWiki file upload. The exact screenshot date is unverified.",
+      "sourceSha1": "5f9dc61d90affa090fdab28d05c2a42330122fbe",
+      "uploadLogId": 76234,
+      "role": "The Access Denied message appears beneath the Builderman pass graphic with permission and customer-service text below.",
+      "limits": "The site frame, requesting URL and viewer are unverified.",
+      "sha256": "1567065adb3196dc685fe5ffff0551a9528dd4d1b7802378b3d495a10a821792"
+    },
+    {
+      "file": "error-pages/wiki-uploads/20150115-page-not-found.png",
+      "originalFile": "Ban-0.PNG",
+      "width": 522,
+      "height": 564,
+      "originalUrl": "https://roblox.fandom.com/wiki/File:Ban-0.PNG",
+      "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/b/b7/Ban-0.PNG/revision/latest?cb=20150115231424&format=original",
+      "uploadedUtc": "2015-01-15T23:14:24Z",
+      "publishedUtc": "2015-01-15T23:14:24Z",
+      "dateBasis": "MediaWiki file upload. The exact screenshot date is unverified.",
+      "sourceSha1": "92388ef1c753aa23fe1b37dcbb29924e495b784f",
+      "uploadLogId": 77030,
+      "role": "The illustrated Requested page not found error includes explanatory copy and part of the contact line.",
+      "limits": "The filename mentions a ban. The visible error is about a missing page and gives no evidence of moderation.",
+      "sha256": "29c538b9cdb09725c9f8d265b5bf0768af14e5da00b82dcc68900da3f8465e61"
+    },
+    {
+      "file": "error-pages/wiki-uploads/20150120-unexpected-error.png",
+      "originalFile": "500.PNG",
+      "width": 615,
+      "height": 574,
+      "originalUrl": "https://roblox.fandom.com/wiki/File:500.PNG",
+      "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/3/3a/500.PNG/revision/latest?cb=20150120021807&format=original",
+      "uploadedUtc": "2015-01-20T02:18:07Z",
+      "publishedUtc": "2015-01-20T02:18:07Z",
+      "dateBasis": "MediaWiki file upload. The exact screenshot date is unverified.",
+      "sourceSha1": "40a7b48e907b8dfd6ebddb640b6813e4bf4d52a2",
+      "uploadLogId": 77093,
+      "role": "The illustrated unexpected-error page places retry instructions and contact information beneath a falling builder.",
+      "limits": "Site navigation, HTTP status and URL are outside the image.",
+      "sha256": "e98516cd64217087a580328fcf2c5568e3cc35ac17676fccd35b7687de68095c"
+    },
+    {
+      "file": "game-cards/wiki-uploads/20150131-redeem-promotions.png",
+      "originalFile": "Promocodes.png",
+      "width": 854,
+      "height": 269,
+      "originalUrl": "https://roblox.fandom.com/wiki/File:Promocodes.png",
+      "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/9/93/Promocodes.png/revision/latest?cb=20150131143110&format=original",
+      "uploadedUtc": "2015-01-31T14:31:10Z",
+      "publishedUtc": "2015-01-31T14:31:10Z",
+      "dateBasis": "MediaWiki file upload. The exact screenshot date is unverified.",
+      "sourceSha1": "f3ce8188cf753aea6466e0d8c729c8c6e345c5d5",
+      "uploadLogId": 77266,
+      "role": "Redeem ROBLOX Promotions has instructions in a left column and a separate right column for the code field and green Redeem control.",
+      "limits": "This image covers promotional codes. It cannot establish the appearance of prepaid-card redemption.",
+      "sha256": "c00784c0c682029052e2e5ad84fabf7264c40284161ce0dbdad04884d6dd2c58"
+    },
+    {
+      "file": "studio/wiki-uploads/20150203-basic-templates.png",
+      "originalFile": "Robloxstudiologgedin.png",
+      "width": 491,
+      "height": 272,
+      "originalUrl": "https://roblox.fandom.com/wiki/File:Robloxstudiologgedin.png",
+      "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/f/fa/Robloxstudiologgedin.png/revision/latest?cb=20150203170049&format=original",
+      "uploadedUtc": "2015-02-03T17:00:49Z",
+      "publishedUtc": "2015-02-03T17:00:49Z",
+      "dateBasis": "MediaWiki file upload. The exact screenshot date is unverified.",
+      "sourceSha1": "799ac4df8ed5bd1f4fb25ec37f4f3a64a47a8bf2",
+      "uploadLogId": 77358,
+      "role": "The signed-in Studio welcome screen shows the New Project panel. Basic is selected beside Theme and Gameplay. The highlighted Baseplate and adjacent Flat Terrain tiles both carry large outlined names inside the artwork as well as captions below.",
+      "limits": "The image was cropped to remove a local file path, account annotation and recent-file list. The Studio panel differs from the browser place creation form. The supplied template image bytes cannot be inferred from a screenshot.",
+      "sourceSha256": "09d803ef33f3d9ad0b5e05a6874030054852f0f40751418f53e099d906437067",
+      "sourceImageSize": [
+        994,
+        400
+      ],
+      "crop": {
+        "left": 161,
+        "top": 126,
+        "width": 491,
+        "height": 272
+      },
+      "sha256": "1e79161437627a22620619398212b0be6fb13c0987aaf95ada47c3882069c001"
+    },
+    {
+      "file": "membership/wiki-uploads/20150208-tier-pricing.png",
+      "originalFile": "BC.png",
+      "width": 927,
+      "height": 548,
+      "originalUrl": "https://roblox.fandom.com/wiki/File:BC.png",
+      "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/0/02/BC.png/revision/latest?cb=20150208073329&format=original",
+      "uploadedUtc": "2015-02-08T07:33:29Z",
+      "publishedUtc": "2015-02-08T07:33:29Z",
+      "dateBasis": "MediaWiki file upload. The exact screenshot date is unverified.",
+      "sourceSha1": "07a76ba16875d8905cf837048f9d387df5963632",
+      "uploadLogId": 77448,
+      "role": "The member upgrade chart shows Classic, Turbo and Outrageous tiers, three colored hard-hat icons, the green monthly price controls and the right-hand payment column.",
+      "limits": "The original was captured at web.roblox.com/Upgrades/BuildersClubMemberships.aspx. A desktop menu obscures the row labels on the left. The crop excludes that menu and desktop chrome.",
+      "sourceSha256": "fffcb4d5d5824756b11436a42d2400ca53fcca95062913ee6c1ab5f3ba2d9e04",
+      "sourceImageSize": [
+        1366,
+        768
+      ],
+      "crop": {
+        "left": 419,
+        "top": 178,
+        "width": 927,
+        "height": 548
+      },
+      "sha256": "2eb58a9210f78e715326ca5bd31969608014a3f324ea1b6182c6427de6f95702"
+    },
+    {
+      "file": "error-pages/wiki-uploads/20150218-scheduled-maintenance.jpg",
+      "originalFile": "MaintenanceScreen.jpg",
+      "width": 4490,
+      "height": 2148,
+      "originalUrl": "https://roblox.fandom.com/wiki/File:MaintenanceScreen.jpg",
+      "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/5/5a/MaintenanceScreen.jpg/revision/latest?cb=20150218102318&format=original",
+      "uploadedUtc": "2015-02-18T10:23:18Z",
+      "publishedUtc": "2015-02-18T10:23:18Z",
+      "dateBasis": "MediaWiki file upload. The exact screenshot date is unverified.",
+      "sourceSha1": "3e24f8eb537dbe286ad92ecad106995fa801d0f5",
+      "uploadLogId": 77869,
+      "deliveredSha1": "51a83e58fdd99d9b4d00c97a0b6848fa3ac39e4e",
+      "sourceSize": 701173,
+      "deliveredSize": 688890,
+      "delivery": "The dimensions and format match MediaWiki imageinfo. The SHA-1 of the delivered file differs, so byte identity with the upload remains unverified.",
+      "role": "The screen shows a ROBLOX wordmark, orange maintenance strip and the OH NOES illustration on black.",
+      "limits": "The original image is unusually large. Its browser viewport, image scaling and capture method are unverified.",
+      "sha256": "b8e2f8d7299f54298fff3256217046d70832cc389ca3c6dfb5c1416863eb2ae4"
+    },
+    {
+      "file": "frame/wiki-uploads/20150218-purchase-notice.png",
+      "originalFile": "Real-world purchases.PNG",
+      "width": 909,
+      "height": 29,
+      "originalUrl": "https://roblox.fandom.com/wiki/File:Real-world_purchases.PNG",
+      "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/8/8a/Real-world_purchases.PNG/revision/latest?cb=20150218172553&format=original",
+      "uploadedUtc": "2015-02-18T17:25:53Z",
+      "publishedUtc": "2015-02-18T17:25:53Z",
+      "dateBasis": "MediaWiki file upload. The exact screenshot date is unverified.",
+      "sourceSha1": "f59e3e546f3e74314c76c47f56799652d255a31d",
+      "uploadLogId": 77948,
+      "role": "A red strip explains that real-world purchases are temporarily disabled. The text is visibly selected.",
+      "limits": "The cropped alert has no surrounding frame.",
+      "sha256": "38b41fb663a1c0dcb859d7d08e697d8ae7bbf46b8ca7ff8a5f235302deedc5a5"
+    },
+    {
+      "file": "frame/wiki-uploads/20150218-purchases-notice.png",
+      "originalFile": "Red banner.PNG",
+      "width": 910,
+      "height": 31,
+      "originalUrl": "https://roblox.fandom.com/wiki/File:Red_banner.PNG",
+      "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/b/bd/Red_banner.PNG/revision/latest?cb=20150218183926&format=original",
+      "uploadedUtc": "2015-02-18T18:39:26Z",
+      "publishedUtc": "2015-02-18T18:39:26Z",
+      "dateBasis": "MediaWiki file upload. The exact screenshot date is unverified.",
+      "sourceSha1": "49ccf2b4a1b9352d350e2752d4fdc9b6d1c685e4",
+      "uploadLogId": 77954,
+      "role": "A red strip explains that both virtual and real-world purchases are temporarily disabled.",
+      "limits": "The cropped alert has no surrounding frame.",
+      "sha256": "bbbcf71f7eaeb740657c12c6d9ebc882359d1f69879d3e85ca503fbdaaa3f29f"
+    },
+    {
+      "file": "games/wiki-uploads/20150220-tablet-desktop.png",
+      "originalFile": "Red banner 2.jpg",
+      "width": 2048,
+      "height": 1342,
+      "originalUrl": "https://roblox.fandom.com/wiki/File:Red_banner_2.jpg",
+      "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/b/b4/Red_banner_2.jpg/revision/latest?cb=20150220021136&format=original",
+      "uploadedUtc": "2015-02-20T02:11:36Z",
+      "publishedUtc": "2015-02-20T02:11:36Z",
+      "dateBasis": "MediaWiki file upload. The exact screenshot date is unverified.",
+      "sourceSha1": "de19642dc4d24f24b3821c1bb6bc15906483f722",
+      "uploadLogId": 78023,
+      "deliveredSha1": "d22211efce0a9c971b8fd6b6344dc122b5c4589b",
+      "sourceSize": 581076,
+      "deliveredSize": 580958,
+      "delivery": "The dimensions and format match MediaWiki imageinfo. The SHA-1 of the delivered file differs, so byte identity with the upload remains unverified.",
+      "role": "A signed-in tablet displays Games, filter dropdowns, search, Popular, Top Earning, Top Paid, See All controls, a right advertisement column and a red notice of scheduled downtime.",
+      "limits": "Tablet Safari showing a desktop-style page. The upper browser chrome is excluded. The viewing device affects scale and interactions.",
+      "sourceSha256": "63f34d22d6a2e210c839d0a592ecbf218248a0d066b5b1b71987e9c7ecdac33b",
+      "sourceImageSize": [
+        2048,
+        1536
+      ],
+      "crop": {
+        "left": 0,
+        "top": 194,
+        "width": 2048,
+        "height": 1342
+      },
+      "sha256": "82971e666cbfa147cac61c3477553b15b626eea0504699d1387021ea41b430f8"
+    },
+    {
+      "file": "game-detail/wiki-uploads/20150220-tablet-desktop.png",
+      "originalFile": "Maintenance soon.jpg",
+      "width": 1610,
+      "height": 1456,
+      "originalUrl": "https://roblox.fandom.com/wiki/File:Maintenance_soon.jpg",
+      "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/5/55/Maintenance_soon.jpg/revision/latest?cb=20150220021224&format=original",
+      "uploadedUtc": "2015-02-20T02:12:24Z",
+      "publishedUtc": "2015-02-20T02:12:24Z",
+      "dateBasis": "MediaWiki file upload. The exact screenshot date is unverified.",
+      "sourceSha1": "a805c02d66ac754e2a1a90dcb26462db2d1d68aa",
+      "uploadLogId": 78024,
+      "deliveredSha1": "e607fa51d4270ef378545c5396a90e4a37f96fb1",
+      "sourceSize": 388911,
+      "deliveredSize": 388793,
+      "delivery": "The dimensions and format match MediaWiki imageinfo. The SHA-1 of the delivered file differs, so byte identity with the upload remains unverified.",
+      "role": "A tablet shows a game detail with a maintenance notice, Builder, Play in App, place statistics, genre and gear, voting, Report Abuse and social controls.",
+      "limits": "Tablet Safari. The Play in App control is device-specific. Browser chrome and the advertising column are excluded. The Report Abuse destination is absent.",
+      "sourceSha256": "fa22070b44c9c797bc647520d737a536a4be24fdc2c3af4305c3b4d02c8f18ac",
+      "sourceImageSize": [
+        2048,
+        1536
+      ],
+      "crop": {
+        "left": 0,
+        "top": 80,
+        "width": 1610,
+        "height": 1456
+      },
+      "sha256": "63f5157bcc9d75552c7413a40c16797142f45c658294e68301de413e02160fe2"
     }
   ],
   "notes": {

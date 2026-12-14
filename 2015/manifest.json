@@ -6421,12 +6421,22 @@
     {
       "file": "forums/preview-myforums-video/preview-myforums-56s.png",
       "originalFile": "forums/2015-preview-myforums-video/1cLVTm5nDUA-56.0s.png",
-      "originalUrl": "https://www.youtube.com/watch?v=1cLVTm5nDUA"
+      "originalUrl": "https://www.youtube.com/watch?v=1cLVTm5nDUA",
+      "frameSeconds": 56,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=1cLVTm5nDUA&t=56s",
+      "role": "New post editor with a Signature field, the no-replies option and preview button.",
+      "limits": "The address is Forum/AddPost.aspx. The desktop overlays read 04/09/2015 and 4/9/2015. Either date ordering falls outside the Winter window. The frame does not show the MyForums page.",
+      "sha256": "12e78c11f2cea25000e6a5448b0b580430ff0cae00637a4800a1a5b7618acf3f"
     },
     {
       "file": "forums/preview-myforums-video/preview-myforums-58s.png",
       "originalFile": "forums/2015-preview-myforums-video/1cLVTm5nDUA-58.0s.png",
-      "originalUrl": "https://www.youtube.com/watch?v=1cLVTm5nDUA"
+      "originalUrl": "https://www.youtube.com/watch?v=1cLVTm5nDUA",
+      "frameSeconds": 58,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=1cLVTm5nDUA&t=58s",
+      "role": "Preview Message screen with Edit and Post, and a MyForums navigation link.",
+      "limits": "The address is Forum/AddPost.aspx. The desktop overlays read 04/09/2015 and 4/9/2015. Either date ordering falls outside the Winter window. The frame does not show the MyForums page.",
+      "sha256": "4d316130de9fa88be3a93c8923da5dcb2b054437fd101c696e6e925fcf16e32a"
     },
     {
       "file": "frame/feb/fonts/rewind-sans/Adobe-1.038-LICENSE.txt",
@@ -14511,6 +14521,90 @@
       "target": "2015",
       "viewerState": "parent email, unverified",
       "sha256": "1b4d562acb66d2ca3f5cc62b163e8b5f4721fbd1d50ebd9ea392edef038203fa"
+    },
+    {
+      "file": "forums/video/20150201-forum-board-rail-5s.png",
+      "originalFile": "b9d_Z0DnYB8-5s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=b9d_Z0DnYB8",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=b9d_Z0DnYB8&t=5s",
+      "title": "ROBLOX BREAKING NEWS: RT Brony-Bomb of 2-1-15",
+      "channel": "RblxAmusementincRBLX Videos",
+      "publishedUtc": "2015-02-01T21:32:30+00:00",
+      "frameSeconds": 5,
+      "frameSize": [
+        1280,
+        678
+      ],
+      "published": "2015-02-01T13:32:30-08:00",
+      "sourceSha256": "bf912b5d09363a2efe62182f2bc7db22e19cf34eeddb1e7299dfe46bde367633",
+      "viewer": "Signed-in desktop with the left navigation expanded.",
+      "visibleUrl": "www.roblox.com/Forum/ShowForum.aspx?ForumID=13",
+      "role": "The forum board has a New Thread action and search row, gray pinned and yellow and green status icons. The menu shows Home, Search and MyForums. The left navigation includes the Winter Games event link.",
+      "limits": "The board is visible. The contents of MyForums are outside this view.",
+      "sha256": "45cf26d0d9afefa937397f5ae1143d72851d0a1ab79e3ef6123024be89584e10"
+    },
+    {
+      "file": "forums/video/20150221-forum-board-32s.png",
+      "originalFile": "4qKNwJJ-LT0-32s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=4qKNwJJ-LT0",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=4qKNwJJ-LT0&t=32s",
+      "title": "ROBLOX- How to post a thread/forum",
+      "channel": "iiGetShrektRBLX",
+      "publishedUtc": "2015-02-21T16:58:49+00:00",
+      "frameSeconds": 32,
+      "frameSize": [
+        1172,
+        720
+      ],
+      "published": "2015-02-21T08:58:49-08:00",
+      "sourceSha256": "9466e401832309f982dbb0253fce60581d5be22f327c6d91cdd5153910f4eb8a",
+      "viewer": "Signed-in desktop with the navigation rail collapsed.",
+      "visibleUrl": "www.roblox.com/Forum/ShowForum.aspx?ForumID=46",
+      "role": "The signed-in forum menu shows Home, Search and MyForums. The Subject and Author columns appear beside the reply count, views and last post.",
+      "limits": "The desktop date reads February 21, 2015. This frame does not show the interior of MyForums.",
+      "sha256": "77af40ee8ec46b9fa7077376e6655b183a1be622f8f27a9c6b43768db12b32f2"
+    },
+    {
+      "file": "forums/video/20150221-new-post-buttons-69s.png",
+      "originalFile": "4qKNwJJ-LT0-69s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=4qKNwJJ-LT0",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=4qKNwJJ-LT0&t=69s",
+      "title": "ROBLOX- How to post a thread/forum",
+      "channel": "iiGetShrektRBLX",
+      "publishedUtc": "2015-02-21T16:58:49+00:00",
+      "frameSeconds": 69,
+      "frameSize": [
+        1172,
+        720
+      ],
+      "published": "2015-02-21T08:58:49-08:00",
+      "sourceSha256": "9466e401832309f982dbb0253fce60581d5be22f327c6d91cdd5153910f4eb8a",
+      "viewer": "Signed-in desktop with the navigation rail collapsed.",
+      "visibleUrl": "www.roblox.com/Forum/AddPost.aspx?ForumID=46",
+      "role": "The no-replies checkbox and Cancel, Preview and Post share one row below the message. A breadcrumb follows the form.",
+      "limits": "The desktop date reads February 21, 2015. This frame does not show the interior of MyForums.",
+      "sha256": "0d30a9b7b867f232c8904eb96c47cebbdbdfedfcd9232095de28ee18bc775894"
+    },
+    {
+      "file": "forums/video/20150221-thread-after-posting-72s.png",
+      "originalFile": "4qKNwJJ-LT0-72s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=4qKNwJJ-LT0",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=4qKNwJJ-LT0&t=72s",
+      "title": "ROBLOX- How to post a thread/forum",
+      "channel": "iiGetShrektRBLX",
+      "publishedUtc": "2015-02-21T16:58:49+00:00",
+      "frameSeconds": 72,
+      "frameSize": [
+        1172,
+        720
+      ],
+      "published": "2015-02-21T08:58:49-08:00",
+      "sourceSha256": "9466e401832309f982dbb0253fce60581d5be22f327c6d91cdd5153910f4eb8a",
+      "viewer": "Signed-in desktop with the navigation rail collapsed.",
+      "visibleUrl": "www.roblox.com/Forum/ShowPost.aspx?PostID=156462075",
+      "role": "The thread shows the Track Thread checkbox, sort control, author details, Previous Thread and Next Thread and the beginning of the reply area.",
+      "limits": "The desktop date reads February 21, 2015. This frame does not show the interior of MyForums.",
+      "sha256": "f7b9bf306e0892f05b53a8170a21aedae97594c573c118c27a90e7fb3e1ed994"
     }
   ],
   "notes": {

@@ -4103,13 +4103,35 @@
       "file": "forums/myforums-script/grab_tracked.lua",
       "originalFile": "forums/myforums-2014-script/grab_tracked.lua",
       "originalUrl": "https://gist.githubusercontent.com/stravant/f4c9eaca263ee5c84d54/raw/84c0ff22bae71d979beefa4536bf3abb52389840/grab_tracked.lua",
-      "role": "November 17, 2014 authenticated MyForums scraper evidence"
+      "role": "November 17, 2014 authenticated MyForums scraper evidence",
+      "publishedUtc": "2014-11-17T21:27:55Z",
+      "sourceUrl": "https://gist.github.com/stravant/f4c9eaca263ee5c84d54",
+      "sha256": "cb84d6844548f0bc3359c8df1b9b7668bd200fb15a17b4fd78ca721216d976c6",
+      "limits": "November 17 falls outside the April to June target. This third-party source corroborates the MyForums URL. It is not a screenshot or the original served HTML.",
+      "relatedSources": [
+        {
+          "url": "https://github.com/roblox-chrome-plugins/forum-enhancer/blob/cf0bf6caaf9754079734b45a6a0fdf74270d54b0/forum.js#L302-L303",
+          "commitDate": "2012-11-08T16:02:56Z",
+          "sourceSha256": "755258c0b1427eb28643d03264ba1eaf07941990ec5f3b3f66a21a063570818a",
+          "role": "Third-party extension selectors include ParticipatedThreads and ThreadTracking. This code modifies the page and is not evidence of its native layout."
+        },
+        {
+          "url": "https://github.com/roblox-chrome-plugins/forum-enhancer/blob/51105b64fd3bae7cdcceaa10fecf189ee38466e2/forum.js#L305-L306",
+          "commitDate": "2014-04-04T20:02:15Z",
+          "sourceSha256": "4d3385c5924d8b5c81ae6fb47dda1e195118c441df3cc8783ca14895d46b155d",
+          "role": "Third-party extension selectors include ParticipatedThreads and ThreadTracking. This code modifies the page and is not evidence of its native layout."
+        }
+      ]
     },
     {
       "file": "forums/myforums-script/thread_fetch.lua",
       "originalFile": "forums/myforums-2014-script/thread_fetch.lua",
       "originalUrl": "https://gist.githubusercontent.com/stravant/ba430d4cb4e20faa26ca/raw/0725fe54fc87befe90bffbb3e5088ec898fa6bf8/thread_fetch.lua",
-      "role": "November 17, 2014 authenticated MyForums scraper evidence"
+      "role": "November 17, 2014 authenticated MyForums scraper evidence",
+      "publishedUtc": "2014-11-17T21:55:33Z",
+      "sourceUrl": "https://gist.github.com/stravant/ba430d4cb4e20faa26ca",
+      "sha256": "c5e42005f9afa10eb4f0792a270a3ed5ec28baa349b12c0799b72bd833b066f9",
+      "limits": "November 17 falls outside the April to June target. This third-party source corroborates the MyForums URL. It is not a screenshot or the original served HTML."
     },
     {
       "file": "frame/june/account.html",
@@ -8316,6 +8338,90 @@
       "evidenceKind": "later donor",
       "target": "2014",
       "sha256": "ea2816a1f788cdba1f7e61d59be7a1193feb91b3f35993b4242e38a72051a900"
+    },
+    {
+      "file": "forums/video/20140405-forum-index-9s.png",
+      "originalFile": "J-MNWwcsFZ8-9s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=J-MNWwcsFZ8",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=J-MNWwcsFZ8&t=9s",
+      "title": "A Day at The Roblox Forums",
+      "channel": "markymax2012",
+      "publishedUtc": "2014-04-06T00:18:21+00:00",
+      "frameSeconds": 9,
+      "frameSize": [
+        854,
+        480
+      ],
+      "published": "2014-04-05T17:18:21-07:00",
+      "sourceSha256": "9dd3e41e1d94ebc31ae25fd3f6f4ef9677b76e98f9c85d996f10aa86d628fab7",
+      "viewer": "Signed out in Firefox. Sign Up and Login are visible.",
+      "visibleUrl": "www.roblox.com/Forum/Default.aspx",
+      "role": "The index shows Home and Search, the search field and Go button, the current forum time on April 5, blue section headers, and two ad positions.",
+      "limits": "The page dates and Pacific publication date read April 5. The system taskbar shows 6/04/2014. No signed-in menu or private lists are documented.",
+      "sha256": "bb5e45b20816b2c8c9b1618ab9768f88e15b46fea3dbfea86936cc55d1ae48db"
+    },
+    {
+      "file": "forums/video/20140405-forum-footer-13s.png",
+      "originalFile": "J-MNWwcsFZ8-13s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=J-MNWwcsFZ8",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=J-MNWwcsFZ8&t=13s",
+      "title": "A Day at The Roblox Forums",
+      "channel": "markymax2012",
+      "publishedUtc": "2014-04-06T00:18:21+00:00",
+      "frameSeconds": 13,
+      "frameSize": [
+        854,
+        480
+      ],
+      "published": "2014-04-05T17:18:21-07:00",
+      "sourceSha256": "9dd3e41e1d94ebc31ae25fd3f6f4ef9677b76e98f9c85d996f10aa86d628fab7",
+      "viewer": "Signed out in Firefox. Sign Up and Login are visible.",
+      "visibleUrl": "www.roblox.com/Forum/Default.aspx",
+      "role": "The lower forum list ends at Role-Playing, followed by a dark blue footer and site links.",
+      "limits": "The page dates and Pacific publication date read April 5. The system taskbar shows 6/04/2014. No signed-in menu or private lists are documented.",
+      "sha256": "cd6add0c12604f661a978b8384ec06d9850a92f8c1c1c26a88571133e69adc4d"
+    },
+    {
+      "file": "forums/video/20140405-forum-board-20s.png",
+      "originalFile": "J-MNWwcsFZ8-20s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=J-MNWwcsFZ8",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=J-MNWwcsFZ8&t=20s",
+      "title": "A Day at The Roblox Forums",
+      "channel": "markymax2012",
+      "publishedUtc": "2014-04-06T00:18:21+00:00",
+      "frameSeconds": 20,
+      "frameSize": [
+        854,
+        480
+      ],
+      "published": "2014-04-05T17:18:21-07:00",
+      "sourceSha256": "9dd3e41e1d94ebc31ae25fd3f6f4ef9677b76e98f9c85d996f10aa86d628fab7",
+      "viewer": "Signed out in Firefox. Sign Up and Login are visible.",
+      "visibleUrl": "www.roblox.com/Forum/ShowForum.aspx?ForumID=23",
+      "role": "The Role-Playing board displays Home and Search, a New Thread button, the forum search, blue column bar and green and yellow thread icons.",
+      "limits": "The page dates and Pacific publication date read April 5. The system taskbar shows 6/04/2014. No signed-in menu or private lists are documented.",
+      "sha256": "c07fe6ca0d8a1ee902c2635593c8349f4a931ca3f9babe32c82daeb8059a293b"
+    },
+    {
+      "file": "forums/video/20140405-forum-thread-26s.png",
+      "originalFile": "J-MNWwcsFZ8-26s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=J-MNWwcsFZ8",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=J-MNWwcsFZ8&t=26s",
+      "title": "A Day at The Roblox Forums",
+      "channel": "markymax2012",
+      "publishedUtc": "2014-04-06T00:18:21+00:00",
+      "frameSeconds": 26,
+      "frameSize": [
+        854,
+        480
+      ],
+      "published": "2014-04-05T17:18:21-07:00",
+      "sourceSha256": "9dd3e41e1d94ebc31ae25fd3f6f4ef9677b76e98f9c85d996f10aa86d628fab7",
+      "viewer": "Signed out in Firefox. Sign Up and Login are visible.",
+      "visibleUrl": "www.roblox.com/Forum/ShowPost.aspx?PostID=129892491",
+      "role": "The thread shows status dots by names, an author column with membership icons and post counts, dated replies and an ad at the right.",
+      "limits": "The page dates and Pacific publication date read April 5. The system taskbar shows 6/04/2014. No signed-in menu or private lists are documented.",
+      "sha256": "ddda521ef5c99974c9dcdab39a48a31156538bd1869d3434945613e55f118180"
     }
   ],
   "notes": {

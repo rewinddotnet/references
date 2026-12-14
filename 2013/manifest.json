@@ -20344,7 +20344,7 @@
     },
     {
       "file": "settings/add-email-wiki/Add_Email.png",
-      "originalFile": "Add_Email.png",
+      "originalFile": "Add Email.png",
       "role": "The signed-in owner without an address has an Email address row with a single Add Email control, 100 by 20 pixels. The surrounding Change Password and Account Connect rows are blurred in the supplied screenshot. No None placeholder, verification control or newsletter option is visible between them.",
       "fileDescription": "https://roblox.fandom.com/wiki/File:Add_Email.png?oldid=248443",
       "uploadedUtc": "2015-10-19T04:07:35Z",
@@ -20354,7 +20354,7 @@
         363,
         80
       ],
-      "originalUrl": "https://static.wikia.nocookie.net/roblox/images/7/7f/Add_Email.png/revision/latest?cb=20151019040735&format=original",
+      "originalUrl": "http://wiki.roblox.com/images/7/7f/Add_Email.png",
       "articleUrl": "https://roblox.fandom.com/wiki/Tutorial:Verifying_your_account?oldid=248152",
       "title": "Tutorial:Verifying your account",
       "viewer": "Signed-in desktop account owner adding an address. Membership status and age are unverified.",
@@ -20371,12 +20371,20 @@
         }
       ],
       "articleRevisionDate": "2013-02-09",
-      "limits": "The February 9, 2013 tutorial references the filename and the file description credits the original wiki. The surviving image was imported on October 19, 2015. Its capture date and byte identity to the image displayed in 2013 are unverified.",
-      "sha256": "2a9966e879e37605936a4dd74142182022105879f2e7be2920bd2e671d559081"
+      "limits": "The February 9, 2013 wiki file page has one recorded revision. The tutorial links this filename the same day. The original Roblox Wiki export and the October 2015 mirror contain identical image bytes. The exact screen capture time is unverified.",
+      "sha256": "2a9966e879e37605936a4dd74142182022105879f2e7be2920bd2e671d559081",
+      "archiveUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z/images%2FAdd%20Email.png",
+      "mirrorUrl": "https://static.wikia.nocookie.net/roblox/images/7/7f/Add_Email.png/revision/latest?cb=20151019040735&format=original",
+      "filePageId": 14154,
+      "fileRevisionId": 63838,
+      "fileRevisionUtc": "2013-02-09T16:30:58Z",
+      "historyUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-history.xml.7z",
+      "historySha1": "efbe6a11b0169eba974d691b0cf4e476a5e72e48",
+      "imageArchiveSha1": "a61a5b24d463212976cff7a4d9130af79caf575b"
     },
     {
       "file": "settings/add-email-wiki/Add_Email_Dialog-title.png",
-      "originalFile": "Add_Email_Dialog.png",
+      "originalFile": "Add Email Dialog.png",
       "role": "The dialog title is Change Email Address, with a circular X at the right. This screenshot is linked from the Add Email step.",
       "fileDescription": "https://roblox.fandom.com/wiki/File:Add_Email_Dialog.png?oldid=248452",
       "uploadedUtc": "2015-10-19T04:10:34Z",
@@ -20392,7 +20400,7 @@
         "width": 430,
         "height": 43
       },
-      "originalUrl": "https://static.wikia.nocookie.net/roblox/images/c/ce/Add_Email_Dialog.png/revision/latest?cb=20151019041034&format=original",
+      "originalUrl": "http://wiki.roblox.com/images/c/ce/Add_Email_Dialog.png",
       "articleUrl": "https://roblox.fandom.com/wiki/Tutorial:Verifying_your_account?oldid=248152",
       "title": "Tutorial:Verifying your account",
       "viewer": "Signed-in desktop account owner adding an address. Membership status and age are unverified.",
@@ -20409,12 +20417,20 @@
         }
       ],
       "articleRevisionDate": "2013-02-09",
-      "limits": "The February 9, 2013 tutorial references the filename and the file description credits the original wiki. The surviving image was imported on October 19, 2015. Its capture date and byte identity to the image displayed in 2013 are unverified. Only the header and footer were retained to exclude entered values.",
-      "sha256": "7899871403e69a8493b79d16e36c2ff71e64e8780a2a49593c23e56aadd049c9"
+      "limits": "The February 9, 2013 wiki file page has one recorded revision. The tutorial links this filename the same day. The original Roblox Wiki export and the October 2015 mirror contain identical image bytes. The exact screen capture time is unverified. Only the header and footer were retained to omit entered values.",
+      "sha256": "7899871403e69a8493b79d16e36c2ff71e64e8780a2a49593c23e56aadd049c9",
+      "archiveUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z/images%2FAdd%20Email%20Dialog.png",
+      "mirrorUrl": "https://static.wikia.nocookie.net/roblox/images/c/ce/Add_Email_Dialog.png/revision/latest?cb=20151019041034&format=original",
+      "filePageId": 14155,
+      "fileRevisionId": 63839,
+      "fileRevisionUtc": "2013-02-09T16:31:11Z",
+      "historyUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-history.xml.7z",
+      "historySha1": "efbe6a11b0169eba974d691b0cf4e476a5e72e48",
+      "imageArchiveSha1": "a61a5b24d463212976cff7a4d9130af79caf575b"
     },
     {
       "file": "settings/add-email-wiki/Add_Email_Dialog-footer.png",
-      "originalFile": "Add_Email_Dialog.png",
+      "originalFile": "Add Email Dialog.png",
       "role": "A single dark Cancel is visible at bottom center in this tutorial image. The text instructs pressing Enter or Return. The image alone cannot prove a complete set of other input or submit states. The February 16 video showing Update and Cancel concerns an address already on file.",
       "fileDescription": "https://roblox.fandom.com/wiki/File:Add_Email_Dialog.png?oldid=248452",
       "uploadedUtc": "2015-10-19T04:10:34Z",
@@ -20430,7 +20446,7 @@
         "width": 430,
         "height": 50
       },
-      "originalUrl": "https://static.wikia.nocookie.net/roblox/images/c/ce/Add_Email_Dialog.png/revision/latest?cb=20151019041034&format=original",
+      "originalUrl": "http://wiki.roblox.com/images/c/ce/Add_Email_Dialog.png",
       "articleUrl": "https://roblox.fandom.com/wiki/Tutorial:Verifying_your_account?oldid=248152",
       "title": "Tutorial:Verifying your account",
       "viewer": "Signed-in desktop account owner adding an address. Membership status and age are unverified.",
@@ -20447,12 +20463,20 @@
         }
       ],
       "articleRevisionDate": "2013-02-09",
-      "limits": "The February 9, 2013 tutorial references the filename and the file description credits the original wiki. The surviving image was imported on October 19, 2015. Its capture date and byte identity to the image displayed in 2013 are unverified. Only the header and footer were retained to exclude entered values.",
-      "sha256": "852e406d9339e95190a31f0fcb41d38fca40fef99644a6e75d2500ce18adea68"
+      "limits": "The February 9, 2013 wiki file page has one recorded revision. The tutorial links this filename the same day. The original Roblox Wiki export and the October 2015 mirror contain identical image bytes. The exact screen capture time is unverified. Only the header and footer were retained to omit entered values.",
+      "sha256": "852e406d9339e95190a31f0fcb41d38fca40fef99644a6e75d2500ce18adea68",
+      "archiveUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z/images%2FAdd%20Email%20Dialog.png",
+      "mirrorUrl": "https://static.wikia.nocookie.net/roblox/images/c/ce/Add_Email_Dialog.png/revision/latest?cb=20151019041034&format=original",
+      "filePageId": 14155,
+      "fileRevisionId": 63839,
+      "fileRevisionUtc": "2013-02-09T16:31:11Z",
+      "historyUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-history.xml.7z",
+      "historySha1": "efbe6a11b0169eba974d691b0cf4e476a5e72e48",
+      "imageArchiveSha1": "a61a5b24d463212976cff7a4d9130af79caf575b"
     },
     {
       "file": "settings/add-email-wiki/Email_Sent.png",
-      "originalFile": "Email_Sent.png",
+      "originalFile": "Email Sent.png",
       "role": "The Email Address Changed panel has a verification-sent notice and a single large OK, without a close X. The control measures 102 by 50 pixels.",
       "fileDescription": "https://roblox.fandom.com/wiki/File:Email_Sent.png?oldid=248445",
       "uploadedUtc": "2015-10-19T04:07:35Z",
@@ -20462,7 +20486,7 @@
         467,
         200
       ],
-      "originalUrl": "https://static.wikia.nocookie.net/roblox/images/2/2d/Email_Sent.png/revision/latest?cb=20151019040735&format=original",
+      "originalUrl": "http://wiki.roblox.com/images/2/2d/Email_Sent.png",
       "articleUrl": "https://roblox.fandom.com/wiki/Tutorial:Verifying_your_account?oldid=248152",
       "title": "Tutorial:Verifying your account",
       "viewer": "Signed-in desktop account owner adding an address. Membership status and age are unverified.",
@@ -20479,12 +20503,20 @@
         }
       ],
       "articleRevisionDate": "2013-02-09",
-      "limits": "The February 9, 2013 tutorial references the filename and the file description credits the original wiki. The surviving image was imported on October 19, 2015. Its capture date and byte identity to the image displayed in 2013 are unverified.",
-      "sha256": "f8165648db6dc40bf758d5412de1eb4c2a64b16336e11f43aa234e5be41210de"
+      "limits": "The February 9, 2013 wiki file page has one recorded revision. The tutorial links this filename the same day. The original Roblox Wiki export and the October 2015 mirror contain identical image bytes. The exact screen capture time is unverified.",
+      "sha256": "f8165648db6dc40bf758d5412de1eb4c2a64b16336e11f43aa234e5be41210de",
+      "archiveUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z/images%2FEmail%20Sent.png",
+      "mirrorUrl": "https://static.wikia.nocookie.net/roblox/images/2/2d/Email_Sent.png/revision/latest?cb=20151019040735&format=original",
+      "filePageId": 14156,
+      "fileRevisionId": 63840,
+      "fileRevisionUtc": "2013-02-09T16:31:19Z",
+      "historyUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-history.xml.7z",
+      "historySha1": "efbe6a11b0169eba974d691b0cf4e476a5e72e48",
+      "imageArchiveSha1": "a61a5b24d463212976cff7a4d9130af79caf575b"
     },
     {
       "file": "settings/add-email-wiki/Verified_email_thanks.png",
-      "originalFile": "Verified_email_thanks.png",
+      "originalFile": "Verified email thanks.png",
       "role": "After following the verification link the user sees a green check, Thank You!, a verified message and a green Done control. This is a separate step from the preceding OK dialog.",
       "fileDescription": "https://roblox.fandom.com/wiki/File:Verified_email_thanks.png?oldid=248440",
       "uploadedUtc": "2015-10-19T04:07:34Z",
@@ -20494,7 +20526,7 @@
         312,
         148
       ],
-      "originalUrl": "https://static.wikia.nocookie.net/roblox/images/f/f6/Verified_email_thanks.png/revision/latest?cb=20151019040734&format=original",
+      "originalUrl": "http://wiki.roblox.com/images/f/f6/Verified_email_thanks.png",
       "articleUrl": "https://roblox.fandom.com/wiki/Tutorial:Verifying_your_account?oldid=248152",
       "title": "Tutorial:Verifying your account",
       "viewer": "Signed-in desktop account owner adding an address. Membership status and age are unverified.",
@@ -20511,8 +20543,16 @@
         }
       ],
       "articleRevisionDate": "2013-02-09",
-      "limits": "The February 9, 2013 tutorial references the filename and the file description credits the original wiki. The surviving image was imported on October 19, 2015. Its capture date and byte identity to the image displayed in 2013 are unverified.",
-      "sha256": "a12e9807afde3c1e7104350dba0b5b3804a0c8b0903d032319dbb4f09e4a69aa"
+      "limits": "The February 9, 2013 wiki file page has one recorded revision. The tutorial links this filename the same day. The original Roblox Wiki export and the October 2015 mirror contain identical image bytes. The exact screen capture time is unverified.",
+      "sha256": "a12e9807afde3c1e7104350dba0b5b3804a0c8b0903d032319dbb4f09e4a69aa",
+      "archiveUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z/images%2FVerified%20email%20thanks.png",
+      "mirrorUrl": "https://static.wikia.nocookie.net/roblox/images/f/f6/Verified_email_thanks.png/revision/latest?cb=20151019040734&format=original",
+      "filePageId": 14159,
+      "fileRevisionId": 63843,
+      "fileRevisionUtc": "2013-02-09T16:31:50Z",
+      "historyUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-history.xml.7z",
+      "historySha1": "efbe6a11b0169eba974d691b0cf4e476a5e72e48",
+      "imageArchiveSha1": "a61a5b24d463212976cff7a4d9130af79caf575b"
     },
     {
       "file": "groups/artwork/GroupCreation150x113.png",
@@ -20563,6 +20603,378 @@
       "archiveUrl": "https://web.archive.org/web/20110904213531id_/http://www.roblox.com/images/GroupsBullet.png?v=2",
       "capture": "20110904213531",
       "sha256": "7024ec58ba81ff4eeab25823769ff5262c236cc8463a45f3593d594eb05efd14"
+    },
+    {
+      "file": "forums/forums-guide/forum-wiki-20120817093407.html",
+      "originalFile": "Forum.html",
+      "capture": "20120817093407",
+      "originalUrl": "http://wiki.roblox.com:80/index.php/Forums",
+      "archiveUrl": "https://web.archive.org/web/20120817093407id_/http://wiki.roblox.com:80/index.php/Forums",
+      "archiveDigest": "MGXJOMOV66U226BX6RDB34OOJ73KEF44",
+      "revision": "56717",
+      "revisionDate": "2012-04-16",
+      "role": "The Advanced Buttons section identifies Home, Search, Profile and MyForums. Profile opens My Account. MyForums lists the latest 25 threads with the newest first.",
+      "limits": "Earlier than the Spring target. This is the official wiki guide. It documents the destination and ordering. It does not show a signed-in MyForums page or establish the exact Profile link URL.",
+      "sha256": "6bad95a047e946190df0d85af402003b54040b4f655a34cb317336c70e8fe08e"
+    },
+    {
+      "file": "forums/forums-guide/forum-wiki-20121022234838.html",
+      "originalFile": "Forum.html",
+      "capture": "20121022234838",
+      "originalUrl": "http://wiki.roblox.com:80/index.php/Forum",
+      "archiveUrl": "https://web.archive.org/web/20121022234838id_/http://wiki.roblox.com:80/index.php/Forum",
+      "archiveDigest": "3TEWRML7CIGAGBBPRJYGMHVP6PU5B3D6",
+      "revision": "61690",
+      "revisionDate": "2012-10-11",
+      "role": "The Advanced Buttons section identifies Home, Search, Profile and MyForums. Profile opens My Account. MyForums lists the latest 25 threads with the newest first. The guide also identifies a separate box above the list for tracked threads.",
+      "limits": "Earlier than the Spring target. This is the official wiki guide. It documents the destination and ordering. It does not show a signed-in MyForums page or establish the exact Profile link URL.",
+      "sha256": "3399b71876cf325191228eb44c4da944b4a676be795b3bdab662a5742990d9f3"
+    },
+    {
+      "file": "forums/forums-guide/forum-wiki-20130530194631.html",
+      "originalFile": "Forum.html",
+      "capture": "20130530194631",
+      "originalUrl": "http://wiki.roblox.com:80/index.php/Forum",
+      "archiveUrl": "https://web.archive.org/web/20130530194631id_/http://wiki.roblox.com:80/index.php/Forum",
+      "archiveDigest": "5ZYJY2PGLY4CFVBZ3IQGKOKBUPAYDAWI",
+      "revision": "62301",
+      "revisionDate": "2012-11-11",
+      "role": "The Advanced Buttons section identifies Home, Search, Profile and MyForums. Profile opens My Account. MyForums lists the latest 25 threads with the newest first. The guide also identifies a separate box above the list for tracked threads.",
+      "limits": "Seven days after the Spring target. This is the official wiki guide. It documents the destination and ordering. It does not show a signed-in MyForums page or establish the exact Profile link URL.",
+      "sha256": "961c67b8e43548450248463be9a9f8369b3d2093f3c8af0ccf9e6d6281757dd8"
+    },
+    {
+      "file": "forums/wiki-donors/Forum_home.png",
+      "originalFile": "Forum home.png",
+      "originalUrl": "http://wiki.roblox.com/images/c/cb/Forum_home.png",
+      "archiveUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z/images%2FForum%20home.png",
+      "width": 675,
+      "height": 539,
+      "listedUploader": "ElectricBlaze",
+      "filePageId": 14416,
+      "fileRevisionId": 65011,
+      "fileRevisionUtc": "2013-06-13T16:11:37Z",
+      "imageIndexUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-images.txt",
+      "historyUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-history.xml.7z",
+      "historySha1": "efbe6a11b0169eba974d691b0cf4e476a5e72e48",
+      "role": "The wiki file description dates this screenshot to June 13, 2013, matching the June 13 forum clock. A signed-in viewer sees Home, Search, Profile, MyForums, thin separators, unread folders and last-post arrows. Only the main forum column is visible.",
+      "fileDescription": "Forum home page June 13, 2013",
+      "dateBasis": "The single File page revision in the May 2018 wiki export is dated in UTC. It is not an independent upload log or a guarantee of the screenshot time.",
+      "limits": "June 13 is 21 days after the end of the Spring window. The April 5 and May 12 captures show the same menu inside the window.",
+      "sourceDate": "2013-06-13",
+      "regions": [
+        {
+          "name": "home",
+          "left": 401,
+          "top": 1,
+          "width": 15,
+          "height": 13,
+          "rgbSha256": "dd86bd39059353bb59e634d15b7907ba7d2fab5d0dee4c3f898ec806aa0fde38",
+          "samePixelsOnWhite": "2013/spring/media/icon_mini_home.gif"
+        },
+        {
+          "name": "search",
+          "left": 463,
+          "top": 1,
+          "width": 15,
+          "height": 13,
+          "rgbSha256": "a611ee258e08b8b719cd1de529b2e3d378f137117623a0a2aeffbe2428bcb5f4",
+          "samePixelsOnWhite": "2013/spring/media/icon_mini_search.gif"
+        },
+        {
+          "name": "profile",
+          "left": 533,
+          "top": 1,
+          "width": 15,
+          "height": 13,
+          "rgbSha256": "19f16e489431494fa1e932dde3f4f342324797828d988a92032d0ef39bc618f7",
+          "comparisonFile": "2013/forums/aspnet-donors/icon_mini_profile.gif"
+        },
+        {
+          "name": "myforums",
+          "left": 598,
+          "top": 1,
+          "width": 15,
+          "height": 13,
+          "rgbSha256": "5c30de756d08db322e3c0c91618832c038b58f381d9da97be770dcb5559b32f4",
+          "comparisonFile": "2013/forums/aspnet-donors/icon_mini_myforums.gif"
+        }
+      ],
+      "regionBasis": "Zero-based source rectangles, 15 by 13 original RGB pixels. SHA-256 is computed over packed RGB samples in row-major order. Each icon differs from its corresponding AspNetForums default icon in the same eight corner pixels.",
+      "imageArchiveSha1": "a61a5b24d463212976cff7a4d9130af79caf575b",
+      "sha256": "0d078c0856d8dbcd9e41f251b4b5e400f2c600678548dcf75691d363c9680c4d"
+    },
+    {
+      "file": "forums/wiki-donors/Forum_home1.jpg",
+      "originalFile": "Forum home1.jpg",
+      "originalUrl": "http://wiki.roblox.com/images/9/9a/Forum_home1.jpg",
+      "archiveUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z/images%2FForum%20home1.jpg",
+      "width": 926,
+      "height": 715,
+      "listedUploader": "Gordonrox24",
+      "filePageId": 8348,
+      "fileRevisionId": 32959,
+      "fileRevisionUtc": "2010-06-19T22:47:25Z",
+      "imageIndexUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-images.txt",
+      "historyUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-history.xml.7z",
+      "historySha1": "efbe6a11b0169eba974d691b0cf4e476a5e72e48",
+      "role": "An earlier index shows the signed-in icon menu, forum search at left and a June 19 clock. The post counts belong to this screenshot.",
+      "dateBasis": "The single File page revision in the May 2018 wiki export is dated in UTC. It is not an independent upload log or a guarantee of the screenshot time.",
+      "limits": "Older forum generation, outside Spring 2013.",
+      "matchingMirror": {
+        "url": "https://rbxlegacy.wiki/images/9/9a/Forum_home1.jpg",
+        "descriptionUrl": "https://rbxlegacy.wiki/index.php/File:Forum_home1.jpg",
+        "uploadedUtc": "2022-12-25T03:47:28Z"
+      },
+      "relatedGuide": "2013/forums/forums-guide/forum-wiki-20130530194631.html",
+      "imageArchiveSha1": "a61a5b24d463212976cff7a4d9130af79caf575b",
+      "sha256": "1f9b904b48cd93fe67c26a9f26c218fa32ea378fba8dbc77102d132d3b328033"
+    },
+    {
+      "file": "forums/wiki-donors/Forum_navigation.jpg",
+      "originalFile": "Forum navigation.jpg",
+      "originalUrl": "http://wiki.roblox.com/images/a/a0/Forum_navigation.jpg",
+      "archiveUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z/images%2FForum%20navigation.jpg",
+      "width": 273,
+      "height": 34,
+      "listedUploader": "Mr Doom Bringer",
+      "filePageId": 7660,
+      "fileRevisionId": 30074,
+      "fileRevisionUtc": "2009-12-31T02:16:23Z",
+      "imageIndexUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-images.txt",
+      "historyUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-history.xml.7z",
+      "historySha1": "efbe6a11b0169eba974d691b0cf4e476a5e72e48",
+      "role": "The check mark and paired people appear in the older Home, Search, Profile, MyForums toolbar. This image lacks the separators in Spring 2013 footage.",
+      "dateBasis": "The single File page revision in the May 2018 wiki export is dated in UTC. It is not an independent upload log or a guarantee of the screenshot time.",
+      "limits": "Older forum generation, outside Spring 2013.",
+      "matchingMirror": {
+        "url": "https://rbxlegacy.wiki/images/a/a0/Forum_navigation.jpg",
+        "descriptionUrl": "https://rbxlegacy.wiki/index.php/File:Forum_navigation.jpg",
+        "uploadedUtc": "2022-12-25T03:47:18Z"
+      },
+      "relatedGuide": "2013/forums/forums-guide/forum-wiki-20130530194631.html",
+      "imageArchiveSha1": "a61a5b24d463212976cff7a4d9130af79caf575b",
+      "sha256": "43d47ff5d5e6bf01fc7f40e02f2123c3828766829c3abbf6fb5de1926acc7636"
+    },
+    {
+      "file": "forums/wiki-donors/Forum_page.jpg",
+      "originalFile": "Forum page.jpg",
+      "originalUrl": "http://wiki.roblox.com/images/2/2f/Forum_page.jpg",
+      "archiveUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z/images%2FForum%20page.jpg",
+      "width": 934,
+      "height": 768,
+      "listedUploader": "Mr Doom Bringer",
+      "filePageId": 7657,
+      "fileRevisionId": 30070,
+      "fileRevisionUtc": "2009-12-31T01:19:31Z",
+      "imageIndexUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-images.txt",
+      "historyUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-history.xml.7z",
+      "historySha1": "efbe6a11b0169eba974d691b0cf4e476a5e72e48",
+      "role": "An earlier forum index with Home, Search, Profile, MyForums, Moderation and Admin. The clock reads Dec 30. The two final links should not be inferred for ordinary members.",
+      "dateBasis": "The single File page revision in the May 2018 wiki export is dated in UTC. It is not an independent upload log or a guarantee of the screenshot time.",
+      "limits": "Older forum generation, outside Spring 2013.",
+      "matchingMirror": {
+        "url": "https://rbxlegacy.wiki/images/2/2f/Forum_page.jpg",
+        "descriptionUrl": "https://rbxlegacy.wiki/index.php/File:Forum_page.jpg",
+        "uploadedUtc": "2022-12-25T03:47:22Z"
+      },
+      "imageArchiveSha1": "a61a5b24d463212976cff7a4d9130af79caf575b",
+      "sha256": "cf5b14ba0af7b307049d2e3017213f77346fd48d4d23f3ff430d3231a0107e74"
+    },
+    {
+      "file": "forums/wiki-donors/Forum_threads.jpg",
+      "originalFile": "Forum threads.jpg",
+      "originalUrl": "http://wiki.roblox.com/images/4/42/Forum_threads.jpg",
+      "archiveUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z/images%2FForum%20threads.jpg",
+      "width": 385,
+      "height": 441,
+      "listedUploader": "Mr Doom Bringer",
+      "filePageId": 7659,
+      "fileRevisionId": 30072,
+      "fileRevisionUtc": "2009-12-31T01:57:19Z",
+      "imageIndexUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-images.txt",
+      "historyUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-history.xml.7z",
+      "historySha1": "efbe6a11b0169eba974d691b0cf4e476a5e72e48",
+      "role": "Annotated older forum board with yellow stars and capsule-shaped post icons. The board graphics differ from Spring 2013.",
+      "dateBasis": "The single File page revision in the May 2018 wiki export is dated in UTC. It is not an independent upload log or a guarantee of the screenshot time.",
+      "limits": "Older forum generation, outside Spring 2013.",
+      "matchingMirror": {
+        "url": "https://rbxlegacy.wiki/images/4/42/Forum_threads.jpg",
+        "descriptionUrl": "https://rbxlegacy.wiki/index.php/File:Forum_threads.jpg",
+        "uploadedUtc": "2022-12-25T03:47:22Z"
+      },
+      "relatedGuide": "2013/forums/forums-guide/forum-wiki-20130530194631.html",
+      "imageArchiveSha1": "a61a5b24d463212976cff7a4d9130af79caf575b",
+      "sha256": "3413ab9d234aba46230e241f30fed1e525a24712b6424fb399694ab60a1124fe"
+    },
+    {
+      "file": "forums/wiki-donors/forum-revision-47665.json",
+      "originalFile": "forum-revision-47665.json",
+      "originalUrl": "https://rbxlegacy.wiki/api.php?action=query&prop=revisions&revids=47665&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json",
+      "revisionUrl": "https://rbxlegacy.wiki/index.php?title=Forum&oldid=47665",
+      "revisionTimestamp": "2012-04-16T18:42:21Z",
+      "role": "The imported April 16, 2012 revision records the Profile destination and references the Forum navigation image.",
+      "limits": "The revision number belongs to the mirror. The August 2012 capture of the original site exposes revision 56717 for its April 16 text.",
+      "sha256": "90164d38a420a5be3235cc3eea691dc618db69673d2781d1a1cb7c06e962058e"
+    },
+    {
+      "file": "forums/icon-comparison/icon_mini_home.gif",
+      "originalFile": "icon_mini_home.gif",
+      "capture": "20070202171328",
+      "originalUrl": "http://www.roblox.com:80/Forum/skins/default/images/icon_mini_home.gif",
+      "archiveUrl": "https://web.archive.org/web/20070202171328id_/http://www.roblox.com:80/Forum/skins/default/images/icon_mini_home.gif",
+      "archiveDigest": "4MLS4RP3NZ67PLVGLCEPOLM4KYVGDZVW",
+      "alsoAt": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/icon_mini_home.gif",
+      "role": "An early Roblox copy that matches the AspNetForums default skin byte for byte.",
+      "limits": "The Spring copy is a later file with a different binary digest.",
+      "width": 15,
+      "height": 13,
+      "sha256": "5cea9b00a9531a8edc31e8b8a38035f76212c928c44999dc7e80666351d32c2f"
+    },
+    {
+      "file": "forums/icon-comparison/icon_mini_memberlist.gif",
+      "originalFile": "icon_mini_memberlist.gif",
+      "capture": "20070202171609",
+      "originalUrl": "http://www.roblox.com:80/Forum/skins/default/images/icon_mini_memberlist.gif",
+      "archiveUrl": "https://web.archive.org/web/20070202171609id_/http://www.roblox.com:80/Forum/skins/default/images/icon_mini_memberlist.gif",
+      "archiveDigest": "BOYYNKHHJQSM2ZDLTXISJD7OMYVLJ3AA",
+      "alsoAt": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/icon_mini_memberlist.gif",
+      "role": "An early Roblox copy that matches the AspNetForums default skin byte for byte.",
+      "limits": "The Memberlist icon depicts a list. It is distinct from the paired people used for MyForums.",
+      "width": 15,
+      "height": 13,
+      "sha256": "d012a264e2615f5191b0fcfdb9f480f0511eb382f1a40f67ee15e7342465506f"
+    },
+    {
+      "file": "forums/icon-comparison/icon_mini_search.gif",
+      "originalFile": "icon_mini_search.gif",
+      "archiveUrl": "https://web.archive.org/web/20061206061927id_/http://www.roblox.com:80/Forum/skins/default/images/icon_mini_search.gif",
+      "originalUrl": "http://www.roblox.com:80/Forum/skins/default/images/icon_mini_search.gif",
+      "capture": "20061206061927",
+      "alsoAt": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/icon_mini_search.gif",
+      "role": "An early Roblox copy that matches the AspNetForums default skin byte for byte.",
+      "limits": "The Spring copy is a later file with a different binary digest.",
+      "archiveDigest": "MZINKF7ZBQIJNASATQNSPHM5Q4L4DW6I",
+      "width": 15,
+      "height": 13,
+      "sha256": "fdd3c385b7588dde719db34d3a17c3f007c92ba3e82108730aa9be978a2fafdb"
+    },
+    {
+      "file": "forums/aspnet-donors/icon_mini_profile.gif",
+      "originalFile": "icon_mini_profile.gif",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/icon_mini_profile.gif",
+      "directoryUrl": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/",
+      "directoryModified": "2002-09-03 12:34",
+      "role": "Profile uses a blue check in a rounded square.",
+      "comparison": {
+        "frames": [
+          "2013/forums/video/20130405-new-message-145s.png",
+          "2013/forums/june-donor/20130601-myforums-tables-87.3s.png"
+        ],
+        "aprilApproximateBox": {
+          "left": 886,
+          "top": 96,
+          "width": 14,
+          "height": 12
+        },
+        "wikiImage": "2013/forums/wiki-donors/Forum_navigation.jpg",
+        "relatedMatches": [
+          {
+            "file": "2013/forums/icon-comparison/icon_mini_home.gif",
+            "sourceUrl": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/icon_mini_home.gif",
+            "sha256": "5cea9b00a9531a8edc31e8b8a38035f76212c928c44999dc7e80666351d32c2f"
+          },
+          {
+            "file": "2013/forums/icon-comparison/icon_mini_memberlist.gif",
+            "sourceUrl": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/icon_mini_memberlist.gif",
+            "sha256": "d012a264e2615f5191b0fcfdb9f480f0511eb382f1a40f67ee15e7342465506f"
+          },
+          {
+            "file": "2013/forums/icon-comparison/icon_mini_search.gif",
+            "sourceUrl": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/icon_mini_search.gif",
+            "sha256": "fdd3c385b7588dde719db34d3a17c3f007c92ba3e82108730aa9be978a2fafdb"
+          },
+          {
+            "file": "2013/spring/media/icon_mini_register.gif",
+            "sourceUrl": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/icon_mini_register.gif",
+            "sha256": "f2adc2349914e74c645b677ad3e45fa5581c1ca9fe5e671dda0d759dd3d83ea9"
+          },
+          {
+            "file": "2013/spring/media/icon_mini_topic.gif",
+            "sourceUrl": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/icon_mini_topic.gif",
+            "sha256": "384ec76472406b3baf0c70436c7b18bdbe63cf5080ecfe3ca783873a0d771988"
+          }
+        ]
+      },
+      "limits": "Donor from the public AspNetForums default skin. The directory date is a mirror listing without a time zone. The icon shape agrees with Spring footage. The June 13 wiki screenshot differs in eight border pixels. Original Roblox GIF bytes remain unverified.",
+      "width": 15,
+      "height": 13,
+      "sha256": "1e370c61b29b4db3f528a26b6a8a6077b8816c4f4516bb74736c2a7b743f78c5"
+    },
+    {
+      "file": "forums/aspnet-donors/icon_mini_myforums.gif",
+      "originalFile": "icon_mini_myforums.gif",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/icon_mini_myforums.gif",
+      "directoryUrl": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/",
+      "directoryModified": "2002-09-03 12:34",
+      "role": "MyForums uses two people in a rounded square. The arrow visible in the last-post column is a separate icon.",
+      "comparison": {
+        "frames": [
+          "2013/forums/video/20130405-new-message-145s.png",
+          "2013/forums/june-donor/20130601-myforums-tables-87.3s.png"
+        ],
+        "aprilApproximateBox": {
+          "left": 944,
+          "top": 96,
+          "width": 14,
+          "height": 12
+        },
+        "wikiImage": "2013/forums/wiki-donors/Forum_navigation.jpg",
+        "relatedMatches": [
+          {
+            "file": "2013/forums/icon-comparison/icon_mini_home.gif",
+            "sourceUrl": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/icon_mini_home.gif",
+            "sha256": "5cea9b00a9531a8edc31e8b8a38035f76212c928c44999dc7e80666351d32c2f"
+          },
+          {
+            "file": "2013/forums/icon-comparison/icon_mini_memberlist.gif",
+            "sourceUrl": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/icon_mini_memberlist.gif",
+            "sha256": "d012a264e2615f5191b0fcfdb9f480f0511eb382f1a40f67ee15e7342465506f"
+          },
+          {
+            "file": "2013/forums/icon-comparison/icon_mini_search.gif",
+            "sourceUrl": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/icon_mini_search.gif",
+            "sha256": "fdd3c385b7588dde719db34d3a17c3f007c92ba3e82108730aa9be978a2fafdb"
+          },
+          {
+            "file": "2013/spring/media/icon_mini_register.gif",
+            "sourceUrl": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/icon_mini_register.gif",
+            "sha256": "f2adc2349914e74c645b677ad3e45fa5581c1ca9fe5e671dda0d759dd3d83ea9"
+          },
+          {
+            "file": "2013/spring/media/icon_mini_topic.gif",
+            "sourceUrl": "https://archive.hamblo.xyz/Unsorted/AspNetForums/AspNetForums/skins/default/images/icon_mini_topic.gif",
+            "sha256": "384ec76472406b3baf0c70436c7b18bdbe63cf5080ecfe3ca783873a0d771988"
+          }
+        ]
+      },
+      "limits": "Donor from the public AspNetForums default skin. The directory date is a mirror listing without a time zone. The icon shape agrees with Spring footage. The June 13 wiki screenshot differs in eight border pixels. Original Roblox GIF bytes remain unverified.",
+      "width": 15,
+      "height": 13,
+      "sha256": "57c9c7762263d8e974f707ac4318b769f0ac60311d833686bcaf2c81f1b90e4a"
+    },
+    {
+      "file": "forums/thread-icons/locked_notread.png",
+      "originalFile": "locked_notread.png",
+      "archiveUrl": "https://web.archive.org/web/20130410184635id_/http://www.roblox.com/images/Forums/locked_notread.png",
+      "originalUrl": "http://www.roblox.com/images/Forums/locked_notread.png",
+      "capture": "20130410184635",
+      "role": "A page with a red unread symbol and a yellow padlock at the lower left.",
+      "limits": "This is the locked unread sprite. The June 1 MyForums recording also shows an icon with a padlock but without the red symbol.",
+      "archiveDigest": "TSI5U3XNASG3J75QJTE2KH7BZ5X53J2J",
+      "width": 25,
+      "height": 20,
+      "sha256": "b709f4059d1ad37a307a69b95745102a0cd72f366ffb61137981cfc0445559ed"
     }
   ],
   "notes": {

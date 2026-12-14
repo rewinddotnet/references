@@ -1001,17 +1001,51 @@
     {
       "file": "spring/miikart/shots/banned-for-one-day.jpg",
       "originalFile": "spring/miikart/shots/318553008176758786-202ed8b6e9fb9e6e.jpg",
-      "role": "One-day suspension notice with a March 31, 2013 review date, moderator note, item box, appeal instructions and Logout."
+      "role": "One-day suspension notice with a March 31, 2013 review date, moderator note, item box, appeal instructions and Logout.",
+      "originalUrl": "https://x.com/RBX_Ren97/status/318553008176758786/photo/1",
+      "sourceUrl": "https://archive.miikart.co/2013/2013.html_Files/318553008176758786-202ed8b6e9fb9e6e",
+      "discoveryUrl": "https://archive.miikart.co/2013/2013.html#chatlog__message-container-1506832045337477190",
+      "publishedUtc": "2013-04-01T02:38:50.235Z",
+      "dateBasis": "UTC publication time from the original Twitter post ID, cross-checked against the timestamp in the Miikart export. The export shows a local time without a time-zone label. The screenshot may be earlier.",
+      "postTimeInExport": "2013-03-31 21:38",
+      "sha256": "fb0e4dc9dd34654930ae0b9d9cb25ea7117f2fd6fb0d0f50c7b6323305621ced",
+      "sourceMimeType": "image/png"
     },
     {
       "file": "spring/miikart/shots/places-configure-menu.jpg",
-      "originalFile": "spring/miikart/shots/354750857104986112-6744fd6e7f8dbeea.jpg",
-      "role": "Places list with the gear menu open beside Edit and Build. Configure and Advertise are visible."
+      "originalFile": "354750857104986112-6744fd6e7f8dbeea",
+      "role": "Places show Active or Inactive, an update date, visitors and Edit, Build and gear actions. The circled gear menu on an inactive row contains Configure and Advertise.",
+      "originalUrl": "https://x.com/Anaminus/status/354750857104986112/photo/1",
+      "sourceUrl": "https://archive.miikart.co/2013/2013.html_Files/354750857104986112-6744fd6e7f8dbeea",
+      "discoveryUrl": "https://archive.miikart.co/2013/2013.html#chatlog__message-container-1506829333099057324",
+      "previewUrl": "https://jf.x.com/images/media-preview/354750857104986112",
+      "publishedUtc": "2013-07-09T23:56:09.943Z",
+      "postTimeInExport": "2013-07-09 18:56",
+      "dateBasis": "UTC publication time from the original Twitter post ID, cross-checked against the timestamp in the Miikart export. The export shows a local time without a time-zone label. The screenshot may be earlier.",
+      "viewer": "Signed-in owner viewing the place list in a ROBLOX Studio window.",
+      "limits": "The post is dated July 9, 2013. The window title explicitly identifies Studio. The web address and exact capture day remain unverified. Miikart preserves a post preview. Original rendering scale cannot be inferred.",
+      "width": 1200,
+      "height": 708,
+      "sha256": "420cd512a041894d7c1b1368808c80605532a339ad12098107f3091f14d10f97",
+      "sourceMimeType": "image/png"
     },
     {
       "file": "spring/miikart/shots/upgrade-account.jpg",
-      "originalFile": "spring/miikart/shots/354788911748374528-ab902dde6796fb7c.jpg",
-      "role": "Cropped Upgrade Account panel with membership days remaining, green Upgrade BC and gray Buy Robux. The surrounding page and date are unverified."
+      "originalFile": "354788911748374528-ab902dde6796fb7c",
+      "role": "Upgrade Account has a prominent remaining-days count, green Upgrade BC above gray Buy Robux and a blue sky background.",
+      "originalUrl": "https://x.com/Anaminus/status/354788911748374528/photo/1",
+      "sourceUrl": "https://archive.miikart.co/2013/2013.html_Files/354788911748374528-ab902dde6796fb7c",
+      "discoveryUrl": "https://archive.miikart.co/2013/2013.html#chatlog__message-container-1506829063023755388",
+      "previewUrl": "https://jf.x.com/images/media-preview/354788911748374528",
+      "publishedUtc": "2013-07-10T02:27:22.877Z",
+      "postTimeInExport": "2013-07-09 21:27",
+      "dateBasis": "UTC publication time from the original Twitter post ID, cross-checked against the timestamp in the Miikart export. The export shows a local time without a time-zone label. The screenshot may be earlier.",
+      "viewer": "Signed-in account with a membership expiration.",
+      "limits": "The post is dated July 9 locally in the export and July 10 UTC. The visible remaining-days count is exceptional. The containing page, membership type and whether this is an account settings control are unverified. Miikart preserves a post preview. Original rendering scale cannot be inferred.",
+      "width": 1200,
+      "height": 581,
+      "sha256": "cbba798b6a0e1332418cb3da4c98916e2e524513e4ec3a7be9985643b30a29d1",
+      "sourceMimeType": "image/png"
     },
     {
       "file": "spring/miikart/shots/home-feed.png",
@@ -22186,6 +22220,64 @@
       "dateBasis": "The revision timestamp belongs to the original Roblox Wiki file page. There is no separate capture timestamp in this export. Only the surviving version is shown. The bytes at the first revision remain unverified.",
       "role": "Revised Other Permissions example with Copy Locked selected. The file page was created in April 2013 and edited in February 2016. The pixels cannot be dated to Spring.",
       "sha256": "e16ba9f26828e867ba5ba2053ce7db3102bf6329071b36e610f7ccd50b13178a"
+    },
+    {
+      "file": "report/moderation/20130331-one-day-top.png",
+      "originalFile": "318553008176758786-202ed8b6e9fb9e6e",
+      "originalUrl": "https://x.com/RBX_Ren97/status/318553008176758786/photo/1",
+      "sourceUrl": "https://archive.miikart.co/2013/2013.html_Files/318553008176758786-202ed8b6e9fb9e6e",
+      "discoveryUrl": "https://archive.miikart.co/2013/2013.html#chatlog__message-container-1506832045337477190",
+      "previewUrl": "https://jf.x.com/images/media-preview/318553008176758786",
+      "publishedUtc": "2013-04-01T02:38:50.235Z",
+      "postTimeInExport": "2013-03-31 21:38",
+      "dateBasis": "UTC publication time from the original Twitter post ID, cross-checked against the timestamp in the Miikart export. The export shows a local time without a time-zone label. The screenshot may be earlier.",
+      "viewer": "Restricted desktop account.",
+      "role": "An upper blue bar with the white-and-red logo precedes a boxed one-day restriction notice. The review line reads March 31, 2013.",
+      "limits": "The post is dated March 31 in the export and April 1 UTC. This is a moderation notice received by an account holder. It shows no Report Abuse submission. The crop omits the reason and all reported content. Miikart preserves a post preview. Original rendering scale cannot be inferred.",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 180
+      },
+      "sourceSize": [
+        1200,
+        570
+      ],
+      "sourceSha256": "fb0e4dc9dd34654930ae0b9d9cb25ea7117f2fd6fb0d0f50c7b6323305621ced",
+      "width": 1200,
+      "height": 180,
+      "sourceFile": "2013/spring/miikart/shots/banned-for-one-day.jpg",
+      "sha256": "29c5ae3bc24ad8999d96f140cf81a6805ce8253e80e7e9dea7124041567b4b53"
+    },
+    {
+      "file": "report/moderation/20130331-one-day-bottom.png",
+      "originalFile": "318553008176758786-202ed8b6e9fb9e6e",
+      "originalUrl": "https://x.com/RBX_Ren97/status/318553008176758786/photo/1",
+      "sourceUrl": "https://archive.miikart.co/2013/2013.html_Files/318553008176758786-202ed8b6e9fb9e6e",
+      "discoveryUrl": "https://archive.miikart.co/2013/2013.html#chatlog__message-container-1506832045337477190",
+      "previewUrl": "https://jf.x.com/images/media-preview/318553008176758786",
+      "publishedUtc": "2013-04-01T02:38:50.235Z",
+      "postTimeInExport": "2013-03-31 21:38",
+      "dateBasis": "UTC publication time from the original Twitter post ID, cross-checked against the timestamp in the Miikart export. The export shows a local time without a time-zone label. The screenshot may be earlier.",
+      "viewer": "Restricted desktop account.",
+      "role": "Community Guidelines link, an April 1 reactivation time, public appeals contact and centered Logout button.",
+      "limits": "Paired with the upper portion of the March 31 notice. The crop excludes the preceding violation details and reported content. Miikart preserves a post preview. Original rendering scale cannot be inferred.",
+      "crop": {
+        "left": 330,
+        "top": 415,
+        "width": 525,
+        "height": 154
+      },
+      "sourceSize": [
+        1200,
+        570
+      ],
+      "sourceSha256": "fb0e4dc9dd34654930ae0b9d9cb25ea7117f2fd6fb0d0f50c7b6323305621ced",
+      "width": 525,
+      "height": 154,
+      "sourceFile": "2013/spring/miikart/shots/banned-for-one-day.jpg",
+      "sha256": "065b483ee6654acd036cd3a1e8a89d9d9dc10ee01c3866e58887f0b5c39657f4"
     }
   ],
   "notes": {

@@ -10901,6 +10901,79 @@
       "dateBasis": "The revision timestamp belongs to the original Roblox Wiki file page. There is no separate capture timestamp in this export.",
       "role": "September group search results with a right-hand ad. This is a later source for June.",
       "sha256": "61c5e6020e9f163f11baa6288ec15ea542fb5d82a7ce9788a17c356a7aa47657"
+    },
+    {
+      "file": "messages/earlier/20140112-phone-inbox-controls.png",
+      "originalFile": "422291782051704832-d9901bd3a7e63cd0",
+      "originalUrl": "https://x.com/joebrewerRblx/status/422291782051704832/photo/1",
+      "sourceUrl": "https://archive.miikart.co/2014/2014.html_Files/422291782051704832-d9901bd3a7e63cd0",
+      "discoveryUrl": "https://archive.miikart.co/2014/2014.html#chatlog__message-container-1506830686202363924",
+      "previewUrl": "https://jf.x.com/images/media-preview/422291782051704832",
+      "publishedUtc": "2014-01-12T08:59:41.300Z",
+      "postTimeInExport": "2014-01-12 02:59",
+      "dateBasis": "UTC publication time from the original Twitter post ID, cross-checked against the timestamp in the Miikart export. The export shows a local time without a time-zone label. The screenshot may be earlier.",
+      "viewer": "Signed-in Inbox captured on an Android phone.",
+      "role": "Four tabs in order with Inbox selected, Sent, Notifications with a boxed zero, and Archive. Below are a selection checkbox, Archive, Mark As Read and Mark As Unread.",
+      "limits": "January 2014 donor. The phone view does not establish the host or a desktop layout. The crop excludes all message rows and the notification area. Miikart preserves a post preview. Original rendering scale cannot be inferred.",
+      "crop": {
+        "left": 0,
+        "top": 49,
+        "width": 675,
+        "height": 310
+      },
+      "sourceSize": [
+        675,
+        1200
+      ],
+      "sourceSha256": "f74290fcc866260863743b6a5628d3f05c001913eedb104ae42d1ffdfefc71ac",
+      "width": 675,
+      "height": 310,
+      "sha256": "0fa7dea59e9f0f59569e321480f57cde1d010e737585f0b76819f90934555da1"
+    },
+    {
+      "file": "game-detail/may/20140515-shutdown-all.png",
+      "originalFile": "466732420696637440-c1b4ae7154f64bc8",
+      "originalUrl": "https://x.com/RbxDevTips/status/466732420696637440",
+      "sourceUrl": "https://archive.miikart.co/2014/2014.html_Files/466732420696637440-c1b4ae7154f64bc8",
+      "discoveryUrl": "https://archive.miikart.co/2014/2014.html#chatlog__message-container-1506827402653859951",
+      "previewUrl": "https://jf.x.com/images/media-preview/466732420696637440",
+      "publishedUtc": "2014-05-15T00:10:55.220Z",
+      "postTimeInExport": "2014-05-14 19:10",
+      "dateBasis": "UTC publication time from the original Twitter post ID, cross-checked against the timestamp in the Miikart export. The export shows a local time without a time-zone label. The screenshot may be earlier.",
+      "viewer": "Viewer with place management controls. Exact role unverified.",
+      "role": "Shutdown All to the left of Refresh. The RbxDevTips post identifies the newly added action on place pages.",
+      "limits": "The post is dated May 14 locally in the export and May 15 UTC. Only this pair of buttons is shown. No placement or server behavior is established. Miikart preserves a post preview. Original rendering scale cannot be inferred.",
+      "width": 1200,
+      "height": 265,
+      "sha256": "cb364d9f5f500d179121f655aea98cadfe018eb8f6aedbbd0782f197cfc7eb86"
+    },
+    {
+      "file": "profiles/august/20140821-maintenance-alert.png",
+      "originalFile": "502319404546158592-ecdcf1ed0c8362f2",
+      "originalUrl": "https://x.com/joebrewerRblx/status/502319404546158592/photo/1",
+      "sourceUrl": "https://archive.miikart.co/2014/2014.html_Files/502319404546158592-ecdcf1ed0c8362f2",
+      "discoveryUrl": "https://archive.miikart.co/2014/2014.html#chatlog__message-container-1506830604073697331",
+      "previewUrl": "https://jf.x.com/images/media-preview/502319404546158592",
+      "publishedUtc": "2014-08-21T05:00:53.344Z",
+      "postTimeInExport": "2014-08-21 00:00",
+      "dateBasis": "UTC publication time from the original Twitter post ID, cross-checked against the timestamp in the Miikart export. The export shows a local time without a time-zone label. The screenshot may be earlier.",
+      "viewer": "Signed-in owner profile.",
+      "role": "A red connectivity warning sits above Update My Status. Your Profile, View Public Profile and Active Places are visible below the alert.",
+      "limits": "August 2014 donor. The username, individual place names and friends are excluded by the crop. A site-wide warning with a loaded page is distinct from a maintenance lock screen. Miikart preserves a post preview. Original rendering scale cannot be inferred.",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 214
+      },
+      "sourceSize": [
+        1200,
+        675
+      ],
+      "sourceSha256": "cd5e6df8d500bb322372c2359673438d2c16c682aedd2dc1a50ec5fa0c9f23ab",
+      "width": 1200,
+      "height": 214,
+      "sha256": "ab5c1e4bd17302728a6c577f4d41b45694dca60b584297154258b1a8b915fc24"
     }
   ],
   "notes": {

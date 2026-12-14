@@ -16207,6 +16207,124 @@
       "role": "Earlier Configure VIP Server panel. A different image survives under the same name in the 2018 export.",
       "limits": "This archived version postdates the winter window. The archive digest verifies these bytes on the stated date only.",
       "sha256": "111f47722441650b958578efd202c429046b9ba3b89685ea98650b53754168d4"
+    },
+    {
+      "file": "report/tablet/20141005-profile-report-and-block.png",
+      "originalFile": "518815248376422400-e1840a87d636fc05",
+      "originalUrl": "https://x.com/rbx_mobile/status/518815248376422400",
+      "sourceUrl": "https://archive.miikart.co/2014/2014.html_Files/518815248376422400-e1840a87d636fc05",
+      "discoveryUrl": "https://archive.miikart.co/2014/2014.html#chatlog__message-container-1506835965451178054",
+      "previewUrl": "https://jf.x.com/images/media-preview/518815248376422400",
+      "publishedUtc": "2014-10-05T17:29:28.991Z",
+      "postTimeInExport": "2014-10-05 12:29",
+      "dateBasis": "UTC publication time from the original Twitter post ID, cross-checked against the timestamp in the Miikart export. The export shows a local time without a time-zone label. The screenshot may be earlier.",
+      "viewer": "Signed-in tablet visitor with Friend Options on another profile.",
+      "role": "A separate pale red Report Abuse link below Friend Options and Send Message. More is open and shows Block User.",
+      "limits": "October tablet donor. The surrounding interface is consistent with a mobile app. A web address and desktop rollout are both unverified. No report form is shown. Miikart preserves a post preview. Original rendering scale cannot be inferred.",
+      "crop": {
+        "left": 121,
+        "top": 395,
+        "width": 445,
+        "height": 84
+      },
+      "sourceSize": [
+        1200,
+        900
+      ],
+      "sourceSha256": "44a1d0f3d401e78ac0bcaed82080976525451352e3270c708c79e24662c273db",
+      "width": 445,
+      "height": 84,
+      "sha256": "5d7e7b3586f79b73bcd52d2dfbab2778d829e43a61b1795f5a62b938f5cbc6d5"
+    },
+    {
+      "file": "report/tablet/20141012-comment-report.png",
+      "originalFile": "521093963420565508-9b61f8ded3efc257",
+      "originalUrl": "https://x.com/rbx_mobile/status/521093963420565508",
+      "sourceUrl": "https://archive.miikart.co/2014/2014.html_Files/521093963420565508-9b61f8ded3efc257",
+      "discoveryUrl": "https://archive.miikart.co/2014/2014.html#chatlog__message-container-1506835539414876340",
+      "previewUrl": "https://jf.x.com/images/media-preview/521093963420565508",
+      "publishedUtc": "2014-10-12T00:24:16.994Z",
+      "postTimeInExport": "2014-10-11 19:24",
+      "dateBasis": "UTC publication time from the original Twitter post ID, cross-checked against the timestamp in the Miikart export. The export shows a local time without a time-zone label. The screenshot may be earlier.",
+      "viewer": "Tablet view showing a comment and its action.",
+      "role": "Pale red Report Abuse at the top right of a comment.",
+      "limits": "October tablet donor. The post describes a visual glitch in the nested comments. The crop is restricted to the first comment. Host, author permissions, report form and behavior are unverified. Miikart preserves a post preview. Original rendering scale cannot be inferred.",
+      "crop": {
+        "left": 210,
+        "top": 296,
+        "width": 525,
+        "height": 103
+      },
+      "sourceSize": [
+        1200,
+        900
+      ],
+      "sourceSha256": "c544f7ff3bf7087cb4936df957a07b2e58b4f96e6744faa15d53bf74eec69cd8",
+      "width": 525,
+      "height": 103,
+      "sha256": "d455f5a8c2d3240e845dd52b41717105ed2aef927e1fe89ceab0a9c401ddfe3b"
+    },
+    {
+      "file": "studio/game-templates/20141215-gameplay-templates.png",
+      "originalFile": "544292273580957696-1aad15158a79c093",
+      "originalUrl": "https://x.com/RbxDevTips/status/544292273580957696",
+      "sourceUrl": "https://archive.miikart.co/2014/2014.html_Files/544292273580957696-1aad15158a79c093",
+      "discoveryUrl": "https://archive.miikart.co/2014/2014.html#chatlog__message-container-1506826512865693746",
+      "previewUrl": "https://jf.x.com/images/media-preview/544292273580957696",
+      "publishedUtc": "2014-12-15T00:46:05.140Z",
+      "postTimeInExport": "2014-12-14 18:46",
+      "dateBasis": "UTC publication time from the original Twitter post ID, cross-checked against the timestamp in the Miikart export. The export shows a local time without a time-zone label. The screenshot may be earlier.",
+      "viewer": "Game Templates pane. Viewer account state is unverified.",
+      "role": "Basic and Theme precede the selected Gameplay tab. City, Medieval, Obby and Shooter appear from left to right with titles inside the images and captions beneath. The RbxDevTips post lists all four additions.",
+      "limits": "The export gives December 14 locally and the post ID gives December 15 UTC. The crop does not identify a URL or prove a browser host. Theme is the label of a Game Templates tab. Miikart preserves a post preview. Original rendering scale cannot be inferred.",
+      "width": 1200,
+      "height": 314,
+      "sha256": "c37b7fd474cf805a269726c57a8bf47a2db9c2e68556e7e298077bf0cbb71903"
+    },
+    {
+      "file": "messages/february/20150205-message-reader-toolbar.png",
+      "originalFile": "563240863300452352-6e137941161d9fc6",
+      "originalUrl": "https://x.com/joebrewerRblx/status/563240863300452352/photo/1",
+      "sourceUrl": "https://archive.miikart.co/2015/2015.html_Files/563240863300452352-6e137941161d9fc6",
+      "discoveryUrl": "https://archive.miikart.co/2015/2015.html#chatlog__message-container-1506831887010893925",
+      "previewUrl": "https://jf.x.com/images/media-preview/563240863300452352",
+      "publishedUtc": "2015-02-05T07:41:00.977Z",
+      "postTimeInExport": "2015-02-05 01:41",
+      "dateBasis": "UTC publication time from the original Twitter post ID, cross-checked against the timestamp in the Miikart export. The export shows a local time without a time-zone label. The screenshot may be earlier.",
+      "viewer": "Signed-in account reading a message photographed on a screen.",
+      "role": "A partial Inbox label, Sent, Notifications with an outlined count of one, and part of Archive. Archive and Reply buttons are visible below.",
+      "limits": "The original photo cuts off both sides of the tab bar. The crop excludes the message body and participants. No Report Abuse control, form or outcome is established here. Miikart preserves a post preview. Original rendering scale cannot be inferred.",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 900,
+        "height": 356
+      },
+      "sourceSize": [
+        900,
+        1200
+      ],
+      "sourceSha256": "92cc0f47132c348cec731db9debdadb348ca10e212beac6746212fe4cb3efdc5",
+      "width": 900,
+      "height": 356,
+      "sha256": "9f6b0d91be23d4602b74c6a3e882b67a7fd9c4377bc9a9fca0a01f61baca1e62"
+    },
+    {
+      "file": "game-detail/vip-server/20150210-configure-vip-server.png",
+      "originalFile": "565253649979703300-d59fec2ef251c601",
+      "originalUrl": "https://x.com/Roblox/status/565253649979703300",
+      "sourceUrl": "https://archive.miikart.co/2015/2015.html_Files/565253649979703300-d59fec2ef251c601",
+      "discoveryUrl": "https://archive.miikart.co/2015/2015.html#chatlog__message-container-1506826345118695636",
+      "previewUrl": "https://jf.x.com/images/media-preview/565253649979703300",
+      "publishedUtc": "2015-02-10T20:59:06.717Z",
+      "postTimeInExport": "2015-02-10 14:59",
+      "dateBasis": "UTC publication time from the original Twitter post ID, cross-checked against the timestamp in the Miikart export. The export shows a local time without a time-zone label. The screenshot may be earlier.",
+      "viewer": "VIP server configuration example posted by Roblox.",
+      "role": "The name field, checked Friends Allowed, an Invited Players username field with Add, an empty invite list, Active status and green Save beside gray Cancel.",
+      "limits": "Official February 10 post about allowing friends. The image does not establish the surrounding page or unstated access rules. Miikart preserves a post preview. Original rendering scale cannot be inferred.",
+      "width": 1200,
+      "height": 600,
+      "sha256": "fbd73948f540b17e4d40878fb7ec9d544a8a8098e429013c4ea875dd50f3ec24"
     }
   ],
   "notes": {

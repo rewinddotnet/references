@@ -10471,7 +10471,16 @@
       "originalFile": "sets/2015F/item-shared.source",
       "originalUrl": "https://js.rbxcdn.com/60ad215645d0a10a1937010308c30192.js",
       "capture": "2015-02-28T00:59:59Z",
-      "role": "item-shared"
+      "role": "item-shared",
+      "sha256": "2b11c9ed4a0a29ea470c093c8ed97b65cd1ffbe09716b961972b868b080c041d",
+      "collectibleSalePreview": {
+        "linkedBy": "2015/catalog-item/feb/catalog-item-any-2015-02-28.html",
+        "entryPoint": "Roblox.Item.validateResellInput",
+        "line": 8,
+        "display": "Item.js defaults to 30%. For a positive whole-number price the dialog rounds the fee to the nearest Robux with Math.round, applies a minimum of one, and subtracts it from the price. The two visible values are written to .lblCommision and .lblLeftover.",
+        "comparisonFrame": "2014/catalog-item/june/20140629-yellow-starface-128s.png",
+        "limits": "The June 29, 2014 recording shows the calculation at a price of 125. The served script establishes the browser preview only. Server settlement, balances and the amount received in a completed transaction remain unverified."
+      }
     },
     {
       "file": "sets/feb/item-update-menu.reference.html",

@@ -19554,6 +19554,60 @@
       "dateBasis": "The local Windows taskbar date is visible in the attached screenshot. The separate Dailymotion date is from the public created_time field on the associated video.",
       "limits": "This is an image attachment from the Miikart export. The linked video is attributed there. Its publication can be later than the clock in the picture. The original recording timestamp and clock settings were not independently verified.",
       "sha256": "af6409e2ed93540b3d58fdaabfeb4c16769f24aa03e3fac343203f67b36af941"
+    },
+    {
+      "file": "moderation/not-approved/20141201-bar-6s.png",
+      "originalFile": "BZUcFnqGcTk-6s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=BZUcFnqGcTk",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=BZUcFnqGcTk&t=6s",
+      "title": "banned for a day. roblox",
+      "published": "2014-12-01T02:53:44-08:00",
+      "publishedUtc": "2014-12-01T10:53:44Z",
+      "frameSeconds": 6,
+      "role": "The upper left contains the full ROBLOX wordmark and Games, Catalog, Develop, ROBUX and search. The bar is roughly 38 recorded pixels tall.",
+      "viewer": "Signed-in member viewing a one-day suspension on December 1, 2014.",
+      "limits": "The account controls to the right are outside this crop. The circle over Games is a pointer effect from the recording.",
+      "evidenceKind": "recording crop",
+      "sourceFormatId": "136",
+      "sourceSha256": "f6a7c2e14d8b415334ffcdde31a5129d1c048a36407cd1e81d5c241746ad9797",
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "crop": {
+        "x": 0,
+        "y": 57,
+        "width": 960,
+        "height": 40
+      },
+      "width": 960,
+      "height": 40,
+      "sha256": "8e0293a75aae61bc6c32580642ce1773ef41ccdc7f36ed24c570f60f4347c3fe"
+    },
+    {
+      "file": "moderation/not-approved/20141201-rail-6s.png",
+      "originalFile": "BZUcFnqGcTk-6s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=BZUcFnqGcTk",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=BZUcFnqGcTk&t=6s",
+      "title": "banned for a day. roblox",
+      "published": "2014-12-01T02:53:44-08:00",
+      "publishedUtc": "2014-12-01T10:53:44Z",
+      "frameSeconds": 6,
+      "role": "The visible left rail is about 165 recorded pixels across. Upgrade Now precedes Home, Profile, Messages, Friends, Character, Inventory, Trade, Groups, Forum and Blog. The Events and Merchandise sections include Night at the Museum and BLOXgiving art.",
+      "viewer": "Signed-in member viewing a one-day suspension on December 1, 2014.",
+      "limits": "The crop excludes the account name. This single December view does not determine the navigation breakpoint or February promotions.",
+      "evidenceKind": "recording crop",
+      "sourceFormatId": "136",
+      "sourceSha256": "f6a7c2e14d8b415334ffcdde31a5129d1c048a36407cd1e81d5c241746ad9797",
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "crop": {
+        "x": 0,
+        "y": 136,
+        "width": 176,
+        "height": 528
+      },
+      "width": 176,
+      "height": 528,
+      "sha256": "67baa46fef731e66ab7b0f9f56327606efdf40f3271df6b60e35a7447f077e39"
     }
   ],
   "notes": {

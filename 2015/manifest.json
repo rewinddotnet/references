@@ -17660,6 +17660,66 @@
         "height": 1456
       },
       "sha256": "63f5157bcc9d75552c7413a40c16797142f45c658294e68301de413e02160fe2"
+    },
+    {
+      "file": "character/late-spring/20150525-palette.png",
+      "originalFile": "1ebb6797663f0f373febae7e35d76d205f88325e.png",
+      "originalUrl": "https://devforum.roblox.com/t/duplicate-orange-color-in-character-customizer/15292",
+      "sourceUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/e/b/b/1ebb6797663f0f373febae7e35d76d205f88325e.png",
+      "publishedUtc": "2015-05-25T23:44:11.000Z",
+      "postUpdatedUtc": "2024-10-26T06:04:51.767Z",
+      "postId": 165547,
+      "width": 417,
+      "height": 361,
+      "role": "Annotated Character body-color chooser over the authenticated page.",
+      "limits": "Later than the target Winter window. The attachment matches a preserved hash. The discussion date does not establish either an original launch date or unchanged bytes since publication.",
+      "sha256": "51172aed0f64a944604a48f8a20f53e0968847c41731620780f65b1b4a08e495"
+    },
+    {
+      "file": "character/late-spring/20150607-loading.png",
+      "originalFile": "0ba9e64278f08eb0b22d48ed2c90fe1a179c55c6.png",
+      "originalUrl": "https://devforum.roblox.com/t/character-image-skin-bug/15636",
+      "sourceUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/0/b/a/9/0ba9e64278f08eb0b22d48ed2c90fe1a179c55c6.png",
+      "publishedUtc": "2015-06-07T19:24:14.000Z",
+      "postUpdatedUtc": "2024-10-25T19:34:27.293Z",
+      "postId": 168935,
+      "width": 388,
+      "height": 521,
+      "role": "Authenticated Character left column with Avatar heading, 352-pixel loading stage, OBC overlay, Enable 3D button and redraw link.",
+      "limits": "Later than the target Winter window. The attachment matches a preserved hash. The discussion date does not establish either an original launch date or unchanged bytes since publication.",
+      "sha256": "5bc5ad03bf59a598c449d31460bbd0ca4aef12c54b76abeaa04a20a8606adf97"
+    },
+    {
+      "file": "character/late-spring/20150607-profile-unavailable.png",
+      "originalFile": "17ba0dbe5cbdf72c2316e2f96296a9a2758f90b0.png",
+      "originalUrl": "https://devforum.roblox.com/t/character-image-skin-bug/15636",
+      "sourceUrl": "https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/1/7/b/a/17ba0dbe5cbdf72c2316e2f96296a9a2758f90b0.png",
+      "publishedUtc": "2015-06-07T19:24:14.000Z",
+      "postUpdatedUtc": "2024-10-25T19:34:27.293Z",
+      "postId": 168935,
+      "width": 493,
+      "height": 400,
+      "role": "Authenticated profile avatar-unavailable state.",
+      "limits": "Later than the target Winter window. The attachment matches a preserved hash. The discussion date does not establish either an original launch date or unchanged bytes since publication.",
+      "sha256": "591a1c6aed7b1d07e10ac5df59fd95985015b2bab13fea0b497c24140d062de4"
+    },
+    {
+      "file": "error-pages/wiki-uploads/20150218-payment-maintenance.png",
+      "originalFile": "Payment System Unavailable.PNG",
+      "width": 902,
+      "height": 359,
+      "originalUrl": "https://roblox.fandom.com/wiki/File:Payment_System_Unavailable.PNG",
+      "sourceUrl": "https://static.wikia.nocookie.net/roblox/images/6/66/Payment_System_Unavailable.PNG/revision/20230411004912?format=original",
+      "uploadedUtc": "2015-02-18T17:26:48Z",
+      "publishedUtc": "2015-02-18T17:26:48Z",
+      "dateBasis": "MediaWiki dates this original upload separately from the later replacement time in its archive URL. The exact screenshot date is unverified.",
+      "sourceSha1": "acc22e561a59fdaac33016742da660bef5b93ce9",
+      "uploadLogId": 77949,
+      "archiveName": "20230411004912!Payment_System_Unavailable.PNG",
+      "historyUrl": "https://roblox.fandom.com/api.php?action=query&format=json&pageids=78997&prop=imageinfo&iiprop=timestamp%7Csha1%7Csize%7Curl%7Cmime%7Carchivename&iilimit=50",
+      "role": "A payment maintenance notice appears in red beside a builder against an outdoor backdrop. A green Back to ROBLOX button sits below the notice.",
+      "limits": "The panel is associated with the payment outage on February 18. This image does not establish the URL, normal checkout or Developer Exchange page.",
+      "sha256": "1c4355cd6b5be739006e7fc5636262e0dfdf065eeb2c1eacd0ec67d3791c6285"
     }
   ],
   "notes": {

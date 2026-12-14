@@ -20341,6 +20341,228 @@
       "target": "2013",
       "discoveryUrl": "https://archive.miikart.co/2013/2013.html",
       "sha256": "941ccc4a19835a4c07007c582d448e0d4a25c254715f9ce6b31a0d5de157ea00"
+    },
+    {
+      "file": "settings/add-email-wiki/Add_Email.png",
+      "originalFile": "Add_Email.png",
+      "role": "The signed-in owner without an address has an Email address row with a single Add Email control, 100 by 20 pixels. The surrounding Change Password and Account Connect rows are blurred in the supplied screenshot. No None placeholder, verification control or newsletter option is visible between them.",
+      "fileDescription": "https://roblox.fandom.com/wiki/File:Add_Email.png?oldid=248443",
+      "uploadedUtc": "2015-10-19T04:07:35Z",
+      "mappedSourceSha1": "0247c5133e37cecc46aea24b1ef1077cc2a574ee",
+      "sourceSha256": "2a9966e879e37605936a4dd74142182022105879f2e7be2920bd2e671d559081",
+      "sourceSize": [
+        363,
+        80
+      ],
+      "originalUrl": "https://static.wikia.nocookie.net/roblox/images/7/7f/Add_Email.png/revision/latest?cb=20151019040735&format=original",
+      "articleUrl": "https://roblox.fandom.com/wiki/Tutorial:Verifying_your_account?oldid=248152",
+      "title": "Tutorial:Verifying your account",
+      "viewer": "Signed-in desktop account owner adding an address. Membership status and age are unverified.",
+      "revisions": [
+        {
+          "oldid": 248151,
+          "timestamp": "2013-02-09T16:48:29Z",
+          "wikitextSha256": "361b63fa74e6e3b1a653c6304bbae700fbb671f698304baef3b303dd60539e74"
+        },
+        {
+          "oldid": 248152,
+          "timestamp": "2013-02-09T17:40:28Z",
+          "wikitextSha256": "40657056b2b82bad7cbfa4afd148d9f6e3b6a71800127856dae060b113e5a7ec"
+        }
+      ],
+      "articleRevisionDate": "2013-02-09",
+      "limits": "The February 9, 2013 tutorial references the filename and the file description credits the original wiki. The surviving image was imported on October 19, 2015. Its capture date and byte identity to the image displayed in 2013 are unverified.",
+      "sha256": "2a9966e879e37605936a4dd74142182022105879f2e7be2920bd2e671d559081"
+    },
+    {
+      "file": "settings/add-email-wiki/Add_Email_Dialog-title.png",
+      "originalFile": "Add_Email_Dialog.png",
+      "role": "The dialog title is Change Email Address, with a circular X at the right. This screenshot is linked from the Add Email step.",
+      "fileDescription": "https://roblox.fandom.com/wiki/File:Add_Email_Dialog.png?oldid=248452",
+      "uploadedUtc": "2015-10-19T04:10:34Z",
+      "mappedSourceSha1": "49186bf0e6b606488ff0f58d80dd448288e11d2c",
+      "sourceSha256": "0ed63f6c87d7ce9e6ab1f110aa356857758ea324093b395d850819c8e0a276e7",
+      "sourceSize": [
+        526,
+        248
+      ],
+      "crop": {
+        "left": 45,
+        "top": 30,
+        "width": 430,
+        "height": 43
+      },
+      "originalUrl": "https://static.wikia.nocookie.net/roblox/images/c/ce/Add_Email_Dialog.png/revision/latest?cb=20151019041034&format=original",
+      "articleUrl": "https://roblox.fandom.com/wiki/Tutorial:Verifying_your_account?oldid=248152",
+      "title": "Tutorial:Verifying your account",
+      "viewer": "Signed-in desktop account owner adding an address. Membership status and age are unverified.",
+      "revisions": [
+        {
+          "oldid": 248151,
+          "timestamp": "2013-02-09T16:48:29Z",
+          "wikitextSha256": "361b63fa74e6e3b1a653c6304bbae700fbb671f698304baef3b303dd60539e74"
+        },
+        {
+          "oldid": 248152,
+          "timestamp": "2013-02-09T17:40:28Z",
+          "wikitextSha256": "40657056b2b82bad7cbfa4afd148d9f6e3b6a71800127856dae060b113e5a7ec"
+        }
+      ],
+      "articleRevisionDate": "2013-02-09",
+      "limits": "The February 9, 2013 tutorial references the filename and the file description credits the original wiki. The surviving image was imported on October 19, 2015. Its capture date and byte identity to the image displayed in 2013 are unverified. Only the header and footer were retained to exclude entered values.",
+      "sha256": "7899871403e69a8493b79d16e36c2ff71e64e8780a2a49593c23e56aadd049c9"
+    },
+    {
+      "file": "settings/add-email-wiki/Add_Email_Dialog-footer.png",
+      "originalFile": "Add_Email_Dialog.png",
+      "role": "A single dark Cancel is visible at bottom center in this tutorial image. The text instructs pressing Enter or Return. The image alone cannot prove a complete set of other input or submit states. The February 16 video showing Update and Cancel concerns an address already on file.",
+      "fileDescription": "https://roblox.fandom.com/wiki/File:Add_Email_Dialog.png?oldid=248452",
+      "uploadedUtc": "2015-10-19T04:10:34Z",
+      "mappedSourceSha1": "49186bf0e6b606488ff0f58d80dd448288e11d2c",
+      "sourceSha256": "0ed63f6c87d7ce9e6ab1f110aa356857758ea324093b395d850819c8e0a276e7",
+      "sourceSize": [
+        526,
+        248
+      ],
+      "crop": {
+        "left": 45,
+        "top": 163,
+        "width": 430,
+        "height": 50
+      },
+      "originalUrl": "https://static.wikia.nocookie.net/roblox/images/c/ce/Add_Email_Dialog.png/revision/latest?cb=20151019041034&format=original",
+      "articleUrl": "https://roblox.fandom.com/wiki/Tutorial:Verifying_your_account?oldid=248152",
+      "title": "Tutorial:Verifying your account",
+      "viewer": "Signed-in desktop account owner adding an address. Membership status and age are unverified.",
+      "revisions": [
+        {
+          "oldid": 248151,
+          "timestamp": "2013-02-09T16:48:29Z",
+          "wikitextSha256": "361b63fa74e6e3b1a653c6304bbae700fbb671f698304baef3b303dd60539e74"
+        },
+        {
+          "oldid": 248152,
+          "timestamp": "2013-02-09T17:40:28Z",
+          "wikitextSha256": "40657056b2b82bad7cbfa4afd148d9f6e3b6a71800127856dae060b113e5a7ec"
+        }
+      ],
+      "articleRevisionDate": "2013-02-09",
+      "limits": "The February 9, 2013 tutorial references the filename and the file description credits the original wiki. The surviving image was imported on October 19, 2015. Its capture date and byte identity to the image displayed in 2013 are unverified. Only the header and footer were retained to exclude entered values.",
+      "sha256": "852e406d9339e95190a31f0fcb41d38fca40fef99644a6e75d2500ce18adea68"
+    },
+    {
+      "file": "settings/add-email-wiki/Email_Sent.png",
+      "originalFile": "Email_Sent.png",
+      "role": "The Email Address Changed panel has a verification-sent notice and a single large OK, without a close X. The control measures 102 by 50 pixels.",
+      "fileDescription": "https://roblox.fandom.com/wiki/File:Email_Sent.png?oldid=248445",
+      "uploadedUtc": "2015-10-19T04:07:35Z",
+      "mappedSourceSha1": "429f88fd42fe9a36118273e181d66a01833d3669",
+      "sourceSha256": "f8165648db6dc40bf758d5412de1eb4c2a64b16336e11f43aa234e5be41210de",
+      "sourceSize": [
+        467,
+        200
+      ],
+      "originalUrl": "https://static.wikia.nocookie.net/roblox/images/2/2d/Email_Sent.png/revision/latest?cb=20151019040735&format=original",
+      "articleUrl": "https://roblox.fandom.com/wiki/Tutorial:Verifying_your_account?oldid=248152",
+      "title": "Tutorial:Verifying your account",
+      "viewer": "Signed-in desktop account owner adding an address. Membership status and age are unverified.",
+      "revisions": [
+        {
+          "oldid": 248151,
+          "timestamp": "2013-02-09T16:48:29Z",
+          "wikitextSha256": "361b63fa74e6e3b1a653c6304bbae700fbb671f698304baef3b303dd60539e74"
+        },
+        {
+          "oldid": 248152,
+          "timestamp": "2013-02-09T17:40:28Z",
+          "wikitextSha256": "40657056b2b82bad7cbfa4afd148d9f6e3b6a71800127856dae060b113e5a7ec"
+        }
+      ],
+      "articleRevisionDate": "2013-02-09",
+      "limits": "The February 9, 2013 tutorial references the filename and the file description credits the original wiki. The surviving image was imported on October 19, 2015. Its capture date and byte identity to the image displayed in 2013 are unverified.",
+      "sha256": "f8165648db6dc40bf758d5412de1eb4c2a64b16336e11f43aa234e5be41210de"
+    },
+    {
+      "file": "settings/add-email-wiki/Verified_email_thanks.png",
+      "originalFile": "Verified_email_thanks.png",
+      "role": "After following the verification link the user sees a green check, Thank You!, a verified message and a green Done control. This is a separate step from the preceding OK dialog.",
+      "fileDescription": "https://roblox.fandom.com/wiki/File:Verified_email_thanks.png?oldid=248440",
+      "uploadedUtc": "2015-10-19T04:07:34Z",
+      "mappedSourceSha1": "819b0d45c22fa6cacd5449c1a20f020fa0bc943b",
+      "sourceSha256": "a12e9807afde3c1e7104350dba0b5b3804a0c8b0903d032319dbb4f09e4a69aa",
+      "sourceSize": [
+        312,
+        148
+      ],
+      "originalUrl": "https://static.wikia.nocookie.net/roblox/images/f/f6/Verified_email_thanks.png/revision/latest?cb=20151019040734&format=original",
+      "articleUrl": "https://roblox.fandom.com/wiki/Tutorial:Verifying_your_account?oldid=248152",
+      "title": "Tutorial:Verifying your account",
+      "viewer": "Signed-in desktop account owner adding an address. Membership status and age are unverified.",
+      "revisions": [
+        {
+          "oldid": 248151,
+          "timestamp": "2013-02-09T16:48:29Z",
+          "wikitextSha256": "361b63fa74e6e3b1a653c6304bbae700fbb671f698304baef3b303dd60539e74"
+        },
+        {
+          "oldid": 248152,
+          "timestamp": "2013-02-09T17:40:28Z",
+          "wikitextSha256": "40657056b2b82bad7cbfa4afd148d9f6e3b6a71800127856dae060b113e5a7ec"
+        }
+      ],
+      "articleRevisionDate": "2013-02-09",
+      "limits": "The February 9, 2013 tutorial references the filename and the file description credits the original wiki. The surviving image was imported on October 19, 2015. Its capture date and byte identity to the image displayed in 2013 are unverified.",
+      "sha256": "a12e9807afde3c1e7104350dba0b5b3804a0c8b0903d032319dbb4f09e4a69aa"
+    },
+    {
+      "file": "groups/artwork/GroupCreation150x113.png",
+      "originalFile": "GroupCreation150x113[1].png",
+      "kind": "image",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/GroupCreation150x113%5B1%5D.png",
+      "role": "Native transparent artwork for the old Create a group control. A matching path appears in the archived March 8 HTML excerpt. The colored figures correspond visually to the illustration at 6 seconds on April 5, 2013 and at 70 seconds on July 7, 2013. This donor establishes the artwork but cannot identify the exact file size, image URL, or byte stream delivered in 2013.",
+      "archiveSource": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/",
+      "period": "March 8, 2011 at 00:12, archive listing",
+      "resourcePath": "../images/GroupCreation150x113.png?v=2",
+      "viewer": "Static artwork. The HTML identifies the associated state as non-BC.",
+      "source": "Hamblox. Unsorted, 2011-2012 cache, February-May 2011, http roblox.com. The listing gives local times without an explicit time zone.",
+      "width": 150,
+      "height": 113,
+      "mode": "RGBA",
+      "sourceDate": "2011-03-08",
+      "sha256": "466bba17989d7578fb68a58cbabc8487906b3f618eefdbb7878baeff60550074"
+    },
+    {
+      "file": "groups/artwork/20110308-create-new-group.html",
+      "originalFile": "Groups[1]~2.aspx",
+      "kind": "html-excerpt",
+      "originalUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/Groups%5B1%5D~2.aspx",
+      "role": "Original CreateNewGroup StandardBox block. The NonBCImage link wraps ../images/GroupCreation150x113.png?v=2. The caption is Create a group. The image and NonBCLink both invoke the same dialog in this 2011 version. Neither that behavior nor the extra 2011 box border is established for 2013.",
+      "archiveSource": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/",
+      "period": "March 8, 2011 at 00:11, archive listing",
+      "viewer": "Non-BC control in the published group-page cache.",
+      "source": "Hamblox. Unsorted, 2011-2012 cache, February-May 2011, http roblox.com. The listing gives local times without an explicit time zone.",
+      "sourceSha256": "e14001119ffaaa0286b7be01f5c97e0db12cdbc5fbb7fac2e584bb3caef44ebe",
+      "sourceLength": 114161,
+      "byteOffset": 96406,
+      "byteLength": 672,
+      "method": "Contiguous raw bytes at a zero-based offset. Only the div containing the artwork and caption is retained. The rest of the historical page is excluded. The snippet is not a complete document.",
+      "sourceDate": "2011-03-08",
+      "sha256": "3fd50e8005bf44925d8ce3ce1a0e6d9e7e54f892b049403a22e3c264cb4197d2"
+    },
+    {
+      "file": "groups/artwork/GroupsBullet.png",
+      "originalFile": "GroupsBullet.png",
+      "kind": "image",
+      "originalUrl": "http://www.roblox.com/images/GroupsBullet.png?v=2",
+      "role": "The small Groups bullet uses the same ring motif. It is a different 32-pixel icon and cannot supply the larger illustration seen in the Spring 2013 footage.",
+      "period": "September 4, 2011 at 21:35:31 UTC",
+      "viewer": "Static icon. Its use as the large illustration is unverified.",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "archiveUrl": "https://web.archive.org/web/20110904213531id_/http://www.roblox.com/images/GroupsBullet.png?v=2",
+      "capture": "20110904213531",
+      "sha256": "7024ec58ba81ff4eeab25823769ff5262c236cc8463a45f3593d594eb05efd14"
     }
   ],
   "notes": {

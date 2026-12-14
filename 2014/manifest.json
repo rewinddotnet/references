@@ -4616,7 +4616,15 @@
       "sha256": "6ccaa6e7e99d704a0e3ca3ba35ec7351e31b95a21c1766d2e0467a1123d10f09",
       "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/main___82a9fabb05cc2b36f0de0796ac7c5066_m.css",
       "period": "June 2014",
-      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified.",
+      "linkedFrom": "2014/frame/june/group-20140620.html",
+      "archiveMatch": {
+        "archiveDigest": "7GUHUVPET5YFX6RBVFL2R65PB2ULUL5N",
+        "originalUrl": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___82a9fabb05cc2b36f0de0796ac7c5066_m.css",
+        "archiveUrl": "https://web.archive.org/web/20140617203627id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___82a9fabb05cc2b36f0de0796ac7c5066_m.css",
+        "indexUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FCSS%2FBase%2FCSS%2FFetchCSS%3Fpath%3Dmain___82a9fabb05cc2b36f0de0796ac7c5066_m.css&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&limit=1000",
+        "capture": "20140617203627"
+      }
     },
     {
       "file": "frame/june/page-account.css",
@@ -4625,7 +4633,16 @@
       "sha256": "b335890e8c22dc0459dcee7c07f8955aa8daaca4c2127e943b364b8c4b817230",
       "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/page___162be3cbc8ff8a5afe3377c2bd101d17_m.css",
       "period": "June 2014",
-      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified.",
+      "linkedFrom": "2014/settings/account/account.html",
+      "archiveMatch": {
+        "archiveDigest": "SXSMNL5HE3HFRFOOOYAKKT2UWFPDDKF6",
+        "originalUrl": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___162be3cbc8ff8a5afe3377c2bd101d17_m.css",
+        "archiveUrl": "https://web.archive.org/web/20210809173430id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___162be3cbc8ff8a5afe3377c2bd101d17_m.css",
+        "indexUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FCSS%2FBase%2FCSS%2FFetchCSS%3Fpath%3Dpage___162be3cbc8ff8a5afe3377c2bd101d17_m.css&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&limit=1000",
+        "capture": "20210809173430",
+        "limits": "The archive timestamp dates a later replay of the identical bytes. The linked signed-in My Account HTML and the stylesheet are both in the June 2014 browser cache."
+      }
     },
     {
       "file": "frame/june/page-badges.css",
@@ -4635,7 +4652,14 @@
     {
       "file": "frame/june/page-builders-club.css",
       "originalFile": "frame/2014-june/page-builders-club.source.css",
-      "role": "Page stylesheet (the FetchCSS page bundle) linked by builders-club-20140620.source.html"
+      "role": "Page stylesheet (the FetchCSS page bundle) linked by builders-club-20140620.source.html",
+      "archiveDigest": "6UL66XCSAZFAARZOH2WHLYMD5STF75HU",
+      "originalUrl": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___051cb3e2b45dbc1f8aa9905d4dbd60d5_m.css",
+      "archiveUrl": "https://web.archive.org/web/20140509173353id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___051cb3e2b45dbc1f8aa9905d4dbd60d5_m.css",
+      "indexUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FCSS%2FBase%2FCSS%2FFetchCSS%3Fpath%3Dpage___051cb3e2b45dbc1f8aa9905d4dbd60d5_m.css&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&limit=1000",
+      "capture": "20140509173353",
+      "sha256": "dbd44c1f0eadead6a2f0f1747d41d8969ced1e8aa813f28df9a99aabdb0302ef",
+      "linkedFrom": "2014/frame/june/builders-club-20140620.html"
     },
     {
       "file": "frame/june/page-buy-robux.css",
@@ -4648,17 +4672,38 @@
     {
       "file": "frame/june/page-catalog-item-donor.css",
       "originalFile": "frame/2014-june/page-catalog-item-donor.source.css",
-      "role": "Page stylesheet (the FetchCSS page bundle) linked by catalog-item-20140821-donor.source.html"
+      "role": "Page stylesheet (the FetchCSS page bundle) linked by catalog-item-20140821-donor.source.html",
+      "archiveDigest": "7VUP62SH2C52AV2TZKOJXA4SNOBHERWI",
+      "originalUrl": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___2ac483bec62ee79e5002db84953102b4_m.css",
+      "archiveUrl": "https://web.archive.org/web/20140821134811id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___2ac483bec62ee79e5002db84953102b4_m.css",
+      "indexUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FCSS%2FBase%2FCSS%2FFetchCSS%3Fpath%3Dpage___2ac483bec62ee79e5002db84953102b4_m.css&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&limit=1000",
+      "capture": "20140821134811",
+      "sha256": "8ba81fe9a90103e3278d7204c97c76977e2249533b6c108e027536938273f4e4",
+      "linkedFrom": "2014/frame/june/catalog-item-20140821-donor.html"
     },
     {
       "file": "frame/june/page-catalog.css",
       "originalFile": "frame/2014-june/page-catalog.source.css",
-      "role": "Page stylesheet (the FetchCSS page bundle) linked by catalog-20140620.source.html"
+      "role": "Page stylesheet (the FetchCSS page bundle) linked by catalog-20140620.source.html",
+      "archiveDigest": "G5LK35TLSMRPOBPDGQ4OWBKUOEZJYGXH",
+      "originalUrl": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9baa1caeb38265c93e15e3659a0bf156_m.css",
+      "archiveUrl": "https://web.archive.org/web/20140509173341id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9baa1caeb38265c93e15e3659a0bf156_m.css",
+      "indexUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FCSS%2FBase%2FCSS%2FFetchCSS%3Fpath%3Dpage___9baa1caeb38265c93e15e3659a0bf156_m.css&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&limit=1000",
+      "capture": "20140509173341",
+      "sha256": "4352293781dc6f5f6c28373d01ab620edbbf688ba760317f791a8657f8b5190a",
+      "linkedFrom": "2014/frame/june/catalog-20140620.html"
     },
     {
       "file": "frame/june/page-forum.css",
       "originalFile": "frame/2014-june/page-forum.source.css",
-      "role": "Page stylesheet (the FetchCSS page bundle) linked by forum-20140620.source.html"
+      "role": "Page stylesheet (the FetchCSS page bundle) linked by forum-20140620.source.html",
+      "archiveDigest": "LJN2VOSKGKY4LPZYVKJNONCI723L45TR",
+      "originalUrl": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___d0a32d7530b30a6f5d85fd297f8b6898_m.css",
+      "archiveUrl": "https://web.archive.org/web/20140531062023id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___d0a32d7530b30a6f5d85fd297f8b6898_m.css",
+      "indexUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FCSS%2FBase%2FCSS%2FFetchCSS%3Fpath%3Dpage___d0a32d7530b30a6f5d85fd297f8b6898_m.css&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&limit=1000",
+      "capture": "20140531062023",
+      "sha256": "2a983e13886aeb637d15ceee7a290b66d5329a93d9c844cae1848f4fbbc40cbd",
+      "linkedFrom": "2014/frame/june/forum-20140620.html"
     },
     {
       "file": "frame/june/page-friends.css",
@@ -4667,7 +4712,15 @@
       "sha256": "9be2be2d2abd2abfc0befd44b23dd9b0a578b5d19dc6e808c8bc376080e77218",
       "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/page___6dc49c23794d9fdc3bbcc47c8adf098a_m.css",
       "period": "June 2014",
-      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified.",
+      "linkedFrom": "2014/frame/june/friends-59896360.html",
+      "archiveMatch": {
+        "archiveDigest": "JFVQIZMH3NWNYQTYAVSWEUZ3VHSDYX37",
+        "originalUrl": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___6dc49c23794d9fdc3bbcc47c8adf098a_m.css",
+        "archiveUrl": "https://web.archive.org/web/20140512014006id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___6dc49c23794d9fdc3bbcc47c8adf098a_m.css",
+        "indexUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FCSS%2FBase%2FCSS%2FFetchCSS%3Fpath%3Dpage___6dc49c23794d9fdc3bbcc47c8adf098a_m.css&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&limit=1000",
+        "capture": "20140512014006"
+      }
     },
     {
       "file": "frame/june/page-games.css",
@@ -4676,12 +4729,32 @@
       "sha256": "20884edabde4a4c02bd264a5d8963242f216a6f62b945c019c35d1b927783c87",
       "originalUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/page___777d5cd864a7a0fc78ff47f0b8ed5556_m.css",
       "period": "June 2014",
-      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified."
+      "dateBasis": "Hamblox June browser cache. Cache timestamps put this collection on June 20–21, 2014. The individual response time is unverified.",
+      "linkedFrom": "2014/frame/june/games.html",
+      "archiveMatch": {
+        "archiveDigest": "3R4Z4BY4AW7AA5YOGVC5HM4BCYAVVDGY",
+        "originalUrl": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___777d5cd864a7a0fc78ff47f0b8ed5556_m.css",
+        "archiveUrl": "https://web.archive.org/web/20140620155803id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___777d5cd864a7a0fc78ff47f0b8ed5556_m.css",
+        "indexUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FCSS%2FBase%2FCSS%2FFetchCSS%3Fpath%3Dpage___777d5cd864a7a0fc78ff47f0b8ed5556_m.css&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&limit=1000",
+        "capture": "20140620155803"
+      }
     },
     {
       "file": "frame/june/page-group.css",
       "originalFile": "frame/2014-june/page-group.source.css",
-      "role": "Page stylesheet (the FetchCSS page bundle) linked by group-20140620.source.html"
+      "role": "Page stylesheet (the FetchCSS page bundle) linked by group-20140620.source.html",
+      "archiveDigest": "ACS46NZUTGN5T6TO3U2EXQHRM2FJVUHU",
+      "originalUrl": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___1e708b021263e00cb49487930f9ab461_m.css",
+      "archiveUrl": "https://web.archive.org/web/20140530200540id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___1e708b021263e00cb49487930f9ab461_m.css",
+      "indexUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FCSS%2FBase%2FCSS%2FFetchCSS%3Fpath%3Dpage___1e708b021263e00cb49487930f9ab461_m.css&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&limit=1000",
+      "capture": "20140530200540",
+      "sha256": "8f22ec56af8739d0072c7d1abf5b0907d6d6bc7118029b6926df233e377d289c",
+      "linkedFrom": "2014/frame/june/group-20140620.html",
+      "auditStyles": {
+        "comparisonFile": "2015/groups/feb/group-style-1.css",
+        "role": "All 13 #AuditPage and 13 .AuditLog rule blocks have matching selectors and declarations in these two responses. They cover right-aligned filters, a username field, paging, errors and table columns for Date, User, Rank and Description.",
+        "limits": "Styles in a shared bundle establish styling contracts. The signed-in audit document, actual records and populated or empty layout are unverified."
+      }
     },
     {
       "file": "frame/june/page-home.css",
@@ -7827,7 +7900,19 @@
       "originalUrl": "https://www.youtube.com/watch?v=0SsyemNOQlI",
       "role": "web.roblox.com/Login/ChangePassword.aspx, a page of its own: bold Change Your Password, red rule (6-20 characters, 2 digits, 4 letters, no spaces), right-aligned Password / New Password / Confirm New Password labels, Change Password and Cancel buttons.",
       "published": "2014-07-09T16:43:27-07:00",
-      "publishedUtc": "2014-07-09T23:43:27Z"
+      "publishedUtc": "2014-07-09T23:43:27Z",
+      "visibleTaskbarDate": "2/05/2014",
+      "recordingDateEstimate": "2014-05-02",
+      "dateBasis": "The taskbar reads 2/05/2014. The recording displays Leaderboards in the main menu. Roblox described global leaderboards as forthcoming on April 15, and a server response shows the menu link on April 23. This favors May 2 over February 5. The Windows clock and date convention are not independently verified. YouTube dates the upload to July 9.",
+      "relatedFiles": [
+        "2014/leaderboards/launch/20140415-player-points-article.html",
+        "2014/leaderboards/launch/20140423-leaderboards.html"
+      ],
+      "sha256": "ef5738e31c9690391910cfa82cf9e925dadaa7b6e5087b527c4e342b231af1d3",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=0SsyemNOQlI&t=125s",
+      "title": "how to change your password on roblox",
+      "channel": "Kieran Sanders",
+      "frameSeconds": 125
     },
     {
       "file": "settings/change-password-video/change-password-160s.png",
@@ -7835,7 +7920,19 @@
       "originalUrl": "https://www.youtube.com/watch?v=0SsyemNOQlI",
       "role": "The red message The Confirm New Password must match the New Password entry. under the fields, and red asterisks for empty fields.",
       "published": "2014-07-09T16:43:27-07:00",
-      "publishedUtc": "2014-07-09T23:43:27Z"
+      "publishedUtc": "2014-07-09T23:43:27Z",
+      "visibleTaskbarDate": "2/05/2014",
+      "recordingDateEstimate": "2014-05-02",
+      "dateBasis": "The taskbar reads 2/05/2014. The recording displays Leaderboards in the main menu. Roblox described global leaderboards as forthcoming on April 15, and a server response shows the menu link on April 23. This favors May 2 over February 5. The Windows clock and date convention are not independently verified. YouTube dates the upload to July 9.",
+      "relatedFiles": [
+        "2014/leaderboards/launch/20140415-player-points-article.html",
+        "2014/leaderboards/launch/20140423-leaderboards.html"
+      ],
+      "sha256": "cd31cf9a46bf83bb3bc7b01801e3413f89159c81ebd23acb360f5843977c478f",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=0SsyemNOQlI&t=160s",
+      "title": "how to change your password on roblox",
+      "channel": "Kieran Sanders",
+      "frameSeconds": 160
     },
     {
       "file": "settings/change-password-video/change-password-70s.png",
@@ -7844,7 +7941,18 @@
       "role": "Change Password and a direction for a parent to contact Customer Service appear on a single-page account. The taskbar reads 2/05/2014. Publication on July 9 does not resolve that ambiguous screen date.",
       "published": "2014-07-09T16:43:27-07:00",
       "publishedUtc": "2014-07-09T23:43:27Z",
-      "sha256": "2c6c1a660ae28306ef752289aea4a317b9be7d18940cabaa204a438bfb075dde"
+      "sha256": "2c6c1a660ae28306ef752289aea4a317b9be7d18940cabaa204a438bfb075dde",
+      "visibleTaskbarDate": "2/05/2014",
+      "recordingDateEstimate": "2014-05-02",
+      "dateBasis": "The taskbar reads 2/05/2014. The recording displays Leaderboards in the main menu. Roblox described global leaderboards as forthcoming on April 15, and a server response shows the menu link on April 23. This favors May 2 over February 5. The Windows clock and date convention are not independently verified. YouTube dates the upload to July 9.",
+      "relatedFiles": [
+        "2014/leaderboards/launch/20140415-player-points-article.html",
+        "2014/leaderboards/launch/20140423-leaderboards.html"
+      ],
+      "videoSeekUrl": "https://www.youtube.com/watch?v=0SsyemNOQlI&t=70s",
+      "title": "how to change your password on roblox",
+      "channel": "Kieran Sanders",
+      "frameSeconds": 70
     },
     {
       "file": "settings/email-verification/email-verification-98s.png",
@@ -12223,6 +12331,112 @@
       "role": "The April My Sets page supplies both tabs, the list and item containers, editing controls and an asset-set report link. It also contains a site maintenance notice.",
       "limits": "The URL requests a specific set. The nonexistent-set and empty-list panels start hidden. This response alone cannot establish the loaded list, active membership or owner tools.",
       "sha256": "8e5313f0308a7fe81eb32a61076dda1f87fa9f3bb3c969b3312706968093f924"
+    },
+    {
+      "file": "leaderboards/launch/20140415-player-points-article.html",
+      "originalFile": "20140415-player-points-article.html",
+      "originalUrl": "http://blog.roblox.com:80/2014/04/the-point-of-points-collect-compete-and-crow/",
+      "archiveUrl": "https://web.archive.org/web/20150219064123id_/http://blog.roblox.com:80/2014/04/the-point-of-points-collect-compete-and-crow/",
+      "indexUrl": "https://web.archive.org/cdx/search/cdx?url=blog.roblox.com%2F2014%2F04%2Fthe-point-of-points-collect-compete-and-crow%2F&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&filter=statuscode%3A200&limit=500",
+      "capture": "20150219064123",
+      "viewer": "Public article by Roblox.",
+      "role": "The April 15 article describes global leaderboards as forthcoming in the Player Points beta.",
+      "limits": "The article is dated April 15, 2014, with this copy archived in February 2015. It does not establish the exact rollout date.",
+      "sourceArchiveDigest": "ULGTA7FHWAEONIALSYWXNQM75D5OWSVA",
+      "sourceSha256": "0265c6ce2dfda006e68b2130e338de8a2d3d1af5d3428cee335c640fbbee1f7e",
+      "byteOffset": 24903,
+      "byteLength": 10219,
+      "method": "Exact continuous article element from the archived response. Byte offset is zero based. Excludes reader comments and page chrome.",
+      "publishedUtc": "2014-04-15T18:49:00Z",
+      "title": "The Point of Points: Collect, Compete and Crow",
+      "sha256": "b3b4ac3b2e01c48f533a7ee30050543a9a1d5b5f44a34d058ec1a82ab11c559a"
+    },
+    {
+      "file": "leaderboards/launch/20140423-leaderboards.html",
+      "originalFile": "20140423-leaderboards.html",
+      "originalUrl": "http://www.roblox.com:80/leaderboards",
+      "archiveUrl": "https://web.archive.org/web/20140423014017id_/http://www.roblox.com:80/leaderboards",
+      "indexUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fleaderboards&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&filter=statuscode%3A200&from=2013&to=201405&limit=800",
+      "capture": "20140423014017",
+      "viewer": "Signed-out desktop site served to the Wayback crawler.",
+      "role": "The main menu links to Leaderboards after Catalog. The early page offers All Time and Past Day, with headings for Rank, Leader, Primary Group and Points.",
+      "limits": "The script-loaded rows are absent. The period and column choices differ from the June page.",
+      "archiveDigest": "MKG2AYA4XXR23FRGRQOF4O3KU4QMCXHG",
+      "sha256": "3343f8dd9e4770b454e79196c8f11ff429cbba70f09ec4e2ea1f0e68379d882e"
+    },
+    {
+      "file": "settings/change-password-video/change-password-detail-125s.png",
+      "originalFile": "frame-125.png",
+      "originalUrl": "https://www.youtube.com/watch?v=0SsyemNOQlI",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=0SsyemNOQlI&t=125s",
+      "title": "how to change your password on roblox",
+      "channel": "Kieran Sanders",
+      "published": "2014-07-09T16:43:27-07:00",
+      "publishedUtc": "2014-07-09T23:43:27Z",
+      "frameSeconds": 125,
+      "frameSize": [
+        1186,
+        720
+      ],
+      "frameSha256": "1e9e62410a29cb45f298e5f4643deadf73dedcdf80dcd03cb3128d87162db0fe",
+      "sourceSha256": "3b88d5ea7ee9d9317bcb93cdcca77d9169635165ba6e50dc9648524645d0f0bf",
+      "sourceFormat": "136",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 738,
+        "height": 403
+      },
+      "width": 738,
+      "height": 403,
+      "viewer": "Signed-in desktop viewer on web.roblox.com.",
+      "role": "The location bar, Leaderboards menu and standalone Change Your Password form are visible. Three empty fields, a red rule, Change Password and Cancel appear above a large blank area.",
+      "limits": "Cropped from the original 1186 by 720 recording. The estimated recording date depends on the Windows taskbar and menu chronology.",
+      "visibleTaskbarDate": "2/05/2014",
+      "recordingDateEstimate": "2014-05-02",
+      "dateBasis": "The taskbar reads 2/05/2014. The recording displays Leaderboards in the main menu. Roblox described global leaderboards as forthcoming on April 15, and a server response shows the menu link on April 23. This favors May 2 over February 5. The Windows clock and date convention are not independently verified. YouTube dates the upload to July 9.",
+      "relatedFiles": [
+        "2014/leaderboards/launch/20140415-player-points-article.html",
+        "2014/leaderboards/launch/20140423-leaderboards.html"
+      ],
+      "sha256": "f639529502b96957a3885184d1ed49bcbca31b93957063960853225e45a213e0"
+    },
+    {
+      "file": "settings/change-password-video/taskbar-detail-125s.png",
+      "originalFile": "frame-125.png",
+      "originalUrl": "https://www.youtube.com/watch?v=0SsyemNOQlI",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=0SsyemNOQlI&t=125s",
+      "title": "how to change your password on roblox",
+      "channel": "Kieran Sanders",
+      "published": "2014-07-09T16:43:27-07:00",
+      "publishedUtc": "2014-07-09T23:43:27Z",
+      "frameSeconds": 125,
+      "frameSize": [
+        1186,
+        720
+      ],
+      "frameSha256": "1e9e62410a29cb45f298e5f4643deadf73dedcdf80dcd03cb3128d87162db0fe",
+      "sourceSha256": "3b88d5ea7ee9d9317bcb93cdcca77d9169635165ba6e50dc9648524645d0f0bf",
+      "sourceFormat": "136",
+      "crop": {
+        "left": 1062,
+        "top": 667,
+        "width": 124,
+        "height": 53
+      },
+      "width": 124,
+      "height": 53,
+      "viewer": "Signed-in desktop viewer on web.roblox.com.",
+      "role": "The lower right of the same frame shows 4:18 p.m. and the date 2/05/2014.",
+      "limits": "Cropped from the original 1186 by 720 recording. The estimated recording date depends on the Windows taskbar and menu chronology.",
+      "visibleTaskbarDate": "2/05/2014",
+      "recordingDateEstimate": "2014-05-02",
+      "dateBasis": "The taskbar reads 2/05/2014. The recording displays Leaderboards in the main menu. Roblox described global leaderboards as forthcoming on April 15, and a server response shows the menu link on April 23. This favors May 2 over February 5. The Windows clock and date convention are not independently verified. YouTube dates the upload to July 9.",
+      "relatedFiles": [
+        "2014/leaderboards/launch/20140415-player-points-article.html",
+        "2014/leaderboards/launch/20140423-leaderboards.html"
+      ],
+      "sha256": "fb3798dbdd825abcf2433c0b167c6d5ff4fe2d6532b6614337c0ae81ace3439c"
     }
   ],
   "notes": {

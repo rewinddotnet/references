@@ -715,7 +715,16 @@
       "originalUrl": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___5cf9c0ce55ef766fbe74f09650a913c1_m.css",
       "capture": "20130502151803",
       "archiveUrl": "https://web.archive.org/web/20130502151803id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___5cf9c0ce55ef766fbe74f09650a913c1_m.css",
-      "linkedFrom": "spring/pages/login-redesign.html"
+      "linkedFrom": "spring/pages/login-redesign.html",
+      "sha256": "409295fe5bcc1efce36d217d712a70851d3589cd78128c2a36c18714f289f2fa",
+      "auditStyles": {
+        "comparisonFiles": [
+          "2014/frame/june/page-group.css",
+          "2015/groups/feb/group-style-1.css"
+        ],
+        "role": "The 26 audit rule blocks shared with May 2014 and February 2015 also occur here. Five additional blocks style .SortFilterLabel, .secondLevelHeader and its links, and #submitButton.",
+        "limits": "Shared stylesheet only. The served document and presence of every selector on the rendered page remain unverified."
+      }
     },
     {
       "file": "spring/css/main.css",

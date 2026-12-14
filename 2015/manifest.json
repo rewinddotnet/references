@@ -7983,7 +7983,13 @@
       "originalFile": "groups/2015F/group-style-1.source.css",
       "capture": "20150228053518",
       "originalUrl": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___dc3c7ba996140fa0c88d691cf347e264_m.css",
-      "archiveUrl": "https://web.archive.org/web/20150228053518id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___dc3c7ba996140fa0c88d691cf347e264_m.css"
+      "archiveUrl": "https://web.archive.org/web/20150228053518id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___dc3c7ba996140fa0c88d691cf347e264_m.css",
+      "sha256": "e832b92256b48bc2aa6c527cfe3331b7eb1e28f5cbb51828d22cae2e05f4a201",
+      "auditStyles": {
+        "comparisonFile": "2014/frame/june/page-group.css",
+        "role": "All 13 #AuditPage and 13 .AuditLog rule blocks have matching selectors and declarations in these two responses. They cover right-aligned filters, a username field, paging, errors and table columns for Date, User, Rank and Description.",
+        "limits": "Styles in a shared bundle establish styling contracts. The signed-in audit document, actual records and populated or empty layout are unverified."
+      }
     },
     {
       "file": "groups/feb/heading/heading.reference.html",

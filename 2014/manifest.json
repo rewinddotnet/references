@@ -14210,6 +14210,106 @@
         "2014/settings/account/account.html"
       ],
       "sha256": "2cbd7442a482f3ee2388f73b7eb49578610434b9b7baeed1e6288bbb12a6d678"
+    },
+    {
+      "file": "download/april/20140408-games-52s.png",
+      "originalFile": "w-4yKLP4VHU-52s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=w-4yKLP4VHU",
+      "title": "How To Download ROBLOX",
+      "channel": "ROBLOXHELP Leakz",
+      "published": "2014-04-08T17:51:03-07:00",
+      "publishedUtc": "2014-04-09T00:51:03Z",
+      "videoDurationSeconds": 189,
+      "sourceFormat": "232",
+      "sourceSha256": "62f63b0b90a8e7d22480ce9d07d50deaa15cda6ad5842d39d5e7e79caa344aad",
+      "frameSize": [
+        1152,
+        720
+      ],
+      "viewer": "Signed in. The April Games navigation shows 13+, messages, balances and Logout.",
+      "dateBasis": "Published April 8 Pacific time and April 9 UTC. The Windows clock on the download page shows 09/04/2014.",
+      "frameSeconds": 52,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=w-4yKLP4VHU&t=52s",
+      "role": "Games before the download page. The signed-in header has Catalog, Develop, Builders Club, Forum and More.",
+      "limits": "The header establishes the session state. It does not appear in full on the next page.",
+      "width": 1152,
+      "height": 720,
+      "sha256": "9e96bdb50610fd3dc36b8b5d30fe4856b54403fc2c25f705259a8c8ecc70ad23"
+    },
+    {
+      "file": "download/april/20140408-download-54s.png",
+      "originalFile": "w-4yKLP4VHU-54s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=w-4yKLP4VHU",
+      "title": "How To Download ROBLOX",
+      "channel": "ROBLOXHELP Leakz",
+      "published": "2014-04-08T17:51:03-07:00",
+      "publishedUtc": "2014-04-09T00:51:03Z",
+      "videoDurationSeconds": 189,
+      "sourceFormat": "232",
+      "sourceSha256": "62f63b0b90a8e7d22480ce9d07d50deaa15cda6ad5842d39d5e7e79caa344aad",
+      "frameSize": [
+        1152,
+        720
+      ],
+      "viewer": "Signed in. The April Games navigation shows 13+, messages, balances and Logout.",
+      "dateBasis": "Published April 8 Pacific time and April 9 UTC. The Windows clock on the download page shows 09/04/2014.",
+      "frameSeconds": 54,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=w-4yKLP4VHU&t=54s",
+      "role": "The www.roblox.com/download page shows a short logo bar, blue skyline, large ROBLOX logo, Create Games, Play Games, a green Download Now! button, Mac OS X, Windows, an App Store badge and the footer.",
+      "limits": "The signed-in member does not click Download Now in this sequence. The guest header and the thank-you screen are unverified here.",
+      "width": 1152,
+      "height": 720,
+      "sha256": "d3c13974041957538a2936fc7332d8f6dff06a51913faedd590a807f32159139"
+    },
+    {
+      "file": "download/april/20140408-place-99s.png",
+      "originalFile": "w-4yKLP4VHU-99s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=w-4yKLP4VHU",
+      "title": "How To Download ROBLOX",
+      "channel": "ROBLOXHELP Leakz",
+      "published": "2014-04-08T17:51:03-07:00",
+      "publishedUtc": "2014-04-09T00:51:03Z",
+      "videoDurationSeconds": 189,
+      "sourceFormat": "232",
+      "sourceSha256": "62f63b0b90a8e7d22480ce9d07d50deaa15cda6ad5842d39d5e7e79caa344aad",
+      "frameSize": [
+        1152,
+        720
+      ],
+      "viewer": "Signed in. The April Games navigation shows 13+, messages, balances and Logout.",
+      "dateBasis": "Published April 8 Pacific time and April 9 UTC. The Windows clock on the download page shows 09/04/2014.",
+      "frameSeconds": 99,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=w-4yKLP4VHU&t=99s",
+      "role": "The place page shows the Play button above the status and server controls.",
+      "limits": "This is the separate game launch path.",
+      "width": 1152,
+      "height": 720,
+      "sha256": "0cb34af7b1f46b0acd7ecb33a454e24e08dc35e286116683209684b6d6a08569"
+    },
+    {
+      "file": "download/april/20140408-play-progress-110s.png",
+      "originalFile": "w-4yKLP4VHU-110s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=w-4yKLP4VHU",
+      "title": "How To Download ROBLOX",
+      "channel": "ROBLOXHELP Leakz",
+      "published": "2014-04-08T17:51:03-07:00",
+      "publishedUtc": "2014-04-09T00:51:03Z",
+      "videoDurationSeconds": 189,
+      "sourceFormat": "232",
+      "sourceSha256": "62f63b0b90a8e7d22480ce9d07d50deaa15cda6ad5842d39d5e7e79caa344aad",
+      "frameSize": [
+        1152,
+        720
+      ],
+      "viewer": "Signed in. The April Games navigation shows 13+, messages, balances and Logout.",
+      "dateBasis": "Published April 8 Pacific time and April 9 UTC. The Windows clock on the download page shows 09/04/2014.",
+      "frameSeconds": 110,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=w-4yKLP4VHU&t=110s",
+      "role": "A sponsorship overlay follows Play. A black media rectangle, a progress bar with an updating message and a green Join Builders Club button appear over the place.",
+      "limits": "This is an existing player session. It is distinct from the standalone Download page at 54 seconds.",
+      "width": 1152,
+      "height": 720,
+      "sha256": "54648376ddb5fba6e65173c12d6726a1b77d975f9de3c1f80f81b19b6cfb41f0"
     }
   ],
   "notes": {

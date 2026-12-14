@@ -19639,6 +19639,78 @@
       "height": 648,
       "dateBasis": "The forum clock reads Feb 21, 8:40 AM. The taskbar shows 2/21/2015 and the public video was published February 21, 2015. The source video hash matches the 32 second board capture.",
       "sha256": "2722201e6022ee6b059839344896b3ce1848d557c08d579a1ec2b66e648a777b"
+    },
+    {
+      "file": "client-install/december/20141220-how-to-get-started-86s.png",
+      "originalFile": "fMMdJrzlii4-86s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=fMMdJrzlii4",
+      "title": "How to download and play ROBLOX Games - Part 1",
+      "channel": "BBC 6 Robloxia",
+      "published": "2014-12-20T05:46:39-08:00",
+      "publishedUtc": "2014-12-20T13:46:39Z",
+      "videoDurationSeconds": 300,
+      "sourceFormat": "298",
+      "sourceSha256": "5895347588e589e5c22c83ad27cb8594776572b2e1c0ceb27bb1a3013cff5e63",
+      "frameSize": [
+        1276,
+        720
+      ],
+      "viewer": "Signed in, desktop Chromium browser. The member opens a place from Home.",
+      "frameSeconds": 86,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=fMMdJrzlii4&t=86s",
+      "role": "A three-part How to Get Started overlay covers the place. A green arrow points to the browser download shelf. The same sequence appears on the previously archived low-resolution storyboard.",
+      "limits": "This shows an in-page setup prompt. It does not depict the standalone Download URL.",
+      "width": 1276,
+      "height": 720,
+      "sha256": "7363e7d4e91a008a2d117c9214639ba3c5ed7d55305aa182a6429400d3d2fb8a"
+    },
+    {
+      "file": "client-install/february/20150214-place-42s.png",
+      "originalFile": "1l_ISfXKnSs-42s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=1l_ISfXKnSs",
+      "title": "how to download roblox",
+      "channel": "Game Planetria",
+      "published": "2015-02-14T17:37:15-08:00",
+      "publishedUtc": "2015-02-15T01:37:15Z",
+      "videoDurationSeconds": 126,
+      "sourceFormat": "136",
+      "sourceSha256": "6b5c72aa71a1d6a1c2dca3759a077883e8d3e6daa28c840f960fe5c571dbebb0",
+      "frameSize": [
+        960,
+        720
+      ],
+      "viewer": "Signed in, using Chrome on Windows. A Party panel is open at the right.",
+      "frameSeconds": 42,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=1l_ISfXKnSs&t=42s",
+      "role": "The Work at a Pizza Place page still shows Play. The blue header and open Party panel remain visible when the instructions open.",
+      "limits": "The recording does not show the standalone download page.",
+      "width": 960,
+      "height": 720,
+      "sha256": "4ebe8d78eb1b38dea5e58fe3b9681565349ed9cdb5adf40fad7da5b6b3474898"
+    },
+    {
+      "file": "client-install/february/20150214-chrome-install-45s.png",
+      "originalFile": "1l_ISfXKnSs-45s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=1l_ISfXKnSs",
+      "title": "how to download roblox",
+      "channel": "Game Planetria",
+      "published": "2015-02-14T17:37:15-08:00",
+      "publishedUtc": "2015-02-15T01:37:15Z",
+      "videoDurationSeconds": 126,
+      "sourceFormat": "136",
+      "sourceSha256": "6b5c72aa71a1d6a1c2dca3759a077883e8d3e6daa28c840f960fe5c571dbebb0",
+      "frameSize": [
+        960,
+        720
+      ],
+      "viewer": "Signed in, using Chrome on Windows. A Party panel is open at the right.",
+      "frameSeconds": 45,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=1l_ISfXKnSs&t=45s",
+      "role": "The game URL now ends in #chromeInstall. The three illustrated How to Get Started steps appear below the blue header with a circular close icon. The open Party panel overlaps the instructions.",
+      "limits": "The steps illustrate historical Chrome behavior. This is separate from the Download page.",
+      "width": 960,
+      "height": 720,
+      "sha256": "42d26d2ac51a99f85927994020ab5856cc282576abf7407dce9d7b14d083ef19"
     }
   ],
   "notes": {

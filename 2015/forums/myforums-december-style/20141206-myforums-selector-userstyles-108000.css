@@ -1,0 +1,4 @@
+/* Forums */
+#ctl00_cphRoblox_ThreadView1_ctl00_ThreadList .normalTextSmaller, .forum-post .normalTextSmaller, #ctl00_cphRoblox_MyForums1_ctl00_ParticipatedThreads .normalTextSmaller {
+	color: rgb(100, 100, 100) !important;
+}

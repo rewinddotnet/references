@@ -13751,7 +13751,36 @@
         "2013/groups/no-groups/20130405-empty-my-groups-6s.png",
         "2015/groups/no-groups/20150117-empty-join-clean-676.1s.png"
       ],
-      "sha256": "9fd43156267b1c56287e90068f974d39cc5339e33f65599fd26e6f429f780410"
+      "sha256": "9fd43156267b1c56287e90068f974d39cc5339e33f65599fd26e6f429f780410",
+      "illustrationMeasurement": {
+        "artworkReference": "2013/groups/artwork/GroupCreation150x113.png",
+        "calibrationSource": "2014/groups/no-groups/20140617-empty-my-groups-790s.png",
+        "calibration": "The ad at 790 seconds measures 728 by 90 pixels, the search strip is 34 pixels tall and the green button is 50 pixels tall.",
+        "searchStripY": [
+          288,
+          322
+        ],
+        "fittedCenterPixels": [
+          801.97,
+          431.15
+        ],
+        "estimatedScaleXY": [
+          1.0,
+          1.0
+        ],
+        "inferredHeightCssPx": 188.3,
+        "method": "Search strip bounds are top inclusive and bottom exclusive. The center comes from fitting the earlier group illustration to the recording. The inferred height doubles the distance between the center and a top edge assumed 15 CSS pixels below the strip.",
+        "limits": "A displayed size near 250 by 188 CSS pixels fits the visible figures. The original file, native dimensions and transparent margins are unverified.",
+        "comparisonFrame": "2014/groups/no-groups/20140617-empty-my-groups-790s.png",
+        "comparisonCrop": [
+          669,
+          343,
+          935,
+          519
+        ],
+        "comparisonMethod": "Normalized RGB correlation after adjusting the position and horizontal and vertical scale of the visible ring. Crop bounds are left, top, right, bottom with exclusive far edges.",
+        "rgbCorrelation": 0.9948
+      }
     },
     {
       "file": "groups/no-groups/20140617-empty-my-groups-790s.png",
@@ -13776,7 +13805,32 @@
         "source": "2013/groups/artwork/GroupCreation150x113.png",
         "description": "The ring spans about 198 by 142 colored pixels here, compared with 118 by 84 in the 150 by 113 original. These dimensions support an image box near 250 by 188 at this recording scale. The actual image URL, intrinsic dimensions and source CSS are unverified."
       },
-      "sha256": "385f4f9f36e5cf9291bca93b7a462c9bbad8446b22a3c1667100bc1852cc76f6"
+      "sha256": "385f4f9f36e5cf9291bca93b7a462c9bbad8446b22a3c1667100bc1852cc76f6",
+      "illustrationMeasurement": {
+        "artworkReference": "2013/groups/artwork/GroupCreation150x113.png",
+        "calibrationSource": "2014/groups/no-groups/20140617-empty-my-groups-790s.png",
+        "calibration": "The ad at 790 seconds measures 728 by 90 pixels, the search strip is 34 pixels tall and the green button is 50 pixels tall.",
+        "searchStripY": [
+          288,
+          322
+        ],
+        "fittedCenterPixels": [
+          801.97,
+          431.14
+        ],
+        "estimatedScaleXY": [
+          1.0,
+          1.0
+        ],
+        "inferredHeightCssPx": 188.3,
+        "method": "Search strip bounds are top inclusive and bottom exclusive. The center comes from fitting the earlier group illustration to the recording. The inferred height doubles the distance between the center and a top edge assumed 15 CSS pixels below the strip.",
+        "limits": "A displayed size near 250 by 188 CSS pixels fits the visible figures. The original file, native dimensions and transparent margins are unverified.",
+        "buttonY": [
+          530,
+          580
+        ],
+        "spacing": "The button starts at y=530. A 188 pixel illustration starting at y=337 would leave 5 pixels before the button."
+      }
     },
     {
       "file": "groups/no-groups/20140617-join-group-840s.png",

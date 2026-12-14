@@ -19520,7 +19520,36 @@
         "2013/spring/css/main-9.css",
         "2013/spring/css/main-14.css"
       ],
-      "sha256": "ad00c4b34ee7fb51d0fb563e5759cdede01af1a9c4c8a2f384964810fa7993e5"
+      "sha256": "ad00c4b34ee7fb51d0fb563e5759cdede01af1a9c4c8a2f384964810fa7993e5",
+      "illustrationMeasurement": {
+        "artworkReference": "2013/groups/artwork/GroupCreation150x113.png",
+        "calibrationSource": "2013/groups/no-groups/20130405-first-group-before-join-26s.png",
+        "calibration": "In the same recording the ad border centers span approximately 715.08 by 81.45 pixels. The original 728 by 90 slot gives nominal spans of 727 by 89 between border centers.",
+        "searchStripY": [
+          217,
+          248
+        ],
+        "fittedCenterPixels": [
+          647.86,
+          347.9
+        ],
+        "estimatedScaleXY": [
+          0.9836,
+          0.9152
+        ],
+        "inferredHeightCssPx": 188.3,
+        "method": "Search strip bounds are top inclusive and bottom exclusive. The center comes from fitting the earlier group illustration to the recording. The inferred height doubles the distance between the center and a top edge assumed 15 CSS pixels below the strip.",
+        "limits": "A displayed size near 250 by 188 CSS pixels fits the visible figures. The original file, native dimensions and transparent margins are unverified.",
+        "comparisonFrame": "2014/groups/no-groups/20140617-empty-my-groups-790s.png",
+        "comparisonCrop": [
+          669,
+          343,
+          935,
+          519
+        ],
+        "comparisonMethod": "Normalized RGB correlation after adjusting the position and horizontal and vertical scale of the visible ring. Crop bounds are left, top, right, bottom with exclusive far edges.",
+        "rgbCorrelation": 0.9912
+      }
     },
     {
       "file": "groups/no-groups/20130405-empty-search-submit-13s.png",
@@ -19542,7 +19571,36 @@
       "visibleUrl": "www.roblox.com/My/Groups.aspx",
       "role": "USSF is in the search field. The pointer rests on Search and the status bar reads http://www.roblox.com/My/Groups.aspx. The illustration and notice remain in place. The next visible page is /Groups/Search.aspx.",
       "limits": "Opera displays the host and path. Query parameters cannot be inferred from this recording.",
-      "sha256": "69835c4b92b8a9169c7521e4720919bdce51f4d8fee64c24cc91d3f25166052f"
+      "sha256": "69835c4b92b8a9169c7521e4720919bdce51f4d8fee64c24cc91d3f25166052f",
+      "illustrationMeasurement": {
+        "artworkReference": "2013/groups/artwork/GroupCreation150x113.png",
+        "calibrationSource": "2013/groups/no-groups/20130405-first-group-before-join-26s.png",
+        "calibration": "In the same recording the ad border centers span approximately 715.08 by 81.45 pixels. The original 728 by 90 slot gives nominal spans of 727 by 89 between border centers.",
+        "searchStripY": [
+          217,
+          248
+        ],
+        "fittedCenterPixels": [
+          647.86,
+          347.89
+        ],
+        "estimatedScaleXY": [
+          0.9836,
+          0.9152
+        ],
+        "inferredHeightCssPx": 188.3,
+        "method": "Search strip bounds are top inclusive and bottom exclusive. The center comes from fitting the earlier group illustration to the recording. The inferred height doubles the distance between the center and a top edge assumed 15 CSS pixels below the strip.",
+        "limits": "A displayed size near 250 by 188 CSS pixels fits the visible figures. The original file, native dimensions and transparent margins are unverified.",
+        "comparisonFrame": "2014/groups/no-groups/20140617-empty-my-groups-790s.png",
+        "comparisonCrop": [
+          669,
+          343,
+          935,
+          519
+        ],
+        "comparisonMethod": "Normalized RGB correlation after adjusting the position and horizontal and vertical scale of the visible ring. Crop bounds are left, top, right, bottom with exclusive far edges.",
+        "rgbCorrelation": 0.9913
+      }
     },
     {
       "file": "groups/no-groups/20130405-first-group-before-join-26s.png",
@@ -20083,7 +20141,36 @@
       "visibleUrl": "www.roblox.com/My/Groups.aspx",
       "role": "Frost Legion entered in the search field above the empty state. The browser indicates the request has started. See the results at 51.8 seconds.",
       "limits": "July 7, 2013 Pacific time, 45 days after the Spring target window. Same BannerRedesign generation. Use as a dated donor.",
-      "sha256": "65ff8dc16d2cb86aabc8863d4e9899c51aed47196698d10c580b0e038cb44d3f"
+      "sha256": "65ff8dc16d2cb86aabc8863d4e9899c51aed47196698d10c580b0e038cb44d3f",
+      "illustrationMeasurement": {
+        "artworkReference": "2013/groups/artwork/GroupCreation150x113.png",
+        "calibrationSource": "2013/groups/no-groups/20130707-empty-search-results-51.8s.png",
+        "calibration": "The 877 CSS pixel search strip measures 823 pixels. The 48 pixel result emblem measures 45 pixels high in the recording.",
+        "searchStripY": [
+          126,
+          158
+        ],
+        "fittedCenterPixels": [
+          631.54,
+          260.67
+        ],
+        "estimatedScaleXY": [
+          0.9384,
+          0.9375
+        ],
+        "inferredHeightCssPx": 189.0,
+        "method": "Search strip bounds are top inclusive and bottom exclusive. The center comes from fitting the earlier group illustration to the recording. The inferred height doubles the distance between the center and a top edge assumed 15 CSS pixels below the strip.",
+        "limits": "A displayed size near 250 by 188 CSS pixels fits the visible figures. The original file, native dimensions and transparent margins are unverified.",
+        "comparisonFrame": "2014/groups/no-groups/20140617-empty-my-groups-790s.png",
+        "comparisonCrop": [
+          669,
+          343,
+          935,
+          519
+        ],
+        "comparisonMethod": "Normalized RGB correlation after adjusting the position and horizontal and vertical scale of the visible ring. Crop bounds are left, top, right, bottom with exclusive far edges.",
+        "rgbCorrelation": 0.9916
+      }
     },
     {
       "file": "groups/no-groups/20130707-empty-search-results-51.8s.png",
@@ -20149,7 +20236,36 @@
       "visibleUrl": "www.roblox.com/My/Groups.aspx",
       "role": "The address remains My/Groups.aspx. A single gray search strip with the placeholder Search all groups and a Search button sits above an illustration of colorful figures in a ring, a centered gray Create a group caption and a red membership notice with a blue final link. This view has no memberships column, Join/Create cards, clan prompt or suggestions. A browser ad-blocking extension icon is visible. The frame cannot determine normal advertising placement or the appearance for Builders Club members.",
       "limits": "July 7, 2013 Pacific time, 45 days after the Spring target window. Same BannerRedesign generation. Use as a dated donor.",
-      "sha256": "8239e8ba9c03bb50e14bb29bc2bd7a9c9454ab721400e15f6e88e5180c7214c7"
+      "sha256": "8239e8ba9c03bb50e14bb29bc2bd7a9c9454ab721400e15f6e88e5180c7214c7",
+      "illustrationMeasurement": {
+        "artworkReference": "2013/groups/artwork/GroupCreation150x113.png",
+        "calibrationSource": "2013/groups/no-groups/20130707-empty-search-results-51.8s.png",
+        "calibration": "The 877 CSS pixel search strip measures 823 pixels. The 48 pixel result emblem measures 45 pixels high in the recording.",
+        "searchStripY": [
+          126,
+          158
+        ],
+        "fittedCenterPixels": [
+          631.54,
+          260.68
+        ],
+        "estimatedScaleXY": [
+          0.9384,
+          0.9375
+        ],
+        "inferredHeightCssPx": 189.0,
+        "method": "Search strip bounds are top inclusive and bottom exclusive. The center comes from fitting the earlier group illustration to the recording. The inferred height doubles the distance between the center and a top edge assumed 15 CSS pixels below the strip.",
+        "limits": "A displayed size near 250 by 188 CSS pixels fits the visible figures. The original file, native dimensions and transparent margins are unverified.",
+        "comparisonFrame": "2014/groups/no-groups/20140617-empty-my-groups-790s.png",
+        "comparisonCrop": [
+          669,
+          343,
+          935,
+          519
+        ],
+        "comparisonMethod": "Normalized RGB correlation after adjusting the position and horizontal and vertical scale of the visible ring. Crop bounds are left, top, right, bottom with exclusive far edges.",
+        "rgbCorrelation": 0.9913
+      }
     },
     {
       "file": "settings/spring-email/account-email-controls-20130216-198s.png",
@@ -21364,7 +21480,8 @@
       "height": 113,
       "mode": "RGBA",
       "sourceDate": "2011-03-08",
-      "sha256": "466bba17989d7578fb68a58cbabc8487906b3f618eefdbb7878baeff60550074"
+      "sha256": "466bba17989d7578fb68a58cbabc8487906b3f618eefdbb7878baeff60550074",
+      "limits": "A 150 by 113 source from 2011. The visible arrangement agrees with the later My Groups recordings. Six measured frames are consistent with approximately 250 by 188 displayed CSS pixels under the recorded layout assumptions. They do not establish the original 2013 or 2014 file or exact transparent margins."
     },
     {
       "file": "groups/artwork/20110308-create-new-group.html",

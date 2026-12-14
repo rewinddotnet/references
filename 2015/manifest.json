@@ -20189,6 +20189,32 @@
       "role": "Information for Parents includes the Builders Club tab in both December 19 and December 22 captures. Its questions, text and markup match the January and February document. The only byte difference is the year in the copyright footer.",
       "limits": "The tab identifier is stable across these captures. The number in the identifier does not establish a rollout date.",
       "sha256": "835d3784484ae98e02c2febf0877d228be0f190a7eaa6debd4088631bf0f34dc"
+    },
+    {
+      "file": "forums/myforums-december-style/20141206-myforums-selector-userstyles-108000.css",
+      "originalFile": "108000.css",
+      "originalUrl": "https://userstyles.org/styles/108000.css",
+      "archiveUrl": "https://raw.githubusercontent.com/uso-archive/data/91df57e96daa028c300f1fedab5e2fd3c5082376/data/styles/108000.json",
+      "archiveSha256": "2bf6cc7f50bbbe130fc49c3431d1e09a5f285a6b1841e01bd6585f4b3126af0b",
+      "archiveRevision": "91df57e96daa028c300f1fedab5e2fd3c5082376",
+      "archiveRevisionDate": "2023-07-23T20:12:22Z",
+      "archiveTitle": "ROBLOX Better Theme (No Navigation Forcing)",
+      "license": "CC0-1.0",
+      "published": "2014-12-06T19:05:11Z",
+      "lastModified": "2014-12-06T19:05:11Z",
+      "viewer": "A third-party stylesheet targets member-only content. No authenticated page is shown.",
+      "dateBasis": "The original UserStyles page confirms created and updated at 2014-12-06T19:05:11.000Z for style 108000. The mirror has the same info.createdAt and info.updatedAt. The date refers to publication of the style. The archive commit is later.",
+      "selector": "#ctl00_cphRoblox_MyForums1_ctl00_ParticipatedThreads .normalTextSmaller",
+      "siteScope": "@-moz-document url-prefix(\"http://www.roblox.com\"), url-prefix(\"https://www.roblox.com\") {",
+      "sourceUrl": "https://userstyles.org/styles/108000/roblox-better-theme-no-navigation-forcing",
+      "originalSha256": "8ae6157390b0b118dfcf72c140ed91d01cf16546ff8cfeb0b78403a06296de13",
+      "originalContentType": "text/css",
+      "role": "The first Forums rule in a December 6 userstyle targets .normalTextSmaller inside the My Forums ParticipatedThreads control. It also addresses the main thread list and forum posts.",
+      "limits": "Third-party selector evidence. The custom color is the author’s override. This excerpt cannot verify the default colors, spacing, tracked list, headings, order or empty states. No signed-in screenshot accompanies this style.",
+      "verification": "The complete rule is reproduced byte for byte from the 5,838-byte stylesheet. The CSS served by UserStyles matches the style.css field in the pinned archive. Both creation and update dates are December 6, 2014.",
+      "excerptOffsetBytes": 1426,
+      "excerptLengthBytes": 228,
+      "sha256": "7605da04c2c727a65121b44d11250ecd5168a90a00c2fd1bf0b68f4911bd6bab"
     }
   ],
   "notes": {

@@ -2889,6 +2889,48 @@
       "originalUrl": "https://www.youtube.com/watch?v=V21DGbVWMrE",
       "viewer": "Signed in as skillfuldavid (R$ 2,666,365, 456 Tickets).",
       "role": "\"Success!\": 'You have successfully bought the \"Anguished\" Face from ROBLOX for R$250.'; blue \"Continue Shopping\"."
+    },
+    {
+      "file": "media/gigya/buttonCenterImgUp.png",
+      "originalFile": "buttonCenterImgUp.png",
+      "originalUrl": "https://cdn2.gigya.com/gs/i/shareBar/button/mobile/buttonCenterImgUp.png",
+      "role": "Recovered directly from the Gigya CDN. The January 20, 2015 mobile item page identifies the ShareBar. Historical image bytes unverified.",
+      "linkedFrom": "captures/enhanced/item-162067148-2015-01-20.enhanced.html"
+    },
+    {
+      "file": "media/gigya/buttonLeftImgUp.png",
+      "originalFile": "buttonLeftImgUp.png",
+      "originalUrl": "https://cdn2.gigya.com/gs/i/shareBar/button/mobile/buttonLeftImgUp.png",
+      "role": "Recovered directly from the Gigya CDN. The January 20, 2015 mobile item page identifies the ShareBar. Historical image bytes unverified.",
+      "linkedFrom": "captures/enhanced/item-162067148-2015-01-20.enhanced.html"
+    },
+    {
+      "file": "media/gigya/buttonRightImgUp.png",
+      "originalFile": "buttonRightImgUp.png",
+      "originalUrl": "https://cdn2.gigya.com/gs/i/shareBar/button/mobile/buttonRightImgUp.png",
+      "role": "Recovered directly from the Gigya CDN. The January 20, 2015 mobile item page identifies the ShareBar. Historical image bytes unverified.",
+      "linkedFrom": "captures/enhanced/item-162067148-2015-01-20.enhanced.html"
+    },
+    {
+      "file": "media/gigya/gigya-share.png",
+      "originalFile": "GetSprite.ashx",
+      "originalUrl": "https://cdn2.gigya.com/gs/GetSprite.ashx?path=%2FshareBar%2Fbutton%2Fmobile%2Fbutton%5Bleft%2Cright%5DImg%5Bup%5D.png%7C5%2C35%5E%2FshareBar%2Fbutton%2Fmobile%2FtopCountImg.png%7C87%2C53%5E%2Fsharebar%2Ficons%2Fmobile%2F%5Bfacebook%2Ctwitter%2Cshare%5D.png%7C25%2C25",
+      "role": "Recovered directly from the Gigya CDN. The January 20, 2015 mobile item page identifies the ShareBar. Historical image bytes unverified.",
+      "linkedFrom": "captures/enhanced/item-162067148-2015-01-20.enhanced.html"
+    },
+    {
+      "file": "media/gigya/share.png",
+      "originalFile": "share.png",
+      "originalUrl": "https://cdn2.gigya.com/gs/i/shareBar/icons/mobile/share.png",
+      "role": "Recovered directly from the Gigya CDN. The January 20, 2015 mobile item page identifies the ShareBar. Historical image bytes unverified.",
+      "linkedFrom": "captures/enhanced/item-162067148-2015-01-20.enhanced.html"
+    },
+    {
+      "file": "media/gigya/topCountImg.png",
+      "originalFile": "topCountImg.png",
+      "originalUrl": "https://cdn2.gigya.com/gs/i/shareBar/button/mobile/topCountImg.png",
+      "role": "Recovered directly from the Gigya CDN. The January 20, 2015 mobile item page identifies the ShareBar. Historical image bytes unverified.",
+      "linkedFrom": "captures/enhanced/item-162067148-2015-01-20.enhanced.html"
     }
   ],
   "notes": {
@@ -5843,6 +5885,7 @@
         "jqueryMobileRan": true,
         "loadComplete": true
       }
-    ]
+    ],
+    "media/gigya/scope": "The January 20 item document identifies the ShareBar and sprite URLs. These files were retrieved from the provider CDN without independent archive timestamps. Their precise January 2015 appearance is unverified."
   }
 }

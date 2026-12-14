@@ -87,7 +87,7 @@
       "role": "observed (later revision of the same generation, no earlier than June 2017)"
     },
     {
-      "file": "donors/roblonium-trade-scripts/trade.css",
+      "file": "donors/roblonium-trade-scripts/Trade.css",
       "originalFile": "donors/roblonium-trade-scripts/Trade.source.css",
       "originalUrl": "https://archive.roblonium.com/Web/2013CSS.rar",
       "role": "observed (same generation, after July 2015)"
@@ -426,59 +426,307 @@
       "originalUrl": "http://t3.rbxcdn.com/4913caf8be595603fd7ea7017161350d"
     },
     {
-      "file": "rendering/thumbnail-scripts/scripts/avatar.lua",
+      "file": "rendering/thumbnail-scripts/scripts/Avatar.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Avatar.source.lua",
       "role": "-- Avatar v1.0.1"
     },
     {
-      "file": "rendering/thumbnail-scripts/scripts/closeup.lua",
+      "file": "rendering/thumbnail-scripts/scripts/Closeup.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Closeup.source.lua",
       "role": "-- Closeup v1.0.3"
     },
     {
-      "file": "rendering/thumbnail-scripts/scripts/decal.lua",
+      "file": "rendering/thumbnail-scripts/scripts/Decal.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Decal.source.lua",
       "role": "-- Decal v1.0.2"
     },
     {
-      "file": "rendering/thumbnail-scripts/scripts/gear.lua",
+      "file": "rendering/thumbnail-scripts/scripts/Gear.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Gear.source.lua",
       "role": "-- Gear v1.0.2"
     },
     {
-      "file": "rendering/thumbnail-scripts/scripts/hat.lua",
+      "file": "rendering/thumbnail-scripts/scripts/Hat.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Hat.source.lua",
       "role": "-- Hat v1.0.1"
     },
     {
-      "file": "rendering/thumbnail-scripts/scripts/head.lua",
+      "file": "rendering/thumbnail-scripts/scripts/Head.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Head.source.lua",
       "role": "-- Head v1.0.1"
     },
     {
-      "file": "rendering/thumbnail-scripts/scripts/mesh.lua",
+      "file": "rendering/thumbnail-scripts/scripts/Mesh.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Mesh.source.lua",
       "role": "-- Mesh v1.0.1"
     },
     {
-      "file": "rendering/thumbnail-scripts/scripts/model.lua",
+      "file": "rendering/thumbnail-scripts/scripts/Model.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Model.source.lua",
       "role": "-- Model v1.0.1"
     },
     {
-      "file": "rendering/thumbnail-scripts/scripts/pants.lua",
+      "file": "rendering/thumbnail-scripts/scripts/Pants.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Pants.source.lua",
       "role": "-- Pants v1.0.1"
     },
     {
-      "file": "rendering/thumbnail-scripts/scripts/place.lua",
+      "file": "rendering/thumbnail-scripts/scripts/Place.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Place.source.lua",
       "role": "-- Place v1.0.2"
     },
     {
-      "file": "rendering/thumbnail-scripts/scripts/shirt.lua",
+      "file": "rendering/thumbnail-scripts/scripts/Shirt.lua",
       "originalFile": "rendering/thumbnail-scripts/scripts/Shirt.source.lua",
       "role": "-- Shirt v1.0.1"
+    },
+    {
+      "file": "donors/user-ads/AdBannerTemplate.png",
+      "originalFile": "AdBannerTemplate.png",
+      "originalUrl": "http://www.roblox.com/images/Ads/AdBannerTemplate.png",
+      "capture": "20200619000801",
+      "archiveUrl": "https://web.archive.org/web/20200619000801id_/http://www.roblox.com/images/Ads/AdBannerTemplate.png",
+      "role": "Later capture of a user ad template. Exact Spring 2013 pixels unverified."
+    },
+    {
+      "file": "donors/user-ads/AdRectangleTemplate.png",
+      "originalFile": "AdRectangleTemplate.png",
+      "originalUrl": "http://www.roblox.com/images/Ads/AdRectangleTemplate.png",
+      "capture": "20140909102630",
+      "archiveUrl": "https://web.archive.org/web/20140909102630id_/http://www.roblox.com/images/Ads/AdRectangleTemplate.png",
+      "role": "Later capture of a user ad template. Exact Spring 2013 pixels unverified."
+    },
+    {
+      "file": "donors/user-ads/AdSkyscraperTemplate.png",
+      "originalFile": "AdSkyscraperTemplate.png",
+      "originalUrl": "http://www.roblox.com/images/Ads/AdSkyscraperTemplate.png",
+      "capture": "20200619000802",
+      "archiveUrl": "https://web.archive.org/web/20200619000802id_/http://www.roblox.com/images/Ads/AdSkyscraperTemplate.png",
+      "role": "Later capture of a user ad template. Exact Spring 2013 pixels unverified."
+    },
+    {
+      "file": "gamecards/660x168_cards.png",
+      "originalFile": "660x168_cards.png",
+      "originalUrl": "http://www.roblox.com/images/Gamecards/660x168_cards.png",
+      "capture": "20150423191236",
+      "archiveUrl": "https://web.archive.org/web/20150423191236id_/http://www.roblox.com/images/Gamecards/660x168_cards.png",
+      "role": "Game Cards header image, same path in both 2014 and 2015."
+    },
+    {
+      "file": "gamecards/asda.png",
+      "originalFile": "d13849a5b831d1409a630c577da42795.png",
+      "originalUrl": "http://images.rbxcdn.com/d13849a5b831d1409a630c577da42795.png",
+      "capture": "20140122162531",
+      "archiveUrl": "https://web.archive.org/web/20140122162531id_/http://images.rbxcdn.com/d13849a5b831d1409a630c577da42795.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/Australia-disabled.png",
+      "originalFile": "485938d86e9574ea23d90fa9f433f5f7.png",
+      "originalUrl": "http://images.rbxcdn.com/485938d86e9574ea23d90fa9f433f5f7.png",
+      "capture": "20150625172147",
+      "archiveUrl": "https://web.archive.org/web/20150625172147id_/http://images.rbxcdn.com/485938d86e9574ea23d90fa9f433f5f7.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/Australia.png",
+      "originalFile": "c92a3b382e5c02a0b78ed357a8746e88.png",
+      "originalUrl": "http://images.rbxcdn.com/c92a3b382e5c02a0b78ed357a8746e88.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/bestBuy.png",
+      "originalFile": "bf63798b842c28ff3858b7d88987e735.png",
+      "originalUrl": "http://images.rbxcdn.com/bf63798b842c28ff3858b7d88987e735.png",
+      "capture": "20150625172153",
+      "archiveUrl": "https://web.archive.org/web/20150625172153id_/http://images.rbxcdn.com/bf63798b842c28ff3858b7d88987e735.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/bigW.png",
+      "originalFile": "c6bd04e464867a359ab7de29ef6de37b.png",
+      "originalUrl": "http://images.rbxcdn.com/c6bd04e464867a359ab7de29ef6de37b.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/Canada-disabled.png",
+      "originalFile": "3c1492d07ae2e2b6d636b7d4c5042b37.png",
+      "originalUrl": "http://images.rbxcdn.com/3c1492d07ae2e2b6d636b7d4c5042b37.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/Canada.png",
+      "originalFile": "80a700f3b99786b295c79d00e23cd05d.png",
+      "originalUrl": "http://images.rbxcdn.com/80a700f3b99786b295c79d00e23cd05d.png",
+      "capture": "20150625172147",
+      "archiveUrl": "https://web.archive.org/web/20150625172147id_/http://images.rbxcdn.com/80a700f3b99786b295c79d00e23cd05d.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/currys.png",
+      "originalFile": "dfd0d11c17f2db3ab165cdabcd90b9a3.png",
+      "originalUrl": "http://images.rbxcdn.com/dfd0d11c17f2db3ab165cdabcd90b9a3.png",
+      "capture": "20150625172156",
+      "archiveUrl": "https://web.archive.org/web/20150625172156id_/http://images.rbxcdn.com/dfd0d11c17f2db3ab165cdabcd90b9a3.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/cvs.png",
+      "originalFile": "4b008b25d036b57a15c0f7e93055dcdb.png",
+      "originalUrl": "http://images.rbxcdn.com/4b008b25d036b57a15c0f7e93055dcdb.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/ebAustralia.png",
+      "originalFile": "66518d4bb4158cd5d952088ff0c53dd8.png",
+      "originalUrl": "http://images.rbxcdn.com/66518d4bb4158cd5d952088ff0c53dd8.png",
+      "capture": "20150625172155",
+      "archiveUrl": "https://web.archive.org/web/20150625172155id_/http://images.rbxcdn.com/66518d4bb4158cd5d952088ff0c53dd8.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/fye.png",
+      "originalFile": "f099b3f092d0d82998b4870d9c8abe27.png",
+      "originalUrl": "http://images.rbxcdn.com/f099b3f092d0d82998b4870d9c8abe27.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/game.png",
+      "originalFile": "ced23f0a8fda0a1e35a57cb88bb1ce7c.png",
+      "originalUrl": "http://images.rbxcdn.com/ced23f0a8fda0a1e35a57cb88bb1ce7c.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/gamestop.png",
+      "originalFile": "abaf1e8b11a7b17e0ae9410f6d22ede4.png",
+      "originalUrl": "http://images.rbxcdn.com/abaf1e8b11a7b17e0ae9410f6d22ede4.png",
+      "capture": "20150625172149",
+      "archiveUrl": "https://web.archive.org/web/20150625172149id_/http://images.rbxcdn.com/abaf1e8b11a7b17e0ae9410f6d22ede4.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/Ireland-disabled.png",
+      "originalFile": "84784b66b6c63dca2ac0e417657c6292.png",
+      "originalUrl": "http://images.rbxcdn.com/84784b66b6c63dca2ac0e417657c6292.png",
+      "capture": "20150625172147",
+      "archiveUrl": "https://web.archive.org/web/20150625172147id_/http://images.rbxcdn.com/84784b66b6c63dca2ac0e417657c6292.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/Ireland.png",
+      "originalFile": "46a6cbc56254d086e6ac44e4a5ca3d4c.png",
+      "originalUrl": "http://images.rbxcdn.com/46a6cbc56254d086e6ac44e4a5ca3d4c.png",
+      "capture": "20150625172148",
+      "archiveUrl": "https://web.archive.org/web/20150625172148id_/http://images.rbxcdn.com/46a6cbc56254d086e6ac44e4a5ca3d4c.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/londonDrugs.png",
+      "originalFile": "1e19a0100dce667b35683fb604cca040.png",
+      "originalUrl": "http://images.rbxcdn.com/1e19a0100dce667b35683fb604cca040.png",
+      "capture": "20150625172156",
+      "archiveUrl": "https://web.archive.org/web/20150625172156id_/http://images.rbxcdn.com/1e19a0100dce667b35683fb604cca040.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/NewZealand-disabled.png",
+      "originalFile": "9504e3da967a503255ca86e59d646bcd.png",
+      "originalUrl": "http://images.rbxcdn.com/9504e3da967a503255ca86e59d646bcd.png",
+      "capture": "20150625172148",
+      "archiveUrl": "https://web.archive.org/web/20150625172148id_/http://images.rbxcdn.com/9504e3da967a503255ca86e59d646bcd.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/NewZealand.png",
+      "originalFile": "00c688f97e664e683277c27be332b838.png",
+      "originalUrl": "http://images.rbxcdn.com/00c688f97e664e683277c27be332b838.png",
+      "capture": "20150625172148",
+      "archiveUrl": "https://web.archive.org/web/20150625172148id_/http://images.rbxcdn.com/00c688f97e664e683277c27be332b838.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/sainsburys.png",
+      "originalFile": "07f82d0c2ee7f8de2e1edbbd29665f20.png",
+      "originalUrl": "http://images.rbxcdn.com/07f82d0c2ee7f8de2e1edbbd29665f20.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/sevenEleven.png",
+      "originalFile": "e97ce559b298fe975492f49250414252.png",
+      "originalUrl": "http://images.rbxcdn.com/e97ce559b298fe975492f49250414252.png",
+      "capture": "20150625172155",
+      "archiveUrl": "https://web.archive.org/web/20150625172155id_/http://images.rbxcdn.com/e97ce559b298fe975492f49250414252.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/shoppers.png",
+      "originalFile": "2217789702d862f767906510f8a22485.png",
+      "originalUrl": "http://images.rbxcdn.com/2217789702d862f767906510f8a22485.png",
+      "capture": "20150625172156",
+      "archiveUrl": "https://web.archive.org/web/20150625172156id_/http://images.rbxcdn.com/2217789702d862f767906510f8a22485.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/target.png",
+      "originalFile": "e656a10bf4e306d54ef8d89914b5fadb.png",
+      "originalUrl": "http://images.rbxcdn.com/e656a10bf4e306d54ef8d89914b5fadb.png",
+      "capture": "20150625172153",
+      "archiveUrl": "https://web.archive.org/web/20150625172153id_/http://images.rbxcdn.com/e656a10bf4e306d54ef8d89914b5fadb.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/toysRUs.png",
+      "originalFile": "2927abb51c0671599b01c6b105e90d36.png",
+      "originalUrl": "http://images.rbxcdn.com/2927abb51c0671599b01c6b105e90d36.png",
+      "capture": "20150625172153",
+      "archiveUrl": "https://web.archive.org/web/20150625172153id_/http://images.rbxcdn.com/2927abb51c0671599b01c6b105e90d36.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/UnitedKingdom-disabled.png",
+      "originalFile": "93e492082fc1d5a6c242ebd1f111daa8.png",
+      "originalUrl": "http://images.rbxcdn.com/93e492082fc1d5a6c242ebd1f111daa8.png",
+      "capture": "20150625172148",
+      "archiveUrl": "https://web.archive.org/web/20150625172148id_/http://images.rbxcdn.com/93e492082fc1d5a6c242ebd1f111daa8.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/UnitedKingdom.png",
+      "originalFile": "f6fc315c22fc5268b2d6b7f946ff2c9b.png",
+      "originalUrl": "http://images.rbxcdn.com/f6fc315c22fc5268b2d6b7f946ff2c9b.png",
+      "capture": "20150625172148",
+      "archiveUrl": "https://web.archive.org/web/20150625172148id_/http://images.rbxcdn.com/f6fc315c22fc5268b2d6b7f946ff2c9b.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/UnitedStates-disabled.png",
+      "originalFile": "e046061eb2810129bb67125f75094f15.png",
+      "originalUrl": "http://images.rbxcdn.com/e046061eb2810129bb67125f75094f15.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/UnitedStates.png",
+      "originalFile": "59616e4e7163d3055753e64dd18b0ee1.png",
+      "originalUrl": "http://images.rbxcdn.com/59616e4e7163d3055753e64dd18b0ee1.png",
+      "capture": "20150625172147",
+      "archiveUrl": "https://web.archive.org/web/20150625172147id_/http://images.rbxcdn.com/59616e4e7163d3055753e64dd18b0ee1.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/walmart.png",
+      "originalFile": "2dfc951c26e464bb1f84533c7efe585d.png",
+      "originalUrl": "http://images.rbxcdn.com/2dfc951c26e464bb1f84533c7efe585d.png",
+      "capture": "20150625172148",
+      "archiveUrl": "https://web.archive.org/web/20150625172148id_/http://images.rbxcdn.com/2dfc951c26e464bb1f84533c7efe585d.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
+    },
+    {
+      "file": "gamecards/whSmith.png",
+      "originalFile": "bce6cf3505d02bef4a9bdd490fdd7231.png",
+      "originalUrl": "http://images.rbxcdn.com/bce6cf3505d02bef4a9bdd490fdd7231.png",
+      "capture": "20150625172156",
+      "archiveUrl": "https://web.archive.org/web/20150625172156id_/http://images.rbxcdn.com/bce6cf3505d02bef4a9bdd490fdd7231.png",
+      "role": "Country or retailer artwork from the 2014 and 2015 Game Cards pages."
     }
   ],
   "notes": {

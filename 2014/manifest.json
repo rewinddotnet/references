@@ -7601,6 +7601,38 @@
       "originalUrl": "https://www.youtube.com/watch?v=-Pq68Q0Q-MM&t=149s",
       "viewer": "Signed-in desktop Internet Explorer viewer at /My/NewUserAd.aspx with targetID; Bandicam watermark overlays the browser toolbar.",
       "role": "Create a User Ad. Instructions list 728×90 Banner, 160×600 Skyscraper and 300×250 Rectangle with Download buttons. Below are Upload an Ad, Name Your Ad, green Upload and the moderator-approval note."
+    },
+    {
+      "file": "frame/holidays/christmas-catalog-20141218.html",
+      "originalFile": "christmas-catalog-20141218074953.source.html",
+      "originalUrl": "http://www.roblox.com/Catalog/",
+      "capture": "20141218074953",
+      "archiveUrl": "https://web.archive.org/web/20141218074953id_/http://www.roblox.com/Catalog/",
+      "role": "Catalog page. This capture has no link to a /CSS/Themes/ holiday stylesheet."
+    },
+    {
+      "file": "frame/holidays/halloween-forum-20141028.html",
+      "originalFile": "halloween-forum-20141028082415.source.html",
+      "originalUrl": "http://www.roblox.com/Forum/default.aspx",
+      "capture": "20141028082415",
+      "archiveUrl": "https://web.archive.org/web/20141028082415id_/http://www.roblox.com/Forum/default.aspx",
+      "role": "Forum page. This capture has no link to a /CSS/Themes/ holiday stylesheet."
+    },
+    {
+      "file": "frame/holidays/thanksgiving-membership-20141126.html",
+      "originalFile": "thanksgiving-membership-20141126220723.source.html",
+      "originalUrl": "https://www.roblox.com/Upgrades/BuildersClubMemberships.aspx",
+      "capture": "20141126220723",
+      "archiveUrl": "https://web.archive.org/web/20141126220723id_/https://www.roblox.com/Upgrades/BuildersClubMemberships.aspx",
+      "role": "Membership page. This capture has no link to a /CSS/Themes/ holiday stylesheet."
+    },
+    {
+      "file": "frame/june/media/bloxcon.png",
+      "originalFile": "88147fb5553dfd06361f68aa0ef64fb5",
+      "originalUrl": "http://images.rbxcdn.com/88147fb5553dfd06361f68aa0ef64fb5",
+      "capture": "20140620234856",
+      "archiveUrl": "https://web.archive.org/web/20140620234856id_/http://images.rbxcdn.com/88147fb5553dfd06361f68aa0ef64fb5",
+      "role": "More menu event graphic on the June 20, 2014 frame."
     }
   ],
   "notes": {
@@ -8472,6 +8504,7 @@
     "duplicates/catalog/auth-november-home.source.html": "{\"file\":\"frame/june/home-november-donor.html\"}",
     "duplicates/catalog/public-style-main.source.css": "{\"file\":\"game-detail/september/style-0.css\",\"capture\":\"20141201045626\",\"originalUrl\":\"http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___ccb0870e5c356f13245dc096ba3df9ae_m.css\",\"archiveUrl\":\"https://web.archive.org/web/20141201045626id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___ccb0870e5c356f13245dc096ba3df9ae_m.css\"}",
     "duplicates/develop/2014M-add-gear/game-192800-june-2014.source.html": "{\"file\":\"frame/june/place-192800.html\",\"originalUrl\":\"http://web.roblox.com/PlaceItem.aspx?seoname=Work-at-a-Pizza-Place&id=192800\",\"role\":\"Add Gear to Game: a June 2014 signed-in game page's Store gear section and the October 2012 announcement, with the February 2015 sources already preserved elsewhere\"}",
-    "duplicates/settings/2014M/account-page.source.css": "{\"file\":\"frame/june/page-account.css\",\"role\":\"Account-page stylesheet linked by the June 2014 account page (AccountPage.css content)\"}"
+    "duplicates/settings/2014M/account-page.source.css": "{\"file\":\"frame/june/page-account.css\",\"role\":\"Account-page stylesheet linked by the June 2014 account page (AccountPage.css content)\"}",
+    "frame/holidays/scope": "Samples near Halloween, Thanksgiving and Christmas. Each page links the ordinary site and page bundles. No separate /CSS/Themes/ holiday stylesheet appears in these captures. The samples establish only the recorded page states."
   }
 }

@@ -1139,14 +1139,15 @@
       "file": "spring/pages/develop.html",
       "originalFile": "spring/pages/develop-20130111102538.source.html",
       "capture": "20130111102538",
-      "originalUrl": "http://www.roblox.com:80/Development-Site-place?id=74460481"
+      "originalUrl": "http://www.roblox.com:80/Development-Site-place?id=74460481",
+      "role": "Place 74460481 titled “[Development Site]” by LordVydrak, January 11, 2013. A game detail page. The Build dashboard is documented in spring/verified-screenshots/create."
     },
     {
       "file": "spring/pages/error-doesnt-exist.html",
       "originalFile": "spring/pages/error-doesnt-exist-20130109212406.source.html",
       "capture": "20130109212406",
       "originalUrl": "http://www.roblox.com/Error/DoesntExist.aspx",
-      "role": "ROBLOX | Missing Item"
+      "role": "January 9 missing item page, 12px mixed case under main-7.css. See missing-item-may.html for the later 16px uppercase treatment."
     },
     {
       "file": "spring/pages/forum.html",
@@ -1176,7 +1177,8 @@
       "file": "spring/pages/friends.html",
       "originalFile": "spring/pages/friends-20130301042832.source.html",
       "capture": "20130301042832",
-      "originalUrl": "http://www.roblox.com/Friends.aspx?UserID=10011559"
+      "originalUrl": "http://www.roblox.com/Friends.aspx?UserID=10011559",
+      "role": "March 1 HeaderOuter guest Friends page. This version shows 30 friends. The May guest BannerRedesign pages friends-redesign.html and friends-redesign-paged.html both show 35."
     },
     {
       "file": "spring/pages/game-detail.html",
@@ -1243,7 +1245,10 @@
     {
       "file": "spring/pages/parents.html",
       "originalFile": "spring/pages/parents-20130502122308.source.html",
-      "capture": "20130502122308"
+      "capture": "20130502122308",
+      "originalUrl": "http://www.roblox.com/Parents.aspx",
+      "archiveUrl": "https://web.archive.org/web/20130502122308id_/http://www.roblox.com/Parents.aspx",
+      "role": "May 2 Parents landing page. Verified against the archive index SHA-1 digest. Linked articles are saved as parents-*.html."
     },
     {
       "file": "spring/pages/people.html",
@@ -1279,7 +1284,8 @@
       "file": "spring/pages/sets-browse.html",
       "originalFile": "spring/pages/sets-browse-20130318051031.source.html",
       "capture": "20130318051031",
-      "originalUrl": "http://www.roblox.com:80/sets-place?id=108874489"
+      "originalUrl": "http://www.roblox.com:80/sets-place?id=108874489",
+      "role": "Place 108874489 named “sets” by friendlyacer1, March 18, 2013. This is the closed-place page. For the public set browser use sets-search.html."
     },
     {
       "file": "spring/pages/signup-aspx.html",
@@ -15171,6 +15177,553 @@
       "videoSeekUrl": "https://www.youtube.com/watch?v=ivlykQs5JwI&t=100s",
       "donor": "August 2013 Build page, same visual generation.",
       "frameWindowSeconds": "95–105"
+    },
+    {
+      "file": "spring/corp/blogs.html",
+      "originalFile": "spring/corp/blogs-20120203144605.source.html",
+      "originalUrl": "http://corp.roblox.com:80/blogs",
+      "capture": "20120203144605",
+      "archiveUrl": "https://web.archive.org/web/20120203144605id_/http://corp.roblox.com:80/blogs",
+      "role": "February 2012 prior-generation blog directory. Spring header and sidebar use the surviving unified blog home. The former separate community site is not reproduced.",
+      "servedPath": "/"
+    },
+    {
+      "file": "spring/css/carouselpager.css",
+      "originalFile": "carouselpager-20140112220033.source.css",
+      "originalUrl": "http://www.roblox.com/CSS/Base/CSS/carouselpager.css",
+      "capture": "20140112220033",
+      "archiveUrl": "https://web.archive.org/web/20140112220033id_/http://www.roblox.com/CSS/Base/CSS/carouselpager.css",
+      "role": "Linked stylesheet. Same-path donor outside the target window.",
+      "linkedFrom": "spring/pages/sets-public.html"
+    },
+    {
+      "file": "spring/css/catalog-dominus-main.css",
+      "originalFile": "main___35577996ef4cb4bde717aeacc3024b49_m.css",
+      "originalUrl": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___35577996ef4cb4bde717aeacc3024b49_m.css",
+      "capture": "20130408232921",
+      "archiveUrl": "https://web.archive.org/web/20130408232921id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___35577996ef4cb4bde717aeacc3024b49_m.css",
+      "role": "Linked stylesheet.",
+      "linkedFrom": "spring/pages/catalog-dominus.html"
+    },
+    {
+      "file": "spring/css/collectibles-page.css",
+      "originalFile": "page___2698fbb4a66e87fb015ba1b64fb98045_m.css",
+      "originalUrl": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___2698fbb4a66e87fb015ba1b64fb98045_m.css",
+      "capture": "20130504211403",
+      "archiveUrl": "https://web.archive.org/web/20130504211403id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___2698fbb4a66e87fb015ba1b64fb98045_m.css",
+      "role": "Linked stylesheet.",
+      "linkedFrom": "spring/pages/collectibles.html"
+    },
+    {
+      "file": "spring/css/collectibles-page7-main.css",
+      "originalFile": "main___fc5a14afc91887fa8d83a5daab422d04_m.css",
+      "originalUrl": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___fc5a14afc91887fa8d83a5daab422d04_m.css",
+      "capture": "20130417015426",
+      "archiveUrl": "https://web.archive.org/web/20130417015426id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___fc5a14afc91887fa8d83a5daab422d04_m.css",
+      "role": "Linked stylesheet.",
+      "linkedFrom": "spring/pages/collectibles-page7.html"
+    },
+    {
+      "file": "spring/css/friends-redesign-page.css",
+      "originalFile": "page___7a820e0a6d94f88db3f6ed0c07c4cf4d_m.css",
+      "originalUrl": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___7a820e0a6d94f88db3f6ed0c07c4cf4d_m.css",
+      "capture": "20130521161126",
+      "archiveUrl": "https://web.archive.org/web/20130521161126id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___7a820e0a6d94f88db3f6ed0c07c4cf4d_m.css",
+      "role": "Linked stylesheet.",
+      "linkedFrom": "spring/pages/friends-redesign.html"
+    },
+    {
+      "file": "spring/css/parents-learning-main.css",
+      "originalFile": "main___1fef43e65b97c683003854d47ac030ab_m.css",
+      "originalUrl": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1fef43e65b97c683003854d47ac030ab_m.css",
+      "capture": "20130418120144",
+      "archiveUrl": "https://web.archive.org/web/20130418120144id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___1fef43e65b97c683003854d47ac030ab_m.css",
+      "role": "Linked stylesheet.",
+      "linkedFrom": "spring/pages/parents-learning.html"
+    },
+    {
+      "file": "spring/css/people-multiword-main.css",
+      "originalFile": "main___f27ddad25f007cbbf7ed661272644228_m.css",
+      "originalUrl": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___f27ddad25f007cbbf7ed661272644228_m.css",
+      "capture": "20130204010912",
+      "archiveUrl": "https://web.archive.org/web/20130204010912id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___f27ddad25f007cbbf7ed661272644228_m.css",
+      "role": "Linked stylesheet.",
+      "linkedFrom": "spring/pages/people-multiword.html"
+    },
+    {
+      "file": "spring/css/people-search-main.css",
+      "originalFile": "main___bd41e8549ac572432d0aede92fde4b8b_m.css",
+      "originalUrl": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___bd41e8549ac572432d0aede92fde4b8b_m.css",
+      "capture": "20130513120849",
+      "archiveUrl": "https://web.archive.org/web/20130513120849id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___bd41e8549ac572432d0aede92fde4b8b_m.css",
+      "role": "Linked stylesheet.",
+      "linkedFrom": "spring/pages/people-search.html"
+    },
+    {
+      "file": "spring/css/sets-search-april-main.css",
+      "originalFile": "main___da88e2d9defd95476eb9e02efd8d8ae2_m.css",
+      "originalUrl": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___da88e2d9defd95476eb9e02efd8d8ae2_m.css",
+      "capture": "20130415024723",
+      "archiveUrl": "https://web.archive.org/web/20130415024723id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___da88e2d9defd95476eb9e02efd8d8ae2_m.css",
+      "role": "Linked stylesheet.",
+      "linkedFrom": "spring/pages/sets-search-april.html"
+    },
+    {
+      "file": "spring/css/sets-search-april-page.css",
+      "originalFile": "page___9602f13743cec34e442dd0e89045a3ba_m.css",
+      "originalUrl": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9602f13743cec34e442dd0e89045a3ba_m.css",
+      "capture": "20130406160726",
+      "archiveUrl": "https://web.archive.org/web/20130406160726id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___9602f13743cec34e442dd0e89045a3ba_m.css",
+      "role": "Linked stylesheet.",
+      "linkedFrom": "spring/pages/sets-search-april.html"
+    },
+    {
+      "file": "spring/css/sets-search-page.css",
+      "originalFile": "page___41c2acb98a65f4de9616d4d6b9b7f691_m.css",
+      "originalUrl": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___41c2acb98a65f4de9616d4d6b9b7f691_m.css",
+      "capture": "20130504151512",
+      "archiveUrl": "https://web.archive.org/web/20130504151512id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___41c2acb98a65f4de9616d4d6b9b7f691_m.css",
+      "role": "Linked stylesheet.",
+      "linkedFrom": "spring/pages/sets-search.html"
+    },
+    {
+      "file": "spring/css/sets.css",
+      "originalFile": "sets-20140112220033.source.css",
+      "originalUrl": "http://www.roblox.com/CSS/Base/CSS/Sets.css",
+      "capture": "20140112220033",
+      "archiveUrl": "https://web.archive.org/web/20140112220033id_/http://www.roblox.com/CSS/Base/CSS/Sets.css",
+      "role": "Linked stylesheet. Same-path donor outside the target window.",
+      "linkedFrom": "spring/pages/sets-public.html"
+    },
+    {
+      "file": "spring/js/08e1942c5b0ef78773b03f02bffec494.js",
+      "originalFile": "08e1942c5b0ef78773b03f02bffec494-20130226184021.source.js",
+      "originalUrl": "http://jsak.roblox.com/08e1942c5b0ef78773b03f02bffec494.js",
+      "capture": "20130226184021",
+      "archiveUrl": "https://web.archive.org/web/20130226184021id_/http://jsak.roblox.com/08e1942c5b0ef78773b03f02bffec494.js",
+      "role": "Widgets.PlaceImage script. Exact MD5 match to the filename in the original page.",
+      "linkedFrom": "spring/pages/collectibles.html"
+    },
+    {
+      "file": "spring/js/154c74a9b82cc96c455342a29b9181ed.js",
+      "originalFile": "154c74a9b82cc96c455342a29b9181ed-20130226184017.source.js",
+      "originalUrl": "http://jsak.roblox.com/154c74a9b82cc96c455342a29b9181ed.js",
+      "capture": "20130226184017",
+      "archiveUrl": "https://web.archive.org/web/20130226184017id_/http://jsak.roblox.com/154c74a9b82cc96c455342a29b9181ed.js",
+      "role": "Pages.Messages script. Exact MD5 match to the filename in the original page.",
+      "linkedFrom": "spring/pages/games.html"
+    },
+    {
+      "file": "spring/js/2bf55c1512b3ed3a1713f5aeaa714cf9.js",
+      "originalFile": "2bf55c1512b3ed3a1713f5aeaa714cf9-20130506211052.source.js",
+      "originalUrl": "http://jsak.roblox.com/2bf55c1512b3ed3a1713f5aeaa714cf9.js",
+      "capture": "20130506211052",
+      "archiveUrl": "https://web.archive.org/web/20130506211052id_/http://jsak.roblox.com/2bf55c1512b3ed3a1713f5aeaa714cf9.js",
+      "role": "Linked script, verified against the content hash.",
+      "linkedFrom": "spring/pages/friends-redesign.html"
+    },
+    {
+      "file": "spring/js/3e692c7b60e1e28ce639184f793fdda9.js",
+      "originalFile": "3e692c7b60e1e28ce639184f793fdda9-20130226184019.source.js",
+      "originalUrl": "http://jsak.roblox.com/3e692c7b60e1e28ce639184f793fdda9.js",
+      "capture": "20130226184019",
+      "archiveUrl": "https://web.archive.org/web/20130226184019id_/http://jsak.roblox.com/3e692c7b60e1e28ce639184f793fdda9.js",
+      "role": "Widgets.GroupImage script. Exact MD5 match to the filename in the original page.",
+      "linkedFrom": "spring/pages/collectibles.html"
+    },
+    {
+      "file": "spring/js/42df5c63c7af0ee4cd2a3392728c3160.js",
+      "originalFile": "42df5c63c7af0ee4cd2a3392728c3160-20130514004612.source.js",
+      "originalUrl": "http://jsak.roblox.com/42df5c63c7af0ee4cd2a3392728c3160.js",
+      "capture": "20130514004612",
+      "archiveUrl": "https://web.archive.org/web/20130514004612id_/http://jsak.roblox.com/42df5c63c7af0ee4cd2a3392728c3160.js",
+      "role": "Linked script, verified against the content hash.",
+      "linkedFrom": "spring/pages/sets-public.html"
+    },
+    {
+      "file": "spring/js/72bf84e03aab648224ca57309dd96e74.js",
+      "originalFile": "72bf84e03aab648224ca57309dd96e74-20130504010653.source.js",
+      "originalUrl": "http://jsak.roblox.com/72bf84e03aab648224ca57309dd96e74.js",
+      "capture": "20130504010653",
+      "archiveUrl": "https://web.archive.org/web/20130504010653id_/http://jsak.roblox.com/72bf84e03aab648224ca57309dd96e74.js",
+      "role": "Linked script, verified against the content hash.",
+      "linkedFrom": "spring/pages/sets-search.html"
+    },
+    {
+      "file": "spring/js/7ad0cc4e0732a00fff80b669dcad25ff.js",
+      "originalFile": "7ad0cc4e0732a00fff80b669dcad25ff-20130226184016.source.js",
+      "originalUrl": "http://jsak.roblox.com/7ad0cc4e0732a00fff80b669dcad25ff.js",
+      "capture": "20130226184016",
+      "archiveUrl": "https://web.archive.org/web/20130226184016id_/http://jsak.roblox.com/7ad0cc4e0732a00fff80b669dcad25ff.js",
+      "role": "Pages.Catalog script. Exact MD5 match to the filename in the original page.",
+      "linkedFrom": "spring/pages/catalog-dominus.html"
+    },
+    {
+      "file": "spring/js/94c9b3fda31de091fe30c4896fd5c711.js",
+      "originalFile": "94c9b3fda31de091fe30c4896fd5c711-20211019120856.source.js",
+      "originalUrl": "http://jsak.roblox.com/94c9b3fda31de091fe30c4896fd5c711.js",
+      "capture": "20211019120856",
+      "archiveUrl": "https://web.archive.org/web/20211019120856id_/http://jsak.roblox.com/94c9b3fda31de091fe30c4896fd5c711.js",
+      "role": "Pages.Messages script. Exact MD5 match to the filename in the original page. Later archive date for the exact file identified by the Spring-era page.",
+      "linkedFrom": "spring/pages/catalog-browse.html"
+    },
+    {
+      "file": "spring/js/a91e1945a7074f29ce801bada09f2942.js",
+      "originalFile": "a91e1945a7074f29ce801bada09f2942-20140214103322.source.js",
+      "originalUrl": "http://jsak.roblox.com/a91e1945a7074f29ce801bada09f2942.js",
+      "capture": "20140214103322",
+      "archiveUrl": "https://web.archive.org/web/20140214103322id_/http://jsak.roblox.com/a91e1945a7074f29ce801bada09f2942.js",
+      "role": "Pages.Catalog script. Exact MD5 match to the filename in the original page. Later archive date for the exact file identified by the Spring-era page.",
+      "linkedFrom": "spring/pages/catalog-browse.html"
+    },
+    {
+      "file": "spring/js/b7f418a5fefacfd21f2c86b495b4698f.js",
+      "originalFile": "b7f418a5fefacfd21f2c86b495b4698f-20130226184018.source.js",
+      "originalUrl": "http://jsak.roblox.com/b7f418a5fefacfd21f2c86b495b4698f.js",
+      "capture": "20130226184018",
+      "archiveUrl": "https://web.archive.org/web/20130226184018id_/http://jsak.roblox.com/b7f418a5fefacfd21f2c86b495b4698f.js",
+      "role": "Widgets.AvatarImage script. Exact MD5 match to the filename in the original page.",
+      "linkedFrom": "spring/pages/collectibles.html"
+    },
+    {
+      "file": "spring/js/b84022adb990981fb0bd838cda0f67d5.js",
+      "originalFile": "b84022adb990981fb0bd838cda0f67d5-20210602125113.source.js",
+      "originalUrl": "http://jsak.roblox.com/b84022adb990981fb0bd838cda0f67d5.js",
+      "capture": "20210602125113",
+      "archiveUrl": "https://web.archive.org/web/20210602125113id_/http://jsak.roblox.com/b84022adb990981fb0bd838cda0f67d5.js",
+      "role": "Pages.Messages script. Exact MD5 match to the filename in the original page. Later archive date for the exact file identified by the Spring-era page.",
+      "linkedFrom": "spring/pages/collectibles.html"
+    },
+    {
+      "file": "spring/js/c56035faca3e85480a4b0fb57bbc51fa.js",
+      "originalFile": "c56035faca3e85480a4b0fb57bbc51fa-20130504010653.source.js",
+      "originalUrl": "http://jsak.roblox.com/c56035faca3e85480a4b0fb57bbc51fa.js",
+      "capture": "20130504010653",
+      "archiveUrl": "https://web.archive.org/web/20130504010653id_/http://jsak.roblox.com/c56035faca3e85480a4b0fb57bbc51fa.js",
+      "role": "Linked script, verified against the content hash.",
+      "linkedFrom": "spring/pages/sets-search.html"
+    },
+    {
+      "file": "spring/js/c76c622cc9b0c91dff4467a6145bfecc.js",
+      "originalFile": "c76c622cc9b0c91dff4467a6145bfecc-20211016050819.source.js",
+      "originalUrl": "http://jsak.roblox.com/c76c622cc9b0c91dff4467a6145bfecc.js",
+      "capture": "20211016050819",
+      "archiveUrl": "https://web.archive.org/web/20211016050819id_/http://jsak.roblox.com/c76c622cc9b0c91dff4467a6145bfecc.js",
+      "role": "Pages.Messages script. Exact MD5 match to the filename in the original page. Later archive date for the exact file identified by the Spring-era page.",
+      "linkedFrom": "spring/pages/catalog-dominus.html"
+    },
+    {
+      "file": "spring/js/c8acaba4214074ed4ad6f8b4a9647038.js",
+      "originalFile": "c8acaba4214074ed4ad6f8b4a9647038-20130226184015.source.js",
+      "originalUrl": "http://jsak.roblox.com/c8acaba4214074ed4ad6f8b4a9647038.js",
+      "capture": "20130226184015",
+      "archiveUrl": "https://web.archive.org/web/20130226184015id_/http://jsak.roblox.com/c8acaba4214074ed4ad6f8b4a9647038.js",
+      "role": "Pagelets.BestFriends script. Exact MD5 match to the filename in the original page.",
+      "linkedFrom": "spring/pages/collectibles.html"
+    },
+    {
+      "file": "spring/js/c8f61a230e6ad34193b40758f1499a3d.js",
+      "originalFile": "c8f61a230e6ad34193b40758f1499a3d-20130529235347.source.js",
+      "originalUrl": "http://jsak.roblox.com/c8f61a230e6ad34193b40758f1499a3d.js",
+      "capture": "20130529235347",
+      "archiveUrl": "https://web.archive.org/web/20130529235347id_/http://jsak.roblox.com/c8f61a230e6ad34193b40758f1499a3d.js",
+      "role": "Pages.Catalog script. Exact MD5 match to the filename in the original page. Later archive date for the exact file identified by the Spring-era page.",
+      "linkedFrom": "spring/pages/collectibles.html"
+    },
+    {
+      "file": "spring/js/ce4209146b14266422e02a24be5bcece.js",
+      "originalFile": "ce4209146b14266422e02a24be5bcece-20130210231419.source.js",
+      "originalUrl": "http://jsak.roblox.com/ce4209146b14266422e02a24be5bcece.js",
+      "capture": "20130210231419",
+      "archiveUrl": "https://web.archive.org/web/20130210231419id_/http://jsak.roblox.com/ce4209146b14266422e02a24be5bcece.js",
+      "role": "February 10 capture of Widgets.ItemImage linked by the January 29 browse form. MD5 matches. It already includes both Limited offsets, membership and timed badges, and New. It predates the Sale branch of the later script.",
+      "linkedFrom": "spring/pages/catalog-browse.html"
+    },
+    {
+      "file": "spring/js/d83d02dd89808934b125fa21c362bcb9.js",
+      "originalFile": "d83d02dd89808934b125fa21c362bcb9-20130529234342.source.js",
+      "originalUrl": "http://jsak.roblox.com/d83d02dd89808934b125fa21c362bcb9.js",
+      "capture": "20130529234342",
+      "archiveUrl": "https://web.archive.org/web/20130529234342id_/http://jsak.roblox.com/d83d02dd89808934b125fa21c362bcb9.js",
+      "role": "Widgets.DropdownMenu script. Exact MD5 match to the filename in the original page. Later archive date for the exact file identified by the Spring-era page.",
+      "linkedFrom": "spring/pages/collectibles.html"
+    },
+    {
+      "file": "spring/js/ee7086b7f2d51631cacd669c3a24aff6.js",
+      "originalFile": "ee7086b7f2d51631cacd669c3a24aff6-20130504151512.source.js",
+      "originalUrl": "http://jsak.roblox.com/ee7086b7f2d51631cacd669c3a24aff6.js",
+      "capture": "20130504151512",
+      "archiveUrl": "https://web.archive.org/web/20130504151512id_/http://jsak.roblox.com/ee7086b7f2d51631cacd669c3a24aff6.js",
+      "role": "Linked script, verified against the content hash.",
+      "linkedFrom": "spring/pages/sets-search.html"
+    },
+    {
+      "file": "spring/js/f2c58922dfb15320db0781e7c9ddac31.js",
+      "originalFile": "f2c58922dfb15320db0781e7c9ddac31-20130430005533.source.js",
+      "originalUrl": "http://jsak.roblox.com/f2c58922dfb15320db0781e7c9ddac31.js",
+      "capture": "20130430005533",
+      "archiveUrl": "https://web.archive.org/web/20130430005533id_/http://jsak.roblox.com/f2c58922dfb15320db0781e7c9ddac31.js",
+      "role": "Catalog bundle script. Exact MD5 match to the filename in the original page.",
+      "linkedFrom": "spring/pages/collectibles.html"
+    },
+    {
+      "file": "spring/js/facde7fc56e53e1ef9ee75203bc76bb4.js",
+      "originalFile": "facde7fc56e53e1ef9ee75203bc76bb4-20130529235348.source.js",
+      "originalUrl": "http://jsak.roblox.com/facde7fc56e53e1ef9ee75203bc76bb4.js",
+      "capture": "20130529235348",
+      "archiveUrl": "https://web.archive.org/web/20130529235348id_/http://jsak.roblox.com/facde7fc56e53e1ef9ee75203bc76bb4.js",
+      "role": "Widgets.ItemImage referenced on April 27 and May 7. MD5 matches the script name. The wrapper clips overhanging pixels. A membership badge shifts the Limited badge to left 34px for small cards and 46px for large cards. Sale takes precedence over New. Later archive date for the exact file identified by the Spring-era page.",
+      "linkedFrom": "spring/pages/collectibles.html"
+    },
+    {
+      "file": "spring/js/fb9cb43a34372a004b06425a1c69c9c4.js",
+      "originalFile": "fb9cb43a34372a004b06425a1c69c9c4-20210602125120.source.js",
+      "originalUrl": "http://jsak.roblox.com/fb9cb43a34372a004b06425a1c69c9c4.js",
+      "capture": "20210602125120",
+      "archiveUrl": "https://web.archive.org/web/20210602125120id_/http://jsak.roblox.com/fb9cb43a34372a004b06425a1c69c9c4.js",
+      "role": "Resources.Messages script. Exact MD5 match to the filename in the original page. Later archive date for the exact file identified by the Spring-era page.",
+      "linkedFrom": "spring/pages/collectibles.html"
+    },
+    {
+      "file": "spring/media/buy-builders-club.jpg",
+      "originalFile": "1cf7373e1e099f9b3ca979f9fbceee14.jpg",
+      "originalUrl": "https://s3.amazonaws.com/images.roblox.com/1cf7373e1e099f9b3ca979f9fbceee14.jpg",
+      "capture": "20130226185107",
+      "archiveUrl": "https://web.archive.org/web/20130226185107id_/https://s3.amazonaws.com/images.roblox.com/1cf7373e1e099f9b3ca979f9fbceee14.jpg",
+      "role": "Fixed 728 x 90 Get More with Builders Club artwork in #AdvertisingLeaderboard, with an 11px bottom margin. Served on the February 22, 2013 guest page and both 2013 signed-in membership captures. MD5 matches the asset URL.",
+      "linkedFrom": "spring/pages/builders-club.html"
+    },
+    {
+      "file": "spring/pages/badges-may.html",
+      "originalFile": "badges-may-20130520134754.source.html",
+      "originalUrl": "http://www.roblox.com:80/Badges.aspx",
+      "capture": "20130520134754",
+      "archiveUrl": "https://web.archive.org/web/20130520134754id_/http://www.roblox.com:80/Badges.aspx",
+      "role": "May 20 public badges page."
+    },
+    {
+      "file": "spring/pages/buy-robux-feb.html",
+      "originalFile": "buy-robux-feb-20130226213031.source.html",
+      "originalUrl": "http://www.roblox.com/Upgrades/Robux.aspx",
+      "capture": "20130226213031",
+      "archiveUrl": "https://web.archive.org/web/20130226213031id_/http://www.roblox.com/Upgrades/Robux.aspx",
+      "role": "February 26 public Buy ROBUX, compact HeaderOuter variant."
+    },
+    {
+      "file": "spring/pages/catalog-dominus.html",
+      "originalFile": "catalog-dominus-20130409001228.source.html",
+      "originalUrl": "http://www.roblox.com:80/catalog/browse.aspx?Keyword=Dominus&SortType=0&SortAggregation=3&SortCurrency=0&LegendExpanded=true&Category=1",
+      "capture": "20130409001228",
+      "archiveUrl": "https://web.archive.org/web/20130409001228id_/http://www.roblox.com:80/catalog/browse.aspx?Keyword=Dominus&SortType=0&SortAggregation=3&SortCurrency=0&LegendExpanded=true&Category=1",
+      "role": "April 9 public Catalog Browse, all categories, Dominus keyword."
+    },
+    {
+      "file": "spring/pages/catalog-featured-page9.html",
+      "originalFile": "catalog-featured-page9-20130523024620.source.html",
+      "originalUrl": "http://www.roblox.com:80/catalog/browse.aspx?CurrencyType=0&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&PageNumber=9&IncludeNotForSale=false&LegendExpanded=true&Category=0",
+      "capture": "20130523024620",
+      "archiveUrl": "https://web.archive.org/web/20130523024620id_/http://www.roblox.com:80/catalog/browse.aspx?CurrencyType=0&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&PageNumber=9&IncludeNotForSale=false&LegendExpanded=true&Category=0",
+      "role": "May 23 public Catalog Browse, featured, page 9."
+    },
+    {
+      "file": "spring/pages/catalog-models.html",
+      "originalFile": "catalog-models-20130523022018.source.html",
+      "originalUrl": "http://www.roblox.com:80/catalog/browse.aspx?Keyword=&SortType=0&SortAggregation=3&SortCurrency=0&LegendExpanded=true&Category=6",
+      "capture": "20130523022018",
+      "archiveUrl": "https://web.archive.org/web/20130523022018id_/http://www.roblox.com:80/catalog/browse.aspx?Keyword=&SortType=0&SortAggregation=3&SortCurrency=0&LegendExpanded=true&Category=6",
+      "role": "May 23 Catalog Browse, category 6 (Models). Includes the filter panel for free items."
+    },
+    {
+      "file": "spring/pages/collectibles-page7.html",
+      "originalFile": "collectibles-page7-20130417042740.source.html",
+      "originalUrl": "http://www.roblox.com:80/catalog/browse.aspx?Subcategory=2&CurrencyType=0&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&PageNumber=7&LegendExpanded=true&Category=2",
+      "capture": "20130417042740",
+      "archiveUrl": "https://web.archive.org/web/20130417042740id_/http://www.roblox.com:80/catalog/browse.aspx?Subcategory=2&CurrencyType=0&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&PageNumber=7&LegendExpanded=true&Category=2",
+      "role": "April 17 public Catalog Browse, category 2 and subcategory 2, page 7."
+    },
+    {
+      "file": "spring/pages/collectibles.html",
+      "originalFile": "collectibles-20130507054344.source.html",
+      "originalUrl": "http://www.roblox.com:80/catalog/browse.aspx?Keyword=&SortType=0&SortAggregation=3&SortCurrency=0&LegendExpanded=true&Category=2",
+      "capture": "20130507054344",
+      "archiveUrl": "https://web.archive.org/web/20130507054344id_/http://www.roblox.com:80/catalog/browse.aspx?Keyword=&SortType=0&SortAggregation=3&SortCurrency=0&LegendExpanded=true&Category=2",
+      "role": "May 7 Catalog Browse, category 2 (Collectibles). Contains 42 item rows, expanded legend and a direct reference to the item-image script. The badges themselves are inserted after the initial page load."
+    },
+    {
+      "file": "spring/pages/contest-25-leaders.html",
+      "originalFile": "contest-25-leaders-20130407113041.source.html",
+      "originalUrl": "http://www.roblox.com/contests/leaders.aspx?id=25&zone=1",
+      "capture": "20130407113041",
+      "archiveUrl": "https://web.archive.org/web/20130407113041id_/http://www.roblox.com/contests/leaders.aspx?id=25&zone=1",
+      "role": "April 7 direct link to the 2010 Honor the ROBLOX Interns leaderboard (ID 25). The original ASP.NET response includes nested full documents. The May History page links contests 27 through 51."
+    },
+    {
+      "file": "spring/pages/forum-may.html",
+      "originalFile": "forum-may-20130520080027.source.html",
+      "originalUrl": "http://www.roblox.com/Forum/",
+      "capture": "20130520080027",
+      "archiveUrl": "https://web.archive.org/web/20130520080027id_/http://www.roblox.com/Forum/",
+      "role": "May 20 public forum list, near the end of the Spring target window."
+    },
+    {
+      "file": "spring/pages/friends-redesign-paged.html",
+      "originalFile": "friends-redesign-paged-20130518062334.source.html",
+      "originalUrl": "http://www.roblox.com:80/Friends.aspx?UserID=13645",
+      "capture": "20130518062334",
+      "archiveUrl": "https://web.archive.org/web/20130518062334id_/http://www.roblox.com:80/Friends.aspx?UserID=13645",
+      "role": "May 18 public Friends.aspx, signed-out visitor, BannerRedesign. Confirms a seven-column view of 35 members."
+    },
+    {
+      "file": "spring/pages/friends-redesign.html",
+      "originalFile": "friends-redesign-20130522233824.source.html",
+      "originalUrl": "http://www.roblox.com/Friends.aspx?UserID=11761714",
+      "capture": "20130522233824",
+      "archiveUrl": "https://web.archive.org/web/20130522233824id_/http://www.roblox.com/Friends.aspx?UserID=11761714",
+      "role": "May 22 public Friends.aspx, signed-out visitor, BannerRedesign. A Friends tab and 35 members on this page."
+    },
+    {
+      "file": "spring/pages/groups-keyword-spaces.html",
+      "originalFile": "groups-keyword-spaces-20130519235822.source.html",
+      "originalUrl": "http://www.roblox.com/Groups/Search.aspx?sort=Member+Count&filter=All&val=Black%20Bear%20Empire",
+      "capture": "20130519235822",
+      "archiveUrl": "https://web.archive.org/web/20130519235822id_/http://www.roblox.com/Groups/Search.aspx?sort=Member+Count&filter=All&val=Black%20Bear%20Empire",
+      "role": "May 19 Groups/Search.aspx, multiword query, member count and all results."
+    },
+    {
+      "file": "spring/pages/groups-keyword.html",
+      "originalFile": "groups-keyword-20130521160358.source.html",
+      "originalUrl": "http://www.roblox.com:80/Groups/Search.aspx?val=wij&sort=Member+Count&filter=All",
+      "capture": "20130521160358",
+      "archiveUrl": "https://web.archive.org/web/20130521160358id_/http://www.roblox.com:80/Groups/Search.aspx?val=wij&sort=Member+Count&filter=All",
+      "role": "May 21 Groups/Search.aspx. Ten data rows plus a separate column header. Sorted by member count, all results."
+    },
+    {
+      "file": "spring/pages/missing-item-may.html",
+      "originalFile": "missing-item-may-20130523223118.source.html",
+      "originalUrl": "http://www.roblox.com/Error/DoesntExist.aspx",
+      "capture": "20130523223118",
+      "archiveUrl": "https://web.archive.org/web/20130523223118id_/http://www.roblox.com/Error/DoesntExist.aspx",
+      "role": "May 23 missing-item visitor view. The h2 is 16px bold uppercase under the linked main-11.css. In the January capture the identical markup used 12px regular mixed case with main-7.css."
+    },
+    {
+      "file": "spring/pages/parents-bc.html",
+      "originalFile": "parents-bc-20130226191806.source.html",
+      "originalUrl": "http://www.roblox.com/Parents/BuildersClub.aspx",
+      "capture": "20130226191806",
+      "archiveUrl": "https://web.archive.org/web/20130226191806id_/http://www.roblox.com/Parents/BuildersClub.aspx",
+      "role": "February 26 public Parents overview of Builders Club."
+    },
+    {
+      "file": "spring/pages/parents-faq.html",
+      "originalFile": "parents-faq-20130226191757.source.html",
+      "originalUrl": "http://www.roblox.com/Parents/FAQs.aspx",
+      "capture": "20130226191757",
+      "archiveUrl": "https://web.archive.org/web/20130226191757id_/http://www.roblox.com/Parents/FAQs.aspx",
+      "role": "February 26 public Parents FAQ with nine questions."
+    },
+    {
+      "file": "spring/pages/parents-learning.html",
+      "originalFile": "parents-learning-20130418115443.source.html",
+      "originalUrl": "http://www.roblox.com:80/Parents/ROBLOXAndLearning.aspx",
+      "capture": "20130418115443",
+      "archiveUrl": "https://web.archive.org/web/20130418115443id_/http://www.roblox.com:80/Parents/ROBLOXAndLearning.aspx",
+      "role": "April 18 public ROBLOX and Learning article, both video links and back link."
+    },
+    {
+      "file": "spring/pages/parents-safe.html",
+      "originalFile": "parents-safe-20130520075626.source.html",
+      "originalUrl": "http://www.roblox.com:80/Parents/KeepingKidsSafe.aspx",
+      "capture": "20130520075626",
+      "archiveUrl": "https://web.archive.org/web/20130520075626id_/http://www.roblox.com:80/Parents/KeepingKidsSafe.aspx",
+      "role": "May 20 public Keeping Kids Safe article with five sections."
+    },
+    {
+      "file": "spring/pages/parents-testimonials.html",
+      "originalFile": "parents-testimonials-20130520052824.source.html",
+      "originalUrl": "http://www.roblox.com:80/Parents/WhatParentsAreSaying.aspx",
+      "capture": "20130520052824",
+      "archiveUrl": "https://web.archive.org/web/20130520052824id_/http://www.roblox.com:80/Parents/WhatParentsAreSaying.aspx",
+      "role": "May 20 public Parents testimonials, with tabs for 19 parent entries and 47 kid entries."
+    },
+    {
+      "file": "spring/pages/people-multiword.html",
+      "originalFile": "people-multiword-20130204010908.source.html",
+      "originalUrl": "http://www.roblox.com/Browse.aspx?name=Knights%20Of%20Redcliffe",
+      "capture": "20130204010908",
+      "archiveUrl": "https://web.archive.org/web/20130204010908id_/http://www.roblox.com/Browse.aspx?name=Knights%20Of%20Redcliffe",
+      "role": "February 4 multiword Browse.aspx results. Earlier header generation."
+    },
+    {
+      "file": "spring/pages/people-nl.html",
+      "originalFile": "people-nl-20130518023045.source.html",
+      "originalUrl": "http://www.roblox.com:80/Browse.aspx?nl=true",
+      "capture": "20130518023045",
+      "archiveUrl": "https://web.archive.org/web/20130518023045id_/http://www.roblox.com:80/Browse.aspx?nl=true",
+      "role": "May 18 public Browse.aspx with nl=true."
+    },
+    {
+      "file": "spring/pages/people-search-april.html",
+      "originalFile": "people-search-april-20130427013626.source.html",
+      "originalUrl": "http://www.roblox.com/Browse.aspx?name=TallCoolGuy98",
+      "capture": "20130427013626",
+      "archiveUrl": "https://web.archive.org/web/20130427013626id_/http://www.roblox.com/Browse.aspx?name=TallCoolGuy98",
+      "role": "April 27 public Browse.aspx search with nine results."
+    },
+    {
+      "file": "spring/pages/people-search.html",
+      "originalFile": "people-search-20130513122204.source.html",
+      "originalUrl": "http://www.roblox.com/Browse.aspx?name=TheLastTheUltimate",
+      "capture": "20130513122204",
+      "archiveUrl": "https://web.archive.org/web/20130513122204id_/http://www.roblox.com/Browse.aspx?name=TheLastTheUltimate",
+      "role": "May 13 public Browse.aspx search with ten data rows and a pager. Results include matches in profile text as well as names."
+    },
+    {
+      "file": "spring/pages/sets-public-711413.html",
+      "originalFile": "sets-public-711413-20130521171631.source.html",
+      "originalUrl": "http://www.roblox.com:80/My/Sets.aspx?id=711413",
+      "capture": "20130521171631",
+      "archiveUrl": "https://web.archive.org/web/20130521171631id_/http://www.roblox.com:80/My/Sets.aspx?id=711413",
+      "role": "Guest My/Sets.aspx for set 711413. Includes set, paging, editing and unsubscribing templates. Authenticated visibility is unverified by this source."
+    },
+    {
+      "file": "spring/pages/sets-public.html",
+      "originalFile": "sets-public-20130517155106.source.html",
+      "originalUrl": "http://www.roblox.com:80/My/Sets.aspx?id=3",
+      "capture": "20130517155106",
+      "archiveUrl": "https://web.archive.org/web/20130517155106id_/http://www.roblox.com:80/My/Sets.aspx?id=3",
+      "role": "Guest My/Sets.aspx for set 3. Server markup includes client-side templates, tab visibility is controlled by the page scripts."
+    },
+    {
+      "file": "spring/pages/sets-recently-updated.html",
+      "originalFile": "sets-recently-updated-20130406160724.source.html",
+      "originalUrl": "http://www.roblox.com/Catalog/Lists.aspx?m=RecentlyUpdated&c=9&t=AllTime&d=All&q=Star+Wars&p=13&mn=-9223372036854775808&mx=9223372036854775807",
+      "capture": "20130406160724",
+      "archiveUrl": "https://web.archive.org/web/20130406160724id_/http://www.roblox.com/Catalog/Lists.aspx?m=RecentlyUpdated&c=9&t=AllTime&d=All&q=Star+Wars&p=13&mn=-9223372036854775808&mx=9223372036854775807",
+      "role": "April 6 public Catalog/Lists.aspx response for RecentlyUpdated in category 9 with search filters and paging."
+    },
+    {
+      "file": "spring/pages/sets-search-april.html",
+      "originalFile": "sets-search-april-20130415025439.source.html",
+      "originalUrl": "http://www.roblox.com:80/Catalog/Lists.aspx?m=AssetSets&c=9&t=AllTime&d=All&q=&p=2&mn=-9223372036854775808&mx=9223372036854775807",
+      "capture": "20130415025439",
+      "archiveUrl": "https://web.archive.org/web/20130415025439id_/http://www.roblox.com:80/Catalog/Lists.aspx?m=AssetSets&c=9&t=AllTime&d=All&q=&p=2&mn=-9223372036854775808&mx=9223372036854775807",
+      "role": "April public AssetSets results showing the same paging, 20 cards and search options."
+    },
+    {
+      "file": "spring/pages/sets-search.html",
+      "originalFile": "sets-search-20130503235621.source.html",
+      "originalUrl": "http://www.roblox.com:80/catalog/Lists.aspx?m=AssetSets&c=9&t=AllTime&d=All&q=&p=2&mn=-9223372036854775808&mx=9223372036854775807",
+      "capture": "20130503235621",
+      "archiveUrl": "https://web.archive.org/web/20130503235621id_/http://www.roblox.com:80/catalog/Lists.aspx?m=AssetSets&c=9&t=AllTime&d=All&q=&p=2&mn=-9223372036854775808&mx=9223372036854775807",
+      "role": "Public AssetSets search with an empty query, page 2. Twenty cards, browse menu and top and bottom pagers. Catalog/Lists.aspx is unrelated to sets-browse.html."
+    },
+    {
+      "file": "spring/pages/sets-top-favorites.html",
+      "originalFile": "sets-top-favorites-20130523015816.source.html",
+      "originalUrl": "http://www.roblox.com:80/Catalog/Lists.aspx?m=TopFavorites&c=9&t=AllTime&d=All&q=",
+      "capture": "20130523015816",
+      "archiveUrl": "https://web.archive.org/web/20130523015816id_/http://www.roblox.com:80/Catalog/Lists.aspx?m=TopFavorites&c=9&t=AllTime&d=All&q=",
+      "role": "May 23 public Catalog/Lists.aspx response for TopFavorites in category 9."
     }
   ],
   "notes": {
@@ -15361,6 +15914,12 @@
     "spring/help/scope": "The Help home, article and stylesheet captures show Zendesk content. Later captures at the same URL and pages for other help generations are identified by date.",
     "spring/corp/jobs": "The original jobs-engineers.html is a single Senior 3D Physics Engineer posting. The engineering category listing is jobs-engineering.html. These refer to historical openings.",
     "spring/configure/mega-icon": "The August 2011 Introducing MEGA Places article and the Player Limit diagram in spring/blog show the red stadium graphic also visible in spring/miikart/shots/place-access-max-players.png. The diagram is an earlier donor for the artwork. It does not establish the Spring 2013 server limits or eligibility rules.",
-    "spring/verified-screenshots/timing": "The August 9 and December 1, 2013 video dates are publication dates. frameWindowSeconds and videoSeekUrl describe nearby scenes in the source videos. The original archive stills do not identify an exact playback time. Frame-exact offsets and recording dates are unverified."
+    "spring/verified-screenshots/timing": "The August 9 and December 1, 2013 video dates are publication dates. frameWindowSeconds and videoSeekUrl describe nearby scenes in the source videos. The original archive stills do not identify an exact playback time. Frame-exact offsets and recording dates are unverified.",
+    "spring/pages/sets": "The My Sets documents contain controls rendered by the client, including mutually exclusive states. The HTML alone does not establish that a set was missing. The linked Sets script is spring/js/42df5c63c7af0ee4cd2a3392728c3160.js. Catalog/Lists.aspx served the public search.",
+    "spring/pages/overlays": "The April 27 catalog and May 7 Collectibles captures name the same Widgets.ItemImage script, spring/js/facde7fc56e53e1ef9ee75203bc76bb4.js. The script requests /thumbs/itemimage.ashx and inserts image layers within a clipped box. The empty image placeholders in the served HTML do not imply that no badges were shown.",
+    "spring/pages/parents": "The archive preserves the original ROBLOX site texts for historical research. Membership, policy, safety and billing information in these captures describes the original service at the time, not Rewind.",
+    "duplicates/spring/css/contest-25-leaders-reset.css": "{\"file\":\"../2014/download/styles/reset.css\",\"originalUrl\":\"http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=reset___90041b2af2fb6b9b7864ee66001ba812_m.css\",\"capture\":\"20130407113042\",\"archiveUrl\":\"https://web.archive.org/web/20130407113042id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=reset___90041b2af2fb6b9b7864ee66001ba812_m.css\",\"role\":\"Linked stylesheet.\",\"linkedFrom\":\"spring/pages/contest-25-leaders.html\"}",
+    "duplicates/spring/js/e8b579b8e31f8e7722a5d10900191fe7.js": "{\"file\":\"../2014/catalog/Widgets.HierarchicalDropdown.june.js\",\"originalUrl\":\"http://jsak.roblox.com/e8b579b8e31f8e7722a5d10900191fe7.js\",\"capture\":\"20130624164000\",\"archiveUrl\":\"https://web.archive.org/web/20130624164000id_/http://jsak.roblox.com/e8b579b8e31f8e7722a5d10900191fe7.js\",\"role\":\"Widgets.HierarchicalDropdown script. Exact MD5 match to the filename in the original page. Later archive date for the exact file identified by the Spring-era page.\",\"linkedFrom\":\"spring/pages/collectibles.html\"}",
+    "duplicates/spring/media/comment-arrow.png": "{\"file\":\"../2014/blog/media/b51c5fa66036e8b219d7.png\",\"originalUrl\":\"http://www.roblox.com/images/comment-arrow.png\",\"capture\":\"20130501082906\",\"archiveUrl\":\"https://web.archive.org/web/20130501082906id_/http://www.roblox.com/images/comment-arrow.png\",\"role\":\"Original bubble tail for the May 20 parent and child testimonials. Referenced by main-14.css.\",\"linkedFrom\":\"spring/css/main-14.css\"}"
   }
 }

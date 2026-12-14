@@ -7633,6 +7633,25 @@
       "capture": "20140620234856",
       "archiveUrl": "https://web.archive.org/web/20140620234856id_/http://images.rbxcdn.com/88147fb5553dfd06361f68aa0ef64fb5",
       "role": "More menu event graphic on the June 20, 2014 frame."
+    },
+    {
+      "file": "corp/captures/events-tours.html",
+      "originalFile": "corp/captures/events-tours-20141129143853.source.html",
+      "originalUrl": "http://corp.roblox.com/events-tours",
+      "capture": "20141129143853",
+      "archiveUrl": "https://web.archive.org/web/20141129143853id_/http://corp.roblox.com/events-tours",
+      "role": "November 29, 2014 donor. Exact Maker Faires tab linked by the June blog moved-page notice. WordPress corporate frame is a later generation.",
+      "servedPath": "/events-tours"
+    },
+    {
+      "file": "corp/media/USA-Science-Fest-Group-Shot-wide.jpg",
+      "originalFile": "USA-Science-Fest-Group-Shot-wide.jpg",
+      "originalUrl": "http://corp.roblox.com/wp-content/uploads/2014/05/USA-Science-Fest-Group-Shot-wide.jpg",
+      "capture": "20141204015247",
+      "archiveUrl": "https://web.archive.org/web/20141204015247id_/http://corp.roblox.com/wp-content/uploads/2014/05/USA-Science-Fest-Group-Shot-wide.jpg",
+      "role": "Exact captured media URL from the 2014 Maker Faires tab.",
+      "linkedFrom": "corp/captures/events-tours.html",
+      "servedPath": "/2014/hosts/media/USA-Science-Fest-Group-Shot-wide.jpg"
     }
   ],
   "notes": {
@@ -8505,6 +8524,7 @@
     "duplicates/catalog/public-style-main.source.css": "{\"file\":\"game-detail/september/style-0.css\",\"capture\":\"20141201045626\",\"originalUrl\":\"http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___ccb0870e5c356f13245dc096ba3df9ae_m.css\",\"archiveUrl\":\"https://web.archive.org/web/20141201045626id_/http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___ccb0870e5c356f13245dc096ba3df9ae_m.css\"}",
     "duplicates/develop/2014M-add-gear/game-192800-june-2014.source.html": "{\"file\":\"frame/june/place-192800.html\",\"originalUrl\":\"http://web.roblox.com/PlaceItem.aspx?seoname=Work-at-a-Pizza-Place&id=192800\",\"role\":\"Add Gear to Game: a June 2014 signed-in game page's Store gear section and the October 2012 announcement, with the February 2015 sources already preserved elsewhere\"}",
     "duplicates/settings/2014M/account-page.source.css": "{\"file\":\"frame/june/page-account.css\",\"role\":\"Account-page stylesheet linked by the June 2014 account page (AccountPage.css content)\"}",
-    "frame/holidays/scope": "Samples near Halloween, Thanksgiving and Christmas. Each page links the ordinary site and page bundles. No separate /CSS/Themes/ holiday stylesheet appears in these captures. The samples establish only the recorded page states."
+    "frame/holidays/scope": "Samples near Halloween, Thanksgiving and Christmas. Each page links the ordinary site and page bundles. No separate /CSS/Themes/ holiday stylesheet appears in these captures. The samples establish only the recorded page states.",
+    "duplicates/corp/media/roblox-faire.jpg": "{\"file\":\"../2015/corp/media/67da67e97a5293391fe0.jpg\",\"originalUrl\":\"http://corp.roblox.com/wp-content/uploads/2014/05/roblox-faire.jpg\",\"capture\":\"20141204003517\",\"archiveUrl\":\"https://web.archive.org/web/20141204003517id_/http://corp.roblox.com/wp-content/uploads/2014/05/roblox-faire.jpg\",\"role\":\"Exact captured media URL from the 2014 Maker Faires tab.\",\"linkedFrom\":\"corp/captures/events-tours.html\",\"servedPath\":\"/2014/hosts/media/roblox-faire.jpg\"}"
   }
 }

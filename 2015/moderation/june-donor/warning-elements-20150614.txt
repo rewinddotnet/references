@@ -1,0 +1,10 @@
+<link rel='stylesheet' href='http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___3cf17678f5d36ad2b9b72dd3439177be_m.css' />
+<div id="Body" class="simple-body">
+<div style="border: solid 1px #000; margin: 100px auto; padding: 30px; width: 500px;">
+<h2 style="text-align: center;">Warning</h2>
+<p>Reviewed: <span style="font-weight: bold">6/14/2015 3:23:01 PM</span></p>
+<div style="background-color: #fff; border: solid 1px #000; margin-bottom: 5px; padding: 10px; width: 478px">
+<div id="ctl00_cphRoblox_PanelReopen">
+<p style="text-align: center;"><input type="checkbox" id="AgreeCheckBox" onclick="EnableButton()">I Agree</p>
+<input type="submit" name="ctl00$cphRoblox$ButtonAgree" value="Reactivate My Account" id="ctl00_cphRoblox_ButtonAgree" disabled="disabled" class="translate">
+<input type="submit" name="ctl00$cphRoblox$LogoutButton" value="Logout" id="ctl00_cphRoblox_LogoutButton" class="translate">

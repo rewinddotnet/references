@@ -19421,6 +19421,63 @@
       "width": 345,
       "height": 26,
       "sha256": "3a1c21652d34ca407eca51de652b63b60a90302d72f80f9d5a44c3fede6c3787"
+    },
+    {
+      "file": "moderation/june-donor/warning-elements-20150614.txt",
+      "originalFile": "JuneWarningPage-c4b717c02d5728c7.html",
+      "originalUrl": "https://archive.miikart.co/2015/2015.html_Files/JuneWarningPage-c4b717c02d5728c7.html",
+      "sourceUrl": "https://archive.miikart.co/2015/2015.html#chatlog__message-container-1482084093029126237",
+      "sourceSha256": "20c664116700809bda6b0304a1254aa0d5779a111f60873309d5d4a70d3bbf08",
+      "sourceBytes": 33921,
+      "reviewedDate": "2015-06-14",
+      "evidenceKind": "HTML excerpt",
+      "extraction": "Original byte ranges in order, separated by one LF per excerpt. Offsets start at zero and exclude the ending position.",
+      "byteRanges": [
+        [
+          1080,
+          1207
+        ],
+        [
+          23178,
+          23213
+        ],
+        [
+          23239,
+          23325
+        ],
+        [
+          23335,
+          23379
+        ],
+        [
+          23612,
+          23688
+        ],
+        [
+          23976,
+          24085
+        ],
+        [
+          26739,
+          26777
+        ],
+        [
+          27006,
+          27115
+        ],
+        [
+          27178,
+          27335
+        ],
+        [
+          27428,
+          27552
+        ]
+      ],
+      "viewer": "Member viewing a warning with reactivation available.",
+      "role": "The warning uses #Body.simple-body, a 500px content width, 30px padding, 1px border and 100px vertical margins. The inner box specifies 478px content width and 10px padding. The agreement checkbox, initially disabled Reactivate My Account button and separate Logout submit are preserved. Its exact main stylesheet URL is archived in 2015/badges/mid/detail-main.css.",
+      "limits": "Later donor. June 14, 2015 is the displayed Reviewed date, not a verified save date. Excludes account and action details, page state and scripts. Only the selected original elements survive in this excerpt. The archived late-2012 NotApproved HTML also specifies the outer dimensions. Neither date alone establishes the exact CSS in intervening months.",
+      "sha256": "2bbf953fa540b3e2884b1ec2e91820f9d7a6ae8878be190f503c2130ff1d1f41"
     }
   ],
   "notes": {

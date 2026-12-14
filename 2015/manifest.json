@@ -1186,7 +1186,19 @@
       "file": "authenticated/reset-password-request-2015-11.html",
       "originalFile": "authenticated/2015-11-Login-ResetPasswordRequest.aspx.html",
       "capture": "20150228155555",
-      "originalUrl": "https://www.roblox.com/Login/ResetPasswordRequest.aspx"
+      "originalUrl": "https://www.roblox.com/Login/ResetPasswordRequest.aspx",
+      "archiveUrl": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2015-11/segments/1424936461995.64/warc/CC-MAIN-20150226074101-00204-ip-10-28-5-156.ec2.internal.warc.gz",
+      "archiveDigest": "XNDC43XJHSR44NRZKY265URJGAN6G2QB",
+      "sha256": "a1306429acc992aca3c1be0836f3fe203122bc9a2db8503e85f6e5a388f08bd5",
+      "recordDate": "2015-02-28T15:55:55Z",
+      "warcRecordId": "urn:uuid:6c1aa21c-9756-4cf5-a808-25e075970ab8",
+      "warcOffset": 956053311,
+      "warcLength": 9103,
+      "warcSha256": "ebaececec7dfad25d7416bd5366b6a616ed58367a6dcbb6dc7ed3fbb99c878d8",
+      "archiveCollection": "CC-MAIN-2015-11",
+      "method": "Gzip member read at the recorded byte offset and length in the public Common Crawl WARC. The HTTP response body matches the WARC payload digest and crawl index SHA-1.",
+      "role": "The February 28 request page offers a password reset and a username reminder. The 2015-11 suffix in its filename is the Common Crawl collection identifier.",
+      "limits": "This capture does not show the destination reached by clicking a link sent to a mailbox."
     },
     {
       "file": "authenticated/reset-password.css",
@@ -10889,7 +10901,76 @@
       "role": "The February 23 Parents page includes a dedicated Builders Club tab, membership questions, upgrade and conversion information.",
       "sha256": "156f97115632559e07caca2d7377f09d9e6a43f863036eccdc3de4ff8ce8d30f",
       "fragment": "#tab-1401985846843-2-9",
-      "limits": "This tab is part of the Parents page. Earlier captures under /parents/builders-club show a standalone document."
+      "limits": "Common Crawl preserved identical January 28 and 31 documents. The December 19 and 22 document has the preceding copyright year.",
+      "archiveDigest": "GGCXBBR4S77LU4AVBGB3XAXA6LH6FJFP",
+      "matchingCaptures": [
+        {
+          "capture": "20150128160823",
+          "originalUrl": "http://corp.roblox.com/parents",
+          "archiveUrl": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2015-06/segments/1422121983086.76/warc/CC-MAIN-20150124175303-00063-ip-10-180-212-252.ec2.internal.warc.gz",
+          "archiveDigest": "GGCXBBR4S77LU4AVBGB3XAXA6LH6FJFP",
+          "recordDate": "2015-01-28T16:08:23Z",
+          "warcRecordId": "urn:uuid:fbbac21d-951d-4dd4-ac37-c850fdeebfbc",
+          "warcOffset": 79443209,
+          "warcLength": 18276,
+          "warcSha256": "cd0dcb2cb2ac904cc26af9e0e04a93487354119419b6f184113291c4cce89bde",
+          "archiveCollection": "CC-MAIN-2015-06"
+        },
+        {
+          "capture": "20150131210442",
+          "originalUrl": "http://corp.roblox.com/parents",
+          "archiveUrl": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2015-06/segments/1422115865430.52/warc/CC-MAIN-20150124161105-00063-ip-10-180-212-252.ec2.internal.warc.gz",
+          "archiveDigest": "GGCXBBR4S77LU4AVBGB3XAXA6LH6FJFP",
+          "recordDate": "2015-01-31T21:04:42Z",
+          "warcRecordId": "urn:uuid:1ebf46c0-f04c-40c3-8dea-dd22233131d2",
+          "warcOffset": 76964872,
+          "warcLength": 18284,
+          "warcSha256": "e8082baef58484978af5e295b1698cf674210a6beba9eaf9bbae45c3cc8eb8b1",
+          "archiveCollection": "CC-MAIN-2015-06"
+        },
+        {
+          "capture": "20150206042805",
+          "originalUrl": "http://corp.roblox.com:80/parents",
+          "archiveDigest": "GGCXBBR4S77LU4AVBGB3XAXA6LH6FJFP",
+          "archiveUrl": "https://web.archive.org/web/20150206042805id_/http://corp.roblox.com:80/parents"
+        },
+        {
+          "capture": "20150207072829",
+          "originalUrl": "http://corp.roblox.com:80/parents",
+          "archiveDigest": "GGCXBBR4S77LU4AVBGB3XAXA6LH6FJFP",
+          "archiveUrl": "https://web.archive.org/web/20150207072829id_/http://corp.roblox.com:80/parents"
+        },
+        {
+          "capture": "20150213031728",
+          "originalUrl": "http://corp.roblox.com:80/parents",
+          "archiveDigest": "GGCXBBR4S77LU4AVBGB3XAXA6LH6FJFP",
+          "archiveUrl": "https://web.archive.org/web/20150213031728id_/http://corp.roblox.com:80/parents"
+        },
+        {
+          "capture": "20150217013038",
+          "originalUrl": "http://corp.roblox.com:80/parents",
+          "archiveDigest": "GGCXBBR4S77LU4AVBGB3XAXA6LH6FJFP",
+          "archiveUrl": "https://web.archive.org/web/20150217013038id_/http://corp.roblox.com:80/parents"
+        },
+        {
+          "capture": "20150224202228",
+          "originalUrl": "http://corp.roblox.com:80/parents",
+          "archiveDigest": "GGCXBBR4S77LU4AVBGB3XAXA6LH6FJFP",
+          "archiveUrl": "https://web.archive.org/web/20150224202228id_/http://corp.roblox.com:80/parents"
+        },
+        {
+          "capture": "20150226081820",
+          "originalUrl": "http://corp.roblox.com:80/parents",
+          "archiveDigest": "GGCXBBR4S77LU4AVBGB3XAXA6LH6FJFP",
+          "archiveUrl": "https://web.archive.org/web/20150226081820id_/http://corp.roblox.com:80/parents"
+        },
+        {
+          "capture": "20150228014357",
+          "originalUrl": "http://corp.roblox.com:80/parents",
+          "archiveDigest": "GGCXBBR4S77LU4AVBGB3XAXA6LH6FJFP",
+          "archiveUrl": "https://web.archive.org/web/20150228014357id_/http://corp.roblox.com:80/parents"
+        }
+      ]
     },
     {
       "file": "site-pages/pages/captures/press.html",
@@ -20075,6 +20156,39 @@
       "width": 693,
       "height": 24,
       "sha256": "2354f419543c2a577d692f42d68975ef44eca5a6ed8e844fcad2fe66057684d4"
+    },
+    {
+      "file": "site-pages/winter/parents-20141219.html",
+      "originalFile": "parents",
+      "capture": "20141219232935",
+      "originalUrl": "http://corp.roblox.com/parents",
+      "archiveUrl": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2014-52/segments/1418802768982.112/warc/CC-MAIN-20141217075248-00096-ip-10-231-17-201.ec2.internal.warc.gz",
+      "archiveDigest": "I2OMQBXBYZIGLHPXEOR4DGDIKDLXFWJ7",
+      "recordDate": "2014-12-19T23:29:35Z",
+      "warcRecordId": "urn:uuid:d988e7bf-37c9-4adc-b540-073ad0fef119",
+      "warcOffset": 57059989,
+      "warcLength": 18279,
+      "warcSha256": "4f9471024f3bbc90cf0084d8e1af7507cdf02f50e596a64e296d5238c336cf46",
+      "archiveCollection": "CC-MAIN-2014-52",
+      "method": "Gzip member read at the recorded byte offset and length in the public Common Crawl WARC. The HTTP response body matches the WARC payload digest and crawl index SHA-1.",
+      "fragment": "#tab-1401985846843-2-9",
+      "matchingCaptures": [
+        {
+          "capture": "20141222140849",
+          "originalUrl": "http://corp.roblox.com/parents",
+          "archiveUrl": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2014-52/segments/1418802775348.152/warc/CC-MAIN-20141217075255-00096-ip-10-231-17-201.ec2.internal.warc.gz",
+          "archiveDigest": "I2OMQBXBYZIGLHPXEOR4DGDIKDLXFWJ7",
+          "recordDate": "2014-12-22T14:08:49Z",
+          "warcRecordId": "urn:uuid:9ea5f50f-ae06-4e86-a3b2-7d6cd12bf366",
+          "warcOffset": 59819375,
+          "warcLength": 18277,
+          "warcSha256": "c177a55b9a629a445874c4a8820e52ca54c26aabc1c02fc8f13cb645b399de28",
+          "archiveCollection": "CC-MAIN-2014-52"
+        }
+      ],
+      "role": "Information for Parents includes the Builders Club tab in both December 19 and December 22 captures. Its questions, text and markup match the January and February document. The only byte difference is the year in the copyright footer.",
+      "limits": "The tab identifier is stable across these captures. The number in the identifier does not establish a rollout date.",
+      "sha256": "835d3784484ae98e02c2febf0877d228be0f190a7eaa6debd4088631bf0f34dc"
     }
   ],
   "notes": {

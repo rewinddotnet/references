@@ -4510,7 +4510,9 @@
       "originalUrl": "https://www.roblox.com/Upgrades/BuildersClubMemberships.aspx",
       "archiveUrl": "https://web.archive.org/web/20140620220918id_/https://www.roblox.com/Upgrades/BuildersClubMemberships.aspx",
       "viewer": "signed out: Wayback's crawler; the banner has #header-login-container (Sign Up, Login), no AlertSpace; #UserDataInfo data-auth=\"false\" data-active-bc=\"false\"",
-      "role": "Builders Club memberships page"
+      "role": "The June membership page links “keep kids safe” to corp.roblox.com/parents/builders-club. The external FAQ is a separate document.",
+      "sha256": "976bed761778519bc54ff13af389993692283502df19556a6dcadccef594d230",
+      "limits": "The URL establishes the target of this link. Its June contents and any intervening redirects are unverified."
     },
     {
       "file": "frame/june/builders-club-faq-corp-20140102.html",
@@ -4519,7 +4521,76 @@
       "originalUrl": "http://corp.roblox.com:80/parents/builders-club",
       "archiveUrl": "https://web.archive.org/web/20140102094827id_/http://corp.roblox.com:80/parents/builders-club",
       "viewer": "signed out: corp.roblox.com has no sign-in",
-      "role": "corp.roblox.com Builders Club FAQ (WordPress theme robloxCorp2012)"
+      "role": "corp.roblox.com Builders Club FAQ (WordPress theme robloxCorp2012)",
+      "sha256": "81a550844f4b7604eeccfef868ea4c71dbdb1d3c4b8c986221280dfb733168ce",
+      "archiveDigest": "74G6HOIE5FPASA6F4OH2G6KYLBII5YZ6",
+      "matchingCaptures": [
+        {
+          "capture": "20131129155040",
+          "originalUrl": "http://corp.roblox.com:80/parents/builders-club",
+          "archiveDigest": "74G6HOIE5FPASA6F4OH2G6KYLBII5YZ6",
+          "archiveUrl": "https://web.archive.org/web/20131129155040id_/http://corp.roblox.com:80/parents/builders-club"
+        }
+      ],
+      "nearbyResponses": [
+        {
+          "capture": "20140423100653",
+          "originalUrl": "http://corp.roblox.com/parents/builders-club",
+          "archiveUrl": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2014-15/segments/1398223202457.0/warc/CC-MAIN-20140423032002-00316-ip-10-147-4-33.ec2.internal.warc.gz",
+          "archiveDigest": "N6UDMGRYIVDOW66UPW5QQVEBEF2YKWYD",
+          "recordDate": "2014-04-23T10:06:53Z",
+          "warcRecordId": "urn:uuid:bdd259f9-82d2-4806-9191-7e9e6ae1258d",
+          "warcOffset": 79293796,
+          "warcLength": 1183,
+          "warcSha256": "75badfe5236d370c8cba42e8152b98e488f8954f88c8e43c32286868aab00a8d",
+          "archiveCollection": "CC-MAIN-2014-15",
+          "sha256": "a07a3fadd4cb5d316eed908c5c6e8e0538b15ed5a0d3d874d3f4ce2b44405561",
+          "outcome": "Browser requirements page. No membership FAQ in the response."
+        },
+        {
+          "capture": "20140424132046",
+          "originalUrl": "http://corp.roblox.com/parents/builders-club",
+          "archiveUrl": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2014-15/segments/1398223206120.9/warc/CC-MAIN-20140423032006-00316-ip-10-147-4-33.ec2.internal.warc.gz",
+          "archiveDigest": "DO7N2P5TAICBHBGQUPRAOYSYXNISTL6X",
+          "recordDate": "2014-04-24T13:20:46Z",
+          "warcRecordId": "urn:uuid:bf11f5bf-9cda-4b8e-acfe-6bfeae64915e",
+          "warcOffset": 77315684,
+          "warcLength": 1183,
+          "warcSha256": "539c5fc5c56412fa574aa3f49ab26a52b8174e48611352942586baebac8ec095",
+          "archiveCollection": "CC-MAIN-2014-15",
+          "sha256": "5f6f98ebb5aa84afb9544f586fe8399f21e0b41014a7a3ddc086a14dc6902b04",
+          "outcome": "Browser requirements page. No membership FAQ in the response."
+        },
+        {
+          "capture": "20140723113702",
+          "originalUrl": "http://corp.roblox.com/parents/builders-club",
+          "archiveUrl": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2014-23/segments/1405997877869.73/warc/CC-MAIN-20140722025757-00208-ip-10-33-131-23.ec2.internal.warc.gz",
+          "archiveDigest": "FYXN7UVOYQYNCDJNEKJXMXPMNH4V33IZ",
+          "recordDate": "2014-07-23T11:37:02Z",
+          "warcRecordId": "urn:uuid:b92ef58b-8f1e-437d-93b1-2f24bcc35dc0",
+          "warcOffset": 39512656,
+          "warcLength": 1237,
+          "warcSha256": "43542a9b940d248cc43c3122d88f9640c9777d2ebddff4e455c2328fec6d7cc5",
+          "archiveCollection": "CC-MAIN-2014-23",
+          "sha256": "67e62f7ef41d1ba4f941963c313e5fd5306bf328ce4ad90cf1c0aa3424fe5251",
+          "outcome": "Browser requirements page. No membership FAQ in the response."
+        },
+        {
+          "capture": "20140728203136",
+          "originalUrl": "http://corp.roblox.com/parents/builders-club",
+          "archiveUrl": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2014-23/segments/1406510261958.8/warc/CC-MAIN-20140728011741-00201-ip-10-146-231-18.ec2.internal.warc.gz",
+          "archiveDigest": "3OG32CETQ3ZZS6FU6ZBGSLEKR2ICVOWJ",
+          "recordDate": "2014-07-28T20:31:36Z",
+          "warcRecordId": "urn:uuid:65078266-e6b9-4d1a-94d7-dbf1b686c783",
+          "warcOffset": 64055463,
+          "warcLength": 1234,
+          "warcSha256": "0807a59ad03ce3eee57982a420c902bdf2de57508a3f49cc1108d9fcb66b0be4",
+          "archiveCollection": "CC-MAIN-2014-23",
+          "sha256": "fbbd90b57054296f10c08265642386ebebda81059bcc37f9008ff3463c4501b3",
+          "outcome": "Browser requirements page. No membership FAQ in the response."
+        }
+      ],
+      "limits": "This January page precedes the June theme. The June 20 membership document still links here. Public responses from April 23 and 24 and July 23 and 28 supply only a JavaScript and cookies notice. The FAQ layout served to visitors in June is unverified."
     },
     {
       "file": "frame/june/buy-robux-20140621.html",
@@ -5534,7 +5605,13 @@
       "role": "Reader (#!/inbox?messageIdx=0): the same four tabs with the Notifications count still shown; back arrow, Archive, Reply; avatar above the bold subject; inset 'name wrote at 12/16/2014 10:05 PM' byline; Report Abuse at right; body.",
       "published": "2014-12-16T20:13:46-08:00",
       "publishedUtc": "2014-12-17T04:13:46Z",
-      "videoDurationSeconds": 109
+      "videoDurationSeconds": 109,
+      "sha256": "28d1c42c73731954d219f18294987aeadaf1fd4f804da5011e95a11e93c369cc",
+      "frameSeconds": 11,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=-2l_f9C0c6g&t=11s",
+      "width": 640,
+      "height": 360,
+      "limits": "This December 16 recording belongs to the Winter target. The file is grouped under the calendar year. The time comes from the preserved frame name."
     },
     {
       "file": "messages/notification-count/notification-count-5s.png",
@@ -5543,7 +5620,13 @@
       "role": "Inbox selected; Inbox, Sent, Notifications with a count box reading 2, Archive; select-all, Archive, Mark As Read, Mark As Unread; Page 1 of 226 pager; rows with full-body avatars, bold grey senders, subject - preview and dated times, including a ROBLOX 'Friend Request: Accepted' row; leaderboard above and skyscraper beside the list.",
       "published": "2014-12-16T20:13:46-08:00",
       "publishedUtc": "2014-12-17T04:13:46Z",
-      "videoDurationSeconds": 109
+      "videoDurationSeconds": 109,
+      "sha256": "062911b3c52346bc5827e74e1ae87aaca4f91422eba26a7cbea3cd931e4391c7",
+      "frameSeconds": 5,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=-2l_f9C0c6g&t=5s",
+      "width": 640,
+      "height": 360,
+      "limits": "This December 16 recording belongs to the Winter target. The file is grouped under the calendar year. The time comes from the preserved frame name."
     },
     {
       "file": "messages/notification-count/notification-count-69s.png",
@@ -5552,7 +5635,13 @@
       "role": "Reply editor below the body: textarea, red italic password warning, checked Include Previous Message, Send reply below. Corroborates the December 8-9, 2014 discussion already recorded in references/messages/early-2015/manifest.json.",
       "published": "2014-12-16T20:13:46-08:00",
       "publishedUtc": "2014-12-17T04:13:46Z",
-      "videoDurationSeconds": 109
+      "videoDurationSeconds": 109,
+      "sha256": "8ef02eaf40fa7a8941dbb623cba4d962bd1edf1bfa3448413d32af3ee4ce0abd",
+      "frameSeconds": 69,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=-2l_f9C0c6g&t=69s",
+      "width": 640,
+      "height": 360,
+      "limits": "This December 16 recording belongs to the Winter target. The file is grouped under the calendar year. The time comes from the preserved frame name."
     },
     {
       "file": "messages/received-video/received-2s.png",
@@ -8217,7 +8306,11 @@
       "file": "site-pages/june/parents.html",
       "originalFile": "site-pages/2014-june/parents-20141122161045.source.html",
       "capture": "20141122161045",
-      "originalUrl": "http://corp.roblox.com/parents"
+      "originalUrl": "http://corp.roblox.com/parents",
+      "sha256": "8f160c7fdf3aca23612fa08e70f40058cead4e0b137d951a2c4547e389807675",
+      "fragment": "#tab-1401985846843-2-9",
+      "role": "The archived Parents page contains the Builders Club tab also present in December and January. The original file label gives November 22.",
+      "limits": "This source is stored under june. Its recorded November date is outside that target window and was not independently confirmed by the available index. The tab identifier does not date its introduction."
     },
     {
       "file": "site-pages/june/press.html",

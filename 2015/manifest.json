@@ -5459,7 +5459,11 @@
       "file": "corp/media/dcda92f57057f5d53f2d.png",
       "originalFile": "corp/media/dcda92f57057f5d53f2d.png",
       "capture": "20150321175442",
-      "originalUrl": "http://corp.roblox.com/wp-content/uploads/2014/05/rick_silvestrini.png"
+      "originalUrl": "http://corp.roblox.com/wp-content/uploads/2014/05/rick_silvestrini.png",
+      "archiveUrl": "https://web.archive.org/web/20150321175442id_/http://corp.roblox.com/wp-content/uploads/2014/05/rick_silvestrini.png",
+      "sha256": "dcda92f57057f5d53f2d33099b24a16c5c80ea372c765d1ae564342b815dbfc2",
+      "role": "Original image download linked from the February About page.",
+      "linkedFrom": "corp/captures/about-2015-02-26.html"
     },
     {
       "file": "corp/media/dfd63bfcca7214fbe819.jpg",
@@ -14150,6 +14154,36 @@
       "role": "Original image address in the Blog article.",
       "sha256": "a0d13456d7255f20a0cfd01dc79b82789eb5b5076450192bd8c450de4a414d2a",
       "linkedFrom": "blog/captures/2014-04-three-devs-make-a-game-in-mere-hours-at-the-first-blox-faire.html"
+    },
+    {
+      "file": "corp/media/20140930-ROBLOX-Fact-Sheet.pdf",
+      "originalFile": "20140930-ROBLOX-Fact-Sheet.pdf",
+      "originalUrl": "http://corp.roblox.com/wp-content/uploads/2014/10/20140930-ROBLOX-Fact-Sheet.pdf",
+      "capture": "20150421055310",
+      "archiveUrl": "https://web.archive.org/web/20150421055310id_/http://corp.roblox.com/wp-content/uploads/2014/10/20140930-ROBLOX-Fact-Sheet.pdf",
+      "role": "One-page Corporate fact sheet linked from Press and Press Kit. The April 21 capture follows the target window.",
+      "sha256": "4e06ae8ccb47ba19ec21cc7517fdb964776587272c53921e7854906c338daa78",
+      "linkedFrom": "site-pages/pages/captures/press.html"
+    },
+    {
+      "file": "corp/media/20141211_roblox_infographic.png",
+      "originalFile": "20141211_roblox_infographic.png",
+      "originalUrl": "http://corp.roblox.com/wp-content/uploads/2014/12/20141211_roblox_infographic.png",
+      "capture": "20150308055832",
+      "archiveUrl": "https://web.archive.org/web/20150308055832id_/http://corp.roblox.com/wp-content/uploads/2014/12/20141211_roblox_infographic.png",
+      "role": "Full PNG linked from Careers and Metrics. The smaller inline image uses a different file.",
+      "sha256": "a184ddb81d6a62d7ff210fc17f8daa6308d2beed6f59978e99173ca5063a4375",
+      "linkedFrom": "site-pages/pages/captures/jobs.html"
+    },
+    {
+      "file": "corp/media/meatball_small.png",
+      "originalFile": "meatball_small.png",
+      "originalUrl": "http://corp.roblox.com/wp-content/uploads/2014/06/meatball_small.png",
+      "capture": "20141212011004",
+      "archiveUrl": "https://web.archive.org/web/20141212011004id_/http://corp.roblox.com/wp-content/uploads/2014/06/meatball_small.png",
+      "role": "Press Kit’s full download for the square logo.",
+      "sha256": "3290b20ef2424f885edd15a9937fcbb31ef9a006b1e96018120970b4b55ba16e",
+      "linkedFrom": "corp/captures/press-kit-2015-02-11.html"
     }
   ],
   "notes": {
@@ -14241,6 +14275,8 @@
     "membership/gamecards/scope": "The February 7 document identifies the country, retailer and prize images. Shared art is under shared/gamecards at the repository root. Only prize images matching period CDN identifiers are included here. Current replacements for missing thumbnails do not establish their historical appearance.",
     "duplicates/wiki/media/RobloxWikiLogo.png": "{\"file\":\"site-pages/pages/media/29ceffa3cfd06d19b8bb.png\",\"originalUrl\":\"http://wiki.roblox.com/images/1/13/RobloxWikiLogo.png\",\"capture\":\"20150224063150\",\"archiveUrl\":\"https://web.archive.org/web/20150224063150id_/http://wiki.roblox.com/images/1/13/RobloxWikiLogo.png\",\"role\":\"Linked by the February 2015 Change log in the xblock skin.\",\"sha256\":\"217d925ffdf0d65c3aba99e69dc6202804f9ea21533f9afcdedb75c647a57968\",\"linkedFrom\":\"wiki/change-log-20150214053819.html\"}",
     "wiki/change-log": "February 14, 2015 article, with the four linked stylesheet responses and the same logo preserved on February 24. The logo is stored once under site-pages/pages/media.",
-    "blog/blox-faire": "The February 23 article and the February 10 image responses establish the link from Events & Tours and both embedded pictures. The served HTML contains a video shortcode. Video playback is unverified."
+    "blog/blox-faire": "The February 23 article and the February 10 image responses establish the link from Events & Tours and both embedded pictures. The served HTML contains a video shortcode. Video playback is unverified.",
+    "duplicates/corp/media/roblox_big_transparent.png": "{\"file\":\"site-pages/pages/media/fd3aeae25e1fe5ac32c4.png\",\"originalUrl\":\"http://corp.roblox.com/wp-content/uploads/2014/06/roblox_big_transparent.png\",\"capture\":\"20150421121814\",\"archiveUrl\":\"https://web.archive.org/web/20150421121814id_/http://corp.roblox.com/wp-content/uploads/2014/06/roblox_big_transparent.png\",\"role\":\"The April 21 Corporate response is byte-identical to both archived Help Center wordmarks.\",\"sha256\":\"32b16c901a8b1de0f37307052460042ea6e1abafd4b986a06a74c6987828f382\",\"linkedFrom\":\"corp/captures/press-kit-2015-02-11.html\"}",
+    "corp/press-downloads": "The Press Kit and Press page link the 20140930 fact sheet. It differs from the Android page’s sandbox PDF and from the 2013 Information/Assets fact sheet. Neither of the latter two PDF responses has been verified. The complete original infographic is linked from the archived Metrics and Careers pages."
   }
 }

@@ -203,7 +203,25 @@
       "capture": "20150914225901",
       "originalUrl": "http://images.rbxcdn.com/dcbdfaf1c08058e71f65c09f7b98ff04.jpg",
       "archiveUrl": "https://web.archive.org/web/20150914225901id_/http://images.rbxcdn.com/dcbdfaf1c08058e71f65c09f7b98ff04.jpg",
-      "role": "image"
+      "role": "image",
+      "sha256": "ecafa8509db7d53dc367339c3ad78716d99df40befd23ee6d229416b16f32831",
+      "width": 1916,
+      "height": 1143,
+      "otherCaptures": [
+        {
+          "originalUrl": "http://images.rbxcdn.com/dcbdfaf1c08058e71f65c09f7b98ff04.jpg",
+          "archiveUrl": "https://web.archive.org/web/20150124011340id_/http://images.rbxcdn.com/dcbdfaf1c08058e71f65c09f7b98ff04.jpg",
+          "archiveDigest": "EUWQ7CRIBHXOWTDNVZLBYT5K6UPTQUB7",
+          "sha256": "ecafa8509db7d53dc367339c3ad78716d99df40befd23ee6d229416b16f32831",
+          "capture": "20150124011340"
+        }
+      ],
+      "referencedBy": [
+        "2015/auth/feb/register-2015-02-28.html",
+        "2015/frame/link-preview/root-2015-02-14.html"
+      ],
+      "rgb24Sha256": "b44188a03fa9dc8979cac0fe0697a5ec03af6fdc301c44a1c3de55303b0b3dca",
+      "limits": "The January 24, 2015 capture has identical bytes to the September copy. February 14 and 28 desktop pages reference this background. They do not establish the exact display of a native Studio screen."
     },
     {
       "file": "auth/media/e8b89d14690203420d64b5b2fda0b461.jpg",
@@ -15680,6 +15698,227 @@
         }
       ],
       "sha256": "900a5c588d18389899deb37b07116b387ab7c02c123923983056fcdeb84af103"
+    },
+    {
+      "file": "frame/thumbnail-status/ProgressIndicator.gif",
+      "originalFile": "ProgressIndicator.gif",
+      "originalUrl": "http://www.roblox.com/Thumbs/ProgressIndicator.gif",
+      "archiveUrl": "https://web.archive.org/web/20150125190435id_/http://www.roblox.com/Thumbs/ProgressIndicator.gif",
+      "archiveDigest": "XEBEBV24OZWYJOIETHC65ZB7MLVYPCWG",
+      "capture": "20150125190435",
+      "width": 16,
+      "height": 16,
+      "frames": 12,
+      "referencedBy": [
+        "2015/contests/pages/captures/contest-28-2015-02-04.html",
+        "2015/contests/pages/captures/contest-29-2015-02-04.html",
+        "2015/contests/pages/captures/contest-33-2015-02-04.html"
+      ],
+      "role": "The February 4 contest HTML supplies this exact path as spinnerUrl. The January 25 animated thumbnail spinner is distinct from /images/ProgressIndicator4.gif.",
+      "limits": "The asset and thumbnail-service references establish a pending state. Placement for any other page needs separate evidence.",
+      "sha256": "c705ff9f28b48bfa4c45e90db47e148a681b872d4c293b581ed1e477f9205d9d"
+    },
+    {
+      "file": "develop/place-form/20141221-place-create-110s.png",
+      "originalFile": "u5M3wfXJB3g-110.png",
+      "originalUrl": "https://www.youtube.com/watch?v=u5M3wfXJB3g",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=u5M3wfXJB3g&t=110s",
+      "title": "[Roblox Tutorial] How To Make A New Place.",
+      "published": "2014-12-21T11:29:16-08:00",
+      "publishedUtc": "2014-12-21T19:29:16Z",
+      "frameSeconds": 110.3,
+      "frameSize": [
+        1344,
+        840
+      ],
+      "sourceVideoSize": [
+        1152,
+        720
+      ],
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-place-create/u5M3wfXJB3g-110.png",
+      "viewer": "Signed-in desktop owner using www.roblox.com/places/create.",
+      "role": "The Templates tab shows Basic, Theme and Gameplay. Basic shows Baseplate on the left and Flat Terrain on the right above Create Place and Cancel. The two crop rectangles exclude the captions and selection outline.",
+      "limits": "An earlier browser capture of the public video. The saved dimensions describe the displayed frame and do not establish CSS pixels. A separate Notepad window obscures part of the right side.",
+      "thumbnailRegions": [
+        {
+          "label": "Baseplate",
+          "left": 186,
+          "top": 367,
+          "width": 206,
+          "height": 112,
+          "rgb24Sha256": "1218edf326a3ca27b465c25b461de5d127340269d412dcd6fa66e6cdfcf5121d"
+        },
+        {
+          "label": "Flat Terrain",
+          "left": 423,
+          "top": 367,
+          "width": 206,
+          "height": 112,
+          "rgb24Sha256": "5d4b517b8768c81f07629b0acb0a38ef6dc526fc87d82eed3233ade335a69c72"
+        }
+      ],
+      "sha256": "8d177d95525408df6055f112147c473e2da7a423eeccd8ff4c5a5c63a3b51d44"
+    },
+    {
+      "file": "develop/place-form/20141221-place-create-125s.png",
+      "originalFile": "u5M3wfXJB3g-125.png",
+      "originalUrl": "https://www.youtube.com/watch?v=u5M3wfXJB3g",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=u5M3wfXJB3g&t=125s",
+      "title": "[Roblox Tutorial] How To Make A New Place.",
+      "published": "2014-12-21T11:29:16-08:00",
+      "publishedUtc": "2014-12-21T19:29:16Z",
+      "frameSeconds": 125.3,
+      "frameSize": [
+        1344,
+        840
+      ],
+      "sourceVideoSize": [
+        1152,
+        720
+      ],
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-place-create/u5M3wfXJB3g-125.png",
+      "viewer": "Signed-in desktop owner using www.roblox.com/places/create.",
+      "role": "Gameplay is selected. The Obby and Shooter images and captions appear on one row.",
+      "limits": "An earlier browser capture of the public video. The saved dimensions describe the displayed frame and do not establish CSS pixels. A separate Notepad window obscures part of the right side.",
+      "sha256": "1352b2623e23b3b62ade5ae3f7b3921ddfaee729649b8e37a2fbbf436690dcf1"
+    },
+    {
+      "file": "develop/place-form/20141221-place-create-200s.png",
+      "originalFile": "u5M3wfXJB3g-200.png",
+      "originalUrl": "https://www.youtube.com/watch?v=u5M3wfXJB3g",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=u5M3wfXJB3g&t=200s",
+      "title": "[Roblox Tutorial] How To Make A New Place.",
+      "published": "2014-12-21T11:29:16-08:00",
+      "publishedUtc": "2014-12-21T19:29:16Z",
+      "frameSeconds": 200.3,
+      "frameSize": [
+        1344,
+        840
+      ],
+      "sourceVideoSize": [
+        1152,
+        720
+      ],
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-place-create/u5M3wfXJB3g-200.png",
+      "viewer": "Signed-in desktop owner using www.roblox.com/places/create.",
+      "role": "The owner has edited Name and Description. The Basic Settings tab stays selected and Genre remains All.",
+      "limits": "An earlier browser capture of the public video. The saved dimensions describe the displayed frame and do not establish CSS pixels. A separate Notepad window obscures part of the right side.",
+      "sha256": "14cba6f6857743ec757485f9011d4747972425cedfbfc1acafb28a7acee03a87"
+    },
+    {
+      "file": "develop/place-form/20141221-place-create-225s.png",
+      "originalFile": "u5M3wfXJB3g-225.png",
+      "originalUrl": "https://www.youtube.com/watch?v=u5M3wfXJB3g",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=u5M3wfXJB3g&t=225s",
+      "title": "[Roblox Tutorial] How To Make A New Place.",
+      "published": "2014-12-21T11:29:16-08:00",
+      "publishedUtc": "2014-12-21T19:29:16Z",
+      "frameSeconds": 225.3,
+      "frameSize": [
+        1344,
+        840
+      ],
+      "sourceVideoSize": [
+        1152,
+        720
+      ],
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-place-create/u5M3wfXJB3g-225.png",
+      "viewer": "Signed-in desktop owner using www.roblox.com/places/create.",
+      "role": "Access shows Computer, Phone and Tablet checked. Game Place and Personal Server share a row. Number of Players is 6 and Access is Everyone.",
+      "limits": "An earlier browser capture of the public video. The saved dimensions describe the displayed frame and do not establish CSS pixels. A separate Notepad window obscures part of the right side.",
+      "sha256": "47b312f21629a050415fc450a6dc9b79a8a4b1bced71d4188d2558508318df1f"
+    },
+    {
+      "file": "develop/place-form/20141221-place-create-320s.png",
+      "originalFile": "u5M3wfXJB3g-320.png",
+      "originalUrl": "https://www.youtube.com/watch?v=u5M3wfXJB3g",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=u5M3wfXJB3g&t=320s",
+      "title": "[Roblox Tutorial] How To Make A New Place.",
+      "published": "2014-12-21T11:29:16-08:00",
+      "publishedUtc": "2014-12-21T19:29:16Z",
+      "frameSeconds": 320.3,
+      "frameSize": [
+        1344,
+        840
+      ],
+      "sourceVideoSize": [
+        1152,
+        720
+      ],
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-place-create/u5M3wfXJB3g-320.png",
+      "viewer": "Signed-in desktop owner using www.roblox.com/places/create.",
+      "role": "Advanced Settings displays Gear Permissions, the genre radio buttons, three columns of gear checkboxes and Other Permissions below.",
+      "limits": "An earlier browser capture of the public video. The saved dimensions describe the displayed frame and do not establish CSS pixels. A separate Notepad window obscures part of the right side.",
+      "sha256": "cd74b35ae5e90b1e7d752e5595732f0462771ae04874059511075f10d45f0812"
+    },
+    {
+      "file": "develop/place-form/20141221-place-create-475s.png",
+      "originalFile": "u5M3wfXJB3g-475.png",
+      "originalUrl": "https://www.youtube.com/watch?v=u5M3wfXJB3g",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=u5M3wfXJB3g&t=475s",
+      "title": "[Roblox Tutorial] How To Make A New Place.",
+      "published": "2014-12-21T11:29:16-08:00",
+      "publishedUtc": "2014-12-21T19:29:16Z",
+      "frameSeconds": 475.3,
+      "frameSize": [
+        1344,
+        840
+      ],
+      "sourceVideoSize": [
+        1152,
+        720
+      ],
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-place-create/u5M3wfXJB3g-475.png",
+      "viewer": "Signed-in desktop owner using www.roblox.com/places/create.",
+      "role": "After scrolling, the full Other Permissions section shows Classic chat, Copy Locked and Comments Allowed checked, Builders Club Only unchecked, then Create Place and Cancel.",
+      "limits": "An earlier browser capture of the public video. The saved dimensions describe the displayed frame and do not establish CSS pixels.",
+      "sha256": "e7900d069570f3a668785df7c6c368227ba568e7f2a46a35d0ed610973dd6aae"
+    },
+    {
+      "file": "develop/place-form/20141117-place-create-82s.png",
+      "originalFile": "USuG6df4rZg-82.png",
+      "originalUrl": "https://www.youtube.com/watch?v=USuG6df4rZg",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=USuG6df4rZg&t=82s",
+      "title": "Roblox: Tutorial/ How-to Make a place + TIPS! [2014, HD, Voice, BEST]",
+      "published": "2014-11-17T14:27:23-08:00",
+      "publishedUtc": "2014-11-17T22:27:23Z",
+      "frameSeconds": 82.216666,
+      "frameSize": [
+        1620,
+        911
+      ],
+      "sourceVideoSize": [
+        1280,
+        720
+      ],
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-place-create/USuG6df4rZg-82.png",
+      "viewer": "Signed-in desktop owner using www.roblox.com/places/create.",
+      "role": "A November donor for Basic templates. Baseplate and Flat Terrain appear on one row followed by Create Place and Cancel. The open navigation rail differs from the December recording.",
+      "limits": "An earlier browser capture of the public video. The saved dimensions describe the displayed frame and do not establish CSS pixels. November 17 falls before the winter window.",
+      "sha256": "2edc37c4d635553f641a2661634ce9d6b540bfe0ad0c5b3167e46988664a90d0"
+    },
+    {
+      "file": "develop/place-form/20141117-place-create-95s.png",
+      "originalFile": "USuG6df4rZg-95.png",
+      "originalUrl": "https://www.youtube.com/watch?v=USuG6df4rZg",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=USuG6df4rZg&t=95s",
+      "title": "Roblox: Tutorial/ How-to Make a place + TIPS! [2014, HD, Voice, BEST]",
+      "published": "2014-11-17T14:27:23-08:00",
+      "publishedUtc": "2014-11-17T22:27:23Z",
+      "frameSeconds": 95.233333,
+      "frameSize": [
+        1620,
+        911
+      ],
+      "sourceVideoSize": [
+        1280,
+        720
+      ],
+      "archivedFrameUrl": "https://github.com/rewinddotnet/rewind/blob/f51e89b41e4860d277b246cc17fdb9b03e5b37c0/references/develop/2014D-place-create/USuG6df4rZg-95.png",
+      "viewer": "Signed-in desktop owner using www.roblox.com/places/create.",
+      "role": "The November donor shows the expanded Genre options on Basic Settings. This form still has Templates, Basic Settings, Access and Advanced Settings.",
+      "limits": "An earlier browser capture of the public video. The saved dimensions describe the displayed frame and do not establish CSS pixels. November 17 falls before the winter window.",
+      "sha256": "f5077f268f02acd2292b52bb5d7b9e6604b1af82cf3b0b4d01d3b7c26a76ab63"
     }
   ],
   "notes": {

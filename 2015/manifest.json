@@ -14194,6 +14194,94 @@
       "role": "The March 11, 2014 feed links to this February post. This December capture uses the later Voolium theme and does not establish its March layout.",
       "sha256": "cc2652c90c2dfde195191d846ced60edb8a10813f4dec3f6cba38076ee7a3364",
       "linkedFrom": "../2014/blog/captures/feed-2014-03-11.xml"
+    },
+    {
+      "file": "groups/no-groups/20150117-empty-join-clean-676.1s.png",
+      "originalFile": "CfZ8mSm4K2U-676.1s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=CfZ8mSm4K2U",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=CfZ8mSm4K2U&t=676s",
+      "title": "Roblox episode 1! boringly creating a new account :/",
+      "channel": "ideck360 :D",
+      "publishedUtc": "2015-01-17T13:20:12+00:00",
+      "frameSeconds": 676.1,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "published": "2015-01-17T05:20:12-08:00",
+      "sourceFormat": "136",
+      "sourceSha256": "e822659af9d3cc36fd87c7d4ad01e9afed38beb9f765b8eaf4952e7c2e6b8d78",
+      "viewer": "Signed-in new account in Firefox. The Groups navigation and redirect are archived in the same directory at 670.5 and 673.5 seconds.",
+      "visibleUrl": "www.roblox.com/groups/join",
+      "role": "The page has loaded before a Related Searches overlay and added inline links alter this recording. Join a Group and Create a Group appear side by side. The Search All Groups field and Search button align with Create Group. Learn more about clans, Suggested Categories, Building and See All appear above the top edges of six group images. This frame does not show further categories or what the clans link opens.",
+      "limits": "The browser subsequently adds ads or link styling. Only the visible page state at this timestamp is documented.",
+      "sha256": "510355608c2981b509a5394646297f23a4842e05bfba5f3fc31f89e2e82a0d23"
+    },
+    {
+      "file": "groups/no-groups/20150117-empty-search-results-695s.png",
+      "originalFile": "CfZ8mSm4K2U-695s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=CfZ8mSm4K2U",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=CfZ8mSm4K2U&t=695s",
+      "title": "Roblox episode 1! boringly creating a new account :/",
+      "channel": "ideck360 :D",
+      "publishedUtc": "2015-01-17T13:20:12+00:00",
+      "frameSeconds": 695,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "published": "2015-01-17T05:20:12-08:00",
+      "sourceFormat": "136",
+      "sourceSha256": "e822659af9d3cc36fd87c7d4ad01e9afed38beb9f765b8eaf4952e7c2e6b8d78",
+      "viewer": "Signed-in new account in Firefox. The Groups navigation and redirect are archived in the same directory at 670.5 and 673.5 seconds.",
+      "visibleUrl": "www.roblox.com/groups/search.aspx?val=roblox&sort=Member+Count&filter=All",
+      "role": "Results retain roblox in the search field next to Search Groups and Search Users. The URL includes the query, member-count sort and all filter. No injected side panel is visible yet.",
+      "limits": "The browser subsequently adds ads or link styling. Only the visible page state at this timestamp is documented.",
+      "sha256": "8aadd9ff82ad7e70d44874a8a76e0ebdd5cc8a310659e1b5a83fb8203e4a9f76"
+    },
+    {
+      "file": "groups/no-groups/20150117-first-group-before-join-705s.png",
+      "originalFile": "CfZ8mSm4K2U-705s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=CfZ8mSm4K2U",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=CfZ8mSm4K2U&t=705s",
+      "title": "Roblox episode 1! boringly creating a new account :/",
+      "channel": "ideck360 :D",
+      "publishedUtc": "2015-01-17T13:20:12+00:00",
+      "frameSeconds": 705,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "published": "2015-01-17T05:20:12-08:00",
+      "sourceFormat": "136",
+      "sourceSha256": "e822659af9d3cc36fd87c7d4ad01e9afed38beb9f765b8eaf4952e7c2e6b8d78",
+      "viewer": "Signed-in new account in Firefox. The Groups navigation and redirect are archived in the same directory at 670.5 and 673.5 seconds.",
+      "visibleUrl": "www.roblox.com/groups/group.aspx?gid=7",
+      "role": "The initially loaded visitor view shows Join Group below the owner and member count. There are Members and Store tabs. Banner and right-side advertising areas are still loading.",
+      "limits": "The browser subsequently adds ads or link styling. Only the visible page state at this timestamp is documented.",
+      "sha256": "871bce1c56063bde46200765af5b27f5c6eb1698ddec88b94e4099c7553cb0ac"
+    },
+    {
+      "file": "groups/no-groups/20150117-first-group-after-join-722s.png",
+      "originalFile": "CfZ8mSm4K2U-722s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=CfZ8mSm4K2U",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=CfZ8mSm4K2U&t=722s",
+      "title": "Roblox episode 1! boringly creating a new account :/",
+      "channel": "ideck360 :D",
+      "publishedUtc": "2015-01-17T13:20:12+00:00",
+      "frameSeconds": 722,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "published": "2015-01-17T05:20:12-08:00",
+      "sourceFormat": "136",
+      "sourceSha256": "e822659af9d3cc36fd87c7d4ad01e9afed38beb9f765b8eaf4952e7c2e6b8d78",
+      "viewer": "Signed-in viewer immediately after joining the first visible group, Firefox.",
+      "visibleUrl": "www.roblox.com/My/Groups.aspx?gid=7",
+      "role": "The same group now appears in a single-entry left column beneath green Create and an up arrow. The center has Search all groups, the emblem, owner, count, My Rank and Members and Store tabs. Controls on the right shows Make Primary and Leave Group. The location bar shows the gid parameter. No Related Searches overlay is visible yet.",
+      "limits": "The browser subsequently adds ads or link styling. Only the visible page state at this timestamp is documented.",
+      "sha256": "02cbfae85f87e1b927f3ecf6214b875b6403edd0418ae1ac3cd3dc57614de510"
     }
   ],
   "notes": {

@@ -8126,6 +8126,90 @@
       "role": "Later WordPress copy in the migrated article. The RSS version linked http://blog.roblox.com/wp-content/uploads/2014/03/TheMirrorGame5.png. The original image bytes are unverified.",
       "sha256": "263b215e27041c7f9ff9a6d6ee5a81d7651c904133344724669a737fad455d5b",
       "linkedFrom": "blog/media-sources/2014-03-the-mirror-game-robloxs-most-unique-obby.html"
+    },
+    {
+      "file": "groups/video/20140526-my-groups-110s.png",
+      "originalFile": "Qu2yOtCCHJs-110s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=Qu2yOtCCHJs",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=Qu2yOtCCHJs&t=110s",
+      "title": "ROBLOX How To Join Groups NON BC",
+      "channel": "YellowDalashy30",
+      "publishedUtc": "2014-05-26T12:16:00+00:00",
+      "frameSeconds": 110,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "published": "2014-05-26T05:16:00-07:00",
+      "sourceFormat": "136",
+      "sourceSha256": "77aac949c0f713345250ea5766fe3c1ea8c802000755d0d6b5f552737fac09aa",
+      "viewer": "Signed-in member, primary group, Chrome. The tutorial identifies the account as non-BC.",
+      "visibleUrl": "web.roblox.com/My/Groups.aspx",
+      "role": "Groups follows Friends in the lower bar. The green Create button above four existing memberships aligns with a center-column search strip and a right-side Funds block. The first group has a red marker. Its panel shows the owner, member count, rank, truncated description, More link and yellow shout. Controls show Advertise Group, Remove Primary and Leave Group. A green button alone does not establish eligibility. The taskbar shows May 26, 2014.",
+      "sha256": "252e5c10c139a181fed9fb1981043dd0166bf54ff3634b795c2bc952a9594d41"
+    },
+    {
+      "file": "groups/video/20140526-group-search-149s.png",
+      "originalFile": "Qu2yOtCCHJs-149s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=Qu2yOtCCHJs",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=Qu2yOtCCHJs&t=149s",
+      "title": "ROBLOX How To Join Groups NON BC",
+      "channel": "YellowDalashy30",
+      "publishedUtc": "2014-05-26T12:16:00+00:00",
+      "frameSeconds": 149,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "published": "2014-05-26T05:16:00-07:00",
+      "sourceFormat": "136",
+      "sourceSha256": "77aac949c0f713345250ea5766fe3c1ea8c802000755d0d6b5f552737fac09aa",
+      "viewer": "Signed in, Chrome, after searching from My Groups.",
+      "visibleUrl": "web.roblox.com/Groups/Search.aspx?val=roblox&sort=Member+Count&filter=All",
+      "role": "The query, sort and filter are in the URL. The visible search field is empty, with Search Groups and Search Users controls. The light gray header lists Group, Description, Members and Public above separated rows. The form at right is part of an advertisement.",
+      "sha256": "0c86a21dddb876a41952e87cc86055ea606e4b0dd95375db44f041f83a7d6038"
+    },
+    {
+      "file": "groups/video/20140526-group-before-join-165s.png",
+      "originalFile": "Qu2yOtCCHJs-165s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=Qu2yOtCCHJs",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=Qu2yOtCCHJs&t=165s",
+      "title": "ROBLOX How To Join Groups NON BC",
+      "channel": "YellowDalashy30",
+      "publishedUtc": "2014-05-26T12:16:00+00:00",
+      "frameSeconds": 165,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "published": "2014-05-26T05:16:00-07:00",
+      "sourceFormat": "136",
+      "sourceSha256": "77aac949c0f713345250ea5766fe3c1ea8c802000755d0d6b5f552737fac09aa",
+      "viewer": "Signed in, member of other groups, visiting a group the viewer has not joined, Chrome.",
+      "visibleUrl": "web.roblox.com/Groups/group.aspx?gid=7013",
+      "role": "The pointer is over a blue Join Group below the emblem, owner and member count. A wide gray search strip spans both columns of the group information. The membership list and Controls panel are absent in this view.",
+      "sha256": "cf5029deee36211c2e13fca82c3fb643ce83fdacaeb671f854a303dde0ccae4d"
+    },
+    {
+      "file": "groups/video/20140526-group-after-join-170s.png",
+      "originalFile": "Qu2yOtCCHJs-170s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=Qu2yOtCCHJs",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=Qu2yOtCCHJs&t=170s",
+      "title": "ROBLOX How To Join Groups NON BC",
+      "channel": "YellowDalashy30",
+      "publishedUtc": "2014-05-26T12:16:00+00:00",
+      "frameSeconds": 170,
+      "frameSize": [
+        1280,
+        720
+      ],
+      "published": "2014-05-26T05:16:00-07:00",
+      "sourceFormat": "136",
+      "sourceSha256": "77aac949c0f713345250ea5766fe3c1ea8c802000755d0d6b5f552737fac09aa",
+      "viewer": "Signed-in new member of the selected group, Chrome.",
+      "visibleUrl": "web.roblox.com/My/Groups.aspx?gid=7013",
+      "role": "The newly joined group heads a five-entry list marked by a red arrow. The prior primary group is fourth. Make Primary and Leave Group appear below Advertise Group. There is no Funds panel in this view. The tabs are Personal Servers, Members, Allies and Store.",
+      "sha256": "8f1193ad69ba7c2c970265a591a79c62a220694bdbb4961d8fd6dae8ae108aba"
     }
   ],
   "notes": {

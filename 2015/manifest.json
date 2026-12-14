@@ -20011,6 +20011,70 @@
       "width": 1200,
       "height": 900,
       "sha256": "fc3463c0df1ed46d2dc97e28d84d00f73696c3d3dd059813520d4fc3f11dc89e"
+    },
+    {
+      "file": "error-pages/maintenance/20150218-site-offline-5s.png",
+      "originalFile": "vwOBA-RqZsg-5s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=vwOBA-RqZsg",
+      "title": "ROBLOX Maintenance 2/18/2015",
+      "channel": "Imbeastnot582",
+      "published": "2015-02-18T07:20:22-08:00",
+      "publishedUtc": "2015-02-18T15:20:22Z",
+      "videoDurationSeconds": 119,
+      "sourceFormat": "137",
+      "sourceSha256": "fb874118fc3427de09f5f09d74d952905d70669d0a989490d856166487a35c9b",
+      "frameSize": [
+        1920,
+        1080
+      ],
+      "viewer": "Desktop browser on the Site Offline page. Sign-in state unverified.",
+      "discoveryUrl": "https://archive.miikart.co/2015/2015.html#chatlog__message-container-1508244291686891550",
+      "frameSeconds": 5,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=vwOBA-RqZsg&t=5s",
+      "role": "The February 18 capture shows a white panel on a dark patterned background, the seven-person team banner, a maintenance notice and an empty input followed by six separate letter buttons. The same elements appear in fulfill-constraint-groups-20150130.html and FulfillConstraint-20150221.html.",
+      "limits": "Browser chrome and the desktop are excluded. The address is preserved at 15 seconds. The separate scheduled maintenance document offline-20150218.html uses a different layout. No button behavior is established.",
+      "crop": {
+        "x": 0,
+        "y": 100,
+        "width": 1920,
+        "height": 930
+      },
+      "fullFrameSha256": "f352bd856049581a81d5b2ac08feac908c0b619262548a7678eb13b174ee3ea9",
+      "width": 1920,
+      "height": 930,
+      "sha256": "dc7956a528ef12b942db6a8cc6413549f012c23013b5c9da6de53a076c9fcba0"
+    },
+    {
+      "file": "error-pages/maintenance/20150218-site-offline-address-15s.png",
+      "originalFile": "vwOBA-RqZsg-15s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=vwOBA-RqZsg",
+      "title": "ROBLOX Maintenance 2/18/2015",
+      "channel": "Imbeastnot582",
+      "published": "2015-02-18T07:20:22-08:00",
+      "publishedUtc": "2015-02-18T15:20:22Z",
+      "videoDurationSeconds": 119,
+      "sourceFormat": "137",
+      "sourceSha256": "fb874118fc3427de09f5f09d74d952905d70669d0a989490d856166487a35c9b",
+      "frameSize": [
+        1920,
+        1080
+      ],
+      "viewer": "Desktop browser on the Site Offline page. Sign-in state unverified.",
+      "discoveryUrl": "https://archive.miikart.co/2015/2015.html#chatlog__message-container-1508244291686891550",
+      "frameSeconds": 15,
+      "videoSeekUrl": "https://www.youtube.com/watch?v=vwOBA-RqZsg&t=15s",
+      "role": "The address bar reads www.roblox.com/Login/FulfillConstraint.aspx?ReturnUrl=http%3a%2f%2fwww.roblox.com%2f while the same team image and letter buttons remain visible.",
+      "limits": "Address crop only. This identifies the document visible at 5 seconds. The earlier navigation is outside the recording.",
+      "crop": {
+        "x": 148,
+        "y": 33,
+        "width": 693,
+        "height": 24
+      },
+      "fullFrameSha256": "f341553e810cfafa83d7afc39490448a2269d92a8ceca3ecd5592a3b5b245e66",
+      "width": 693,
+      "height": 24,
+      "sha256": "2354f419543c2a577d692f42d68975ef44eca5a6ed8e844fcad2fe66057684d4"
     }
   ],
   "notes": {

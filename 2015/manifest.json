@@ -18868,6 +18868,306 @@
       "width": 2022,
       "height": 1436,
       "sha256": "36a5facd0ffc1a2433177c1ed67f119ff53e22bb8113972c39a002c242d96620"
+    },
+    {
+      "file": "groups/route/audit.cdx.json",
+      "originalFile": "audit.cdx.json",
+      "originalUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FGroups%2FAudit.aspx%2A&from=201302&to=20150228&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&limit=1200",
+      "kind": "archive-index",
+      "resourcePath": "www.roblox.com/Groups/Audit.aspx*",
+      "role": "Entries include the bare Groups/Audit.aspx path on May 15, 2013, the groupid query on June 7, 2013 and pageNum=2 on November 7, 2014. The redacted January 18, 2015 record also includes the pageNum key. All 24 records in this response are redirects.",
+      "viewer": "Anonymous archival requests.",
+      "limits": "The listed responses redirect. A URL or parameter in the index does not establish the signed-in layout, whether a given parameter was honored or an exact release date.",
+      "replaySamples": [
+        {
+          "url": "https://web.archive.org/web/20130515224044id_/http://www.roblox.com:80/Groups/Audit.aspx?",
+          "headers": [
+            "HTTP/1.1 302 Found",
+            "location: /web/20130515224044id_/http://www.roblox.com/RobloxDefaultErrorPage.aspx?id=08e18c6c-ba63-4634-aed2-9305fa711f4d&mode=&code=500",
+            "x-archive-orig-date: Wed, 15 May 2013 22:40:45 GMT",
+            "memento-datetime: Wed, 15 May 2013 22:40:44 GMT"
+          ]
+        },
+        {
+          "url": "https://web.archive.org/web/20141107120109id_/http://www.roblox.com:80/Groups/Audit.aspx?groupid=1137182&pageNum=2",
+          "headers": [
+            "HTTP/1.1 302 Found",
+            "location: /web/20141107120109id_/http://www.roblox.com/My/Groups.aspx",
+            "x-archive-orig-date: Fri, 07 Nov 2014 12:01:09 GMT",
+            "memento-datetime: Fri, 07 Nov 2014 12:01:09 GMT"
+          ]
+        },
+        {
+          "url": "https://web.archive.org/web/20150111084035id_/http://www.roblox.com:80/Groups/Audit.aspx?groupid=1137182",
+          "headers": [
+            "HTTP/1.1 302 Found",
+            "location: /web/20150111084035id_/http://www.roblox.com/My/Groups.aspx",
+            "x-archive-orig-date: Sun, 11 Jan 2015 08:40:35 GMT",
+            "memento-datetime: Sun, 11 Jan 2015 08:40:35 GMT"
+          ]
+        }
+      ],
+      "method": "Raw CDX response bytes. Sample hops were requested independently, without following redirects. Only the status, archive times and Location headers are retained.",
+      "sha256": "c11198d6f26aa2bd8f289f13f1675cf6126d3e05cf764083804335ab8f6a8513"
+    },
+    {
+      "file": "groups/route/web-audit.cdx.json",
+      "originalFile": "web-audit.cdx.json",
+      "originalUrl": "https://web.archive.org/cdx/search/cdx?url=web.roblox.com%2FGroups%2FAudit.aspx%2A&from=201302&to=20150228&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&limit=1200",
+      "kind": "archive-index",
+      "resourcePath": "web.roblox.com/Groups/Audit.aspx*",
+      "role": "The web host records anonymous requests to Groups/Audit.aspx, including February 8 and February 20, 2015.",
+      "viewer": "Anonymous archival requests.",
+      "limits": "The listed responses redirect. A URL or parameter in the index does not establish the signed-in layout, whether a given parameter was honored or an exact release date.",
+      "replaySamples": [
+        {
+          "url": "https://web.archive.org/web/20150208033105id_/http://web.roblox.com:80/Groups/Audit.aspx?",
+          "headers": [
+            "HTTP/1.1 302 Found",
+            "location: https://web.archive.org/web/20150208033105id_/http://www.roblox.com/Groups/Audit.aspx",
+            "x-archive-orig-date: Sun, 08 Feb 2015 03:31:04 GMT",
+            "memento-datetime: Sun, 08 Feb 2015 03:31:05 GMT"
+          ]
+        }
+      ],
+      "method": "Raw CDX response bytes. Sample hops were requested independently, without following redirects. Only the status, archive times and Location headers are retained.",
+      "sha256": "203d42ab0b7dde7395cdd3de4d4d2bbe4929c1a56a0fc08835d62d70713c85a2"
+    },
+    {
+      "file": "groups/route/group-admin.cdx.json",
+      "originalFile": "group-admin.cdx.json",
+      "originalUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FMy%2FGroupAdmin.aspx%2A&from=20141201&to=20150228&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&limit=1200",
+      "kind": "archive-index",
+      "resourcePath": "www.roblox.com/My/GroupAdmin.aspx*",
+      "role": "The Winter index includes My/GroupAdmin.aspx and a December 31 record with gid, an empty mname and rfilter.",
+      "viewer": "Anonymous archival requests.",
+      "limits": "The listed responses redirect. A URL or parameter in the index does not establish the signed-in layout, whether a given parameter was honored or an exact release date.",
+      "replaySamples": [
+        {
+          "url": "https://web.archive.org/web/20150124073951id_/http://www.roblox.com/My/GroupAdmin.aspx?gid=731668",
+          "headers": [
+            "HTTP/1.1 302 Found",
+            "location: /web/20150124073951id_/http://www.roblox.com/RobloxDefaultErrorPage.aspx?aspxerrorpath=/My/GroupAdmin.aspx",
+            "x-archive-orig-date: Sat, 24 Jan 2015 07:39:51 GMT",
+            "memento-datetime: Sat, 24 Jan 2015 07:39:51 GMT"
+          ]
+        }
+      ],
+      "method": "Raw CDX response bytes. Sample hops were requested independently, without following redirects. Only the status, archive times and Location headers are retained.",
+      "sha256": "491e278a32287d51af794427e195f0e93c5e247c037cd328de0c9e3c0f19fc80"
+    },
+    {
+      "file": "groups/route/create-group.cdx.json",
+      "originalFile": "create-group.cdx.json",
+      "originalUrl": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FMy%2FCreateGroup.aspx&from=201302&to=20150228&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cdigest%2Cmimetype&limit=1200",
+      "kind": "archive-index",
+      "resourcePath": "www.roblox.com/My/CreateGroup.aspx",
+      "role": "The crawler received redirects on My/CreateGroup.aspx in 2013, February and December 2014 and twice in February 2015. These records do not show the creation form.",
+      "viewer": "Anonymous archival requests.",
+      "limits": "The listed responses redirect. A URL or parameter in the index does not establish the signed-in layout, whether a given parameter was honored or an exact release date.",
+      "replaySamples": [
+        {
+          "url": "https://web.archive.org/web/20141217084259id_/http://www.roblox.com:80/My/CreateGroup.aspx",
+          "headers": [
+            "HTTP/1.1 302 Found",
+            "location: /web/20141217084259id_/http://www.roblox.com/Login/Default.aspx?ReturnUrl=%2fMy%2fCreateGroup.aspx",
+            "x-archive-orig-date: Wed, 17 Dec 2014 08:42:59 GMT",
+            "memento-datetime: Wed, 17 Dec 2014 08:42:59 GMT"
+          ]
+        }
+      ],
+      "method": "Raw CDX response bytes. Sample hops were requested independently, without following redirects. Only the status, archive times and Location headers are retained.",
+      "sha256": "283c0fd5b98faf6d2bddfc14666f033c2572f6d21aa3c30c7fc3458532421500"
+    },
+    {
+      "file": "frame/user-styles/20141225-obc-third-party-page-52s.png",
+      "originalFile": "NkqSu5u6YcM-52s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=NkqSu5u6YcM",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=NkqSu5u6YcM&t=52s",
+      "title": "ROBLOX HOW TO MAKE OBC THEME.",
+      "channel": "Quake Studio - Roblox Videos",
+      "published": "2014-12-25T07:09:24-08:00",
+      "publishedUtc": "2014-12-25T15:09:24Z",
+      "videoDurationSeconds": 74,
+      "frameSeconds": 52,
+      "frameSize": [
+        1276,
+        720
+      ],
+      "sourceFormat": "136",
+      "sourceSha256": "66dcd45d3abf75bb8270a43172bf6488bc80c295840dab3bd21c5f6694d5fbdc",
+      "frameSha256": "52fec17ce616c1cc47ad1efe62f606463a869ae02dac452e1f113fa325588ed9",
+      "crop": {
+        "left": 0,
+        "top": 23,
+        "width": 1276,
+        "height": 192
+      },
+      "width": 1276,
+      "height": 192,
+      "role": "The installation page at userstyles.org names Roblox 2014 OBC theme and describes it as a lookalike. The button refers to Stylish.",
+      "viewer": "Chrome user demonstrating a third-party theme with the Stylish browser extension.",
+      "limits": "The toolbar change is caused by a user style in this session. This does not establish a Roblox preference, membership status or the availability of any first-party site theme.",
+      "visibleUrl": "https://userstyles.org/styles/104489/roblox-2014-obc-theme",
+      "sha256": "cd1a3ca1e03a96532750e6d67193790280536ccf2ac969022a3d4986dfbf3676"
+    },
+    {
+      "file": "frame/user-styles/20141225-obc-third-party-enabled-65s.png",
+      "originalFile": "NkqSu5u6YcM-65s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=NkqSu5u6YcM",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=NkqSu5u6YcM&t=65s",
+      "title": "ROBLOX HOW TO MAKE OBC THEME.",
+      "channel": "Quake Studio - Roblox Videos",
+      "published": "2014-12-25T07:09:24-08:00",
+      "publishedUtc": "2014-12-25T15:09:24Z",
+      "videoDurationSeconds": 74,
+      "frameSeconds": 65,
+      "frameSize": [
+        1276,
+        720
+      ],
+      "sourceFormat": "136",
+      "sourceSha256": "66dcd45d3abf75bb8270a43172bf6488bc80c295840dab3bd21c5f6694d5fbdc",
+      "frameSha256": "bec0118ba4666e4f1e03ec8b0717ad94ecac368efaea6119d08171562749f0af",
+      "crop": {
+        "left": 0,
+        "top": 23,
+        "width": 1276,
+        "height": 192
+      },
+      "width": 1276,
+      "height": 192,
+      "role": "The desktop Games bar is charcoal. Stylish lists Roblox 2014 OBC theme as active and offers Devre dışı bırak.",
+      "viewer": "Chrome user demonstrating a third-party theme with the Stylish browser extension.",
+      "limits": "The toolbar change is caused by a user style in this session. This does not establish a Roblox preference, membership status or the availability of any first-party site theme.",
+      "visibleUrl": "www.roblox.com/games/?SortFilter=default&TimeFilter=0&GenreFilter=1",
+      "sha256": "9382b293bb94e7ced977d495e0cef9288819b14af43a899bfb86060937ab15ff"
+    },
+    {
+      "file": "frame/user-styles/20141225-obc-third-party-disabled-67s.png",
+      "originalFile": "NkqSu5u6YcM-67s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=NkqSu5u6YcM",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=NkqSu5u6YcM&t=67s",
+      "title": "ROBLOX HOW TO MAKE OBC THEME.",
+      "channel": "Quake Studio - Roblox Videos",
+      "published": "2014-12-25T07:09:24-08:00",
+      "publishedUtc": "2014-12-25T15:09:24Z",
+      "videoDurationSeconds": 74,
+      "frameSeconds": 67,
+      "frameSize": [
+        1276,
+        720
+      ],
+      "sourceFormat": "136",
+      "sourceSha256": "66dcd45d3abf75bb8270a43172bf6488bc80c295840dab3bd21c5f6694d5fbdc",
+      "frameSha256": "0061eb6cc591376996c5a353ea4f302c8d6f973d79acff9ddd03166b6840dfeb",
+      "crop": {
+        "left": 0,
+        "top": 23,
+        "width": 1276,
+        "height": 192
+      },
+      "width": 1276,
+      "height": 192,
+      "role": "The Games bar is now blue. The same style is grayed out in the extension menu, which offers Etkinleştir.",
+      "viewer": "Chrome user demonstrating a third-party theme with the Stylish browser extension.",
+      "limits": "The toolbar change is caused by a user style in this session. This does not establish a Roblox preference, membership status or the availability of any first-party site theme.",
+      "visibleUrl": "www.roblox.com/games/?SortFilter=default&TimeFilter=0&GenreFilter=1",
+      "sha256": "99b29042d77d8ada99b849c582f98abd722f09eb221de3f500217b06d9bbb98f"
+    },
+    {
+      "file": "frame/user-styles/20141225-obc-third-party-reenabled-69s.png",
+      "originalFile": "NkqSu5u6YcM-69s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=NkqSu5u6YcM",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=NkqSu5u6YcM&t=69s",
+      "title": "ROBLOX HOW TO MAKE OBC THEME.",
+      "channel": "Quake Studio - Roblox Videos",
+      "published": "2014-12-25T07:09:24-08:00",
+      "publishedUtc": "2014-12-25T15:09:24Z",
+      "videoDurationSeconds": 74,
+      "frameSeconds": 69,
+      "frameSize": [
+        1276,
+        720
+      ],
+      "sourceFormat": "136",
+      "sourceSha256": "66dcd45d3abf75bb8270a43172bf6488bc80c295840dab3bd21c5f6694d5fbdc",
+      "frameSha256": "caf51902f3ee13a2bf6bb9715f68a59111e103a4b5691c6aadb4b40f6364ed0b",
+      "crop": {
+        "left": 0,
+        "top": 23,
+        "width": 1276,
+        "height": 192
+      },
+      "width": 1276,
+      "height": 192,
+      "role": "The extension menu has closed after the viewer re-enables the style. The same Games bar is charcoal again.",
+      "viewer": "Chrome user demonstrating a third-party theme with the Stylish browser extension.",
+      "limits": "The toolbar change is caused by a user style in this session. This does not establish a Roblox preference, membership status or the availability of any first-party site theme.",
+      "visibleUrl": "www.roblox.com/games/?SortFilter=default&TimeFilter=0&GenreFilter=1",
+      "sha256": "3eab3f36af3c33524d7d2ba4d42de3d52e2f6308fb0473d14ac4e4047f470b08"
+    },
+    {
+      "file": "friends/feb/owner-video/20150215-owner-control-129s.png",
+      "originalFile": "QZE6bXoGE1M-129s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=QZE6bXoGE1M",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=QZE6bXoGE1M&t=129s",
+      "title": "ROBLOX: Account Tour.",
+      "channel": "SvSx UltrA",
+      "published": "2015-02-15T08:32:01-08:00",
+      "publishedUtc": "2015-02-15T16:32:01Z",
+      "videoDurationSeconds": 519,
+      "frameSeconds": 129,
+      "frameSize": [
+        1152,
+        720
+      ],
+      "sourceFormat": "136",
+      "sourceSha256": "6833c2d7f7c0cf67914207a87626ed4424624c9f158ee6106fed51ab82caa513",
+      "frameSha256": "590e33e5ed29e36fbccfdb3e67bb6a21d6ca977c569333d04e758be268c03b6a",
+      "crop": {
+        "left": 120,
+        "top": 178,
+        "width": 897,
+        "height": 259
+      },
+      "width": 897,
+      "height": 259,
+      "role": "An owner card in the My Friends grid displays a gear and downward arrow in the upper-right corner. The four tabs appear above the seven-column row.",
+      "viewer": "Signed-in account owner on desktop My Friends.",
+      "limits": "The crop excludes a webcam and browser downloads. The dropdown is closed. It does not establish which actions were available.",
+      "sha256": "5209d4652db34979a502e4aa2884cdf0d8cc9c7114219cf9fa7cacb3235f9a78"
+    },
+    {
+      "file": "friends/feb/owner-video/20150215-followers-ribbons-221s.png",
+      "originalFile": "QZE6bXoGE1M-221s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=QZE6bXoGE1M",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=QZE6bXoGE1M&t=221s",
+      "title": "ROBLOX: Account Tour.",
+      "channel": "SvSx UltrA",
+      "published": "2015-02-15T08:32:01-08:00",
+      "publishedUtc": "2015-02-15T16:32:01Z",
+      "videoDurationSeconds": 519,
+      "frameSeconds": 221,
+      "frameSize": [
+        1152,
+        720
+      ],
+      "sourceFormat": "136",
+      "sourceSha256": "6833c2d7f7c0cf67914207a87626ed4424624c9f158ee6106fed51ab82caa513",
+      "frameSha256": "d2dcc6706602cf5ecc270d064d457dbbc0de888ccd072c2d3b7cc01bc9ac5ebd",
+      "crop": {
+        "left": 120,
+        "top": 120,
+        "width": 897,
+        "height": 344
+      },
+      "width": 897,
+      "height": 344,
+      "role": "The selected Followers tab shows seven columns, with OBC and BC membership ribbons attached to the lower left of several avatars. Green or red dots precede each username.",
+      "viewer": "Signed-in account owner on desktop My Friends.",
+      "limits": "The crop excludes a webcam and browser downloads. The dropdown is closed. It does not establish which actions were available.",
+      "sha256": "f802a7a61b2bed37f39acb9c52ee397382599c6b1e10d2ace70088db90d9f54d"
     }
   ],
   "notes": {

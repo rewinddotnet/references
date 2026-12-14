@@ -19367,6 +19367,60 @@
       "width": 446,
       "height": 156,
       "sha256": "ead9cf6063e5108d4384c0c86d1d315eedc61d59570e129c828ab115334ecb12"
+    },
+    {
+      "file": "moderation/not-approved/20141201-one-day-6s.png",
+      "originalFile": "BZUcFnqGcTk-6s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=BZUcFnqGcTk",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=BZUcFnqGcTk&t=6s",
+      "title": "banned for a day. roblox",
+      "published": "2014-12-01T02:53:44-08:00",
+      "publishedUtc": "2014-12-01T10:53:44Z",
+      "frameSeconds": 6,
+      "role": "Games, Catalog, Develop, ROBUX and search appear above the bordered notice. The Banned for 1 Day heading is followed by an introduction and a Reviewed date of December 1, 2014.",
+      "viewer": "Signed-in member viewing a one-day suspension on December 1, 2014.",
+      "limits": "Higher-resolution crop from the same moment as 2014/moderation/banned-one-day-6s.png. The crop excludes the account, action details and overlaid text editor. This is the Winter theme window.",
+      "evidenceKind": "recording crop",
+      "sourceFormatId": "136",
+      "sourceSha256": "f6a7c2e14d8b415334ffcdde31a5129d1c048a36407cd1e81d5c241746ad9797",
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "crop": {
+        "x": 143,
+        "y": 58,
+        "width": 817,
+        "height": 212
+      },
+      "width": 817,
+      "height": 212,
+      "sha256": "04604b377cc5618d2c2c9ff14402b7e49b28cd6e74804a12a32d56e6403a9f38"
+    },
+    {
+      "file": "moderation/not-approved/20141201-address-6s.png",
+      "originalFile": "BZUcFnqGcTk-6s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=BZUcFnqGcTk",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=BZUcFnqGcTk&t=6s",
+      "title": "banned for a day. roblox",
+      "published": "2014-12-01T02:53:44-08:00",
+      "publishedUtc": "2014-12-01T10:53:44Z",
+      "frameSeconds": 6,
+      "role": "The browser address bar shows www.roblox.com/Membership/NotApproved.aspx.",
+      "viewer": "Signed-in member viewing a one-day suspension on December 1, 2014.",
+      "limits": "Only the page address is included. The query string has been omitted.",
+      "evidenceKind": "recording crop",
+      "sourceFormatId": "136",
+      "sourceSha256": "f6a7c2e14d8b415334ffcdde31a5129d1c048a36407cd1e81d5c241746ad9797",
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "crop": {
+        "x": 120,
+        "y": 27,
+        "width": 345,
+        "height": 26
+      },
+      "width": 345,
+      "height": 26,
+      "sha256": "3a1c21652d34ca407eca51de652b63b60a90302d72f80f9d5a44c3fede6c3787"
     }
   ],
   "notes": {

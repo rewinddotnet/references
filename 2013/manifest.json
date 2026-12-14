@@ -250,6 +250,16 @@
       "videoDurationSeconds": 76
     },
     {
+      "file": "spring/alerts/rixty-maintenance-20130904.html",
+      "originalUrl": "http://www.roblox.com/rixty/Rixty.aspx",
+      "capture": "20130904030321",
+      "archiveUrl": "https://web.archive.org/web/20130904030321/http://www.roblox.com/rixty/Rixty.aspx",
+      "role": "Signed-out maintenance notice, with a SystemAlertText wrapper, an Exclamation block before the announcement, and the red background. The rendered icon slot was 16 by 16 pixels and floated left. Its background URL matched images/Icons/exclamation.png in the Spring stylesheet.",
+      "limits": "DOM excerpt from the Wayback replay. September is outside the Spring target. April's spring/css/main-10.css and spring/media/images/Icons/exclamation.png provide the earlier styling and artwork.",
+      "viewer": "Signed out",
+      "baseStylesheet": "http://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___a3c38f07d8d2681c8c320c0d51f3d84b_m.css"
+    },
+    {
       "file": "spring/authed-html/2012-03-my-sets.html",
       "originalFile": "spring/authed-html/2012-03-my-sets.html"
     },

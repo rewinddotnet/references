@@ -1,0 +1,65 @@
+<div class="GiftCards">
+         <h1 id="CreateHeader">Create a Gift Card</h1>
+         <div id="Column1">
+            <h2 class="GiftHeader">Select an Amount to Gift</h2>
+            <div id="Products">
+                <div id="Product0" class="GCProduct" pid="64"><div class="CheckMark"></div></div>
+                <div id="Product1" class="GCProduct" pid="65"><div class="CheckMark"></div></div>
+                <div id="Product2" class="GCProduct" pid="66"><div class="CheckMark"></div></div>
+                <div id="Product3" class="GCProduct" pid="63">
+                    <div class="CheckMark"></div>
+                    <div style="padding-top:60px;padding-left:60px;">
+                        <span class="GiftFieldLabel">Type in the Amount: </span>
+                        <span class="GiftFieldLabel">
+                            <input name="ctl00$cphRoblox$CustomValueDollars" type="text" id="CustomValueDollars" class="GiftFieldInput" value="25" onfocus="handleOnFocus(Product3)">.
+                            <input name="ctl00$cphRoblox$CustomValueCents" type="text" id="CustomValueCents" class="GiftFieldInput" value="00" onfocus="handleOnFocus(Product3)">    
+                            
+                        </span>
+                    </div>
+                </div>
+                <input name="ctl00$cphRoblox$SelectedProduct" type="hidden" id="SelectedProduct" value="66">
+            </div>
+            <p style="clear: both">All sales are final. Please see our <a href="https://www.roblox.com/info/terms-of-service">Terms &amp; Conditions</a> for more information.</p>
+        </div>
+
+        <div id="Column2">
+            <h2 class="GiftHeader">Personalize your Card</h2>
+            <div id="GiftForm">
+                
+                <div style="margin: 5px 0;">
+                    <label class="GiftFieldLabel" style="vertical-align: top;">Card Design:</label>
+                    <div id="ctl00_cphRoblox_Themes" style="display:inline-block">
+                        <div id="GCTheme1" class="GCTheme GCThemeJustForYou1" tid="3">
+                            <div class="ThemeCheckMark"></div>
+                            <div class="ThemePreview"></div>
+                        </div>
+                        <div id="GCTheme2" class="GCTheme GCThemeJustForYou2" tid="4">
+                            <div class="ThemeCheckMark"></div>
+                            <div class="ThemePreview"></div>
+                        </div>
+                        <input name="ctl00$cphRoblox$SelectedTheme" type="hidden" id="SelectedTheme" value="3">
+                    </div>
+                </div>
+                <div style="margin: 5px 0;">
+                    <label class="GiftFieldLabel">Recipient's Name:</label>
+                    <input name="ctl00$cphRoblox$RecipientNameText" type="text" id="RecipientNameText" class="GiftFieldInput">
+                    
+                </div>
+                <div style="margin: 5px 0;">
+                    <label class="GiftFieldLabel">Your Name:</label>
+                    <input name="ctl00$cphRoblox$PurchaserNameText" type="text" id="PurchaserNameText" class="GiftFieldInput">
+                    
+                </div>
+                <div style="margin: 5px 0;">
+                    <label class="GiftFieldLabel" style="vertical-align:top;">Message:</label>
+                    <textarea name="ctl00$cphRoblox$MessageTextArea" id="MessageTextArea" rows="5" cols="30" class="GiftFieldInput"></textarea>
+                </div>
+                <div style="text-align:right;padding-right:30px;"><span id="remainingCharacters">250</span> Characters Remain</div>
+            </div>
+            <div id="PurchaseButtonContainer">
+                Done? <a id="ctl00_cphRoblox_PurchaseButton" class="btn-primary btn-large" href="javascript:__doPostBack('ctl00$cphRoblox$PurchaseButton','')" style="margin-left: 10px;">
+                    <span>Click To Purchase</span>
+                </a>
+            </div>
+        </div>
+    </div>

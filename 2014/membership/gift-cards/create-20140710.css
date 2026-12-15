@@ -1,0 +1,45 @@
+div.GiftCards { height: 625px; }
+.GiftCards #Column1 { display: inline-block; float: left; left: 14px; position: relative; }
+.GiftCards #Column2 { display: inline-block; float: right; height: 496px; position: relative; right: 14px; }
+.GiftCards #Products { position: relative; top: -4px; cursor: pointer; }
+.GiftCards #GiftForm { padding: 10px; background: rgb(225, 225, 225); width: 400px; border: 1px solid rgb(167, 167, 167); }
+.GiftCards #ErrorDiv { color: orange; font-weight: bold; }
+.GiftCards #PurchaseButtonContainer { text-align: right; margin-top: 16px; font-weight: bold; color: black; }
+.GiftCards #CreateHeader { display: block; margin: 10px 0px 0px 14px; }
+.GiftCards .GiftHeader { margin: 10px 0px; }
+.GiftCards .GCProduct { background-repeat: no-repeat; height: 109px; width: 421px; margin: 12px 0px; position: relative; }
+.GiftCards .GCTheme { display: inline-block; background-repeat: no-repeat; height: 77px; width: 103px; margin: 0px 12px 0px 0px; position: relative; cursor: pointer; }
+.GiftCards #GCTheme1 { }
+.GiftCards #GCTheme2 { }
+.GiftCards .CheckMark { background-image: url("https://www.roblox.com/images/Gifting/img-unchecked.png"); position: absolute; top: 7px; right: 7px; width: 25px; height: 24px; }
+.GiftCards .GCProductSelected .CheckMark { background-image: url("https://www.roblox.com/images/Gifting/img-checked.png"); }
+.GiftCards .ThemeCheckMark { background: url("https://www.roblox.com/images/Gifting/img-checked-small.png") 0px -25px no-repeat; position: absolute; top: 3px; right: 4px; height: 17px; width: 19px; }
+.GiftCards .GCThemeSelected .ThemeCheckMark { background-position: 0px 0px; }
+.GiftCards #Product0 { background: url("https://www.roblox.com/images/gifting/new/gifting_bc.jpg") center center no-repeat; }
+.GiftCards #Product0:hover { background-color: rgb(40, 61, 104); }
+.GiftCards #Product1 { background: url("https://www.roblox.com/images/gifting/new/gifting_tbc.jpg") center center no-repeat; }
+.GiftCards #Product1:hover { background-color: rgb(102, 51, 0); }
+.GiftCards #Product2 { background: url("https://www.roblox.com/images/gifting/new/gifting_obc.jpg") center center no-repeat; }
+.GiftCards #Product2:hover { background-color: rgb(0, 0, 0); }
+.GiftCards #Product3 { background: url("https://www.roblox.com/images/gifting/new/gifting_anyAmount.jpg") center center no-repeat; }
+.GiftCards #Product3:hover { background-color: rgb(0, 77, 0); }
+.GiftCards .GCThemeClassic { background: url("https://www.roblox.com/images/gifting/theme-thumb-classic.png") 0px 0px no-repeat; }
+.GiftCards .GCThemeClassic:hover { background-position: 0px -77px; }
+.GiftCards .GCThemeChristmas { background: url("https://www.roblox.com/images/gifting/theme-thumb-christmas.png") 0px 0px no-repeat; }
+.GiftCards .GCThemeChristmas:hover { background-position: 0px -77px; }
+.GiftCards .GCThemeJustForYou1 { background: url("https://www.roblox.com/images/gifting/theme-thumb-justforyou1.png") 0px 0px no-repeat; }
+.GiftCards .GCThemeJustForYou1:hover { background-position: 0px -77px; }
+.GiftCards .GCThemeJustForYou2 { background: url("https://www.roblox.com/images/gifting/theme-thumb-justforyou2.png") 0px 0px no-repeat; }
+.GiftCards .GCThemeJustForYou2:hover { background-position: 0px -77px; }
+.GiftCards .ThemePreview { position: absolute; width: 261px; height: 194px; top: 30px; right: 20px; display: none; }
+.GiftCards .GCThemeClassic .ThemePreview { background: url("https://www.roblox.com/images/gifting/theme-preview-classic.png") 0px 0px no-repeat; }
+.GiftCards .GCThemeChristmas .ThemePreview { background: url("https://www.roblox.com/images/gifting/theme-preview-christmas.png") 0px 0px no-repeat; }
+.GiftCards .GCThemeJustForYou1 .ThemePreview { background: url("https://www.roblox.com/images/gifting/theme-preview-justforyou1.png") 0px 0px no-repeat; }
+.GiftCards .GCThemeJustForYou2 .ThemePreview { background: url("https://www.roblox.com/images/gifting/theme-preview-justforyou2.png") 0px 0px no-repeat; }
+.GiftCards .Hint { color: orange; font-weight: bold; font-size: 19px; }
+.GiftCards .GCProduct input { color: rgb(136, 136, 136); }
+.GiftCards .GCProductSelected input { color: rgb(0, 0, 0); }
+.GiftCards .GiftFieldInput { width: 240px; }
+.GiftCards .GiftFieldLabel { color: black; display: inline-block; font-weight: bold; padding-left: 10px; width: 120px; }
+.GiftCards #CustomValueDollars { text-align: right; width: 50px; }
+.GiftCards #CustomValueCents { width: 20px; }

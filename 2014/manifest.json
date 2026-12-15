@@ -5504,6 +5504,34 @@
       "role": "Page stylesheet: StyleGuide.css, Flyouts.css, Leaderboards.css, Navigation.css"
     },
     {
+      "file": "membership/gift-cards/create-20140710.html",
+      "originalUrl": "https://www.roblox.com/upgrades/giftcards.aspx",
+      "capture": "20140710143035",
+      "archiveUrl": "https://web.archive.org/web/20140710143035/https://www.roblox.com/upgrades/giftcards.aspx",
+      "viewer": "Signed out",
+      "role": "Create a Gift Card form. Products 64, 65, 66 and 63, two Just For You designs, name and message fields, a remaining character count and a purchase link. The selected product and design default to 66 and 3.",
+      "limits": "DOM excerpt of div.GiftCards from the replay. The page frame and checkout are outside this excerpt. June 2014 and January 2015 membership captures link this URL. Spring 2013 membership and Buy ROBUX link its mixed-case spelling."
+    },
+    {
+      "file": "membership/gift-cards/create-20140710.css",
+      "originalUrl": "https://www.roblox.com/upgrades/giftcards.aspx",
+      "capture": "20140710143035",
+      "archiveUrl": "https://web.archive.org/web/20140710143035/https://www.roblox.com/upgrades/giftcards.aspx",
+      "role": "The 45 GiftCards rules in the replay of the design form, including artwork paths, coordinates and selected states.",
+      "limits": "CSSOM excerpt. The browser normalized the declarations. Wayback image prefixes have been removed. Compare 2013/spring/css/main-10.css and the images in 2014/frame/css-media/gifting/.",
+      "stylesheets": [
+        "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___66af7e01a32b35fc6c19799f98f6951f_m.css",
+        "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=page___5cf037c77cf74e45b71b8023c26575fc_m.css"
+      ]
+    },
+    {
+      "file": "membership/gift-cards/captures-2012-2015.cdx.json",
+      "originalUrl": "http://www.roblox.com/Upgrades/GiftCards.aspx",
+      "archiveUrl": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fwww.roblox.com%2FUpgrades%2FGiftCards.aspx&from=2012&to=2015&output=json&fl=timestamp,original,statuscode,length,mimetype",
+      "role": "Wayback index of gift card designer captures. The July 10, 2014 response is the only status 200 in this result.",
+      "limits": "Redirects and revisits alone do not identify the content of earlier or later forms."
+    },
+    {
       "file": "membership/gamecards.html",
       "originalFile": "membership/2014B-gamecards/gamecards-20140217133417.source.html",
       "capture": "20140217133417",

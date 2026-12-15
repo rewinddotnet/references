@@ -50,20 +50,26 @@ unverified: no capture of them survives
 The two-step sign-in challenge uses Rewind's verification form inside the
 June 2014 frame. No June 2014 challenge is documented in the search log.
 
-## Site notice colours: July 25, 2014 and February 18, 2015 donors
+## Site notices
 
-June 20, 2014's home capture supplies the SystemAlert box and text
-(/2014/theme.css). ROBLOX set each notice's background inline, and no
-April-June 2014 page with a notice is preserved: a search of references/
-for `SystemAlertDiv` with an inline `background-color` (November 11, 2026)
-found only later pages. The announcement blue, `#6E99C9`, follows the
-nearest, July 25, 2014's item page
-(`references/renders-2014/pages/item-137729943-20140725212107.html`); the
-maintenance red, `#FF0000`, follows the one red notice found, February 18,
-2015's catalog page
-(`references/catalog/filters-recovered-2026-10-07/pxMin-20150218180116.html`).
+The [April 17, 2014 Sets capture](../../sets/sets-20140417.html) preserves
+a maintenance warning at 07:38:23 UTC. Its `ctl00_ctl00_SystemAlertDiv`
+sets a red background (`#FF0000`). Inside `SystemAlertText`, spans specify
+`#222222` and Arial, with the message in a `strong` element. The warning
+has no icon. The [June base stylesheet](main.css) supplies the box rules.
+The [August 21 owner profile](../../profiles/august/20140821-maintenance-alert.png)
+shows the same warning above the status form.
 
-`SystemAlert2014`
+For comparison, the [September 2013 Rixty fragment](../../../2013/spring/alerts/rixty-maintenance-20130904.html)
+includes an `Exclamation` element before its text. The
+[July 25, 2014 item page](../../renders/pages/item-137729943-2014-07-25.html)
+has a blue announcement (`#6E99C9`). This is a donor for the June announcement colour.
+
+The [February 18, 2015 catalog](../../../2015/catalog/filters/pxMin-2015-02-18.html)
+uses a red box with an inline black text span (`#000000`) and no icon.
+The [Home recording that day](../../../2015/home/empty-home-video/empty-home-02-00s-500ms.png)
+shows the same purchase warning in an orange strip. These examples establish
+the appearance of the individual notices. The site could style each message separately.
 
 ## Rewind pages, drawn as 2015 draws them
 

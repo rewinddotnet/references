@@ -109,6 +109,24 @@ The remaining 18 positions have different display names. P and V indicate the pl
 
 The New and Cool selection rotates. None of the 24 later selections has a confirmed picture under the same title and place ID in this archive. For example, [contest 27 in 2015](captures/contest-27-2015-02-04.html) calls place 22166346 “Aftermath”, while [contest 39’s leaderboard](../../../2013/spring/contests/pages/leaders-39.html) calls it “Nuclear survivation”. The earlier thumbnail cannot establish its later appearance.
 
+Fourteen distinct places use the same CDN digest `9e040ba7900f5c822bf2a71047055455` in the February 4 overviews for contests 28, 29, 33, 35–38, 40, 41, 43, 45, 47, 48 and 50. For example, [contest 28](captures/contest-28-2015-02-04.html) lists place 26244495 and [contest 50](captures/contest-50-2015-02-04.html) lists place 65870956. [Contest 34](captures/contest-34-2015-02-04.html) and [contest 42](captures/contest-42-2015-02-04.html) share a second digest, `a68bdcf6ebfbf62ab74c937822271ee4`, for places 38852933 and 51442326. The original bytes for both digests are missing. Whether they showed placeholders is unverified.
+
+### Fortify Daventry Hills portraits
+
+The [February 4, 2015 overview](captures/contest-49-2015-02-04.html) and [February 27, 2013 overview](../../../2013/spring/contests/pages/overview-49.html) agree on these nine displayed names, ranks and scores. The 2015 HTML specifies a 48 × 48 image for each row. Each linked PNG is an earlier portrait at that size. The second-place entries show different creator names in the two responses, so that row has no verified portrait for the later name.
+
+| Row | Name | Score | February 2015 CDN digest | February 2013 portrait |
+| --- | --- | ---: | --- | --- |
+| P1 | SonicDude02 | 1866 | `25e042d4e63e47f4ee96ab3dc912a988` | [b9c457fe05](../../../2013/spring/contests/media/b9c457fe0523d6925311ff053e185829.png) |
+| P3 | WafflzDude | 1861 | `7bb9c056e9522b5f0f52eb6deca0e9f5` | [378f9489dc](../../../2013/spring/contests/media/378f9489dcb83f35e808e1708aebfd51.png) |
+| P4 | freezingninja | 1841 | `e99c7362b21daa2e25652e3af3d5a31d` | [aa2bf2ada0](../../../2013/spring/contests/media/aa2bf2ada0d99a04f1109e9bbc0e4636.png) |
+| P5 | Frivo | 1816 | `1ecca34642381819f17ea42e4736c026` | [1de69c875a](../../../2013/spring/contests/media/1de69c875ad8dea531882b977d43dfc1.png) |
+| V1 | Grimwold | 99% | `cc489cb955da9b2383781b64751d0187` | [a5e473f070](../../../2013/spring/contests/media/a5e473f07068e4b4f9ae55cc559728b4.png) |
+| V2 | TwinCities | 97% | `cea61d0eb05c88887dcb2c0cea26555c` | [30ba875683](../../../2013/spring/contests/media/30ba875683091de4fc1ff11a7c94e68e.png) |
+| V3 | iJJamAwesome | 96% | `b18162d16fb54ced938079944d42bcbf` | [06cc917049](../../../2013/spring/contests/media/06cc917049e9904d8965a20bc1530bff.png) |
+| V4 | MooMoos914 | 95% | `ecb02695b13076000cb012f7621d0973` | [2da4284c54](../../../2013/spring/contests/media/2da4284c54fe722f7a8c348b2ee545ba.png) |
+| V5 | captinrex202468 | 94% | `10669d6d8ad5601c41f81414e927fbf2` | [5f259f4893](../../../2013/spring/contests/media/5f259f489375beee9e2eb68c57331c93.png) |
+
 ## Leaderboard image identity
 
 The 25 leader pages list 500 places and 250 voters. Each name and score is taken from the corresponding results page above. In 719 positions the MD5 of the archived PNG equals the digest in that page’s image URL. Four positions explicitly use the original [unapproved-place graphic](../../../2013/spring/contests/media/p1-unapprove-160x100.png). For the remaining 27, the numeric place or user ID, rank and score match across two captures of the same results. The table identifies the earlier image for each row.

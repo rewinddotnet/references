@@ -10,6 +10,12 @@ All fifteen February corporate documents in [the corporate captures](captures/) 
 - The [corporate override](../site-pages/pages/styles/about-style.css#L128-L156) positions the control at the left. It overrides the parent theme's 280 pixel drawer with a 200 pixel drawer and shifts the page to the right by the same amount.
 - In the script's `toggleMenu`, a parent link with a submenu expands its list. The [Press list](../site-pages/pages/captures/parents.html#L128-L143) has a separate Recent News link to the Press landing page. Opening Press must leave the other links reachable.
 
+## What covers the page during loading?
+
+The [February Contact document](../site-pages/pages/captures/contact.html#L157) places a spinner inside `#overlay`. The [parent stylesheet](../site-pages/pages/styles/about-import-style.css#L19-L52) makes the overlay a white, fixed layer over the entire viewport. Its stacking order is higher than the open menu. The same CSS suppresses it for mobile and no-loader states.
+
+The [Contact script request](../site-pages/pages/captures/contact.html#L256-L259) specifies Voolium 1.0.3.1. In the [March 10 script of that version](../blog/scripts/jquery.functions.min-2015-03-10.js), `pageLoad` calls `hideOverlay` if the layer is visible. The spinner and overlay fade out, then the body gains `loaded`. The loading timer can also trigger the dismissal. For a static replay of the loaded page, hide the overlay and add `loaded` without running the archived scripts. The exact February timing remains unverified.
+
 ## Header and video sizes
 
 The [corporate home page, February 26](../site-pages/pages/captures/about.html#L480-L483) specifies 80 percent. The [blog home page](../site-pages/pages/captures/blog.html#L511-L514) specifies 20 percent. The donor's `windowHeader` applies these to eligible home headers only. It measures the bar and content, uses the remaining height for the hero and falls back to natural height when the content does not fit.

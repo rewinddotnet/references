@@ -1,0 +1,28 @@
+{
+  "title": "Copy Decal ID on right click",
+  "posts": [
+    {
+      "url": "https://devforum.roblox.com/t/copy-decal-id-on-right-click/26806/11",
+      "postId": 302038,
+      "author": "EchoReaper",
+      "published": "2016-09-11T00:27:59.051Z",
+      "observation": "The author describes automatic conversion in Studio image fields as a recent change."
+    },
+    {
+      "url": "https://devforum.roblox.com/t/copy-decal-id-on-right-click/26806/13",
+      "postId": 302042,
+      "author": "EchoReaper",
+      "published": "2016-09-11T00:56:54.913Z",
+      "observation": "The author copied the number from a decal page URL into Studio and saw the image ID replace it."
+    },
+    {
+      "url": "https://devforum.roblox.com/t/copy-decal-id-on-right-click/26806/16",
+      "postId": 302352,
+      "author": "Seranok",
+      "published": "2016-09-12T18:00:02.407Z",
+      "observation": "In reply to a question about timing, Seranok linked the August 5 official changelog.",
+      "linkedPost": "https://devforum.roblox.com/t/roblox-official-changelog/25964/11"
+    }
+  ],
+  "scope": "These reports describe the Studio editor in September 2016. The example does not establish a fixed numerical offset between IDs."
+}

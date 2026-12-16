@@ -1534,9 +1534,34 @@
       "title": "Dominus Infernus, a Hat by ROBLOX - ROBLOX (updated 4/3/2012 12:09:06 PM)",
       "limits": "Earlier page for comparison with Spring 2013.",
       "sha256": "9bdba0463be0b3edbaf095ddf00b56ecb65d662e48a61cd6b2ff4ba53f620c16"
+    },
+    {
+      "file": "studio/decal-ids/decal-properties-2016-09-11.json",
+      "originalFile": "26806/13.json",
+      "originalUrl": "https://devforum.roblox.com/t/copy-decal-id-on-right-click/26806/13",
+      "capture": "2016-09-11 and 2016-09-12, retrieved 2026-12-16",
+      "role": "Post summaries connecting automatic decal ID conversion in Properties to the August 2016 changelog.",
+      "sha256": "4c7606db4b11cb74234c043c3af5fde0b700b8d981f272c66eb35686f8aab23c"
+    },
+    {
+      "file": "studio/decal-ids/image-property-2018-01-06.json",
+      "originalFile": "74249/5.json",
+      "originalUrl": "https://devforum.roblox.com/t/asset-loading-techniques/74249/5",
+      "capture": "2018-01-06, retrieved 2026-12-16",
+      "role": "Later counterexample to subtracting one from a decal ID and a description of the distinction between the editor and Lua.",
+      "sha256": "f57a62149d70945347bce51cf606fbfc5f85f45b87ee04c5b1c273959d9d66fb"
+    },
+    {
+      "file": "studio/decal-ids/properties-2016-08-05.json",
+      "originalFile": "25964/11.json",
+      "originalUrl": "https://devforum.roblox.com/t/roblox-official-changelog/25964/11",
+      "capture": "2016-08-05, retrieved 2026-12-16",
+      "role": "Official changelog excerpt dating support for bare content IDs in the Studio Properties widget.",
+      "sha256": "bc539ae6e288a940d99879679021ed8ca6db9a73a43047e218bd7b0105908799"
     }
   ],
   "notes": {
+    "studio/decal-ids": "The February 8, 2015 wiki tutorial at 2015/develop/upload-wiki/wiki-how-to-upload-a-decal-20150208.html describes inserting a decal through Toolbox or Game Explorer. The later sources date the Properties shortcut outside the three target windows. They do not establish every URL format accepted by earlier editors.",
     "rendering": {
       "runtime/catalog/package-preview": {
         "purpose": "ROBLOX's blue and mint R6 clothing templates used to reconstruct the checkerboard on complete, untextured body package thumbnails.",

@@ -12,4 +12,4 @@ Each top-level directory has a `manifest.json` mapping its clean file paths back
 | `2014/` | `2014/manifest.json` | April–June 2014 captures, June browser-cache frame, blog/corp captures, 2014 renders, June runtime/bootstrapper evidence, and 2014 feature captures |
 | `2015/` | `2015/manifest.json` | December 2014–February 2015 captures, authenticated captures, blog/corp/site-pages, Studio captures, and 2015 feature captures |
 | `mobile/` | `mobile/manifest.json` | Unified `m.roblox.com` captures (`captures/`), signed-in screenshots (`screenshots/`), and 2013–2015 mobile video frames (`video/`) |
-| `shared/` | `shared/manifest.json` | Cross-era captures (`catalog-item/`, `game-detail/`, `groups/`, `profiles/`), out-of-window donors (`donors/`), and engine thumbnail scripts (`rendering/`) |
+| `shared/` | `shared/manifest.json` | Cross-era captures (`catalog-item/`, `game-detail/`, `groups/`, `profiles/`), out-of-window donors (`donors/`), Studio release evidence (`studio/`) and engine thumbnail scripts (`rendering/`) |

@@ -384,7 +384,8 @@
       "originalFile": "spring/blog/2013-04-purchase-and-trade-multiple-copies-of-limited-items-20130419231936.source.html",
       "capture": "20130419231936",
       "originalUrl": "http://blog.roblox.com:80/2013/04/purchase-and-trade-multiple-copies-of-limited-items/",
-      "role": "Purchase and Trade Multiple Copies of Limited Items Today | Roblox Blog"
+      "role": "Purchase and Trade Multiple Copies of Limited Items Today | Roblox Blog",
+      "sha256": "5b193cd02f385c211b899f585b7a2360127f4644486889c9d91acc76f31f6c73"
     },
     {
       "file": "spring/blog/2013-04-spotlight-the-house-that-manops5-built.html",
@@ -2851,7 +2852,10 @@
       "originalUrl": "http://blog.roblox.com/wp-content/uploads/2013/03/Sell-Item-Model.png",
       "capture": "20131110183504",
       "archiveUrl": "https://web.archive.org/web/20131110183504id_/http://blog.roblox.com/wp-content/uploads/2013/03/Sell-Item-Model.png",
-      "role": "Image donor for the Spring blog site at the captured path."
+      "role": "The Classic ROBLOX Fedora owner opens Sell Your Collectible Item. A serial-number selector lists several copies. The price, marketplace fee, proceeds, Sell Now and Cancel are visible. Behind the dialog the price box places the owned and sold counts immediately below the private-sellers link.",
+      "dateBasis": "The April 16, 2013 Roblox blog post in spring/blog/2013-04-trading-multiple-limited-items.html embeds this exact image URL. March is the upload directory. November 10 is the Wayback retrieval date for the image.",
+      "limits": "The screenshot shows several numbered copies and a 25% fee. It does not show an open gear menu or a single-copy form. The May 21 Dominus Infernus page specifies a 30% fee.",
+      "sha256": "da9db8040f69464cf778a35b8e085cd8376f202c19359f16d6aef8052a502e86"
     },
     {
       "file": "spring/blog/media/blog-2013-04-Arrow-Binary-Chart.jpg",
@@ -23751,7 +23755,8 @@
       "limits": "This is an item detail with private sale listings. The header says Builders Club, while the May 18 Dominus Empyreus page says Upgrade.",
       "imageFile": "2015/catalog-item/media/limited-overlay.png",
       "relatedPage": "2015/catalog-item/winter/dominus-infernus-20150126.html",
-      "sha256": "b7b15112c2d6fd4cfd756a6a8371e19575645511287dcc261c7c6baa7bca9f43"
+      "sha256": "b7b15112c2d6fd4cfd756a6a8371e19575645511287dcc261c7c6baa7bca9f43",
+      "resaleDialog": "SellItemModalContainer contains the collectible sale heading, a 30% fee setting and the Builders Club membership prompt. The presence of a hidden template does not establish which viewers saw the action."
     },
     {
       "file": "catalog-item/may/telamon-hair-20130523.html",

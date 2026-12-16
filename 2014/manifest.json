@@ -14058,7 +14058,8 @@
       "role": "The Develop link as highlighted in the author’s first step. This small image is magnified.",
       "viewer": "Signed-in creator following the place-building workflow.",
       "limits": "This is the original image linked by the tutorial, including its original crop and scale. The date is publication. A single workflow does not establish every setting or account state.",
-      "sha256": "12fa795185758c8588c328341c181b382c80d958471fd64e122a22ee35f1ce51"
+      "sha256": "12fa795185758c8588c328341c181b382c80d958471fd64e122a22ee35f1ce51",
+      "articleEvidence": "The first step of the May 26 article directs a signed-in creator to choose Place from the green Build New dropdown. The text names that entry only. The linked image itself shows the Develop link."
     },
     {
       "file": "create-place/obby-tutorial/20140526-basic-settings.png",
@@ -17332,7 +17333,7 @@
     "capture/develop/2014M-develop-video/saY_UGCWNd8-storyboard-6.jpg": "uploaded June 19, 2014 (watch page uploadDate 2014-06-19T15:59:08-07:00); sheets fetched November 2, 2026",
     "capture/develop/2014M-develop-video/saY_UGCWNd8-storyboard-7.jpg": "uploaded June 19, 2014 (watch page uploadDate 2014-06-19T15:59:08-07:00); sheets fetched November 2, 2026",
     "develop/develop-video/scope": "references/develop/2014M-develop-video/",
-    "develop/develop-video/notes": "[\"From about 1:36 the Develop page shows only the My Creations and Developer Exchange tabs, a green Build New button above an eleven-section menu (Places, Shirts, T-Shirts, Pants, Models, Decals, Audio, Plugins, Animations, Ads, Games, read with the T-Shirts row selected) and rows with Total Sales and Last 7 days. HistoricalCreatorShell2015.svelte draws the 2014 theme's Develop from it.\",\"Build New's dropdown items are not legible in any frame: Rewind's list (Place, Shirt, T-Shirt, Pants, Decal, Audio, Animation, Ad) is a reconstruction from the menu's creatable sections.\",\"The frames show one real player's screen; they are evidence only and are never served.\"]",
+    "develop/develop-video/notes": "[\"From about 1:36 the Develop page shows only the My Creations and Developer Exchange tabs, a green Build New button above an eleven-section menu (Places, Shirts, T-Shirts, Pants, Models, Decals, Audio, Plugins, Animations, Ads, Games, read with the T-Shirts row selected) and rows with Total Sales and Last 7 days. HistoricalCreatorShell2015.svelte draws the 2014 theme's Develop from it.\",\"The dropdown contents are illegible here. The May 26 tutorial linked from create-place/obby-tutorial/20140526-develop-button.png confirms Build New ? Place. The open menu in 2013/create/build-menu/20130411-build-277s.png is an earlier donor for the other entries. Visible sidebar categories alone do not establish dropdown choices.\",\"The frames show one real player's screen; they are evidence only and are never served.\"]",
     "develop/develop-video/label": "June 19, 2014 recording saY_UGCWNd8 (\"Roblox how to make a transparent T-Shirt 2014\"): the signed-in Develop page",
     "develop/game-pass-video/notes": "[\"Signed-in owner, Chrome at about 67% zoom. Same page as the December 2014 sources (references/develop/2014D-game-pass-builder) the 2014 theme serves.\",\"The August 9, 2014 recording is under the August 2014 Navigation2014 chrome (Internet Explorer, signed in); its preview step is the one the 2014 theme serves (references/develop/2014D-game-pass-builder).\"]",
     "develop/game-pass-video/label": "2014M-2014L · Game Pass Builder in April 25 and August 9, 2014 recordings",

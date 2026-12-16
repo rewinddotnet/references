@@ -15027,7 +15027,10 @@
       "originalUrl": "https://www.youtube.com/watch?v=YG9zinDL1I8",
       "published": "2015-03-19T19:05:26-07:00",
       "publishedUtc": "2015-03-20T02:05:26Z",
-      "videoDurationSeconds": 537
+      "videoDurationSeconds": 537,
+      "role": "The signed-in creator sees My Creations with Ads selected. Beneath Ads the empty-state sentence links to How Advertising Works. The right column contains a tall ad.",
+      "limits": "This March 19 recording shows the empty Ads section. It does not establish how every creator started an ad, or the wording in 2013 or June 2014.",
+      "sha256": "36c2767f9eea0fd8924bc001d5d8271c253fb7f3b4352f14c0b570e2b6f3e674"
     },
     {
       "file": "user-ads/management/ad-management-178s-590693us.jpg",
@@ -16638,8 +16641,9 @@
       "historySha1": "efbe6a11b0169eba974d691b0cf4e476a5e72e48",
       "imageArchiveSha1": "a61a5b24d463212976cff7a4d9130af79caf575b",
       "dateBasis": "The revision timestamp belongs to the original Roblox Wiki file page. There is no separate capture timestamp in this export.",
-      "role": "Group permissions with Create and edit group games highlighted.",
-      "sha256": "8717b50a543c751564048ad932d2a3a4955695a0e5e34eac61a2db89e8621d58"
+      "role": "The Change Permissions For Member dialog has Posts, Members, Assets and Miscellaneous sections above Save and Cancel. Assets is expanded with one permission per row. The other sections are closed.",
+      "sha256": "8717b50a543c751564048ad932d2a3a4955695a0e5e34eac61a2db89e8621d58",
+      "limits": "A May 6 donor for the older Roles table. The red outline highlights the group-games option. It does not establish the February permission set, the default open section or how opening a second section behaved."
     },
     {
       "file": "develop/later-wiki/GroupGameVisible.png",

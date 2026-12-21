@@ -1,0 +1,68 @@
+{
+  "purpose": "Early 2015 My Messages. The Dec 2015 CSS under ../late reflects a larger thumbnail and taller rows.",
+  "inbox": {
+    "url": "https://www.youtube.com/watch?v=R5nFSYeQv5c",
+    "title": "How to change Acc Blurb on roblox.",
+    "published": "2014-12-09",
+    "width": 1920,
+    "height": 1080,
+    "frames": [
+      {
+        "file": "20141209-inbox.png",
+        "seconds": 1,
+        "crop": {
+          "left": 208,
+          "top": 302,
+          "width": 1240,
+          "height": 399
+        },
+        "sha256": "cc4c0ecd25e7df1692a789603260a88b550369e86221df1ba5332986080aa36a",
+        "detail": "The signed-in Inbox and page indicator above the first rows. Use the 783px inbox width to account for display scaling."
+      }
+    ]
+  },
+  "january": {
+    "url": "https://www.youtube.com/watch?v=8Xiln3Qj6R4&t=268s",
+    "published": "2015-01-25",
+    "existingFile": "../archive-toolbar-video/archive-toolbar-268s.png",
+    "sha256": "4b724f22f07faadb0ae7356d83d38edca32dbe1e363f06a5700c06774e2f2083",
+    "detail": "In the two-message Inbox the rows measure about 43px at a scaled width of 737px. At 271.2s both selection boxes have been checked individually."
+  },
+  "archive": {
+    "source": "Roblox Wiki (deleted file, recovered from the Wayback Machine)",
+    "original": "https://static.wikia.nocookie.net/roblox/images/7/71/A_archive_filled_with_strange_girl_messages%2C_you_can_see_my_name_in_it.PNG/revision/latest?cb=20150309080716",
+    "wayback": "https://web.archive.org/web/20231008025643id_/https://static.wikia.nocookie.net/roblox/images/7/71/A_archive_filled_with_strange_girl_messages%2C_you_can_see_my_name_in_it.PNG/revision/latest?cb=20150309080716",
+    "uploaded": "2015-03-09T08:07:16Z",
+    "sha256": "1e6da6ea095cac1932e4ebc8055a7c349272d628c13fd07d089a3d7fbdc3ce2b",
+    "width": 786,
+    "height": 610,
+    "crops": [
+      {
+        "file": "20150309-first-row.png",
+        "left": 0,
+        "top": 0,
+        "width": 786,
+        "height": 45,
+        "sha256": "082d9da6c22d090e549032788eb07a20e1d6c5f167d26471934985163043b6f2"
+      },
+      {
+        "file": "20150309-column.png",
+        "left": 0,
+        "top": 0,
+        "width": 89,
+        "height": 603,
+        "sha256": "86e9be691059337283ff4609bdc2ef0d7d80c4c85110ef654bca86cd4ef87b8d"
+      },
+      {
+        "file": "20150309-dates.png",
+        "left": 662,
+        "top": 0,
+        "width": 124,
+        "height": 603,
+        "sha256": "ab11a88f17d9a5a10b4f127a6ea579ce1682a04065f02bce58de843fcc5bc6dc"
+      }
+    ],
+    "detail": "The March 9 image has no visible tabs. The uploader identifies it as Archive. The first row, avatar column and dates omit unsolicited links. The 783px row has a 46px pitch, a 35px avatar at x+42, the text column at x+91 and the date at x+662. Adjacent row boundaries at y42 and y88 repeat down the screenshot."
+  },
+  "limits": "The January and December recordings show the Inbox. The March 9 Archive confirms the scale just outside the target window. Pixel positions do not establish the original stylesheet declarations or Windows control rendering."
+}

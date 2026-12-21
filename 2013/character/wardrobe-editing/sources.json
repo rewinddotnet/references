@@ -1,0 +1,105 @@
+[
+  {
+    "originalUrl": "https://www.youtube.com/watch?v=JrdAbs3tzXo",
+    "title": "Roblox how to make a t-shirt",
+    "channel": "Moonwalkergirl77",
+    "date": "20130428",
+    "dateSource": "YouTube upload_date",
+    "source": {
+      "width": 1158,
+      "height": 720,
+      "r_frame_rate": "30/1",
+      "duration": "401.466667"
+    },
+    "sourceSha256": "7fecd3c60edd8ab357861c2c2a631484118c7ab71bbc2de18653178a7799860c",
+    "method": "FFmpeg -ss, one native-resolution frame. Crop in source pixels (left, top, width, height). No scaling.",
+    "crop": [
+      102,
+      0,
+      918,
+      644
+    ],
+    "frames": [
+      {
+        "file": "20130428-JrdAbs3tzXo-71.5s-create-click.png",
+        "url": "https://www.youtube.com/watch?v=JrdAbs3tzXo&t=71s",
+        "seconds": 71.5,
+        "observed": "T-Shirts selected. A red click indicator on Create and a loading sign at /My/Character.aspx.",
+        "sha256": "c86d6947f1ad12dbe757c0fc2c9a458b832b39974f5ff72ad506dbe159536457"
+      },
+      {
+        "file": "20130428-JrdAbs3tzXo-147.5s-tshirt-builder.png",
+        "url": "https://www.youtube.com/watch?v=JrdAbs3tzXo&t=147s",
+        "seconds": 147.5,
+        "observed": "The resulting T-Shirt Builder on /My/ContentBuilder.aspx?ContentType. The recording watermark conceals the value. The instructions tell the user to click to wear their shirt in Wardrobe.",
+        "sha256": "1b3d6901269b63e3af2b3bb0f8033d87ceaa551acec6af34e82f152f34f31878"
+      }
+    ]
+  },
+  {
+    "originalUrl": "https://www.youtube.com/watch?v=TQ6XQ8wN_cM",
+    "title": "Roblox best look for rich people! [HD]",
+    "channel": "BlueMinder BlueWhale",
+    "date": "20130503",
+    "dateSource": "YouTube upload_date",
+    "publishedUtc": "2013-05-03T02:36:15.000Z",
+    "source": {
+      "width": 1246,
+      "height": 720,
+      "r_frame_rate": "30/1",
+      "duration": "186.266667"
+    },
+    "sourceSha256": "54e208880ac99a7d505932e197fe814121d12d7c68022448fd01477e5b3d3205",
+    "method": "FFmpeg -ss, one native-resolution frame. Crop in source pixels (left, top, width, height). No scaling.",
+    "crop": [
+      180,
+      108,
+      850,
+      526
+    ],
+    "frames": [
+      {
+        "file": "20130503-TQ6XQ8wN_cM-0.5s-tshirts.png",
+        "url": "https://www.youtube.com/watch?v=TQ6XQ8wN_cM&t=0s",
+        "seconds": 0.5,
+        "observed": "Wardrobe on T-Shirts. Shop and Create, two rows of four Wear buttons, and First Previous 1 2 3 4 5 ... Next Last.",
+        "sha256": "b5c7546838fdbde548699163270baf12c5abb7974d8de0cf038acfee629d9d34"
+      },
+      {
+        "file": "20130503-TQ6XQ8wN_cM-8s-outfit.png",
+        "url": "https://www.youtube.com/watch?v=TQ6XQ8wN_cM&t=8s",
+        "seconds": 8,
+        "observed": "Two matching 175px-tall Current Outfit rows with alignment of the Avatar Colors and Current Outfit subheads. Second row extends below the recording.",
+        "sha256": "5fd4a4d18f1a905180d090cfcaf685e48d54fe314d0c09e38753591c716ec064"
+      },
+      {
+        "file": "20130503-TQ6XQ8wN_cM-11.5s-one-outfit.png",
+        "url": "https://www.youtube.com/watch?v=TQ6XQ8wN_cM&t=11s",
+        "seconds": 11.5,
+        "observed": "Fallen Artemis Bow with a single Type: Gear detail, then its own one-page pager a row below.",
+        "sha256": "1561d797e2a34ccce5720338140f77d90febaad875d04822b73de3a671647a10"
+      },
+      {
+        "file": "20130503-TQ6XQ8wN_cM-13s-empty-outfit.png",
+        "url": "https://www.youtube.com/watch?v=TQ6XQ8wN_cM&t=13s",
+        "seconds": 13,
+        "observed": "Immediately after the last removal, the itemless Current Outfit message and pager have no number.",
+        "sha256": "83806916ae587972f7adb6a29aa32a3d4f35927134238b6a2e8e6aad7680b9b4"
+      },
+      {
+        "file": "20130503-TQ6XQ8wN_cM-36.3s-palette.png",
+        "url": "https://www.youtube.com/watch?v=TQ6XQ8wN_cM&t=36s",
+        "seconds": 36.3,
+        "observed": "The body color dialog, white grid separating eight rows and eight columns, gray frame and upper right close control.",
+        "sha256": "7de2f8d4c5213b94153928fc472fe0373ad3c35e396ff5a493ed7c5cba818df7"
+      },
+      {
+        "file": "20130503-TQ6XQ8wN_cM-52.5s-right-arms.png",
+        "url": "https://www.youtube.com/watch?v=TQ6XQ8wN_cM&t=52s",
+        "seconds": 52.5,
+        "observed": "The blue spinner beside Right Arms with no Shop or Create link and no bold category.",
+        "sha256": "10398b5919b3937c5c3b2ed418eff6c8861d3548018b28bf39d331eeadfaa4c1"
+      }
+    ]
+  }
+]

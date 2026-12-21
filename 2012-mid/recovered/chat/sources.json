@@ -1,0 +1,131 @@
+{
+  "scope": "June 2012 website chat and parties",
+  "method": "The static chat bundle and button are unmodified originals. YouTube images are unscaled control-only PNG crops of numbered video stills. Publication dates come from the watch-page metadata. Coordinates in pixels start at the poster top left. Numbered stills do not establish exact playback times. July and August are corroboration only.",
+  "sources": [
+    {
+      "file": "chat-20120625.min.js",
+      "date": "2012-06-25",
+      "original": "http://www.roblox.com/js/m/chat___FVUI_1vUzJarxY0-ZlEb1t1Fipd0G5whERBMULtDKPY1_m.js",
+      "archiveUrls": [
+        "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June%202012%20%28Chrome%29/http%20roblox.com/chat___FVUI_1vUzJarxY0-ZlEb1t1Fipd0G5whERBMULtDKPY1_m.js",
+        "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/http%20roblox.com/chat___FVUI_1vUzJarxY0-ZlEb1t1Fipd0G5whERBMULtDKPY1_m%5B1%5D.js"
+      ],
+      "evidence": "Linked by signed-in/home/jun25-2012_My-Home.aspx.html, line 54. June Chrome and June–July IE archives yield the same static bundle byte for byte. The second archive lists 2012-06-29 03:39. No page data or cookies included. Static source for reading only.",
+      "length": 65203,
+      "sha256": "b4f9d1616a9618acd9f3a43f39c1b8e79b6b3abf31cd3335fac36c01a56ee13e",
+      "observations": [
+        "Party.ToggleTab(true) expands the roster, opens Party and changes its tab class.",
+        "Party.GetMemberListAsHtml expands partyMemberTemplate with 24px avatars, status, pending or Report text and the red Kick button, including for pending members. Party.GenerateReportUserURLHTML confirms before navigation.",
+        "Party.Refresh writes blue sender names, double breaks, leader-only invitations and no-game instructions. Party.InviteUser shows the full-party alert at Party.MaxPartySize (6 in June 25 Home). The two invitation fields start gray.",
+        "ChatBar scripts define roster tabs, menus, online state and private chat rendering."
+      ]
+    },
+    {
+      "file": "8a762994af1e122de8ac427005ac3d9b.png",
+      "date": "2012-06-25",
+      "original": "http://imagesak.roblox.com/8a762994af1e122de8ac427005ac3d9b.png",
+      "url": "https://images.rbxcdn.com/8a762994af1e122de8ac427005ac3d9b.png",
+      "sha256": "64bf20c3f0401247ec30404d5d7aa0d556779c57ea5885ba56b7348a3d8796f3",
+      "width": 12,
+      "height": 13,
+      "observations": [
+        "June 25 chat-and-party-dock.fragment.html references this exact content address in the Settings tab. The displayed dash closes the full roster."
+      ]
+    },
+    {
+      "file": "20120622-party-empty.png",
+      "source": "https://www.youtube.com/watch?v=ZJ5c9PlrgZ0",
+      "published": "2012-06-22T13:29:24-07:00",
+      "poster": "https://i.ytimg.com/vi/ZJ5c9PlrgZ0/maxres1.jpg",
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sourceSha256": "01ae6658f22c36d6246555c706ebd14d0471da97bb43f6379e250cc076e008c4",
+      "crop": {
+        "left": 1061,
+        "top": 438,
+        "width": 201,
+        "height": 181
+      },
+      "sha256": "93fe0771f13dd0f4d07d6128ae23163d40aedef71cdea0f7ef5c5fb354cc8db2",
+      "observations": [
+        "Empty Party window. Regular blue title, minimize dash, centered invitation, gray username hint. Native text controls reflect this historical browser."
+      ]
+    },
+    {
+      "file": "20120622-party-tab.png",
+      "source": "https://www.youtube.com/watch?v=ZJ5c9PlrgZ0",
+      "published": "2012-06-22T13:29:24-07:00",
+      "poster": "https://i.ytimg.com/vi/ZJ5c9PlrgZ0/maxres1.jpg",
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sourceSha256": "01ae6658f22c36d6246555c706ebd14d0471da97bb43f6379e250cc076e008c4",
+      "crop": {
+        "left": 1123,
+        "top": 622,
+        "width": 146,
+        "height": 16
+      },
+      "sha256": "87b0699bbc9615cf316e72bea0853e395b8e062fbcbcd0bca5dfdd746b88f7bc",
+      "observations": [
+        "Selected Party tab beside Settings and its blue dash."
+      ]
+    },
+    {
+      "file": "20120622-best-friends-empty.png",
+      "source": "https://www.youtube.com/watch?v=ZJ5c9PlrgZ0",
+      "published": "2012-06-22T13:29:24-07:00",
+      "poster": "https://i.ytimg.com/vi/ZJ5c9PlrgZ0/maxres1.jpg",
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sourceSha256": "01ae6658f22c36d6246555c706ebd14d0471da97bb43f6379e250cc076e008c4",
+      "crop": {
+        "left": 0,
+        "top": 622,
+        "width": 276,
+        "height": 84
+      },
+      "sha256": "6d107c76551cd1a91ddf1bde626544c750a12bc39607977aa7b3ebb1d47550a3",
+      "observations": [
+        "Best Friends selected, then Online Friends, Recent and Chats. Empty-state help link."
+      ]
+    },
+    {
+      "file": "20120731-recent-tab.png",
+      "source": "https://www.youtube.com/watch?v=LplH24G69VE",
+      "published": "2012-07-31T14:16:55-07:00",
+      "poster": "https://i.ytimg.com/vi/LplH24G69VE/maxres2.jpg",
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sourceSha256": "52550ca3216183814f3effc07dea34cde0bc3dc50c37ffacf9c04b907f9cf72a",
+      "crop": {
+        "left": 5,
+        "top": 581,
+        "width": 320,
+        "height": 19
+      },
+      "sha256": "1cc33de3db5bebcca82a38fa7d0abf163d7f9600a3803cbcaf36386c026802ea",
+      "observations": [
+        "Near-period corroboration. Recent selected. Excludes the user cards below."
+      ]
+    },
+    {
+      "file": "20120804-party-empty.png",
+      "source": "https://www.youtube.com/watch?v=Rah2k6J-aDA",
+      "published": "2012-08-04T21:34:13-07:00",
+      "poster": "https://i.ytimg.com/vi/Rah2k6J-aDA/maxres1.jpg",
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sourceSha256": "b146dcc62f91bcc52054ac9fe1576a718b3a8897c1e449c2b73d86258ca3487b",
+      "crop": {
+        "left": 895,
+        "top": 456,
+        "width": 176,
+        "height": 159
+      },
+      "sha256": "ffc2d1faeb667bdc3a476e8f84f347c9f0e5aa87ed7a8ed39dd5a65f157fa3f1",
+      "observations": [
+        "Near-period corroboration of the title, gray field, spacing and native Invite controls."
+      ]
+    }
+  ]
+}

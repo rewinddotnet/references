@@ -1,0 +1,70 @@
+{
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=7BtdfgyUT-0&t=26s",
+      "title": "Roblox How the Trade System Works...",
+      "published": "2012-07-12T15:55:29.000Z",
+      "timestampSeconds": 26,
+      "frame": {
+        "width": 720,
+        "height": 480
+      },
+      "note": "My/Groups.aspx in a July 12, 2012 recording of a monitor. The People hover is a gray gradient on a dark primary row. The edge of a muted logo and the dark banner are visible. Exposure and camera angle preclude exact color sampling. No membership selection is shown.",
+      "crops": [
+        {
+          "file": "20120712-navigation-hover.png",
+          "crop": {
+            "left": 6,
+            "top": 359,
+            "width": 705,
+            "height": 84
+          },
+          "sha256": "1773df1cf207719fcd3ee941e1b41344ebff975c49889cbabdb274840124edb6"
+        },
+        {
+          "file": "20120712-partial-logo.png",
+          "crop": {
+            "left": 7,
+            "top": 310,
+            "width": 100,
+            "height": 45
+          },
+          "sha256": "efc9fb25382a72eec1569f1f161b5878d6b70b156d2023f162e39d3c526c2a97"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=J_ykxNKPDO0",
+      "published": "2012-09-13T19:45:06-07:00",
+      "poster": "https://i.ytimg.com/vi/J_ykxNKPDO0/maxres2.jpg",
+      "posterIndex": 2,
+      "frame": {
+        "width": 1280,
+        "height": 720
+      },
+      "note": "Public YouTube poster 2, not a playback timestamp. Later one-row header design and dark side artwork, both distinct from the June markup. No account data preserved.",
+      "crops": [
+        {
+          "file": "20120913-navigation.png",
+          "crop": {
+            "left": 382,
+            "top": 48,
+            "width": 310,
+            "height": 29
+          },
+          "sha256": "4268224c333c781b6606600ea051eb6df627c1e6c3092181fa5c5bb3b3a6d5aa"
+        },
+        {
+          "file": "20120913-page-gutter.png",
+          "crop": {
+            "left": 29,
+            "top": 79,
+            "width": 286,
+            "height": 375
+          },
+          "sha256": "02b6c78bc9366ddeccab0b61e5aa8c843ff94ab2de0dc6c185ee1840aef7d970"
+        }
+      ]
+    }
+  ]
+}

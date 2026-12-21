@@ -1,0 +1,38 @@
+[
+  {
+    "file": "personal-servers-20120611.html",
+    "original": "http://www.roblox.com/Games.aspx?GameType=Build",
+    "capture": "20120611221841",
+    "archive_url": "https://web.archive.org/web/20120611221841id_/http://www.roblox.com/Games.aspx?GameType=Build",
+    "archived_digest": "UDGDL5ESZIHPKPQKXCUYWBPOVIN3GWIT",
+    "sha256": "69a75674f7eb75cd5fc31f38b9f6b553eaa700958368814f4605e2e2ef1e9f10",
+    "note": "Guest Build. Every card in both sets has the personal and Mega image URLs. The two BC cards are separate from the first 12."
+  },
+  {
+    "file": "personal-servers-20120623.html",
+    "original": "http://www.roblox.com:80/Games.aspx?GameType=Build",
+    "capture": "20120623024736",
+    "archive_url": "https://web.archive.org/web/20120623024736id_/http://www.roblox.com:80/Games.aspx?GameType=Build",
+    "archived_digest": "46RLQ2HO2YP2WZYOW2A6VQAXQNBC67PN",
+    "sha256": "68d89a360927c9bfb78baef73c60beccf9d09cd7f9521f6bd3b76b7934b8f86f",
+    "note": "Guest Build. All 14 cards again have personal and Mega images. The BC-only personal server 59874940 is in both the first 12 and the first two BC results."
+  },
+  {
+    "file": "featured-20120611.html",
+    "original": "http://www.roblox.com/Games.aspx?m=Featured",
+    "capture": "20120611221054",
+    "archive_url": "https://web.archive.org/web/20120611221054id_/http://www.roblox.com/Games.aspx?m=Featured",
+    "archived_digest": "DIX3FLZK63WIGKHXVZJJCXB3PLRFQBOG",
+    "sha256": "99bc970704624ccf1eb874154628596376d699da1bfb6eb969f322d5e1780e81",
+    "note": "Guest Featured on Play. The initial page requests and returns 12 main cards, plus two Builders Club cards."
+  },
+  {
+    "file": "contest-20120619.html",
+    "original": "http://www.roblox.com/games.aspx?m=Contest",
+    "capture": "20120619191316",
+    "archive_url": "https://web.archive.org/web/20120619191316id_/http://www.roblox.com/games.aspx?m=Contest",
+    "archived_digest": "4TTZ52J6YSYYASUHFTVFFLXBQSGJS7I2",
+    "sha256": "06ec217ac0dd43eeb3ed29b8dafa481f03ddb057e979afff01b8ce519644918a",
+    "note": "Guest Contest on Play. The initial page requests 12 main cards and two Builders Club cards. It receives zero and two respectively. This capture predates the 16-slot Featured request by 12 seconds, but the viewer cannot be established."
+  }
+]

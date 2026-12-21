@@ -60,6 +60,19 @@
           },
           "sha256": "98675d16a1493bf473301cb6a19fd0b3e64d3079fd766113fa6bb086723c393b",
           "note": "Following Configure opens the separate Configure Model editor with Back."
+        },
+        {
+          "file": "DtBbYXlIC20-7.1s-configure-model-nav.png",
+          "seconds": 7.1,
+          "source": "https://www.youtube.com/watch?v=DtBbYXlIC20&t=7s",
+          "crop": {
+            "left": 121,
+            "top": 38,
+            "width": 325,
+            "height": 75
+          },
+          "sha256": "b06be676ca46a4feb446e4069328c92745de6b6a1d93f4cadfbaa88b8f824449",
+          "note": "Primary links directly above the leaderboard and Configure Model. The owner submenu from the profile page has disappeared."
         }
       ]
     },
@@ -98,6 +111,32 @@
           "note": "The hovered link targets /My/ContentBuilder.aspx?ContentType=2."
         },
         {
+          "file": "SBTvysKfqhM-108s-character-nav.png",
+          "seconds": 108,
+          "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=108s",
+          "crop": {
+            "left": 127,
+            "top": 98,
+            "width": 635,
+            "height": 43
+          },
+          "sha256": "9e79b7a4148d022330fbb14a09d9556c98cd7cf59d2b1b93ac6050db90e22e23",
+          "note": "The personal navigation row is visible. Character is selected."
+        },
+        {
+          "file": "SBTvysKfqhM-120s-tshirt-builder-nav.png",
+          "seconds": 120,
+          "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=120s",
+          "crop": {
+            "left": 127,
+            "top": 98,
+            "width": 635,
+            "height": 133
+          },
+          "sha256": "934bb9483812a445c4aecb3a83699a20182840c285368b3b1c70000b9a00a459",
+          "note": "The T-Shirt Builder after Create. The primary links lead directly into the leaderboard area."
+        },
+        {
           "file": "SBTvysKfqhM-156s-tshirt-owner-actions.png",
           "seconds": 156,
           "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=156s",
@@ -122,6 +161,19 @@
           },
           "sha256": "9605e98beb5e9291bc1c339002f907f12ee80a03eee52abfd7d6a2ade5a01d52",
           "note": "The Configure action opens the Configure T-Shirt editor with Back."
+        },
+        {
+          "file": "SBTvysKfqhM-164s-configure-tshirt-nav.png",
+          "seconds": 164,
+          "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=164s",
+          "crop": {
+            "left": 127,
+            "top": 98,
+            "width": 635,
+            "height": 150
+          },
+          "sha256": "c3c1b781a5d64a3a302bedba95a5c710cc9150c45af8c767a51be7da2c92c8c5",
+          "note": "Primary links above Configure T-Shirt. The personal submenu is absent."
         }
       ]
     },
@@ -184,6 +236,19 @@
           },
           "sha256": "7e42862f30b7d57649b4d4d6edcfda66acf0eaefc66d7c6310063476686632ee",
           "note": "The next document is Shirt Builder at /My/ContentBuilder.aspx?ContentType=11."
+        },
+        {
+          "file": "M3eC8CvCqE8-56s-shirt-builder-nav.png",
+          "seconds": 56,
+          "source": "https://www.youtube.com/watch?v=M3eC8CvCqE8&t=56s",
+          "crop": {
+            "left": 178,
+            "top": 199,
+            "width": 909,
+            "height": 50
+          },
+          "sha256": "02ad5d53ace23085991f6ef58c77f2df3dfe3fde4354a9e95969600a5b9b2a48",
+          "note": "Shirt Builder in the same frame as the saved ContentType=11 address. The personal navigation strip visible at 48.8 seconds has disappeared. Crop ends before the ad artwork."
         }
       ]
     },
@@ -235,6 +300,19 @@
           "note": "The browser status bar at that instant explicitly reports /My/ContentBuilder.aspx?ContentType=13."
         },
         {
+          "file": "Rz3WOjbzCH0-109s-my-stuff-nav.png",
+          "seconds": 109,
+          "source": "https://www.youtube.com/watch?v=Rz3WOjbzCH0&t=109s",
+          "crop": {
+            "left": 15,
+            "top": 173,
+            "width": 912,
+            "height": 57
+          },
+          "sha256": "ec8c1cf7466056ed55a096ebee2fa331fbfd6cb49d4ab7a9895d322e9d8fabb3",
+          "note": "Stuff is selected in the visible personal navigation row at the moment of the Decals Create hover."
+        },
+        {
           "file": "Rz3WOjbzCH0-112s-decal-builder.png",
           "seconds": 112,
           "source": "https://www.youtube.com/watch?v=Rz3WOjbzCH0&t=112s",
@@ -246,6 +324,19 @@
           },
           "sha256": "7609edf6f611ba66ee4adb7cf15898410876f06a126ceadfc5a32f5b3423345a",
           "note": "Create opens Decal Builder directly."
+        },
+        {
+          "file": "Rz3WOjbzCH0-112s-decal-builder-nav.png",
+          "seconds": 112,
+          "source": "https://www.youtube.com/watch?v=Rz3WOjbzCH0&t=112s",
+          "crop": {
+            "left": 15,
+            "top": 173,
+            "width": 912,
+            "height": 196
+          },
+          "sha256": "5fb347c3af4917e206340358a72d7ca10122e0c417281152c7c72eb8aef6854b",
+          "note": "Primary links above Decal Builder. The lower row has disappeared after the click."
         }
       ]
     },

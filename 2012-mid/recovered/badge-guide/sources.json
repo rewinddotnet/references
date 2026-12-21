@@ -1,0 +1,84 @@
+{
+  "scope": "Badge detail and creator guide. Public video publication dates. Native-resolution crops omit account bars, usernames, file paths and unrelated UI.",
+  "sources": [
+    {
+      "title": "how to make a you met the creator script in roblox 2012",
+      "url": "https://www.youtube.com/watch?v=vyh7j2Ul9zk",
+      "published": "2012-05-03",
+      "frames": [
+        {
+          "file": "vyh7j2Ul9zk-1s-badge-detail.png",
+          "source": "https://www.youtube.com/watch?v=vyh7j2Ul9zk&t=1s",
+          "seconds": 1,
+          "crop": {
+            "left": 90,
+            "top": 569,
+            "width": 1017,
+            "height": 265
+          },
+          "sha256": "32d578c130a3e8d4eb7302138cc8172672c7ae530b75ebb26809835e84549a9d",
+          "note": "Top of a player badge web item. The full-width black title over the large thumbnail and ROBLOX Badge label, avatar and OBC strip are visible."
+        },
+        {
+          "file": "vyh7j2Ul9zk-1s-badge-stats.png",
+          "source": "https://www.youtube.com/watch?v=vyh7j2Ul9zk&t=1s",
+          "seconds": 1,
+          "crop": {
+            "left": 730,
+            "top": 865,
+            "width": 304,
+            "height": 138
+          },
+          "sha256": "baa57eb21ad00b5e86fa285c514cc6705432525265a4303821af811a6b556404",
+          "note": "Lower metadata from the same instant. The public creator link between the two crops is omitted. Created, Updated, Favorited, Total Sold and Genres are legible. Owner commands and lower sections are offscreen."
+        }
+      ]
+    },
+    {
+      "title": "how to make a badge ~ROBLOX~",
+      "url": "https://www.youtube.com/watch?v=Ks8RnQK4Hao",
+      "published": "2011-10-09",
+      "frames": [
+        {
+          "file": "Ks8RnQK4Hao-22s-guide-top.png",
+          "source": "https://www.youtube.com/watch?v=Ks8RnQK4Hao&t=22s",
+          "seconds": 22,
+          "crop": {
+            "left": 668,
+            "top": 260,
+            "width": 399,
+            "height": 356
+          },
+          "sha256": "38b2c809c9ab19f729d23f79b784e93991d100711803104ed60a817122c53580",
+          "note": "October 2011 same-generation donor for the right edge cut off in February 2012 Sn8ijgF4K0g. Top of the guide and both examples are visible."
+        },
+        {
+          "file": "Ks8RnQK4Hao-49s-guide-bottom.png",
+          "source": "https://www.youtube.com/watch?v=Ks8RnQK4Hao&t=49s",
+          "seconds": 49,
+          "crop": {
+            "left": 668,
+            "top": 95,
+            "width": 399,
+            "height": 531
+          },
+          "sha256": "d5997deff67e040a7c061c835ca90cb6250fbddd8678d78b7cd7f95c7339f94b",
+          "note": "October 2011 same-generation donor. Steps 2 through 6 with complete tips, shown after scrolling the original right-hand guide. The recordings overlap through step 5. Historical purchasing and the name limit differ on Rewind."
+        },
+        {
+          "file": "Ks8RnQK4Hao-49s-badge-of-fire.png",
+          "source": "https://www.youtube.com/watch?v=Ks8RnQK4Hao&t=49s",
+          "seconds": 49,
+          "crop": {
+            "left": 676,
+            "top": 112,
+            "width": 145,
+            "height": 145
+          },
+          "sha256": "4c124fcd46820e0da915612807073bca9aa10a40d943605418c494fee7d49138",
+          "note": "Native, unscaled crop of step 2. Higher-resolution instance of the same image visible on February 5, 2012."
+        }
+      ]
+    }
+  ]
+}

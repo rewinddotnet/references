@@ -1,0 +1,76 @@
+{
+  "purpose": "June 2014 Character, signed-in account. After Wear the site shows a loading spinner, briefly the gray R, and the newly rendered avatar. This evidence does not establish a minimum duration or an error image.",
+  "sequence": [
+    {
+      "path": "2014/character/june-video/20140614-loading-80.7s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=mu3x4kVwT10&t=80s",
+      "seconds": 80.7,
+      "observed": "Blue spinner in the avatar square."
+    },
+    {
+      "path": "2014/character/june-video/20140614-loading-81s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=mu3x4kVwT10&t=81s",
+      "seconds": 81,
+      "observed": "White tilted R on the gray square."
+    },
+    {
+      "file": "20140614-rendered-81.375s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=mu3x4kVwT10&t=81s",
+      "seconds": 81.375,
+      "sourceSha256": "46007e599c605d762715635d7f82a744fa63dfcaf94a3aac97172657136f134a",
+      "sha256": "0abd161da330e29ce3cf770b91abd881923bced26a9741d78ec7eb8806a5d057",
+      "method": "FFmpeg -ss 81.375, crop=946:598:0:70, one native-resolution frame retaining the site area.",
+      "observed": "Avatar wearing the selected T-shirt."
+    }
+  ],
+  "artwork": {
+    "file": "e26e61961636d7f3d672db272bfdf420.png",
+    "width": 420,
+    "height": 420,
+    "sha256": "b01b1c388d69d57e356afe3c19db16e9e451363a6adda7423c102e232fa4fb96",
+    "originalUrl": "http://t1.rbxcdn.com/e26e61961636d7f3d672db272bfdf420",
+    "mirror": "https://archive.miikart.co/2015/2015.html_Files/e26e61961636d7f3d672db272bfdf420-092a92d03a9abf54.png",
+    "discovery": "https://archive.miikart.co/2015/2015.html#chatlog__message-container-1496529596277850384",
+    "context": "Cross-generation donor. Original full-resolution 2015 artwork matches the insignia, size ratio, borderless square and tones visible in the June 14, 2014 video. Exact 2014 image bytes and CDN key are unverified. Original CDN unavailable. Product uses this unmodified mirrored PNG for June Character only.",
+    "confirmation": {
+      "sourceUrl": "https://web.archive.org/web/20151128060522id_/http://www.gametest5.robloxlabs.com/Korblox-General-item?id=68539308",
+      "captureUtc": "2015-11-28T06:05:22Z",
+      "contentSha256": "b26c5840dc8992d5270fdab9484de92337e354dec85f005ec4590cf5b9824d5a",
+      "line": 406,
+      "html": "<span class=\"thumbnail-span\" data-3d-url=\"/asset-thumbnail-3d/json?assetId=68539308\"  data-js-files='http://js.rbxcdn.com/1b5ff54032ecaa6588a0c5f2ad7e1a4c.js' data-retry-url=\"/asset-thumbnail/json?assetId=68539308&amp;width=420&amp;height=420&amp;format=Png\" ><img  class='' src='http://t1.rbxcdn.com/e26e61961636d7f3d672db272bfdf420' /></span>",
+      "observed": "The served item page uses this exact CDN key for its 420 x 420 PNG retry thumbnail."
+    }
+  },
+  "scripts": [
+    {
+      "file": "f0a5b586e1afff749656588c0e97bfa3.js.gzip",
+      "originalUrl": "https://js.rbxcdn.com/f0a5b586e1afff749656588c0e97bfa3.js.gzip",
+      "lastModified": "Mon, 02 Jun 2014 16:48:45 GMT",
+      "sha256": "f6222baf9e5eed9a369b5f5f4bb8e1fb102736724b6440c70a5a884fcdbc02cd",
+      "md5": "f0a5b586e1afff749656588c0e97bfa3",
+      "uncompressedSha256": "063f52c2f2816b50f2e87b1a8e5d0c438e3263ecaa537297bf2986ac7685613d",
+      "linkedBy": "tests/references/frame/2014-june/home.source.html:68",
+      "observed": "In-window generic avatar retry and thumbnails code."
+    },
+    {
+      "file": "02a0d8ff98f5c10fae99eb7cb44a58c0.js.gzip",
+      "originalUrl": "https://js.rbxcdn.com/02a0d8ff98f5c10fae99eb7cb44a58c0.js.gzip",
+      "lastModified": "Fri, 11 Jul 2014 16:08:03 GMT",
+      "sha256": "6047f6848e2198f5570404c73af38826ead827ccc17dbc98db2578ff96dc207c",
+      "md5": "02a0d8ff98f5c10fae99eb7cb44a58c0",
+      "uncompressedSha256": "5d82ca5dc791340768b48da1c21c756ded3a37443584e83b6cedef3446467789",
+      "linkedBy": "tests/references/character/2014M/character.source.html:49",
+      "observed": "July donor. ThumbnailView names the 300px blue spinner asset and exposes showSpinner and reloadThumbnail."
+    },
+    {
+      "file": "57175e3b3622b8402395dc0652cee2b9.js.gzip",
+      "originalUrl": "https://js.rbxcdn.com/57175e3b3622b8402395dc0652cee2b9.js.gzip",
+      "lastModified": "Mon, 14 Jul 2014 16:13:32 GMT",
+      "sha256": "20b793866bcda6dfa1c0264bdc027e0ef5c619b1c71645f96866b00369f5e542",
+      "md5": "57175e3b3622b8402395dc0652cee2b9",
+      "uncompressedSha256": "cdf2da040829e28e5456126c70855e928971c74059c2e115410b42bff35b7527",
+      "linkedBy": "tests/references/character/2014M/character.source.html:57",
+      "observed": "July donor. Wear, Remove and InvalidateThumbnails invoke showSpinner and reloadThumbnail."
+    }
+  ]
+}

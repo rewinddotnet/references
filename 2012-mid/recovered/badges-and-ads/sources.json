@@ -1,0 +1,339 @@
+{
+  "scope": "Mid-2012 owner controls, supplementary dated public footage. Dates are video publication dates. Native pixel crops exclude owner account details, chats, balance bars, filenames and the browser UI. The creator tools are free on Rewind.",
+  "sources": [
+    {
+      "title": "Roblox how to make a badge and add it to your game",
+      "url": "https://www.youtube.com/watch?v=Sn8ijgF4K0g",
+      "published": "2012-02-05",
+      "frames": [
+        {
+          "file": "Sn8ijgF4K0g-5.4s-owner-actions.png",
+          "seconds": 5.4,
+          "source": "https://www.youtube.com/watch?v=Sn8ijgF4K0g&t=5s",
+          "crop": {
+            "left": 349,
+            "top": 318,
+            "width": 291,
+            "height": 92
+          },
+          "note": "Create a new Badge for this Place follows Configure and Advertise.",
+          "sha256": "328b21dcdbc897c616d69e16c11464e6996696e7e0db164c47c27db4be85189a"
+        },
+        {
+          "file": "Sn8ijgF4K0g-6.5s-navigation.png",
+          "seconds": 6.5,
+          "source": "https://www.youtube.com/watch?v=Sn8ijgF4K0g&t=6s",
+          "crop": {
+            "left": 3,
+            "top": 107,
+            "width": 637,
+            "height": 57
+          },
+          "note": "The Create a Badge title immediately follows the main toolbar without a personal menu. The same arrangement is visible on the preview and setup pages.",
+          "sha256": "e92a02a4478234afd24b838a8901d6153f13e43d717d2217e32cfe2742994010"
+        },
+        {
+          "file": "Sn8ijgF4K0g-6.5s-upload.png",
+          "seconds": 6.5,
+          "source": "https://www.youtube.com/watch?v=Sn8ijgF4K0g&t=6s",
+          "crop": {
+            "left": 3,
+            "top": 131,
+            "width": 637,
+            "height": 306
+          },
+          "note": "Initial upload, no file, disabled native Upload button, Instructions and two illustrated steps. The right edge of the page is outside the recording.",
+          "sha256": "59f953e453067df0eb9047a60d7901d0601c77673c3a1c0ed7c810fcdd66cd2b"
+        },
+        {
+          "file": "Sn8ijgF4K0g-6.5s-badge-of-fire.png",
+          "seconds": 6.5,
+          "source": "https://www.youtube.com/watch?v=Sn8ijgF4K0g&t=6s",
+          "crop": {
+            "left": 376,
+            "top": 314,
+            "width": 115,
+            "height": 115
+          },
+          "note": "Full example image as captured in step two. Footage is smaller than its 150 CSS pixel display size.",
+          "sha256": "b67f9a4f90bcc654dc2f2b7609c64bac7753a71cad58e857a3a82acde99a806c"
+        },
+        {
+          "file": "Sn8ijgF4K0g-28s-upload-steps.png",
+          "seconds": 28,
+          "source": "https://www.youtube.com/watch?v=Sn8ijgF4K0g&t=28s",
+          "crop": {
+            "left": 414,
+            "top": 70,
+            "width": 226,
+            "height": 367
+          },
+          "note": "Numbered steps three to five below the artwork. The complete right-hand copy is outside the recording.",
+          "sha256": "1feb5fbf40229511b84981b21c70f9c006eab0a5d51a3e2df415fd81734058aa"
+        },
+        {
+          "file": "Sn8ijgF4K0g-29s-preview.png",
+          "seconds": 29,
+          "source": "https://www.youtube.com/watch?v=Sn8ijgF4K0g&t=29s",
+          "crop": {
+            "left": 49,
+            "top": 117,
+            "width": 591,
+            "height": 303
+          },
+          "note": "Upload opens Badge Preview with circular artwork and empty Badge Name and Description fields.",
+          "sha256": "c2f4a4bc677962ae2f871a850c6b042b43fa862cdb5ac3485f0a7e2cb448b32b"
+        },
+        {
+          "file": "Sn8ijgF4K0g-51.7s-preview-typed.png",
+          "seconds": 51.7,
+          "source": "https://www.youtube.com/watch?v=Sn8ijgF4K0g&t=51s",
+          "crop": {
+            "left": 49,
+            "top": 39,
+            "width": 591,
+            "height": 340
+          },
+          "note": "The owner edits name and description on the same screen as the preview.",
+          "sha256": "da881a2c7d07338769f3421d2fe425ce42d00c6e10bf6810f5a8f80de00f8658"
+        },
+        {
+          "file": "Sn8ijgF4K0g-53.9s-actions.png",
+          "seconds": 53.9,
+          "source": "https://www.youtube.com/watch?v=Sn8ijgF4K0g&t=53s",
+          "crop": {
+            "left": 49,
+            "top": 220,
+            "width": 591,
+            "height": 112
+          },
+          "note": "Gold primary and Cancel controls beneath the description. Rewind creation is free.",
+          "sha256": "1c0f48f2197550d44dc773c2e7c6015ade1761198d21ab5bcc54b9c30487718a"
+        },
+        {
+          "file": "Sn8ijgF4K0g-55.65s-action-hover.png",
+          "seconds": 55.65,
+          "source": "https://www.youtube.com/watch?v=Sn8ijgF4K0g&t=55s",
+          "crop": {
+            "left": 49,
+            "top": 292,
+            "width": 318,
+            "height": 41
+          },
+          "note": "The primary control turns orange on hover.",
+          "sha256": "df5dd6696a98296fbf0539d0b523873ed87a6bae58170879ec78378bdcec494b"
+        },
+        {
+          "file": "Sn8ijgF4K0g-56.5s-confirm.png",
+          "seconds": 56.5,
+          "source": "https://www.youtube.com/watch?v=Sn8ijgF4K0g&t=56s",
+          "crop": {
+            "left": 235,
+            "top": 72,
+            "width": 331,
+            "height": 185
+          },
+          "note": "Black title, blue border, white dialog with green confirm, red Cancel, circle X. Price and refund terms do not apply on Rewind.",
+          "sha256": "281979ea825d1908d9b0dafea2b71ea3d9033d11c933bb23021e8e9b0c93b384"
+        },
+        {
+          "file": "Sn8ijgF4K0g-57.3s-processing.png",
+          "seconds": 57.3,
+          "source": "https://www.youtube.com/watch?v=Sn8ijgF4K0g&t=57s",
+          "crop": {
+            "left": 268,
+            "top": 80,
+            "width": 249,
+            "height": 61
+          },
+          "note": "White progress box and spinner on dark backdrop during the save.",
+          "sha256": "6c21d1238d803f3062a1c24628f5d432b4099434d484f717aeb963618904b2c6"
+        },
+        {
+          "file": "Sn8ijgF4K0g-58s-setup.png",
+          "seconds": 58,
+          "source": "https://www.youtube.com/watch?v=Sn8ijgF4K0g&t=58s",
+          "crop": {
+            "left": 49,
+            "top": 117,
+            "width": 591,
+            "height": 258
+          },
+          "note": "How to Set Up Your New Badge, place link, awarded copy, model, badge giver link and final upload directions.",
+          "sha256": "d6f5c6f8bc9836d0c14f05e64cb98c78a7b2eaab24192231955f1453940763d5"
+        }
+      ]
+    },
+    {
+      "title": "How to make and upload an ad on roblox",
+      "url": "https://www.youtube.com/watch?v=rEXRz6qV4OI",
+      "published": "2012-01-09",
+      "frames": [
+        {
+          "file": "rEXRz6qV4OI-344s-ads-pager.png",
+          "seconds": 344,
+          "source": "https://www.youtube.com/watch?v=rEXRz6qV4OI&t=344s",
+          "crop": {
+            "left": 223,
+            "top": 599,
+            "width": 743,
+            "height": 46
+          },
+          "note": "Page 2 of the owner ad inventory. Previous, page numbers 1, 2, 3 and Next. Current number is plain text.",
+          "sha256": "f1a1f7eb09ef9023f7470129f1da3eae8a3adc9654c29dedd6821821c8c0fc2f"
+        }
+      ]
+    },
+    {
+      "title": "Roblox tutorial: How to run ads",
+      "url": "https://www.youtube.com/watch?v=4aomjut0l8w",
+      "published": "2012-04-12",
+      "frames": [
+        {
+          "file": "4aomjut0l8w-127s-ad-bid-page.png",
+          "seconds": 127,
+          "source": "https://www.youtube.com/watch?v=4aomjut0l8w&t=127s",
+          "crop": {
+            "left": 141,
+            "top": 97,
+            "width": 521,
+            "height": 284
+          },
+          "note": "The ad owner originally saw a preview on a separate bidding page. Rewind has no bid calculator.",
+          "sha256": "0ad5105e8e169a226370ea7545a0a6b9668432cf2a0aee4ebf9a696219503aeb"
+        },
+        {
+          "file": "4aomjut0l8w-146s-ad-bid-actions.png",
+          "seconds": 146,
+          "source": "https://www.youtube.com/watch?v=4aomjut0l8w&t=146s",
+          "crop": {
+            "left": 139,
+            "top": 191,
+            "width": 150,
+            "height": 170
+          },
+          "note": "Estimator, paid bid field, orange hover action and gold Cancel. Paid controls do not apply on Rewind.",
+          "sha256": "b3f8acd822996fbca3c6653a2e46bc202b493b4f823e6d22c64d15276cf1523a"
+        },
+        {
+          "file": "4aomjut0l8w-148s-ad-bid-confirm.png",
+          "seconds": 148,
+          "source": "https://www.youtube.com/watch?v=4aomjut0l8w&t=148s",
+          "crop": {
+            "left": 295,
+            "top": 55,
+            "width": 254,
+            "height": 80
+          },
+          "note": "Original paid bid dialog explains the 24-hour term. Balance omitted.",
+          "sha256": "d9903fda6cbfa005b302c8994525a55088ea65f30c469aa56e7e961d6803783e"
+        },
+        {
+          "file": "4aomjut0l8w-148s-ad-bid-buttons.png",
+          "seconds": 148,
+          "source": "https://www.youtube.com/watch?v=4aomjut0l8w&t=148s",
+          "crop": {
+            "left": 296,
+            "top": 183,
+            "width": 252,
+            "height": 31
+          },
+          "note": "Green confirmation and red cancel controls.",
+          "sha256": "5519f5b3762cccd8ab804830e71d979a2e55ab8bc4f9316374c7de71c1a91522"
+        },
+        {
+          "file": "4aomjut0l8w-150s-ad-bid-done.png",
+          "seconds": 150,
+          "source": "https://www.youtube.com/watch?v=4aomjut0l8w&t=150s",
+          "crop": {
+            "left": 291,
+            "top": 71,
+            "width": 270,
+            "height": 108
+          },
+          "note": "Successful submission and Back to Inventory.",
+          "sha256": "d37797262d095e2a8cb4369c3eb71dbc00a63246752ead98a6ef2d42feb88b14"
+        },
+        {
+          "file": "4aomjut0l8w-162.4s-ads-active.png",
+          "seconds": 162.4,
+          "source": "https://www.youtube.com/watch?v=4aomjut0l8w&t=162s",
+          "crop": {
+            "left": 147,
+            "top": 192,
+            "width": 525,
+            "height": 190
+          },
+          "note": "The inventory after the run starts. Pending approval and Running rows use clock and green status art.",
+          "sha256": "9c1a676e282f7badd00de8f2b62a3c6f71378f0feff334cb60eb406672037178"
+        },
+        {
+          "file": "4aomjut0l8w-162.4s-running-icon.png",
+          "seconds": 162.4,
+          "source": "https://www.youtube.com/watch?v=4aomjut0l8w&t=162s",
+          "crop": {
+            "left": 524,
+            "top": 343,
+            "width": 21,
+            "height": 21
+          },
+          "note": "Running artwork immediately after a run began. Below 32 CSS pixels at this video resolution.",
+          "sha256": "3c6282128c1b6c836126258fd85870eb889b1a3787b15ea4ab74c29dbab35a17"
+        }
+      ]
+    },
+    {
+      "title": "How to upload a AD on roblox 2012/2013.",
+      "url": "https://www.youtube.com/watch?v=Fuuee3cb2xY",
+      "published": "2012-07-05",
+      "frames": [
+        {
+          "file": "Fuuee3cb2xY-278s-ads-pending.png",
+          "seconds": 278,
+          "source": "https://www.youtube.com/watch?v=Fuuee3cb2xY&t=278s",
+          "crop": {
+            "left": 72,
+            "top": 167,
+            "width": 1042,
+            "height": 371
+          },
+          "note": "Ad Performance Stats, Pending approval, gray Run Ad, Remove, Previous 1 Next on one page.",
+          "sha256": "cd8c9fa12bba61b209e4682221aa73d0d627bdf5fc741701a07b2e86b46053ab"
+        },
+        {
+          "file": "Fuuee3cb2xY-278s-pending-icon.png",
+          "seconds": 278,
+          "source": "https://www.youtube.com/watch?v=Fuuee3cb2xY&t=278s",
+          "crop": {
+            "left": 978,
+            "top": 270,
+            "width": 38,
+            "height": 38
+          },
+          "note": "Clock shown during Pending approval. The page in the source is zoomed.",
+          "sha256": "29749d3376f2e6a4b1e83baf659963fda3e56d93313bc34278b4b0819a2ae587"
+        }
+      ]
+    },
+    {
+      "title": "How to make and upload advertisements on Roblox.com!",
+      "url": "https://www.youtube.com/watch?v=RGStym3UFXk",
+      "published": "2012-08-17",
+      "frames": [
+        {
+          "file": "RGStym3UFXk-530s-ads-stopped.png",
+          "seconds": 530,
+          "source": "https://www.youtube.com/watch?v=RGStym3UFXk&t=530s",
+          "crop": {
+            "left": 276,
+            "top": 223,
+            "width": 714,
+            "height": 304
+          },
+          "note": "Pending approval and Not running rows on the same page. The status column width varies with the label.",
+          "sha256": "89ddda201a0e698b3ebae95ef35e2a8447878e96e645603776b29fa22b91bb39"
+        }
+      ]
+    }
+  ]
+}

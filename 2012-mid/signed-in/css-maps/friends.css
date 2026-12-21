@@ -1,0 +1,23 @@
+#InviteAFriendContainer {margin-top:10px;}
+#InviteAFriendContainer h3 {margin:0 auto;padding:0 0 10px 0;text-align:left;width:700px;}
+#InviteAFriendContainer #Exposition {margin:0 auto;padding:0 0 10px 0;width:700px;}
+#InviteAFriendContainer .Button {border:solid 1px #000;color:#000;font-family:Verdana,Sans-Serif;margin:0 0 0 10px;padding:3px 10px 3px 10px;text-decoration:none;}
+#InviteAFriendContainer .MultilineTextBox {border:2px solid #CCC;font-family:Arial,Sans-Serif;line-height:1.5em;padding:5px 5px 5px 5px;width:92%;}
+#InviteAFriendContainer .TextBox {border:2px solid #CCC;font-family:Arial,Sans-Serif;padding:5px 5px 5px 5px;width:92%;}
+#InviteAFriendContainer .Label {font-weight:bold;}
+#InviteAFriendContainer #InvitationElements {margin:0 auto;padding:5px 5px 5px 5px;width:688px;}
+#InviteAFriendContainer #Name,#InviteAFriendContainer #Recipients,#InviteAFriendContainer #Message {margin:15px 0 0 0;}
+#InviteAFriendContainer .FormLabel {float:left;width:94px;}
+#InviteAFriendContainer .FormField {float:left;width:317px;}
+#InviteAFriendContainer .FormNotes {float:right;font-family:Verdana;font-size:xx-small;width:277px;text-align:left;}
+#InviteAFriendContainer #Confirmation h3 {margin:0 auto;text-align:left;width:400px;}
+#InviteAFriendContainer #Confirmation #Message {border:solid 1px #000;margin:0 auto;padding:10px 10px 10px 10px;width:380px;}
+#InviteAFriendContainer #Confirmation .Buttons {margin:0 auto;width:400px;}
+#FriendsPane,#FavoritesPane {clear:right;margin:10px 0 0 0;}
+#Friends {margin-top:10px;}
+#Friends h4,#FriendRequests h4 {font-size:10pt;font-weight:bold;line-height:1em;margin-bottom:5px;margin-top:5px;}
+.FriendsPager {margin-left:auto;margin-right:auto;}
+.Friend {width:125px;height:180px;overflow:hidden;}
+.FriendContainer {float:left;margin:10px;}
+.Friend .Avatar {text-align:center;}
+.Friend .Summary,.Friend .Options {margin-top:5px;text-align:center;}

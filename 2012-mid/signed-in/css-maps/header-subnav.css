@@ -1,0 +1,224 @@
+#Header {margin:0 auto;color:White;font:normal 12px/normal Verdana,sans-serif;font-weight:bold;width:900px;text-align:center;}
+#Header a,#Header a:visited,#Header a:active {text-decoration:none;}
+#Header a:hover {text-decoration:underline;}
+#HeaderContainer #Banner {background-image:url(/images/WoodBanner.png);background-repeat:no-repeat;height:72px;text-align:center;}
+#Banner #Options {float:left;height:72px;position:relative;overflow:hidden;width:200px;}
+#Banner #Authentication {top:0;left:0;padding:4px;position:absolute;background:#6E99C9;}
+#Banner #AuthenticationButton {height:20px;position:relative;top:0;height:40px;font-weight:normal;float:right;z-index:1;margin-top:10px;left:340px;}
+#Banner #AuthenticationButton a {background:url("/images/cssthemes/base/btn_blue.png") repeat-x scroll 0 0 transparent;background-position:0 0;font-weight:bold;color:White;font-family:Arial;font-size:10px;height:16px;display:block;padding-top:1px;text-align:center;width:40px;margin-top:1px;margin-left:5px;}
+#Banner #Options #Settings {bottom:0;left:0;padding:4px;position:absolute;}
+#Banner #Logo {height:34px;left:0;position:absolute;top:5px;width:140px;margin:0;float:none;background:url("/images/cssthemes/base/img-robloxlogo.png") no-repeat;}
+#SmallHeaderContainer #Banner #Alerts {background:Transparent;border:none;position:relative;width:350px;height:40px;float:right;padding-top:9px;}
+#HeaderContainer #Banner #Alerts {float:right;border:1px solid #6E99C9;background:#FFF;width:203px;}
+#Header .Navigation {clear:both;background-color:#6e99c9;color:#fff;font-family:Arial,Helvetica,sans-serif;font-size:12pt;font-weight:normal;line-height:2em;text-decoration:none;}
+#Footer {font:normal 8px/normal Verdana,sans-serif;padding:3em 20px;width:860px;text-align:center;font-size:13px;margin:0;}
+#Footer .SEOGenreLinks {padding:1em 0 2em 0;font-size:11px;}
+#Footer .Legalese {color:#555;font-size:10px;margin-bottom:1em;}
+#Footer .legal {text-align:left;width:900px;margin:0 auto;}
+#Footer .legal .left {float:left;margin:0 5px;}
+#Footer .legal .right {float:left;width:800px;}
+.subMenu {background:#A3514F;background-repeat:repeat-x;color:White;font-family:Arial,Helvetica,Sans-Serif;font-size:14px;height:26px;position:relative;border-left:solid 3px #6E99C9;border-right:solid 3px #6E99C9;border-bottom:solid 3px #6E99C9;z-index:5;}
+.subMenu ul {padding:0;margin:0;list-style-type:none;}
+.subMenu li {float:left;position:relative;}
+.subMenu a,.subMenu a:visited {display:block;padding:5px;border-right:1px solid #FFF;font-size:14px;color:#FFF;}
+.subMenu .subMenuItemselected {display:block;padding:5px;border-right:1px solid #FFF;font-size:14px;color:#FFF;font-weight:bold;text-decoration:none;}
+.subMenu ul ul a.subMenudrop,.menu ul ul a.subMenudrop:visited {font-weight:bold;text-decoration:underline;}
+.subMenu ul ul ul a,.subMenu ul ul ul a:visited {background:#A3514F;}
+.subMenu ul ul ul a:hover {text-decoration:underline;}
+.subMenu ul ul {visibility:hidden;position:absolute;height:0;left:0;}
+.subMenu ul ul ul {left:141px;top:0;width:149px;}
+.subMenu ul ul ul.left {left:-149px;}
+.subMenu ul ul a,.subMenu ul ul a:visited {background:#A3514F;color:#FFF;height:auto;padding:4px 6px;line-height:1em;width:148px;margin-left:-1px;border-left:1px solid #FFF;border-right:none;}
+.subMenu a:hover,.subMenu ul ul a:hover {text-decoration:underline;background:#573333;}
+.subMenu :hover>a,.subMenu ul ul :hover>a {text-decoration:underline;}
+.subMenu ul li:hover ul,.subMenu ul a:hover ul {visibility:visible;}
+.subMenu ul :hover ul ul {visibility:hidden;}
+.subMenu ul :hover ul :hover ul {visibility:visible;}
+.subMenu table {position:absolute;top:0;margin-top:15px;left:0;border-collapse:collapse;background:#A3514F;display:none;}
+.subMenu table a,.subMenu table a:visited {border:none;width:148px;padding-top:8px;}
+.AlertSpace {float:none;border:2px solid #7196CA;margin:0;color:#6e99c9;height:22px;position:relative;top:0;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;width:auto;padding-right:60px;background-color:White;}
+.AlertSpace a {padding-left:18px;padding-right:10px;margin-left:3px;}
+.AlertSpace a:hover,#Header .AlertSpace a:active {text-decoration:none;}
+.AlertSpace .MessageAlert {display:inline;float:left;margin-top:4px;}
+.AlertSpace .MessageAlert a {color:#6E99C9;}
+.AlertSpace .MessageAlert a:hover {color:#1874CD;}
+.AlertSpace .RobuxAlert {display:inline;float:left;margin-top:4px;}
+.AlertSpace .RobuxAlert a {color:Green;}
+.AlertSpace .RobuxAlert a:hover {color:#49b745;}
+.AlertSpace .FriendsAlert {display:inline;float:left;margin-top:4px;}
+.AlertSpace .FriendsAlert a {color:#883000;}
+.AlertSpace .FriendsAlert a:hover {color:#00D;}
+.AlertSpace .TicketsAlert {display:inline;float:left;margin-top:4px;}
+.AlertSpace .TicketsAlert a {color:#FBB117;}
+.AlertSpace .TicketsAlert a:hover {color:#FF3000;}
+.AlertSpace .icons,.AlertSpace .icons a {background-image:url(/images/master_page_image_sprites.png?v=1202010);background-repeat:no-repeat;display:inline-block;vertical-align:middle;position:absolute;}
+.AlertSpace .message_icon {background-position:-65px 0;height:11px;width:13px;margin:2px 3px 3px;float:left;}
+.AlertSpace .robux_icon {background-position:-33px 0;height:12px;width:16px;margin:2px 3px 3px;float:left;}
+.AlertSpace .tickets_icon {background-position:-49px 0;height:16px;width:16px;margin:-1px 3px 3px;float:left;}
+.AlertSpace .friends_icon {background-position:-78px 0;height:14px;width:12px;margin:1px 3px 3px;float:left;}
+.OldAlertSpace .MessageAlert {height:17px;vertical-align:middle;width:49%;float:left;height:32px;overflow:hidden;background:#FFF;}
+.OldAlertSpace .MessageAlert a {color:#6e99c9;vertical-align:middle;}
+.OldAlertSpace .MessageAlert a:hover {color:#1874CD;}
+.OldAlertSpace .RobuxAlert {padding-top:2px;vertical-align:middle;width:49%;float:left;overflow:hidden;border-top:1px solid #6E99C9;background:#FFF;height:29px;}
+.OldAlertSpace .RobuxAlert a {color:Green;vertical-align:middle;}
+.OldAlertSpace .RobuxAlert a:hover {color:#49b745;}
+.OldAlertSpace .TicketsAlert {padding-top:2px;vertical-align:middle;width:49%;float:left;overflow:hidden;border-left:1px solid #6E99C9;border-top:1px solid #6E99C9;background:#FFF;height:29px;}
+.OldAlertSpace .TicketsAlert a {color:#fbb117;vertical-align:middle;}
+.OldAlertSpace .TicketsAlert a:hover {color:#FF3000;}
+.OldAlertSpace .FriendsAlert {color:#883000;height:20px;vertical-align:middle;width:49%;float:left;height:32px;overflow:hidden;border-left:1px solid #6E99C9;background:#FFF;}
+.OldAlertSpace .FriendsAlert a {color:#883000;vertical-align:middle;}
+.OldAlertSpace .FriendsAlert a:hover {color:#00D;}
+.OldAlertSpace .MessageAlertCaption a {color:#6e99c9;vertical-align:middle;font-weight:bold;}
+.OldAlertSpace .RobuxAlertCaption a {color:Green;vertical-align:middle;font-weight:bold;}
+.OldAlertSpace .TicketsAlertCaption a {color:#fbb117;vertical-align:middle;font-weight:bold;}
+.OldAlertSpace .FriendsAlertCaption a {color:#883000;vertical-align:middle;font-weight:bold;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace {color:#6e99c9;margin:0 auto;background:none;float:none;width:155px;height:50px;border:none;padding-right:0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace a {position:static;margin:0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .FriendsAlert {background:#FFF;border-left:1px solid #6E99C9;width:49%;margin-top:0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .MessageAlert {background:#FFF;width:49%;margin-top:0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .RobuxAlert {background:#FFF;border-top:1px solid #6E99C9;width:49%;margin-top:0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .TicketsAlert {background:#FFF;border-top:1px solid #6E99C9;border-left:1px solid #6E99C9;width:49%;margin-top:0;}
+.Navigation {height:35px;z-index:1022;}
+.Navigation ul {list-style:none;margin:0;padding:0;width:890px;margin:0 auto;}
+.Navigation ul li {float:left;position:relative;}
+.Navigation ul li a,.Navigation ul li a:visited {display:inline-block;color:#FFF;padding:0 9px;border-left:1px solid #FFF;font-size:18px;}
+.Navigation ul li a h1,.Navigation ul li a h2 {cursor:pointer;}
+.Navigation ul li:first-child a {border-left:none;}
+div.forceSpaceUnderSubmenu {padding-bottom:13px;}
+div.mySubmenuFixed {position:fixed;top:68px;width:100%;z-index:800;}
+div.ProfileAlertPanel .SmallHeaderAlertSpaceLeft .AlertSpace {height:50px!important;background:none!important;}
+.BannerCenterContainer {width:970px;margin-left:auto;margin-right:auto;text-align:center;}
+div#Nav {position:fixed;display:block;top:38px;z-index:1000;}
+#SmallHeaderContainer #Banner .LoggedOutAuthenticationButton {top:0;margin-top:0;left:0!important;width:60px;height:28px;}
+.adminStyle #container {width:960px;margin:0 auto 0 auto;}
+div.GamesInfoIcon.Navigation {background-position:16px 0;z-index:inherit;}
+#Help .navigation {clear:left;color:#6e99c9;border:none;background-color:Transparent;font-family:'Comic Sans MS',Verdana,sans-serif;font-size:10pt;font-weight:normal;text-decoration:none;text-align:center;}
+#Help .navigation .MenuItem {color:#6e99c9;font-size:16px;line-height:2em;}
+#Help .navigation a.MenuItem:link,#Help .navigation a.MenuItem:visited,#Help .navigation a.MenuItem:active {color:#6e99c9;text-decoration:none;}
+#Help .navigation a.MenuItem:hover {text-decoration:underline;}
+.iframeHeader #Nav {width:100%!important;}
+#iFrameLogin {position:absolute;top:27px;right:0;width:340px;height:128x;border:1px solid #0C3060;border-top:none;}
+#headerLogin:hover {background-position:0 -54px;}
+#headerLogin.active {background-position:0 -27px;}
+#headerLogin {color:white;background:url("/images/btn-login_dropdown.png") no-repeat;display:inline-block;height:27px;width:62px;position:relative;cursor:pointer;}
+#header {width:990px;margin:0 auto;padding:15px 0 0 0;}
+fieldset#body {padding:10px 15px;margin:0;}
+#loginBox #body fieldset label {display:block;float:none;margin:0;}
+#loginBox #body fieldset a {color:#757d85;text-decoration:underline;font-size:12px;}
+#container {width:990px;margin:0 auto;}
+#footer {font-size:12px;color:#457cb1;background-color:#75a6d8;margin:50px auto 0 auto;text-align:center;}
+#ToolboxContainer .Navigation {font-size:8pt;width:200px;padding:3px 0 0 0;}
+#ToolboxContainer .Navigation a {color:#00c;text-decoration:none;}
+#ToolboxContainer .Navigation a:hover {font-weight:bold;letter-spacing:-.5pt;}
+#ToolboxContainer .Navigation #Previous {float:left;width:60px;text-align:left;}
+#ToolboxContainer .Navigation #Location {float:left;text-align:center;width:74px;}
+#ToolboxContainer .Navigation #Next {float:right;text-align:right;width:60px;}
+.subMenu {width:970px;height:30px;border:none;text-align:center;background:#363636;z-index:200;margin:0 auto;}
+.subMenu ul {margin:0 0 0 105px;}
+.subMenu>ul>li {height:30px;margin:0 2px;}
+.subMenu ul ul {left:-104px;}
+.subMenu ul ul a,.subMenu ul ul a:visited {background:#444;border:none;}
+.subMenu ul ul a:hover {background:#777;}
+.subMenu>ul>li:hover {background:url(/images/topNav_black.png);background-position:0 30px;}
+.subMenu :hover>a,.subMenu ul ul :hover>a {text-decoration:none;}
+.subMenu a:hover {background:none;text-decoration:none;}
+.subMenu a,.subMenu a:visited {border:none;}
+.subMenu .subMenuItemselected {border:none;}
+#Header a:hover {text-decoration:none;}
+#Container {margin:0 auto;width:100%;background:white;padding:0;border:0;}
+#SmallHeaderContainer {margin:0;padding:0;background-position:0 0;background-repeat:no-repeat;height:40px;position:fixed;width:100%;z-index:1001;}
+#SmallHeaderContainer #Banner {position:relative;background-color:#114081;height:38px;bottom:0;margin:0;padding:0;}
+#HeaderContainerDefaultPage #Header #Banner #Logo {height:70px;left:275px;position:absolute;top:10px;width:350px;margin:0;float:none;background:none;}
+#HeaderContainerDefaultPage #Banner {height:100px;background:none;position:relative;bottom:0;}
+#HeaderContainerDefaultPage #Header #Banner #Authentication {position:relative;top:0;margin:0;height:28px;font-family:Arial;font-size:11px;font-weight:normal;color:White;float:left;padding:0 0 0 2px;background:none;}
+#HeaderContainerDefaultPage #Header #Banner #AuthenticationButton {height:20px;position:relative;top:12px;height:28px;font-weight:normal;float:right;z-index:1;}
+#HeaderContainerDefaultPage #Header #Banner #AuthenticationButton #AuthenticationBannerSpanLeft #AuthenticationBannerSpan {background:url(/images/cssspecific/rbx2/head_bkg_t2.png) no-repeat scroll right top transparent;display:block;height:28px;padding:6px 10px 0;}
+#HeaderContainerDefaultPage #Header #Banner #AuthenticationButton #AuthenticationBannerSpanLeft {background:url("/images/cssspecific/rbx2/head_bkg_t1.png") no-repeat scroll left top transparent;display:block;height:28px;padding:0 0 0 2px;position:relative;float:right;margin:0;top:0;}
+#HeaderContainerDefaultPage #Header #Banner #AuthenticationButton a {height:14px;background:url(/images/cssspecific/rbx2/btn_blue18h.png) repeat-x;margin:0 5px;font-weight:bold;color:White;font-family:Arial;font-size:10px;padding:2px 5px;width:auto;}
+#HeaderContainerDefaultPage #Header #Banner #AuthenticationButton a:hover {background-position:0 -18px;}
+#HeaderContainerDefaultPage #Header #Banner #PlayNowButton {float:left;width:160px;}
+#SmallHeaderContainer #Banner #Options {height:28px;left:150px;top:12px;}
+#SmallHeaderContainer #Banner #Logo {height:34px;left:0;position:absolute;top:9px;width:140px;margin:0;float:none;background:url("/images/cssspecific/rbx2/img-robloxlogo.png") no-repeat;}
+#SmallHeaderContainer #Banner #Authentication {position:relative;top:0;margin:0;height:28px;font-family:Arial;font-size:11px;font-weight:normal;color:White;float:left;padding:0 0 0 2px;background:none;}
+#SmallHeaderContainer #Banner #AuthenticationButton #AuthenticationBannerSpanLeft {background:url("/images/cssspecific/rbx2/head_bkg_t1.png") no-repeat scroll left top transparent;display:block;height:28px;position:relative;float:right;margin:0;top:0;width:60px;padding:0;}
+#SmallHeaderContainer #Banner #AuthenticationButton #AuthenticationBannerSpanLeft #AuthenticationBannerSpan {background:url(/images/cssspecific/rbx2/head_bkg_t2.png) no-repeat scroll right top transparent;display:block;padding:0;width:57px;float:right;height:28px;}
+#SmallHeaderContainer #Banner #Alerts {background:Transparent;border:none;position:relative;width:400px;left:0;float:right;height:38px;padding-top:0;}
+#SmallHeaderContainer #Banner #AuthenticatedUserName {float:left;height:28px;font-family:Arial;font-size:11px;font-weight:normal;color:White;background:none;left:145px;position:inherit;top:auto;width:auto;position:static;padding-left:12px;}
+#SmallHeaderContainer #Banner #AuthenticationButton {height:20px;font-weight:normal;z-index:1;position:relative;margin-top:0;top:0;left:390px;}
+#SmallHeaderContainer #Banner #AuthenticationButton a {background:url(/images/cssspecific/rbx2/btn_blue18h.png) repeat-x;font-weight:bold;color:White;font-family:Arial;font-size:10px;display:block;width:40px;margin-left:7px;text-align:center;margin-top:5px;height:15px;padding-top:2px;float:none;}
+#SmallHeaderContainer #Banner #AuthenticationButton a:hover {background-position:0 -18px;text-decoration:none;}
+#SmallHeaderContainer .SignUpAndPlay {width:150px;float:left;left:200px;height:40px;}
+#SmallHeaderContainer #PlayNowButton {float:right;width:160px;margin-right:20px;}
+#Header .headLink {position:absolute;top:4px;left:278px;width:348px;height:88px;}
+#HeaderContainer #Banner {height:100px;background:none;position:relative;bottom:0;}
+#HeaderContainer #Banner #Logo {height:70px;left:275px;position:absolute;top:10px;width:350px;margin:0;float:none;background:none;}
+#HeaderContainer #Banner #Authentication {position:relative;top:0;margin:0;height:28px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:normal;color:Black;float:left;background:url(/images/cssspecific/rbx2/head_bkg_t1.png) no-repeat left top;padding:0 0 0 2px;}
+#HeaderContainer #Banner #Authentication #OldAuthenticationBannerSpan {background:url(/images/cssspecific/rbx2/head_bkg_t2.png) no-repeat scroll right top transparent;display:block;height:28px;padding:6px 10px 0;}
+#HeaderContainer #Banner #Authentication a {height:18px;background:url(/images/cssspecific/rbx2/btn_blue18h.png) repeat-x;background-position:0 0;margin:0 5px;font-weight:bold;font-size:10px;padding:2px 5px;}
+#HeaderContainer #Banner #Authentication a:hover {background-position:0 -18px;}
+#HeaderContainer #Banner #Alerts {background:Transparent;border:none;position:absolute;width:147px;height:81px;bottom:0;right:3px;float:none;}
+#Body {_overflow:hidden;min-height:550px;padding:5px 5px 25px 5px;background:white;margin:0 auto;width:900px;}
+div#testingSitePanelWrapper,#BodyWrapper {margin:0 auto;width:970px;background:white;}
+#Footer {background:#e6e6e6;text-align:center;font-size:13px;color:#aaa;margin:0;width:100%;padding:2em 0 0 0;}
+#Footer .FooterNav {color:#bbb;}
+#Footer .SEOGenreLinks {padding:1em 0 2em 0;font-size:11px;}
+#Footer .Legalese {font-size:10px;margin-bottom:1em;}
+#Footer .Legalese p {margin:0;padding:0;}
+#Header {font-family:Arial,Helvetica,sans-serif;position:absolute;bottom:0;text-align:left;}
+#Header .SmallHeaderAlertSpaceLeft {background:url("/images/cssspecific/rbx2/bg-statbar-left.png") no-repeat scroll left center transparent;*background:none;height:21px;right:2px;width:auto;padding-left:4px;float:right;}
+.SmallHeaderAlertSpaceLeft .AlertSpace {float:left;border:none;position:relative;top:0;width:auto;margin:0;padding-right:60px;margin-left:auto;margin-right:auto;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;background:url("/images/cssspecific/rbx2/bg-statbar-right-28h.png") no-repeat scroll right 0 transparent;height:28px;padding-left:9px;padding-top:1px;}
+.SmallHeaderAlertSpaceLeft .AlertSpace a {padding-right:10px;padding-left:19px;background:url(/images/cssspecific/rbx2/head_infobox_icons.png) no-repeat 0 0;position:static;}
+.SmallHeaderAlertSpaceLeft .AlertSpace a:hover,#Header .AlertSpace a:active {text-decoration:none;}
+.SmallHeaderAlertSpaceLeft .AlertSpace .MessageAlert {border:none;background:none;display:inline;float:left;}
+.SmallHeaderAlertSpaceLeft .AlertSpace .MessageAlert a {color:#444;background-position:-2px -3px;}
+.SmallHeaderAlertSpaceLeft .AlertSpace .MessageAlert a:hover {color:#aaa;background-position:-2px -23px;}
+.SmallHeaderAlertSpaceLeft .AlertSpace .RobuxAlert {border:none;background:none;display:inline;float:left;width:auto;padding:0;}
+.SmallHeaderAlertSpaceLeft .AlertSpace .RobuxAlert a {color:#080;background-position:-1px -43px;}
+.SmallHeaderAlertSpaceLeft .AlertSpace .RobuxAlert a:hover {color:#0d0;background-position:-1px -63px;}
+.SmallHeaderAlertSpaceLeft .AlertSpace .FriendsAlert {border:none;background:none;display:inline;float:left;}
+.SmallHeaderAlertSpaceLeft .AlertSpace .FriendsAlert a {color:#05b;background-position:-2px -82px;}
+.SmallHeaderAlertSpaceLeft .AlertSpace .FriendsAlert a:hover {color:#0cf;background-position:-2px -102px;}
+.SmallHeaderAlertSpaceLeft .AlertSpace .TicketsAlert {border:none;background:none;display:inline;float:left;margin-top:4px;}
+.SmallHeaderAlertSpaceLeft .AlertSpace .TicketsAlert a {color:#a61;background-position:-2px -123px;}
+.SmallHeaderAlertSpaceLeft .AlertSpace .TicketsAlert a:hover {color:#fb6;background-position:-2px -143px;}
+.AlertSpace .icons,.AlertSpace .icons a {display:none;}
+.AlertSpace .message_icon {display:none;}
+.AlertSpace .friends_icon {display:none;}
+.AlertSpace .robux_icon {display:none;}
+.AlertSpace .tickets_icon {display:none;}
+#Header .Navigation {width:900px;height:30px;background:url(/images/cssspecific/rbx2/topNav_blue.png);background-position:0 0;text-align:center;line-height:20px;}
+.Navigation ul {margin:0 auto;padding:0 0 0 58px;}
+.Navigation li {display:inline-block;margin:0;padding:6px 15px 0;height:24px;font-size:16px;font-weight:bold;}
+.Navigation li:hover {background:url(/images/cssspecific/rbx2/topNav_blue.png);background-position:0 30px;}
+.Navigation a {display:inline-block;color:#fff;}
+.Navigation a:hover {text-decoration:none;}
+.Navigation ul li a,.Navigation ul li a:visited {border:none;font-size:16px;padding:0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace {position:relative;top:0;width:155px;height:50px;border:1px solid #ccc;margin:0;padding:0;margin-left:auto;margin-right:auto;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;background:none;float:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace a {position:absolute;width:43px;padding-left:18px;background:url(/images/cssspecific/rbx2/head_infobox_icons.png) no-repeat 0 0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace a:hover,#Header .AlertSpace a:active {text-decoration:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .MessageAlert {border:none;background:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .MessageAlert a {left:13px;top:8px;color:#444;background-position:-2px 0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .MessageAlert a:hover {color:#aaa;background-position:-2px -20px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .RobuxAlert {border:none;background:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .RobuxAlert a {left:13px;top:28px;color:#080;background-position:-2px -41px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .RobuxAlert a:hover {color:#0d0;background-position:-2px -61px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .FriendsAlert {border:none;background:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .FriendsAlert a {left:79px;top:8px;color:#05b;background-position:-2px -81px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .FriendsAlert a:hover {color:#0cf;background-position:-2px -101px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .TicketsAlert {border:none;background:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .TicketsAlert a {left:79px;top:28px;color:#a61;background-position:-2px -121px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .TicketsAlert a:hover {color:#fb6;background-position:-2px -141px;}
+#Header .OldAlertSpace {float:right;border:none;margin-left:0;margin-right:0;background:url(/images/cssspecific/rbx2/head_sign.png) 0 0;height:78px;}
+.OldAlertSpace a:hover,#Header .AlertSpace a:active {text-decoration:none;}
+.OldAlertSpace .MessageAlert {border:none;background:none;}
+.OldAlertSpace .MessageAlert a {left:13px;top:8px;color:#444;background-position:-2px 0;}
+.OldAlertSpace .MessageAlert a:hover {color:#aaa;background-position:-2px -20px;}
+.OldAlertSpace .RobuxAlert {border:none;background:none;}
+.OldAlertSpace .RobuxAlert a {left:13px;top:28px;color:#080;background-position:-2px -41px;}
+.OldAlertSpace .RobuxAlert a:hover {color:#0d0;background-position:-2px -61px;}
+.OldAlertSpace .FriendsAlert {border:none;background:none;}
+.OldAlertSpace .FriendsAlert a {left:79px;top:8px;color:#05b;background-position:-2px -81px;}
+.OldAlertSpace .FriendsAlert a:hover {color:#0cf;background-position:-2px -101px;}
+.OldAlertSpace .TicketsAlert {border:none;background:none;}
+.OldAlertSpace .TicketsAlert a {left:79px;top:28px;color:#a61;background-position:-2px -121px;}
+.OldAlertSpace .TicketsAlert a:hover {color:#fb6;background-position:-2px -141px;}

@@ -1,0 +1,296 @@
+<div id="ChatContainer" style="width: 100%">
+        
+        <!-- Friends dock / chat bar -->
+        <div id="friend_dock_chattemplate" style="display:none;">
+            <div id="CHATUSERID_friend_dock_chatbox" userid="CHATUSERID" class="friend_dock_chatbox">
+                <div class="friend_dock_chatbox_titlebar blinkoffheader" userid="CHATUSERID">
+                    <div class="friend_dock_chatbox_username">
+                        <a style="color:#fff" class="friend_dock_chatbox_username_display" href="/user.aspx?id=CHATUSERID">CHATUSERNAME</a>
+                        <a class="friend_dock_chatbox_username_abuse" style="color:#fff;font-size: 9px;  line-height: 14px; cursor: pointer" alt="Report Abuse" href="#" onclick="ReportAbuse(CHATUSERID); return false;">(Report)</a>
+                    </div>
+                    <div class="friend_dock_chatbox_closebutton">
+                        <a href="#" style="color:#fff" onclick="ChatBar.CloseChat($(this).parents('.friend_dock_chatbox').filter(':first'));return false;">-</a>
+                    </div>
+                </div>
+                <div class="friend_dock_chatbox_currentlocation" style="margin: 10px; font-size: 12px; height: 18px">
+                </div>
+                <div id="CHATUSERID_friend_dock_chatbox_chat" class="friend_dock_chatbox_chat">
+                </div>
+                <textarea class="friend_dock_chatbox_entry" maxlength="255"></textarea>
+            </div>
+        </div>
+        
+        
+        <div id="friend_dock_friendtemplate" style="display:none;">
+            <div id="UID_CURRTAB_friend" userid="UID" username="USERNAME" class="friend_dock_friend">
+                <div id="UID_CURRTAB_onlinestatus" class="friend_dock_onlinestatus"></div>
+                <div id="UID_CURRTAB_offlinestatus" class="friend_dock_offlinestatus"></div>
+                <div id="UID_CURRTAB_dropdown" class="friendBarDropDown" userid="UID" username="USERNAME" style="display: none">
+                    <div id="UID_CURRTAB_dropdownbutton" class="friend_dropdownbutton20"></div>
+                    <div id="UID_CURRTAB_dropdownlist" class="friendBarDropDownList">
+                        <ul>
+                            <li class="StartChat" onclick="ChatBar.ToggleChat('UID', 'USERNAME');" startchattingdisplay userid="UID"><div>Start Chatting</div></li>
+                            <li onclick="window.location.href = '/user.aspx?id=UID';"><div>View Profile</div></li>
+                            <li class="EndChat" style="display:none" onclick="ChatBar.RemoveActiveChat(this);" userid="UID"><div>End Chat</div></li>
+                        </ul>
+                    </div>    
+                </div>
+                <img thumbnail_holder alt="" onclick="ChatBar.ToggleChat('UID', 'USERNAME'); return false;" width="48" height="48" class="ActiveChatThumb" />
+                <div class="friend_dock_username"><span class="friend_dock_username_href">USERNAMETRUNCATED</span></div>
+            </div>
+        </div>
+        
+        <div id="friend_dock_chatholder">
+        </div>
+        <div id='friend_dock_minimized_container' style= >
+            <div style="float:right">
+                <a id="minChatsTab" href="#" class="tab_white19h">
+                    <span onclick="ChatBar.ShowFriends();return false;">
+                        Chat
+                        <img src="http://imagesak.roblox.com/d6e42c80c3ce1777817a2b418ae1fa90.png" style="border: none" />
+                    </span>
+                </a>
+            </div>
+        </div>
+        <div id="friend_dock_container" style=display:none; >
+           <div id="friend_dock_titlebar">
+                <div style="float:left;">
+                    
+                    <a id="bestFriendsTab" style="text-decoration: none" class="tab_white19h" href="#" onclick="ChatBar.TogglePanel('bestFriendsTab_dock_thumbnails');return false;"><span>Best Friends</span></a>
+                    
+                    <a id="friendsTab" style="text-decoration: none" class="tab_white19h" href="#" onclick="ChatBar.TogglePanel('friendsTab_dock_thumbnails');return false;"><span>Online Friends</span></a>
+                    
+                    <a id="recentsTab" style="text-decoration: none" class="tab_white19h" href="#" onclick="ChatBar.TogglePanel('recentsTab_dock_thumbnails');return false;"><span>Recent</span></a>
+                    <a id="chatsTab" style="text-decoration: none" class="tab_white19h" href="#" onclick="ChatBar.TogglePanel('chatsTab_dock_thumbnails_chat');return false;"><span>Chats</span></a>
+                </div>
+                <div style="float:right;">
+                    
+                        <div class="tab_white19h" id="partyTab" onclick="Party.ToggleTab(null); return false;">
+                            <span>
+                            <b><a href="#">Party</a></b>&nbsp;&nbsp;&nbsp;&nbsp;
+                            </span>
+                        </div>
+                      
+                    <div class="friend_dock_chatsettings" style="display:none">
+                        <div style="padding:10px 10px 10px 10px">
+                            <div class="chat_settings_group_header">Who can chat with me:</div>
+                            <input type="radio" id="chat_settings_all" name="rdoOnline" checked = checked /> <b>All Users</b><br />
+
+                            <input type="radio" id="chat_settings_friends" name="rdoOnline"  /> <b>Friends</b><br />
+
+                            <input type="radio" id="chat_settings_bestfriends" name="rdoOnline"  /> <b>Best Friends</b><br />
+
+                            <input type="radio" id="chat_settings_noone" name="rdoOnline"  /> <b>No One</b><br /><br />
+                             
+                            <hr />
+                            <div class="chat_settings_group_header">Who can party with me:</div>
+                            <input type="radio" id="party_settings_all" name="rdoOnline2" checked = checked /> <b>All Users</b><br />
+
+                            <input type="radio" id="party_settings_friends" name="rdoOnline2"  /> <b>Friends</b><br />
+
+                            <input type="radio" id="party_settings_bestfriends" name="rdoOnline2"  /> <b>Best Friends</b><br />
+
+                            <input type="radio" id="party_settings_noone" name="rdoOnline2"  /> <b>No One</b><br /><br />
+
+                              
+                            <hr />
+                            <div class="chat_settings_group_header">Chat Notifications:</div>
+                            <input type="radio" id="chat_settings_soundon" name="rdoNotifications" checked = checked /> <b>All</b><br />
+
+                            <input type="radio" id="chat_settings_soundoff" name="rdoNotifications"  /> <b>None</b><br />
+                            <div style="text-align:center; margin-top: 5px;">
+                                <input type="button" onclick="ChatBar.ApplySettings();$('.friend_dock_chatsettings').hide();" value="Save">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab_white19h">
+                        <span>
+                            <b><a onclick="$('.friend_dock_chatsettings').toggle(); return false" href="#">Settings</a></b>&nbsp;&nbsp;&nbsp;
+                            <img src="http://imagesak.roblox.com/8a762994af1e122de8ac427005ac3d9b.png" onclick="ChatBar.HideFriends();return false;" style="border: none; cursor: pointer" />
+                        </span>
+                    </div>
+               </div>
+           </div>
+           <div id="friend_dock_thumb_container">
+                <!-- Container for the dynamically generated thumbs for friends -->
+                <div id="friendsTab_dock_thumbnails" style="display: none">
+                    <div id="friendsTab_dock_thumbnails_empty" style="display:none; font-size:12px; margin-top:40px;">No results found.  Find some friends <a href="/Browse.aspx">here</a>.</div>
+                </div>
+                
+                <!-- Container for the dynamically generated thumbs for best friends -->
+                <div id="bestFriendsTab_dock_thumbnails" style="float:left; display: none">
+                    <div id="bestFriendsTab_dock_thumbnails_empty" style="display:none; font-size:12px; margin-top:40px;">No results? Start off by <a href="/my/editfriends.aspx">adding some Best Friends.</a></div>
+                </div>
+                
+                <!-- Container for the dynamically generated thumbs for recents -->
+                <div id="recentsTab_dock_thumbnails" style="float:left; display: none">
+                    <div id="recentsTab_dock_thumbnails_empty" style="display:none; font-size:12px; margin-top:40px;">You have not had any recent interactions.</div>
+                </div>
+                
+                <!-- Container for the dynamically generated thumbs for chats -->
+                <div id="chatsTab_dock_thumbnails_chat" style="float:left; display: none">
+                    <div id="chatsTab_dock_thumbnails_chat_empty" style="display:none; font-size:12px; margin-top:40px;">You are not currently chatting with anyone.</div>
+                </div>
+           </div>
+            <div id="partycontainer" style="display:none;margin-left:10px;float:right;">
+                
+       
+<div id="partyMemberTemplate" style="display:none;height:32px">
+	<div id="party_pendinguserid_UID">
+	    <dt style="position:relative">
+            <span id="UID_status" class="friend_dock_offlinestatus"></span>
+            [PARTY_MEMBER_THUMBNAIL]
+        </dt> 
+	    <dd> 
+		    <span>[PARTY_MEMBER_NAME]</span>&nbsp;&nbsp;&nbsp;[PARTY_MEMBER_REPORT][PARTY_KICK_MEMBER]
+		    <br /> 
+		    <span class="grey9">&nbsp;</span> 
+	    </dd> 
+	</div>
+</div>
+
+<script type="text/javascript" language="javascript">
+    Party.CurrentUserID = 14937833;
+    Party.CurrentUserName = "Cubut";
+    Party.ActiveView = "";
+    Party.PollThreadAvailable = true;
+    Party.FirstLoad = true;
+    Party.PollIntervalTimer = null;
+    Party.Cookie = new RobloxJSONCookie("PartyCookie"); 
+    Party.MaxPartySize = 6;
+    Party.PlayEnabled = true;
+</script>
+
+<script type="text/javascript" language="javascript">
+    try
+    {
+        $(function()
+        {
+            Party.ProcessPolledData(eval({"Error" : "User not found in party"}));
+            Party.OnPageLoad();
+        });
+    }
+    catch (ex)
+    {
+
+    }
+</script>
+
+
+<div class="partyWindow" id="party_none"> 
+	<div id="party_none_title" class="title" onclick="Party.ToggleTab(false)">
+        <span>Party</span> 
+		<div class="closeparty">-</div>
+	</div> 
+	<div class="main"> 
+		<div id="new_party"> 
+			<p>You are not in a party.  To create a party, just invite someone:</p>
+			<p><input type="text" id="new_party_invite_name" class="party_invite_box" onkeydown="return Party.ProcessKey('new_party_invite_name',event)" /><input type="button" onclick="Party.DoInvite('new_party_invite_name')" value="Invite" /></p>
+		</div> 
+		<!--
+		<div class="btn_green21h"> 
+			<a href="#" onclick="Party.CreateNew(); return false">New Party</a> 
+		</div> 
+		-->
+		<div class="clear" id="new_party_clear"> 
+		</div> 
+	</div> 
+</div>
+
+<div class="partyWindow" id="party_loading" style="display:none;"> 
+	<div id="party_loading_title" class="title" onclick="Party.ToggleTab(false)">
+		<span>Party</span>  
+		<div class="closeparty">-</div> 
+	</div> 
+	<div class="main"> 
+		<div> 
+			<p>Invitation sent.</p>
+			<p>Creating party...</p>
+		</div> 
+	</div> 
+</div>
+
+<div class="partyWindow" id="party_pending" style="display:none;">
+		<div id="party_pending_title" class="title" onclick="Party.ToggleTab(false)"> 
+			<span>Party</span>
+            <div class="closeparty">-</div> 
+		</div>
+		<div class="main"> 
+			<div id="invite_header" style="font-weight: bold; padding: 10px; color:Green;">RobloTim wants to party with you!</div> 
+			<div class="members"> 
+				<dl id="party_invite_list"> 
+				</dl> 
+			</div><!-- END div: members --> 
+			
+			<div id="invite_status"> 
+				<p><span class="grey9">Invitations by Leader only</span></p> 
+				<p><span class="grey9">Waiting for Leader to play a game</span></p> 
+			</div> 
+			
+			<div class="btn_green21h"> 
+				<a href="#" onclick="Party.AcceptInvite();return false;">Join Party</a> 
+			</div> 
+			
+			<div class="btn_red21h"> 
+				<a href="#" onclick="Party.DeclineInvite();return false;">Ignore</a> 
+			</div> 
+			
+			<div class="clear" id="invite_clear"> 
+			</div> 
+		</div><!-- END div: main --> 
+</div> 
+
+
+<div class="partyWindow" id="party_my" style="display:none;"> 
+	<div id="party_my_title" class="title" onclick="Party.ToggleTab(false)"> 
+        <span>Party</span> 
+		<div class="closeparty">-</div> 
+	</div> 
+	<div class="main"> 
+		<div class="members"> 
+			<dl id="party_member_list"> 
+				
+			</dl> 
+		</div><!-- END div: members --> 
+		
+		<p id="party_invite_instructions"><span class="grey9"><input type="text" id="party_my_invite_name" class="party_invite_box" onkeydown="return Party.ProcessKey('party_my_invite_name',event)" /><input type="button" onclick="Party.DoInvite('party_my_invite_name')" value="Invite" /></span></p> 
+		
+		<div id="chat_messages"> 
+
+		</div> 
+		
+		<div id="chat_input">
+			<textarea name="comments" rows="2" cols="27" id="comments" tabindex="4" title="comments"></textarea>
+		</div> 
+		
+		
+		<div id="party_current_game">
+            <table border="0" style="padding: 0px; margin: 0px; border: 0px;">
+                <tr style="padding: 0px; margin: 0px; border: 0px;">
+                    <td style="padding: 0px; margin: 0px; border: 0px;">
+		                <div id="party_game_thumb">
+		                </div>
+                    </td>
+                    <td style="padding: 0px; margin: 0px; border: 0px;">
+		                <div id="party_game_name" style="float: right;">
+		                </div>
+		                <span id="party_game_follow_me" class="followme_green19h" onclick="Party.JoinGameWithParty(); return false;" ></span>
+		                <span class="btn_red21h">
+			                <a href="#" onclick="Party.DeclineInvite();return false;">Leave Party</a>
+		                </span>
+                    </td>
+                </tr>
+            </table>
+		</div>
+		
+		
+		<div class="clear" id="leader_clear"> 
+		</div> 
+		
+	</div><!-- END div: main --> 
+</div><!-- END div: partyWindow --> 
+
+
+            </div>
+        </div>
+        <div id="chatfix">

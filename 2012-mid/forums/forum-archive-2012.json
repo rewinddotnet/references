@@ -1,0 +1,510 @@
+{
+  "2012": {
+    "source": "2012-mid/forums/forum-default-20120613230207.source.html",
+    "capture": "20120613230207",
+    "captureYear": 2012,
+    "indexBoards": [
+      13,
+      35,
+      21,
+      40,
+      19,
+      20,
+      14,
+      37,
+      36,
+      39,
+      32,
+      33,
+      18,
+      38,
+      26,
+      24,
+      25,
+      29,
+      23,
+      22,
+      27,
+      17,
+      30,
+      31
+    ],
+    "searchSource": "2012-mid/forums/forum-search-20120612012947.source.html",
+    "searchCapture": "20120612012947",
+    "searchBoards": [
+      19,
+      32,
+      38,
+      40,
+      37,
+      29,
+      31,
+      35,
+      17,
+      25,
+      24,
+      18,
+      22,
+      39,
+      13,
+      27,
+      23,
+      33,
+      20,
+      26,
+      21,
+      14,
+      36,
+      30
+    ],
+    "groups": [
+      {
+        "id": "1",
+        "title": "ROBLOX",
+        "boards": [
+          {
+            "id": "forum-13",
+            "title": "ROBLOX Talk",
+            "description": "This is the place for conversation about all things ROBLOX. Posts not pertaining to ROBLOX will be mercilessly pruned by our crack squad of moderators."
+          },
+          {
+            "id": "forum-35",
+            "title": "Let's Make a Deal",
+            "description": "Buy buy buy, sell sell sell! This is the place to tell everyone what you have for sale. You can also post to see if anyone is selling that special thing you really want!"
+          },
+          {
+            "id": "forum-21",
+            "title": "Suggestions & Ideas",
+            "description": "Do you have a suggestion for how to make ROBLOX better? Share your feedback here."
+          }
+        ]
+      },
+      {
+        "id": "9",
+        "title": "ROBLOX Game",
+        "boards": [
+          {
+            "id": "forum-40",
+            "title": "Game Design",
+            "description": "The place to discuss about the novel game ideas that you are possibly working on. This is not the place to hire people nor help requests."
+          },
+          {
+            "id": "forum-19",
+            "title": "Building Helpers",
+            "description": "Learn the ins and outs of building structures in ROBLOX here! Share your techniques with other builders, discuss designs, and draft plans. Help others!"
+          },
+          {
+            "id": "forum-20",
+            "title": "Scripting Helpers",
+            "description": "Need help with a script you are writing? Need to edit an existing script? This is the place to share your 1337 programming skills and help others! [For advanced ROBLOX users.]"
+          }
+        ]
+      },
+      {
+        "id": "4",
+        "title": "Tech Center",
+        "boards": [
+          {
+            "id": "forum-14",
+            "title": "Technical Issues",
+            "description": "This is the place to find resources for technical issues with ROBLOX and post your bug reports!"
+          },
+          {
+            "id": "forum-37",
+            "title": "Game Test (gametest.roblox.com)",
+            "description": "This is the place to post about gametest.roblox.com about the ROBLOX game and Studio. [Note: Test servers may not be up all the time.]"
+          },
+          {
+            "id": "forum-36",
+            "title": "Website Test (sitetest.roblox.com)",
+            "description": "This is the place to post about sitetest.roblox.com about ROBLOX website features. [Note: Test servers may not be up all the time.]"
+          },
+          {
+            "id": "forum-39",
+            "title": "ROBLOX Studio 2.0 for Mac/Windows",
+            "description": "This is the place to post about the new version of ROBLOX Studio for Mac and Windows."
+          }
+        ]
+      },
+      {
+        "id": "8",
+        "title": "Club Houses",
+        "boards": [
+          {
+            "id": "forum-32",
+            "title": "Clans & Guilds",
+            "description": "This is the place to talk about what’s going on in your Clans, Companies, and Guilds. Only talk about your own stuff, don’t put others down. No guild wars!"
+          },
+          {
+            "id": "forum-33",
+            "title": "Scripters",
+            "description": "This is the place for discussion about scripting. Anything about scripting that is not a help request or topic belongs here."
+          }
+        ]
+      },
+      {
+        "id": "6",
+        "title": "Entertainment",
+        "boards": [
+          {
+            "id": "forum-18",
+            "title": "Off Topic",
+            "description": "Feel like talking about stuff other than ROBLOX? Post here."
+          },
+          {
+            "id": "forum-38",
+            "title": "Forum Games",
+            "description": "Post your most hilarious forum games here! Who's the best at typing with their elbows? Give gifts to the person above you! Play classic forum games and make up new ones!"
+          },
+          {
+            "id": "forum-26",
+            "title": "Sports",
+            "description": "Hang out with other ROBLOX sports fans and talk about sports and activities."
+          },
+          {
+            "id": "forum-24",
+            "title": "Music",
+            "description": "Does your Robloxian rock? Let people know. Or just talk about your favorite bands."
+          },
+          {
+            "id": "forum-25",
+            "title": "Movies/TV/Books",
+            "description": "Does your Robloxian belong on the silver screen, or in the pages of a novel? Show off your ROBLOX movie star, discuss your favorite TV series, films, and the books you love."
+          }
+        ]
+      },
+      {
+        "id": "5",
+        "title": "ROBLOX Fun",
+        "boards": [
+          {
+            "id": "forum-29",
+            "title": "Hi, I'm New",
+            "description": "Introduce yourself to the ROBLOX community. Welcome new users here, make new friends!"
+          },
+          {
+            "id": "forum-23",
+            "title": "Role-Playing",
+            "description": "Does your Robloxian want to fly to the moon? Command a ship? Lay siege to a castle? Start a role-playing thread here."
+          },
+          {
+            "id": "forum-22",
+            "title": "Rate My Robloxian",
+            "description": "Show the world of ROBLOX your character. Get feedback on your outfit."
+          },
+          {
+            "id": "forum-27",
+            "title": "ROBLOXiwood",
+            "description": "The forum for movie-makers! Talk about how to make movies, and how to post them on your favorite video sites."
+          },
+          {
+            "id": "forum-17",
+            "title": "Look What I Made",
+            "description": "Post about the ROBLOX things you have made - places, ads, scripts, models, and more!"
+          }
+        ]
+      },
+      {
+        "id": "7",
+        "title": "ROBLOX Global",
+        "boards": [
+          {
+            "id": "forum-30",
+            "title": "World Wide Chat",
+            "description": "This is the place to talk to players from your country, or make new friends from other countries! Everyone is welcome."
+          },
+          {
+            "id": "forum-31",
+            "title": "Language Center",
+            "description": "Robloxians know many languages. This is the place to talk about how all the languages come together in Robloxia!"
+          }
+        ]
+      }
+    ],
+    "groupsWithStats": [
+      {
+        "id": "1",
+        "title": "ROBLOX",
+        "boards": [
+          {
+            "id": "forum-13",
+            "forumId": 13,
+            "title": "ROBLOX Talk",
+            "description": "This is the place for conversation about all things ROBLOX. Posts not pertaining to ROBLOX will be mercilessly pruned by our crack squad of moderators.",
+            "stats": {
+              "threads": "2700091",
+              "posts": "20964553"
+            }
+          },
+          {
+            "id": "forum-35",
+            "forumId": 35,
+            "title": "Let's Make a Deal",
+            "description": "Buy buy buy, sell sell sell! This is the place to tell everyone what you have for sale. You can also post to see if anyone is selling that special thing you really want!",
+            "stats": {
+              "threads": "1173905",
+              "posts": "7587344"
+            }
+          },
+          {
+            "id": "forum-21",
+            "forumId": 21,
+            "title": "Suggestions & Ideas",
+            "description": "Do you have a suggestion for how to make ROBLOX better? Share your feedback here.",
+            "stats": {
+              "threads": "271123",
+              "posts": "2485029"
+            }
+          }
+        ]
+      },
+      {
+        "id": "9",
+        "title": "ROBLOX Game",
+        "boards": [
+          {
+            "id": "forum-40",
+            "forumId": 40,
+            "title": "Game Design",
+            "description": "The place to discuss about the novel game ideas that you are possibly working on. This is not the place to hire people nor help requests.",
+            "stats": {
+              "threads": "7568",
+              "posts": "45255"
+            }
+          },
+          {
+            "id": "forum-19",
+            "forumId": 19,
+            "title": "Building Helpers",
+            "description": "Learn the ins and outs of building structures in ROBLOX here! Share your techniques with other builders, discuss designs, and draft plans. Help others!",
+            "stats": {
+              "threads": "110256",
+              "posts": "577762"
+            }
+          },
+          {
+            "id": "forum-20",
+            "forumId": 20,
+            "title": "Scripting Helpers",
+            "description": "Need help with a script you are writing? Need to edit an existing script? This is the place to share your 1337 programming skills and help others! [For advanced ROBLOX users.]",
+            "stats": {
+              "threads": "254342",
+              "posts": "1814598"
+            }
+          }
+        ]
+      },
+      {
+        "id": "4",
+        "title": "Tech Center",
+        "boards": [
+          {
+            "id": "forum-14",
+            "forumId": 14,
+            "title": "Technical Issues",
+            "description": "This is the place to find resources for technical issues with ROBLOX and post your bug reports!",
+            "stats": {
+              "threads": "105019",
+              "posts": "429959"
+            }
+          },
+          {
+            "id": "forum-37",
+            "forumId": 37,
+            "title": "Game Test (gametest.roblox.com)",
+            "description": "This is the place to post about gametest.roblox.com about the ROBLOX game and Studio. [Note: Test servers may not be up all the time.]",
+            "stats": {
+              "threads": "4673",
+              "posts": "18894"
+            }
+          },
+          {
+            "id": "forum-36",
+            "forumId": 36,
+            "title": "Website Test (sitetest.roblox.com)",
+            "description": "This is the place to post about sitetest.roblox.com about ROBLOX website features. [Note: Test servers may not be up all the time.]",
+            "stats": {
+              "threads": "2849",
+              "posts": "10343"
+            }
+          },
+          {
+            "id": "forum-39",
+            "forumId": 39,
+            "title": "ROBLOX Studio 2.0 for Mac/Windows",
+            "description": "This is the place to post about the new version of ROBLOX Studio for Mac and Windows.",
+            "stats": {
+              "threads": "2802",
+              "posts": "16062"
+            }
+          }
+        ]
+      },
+      {
+        "id": "8",
+        "title": "Club Houses",
+        "boards": [
+          {
+            "id": "forum-32",
+            "forumId": 32,
+            "title": "Clans & Guilds",
+            "description": "This is the place to talk about what’s going on in your Clans, Companies, and Guilds. Only talk about your own stuff, don’t put others down. No guild wars!",
+            "stats": {
+              "threads": "448122",
+              "posts": "4125243"
+            }
+          },
+          {
+            "id": "forum-33",
+            "forumId": 33,
+            "title": "Scripters",
+            "description": "This is the place for discussion about scripting. Anything about scripting that is not a help request or topic belongs here.",
+            "stats": {
+              "threads": "29743",
+              "posts": "490398"
+            }
+          }
+        ]
+      },
+      {
+        "id": "6",
+        "title": "Entertainment",
+        "boards": [
+          {
+            "id": "forum-18",
+            "forumId": 18,
+            "title": "Off Topic",
+            "description": "Feel like talking about stuff other than ROBLOX? Post here.",
+            "stats": {
+              "threads": "2161151",
+              "posts": "15547993"
+            }
+          },
+          {
+            "id": "forum-38",
+            "forumId": 38,
+            "title": "Forum Games",
+            "description": "Post your most hilarious forum games here! Who's the best at typing with their elbows? Give gifts to the person above you! Play classic forum games and make up new ones!",
+            "stats": {
+              "threads": "23355",
+              "posts": "595726"
+            }
+          },
+          {
+            "id": "forum-26",
+            "forumId": 26,
+            "title": "Sports",
+            "description": "Hang out with other ROBLOX sports fans and talk about sports and activities.",
+            "stats": {
+              "threads": "254915",
+              "posts": "1499408"
+            }
+          },
+          {
+            "id": "forum-24",
+            "forumId": 24,
+            "title": "Music",
+            "description": "Does your Robloxian rock? Let people know. Or just talk about your favorite bands.",
+            "stats": {
+              "threads": "47677",
+              "posts": "473099"
+            }
+          },
+          {
+            "id": "forum-25",
+            "forumId": 25,
+            "title": "Movies/TV/Books",
+            "description": "Does your Robloxian belong on the silver screen, or in the pages of a novel? Show off your ROBLOX movie star, discuss your favorite TV series, films, and the books you love.",
+            "stats": {
+              "threads": "28151",
+              "posts": "252315"
+            }
+          }
+        ]
+      },
+      {
+        "id": "5",
+        "title": "ROBLOX Fun",
+        "boards": [
+          {
+            "id": "forum-29",
+            "forumId": 29,
+            "title": "Hi, I'm New",
+            "description": "Introduce yourself to the ROBLOX community. Welcome new users here, make new friends!",
+            "stats": {
+              "threads": "18184",
+              "posts": "119755"
+            }
+          },
+          {
+            "id": "forum-23",
+            "forumId": 23,
+            "title": "Role-Playing",
+            "description": "Does your Robloxian want to fly to the moon? Command a ship? Lay siege to a castle? Start a role-playing thread here.",
+            "stats": {
+              "threads": "99946",
+              "posts": "6355489"
+            }
+          },
+          {
+            "id": "forum-22",
+            "forumId": 22,
+            "title": "Rate My Robloxian",
+            "description": "Show the world of ROBLOX your character. Get feedback on your outfit.",
+            "stats": {
+              "threads": "56680",
+              "posts": "669821"
+            }
+          },
+          {
+            "id": "forum-27",
+            "forumId": 27,
+            "title": "ROBLOXiwood",
+            "description": "The forum for movie-makers! Talk about how to make movies, and how to post them on your favorite video sites.",
+            "stats": {
+              "threads": "29977",
+              "posts": "230920"
+            }
+          },
+          {
+            "id": "forum-17",
+            "forumId": 17,
+            "title": "Look What I Made",
+            "description": "Post about the ROBLOX things you have made - places, ads, scripts, models, and more!",
+            "stats": {
+              "threads": "121970",
+              "posts": "378369"
+            }
+          }
+        ]
+      },
+      {
+        "id": "7",
+        "title": "ROBLOX Global",
+        "boards": [
+          {
+            "id": "forum-30",
+            "forumId": 30,
+            "title": "World Wide Chat",
+            "description": "This is the place to talk to players from your country, or make new friends from other countries! Everyone is welcome.",
+            "stats": {
+              "threads": "27734",
+              "posts": "419563"
+            }
+          },
+          {
+            "id": "forum-31",
+            "forumId": 31,
+            "title": "Language Center",
+            "description": "Robloxians know many languages. This is the place to talk about how all the languages come together in Robloxia!",
+            "stats": {
+              "threads": "8288",
+              "posts": "74819"
+            }
+          }
+        ]
+      }
+    ],
+    "icon": null
+  }
+}

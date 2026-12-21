@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Roblox Blog</title>
+	<atom:link href="http://blog.roblox.com/feed/" rel="self" type="application/rss+xml" />
+	<link>http://blog.roblox.com</link>
+	<description>Free Games at Roblox.com</description>
+	<lastBuildDate>Sun, 10 Jun 2012 19:11:22 +0000</lastBuildDate>
+	<language>en</language>
+	<sy:updatePeriod>hourly</sy:updatePeriod>
+	<sy:updateFrequency>1</sy:updateFrequency>
+	<generator>http://wordpress.org/?v=3.3.1</generator>
+	<div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+						<item>
+		<title>Weekly ROBLOX Roundup: June 10, 2012</title>
+		<link>http://blog.roblox.com/2012/06/weekly-roblox-roundup-june-10-2012/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=weekly-roblox-roundup-june-10-2012</link>
+		<comments>http://blog.roblox.com/2012/06/weekly-roblox-roundup-june-10-2012/#comments</comments>
+		<pubDate>Sun, 10 Jun 2012 17:00:52 +0000</pubDate>
+		<dc:creator>Andrew Haak</dc:creator>
+				<category><![CDATA[News]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=11076</guid>
+		<description><![CDATA[Every week, we’re busy telling the stories behind our platform, our technology, and our place in the gaming and technology industries. For those of you who catch up with ROBLOX over the weekend, the Weekly ROBLOX Roundup collects the best &#8230; <a href="http://blog.roblox.com/2012/06/weekly-roblox-roundup-june-10-2012/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2012/04/weekly_roundup.jpg" rel="lightbox[11076]" title="Weekly ROBLOX Roundup"><img class="alignleft" title="Weekly ROBLOX Roundup" src="http://blog.roblox.com/wp-content/uploads/2012/04/weekly_roundup.jpg" alt="Weekly ROBLOX Roundup logo" width="345" height="165" /></a><em>Every week, we’re busy telling the stories behind our platform, our technology, and our place in the gaming and technology industries. For those of you who catch up with ROBLOX over the weekend, the Weekly ROBLOX Roundup collects the best stuff to hit our various avenues of publication in the last week. This time: <strong>Water</strong>, ROBLOX Game Conference updates, potato cannons and more.<span id="more-11076"></span></em></p>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2012/05/Pirate-Ship.jpg" rel="lightbox[11076]" title="Pirate Ship"><img class="alignright  wp-image-10794" style="-webkit-box-shadow: black 0px 8px 12px -6px; box-shadow: black 0px 8px 12px -6px; margin-top: 10px;" title="Pirate Ship" src="http://blog.roblox.com/wp-content/uploads/2012/05/Pirate-Ship-300x149.jpg" alt="Pirate Ship" width="270" height="134" /></a>Water is running in ROBLOX</h2>
+<p>By a long shot, the talk of the week was water. We&#8217;ve already seen a number of interesting creations using ROBLOX&#8217;s physically simulated water, and we&#8217;re excited to see more users take advantage of it in the near future. Read on for ROBLOX users&#8217; thoughts on the kinds of water-based creations they&#8217;d like to see in the future.</p>
+<h2>ROBLOX Game Conference updates</h2>
+<p>In the last couple weeks, we&#8217;ve announced some details regarding the upcoming ROBLOX Game Conference 2012. Most notably, we&#8217;re going to be <a title="ROBLOX Hosting a Hackathon at Game Conference 2012" href="http://blog.roblox.com/2012/06/roblox-hosting-a-hackathon-at-game-conference-2012/" target="_blank">hosting a &#8220;Hackathon,&#8221;</a> where attendees can participate in ROBLOX challenges and puzzles to earn prizes. And bragging rights.</p>
+<p>We also released some details about <a title="ROBLOX Game Conference: Events, Presentations and Activities" href="http://blog.roblox.com/2012/05/roblox-game-conference-events-presentations-and-activities/" target="_blank">events and presentations we&#8217;ll be offering</a> throughout the day-long event. Buy your tickets <a title="ROBLOX Game Conference 2012" href="http://blog.roblox.com/roblox-conference-2012/">here</a>.</p>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2012/06/Potato-Cannon-Screenshot.png" rel="lightbox[11076]" title="Potato Cannon Screenshot"><img class="alignleft  wp-image-11033" style="-webkit-box-shadow: black 0px 8px 12px -6px; box-shadow: black 0px 8px 12px -6px; margin-top: 6px;" title="Potato Cannon Screenshot" src="http://blog.roblox.com/wp-content/uploads/2012/06/Potato-Cannon-Screenshot-300x160.png" alt="Potato Cannon Screenshot" width="270" height="144" /></a>Spuds &#8216;n&#8217; studs</h2>
+<p>We recently released a virtual Potato Cannon for ROBLOX and <a title="Testing the Accuracy of ROBLOX Physics with Potato Cannons" href="http://blog.roblox.com/2012/06/testing-the-accuracy-of-roblox-physics-with-potato-cannons/">tested it against good, old-fashioned, mathematical formulas</a>. Turns out it&#8217;s really accurate, with almost identical projectile measurements in the game. Don&#8217;t be surprised to see rocket-speed potatoes.</p>
+<h2>The 15-minute FPS challenge</h2>
+<p>A few weeks ago, we challenged ourselves to create a first-person shooter (FPS) in 15 minutes with the help of ROBLOX&#8217;s FPS plugin. While we don&#8217;t encourage our users to only spend 15 minutes on their games, <a title="How to Build a FPS in 15 Minutes with ROBLOX" href="http://blog.roblox.com/2012/06/how-to-build-a-fps-in-15-minuteswith-roblox/">the video we produced</a> speaks to the simplicity of the FPS plugin. We hope it lets you spend more time on level design.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2012/04/shadowDivider.jpg" rel="lightbox[11076]" title="Divider"><img class="aligncenter size-full wp-image-9315" title="Divider" src="http://blog.roblox.com/wp-content/uploads/2012/04/shadowDivider.jpg" alt="Divider" width="500" height="13" /></a></p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2012/04/roblox_social_media1.jpg" rel="lightbox[11076]" title="ROBLOX on Social Networks"><img class="aligncenter size-full wp-image-9604" title="ROBLOX on Social Networks" src="http://blog.roblox.com/wp-content/uploads/2012/04/roblox_social_media1.jpg" alt="ROBLOX on Social Networks" width="327" height="74" /></a></p>
+<p>Shortly before the release of ROBLOX&#8217;s water, we polled our <a title="ROBLOX on Facebook" href="http://www.facebook.com/ROBLOX" target="_blank">Facebook</a> fans about what types of water-based games they were most looking forward to creating and playing. There was a large demand for waterparks, Titanic-themed games, islands and underwater exploration, survive-the-flood games and boat racing; if you want to make it big as a ROBLOX builder, consider something along those lines. The players are just patiently waiting for it!</p>
+<p>My favorite answer? &#8220;Waterpark.&#8221; Of course, in the spirit of ROBLOX, the user went on to say, &#8220;then blow it up.&#8221;</p>
+<p>We also <a href="http://twitter.com/ROBLOX/status/210486740539015169" target="_blank">asked</a> our <a title="ROBLOX on Twitter" href="http://www.twitter.com/roblox" target="_blank">Twitter</a> followers what they had created after having water at their disposal for 24 or so hours, and got to see a variety of <a title="Small Sailboat" href="http://www.youtube.com/watch?v=zFlo4TBTdaw&amp;feature=youtu.be" target="_blank">boats</a>, <a title="BattleBoats" href="http://www.roblox.com/BattleBoats-place?id=465645" target="_blank">games</a> and scenery.</p>
+<p>Join our discussions &#8212; and stay in the loop on new content &#8212; by Liking <a title="ROBLOX on Facebook" href="http://www.facebook.com/ROBLOX" target="_blank">ROBLOX on Facebook</a> and following us on <a title="ROBLOX on Twitter" href="http://www.twitter.com/roblox" target="_blank">Twitter</a>.</p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2012/06/weekly-roblox-roundup-june-10-2012/feed/</wfw:commentRss>
+		<slash:comments>65</slash:comments>
+		</item>
+		<item>
+		<title>ROBLOX Hosting a Hackathon at Game Conference 2012</title>
+		<link>http://blog.roblox.com/2012/06/roblox-hosting-a-hackathon-at-game-conference-2012/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=roblox-hosting-a-hackathon-at-game-conference-2012</link>
+		<comments>http://blog.roblox.com/2012/06/roblox-hosting-a-hackathon-at-game-conference-2012/#comments</comments>
+		<pubDate>Fri, 08 Jun 2012 20:11:35 +0000</pubDate>
+		<dc:creator>Becky Lee Herndon</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[RGC]]></category>
+		<category><![CDATA[RGC 2012]]></category>
+		<category><![CDATA[ROBLOX Game Conference]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=11059</guid>
+		<description><![CDATA[Do you consider yourself an elite ROBLOX game designer? Do your friends secretly marvel at your architectural competence and scripting prowess? Can you produce under the pressure of limited time? If so, we invite you to bring your laptop to &#8230; <a href="http://blog.roblox.com/2012/06/roblox-hosting-a-hackathon-at-game-conference-2012/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2012/06/RGC-2012-Hackathon-Logo.jpg" rel="lightbox[11059]" title="RGC 2012 Hackathon Logo"><img class="alignleft  wp-image-11060" style="-webkit-box-shadow: black 0px 8px 12px -6px; box-shadow: black 0px 8px 12px -6px;" title="RGC 2012 Hackathon Logo" src="http://blog.roblox.com/wp-content/uploads/2012/06/RGC-2012-Hackathon-Logo.jpg" alt="RGC 2012 Hackathon Logo" width="240" height="240" /></a>Do you consider yourself an elite ROBLOX game designer? Do your friends secretly marvel at your architectural competence and scripting prowess? Can you produce under the pressure of limited time? If so, we invite you to bring your laptop to <a title="ROBLOX Game Conference 2012" href="http://blog.roblox.com/roblox-conference-2012/">ROBLOX Game Conference 2012</a> and join us for a continuous, all-day Hackathon.</p>
+<p>The ROBLOX Game Conference 2012 Hackathon will let attendees take a break from the festivities and enjoy a session of ROBLOX creation. Every 20 or so minutes, a ROBLOX developer will unveil a new puzzle, challenging users to complete it in a given period of time.<span id="more-11059"></span> While we can’t give away any specifics, we’ll be asking competitors to do things like create a new GUI (graphic user interface) or game effect, script a specific sequence of behaviors, solve programming and math puzzles, and take advantage of a ROBLOX feature that’s not commonly used.</p>
+<p>Attendees can participate in as many 20-minute challenges as they’d like. We’ll be giving away prizes to participants and, better yet, projecting a leaderboard that shows who’s successfully completed the most Hackathon puzzles – and who’s the most skilled user in attendance.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2012/06/Hackathon-Laptops1.jpg" rel="lightbox[11059]" title="Hackathon Laptops"><img class="alignright" style="-moz-box-shadow: 0 8px 12px -6px black; -webkit-box-shadow: 0 8px 12px -6px black; box-shadow: 0 8px 12px -6px black;" title="Hackathon Laptops" src="http://blog.roblox.com/wp-content/uploads/2012/06/Hackathon-Laptops1-300x119.jpg" alt="Hackathon Laptops" width="300" height="119" /></a></p>
+<p>To prepare ourselves for the ROBLOX Game Conference 2012 Hackathon, we’re going to be holding our own mock Hackathon at the ROBLOX headquarters this afternoon. We’ll let you know how it goes soon.</p>
+<p>In the meantime, you might want to start sharpening up your ROBLOX game-design skills. To learn more about ROBLOX Game Conference 2012 and what will be offered at the event, click <a title="ROBLOX Game Conference 2012" href="http://blog.roblox.com/roblox-conference-2012/">here</a>.</p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2012/06/roblox-hosting-a-hackathon-at-game-conference-2012/feed/</wfw:commentRss>
+		<slash:comments>172</slash:comments>
+		</item>
+		<item>
+		<title>Testing the Accuracy of ROBLOX Physics with Potato Cannons</title>
+		<link>http://blog.roblox.com/2012/06/testing-the-accuracy-of-roblox-physics-with-potato-cannons/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=testing-the-accuracy-of-roblox-physics-with-potato-cannons</link>
+		<comments>http://blog.roblox.com/2012/06/testing-the-accuracy-of-roblox-physics-with-potato-cannons/#comments</comments>
+		<pubDate>Thu, 07 Jun 2012 19:18:44 +0000</pubDate>
+		<dc:creator>Sorcus</dc:creator>
+				<category><![CDATA[Tech]]></category>
+		<category><![CDATA[physics]]></category>
+		<category><![CDATA[potato cannon]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=11011</guid>
+		<description><![CDATA[ROBLOX is built on a comprehensive physics engine, and our developers are constantly optimizing it so it can handle interactions between more physics objects and players, in an increasingly accurate and consistent way. We recently put our engine to the &#8230; <a href="http://blog.roblox.com/2012/06/testing-the-accuracy-of-roblox-physics-with-potato-cannons/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2012/06/Potato-Cannon-Screenshot.png" rel="lightbox[11011]" title="Potato Cannon Screenshot"><img class="alignleft  wp-image-11033" style="-webkit-box-shadow: black 0px 8px 12px -6px; box-shadow: black 0px 8px 12px -6px;" title="Potato Cannon Screenshot" src="http://blog.roblox.com/wp-content/uploads/2012/06/Potato-Cannon-Screenshot.png" alt="Potato Cannon Screenshot" width="380" height="204" /></a>ROBLOX is built on a comprehensive physics engine, and our developers are constantly optimizing it so it can handle interactions between more physics objects and players, in an increasingly accurate and consistent way. We recently put our engine to the test with a new projectile-motion simulator – and most satisfying armament – the <a title="ROBLOX Potato Cannon" href="http://www.roblox.com/Potato-Cannon-item?id=81847365" target="_blank">ROBLOX Potato Cannon</a>. According to the results, which we describe in this article, we’re on the right trajectory.<span id="more-11011"></span></p>
+<p>The ROBLOX Potato Cannon mimics its <a title="Spud Gun on Wikipedia" href="http://en.wikipedia.org/wiki/Spud_gun" target="_blank">real-world counterpart</a>, a contraption traditionally constructed using a pipe and some means of generating air pressure. The difference is our potato cannon automatically performs the calculations you need to hit your target. We constructed the potato cannon so it computes the launch angle and, with the velocity at a constant 300 studs/second, the correct trajectory for your now-deadly potato. If your target is outside its range, it defaults to the maximum distance it can shoot.</p>
+<p>Let’s look at how we calculate a potato&#8217;s trajectory for maximum distance and how the ROBLOX Potato Cannon stacks up against real-world physics.</p>
+<h3>Potato Cannons: ROBLOX Vs. Real World</h3>
+<p>In ROBLOX, one real-world meter is 20 studs. We can use that conversion to determine ROBLOX’s acceleration due to gravity. In the real world, acceleration due to gravity is 9.81 meters / second^2. When we multiply that number by 20 studs, we arrive at the acceleration due to gravity in ROBLOX: <strong>196.2 studs / second^2</strong>.</p>
+<p>With the muzzle velocity of our Potato Cannon at <strong>300 studs/second</strong>, we can determine the Maximum Distance, Maximum Height and Time Traveled (twice the time it takes to reach the maximum height, assuming there is no air resistance) for the projectile.</p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2012/06/Maximum-Distance-Equation.png" rel="lightbox[11011]" title="Maximum Distance Equation"><img class="aligncenter  wp-image-11012" title="Maximum Distance Equation" src="http://blog.roblox.com/wp-content/uploads/2012/06/Maximum-Distance-Equation.png" alt="Maximum Distance Equation" width="371" height="56" /></a></p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2012/06/Maximum-Height-Equation.png" rel="lightbox[11011]" title="Maximum Height Equation"><img class="aligncenter  wp-image-11013" title="Maximum Height Equation" src="http://blog.roblox.com/wp-content/uploads/2012/06/Maximum-Height-Equation.png" alt="Maximum Height Equation" width="336" height="55" /></a></p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2012/06/Time-Traveled-Equation.png" rel="lightbox[11011]" title="Time Traveled Equation"><img class="aligncenter  wp-image-11014" title="Time Traveled Equation" src="http://blog.roblox.com/wp-content/uploads/2012/06/Time-Traveled-Equation.png" alt="Time Traveled Equation" width="344" height="56" /></a></p>
+<p>&#x3B8; (Theta) is the launch angle of the projectile. The projectile will reach peak distance when &#x3B8; = 45° – see the Wikipedia article on <a title="Projectile motion on Wikipedia" href="http://en.wikipedia.org/wiki/Projectile_motion" target="_blank">projectile motion</a> for more information.</p>
+<p>When we plug in our values for velocity (300 studs/second), launch angle (45°) and acceleration due to gravity (196.2 studs / second^2), we can compute the Maximum Distance, Maximum Height and Time Traveled as:</p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2012/06/Maximum-Distance-Calculation.png" rel="lightbox[11011]" title="Maximum Distance Calculation"><img class="aligncenter  wp-image-11016" title="Maximum Distance Calculation" src="http://blog.roblox.com/wp-content/uploads/2012/06/Maximum-Distance-Calculation.png" alt="Maximum Distance Calculation" width="424" height="49" /></a></p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2012/06/Maximum-Height-Calculation.png" rel="lightbox[11011]" title="Maximum Height Calculation"><img class="aligncenter  wp-image-11017" title="Maximum Height Calculation" src="http://blog.roblox.com/wp-content/uploads/2012/06/Maximum-Height-Calculation.png" alt="Maximum Height Calculation" width="490" height="28" /></a></p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2012/06/Time-Traveled-Calculation.png" rel="lightbox[11011]" title="Time Traveled Calculation"><img class="aligncenter  wp-image-11018" title="Time Traveled Calculation" src="http://blog.roblox.com/wp-content/uploads/2012/06/Time-Traveled-Calculation.png" alt="Time Traveled Calculation" width="368" height="53" /></a></p>
+<p>We can compare these calculations to the in-game performance of the ROBLOX Potato Cannon. Our results show that its trajectory is almost exactly what we calculated in the above formulas.</p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2012/06/Potato-Cannon-Trajectory-Test.jpg" rel="lightbox[11011]" title="Potato Cannon Trajectory Test"><img class="aligncenter size-full wp-image-11019" style="-webkit-box-shadow: black 0px 8px 12px -6px; box-shadow: black 0px 8px 12px -6px; border: 1px solid grey;" title="Potato Cannon Trajectory Test" src="http://blog.roblox.com/wp-content/uploads/2012/06/Potato-Cannon-Trajectory-Test.jpg" alt="Potato Cannon Trajectory Test Output" width="429" height="190" /></a></p>
+<p>You can see that the distance, height and time traveled, as simulated by ROBLOX’s physics engine, are <em>very</em> close to the real-world values. We suspect the marginal error in Maximum Distance is probably due to the “touch” events not polling fast enough and the discrepancy in Maximum Height is due to the Lua-side polling performed by the script.</p>
+<p>Sure, the ROBLOX Potato Cannon is an intimidating piece of virtual gear <a title="ROBLOX Potato Cannon" href="http://www.roblox.com/Potato-Cannon-item?id=81847365" target="_blank">you can tote</a> around with your character. But it&#8217;s also a physics lesson in disguise &#8212; one that verifies the accuracy of ROBLOX&#8217;s engine.</p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2012/06/testing-the-accuracy-of-roblox-physics-with-potato-cannons/feed/</wfw:commentRss>
+		<slash:comments>128</slash:comments>
+		</item>
+		<item>
+		<title>The Water Is Running in ROBLOX</title>
+		<link>http://blog.roblox.com/2012/06/the-water-is-running-in-roblox/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=the-water-is-running-in-roblox</link>
+		<comments>http://blog.roblox.com/2012/06/the-water-is-running-in-roblox/#comments</comments>
+		<pubDate>Tue, 05 Jun 2012 19:42:19 +0000</pubDate>
+		<dc:creator>Andrew Haak</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[ROBLOX Studio]]></category>
+		<category><![CDATA[Water]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=10791</guid>
+		<description><![CDATA[Water has arrived in ROBLOX. What many see as an essential, but essentially mundane part of life, we see as a game-changer. That’s because it’s more than just a texture. ROBLOX’s water comes with comprehensive physics simulation, meaning your ROBLOX &#8230; <a href="http://blog.roblox.com/2012/06/the-water-is-running-in-roblox/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2012/05/Pirate-Ship.jpg" rel="lightbox[10791]" title="Pirate Ship"><img class="alignright  wp-image-10794" style="-webkit-box-shadow: black 0px 8px 12px -6px; box-shadow: black 0px 8px 12px -6px;" title="Pirate Ship" src="http://blog.roblox.com/wp-content/uploads/2012/05/Pirate-Ship.jpg" alt="Pirate Ship" width="384" height="191" /></a>Water has arrived in ROBLOX. What many see as an essential, but essentially mundane part of life, we see as a game-changer.</p>
+<p>That’s because it’s more than just a texture. ROBLOX’s water comes with comprehensive physics simulation, meaning your ROBLOX character and the physical objects in your ROBLOX world behave as realistically in water as they do on land. You can wade on the surface and dive to the depths, create boats and motorized propellers, design rivers and falls with flowing rapids, and more. We’ve opened the floodgates to new genres of games and given game designers a new dynamic that begs experimentation.<span id="more-10791"></span></p>
+<p style="text-align: center; margin-top: 24px;"><iframe src="http://www.youtube.com/embed/qCgy39OscM8?rel=0" frameborder="0" width="530" height="350" allowfullscreen></iframe></p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2012/04/shadowDivider.jpg" rel="lightbox[10791]" title="Divider"><img title="Divider" src="http://blog.roblox.com/wp-content/uploads/2012/04/shadowDivider.jpg" alt="Divider" width="500" height="13" /></a></p>
+<h2 style="text-align: left;">Getting started with water in ROBLOX</h2>
+<p>You can start creating your own water-based games and places today using <a href="http://wiki.roblox.com/index.php/Studio">ROBLOX Studio</a>. If you need to spark your creativity, you can download one of our starter places, which we created so you can quickly fill either a <a href="http://blog.roblox.com/wp-content/uploads/2012/06/Water-Starter-Lake.zip">lake</a> or <a href="http://blog.roblox.com/wp-content/uploads/2012/06/Water-Starter-River.zip">river</a> with water and float in a raft. You can also read up on our implementation of water and buoyancy simulation from a technical standpoint in <a href="http://blog.roblox.com/2012/04/buoyancy/">this blog post</a>.</p>
+<h2>Quick tips</h2>
+<p><strong>Some materials float, others don&#8217;t:</strong> The physical material you assign to a part determines whether it&#8217;ll float in water. Something made of wood will have more buoyancy, whereas something made of stone will sink.</p>
+<p><strong>Making a boat:</strong> Making a boat that floats in ROBLOX requires that you follow the same principles you would use to construct a boat in real life. Hint: following <a title="Archimedes' Principle" href="http://en.wikipedia.org/wiki/Archimedes%27_principle" target="_blank">Archimedes&#8217; Principle</a> should help you create a successful boat.</p>
+<p><strong>Lakes are easy:</strong> It&#8217;s easy to create a lake using the Material Painter tool. Simply generate some flat terrain and drag the material painter over the area you want to convert to a lake, as seen in the above video.</p>
+<p>We can&#8217;t wait to see what the ROBLOX community creates. In the meantime, what kinds of new water-based games are <em>you</em> most interested in creating and playing?</p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2012/06/the-water-is-running-in-roblox/feed/</wfw:commentRss>
+		<slash:comments>353</slash:comments>
+		</item>
+		<item>
+		<title>ROBLOX Studio 2.0 Beta Out Now</title>
+		<link>http://blog.roblox.com/2012/06/roblox-studio-2-0-beta-out-now/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=roblox-studio-2-0-beta-out-now</link>
+		<comments>http://blog.roblox.com/2012/06/roblox-studio-2-0-beta-out-now/#comments</comments>
+		<pubDate>Mon, 04 Jun 2012 23:52:50 +0000</pubDate>
+		<dc:creator>Andrew Haak</dc:creator>
+				<category><![CDATA[Announcements]]></category>
+		<category><![CDATA[ROBLOX Studio]]></category>
+		<category><![CDATA[ROBLOX Studio 2.0]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=10957</guid>
+		<description><![CDATA[The public beta for ROBLOX Studio 2.0, the latest version of ROBLOX&#8217;s game-development application, is now available. You can download it here and give us your feedback on our Studio 2.0 forum. Please note that this beta is for Windows users only; ROBLOX Studio &#8230; <a href="http://blog.roblox.com/2012/06/roblox-studio-2-0-beta-out-now/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0.jpg" rel="lightbox[10957]" title="ROBLOX Studio 2.0"><img class="alignright  wp-image-10616" style="-moz-box-shadow: 0 8px 12px -6px black; -webkit-box-shadow: 0 8px 12px -6px black; box-shadow: 0 8px 12px -6px black;" title="ROBLOX Studio 2.0" src="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-1024x392.jpg" alt="ROBLOX Studio 2.0" width="350" height="134" /></a>The public beta for ROBLOX Studio 2.0, the latest version of ROBLOX&#8217;s game-development application, is now available. You can download it <a title="Download ROBLOX Studio 2.0 Beta" href="http://setup-gametest.roblox.com/RobloxStudioLauncherBeta.exe ">here</a> and give us your feedback on our <a href="http://www.roblox.com/Forum/ShowForum.aspx?ForumID=39">Studio 2.0 forum</a>. Please note that this beta is for Windows users only; ROBLOX Studio for Mac already uses our new framework and interface. Installing Studio 2.0 will not interfere with Studio 1.0, so you’ll be able to use both at the same time.</p>
+<p>Your feedback is the most important part of this beta test. As you experiment with Studio 2.0, make specific, well documented notes that will help us identify areas that still need polish. The following points are a few relevant things to consider.<span id="more-10957"></span></p>
+<ul>
+<li><a href="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-Screenshot2.png" rel="lightbox[10957]" title="ROBLOX Studio 2.0"><img class="alignright size-medium wp-image-10949" style="-webkit-box-shadow: black 0px 8px 12px -6px; box-shadow: black 0px 8px 12px -6px; margin-top: 14px;" title="ROBLOX Studio 2.0" src="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-Screenshot2-300x226.png" alt="ROBLOX Studio 2.0" width="300" height="226" /></a>What works well? What doesn’t?</li>
+<li>Where do you notice performance issues?</li>
+<li>Did you experience a crash? What caused it?</li>
+<li>How is the user interface intuitive/unintuitive?</li>
+<li>What works better than it did in ROBLOX 1.0? What do you think is worse?</li>
+<li>How can we make Studio 2.0 better?</li>
+</ul>
+<p>You can always reference our <a href="http://blog.roblox.com/2012/04/roblox-users-an-essential-part-of-our-development-team/">user-testing blog post</a> for more information on how we use your feedback and for tips on providing useful details.</p>
+<p>As you may remember from our <a title="ROBLOX Studio 2.0 Nearing Public Beta Testing" href="http://blog.roblox.com/2012/05/roblox-studio-2-0-nearing-beta-testing/">announcement</a>, Studio 2.0 promises a more consistent user experience across Mac and PC platforms, improved performance and ease of use, and a polished user interface. You can now see for yourself.</p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2012/06/roblox-studio-2-0-beta-out-now/feed/</wfw:commentRss>
+		<slash:comments>392</slash:comments>
+		</item>
+		<item>
+		<title>How to Build a FPS in 15 Minutes with ROBLOX</title>
+		<link>http://blog.roblox.com/2012/06/how-to-build-a-fps-in-15-minuteswith-roblox/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=how-to-build-a-fps-in-15-minuteswith-roblox</link>
+		<comments>http://blog.roblox.com/2012/06/how-to-build-a-fps-in-15-minuteswith-roblox/#comments</comments>
+		<pubDate>Fri, 01 Jun 2012 21:20:02 +0000</pubDate>
+		<dc:creator>Andrew Haak</dc:creator>
+				<category><![CDATA[Tutorials]]></category>
+		<category><![CDATA[FPS]]></category>
+		<category><![CDATA[plugins]]></category>
+		<category><![CDATA[ROBLOX Studio]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=10904</guid>
+		<description><![CDATA[By the time the ROBLOX Content Team finished developing ROBLOX Base Wars FPS, we had accumulated a number of powerful scripts that quickly turn a standard ROBLOX game into a class-based, first-person shooter (FPS). Recognizing the power of the scripts, &#8230; <a href="http://blog.roblox.com/2012/06/how-to-build-a-fps-in-15-minuteswith-roblox/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2012/06/ROBLOX-FPS-Screenshot.png" rel="lightbox[10904]" title="ROBLOX FPS Screenshot"><img class="alignleft  wp-image-10924" style="-moz-box-shadow: 0 8px 12px -6px black; -webkit-box-shadow: 0 8px 12px -6px black; box-shadow: 0 8px 12px -6px black;" title="ROBLOX FPS Screenshot" src="http://blog.roblox.com/wp-content/uploads/2012/06/ROBLOX-FPS-Screenshot-1024x669.png" alt="ROBLOX FPS Screenshot" width="409" height="267" /></a>By the time the ROBLOX Content Team finished developing <a title="How We Built an FPS in ROBLOX" href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/" target="_blank">ROBLOX Base Wars FPS</a>, we had accumulated a number of powerful scripts that quickly turn a standard ROBLOX game into a class-based, first-person shooter (FPS). Recognizing the power of the scripts, we packaged them in a FPS plugin for <a title="ROBLOX Studio" href="http://wiki.roblox.com/index.php/Studio" target="_blank">ROBLOX Studio</a> and put them to the test.</p>
+<h2 style="text-align: center; margin-top: 20px; margin-bottom: 10px;">Do they make it possible to create an FPS in <strong>15 minutes</strong>?<span id="more-10904"></span></h2>
+<p>The answer is a resounding <strong>yes</strong>. If you don&#8217;t believe it, watch this video, in which ROBLOX&#8217;s own Luke Weber and Rohan Karnik go from nothing to a fully functioning FPS game in 15 minutes. (We&#8217;ve edited the video for brevity.)</p>
+<p style="text-align: center;"><iframe src="http://www.youtube.com/embed/5ZhSMhIQ-Kw?rel=0" frameborder="0" width="530" height="350" allowfullscreen></iframe></p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2012/04/shadowDivider.jpg" rel="lightbox[10904]" title="Divider"><img class="aligncenter size-full wp-image-9315" title="Divider" src="http://blog.roblox.com/wp-content/uploads/2012/04/shadowDivider.jpg" alt="Divider" width="500" height="13" /></a></p>
+<p>The plugin takes care of many FPS essentials, including the first-person camera, five character classes, leaderboards and killfeeds, and capture and spawn points. It lets you focus your efforts on level design; we recommend you read more about that <a title="Base Wars’ Level Design, from Concept to Completion" href="http://blog.roblox.com/2012/04/base-wars-level-design-from-concept-to-completion/">here</a> and take note of these quick thoughts from our developers:</p>
+<p style="padding-left: 30px;"><em>This is the fun part – and where we spent most of our 15 minutes while building the demo level. You’ll want to insert a baseplate or generate random terrain to get started. Then, you can surf through our catalog of millions of digital models published by other ROBLOX users to get scenery and buildings for your map. You can, of course, make your own, but you’ll end up spending more than 15 minutes.</em></p>
+<p style="padding-left: 30px;"><em>While it’s fun to experiment with bizarre level design, we recommend you think about the goals of your game and plan a layout to match them. For instance, you might want each team to have unique, but balanced advantages so player strategy is different based on their team. With that in mind, you could give one team the benefit of elevation and the other team the advantage of more cover.</em></p>
+<p>You can download the <a title="ROBLOX Studio FPS Plugin" href="http://blog.roblox.com/wp-content/uploads/2012/05/BaseWarsPlugin.zip" target="_blank">Base Wars FPS plugin</a> today. We&#8217;ve also penned a great, step-by-step <a title="15-Minute FPS Tutorial" href="http://wiki.roblox.com/index.php/15_Minute_FPS_Tutorial" target="_blank">&#8220;15-Minute FPS&#8221; tutorial</a> on the ROBLOX Wiki, guiding you through installing the plugin, publishing your FPS game and everything in between.</p>
+<p>Give it a try and let us know what you create.</p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2012/06/how-to-build-a-fps-in-15-minuteswith-roblox/feed/</wfw:commentRss>
+		<slash:comments>289</slash:comments>
+		</item>
+		<item>
+		<title>Responding to User Feedback, V4</title>
+		<link>http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=responding-to-user-feedback-v4</link>
+		<comments>http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/#comments</comments>
+		<pubDate>Fri, 01 Jun 2012 00:53:29 +0000</pubDate>
+		<dc:creator>John Shedletsky</dc:creator>
+				<category><![CDATA[News]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=10870</guid>
+		<description><![CDATA[Ever since we made the request for your ROBLOX “Top Three,” we’ve been combing through the feedback and responding to your most insightful comments and pertinent questions. This week, John Shedletsky, ROBLOX’s Creative Director and Content Lead, elaborates on a &#8230; <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><em><a href="http://blog.roblox.com/wp-content/uploads/2012/04/roblox_player.jpg" rel="lightbox[10870]" title="ROBLOX Player in Thought"><img class="alignleft  wp-image-9584" style="-webkit-box-shadow: black 0px 8px 12px -6px; box-shadow: black 0px 8px 12px -6px;" title="ROBLOX Player in Thought" src="http://blog.roblox.com/wp-content/uploads/2012/04/roblox_player.jpg" alt="ROBLOX Player in Thought" width="360" height="240" /></a>Ever since we made the request for your ROBLOX “<a title="Your ROBLOX Top-Three List" href="http://blog.roblox.com/2012/04/your-roblox-top-three-list/">Top Three</a>,” we’ve been combing through the feedback and responding to your most insightful comments and pertinent questions. This week, John Shedletsky, ROBLOX’s Creative Director and Content Lead, elaborates on a variety of topics, including non-player character (NPC) functionality, scripting tutorials and environments, character &#8220;outfits,&#8221; particle effects and more.</em><span id="more-10870"></span></p>
+<p><strong>madscientist42</strong>: More NPC functionality – walking destination, backpack, target, alliance – would allow games to always have enough players for a specific objective and/or make RPGs a whole lot more fun. (For example, instead of walking to a NPC that stands still, perhaps the NPC journeys with you.)</p>
+<p style="padding-left: 30px;"><em>You’re totally right – better NPCs would bring ROBLOX worlds to life. This is an ambitious, multi-layered project. First, we need to build awesome NPCs; then we need to build a series of plugins that make them easy to customize. There is already some work being done in this area. Our Physics Team is currently addressing performance issues that we observed in our 100-bot test level. In the medium-term future, the Content Team is going to try to build a ROBLOX RPG and better NPCs will obviously be a cornerstone of this project.</em></p>
+<p><strong>Itachi500</strong>: I would like ROBLOX to create a series of videos to help beginners learn scripting. The Wiki is nice, but many people can’t understand it and would prefer a more visual aid. Creating a “How-to-Script” YouTube video series will help beginner ROBLOXians create more high-quality games.</p>
+<p style="padding-left: 30px;"><em>For much of its history, ROBLOX has been a very small company with limited resources for producing professional-looking tutorial materials. This is rapidly changing, however. I have four new individuals joining the Content Team this summer and one of the projects we are going to tackle is creating a collection of help materials that should get more people scripting in ROBLOX. Until then, you can reference Luke Weber’s series of scripting videos from last year to get started on the basics. Click </em><a href="http://www.youtube.com/watch?v=1aXWMLhSjjM" target="_blank"><em>here</em></a><em> to watch the first.</em></p>
+<p><strong><a href="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-Screenshot.png" rel="lightbox[10870]" title="ROBLOX Studio 2.0 Screenshot"><img class="alignright  wp-image-10611" style="-moz-box-shadow: 0 8px 12px -6px black; -webkit-box-shadow: 0 8px 12px -6px black; box-shadow: 0 8px 12px -6px black;" title="ROBLOX Studio 2.0 Screenshot" src="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-Screenshot-300x226.png" alt="ROBLOX Studio 2.0 Screenshot" width="270" height="203" /></a>EpikYummeh</strong>: I would like to see a more efficient and scripter-friendly scripting environment to increase productivity and make good programming format require less effort. I program in Visual C# a lot and having IntelliSense to auto-complete methods and field identifiers makes it easy to get a lot done in a short period of time.</p>
+<p style="padding-left: 30px;"><em>IntelliSense is a tricky feature to provide for typeless languages like Lua. However, we think it might be possible to do something here. Most of the Content Team uses </em><a title="SublimeText" href="http://www.sublimetext.com/" target="_blank"><em>SublimeText</em></a><em> to write code – partly because of its super-handy code-complete features for Lua. We understand that this is an important feature for scripters. There is actually a whole raft of new scripting features that we’re planning on adding to <a title="ROBLOX Studio 2.0 Nearing Public Beta Testing" href="http://blog.roblox.com/2012/05/roblox-studio-2-0-nearing-beta-testing/">ROBLOX Studio 2.0</a> once we ship the first version.</em></p>
+<p><strong>Luckymaxer</strong>: <em>Place Teleportation Interactable Mirrors</em>. These would enable a user to see what is going on in another game before joining it. Also, a user would be able to interact with other users through different places. They would also allow data, such as bricks or stats, to transfer from place to place.</p>
+<p style="padding-left: 30px;"><em>Yup. This is something that we’ve been thinking about for a long time. I also imagine being able to build a spaceship, fly it to other levels, and abduct hapless players for use in science experiments.</em></p>
+<p><strong>333333333</strong>: An “outfits” tab in your character customization. Once you’ve made an outfit, it would give you the ability to save it and wear it at any time without recreating it again. You simply go to My ROBLOX &gt; Character &gt; Outfits &gt; select the one you want to wear.</p>
+<p style="padding-left: 30px;"><em>We’ve thought about bookmarks for character outfits. They will be especially useful once we have shipped <a title="Preview Our In-Game Wardrobe Change Interface" href="http://blog.roblox.com/2012/05/preview-in-game-wardrobe-change/">in-game wardrobe changes</a>. We’re having trouble figuring out what to call them. Costumes? Outfits? Get-Ups? Post you favorite suggestion in the comments!</em></p>
+<p><strong><a href="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Space-Ship.jpg" rel="lightbox[10870]" title="ROBLOX Space Ship"><img class="wp-image-10878 alignleft" style="-webkit-box-shadow: black 0px 8px 12px -6px; box-shadow: black 0px 8px 12px -6px;" title="ROBLOX Space Ship" src="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Space-Ship.jpg" alt="ROBLOX Space Ship Screenshot" width="324" height="161" /></a>Skrall2</strong>: Gravity controls. I would like to be able to set the distance to the central point of an object and control how strong the gravity is.</p>
+<p style="padding-left: 30px;"><em>Gravity and magnetism are going to have to both wait their turns. I think the next physical phenomenon we want to try to simulate is either light or fire. (Or both!)</em></p>
+<p><strong>MettaurSp</strong>: Create more Events for classes, such as some sort of “touched” event for Sparkles, Fire, etc. Also, introduce new classes, such as Electricity, for more effective electrical effects (Sparkles don’t work for everything).</p>
+<p style="padding-left: 30px;"><em>Adding additional particle effects to our library is on our list. I agree; sparkles, fire, and smoke are definitely not enough.</em></p>
+<p><strong>Jason5000</strong>: <em>ROBLOX Game Awards</em>. These would be hosted at ROBLOX Game Conference, or at the end of the year, and give users a thrilling, heart-pounding reason to create games, and feel accomplished for their creativity. It would also be a fun way for users to vote and have fun. I would suggest categories like <em>ROBLOX Game of the Year</em>, <em>Best Platformer</em>, <em>Best Strategy</em> and more, with nominees for each. There would also be a section in a game, just like a description of the game, that would show what awards the game has, if any.</p>
+<p style="padding-left: 30px;"><em><a href="http://blog.roblox.com/wp-content/uploads/2012/05/rgcLogo_small-170.jpg" rel="lightbox[10870]" title="RGC Logo 170x170"><img class="alignright size-full wp-image-10668" style="-moz-box-shadow: 0 8px 12px -6px black; -webkit-box-shadow: 0 8px 12px -6px black; box-shadow: 0 8px 12px -6px black;" title="RGC Logo 170x170" src="http://blog.roblox.com/wp-content/uploads/2012/05/rgcLogo_small-170.jpg" alt="RGC Logo 170x170" width="170" height="170" /></a>We actually did this at last year’s ROBLOX RALLY and we intend to repeat this event at the ROBLOX Game Conference this year in Santa Clara on July 14<sup>th</sup>. It’s already listed in </em><a href="http://blog.roblox.com/2012/05/roblox-game-conference-events-presentations-and-activities/"><em>our official schedule</em></a><em> under “ROBLOX Hall of Fame.”</em></p>
+<p style="padding-left: 30px;"><em> </em><em>As far as recognizing the awesome games that our users are building on the website with a special badge or accolades, this is something that we are thinking about. If we did implement something, it would probably happen on a more frequent schedule, like once a month.</em></p>
+<p style="padding-left: 60px;">
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/feed/</wfw:commentRss>
+		<slash:comments>353</slash:comments>
+		</item>
+		<item>
+		<title>ROBLOX Game Conference: Events, Presentations and Activities</title>
+		<link>http://blog.roblox.com/2012/05/roblox-game-conference-events-presentations-and-activities/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=roblox-game-conference-events-presentations-and-activities</link>
+		<comments>http://blog.roblox.com/2012/05/roblox-game-conference-events-presentations-and-activities/#comments</comments>
+		<pubDate>Thu, 31 May 2012 00:49:16 +0000</pubDate>
+		<dc:creator>Becky Lee Herndon</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[RGC]]></category>
+		<category><![CDATA[ROBLOX Game Conference]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=10811</guid>
+		<description><![CDATA[With ROBLOX Game Conference 2012 44 days away, we&#8217;re working toward finalizing a schedule of events, presentations, feature demos, challenges and more. You can now buy a ticket for just $10; the sooner you buy, the more in-game gear you receive from &#8230; <a href="http://blog.roblox.com/2012/05/roblox-game-conference-events-presentations-and-activities/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2012/02/rgcLogo_small.jpg" rel="lightbox[10811]" title="RGC 2012 Logo"><img class="alignleft size-thumbnail wp-image-10095" style="-webkit-box-shadow: black 0px 8px 12px -6px; box-shadow: black 0px 8px 12px -6px; margin-bottom:8px;" title="RGC 2012 Logo" src="http://blog.roblox.com/wp-content/uploads/2012/02/rgcLogo_small-150x150.jpg" alt="RGC 2012 Logo" width="150" height="150" /></a>With <a title="ROBLOX Game Conference 2012" href="http://blog.roblox.com/roblox-conference-2012/">ROBLOX Game Conference 2012</a> 44 days away, we&#8217;re working toward finalizing a schedule of events, presentations, feature demos, challenges and more. You can now <a title="Buy a ticket to RGC 2012" href="http://blog.roblox.com/roblox-conference-2012/">buy a ticket</a> for just $10; the sooner you buy, the more in-game gear you receive from ROBLOX. Here&#8217;s what your ticket gets you (subject to change) at the event:<span id="more-10811"></span></p>
+<h1>On the Main Stage</h1>
+<p>Welcome from CEO and Founder David Baszucki, and the ROBLOX Team<br />
+Tons of Demos<br />
+New Product Sneak Peeks<br />
+Audience Participation Events<br />
+ROBLOX Hall of Fame 2012<br />
+David Baszucki’s Vision of ROBLOX in 2020</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2012/05/RR2011-Photo.jpg" rel="lightbox[10811]" title="ROBLOX Game Conference Photo"><img style="-moz-box-shadow: 0 8px 12px -6px black; -webkit-box-shadow: 0 8px 12px -6px black; box-shadow: 0 8px 12px -6px black;" title="ROBLOX Game Conference Photo" src="http://blog.roblox.com/wp-content/uploads/2012/05/RR2011-Photo.jpg" alt="ROBLOX Game Conference Photo" width="620" height="317" /></a></p>
+<h3>R&amp;D Computer Lab</h3>
+<p>Play ROBLOX and test out new features while chatting with the developers. Give them live feedback on your gaming and creating experiences.</p>
+<h3>Programming Sessions</h3>
+<p>Bring your laptop and sit in on programming sessions and challenges with the developers. This activity will be interactive and participatory. Wireless internet will be provided.</p>
+<h3>User Feedback Sessions</h3>
+<p>ROBLOX Staff will be taking your feedback during the day at the User Feedback Sessions. A schedule of topics will be posted, so be sure to stop by to discuss the features you care about most.</p>
+<h3>Forums and Groups Meetup Zones</h3>
+<p>Come meet your online friends and enemies in the Meetup Zone. ROBLOX will designate some general areas for forum communities and groups to find each other. Owners of large groups should consider buying a dedicated booth so they can maintain a space for the full day.</p>
+<h3>Staff and Vendor Booths</h3>
+<p>We will have a variety of booths staffed by the ROBLOX Team as well as vendors and sponsors.</p>
+<p>Booth Types: Autographs, ROBLOX Artists at Work, Book Sales, Work at ROBLOX, ROBLOX T-shirts and other items for sale.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2012/02/rgcLogo_small.jpg" rel="lightbox[10811]" title="RGC 2012 Logo"><img class="alignleft" style="-moz-box-shadow: 0 8px 12px -6px black; -webkit-box-shadow: 0 8px 12px -6px black; box-shadow: 0 8px 12px -6px black;" title="RGC 2012 Logo" src="http://blog.roblox.com/wp-content/uploads/2012/02/rgcLogo_small-300x300.jpg" alt="RGC 2012 Logo" width="180" height="180" /></a></p>
+<hr size="1" />
+<h3>Conference information</h3>
+<p>ROBLOX Game Conference 2012 will take place on July 14, 2012 at the <a title="Santa Clara Convention Center" href="http://www.santaclara.org/conventioncenter/" target="_blank">Santa Clara Convention Center</a> in Santa Clara, Calif.</p>
+<p>Doors open at 9:00 am (or earlier, TBD) | Event starts at 10:00 am<br />
+Event ends at 4:00 pm | Doors Close at 5:00pm</p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2012/05/roblox-game-conference-events-presentations-and-activities/feed/</wfw:commentRss>
+		<slash:comments>92</slash:comments>
+		</item>
+		<item>
+		<title>Weekly ROBLOX Roundup: May 27, 2012</title>
+		<link>http://blog.roblox.com/2012/05/10698/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=10698</link>
+		<comments>http://blog.roblox.com/2012/05/10698/#comments</comments>
+		<pubDate>Sun, 27 May 2012 17:30:15 +0000</pubDate>
+		<dc:creator>Andrew Haak</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[ROBLOX Weekly Roundup]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=10698</guid>
+		<description><![CDATA[Every week, we’re busy telling the stories behind our platform, our technology, and our place in the gaming and technology industries. For those of you who catch up with ROBLOX over the weekend, the Weekly ROBLOX Roundup collects the best &#8230; <a href="http://blog.roblox.com/2012/05/10698/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2012/04/weekly_roundup.jpg" rel="lightbox[10698]" title="Weekly ROBLOX Roundup"><img class="alignleft  wp-image-9688" title="Weekly ROBLOX Roundup" src="http://blog.roblox.com/wp-content/uploads/2012/04/weekly_roundup.jpg" alt="Weekly ROBLOX Roundup logo" width="345" height="165" /></a><em>Every week, we’re busy telling the stories behind our platform, our technology, and our place in the gaming and technology industries. For those of you who catch up with ROBLOX over the weekend, the Weekly ROBLOX Roundup collects the best stuff to hit our various avenues of publication in the last week. This week: ROBLOX Studio 2.0, why we slashed ROBLOX Game Conference ticket prices, our Maker Faire 2012 experience, a bonus <strong>trading system update</strong> and more.</em><span id="more-10698"></span></p>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-Screenshot.png" rel="lightbox[10698]" title="ROBLOX Studio 2.0 Screenshot"><img class="alignright size-thumbnail wp-image-10611" style="-moz-box-shadow: 0 8px 12px -6px black; -webkit-box-shadow: 0 8px 12px -6px black; box-shadow: 0 8px 12px -6px black; border-image: initial; border-width: 1px; border-color: grey; border-style: solid;" title="ROBLOX Studio 2.0 Screenshot" src="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-Screenshot-150x150.png" alt="ROBLOX Studio 2.0 Screenshot" width="150" height="150" /></a>ROBLOX Studio 2.0 is coming soon; beta test coming sooner</h2>
+<p>We made some big announcements this week, but <a title="ROBLOX Studio 2.0 Nearing Public Beta Testing" href="http://blog.roblox.com/2012/05/roblox-studio-2-0-nearing-beta-testing/">ROBLOX Studio 2.0</a> was the one that resonated with readers the most. We&#8217;re excited to release it for its polished interface, perhaps more so for the framework on which it&#8217;s built. Keep an eye on our blog and Twitter account for more information about participating in a beta test.</p>
+<h2>The Maker Faire experience, from ROBLOX&#8217;s eyes</h2>
+<p>Many members of the ROBLOX team &#8212; including yours truly &#8212; spent some of last weekend at the Maker Faire Bay Area 2012. We snapped photos, talked with ROBLOX users and saw some amazing work, some of which we <a title="Behind the ROBLOX Booth at Maker Faire 2012" href="http://blog.roblox.com/2012/05/behind-the-roblox-booth-at-maker-faire-2012/">documented for the blog</a>.</p>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2012/05/rgcLogo_small-170.jpg" rel="lightbox[10698]" title="RGC Logo 170x170"><img class="alignleft size-thumbnail wp-image-10668" style="-moz-box-shadow: 0 8px 12px -6px black; -webkit-box-shadow: 0 8px 12px -6px black; box-shadow: 0 8px 12px -6px black;" title="RGC Logo 170x170" src="http://blog.roblox.com/wp-content/uploads/2012/05/rgcLogo_small-170-150x150.jpg" alt="RGC Logo 170x170" width="150" height="150" /></a>ROBLOX Game Conference tickets cut to $10</h2>
+<p>When we announced that <a title="ROBLOX Game Conference: $10" href="http://blog.roblox.com/2012/05/roblox-game-conference-10/">RGC 2012 tickets dropped to $10</a>, the incoming traffic brought down our blog for a short while. We were inspired by the Maker Faire and its diversity of attendees, and felt that dropping the price would help us create a similar atmosphere.</p>
+<h2>Responding to your feedback</h2>
+<p>John Shedletsky has <a title="User Feedback v3" href="http://blog.roblox.com/2012/05/user-feedback-v3/">responded</a> to even more requests from our April blog survey, <a title="Your ROBLOX Top-Three List" href="http://blog.roblox.com/2012/04/your-roblox-top-three-list/">Your ROBLOX Top-Three List</a>. Topics addressed include camera properties, aerodynamics, new terrain, an “animation studio” and more.</p>
+<hr size="1" />
+<h1>Trading system update</h1>
+<p>While we offered a <a title="Sneak Peek: Trading System" href="http://blog.roblox.com/2012/05/sneak-peek-trading-system/">sneak peek of our upcoming trading system</a> to everyone last Friday, we reserved testing the system for some of our resourceful and endlessly connected <a title="ROBLOX on Twitter" href="http://www.twitter.com/roblox" target="_blank">Twitter</a> followers. After roughly three days of testing, we had about 4,000 users create test accounts, and they had traded 2,384 items across 633 completed transactions.</p>
+<p>The rest of the trades – all 8,600 of them – were still open, expired or declined. Users had actually tallied 6,475 declines; either you’re all very savvy business people who refuse to be taken for a ride, or you just love saying “no.”</p>
+<p>The most traded item, at 622, was Dominus Empyreus, a limited, collectible hat. The next closest item was the Purple Sparkletime Fedora, which was traded 460 times. Of course, when you factor in the declined trades, only 48 and 47 trades, respectively, were accepted.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2012/04/shadowDivider.jpg" rel="lightbox[10698]" title="Divider"><img class="aligncenter size-full wp-image-9315" title="Divider" src="http://blog.roblox.com/wp-content/uploads/2012/04/shadowDivider.jpg" alt="Divider" width="500" height="13" /></a></p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2012/04/roblox_social_media1.jpg" rel="lightbox[10698]" title="ROBLOX on Social Networks"><img class="aligncenter size-full wp-image-9604" title="ROBLOX on Social Networks" src="http://blog.roblox.com/wp-content/uploads/2012/04/roblox_social_media1.jpg" alt="ROBLOX on Social Networks" width="327" height="74" /></a></p>
+<p>We use Facebook and Twitter to post content that doesn&#8217;t always appear anywhere else, like links to articles about ROBLOX &#8212; speaking of which, check out <a title="User-created FPS Games on FPSGuru" href="http://www.fpsguru.com/article/2204/Try-ROBLOXs-Best-User-made-FPS-Games-For-Free.html" target="_blank">FPSGuru&#8217;s recent profile</a> of some of the best FPS games in ROBLOX &#8212; video reviews of ROBLOX games and screenshots from users&#8217; creations.</p>
+<p>If you don&#8217;t already <a title="ROBLOX on Facebook" href="http://www.facebook.com/roblox" target="_blank">&#8220;Like&#8221; us on Facebook</a> or <a title="ROBLOX on Twitter" href="http://www.twitter.com/roblox" target="_blank">follow us on Twitter</a>, get signed up today and let us bring extra ROBLOX content to you.</p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2012/05/10698/feed/</wfw:commentRss>
+		<slash:comments>168</slash:comments>
+		</item>
+		<item>
+		<title>Join ROBLOX for a Network Performance Playtest Today at 4:30 PST</title>
+		<link>http://blog.roblox.com/2012/05/join-roblox-for-a-ro-quake-play-test-today-at-430-pt/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=join-roblox-for-a-ro-quake-play-test-today-at-430-pt</link>
+		<comments>http://blog.roblox.com/2012/05/join-roblox-for-a-ro-quake-play-test-today-at-430-pt/#comments</comments>
+		<pubDate>Fri, 25 May 2012 22:06:54 +0000</pubDate>
+		<dc:creator>John Shedletsky</dc:creator>
+				<category><![CDATA[Announcements]]></category>
+		<category><![CDATA[DM17]]></category>
+		<category><![CDATA[Longest Yard]]></category>
+		<category><![CDATA[Play test]]></category>
+		<category><![CDATA[Quake]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=10705</guid>
+		<description><![CDATA[We at ROBLOX ultimately want all of our users to be able to create anything they imagine: everything from fast, competitive games to massive, detailed structures, and have them all run silky-smooth. As part of this grand vision, the ROBLOX &#8230; <a href="http://blog.roblox.com/2012/05/join-roblox-for-a-ro-quake-play-test-today-at-430-pt/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p>We at ROBLOX ultimately want all of our users to be able to create anything they imagine: everything from fast, competitive games to massive, detailed structures, and have them all run silky-smooth. As part of this grand vision, the ROBLOX Content Team recreated a classic level, <a title="Longest Yard Wiki" href="http://quakelive.wikispaces.com/Arena+-+Longest+Yard" target="_blank">Longest Yard</a> (DM17), from a classic game, <a href="http://en.wikipedia.org/wiki/Quake_III_Arena">Quake 3</a>. It’s a one-to-one copy, built in the ROBLOX engine. We’re going to use it to compare ROBLOX’s in-game performance with that of the tested-and-true <a title="Quake Live" href="http://www.quakelive.com/" target="_blank">Quake Live</a>. If you aren’t familiar with Quake, it’s a first-person shooter series characterized by its fast pace, capacity for acrobatic maneuvers, and best-in-class networked performance.</p>
+<p style="text-align: center;"><a style="text-align: center;" href="http://www.roblox.com/QuakeDM17-Non-local-parts-branch-place?id=80191888"><img class="wp-image-10708 aligncenter" style="-webkit-box-shadow: black 0px 8px 12px -6px; box-shadow: black 0px 8px 12px -6px;" title="ROBLOX (Left) Vs Quake (Right)" src="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Vs-Quake-Comparison.png" alt="ROBLOX (Left) Vs Quake (Right) Comparison Screenshots" width="580" height="219" /></a></p>
+<p>We’re confident today that the prototype is ready for public testing. The movement speeds are about right, the jump pads feel good and we think it’s a worthy, entertaining way to measure our engine performance. <a title="Join our playtest!" href="http://www.roblox.com/QuakeDM17-Non-local-parts-branch-place?id=80191888" target="_blank">Join many ROBLOX staff members today at 4:30 PM PST for a public playtest</a>. Afterward, head over to the Suggestions &amp; Ideas forum to <a href="http://www.roblox.com/Forum/ShowForum.aspx?ForumID=21">tell us how it went</a>. To make it easier to find playtest-related posts in this forum, please put the tag [DM17] in your post title.<span id="more-10705"></span></p>
+<p>We&#8217;ll see you in the arena.</p>
+<p style="text-align: center;"><a href="http://www.roblox.com/QuakeDM17-Non-local-parts-branch-place?id=80191888"><img class="aligncenter  wp-image-10717" style="-webkit-box-shadow: black 0px 8px 12px -6px; box-shadow: black 0px 8px 12px -6px;" title="DM17 in ROBLOX" src="http://blog.roblox.com/wp-content/uploads/2012/05/DM17-in-ROBLOX.jpg" alt="DM17 in ROBLOX Screenshot" width="580" height="219" /></a></p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2012/05/join-roblox-for-a-ro-quake-play-test-today-at-430-pt/feed/</wfw:commentRss>
+		<slash:comments>282</slash:comments>
+		</item>
+	</channel>
+</rss>

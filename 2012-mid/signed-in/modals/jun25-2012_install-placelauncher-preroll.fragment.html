@@ -1,0 +1,84 @@
+<div id="InstallationInstructions"  class="modalPopup blueAndWhite" style="display: none;overflow:hidden;" >
+    <a id="CancelButton2" onclick="return Roblox.Client._onCancel();" class="ImageButton closeBtnCircle_35h ABCloseCircle"></a>
+    <div style="padding-bottom: 10px; text-align:center;">
+        
+                <img class="InstallInstructionsImage" modalwidth="597" delaysrc="http://imagesak.roblox.com/0852ee45fa7fe93903d81a3c5edf6f6c.jpg" alt="Installation Instructions"/><br /><br />
+            
+    </div>
+</div>
+<script type="text/javascript" language="javascript">
+    Roblox.Client.runInstallABTest = function () {
+        /**/
+    }
+</script>
+        
+
+<div ID="PlaceLauncherStatusPanel" style="display: none; width: 300px;">
+    <div class="modalPopup blueAndWhite PlaceLauncherModal" style="min-height: 160px;">
+        <div id="Spinner" class="Spinner" style="margin:0 1em 1em 0; padding:20px 0px;">
+            <img src="http://imagesak.roblox.com/e998fb4c03e8c2e30792f2f3436e9416.gif" alt="Progress" /></div>
+        <div id="status" style="min-height:40px; text-align:center; margin: 5px 20px;">
+            <div id="Starting" class="PlaceLauncherStatus MadStatusStarting" style="display:block">
+                Starting Roblox...
+                </div>
+            <div id="Waiting" class="PlaceLauncherStatus MadStatusField">Connecting to Players...</div>
+            <div id="StatusBackBuffer" class="PlaceLauncherStatus PlaceLauncherStatusBackBuffer MadStatusBackBuffer"></div>
+        </div>
+       <div style="text-align: center; margin-top: 1em;">
+            <input type="button" class="Button CancelPlaceLauncherButton" value="Cancel" />
+        </div>
+    </div>
+</div>
+
+
+<div id="videoPrerollPanel" style="display:none;">
+    <div id="videoPrerollTitleDiv">
+        Gameplay sponsored by:
+    </div>
+    <div id="videoPrerollMainDiv"></div>
+    <div id="videoPrerollCompanionAd"></div>
+    <div id="videoPrerollLoadingDiv">
+        Loading <span id="videoPrerollLoadingPercent">0%</span> - <span id="videoPrerollMadStatus" class="MadStatusField">Starting game...</span><span id="videoPrerollMadStatusBackBuffer" class="MadStatusBackBuffer"></span>
+        <div id="videoPrerollLoadingBar">
+            <div id="videoPrerollLoadingBarCompleted">
+            </div>
+        </div>
+    </div>
+    <div id="videoPrerollJoinBC">
+        <span>Want to get rid of these ads?</span>
+        <a href="/Upgrades/BuildersClubMemberships.aspx?ref=vpr" target="_blank" id="videoPrerollJoinBCButton"></a>
+    </div>
+</div>
+<script type="text/javascript">
+    Roblox.VideoPreRoll.showVideoPreRoll = false;
+    Roblox.VideoPreRoll.loadingBarMaxTime = 30000;
+    Roblox.VideoPreRoll.videoOptions.key = "robloxcorporation";
+    Roblox.VideoPreRoll.videoOptions.categories = "NonBC,IsLoggedIn,AgeUnder13";
+    
+    Roblox.VideoPreRoll.videoOptions.id = "games";
+    
+    Roblox.VideoPreRoll.videoLoadingTimeout = 11000;
+    Roblox.VideoPreRoll.videoPlayingTimeout = 23000;
+    
+    
+    Roblox.VideoPreRoll.videoLogNote = "BC";
+    Roblox.VideoPreRoll.logsEnabled = true;
+    Roblox.VideoPreRoll.excludedPlaceIds = "79281597";
+    
+    Roblox.VideoPreRoll.specificAdOnPlacePageEnabled = true;
+    Roblox.VideoPreRoll.specificAdOnPlacePageId = 77436063;
+    Roblox.VideoPreRoll.specificAdOnPlacePageCategory = "stooges";
+    
+    $(Roblox.VideoPreRoll.checkEligibility());
+</script>
+
+
+
+<script type="text/javascript">
+	RobloxLaunch.secureAuthenticate = true;
+</script>
+
+
+        <div class="forceSpace">&nbsp;</div>
+
+        

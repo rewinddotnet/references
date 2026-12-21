@@ -1,0 +1,15 @@
+<div id="ExileModal" class="modalPopup blueAndWhite" style="width: 380px; min-height: 50px; display: none;">
+		<div id="Div4" class="simplemodal-close">
+            <a class="ImageButton closeBtnCircle_35h" style="cursor: pointer; margin-left:385px; position:absolute; top:-18px; left:-10px;"></a>
+        </div>
+        <div style="text-align:center;">
+            <div  class="titleBar">Warning!</div>
+            <div style="text-align: center; padding: 10px">
+		        <p>Are you sure you want to exile this user?</p>
+		        <div style="text-align: center; margin: 5px 10px 0px 0px">
+		            <a onclick="Roblox.ExileModal.Close();" id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_GroupMemberAdminPane_CancelExile" class="GreenButton" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ctl00$cphRoblox$cphMyRobloxContent$GroupMemberAdminPane$CancelExile&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))" style="cursor: pointer"><span>Cancel</span></a>
+                    <a onclick="Roblox.ExileModal.Exile();" id="ctl00_ctl00_cphRoblox_cphMyRobloxContent_GroupMemberAdminPane_ContinueExile" class="RedButton" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ctl00$cphRoblox$cphMyRobloxContent$GroupMemberAdminPane$ContinueExile&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))" style="cursor:pointer;"><span>Exile</span></a>
+                    <p><input type="checkbox" id="deleteAllPostsByUser" value="1" name="deleteAllPostsByUser" onclick="Roblox.ExileModal.SetDeletePostsBool();"/> Also delete all posts by this user. (Please allow some time.)</p>
+                </div>
+            </div>
+        </div>

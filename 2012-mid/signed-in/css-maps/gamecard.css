@@ -1,0 +1,24 @@
+#BuyBCComparePanelTopInfo {text-align:center;padding:10px 40px 10px 40px;width:340px;}
+.BuyBCComparePanelTable {font-family:"Lucida Sans Unicode","Lucida Grande",Sans-Serif;font-size:12px;background:#fff;width:340px;margin:0 40px 0 40px;border-collapse:collapse;margin-bottom:15px;}
+#GameCardButtonContainer {clear:both;margin:15px 0;}
+.AwardAssetDisplayList {display:inline-block;*display:inline;*zoom:1;vertical-align:top;width:100px;height:135px;}
+.SuccessBox,.ResultSuccessBox {border:solid 2px #a6dba6;color:#090;font-weight:bold;padding:5px;}
+.ErrorBox,.ResultErrorBox {border:solid 2px #ffa6a6;color:#f00;font-weight:bold;padding:5px;}
+.SuccessBox,.ErrorBox {margin:10px 0;}
+.ResultSuccessBox,.ResultErrorBox {height:50px;}
+.SuccessBox p {margin:0;}
+.GameCardSpecialOffer {height:40px;color:maroon;font-weight:bold;padding-top:4px;font-size:14px;}
+.GameCardText,.GameCardMessage {float:right;padding:0;width:318px;}
+.GameCardMessageBox {border:solid 2px #ffa6a6;color:#f00;font-weight:bold;padding:5px;*height:66px;margin:20px 0;}
+.GameCardPromo {font-weight:bold;font-size:16px;color:#333;}
+.GamecardBoxTextAligned {margin-left:10px;position:relative;top:-20px;color:#333;}
+#SuccessMessageSubText,.GameCardMessage {color:#333;font-size:.8em;padding-top:5px;}
+#RedeemHeader {color:#363636;font:bold 24px Arial,Helvetica,sans-serif;margin:6px 6px 8px;width:50%;float:left;}
+#RedeemContainer {font-family:Arial,Helvetica,Sans-Serif;font-size:14px;color:Black;z-index:1;}
+#RedeemContainer a {color:#095fb5;}
+#RedeemContainer a:hover {text-decoration:none;}
+#RedeemContainer #pin {height:21px;font-size:12px;}
+#RedeemContainer #HowToUse {margin-left:12px;font-size:15px;font-weight:bold;margin-bottom:4px;}
+#RedeemContainer ol {line-height:16px;font-size:12px;font-weight:bold;}
+#RedeemContainer ol li span {font-weight:normal;}
+.OnePaymentFormDiv {font-size:11px;}

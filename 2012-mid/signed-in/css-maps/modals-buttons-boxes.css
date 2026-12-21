@@ -1,0 +1,226 @@
+.modalPopup {background-color:#ffd;border-width:3px;border-style:solid;border-color:Gray;padding:3px;}
+.blueAndWhite {border:2px solid #6e99c9;background-color:#fff;color:#000;}
+.blueAndWhite .titleBar {background-color:#000;color:#FFF;font-weight:bold;padding:2px 2px 2px 2px;margin-bottom:5px;font-size:13px;}
+div.ParentsLearningContent div.StandardBoxLightHeader a {color:White!important;cursor:pointer;}
+.StandardBoxLight {float:inherit;border:1px solid #3B526B;padding:10px 10px 10px 10px;margin-bottom:10px;display:block;}
+.StandardBoxLightHeader {float:inherit;background-color:#3B526B;text-align:center;color:#FFF;text-align:left;font-size:16px;font-weight:bold;padding:5px 10px 5px 20px;display:block;}
+.ParentsLearningContent .StandardBoxLightHeader {margin:10px 0;}
+.MediumButton {background-color:#F5CD2F;color:#000;font-family:Verdana,Helvetica,Sans-Serif;font-size:15px;font-weight:bold;padding:5px;display:inline-block;border:1px solid #6E99C9;text-align:center;cursor:pointer;}
+.MediumButton:hover {background-color:#FF9D2F;}
+.MediumButtonSignup {background-color:#8CE16F;color:#000;height:2.5em;font-family:Verdana,Helvetica,Sans-Serif;font-size:15px;font-weight:bold;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace {color:#6e99c9;margin:0 auto;background:none;float:none;width:155px;height:50px;border:none;padding-right:0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace a {position:static;margin:0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .message_icon {position:static;height:16px;margin:3px;width:13px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .friends_icon {position:static;height:16px;margin:3px;width:16px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .robux_icon {position:static;height:16px;margin:3px;width:16px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .tickets_icon {position:static;height:16px;margin:3px;width:16px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .FriendsAlert {background:#FFF;border-left:1px solid #6E99C9;width:49%;margin-top:0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .MessageAlert {background:#FFF;width:49%;margin-top:0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .RobuxAlert {background:#FFF;border-top:1px solid #6E99C9;width:49%;margin-top:0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .TicketsAlert {background:#FFF;border-top:1px solid #6E99C9;border-left:1px solid #6E99C9;width:49%;margin-top:0;}
+#ItemContainer .SellCollectible .StandardBoxHeader,#ItemContainer .SellCollectible .StandardBox {width:auto;}
+#CatalogContainer .Assets .HeaderPager,#CatalogContainer .Assets .FooterPager {padding:2px 0;text-align:right;}
+#CatalogContainer .Assets .HeaderPager .Label,#CatalogContainer .Assets .FooterPager .Label {font-size:1em;vertical-align:middle;}
+.Assets .StandardBoxHeader {width:660px;}
+.Assets .StandardBox {width:660px;}
+.CustomizeCharacterContainer .FooterPager {border-top:solid 1px #000;clear:left;margin:10px 0 0 0;padding:3px 0;text-align:center;}
+.AttireChooser .HeaderPager .Label,.AttireChooser .FooterPager .Label {font-size:1em;vertical-align:middle;}
+.CharSelectCombined .closeBtnCircle_35h {cursor:pointer;margin-left:375px;position:absolute;top:-10px;right:-10px;}
+.CurrencyQuote,.CurrencyTrade,.TradingDashboard,.OpenBids,.OpenOffers,.TradeHistory,.TradingDashboard .FooterPager {margin:0 auto;}
+.CurrencyTradeDetail,.TradingDashboard .FooterPager {padding-top:5px;text-align:center;}
+#GamesContainer #Games .FooterPager {margin:20px 24px 0 0;padding:2px 0;text-align:right;}
+#GamesContainer #Games .HeaderPager .Label,#GamesContainer #Games .FooterPager .Label {font-size:1em;vertical-align:middle;}
+.SearchBoxBack .StandardBox {background:#6e99c9;}
+#BCOnlyPlaces .StandardBoxHeaderGray {width:410px;height:27px;padding:9px 2px 0 2px;*padding:5px 2px 0 2px;}
+#BCOnlyPlaces .StandardBox {height:188px;padding:2px 0;}
+#mid-column .FooterPager {clear:both;text-align:center;margin:0;padding-top:10px;*padding:0;}
+#mid-column .FooterPager input {width:30px;}
+#mid-column .FooterPager span {display:inline-block;}
+#mid-column .FooterPager span span,#mid-column .FooterPager span a {display:inline-block;width:12px;height:12px;}
+#mid-column .FooterPager span span,#mid-column .FooterPager span a,#mid-column .FooterPager span div {float:left;}
+#mid-column .FooterPager span a:hover {background-color:#fff;text-decoration:none;}
+#mid-column .FooterPager input {text-align:center;}
+#mid-column .FooterPager div.paging_pagenums_container {display:inline;float:none;}
+#mid-column .FooterPager .paging_wrapper {margin:0 5px;position:relative;top:2px;*top:0;*margin-left:17px;}
+#mid-column .FooterPager .paging_wrapper input,#mid-column .FooterPager .paging_wrapper span,#mid-column .FooterPager .paging_wrapper div,#mid-column .FooterPager .paging_wrapper {font-size:11px;height:11px;line-height:1em;}
+#mid-column .FooterPager .paging_wrapper input {*vertical-align;}
+#GroupsPeopleContainer .StandardTabGrayActive,#GroupsPeopleContainer .StandardTabGray {position:relative;cursor:pointer;}
+#left-column .StandardBox,#mid-column .StandardBox,#right-column .StandardBox {background:url(/images/cssspecific/rbx2/standardBox_01_bkg.png) top repeat-x white;color:#000;}
+#left-column .StandardBox a,#mid-column .StandardBox a,#right-column .StandardBox a {color:#095fb5;}
+#left-column .StandardBox .ReportAbuse .AbuseButton a,#mid-column .StandardBox .ReportAbuse .AbuseButton a,#right-column .StandardBox .ReportAbuse .AbuseButton a {color:Red;}
+#left-column .StandardBox {overflow:hidden;float:left;text-align:center;width:100%;background:#E8E8E8;}
+.FooterPager {font-family:Arial,Helvetica,sans-serif;}
+#ItemContainer .StandardBoxHeader,#ItemContainer .StandardBox {width:709px;}
+#ItemContainer #Summary #PublicDomainPurchase {float:left;}
+#ItemContainer #Summary #PublicDomainPurchase #PricePublicDomain {color:Blue;float:left;font-weight:bold;line-height:2em;width:100px;}
+#ItemContainer #Summary #PublicDomainPurchase #BuyForFree {float:left;line-height:2em;width:100px;}
+#ItemContainer #Summary #PublicDomainPurchase #BuyForFree .Button:hover {background-color:#6e99c9;border:solid 1px #000;}
+#ItemContainer #Summary #PublicDomainPurchase #BuyForFree a:hover {color:#fff;}
+#ItemContainer #Summary #RobuxPurchase #PriceInRobux {color:Green;float:left;font-weight:bold;line-height:2em;width:100px;}
+#ItemContainer #Summary #RobuxPurchase #BuyWithRobux {float:left;line-height:2em;width:100px;}
+#ItemContainer #Summary #RobuxPurchase #BuyWithRobux .Button:hover {background-color:#49b745;border:solid 1px #000;}
+#ItemContainer #Summary #RobuxPurchase #BuyWithRobux a:hover {color:#fff;}
+#ItemContainer #Summary #TicketsPurchase {clear:left;}
+#ItemContainer #Summary #TicketsPurchase #PriceInTickets {color:#fbb117;float:left;font-weight:bold;line-height:2em;width:100px;}
+#ItemContainer #Summary #TicketsPurchase #BuyWithTickets {float:left;line-height:2em;width:100px;}
+#ItemContainer #Summary #TicketsPurchase #BuyWithTickets .Button:hover {background-color:#fdd017;border:solid 1px #000;}
+#ItemContainer #Summary #TicketsPurchase #BuyWithTickets a:hover {color:#fff;}
+.PurchaseModalClose {cursor:pointer;position:absolute;right:-18px;top:-18px;}
+.PurchaseModal {width:435px;display:none;position:absolute;border:2px solid #272727;background-color:#E1E1E1;padding:5px;}
+.PurchaseModal .titleBar {background-color:#E1E1E1;font:bold 27px Arial,Helvetica,Sans-Serif;letter-spacing:-1px;color:#363636;height:38px;}
+.PurchaseModalBody {background-color:#fff;}
+.PurchaseModalMessage {padding:10px;font:bold 15px Arial,Helvetica,Sans-Serif;color:#000;height:110px;}
+.PurchaseModalMessageImage {display:inline-block;*display:inline;*zoom:1;}
+.PurchaseModalMessageText {display:inline-block;*display:inline;*zoom:1;width:275px;vertical-align:top;padding-top:28px;}
+.PurchaseModalButtonContainer {clear:left;padding-top:10px;text-align:center;}
+.PurchaseModalFooter {color:#666;font:normal 12px Arial,Helvetica,Sans-Serif;text-align:center;margin:10px auto 0;padding-bottom:5px;}
+#ItemContainer .CommentsContainer .HeaderPager,#ItemContainer .CommentsContainer .FooterPager {padding:5px 0;text-align:right;}
+#ProcessPurchase_Free,#ProcessPurchase_Robux,#ProcessPurchase_Tickets,#ProcessRenew_Free,#ProcessRenew_Robux,#ProcessRenew_Tickets,#ProcessROBLOXPurchase {margin:2.5em auto;display:none;}
+.closeBtnCircle_35h:hover {background-position:0 35px;}
+.closeBtnCircle_35h {width:35px;height:35px;background:url(/images/Buttons/closeBtnCircle_35h.png);}
+.closeBtnCircle_20h:hover {background-position:0 20px;}
+.closeBtnCircle_20h {width:20px;height:20px;cursor:pointer;margin-left:395px;position:absolute;top:5px;left:5px;background:url(/images/Buttons/btn-x.png);}
+#BCCompareModal {background-color:White;border:solid 2px #6e99c9;margin:5px;padding:10px;}
+#BuyBCComparePanelTopInfo {text-align:center;padding:10px 40px 10px 40px;width:340px;}
+.BuyBCComparePanelTable {font-family:"Lucida Sans Unicode","Lucida Grande",Sans-Serif;font-size:12px;background:#fff;width:340px;margin:0 40px 0 40px;border-collapse:collapse;margin-bottom:15px;}
+.BCCompareHeaderRow {color:#2163A5;padding:10px 8px;border-bottom:1px solid #D3D3D3;text-align:left;}
+.BBCCompareRow td {color:#2163A5;border-bottom:1px solid #D3D3D3;padding-top:10px;padding-left:10px;padding-bottom:10px;}
+.BCCompareModalRow {width:130px;border-left:1px solid #000;border-right:1px solid #000;background-color:#DFEFFF;}
+#BCCompareButtons {text-align:center;width:340px;margin:0 40px 0 40px;}
+.MyRobloxContainer .Column1a .StandardBox em {display:none;font-style:normal;position:absolute;z-index:2;background:#3B526B;color:#FFF;padding:3px;border:4px solid #C6D9FD;width:200px;}
+.MyRobloxContainer .Column1a .StandardBox ul li {padding:4px;}
+.PlaceLauncherModal {border:none;color:Black;height:125px;margin:1.5em;padding:10px;text-align:center;width:360px;}
+#SetsPane.StandardBox {background:url(/images/cssspecific/rbx2/standardBox_01_bkg.png) top repeat-x white;}
+.Paging_Input {width:20px;text-align:center;font-size:12px;}
+.paging_pagenums_container a {padding:0 3px;}
+.paging_previous:hover {cursor:pointer;background-position:left 77px;}
+.paging_next:hover {cursor:pointer;background-position:left 125px;}
+.paging_pagenums_container .selected {font-weight:bold;}
+.paging_previous,.paging_next {height:24px;width:24px;background:url('/images/Sets/blue_arrow_btns_sprite.png');background-position:left top;}
+.paging_previous {background-position:left 101px;}
+.paging_previous.disabled {background-position:left 29px;cursor:default;}
+.paging_next.disabled {background-position:left 53px;cursor:default;}
+.paging_wrapper {position:relative;top:-6px;*top:-3px;margin:0 10px;}
+.paging_wrapper input {*position:relative;*top:1px;}
+#StoreContainer #Products #HeaderPager,#StoreContainer #Products #FooterPager {margin:0 24px 0 10px;padding:2px 0;text-align:right;}
+#StoreContainer #Products #HeaderPager .Label,#StoreContainer #Products #FooterPager .Label {font-size:1em;vertical-align:middle;}
+#StoreContainer .InsufficientFunds {color:Red;}
+.closeBtnCircle_20h:hover {background-position:0 20px;}
+.closeBtnCircle_20h {width:20px;height:20px;cursor:pointer;position:absolute;top:5px;left:5px;background:url(/images/Buttons/btn-x.png);}
+.unifiedModal .smallModal .closeBtnCircle_20h {margin-left:395px;}
+.GiftCards #PurchaseButtonContainer {text-align:right;margin-top:16px;font-weight:bold;color:black;}
+.OrderSummary .PurchaseAnother {background:url(/images/Buttons/btn-purchase_another.png) no-repeat;display:inline-block;*display:inline;width:219px;height:50px;}
+.OrderSummary .PurchaseAnother:hover {background-position:0 -50px;}
+#UserContainer #AssetsContent .HeaderPager,#UserContainer #FavoritesContent .HeaderPager,#UserContainer #AssetsContent .FooterPager,#UserContainer #FavoritesContent .FooterPager {clear:both;margin:0 12px 0 10px;padding:2px 0;text-align:center;}
+#UserContainer #AssetsContent .HeaderPager .Label,#UserContainer #FavoritesContent .HeaderPager .Label,#UserContainer #AssetsContent .FooterPager .Label,#UserContainer #FavoritesContent .FooterPager .Label {font-size:1em;vertical-align:middle;}
+.StandardBox,.StandardBoxWhite,.StandardBoxGray {float:none;border:2px solid #6e99c9;background-color:White;padding:10px 10px 10px 10px;margin-bottom:10px;display:block;}
+.StandardBoxWhite {*zoom:1;}
+.StandardBoxGrey {float:inherit;border:2px solid #6e99c9;background-color:#A6A6A6;padding:10px 10px 10px 10px;margin-bottom:10px;display:block;}
+.StandardBoxHeader,.StandardBoxHeaderGray,.StandardTabWhite,.StandardTabGray,.StandardTabGrayActive {float:none;background-color:#6e99c9;text-align:center;color:White;font-size:16px;font-weight:bold;padding:5px 12px 5px 12px;display:block;*display:inline;*zoom:1;}
+.StandardBoxHeaderGray {background-color:#A6A6A6;}
+.StandardTabWhite,.StandardTabGrayActive,.StandardTabGray {display:inline-block;height:26px;z-index:2;position:relative;*display:inline;*zoom:1;}
+.StandardTabGray {background-color:#b4cde9;margin-right:4px;}
+.StandardTabGrayActive {margin-right:4px;}
+.StandardTabGray a,.StandardTabGrayActive a {color:White;}
+.StandardTabGray a:hover,.StandardTabGrayActive a:hover {text-decoration:none;}
+.StandardTabGray:hover,.StandardTabGrayActive {background-color:#6c98cb;color:White;}
+#GroupsPeopleContainer .StandardTabGray,#GroupsPeopleContainer .StandardTabGrayActive {position:relative;top:-4px;}
+.Column1a .StandardBox {width:266px;}
+.Column1a .StandardBoxHeader,.Column1a .StandardBoxHeaderGray {width:266px;}
+.Column2a .StandardBox {width:576px;}
+.Column2a .StandardBoxHeader,.Column2a .StandardBoxHeaderGray {width:576px;}
+.Column1b .StandardBox {width:166px;}
+.Column1b .StandardBoxHeader,.Column1b .StandardBoxHeaderGray {width:166px;}
+.Column2b .StandardBox {width:466px;}
+.Column2b .StandardBoxHeader,.Column2b .StandardBoxHeaderGray {width:466px;}
+.Column3b .StandardBox {width:166px;}
+.Column3b .StandardBoxHeader,.Column3b .StandardBoxHeaderGray {width:166px;}
+.Column1c .StandardBox {width:556px;}
+.Column1c .StandardBoxHeader,.Column1c .StandardBoxHeaderGray {width:556px;}
+.Column2c .StandardBox {width:266px;}
+.Column2c .StandardBoxHeader,.Column2c .StandardBoxHeaderGray {width:266px;}
+.Column1d .StandardBox,.Column1d .StandardBoxWhite {width:416px;}
+.Column1d .StandardBoxHeader,.Column1d .StandardBoxHeaderGray,.Column1d .StandardTabWhite {width:416px;}
+.Column2d .StandardBox,.Column2d .StandardBoxWhite {width:416px;}
+.Column2d .StandardBoxHeader,.Column2d .StandardBoxHeaderGray,.Column2d .StandardTabWhite {width:416px;}
+.Column1e .StandardBox {width:136px;}
+.Column1e .StandardBoxHeader,.Column1e .StandardBoxHeaderGray {width:126px;}
+.Column2e .StandardBoxGray {width:726px;padding:5px;}
+.Column2e .StandardBoxHeader,.Column2e .StandardBoxHeaderGray {width:356px;}
+.Column1f .StandardBox {width:356px;}
+.Column1f .StandardBoxHeader,.Column1f .StandardBoxHeaderGray {width:356px;}
+.Column2f .StandardBox {width:476px;}
+.Column2f .StandardBoxHeader,.Column2f .StandardBoxHeaderGray {width:476px;}
+.GreenButton,.RedButton,.RedButton2 {display:inline-block;font:bold 14px Arial,Helvetica,Sans-Serif;cursor:pointer;*display:inline;*zoom:1;}
+.GreenButton span,.RedButton span,.RedButton2 span {margin:0 0 0 4px;display:block;padding:7px 12px 0 5px;cursor:pointer;color:White;}
+.GreenButton span a,.RedButton span a,.RedButton2 span a {color:White;text-decoration:none;}
+.GreenButton:hover,.RedButton:hover {background-position:0 -30px;cursor:pointer;}
+.GreenButton span:hover,.RedButton span:hover {background-position:right -30px;cursor:pointer;}
+.GreenButton:hover,.RedButton:hover,.RedButton2:hover {text-decoration:none;}
+.GreenButton {height:30px;background:url(/images/btn_green_30h_t1.png) no-repeat;}
+.GreenButton span {height:23px;background:url(/images/btn_green_30h_t2.png) no-repeat top right;}
+.RedButton {height:30px;background:url(/images/btn_red_30h_t1.png) no-repeat;}
+.RedButton span {height:23px;background:url(/images/btn_red_30h_t2.png) no-repeat top right;}
+.RedButton2 {height:40px;background:url(/images/Buttons/btn_red_40h_t1.png) no-repeat;}
+.RedButton2 span {height:28px;background:url(/images/Buttons/btn_red_40h_t2.png) no-repeat top right;padding:12px 12px 0 5px;}
+.RedButton2:hover {background-position:0 -40px;cursor:pointer;}
+.RedButton2 span:hover {background-position:right -40px;cursor:pointer;}
+.SimpleModal {background-color:#E1E1E1;border:2px solid #272727;display:none;padding:5px;position:absolute;width:435px;}
+.SimpleModal .titleBar {background-color:#E1E1E1;color:#363636;font:bold 27px Arial,Helvetica,Sans-Serif;height:38px;letter-spacing:-2px;}
+.SimpleModal .modalBody {background:#FFF;padding:5px;font:15px Arial,sans-serif;}
+.SimpleModal ul {margin:0;padding:0 15px;}
+.SimpleModal li {margin:10px 0;}
+#videoPrerollPanel {display:none;width:713px;height:473px;padding:20px 20px 20px 35px;background-color:#fff;}
+#videoPrerollTitleDiv {font-family:Arial,Sans-Serif;font-size:17px;font-weight:bold;padding-bottom:20px;}
+#videoPrerollMainDiv {width:391px;height:312px;margin:0;padding:0;float:left;}
+#videoPrerollCompanionAd {width:300px;height:250px;margin:0;padding-top:25px;padding-left:20px;float:left;}
+#videoPrerollLoadingDiv {margin-left:auto;margin-right:auto;font-family:Arial,Sans-Serif;font-weight:bold;font-size:12px;clear:both;width:584px;padding-top:30px;}
+#videoPrerollLoadingBar {width:582px;height:8px;border:1px solid #697D03;background-color:#808081;}
+#videoPrerollLoadingBarCompleted {background-color:#cbff01;height:8px;width:0;padding:0;margin:0;}
+#videoPrerollJoinBC {text-align:center;font-size:15px;font-family:Arial,Sans-Serif;font-weight:bold;padding-top:22px;}
+#videoPrerollJoinBCButton {width:180px;height:40px;background-image:url(/images/VideoPreRoll/btn-buildersclub.png);background-position:top;display:inline-block;vertical-align:middle;}
+#videoPrerollJoinBCButton:hover {background-position:bottom;}
+#CatalogContainer>.StandardBox {padding:3px 6px 8px 5px;}
+.Assets .StandardBoxHeader {width:660px;}
+.Assets .StandardBox {width:660px;}
+#BCOnlyPlaces .StandardBoxHeaderGray {width:399px;height:33px;padding:0 7px 0 16px;}
+#BCOnlyPlaces .StandardBox {padding:5px;}
+.Column2b .StandardBoxGrey {width:454px;}
+#BuildersClubContainer #RightColumn .StandardBox {width:273px;}
+.StandardBox {padding:5px;margin-bottom:8px;background:url(/images/cssspecific/rbx2/standardBox_01_bkg.png) top repeat-x #fff;border:1px solid #aaa;z-index:0;}
+.StandardBoxHeader,.StandardBoxHeaderGray {height:33px;padding:0 7px 0 5px;text-align:left;z-index:2;background:url(/images/cssspecific/rbx2/tab_black_33h_t1.png) no-repeat left top;font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;color:#fff;z-index:0;}
+.StandardBoxHeaderGray {background:url(/images/cssspecific/rbx2/tab_gray_33h_t1.png) no-repeat left top;}
+.StandardBoxHeader span,.StandardBoxHeaderGray span {display:block;width:100%;height:29px;padding:5px 5px 0 2px;background:url(/images/cssspecific/rbx2/tab_black_33h_t2.png) no-repeat right top;overflow:hidden;}
+.StandardBoxHeaderGray span {background:url(/images/cssspecific/rbx2/tab_gray_33h_t2.png) no-repeat right top;}
+.StandardBoxWhite {position:relative;top:-1px;background:#fff;border:1px solid #ccc;padding:8px;color:Black;}
+.StandardTabGray,.StandardTabGrayActive {position:relative;background:url(/images/cssspecific/rbx2/tab_white_31h_t1.png) no-repeat left top;background-position:left 0;height:31px;padding:0;text-align:left;cursor:pointer;margin:0;}
+.StandardTabGray span,.StandardTabGrayActive span {background:url(/images/cssspecific/rbx2/tab_white_31h_t2.png) no-repeat right top;background-position:right 0;height:25px;padding:6px 16px 0 8px;margin:0 0 0 4px;color:#333;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;display:block;}
+.StandardTabGray a,.StandardTabGrayActive a {color:#333;}
+.StandardTabGrayActive {background-position:left -62px;}
+.StandardTabGrayActive span {background-position:right -62px;}
+.StandardTabGray:hover {position:relative;background:url(/images/cssspecific/rbx2/tab_white_31h_t1.png) no-repeat left top;background-position:left -31px;height:31px;padding:0;z-index:2;text-align:left;margin:0;}
+.StandardTabGray span:hover {background:url(/images/cssspecific/rbx2/tab_white_31h_t2.png) no-repeat right top;background-position:right -31px;height:25px;padding:6px 16px 0 8px;margin:0 0 0 4px;color:#333;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;display:block;}
+.StandardBoxGray {position:relative;top:-2px;padding:8px 5px;background:url(/images/cssspecific/rbx2/standardBox_01_bkg.png) top repeat-x #fff;border:1px solid #aaa;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace {position:relative;top:0;width:155px;height:50px;border:1px solid #ccc;margin:0;padding:0;margin-left:auto;margin-right:auto;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;background:none;float:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace a {position:absolute;width:43px;padding-left:18px;background:url(/images/cssspecific/rbx2/head_infobox_icons.png) no-repeat 0 0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace a:hover,#Header .AlertSpace a:active {text-decoration:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .MessageAlert {border:none;background:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .MessageAlert a {left:13px;top:8px;color:#444;background-position:-2px 0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .MessageAlert a:hover {color:#aaa;background-position:-2px -20px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .RobuxAlert {border:none;background:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .RobuxAlert a {left:13px;top:28px;color:#080;background-position:-2px -41px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .RobuxAlert a:hover {color:#0d0;background-position:-2px -61px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .FriendsAlert {border:none;background:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .FriendsAlert a {left:79px;top:8px;color:#05b;background-position:-2px -81px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .FriendsAlert a:hover {color:#0cf;background-position:-2px -101px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .TicketsAlert {border:none;background:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .TicketsAlert a {left:79px;top:28px;color:#a61;background-position:-2px -121px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .TicketsAlert a:hover {color:#fb6;background-position:-2px -141px;}
+.StandardBox .SmallHeaderAlertSpaceLeft div.icons,a.icons {display:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft div.message_icon {display:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft div.friends_icon {display:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft div.robux_icon {display:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft div.tickets_icon {display:none;}
+#GroupsPeopleContainer .StandardTabGray,#GroupsPeopleContainer .StandardTabGrayActive {position:relative;top:2px;}
+.Column2e .StandardBoxHeaderGray {margin:0;width:726px;}
+.Column2e .StandardBoxGray {width:726px;}

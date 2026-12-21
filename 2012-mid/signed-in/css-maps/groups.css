@@ -1,0 +1,74 @@
+#BuildersClubContainer div.groups_icon {background-position:0 -173px;height:23px;}
+div.chat_settings_group_header {font-weight:bold;margin-bottom:5px;}
+.CustomizeCharacterContainer .TileGroup {clear:left;text-align:center;}
+.GroupMember {float:left;display:block;width:50px;margin:0 3px;}
+.GroupMember .OnlineStatus {position:absolute;padding:2px;}
+#GroupsPeopleContainer .StandardTabGrayActive,#GroupsPeopleContainer .StandardTabGray {position:relative;cursor:pointer;}
+.groupEmblemThumbnail position:relative;top:-4px;cursor:pointer;}.groupEmblemThumbnail {margin-top:10px;margin-bottom:10px;margin-left:8px;margin-right:8px;text-align:center;width:105px;overflow:hidden;}
+#GroupThumbnails {text-align:center;margin-bottom:10px;}
+.GroupDescriptionThumbnail {float:left;clear:none;margin:0 10px 10px 0;}
+.GroupMembers {width:100%;}
+.GroupMembers tr {padding-bottom:10px;}
+.GroupMembers td {padding:0 5px 10px 5px;text-align:center;}
+.GroupWallPostButton {width:69px;height:53px;margin:3px 0 4px 0;float:right;}
+.GroupWallPostText {width:375px;height:53px;float:left;}
+.GroupDescriptionEdit {border:none;border-style:none;}
+.EmblemAdminImage {margin:0x;}
+.CreateNewGroup {padding-bottom:10px;margin-bottom:10px;display:block;text-align:center;font-size:12px;cursor:pointer;}
+.CreateNewGroupError {color:Red;}
+.GroupMembersAdminTable tr {text-align:left;}
+.GroupMembersAdminTable td {width:85px;margin:2px;}
+#GroupSearchResults thead tr {background-color:#B0C4DE;color:Black;}
+#GroupSearchResults .GroupEmblemImg {border:solid 2px #B0C4DE;padding:2px;}
+#mid-column.GroupsPage {width:661px;}
+#GroupThumbnails {overflow:hidden;margin:0;width:100%;position:relative;}
+.GroupListItemContainer {clear:left;padding:5px 0 5px 14px;}
+.GroupListItemContainer a {display:block;}
+.GroupListItemContainer:hover,.GroupListItemContainer.selected:hover {background-color:#fff;cursor:pointer;}
+.GroupListItemContainer.selected {background:url('/images/gamesPage_filterArrow.png') 4px center no-repeat;}
+.selected .GroupListName {font-weight:bold;}
+.GroupListImageContainer,.GroupListName {float:left;font-size:11px;}
+.GroupListName a,.GroupListName a:hover,.GroupListName a:visited {color:#000;text-decoration:none;}
+.GroupListImageContainer img {background-color:#fff;border:1px solid #fff;}
+.GroupListName {overflow:hidden;width:90px;height:32px;text-align:left;position:relative;padding:0 7px;padding-top:12px;}
+#CreateGroupBtn {background:url('/images/Sets/sets_btn_create.png');height:50px;width:150px;position:relative;left:8px;*left:0;margin:5px 0 10px 0;}
+#CreateGroupBtn:hover {cursor:pointer;background-position:bottom left;}
+.GroupPanelContainer {overflow:hidden;padding:10px;}
+.GroupPanelContainer .left-col {width:25%;float:left;margin-right:2%;overflow:hidden;}
+.GroupPanelContainer .left-col div {text-align:left;}
+.GroupPanelContainer .right-col {float:left;width:73%;}
+.GroupPanelContainer .right-col p {overflow:hidden;}
+.GroupOwner {color:gray;width:100%;text-align:center;margin-top:10px;}
+.AdvertiseGroup {margin-top:10px;}
+#GroupRoleSetsMembersPane .ReportAbusePanel {float:right;margin-top:2px;}
+.GroupWallPostBtn {padding:3px 6px;position:relative;top:32px;left:5px;}
+.GroupControlsBox div {margin:6px 0;text-align:center;}
+.MyGroupsPage #SearchControls {top:0;text-align:center;}
+.GroupListContainer {padding:0;}
+.JoinGroupDiv {height:50px;width:150px;background:url('/images/Groups/groups_btn_join.png');display:inline-block;margin-top:10px;}
+.JoinGroupDiv:hover {cursor:pointer;background-position:left bottom;}
+.GroupWall_PostContainer {overflow:hidden;width:100%;font-weight:bold;font-style:italic;margin-bottom:5px;}
+.GroupWallPane {padding-bottom:10px;position:relative;overflow:hidden;}
+.GroupWallPane .AlternatingItemTemplateEven {background-color:#fff;clear:both;padding:10px;}
+.GroupWallPane .AlternatingItemTemplateOdd {background-color:#F2F2F2;clear:both;padding:10px;}
+.GroupControlsBox input,.GroupControlsBox button {width:125px;}
+#GroupDescP {word-wrap:break-word;}
+#GroupDescP a:hover {cursor:pointer;}
+.GroupsPeopleTabs_Container {display:block;height:30px;}
+.GroupsPeopleTabs_Container div {float:left;margin:0;}
+#GroupRoleSetsMembersPane .loading {display:none;height:69px;width:100%;background:url('/images/spinners/spinner16x16.gif') no-repeat center;*float:left;}
+.GroupWallPane .loading {display:none;position:absolute;top:0;height:100%;width:100%;}
+.GroupWallPane .loading .content {position:absolute;top:0;height:100%;width:100%;background:url('/images/spinners/spinner100x100.gif') no-repeat center;z-index:1;}
+.GroupWallPane .loading .background {position:absolute;top:0;height:100%;width:100%;background:#fff;}
+.GroupBuildRunningGameItem {border:solid 2px #50F;}
+.groupBuildingGameText {font-size:16px;font-weight:bold;font-style:italic;line-height:24px;}
+.Registration #EnterUsername,.Registration #EnterPassword,.Registration #EnterEmail,.Registration #EnterAgeGroup,.Registration #EnterChatMode {margin:0 auto;width:80%;}
+.Registration .AgeGroupRow,.Registration .ChatModeRow {font-size:.9em;margin:10px 0 10px 100px;}
+.PersonalServerRoleSet {width:195px;font-size:11px;float:left;}
+.PersonalServerRoleSet div {margin-bottom:5px;margin-top:5px;}
+#EditProfileContainer #AgeGroup,#EditProfileContainer #ChatMode,#EditProfileContainer #PrivacyMode,#EditProfileContainer #ResetPassword,#EditProfileContainer #Blurb {margin:0 auto;width:60%;}
+#EditProfileContainer .AgeGroupRow,#EditProfileContainer .ChatModeRow {font-size:.9em;margin:10px 0 10px 100px;}
+#UserPlaces .PanelFooter,#GroupPlaces .PanelFooter,#Favorites .PanelFooter {background-color:#fff;color:#333;font-family:Verdana,Sans-Serif;margin:0;padding:3px;text-align:center;}
+#GroupsPeopleContainer .StandardTabGray,#GroupsPeopleContainer .StandardTabGrayActive {position:relative;top:-4px;}
+#GroupTitle {width:888px;}
+#GroupsPeopleContainer .StandardTabGray,#GroupsPeopleContainer .StandardTabGrayActive {position:relative;top:2px;}

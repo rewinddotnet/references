@@ -1,0 +1,95 @@
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace {color:#6e99c9;margin:0 auto;background:none;float:none;width:155px;height:50px;border:none;padding-right:0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace a {position:static;margin:0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .message_icon {position:static;height:16px;margin:3px;width:13px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .friends_icon {position:static;height:16px;margin:3px;width:16px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .robux_icon {position:static;height:16px;margin:3px;width:16px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .tickets_icon {position:static;height:16px;margin:3px;width:16px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .FriendsAlert {background:#FFF;border-left:1px solid #6E99C9;width:49%;margin-top:0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .MessageAlert {background:#FFF;width:49%;margin-top:0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .RobuxAlert {background:#FFF;border-top:1px solid #6E99C9;width:49%;margin-top:0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .TicketsAlert {background:#FFF;border-top:1px solid #6E99C9;border-left:1px solid #6E99C9;width:49%;margin-top:0;}
+.HomeSide {font-family:Arial;font-weight:bold;font-size:14px;color:#363636;}
+#ItemContainer .SellCollectible .StandardBoxHeader,#ItemContainer .SellCollectible .StandardBox {width:auto;}
+.Assets .StandardBoxHeader {width:660px;}
+.Assets .StandardBox {width:660px;}
+.SearchBoxBack .StandardBox {background:#6e99c9;}
+#BCOnlyPlaces .StandardBox {height:188px;padding:2px 0;}
+#left-column .StandardBox,#mid-column .StandardBox,#right-column .StandardBox {background:url(/images/cssspecific/rbx2/standardBox_01_bkg.png) top repeat-x white;color:#000;}
+#left-column .StandardBox a,#mid-column .StandardBox a,#right-column .StandardBox a {color:#095fb5;}
+#left-column .StandardBox .ReportAbuse .AbuseButton a,#mid-column .StandardBox .ReportAbuse .AbuseButton a,#right-column .StandardBox .ReportAbuse .AbuseButton a {color:Red;}
+#left-column .StandardBox {overflow:hidden;float:left;text-align:center;width:100%;background:#E8E8E8;}
+#ItemContainer .StandardBoxHeader,#ItemContainer .StandardBox {width:709px;}
+.MyRobloxContainer .Column1a .StandardBox em {display:none;font-style:normal;position:absolute;z-index:2;background:#3B526B;color:#FFF;padding:3px;border:4px solid #C6D9FD;width:200px;}
+.MyRobloxContainer .Column1a .StandardBox ul li {padding:4px;}
+#SetsPane.StandardBox {background:url(/images/cssspecific/rbx2/standardBox_01_bkg.png) top repeat-x white;}
+.MyRobloxContainer {font-family:Verdana,Sans-Serif;margin:0 auto;width:900px;}
+.StandardBox,.StandardBoxWhite,.StandardBoxGray {float:none;border:2px solid #6e99c9;background-color:White;padding:10px 10px 10px 10px;margin-bottom:10px;display:block;}
+.StandardBoxWhite {*zoom:1;}
+.StandardBoxHeader,.StandardBoxHeaderGray,.StandardTabWhite,.StandardTabGray,.StandardTabGrayActive {float:none;background-color:#6e99c9;text-align:center;color:White;font-size:16px;font-weight:bold;padding:5px 12px 5px 12px;display:block;*display:inline;*zoom:1;}
+.Column1a {width:290px;float:left;margin-top:10px;}
+.Column2a {margin-top:10px;width:600px;float:right;}
+.Column1a .StandardBox {width:266px;}
+.Column1a .StandardBoxHeader,.Column1a .StandardBoxHeaderGray {width:266px;}
+.Column2a .StandardBox {width:576px;}
+.Column2a .StandardBoxHeader,.Column2a .StandardBoxHeaderGray {width:576px;}
+.Column1b {margin-top:10px;width:190px;float:left;margin-right:15px;}
+.Column2b {margin-top:10px;width:490px;float:left;}
+.Column3b {margin-top:10px;width:190px;float:right;}
+.Column1b .StandardBox {width:166px;}
+.Column1b .StandardBoxHeader,.Column1b .StandardBoxHeaderGray {width:166px;}
+.Column2b .StandardBox {width:466px;}
+.Column2b .StandardBoxHeader,.Column2b .StandardBoxHeaderGray {width:466px;}
+.Column3b .StandardBox {width:166px;}
+.Column3b .StandardBoxHeader,.Column3b .StandardBoxHeaderGray {width:166px;}
+.Column1c {margin-top:10px;width:590px;float:left;}
+.Column2c {margin-top:10px;width:290px;float:right;}
+.Column1c .StandardBox {width:556px;}
+.Column1c .StandardBoxHeader,.Column1c .StandardBoxHeaderGray {width:556px;}
+.Column2c .StandardBox {width:266px;}
+.Column2c .StandardBoxHeader,.Column2c .StandardBoxHeaderGray {width:266px;}
+.Column1d .StandardBox,.Column1d .StandardBoxWhite {width:416px;}
+.Column1d .StandardBoxHeader,.Column1d .StandardBoxHeaderGray,.Column1d .StandardTabWhite {width:416px;}
+.Column2d .StandardBox,.Column2d .StandardBoxWhite {width:416px;}
+.Column2d .StandardBoxHeader,.Column2d .StandardBoxHeaderGray,.Column2d .StandardTabWhite {width:416px;}
+.Column1e .StandardBox {width:136px;}
+.Column1e .StandardBoxHeader,.Column1e .StandardBoxHeaderGray {width:126px;}
+.Column2e .StandardBoxHeader,.Column2e .StandardBoxHeaderGray {width:356px;}
+.Column1f .StandardBox {width:356px;}
+.Column1f .StandardBoxHeader,.Column1f .StandardBoxHeaderGray {width:356px;}
+.Column2f .StandardBox {width:476px;}
+.Column2f .StandardBoxHeader,.Column2f .StandardBoxHeaderGray {width:476px;}
+.Column2b .Repeater .AlternatingItemTemplateOdd,.Column2b .Repeater .AlternatingItemTemplateEven {width:466;height:50px;}
+#CatalogContainer>.StandardBox {padding:3px 6px 8px 5px;}
+.Assets .StandardBoxHeader {width:660px;}
+.Assets .StandardBox {width:660px;}
+#BCOnlyPlaces .StandardBox {padding:5px;}
+.Column2b .StandardBoxGrey {width:454px;}
+#BuildersClubContainer #RightColumn .StandardBox {width:273px;}
+.StandardBox {padding:5px;margin-bottom:8px;background:url(/images/cssspecific/rbx2/standardBox_01_bkg.png) top repeat-x #fff;border:1px solid #aaa;z-index:0;}
+.StandardBoxHeader,.StandardBoxHeaderGray {height:33px;padding:0 7px 0 5px;text-align:left;z-index:2;background:url(/images/cssspecific/rbx2/tab_black_33h_t1.png) no-repeat left top;font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;color:#fff;z-index:0;}
+.StandardBoxHeader span,.StandardBoxHeaderGray span {display:block;width:100%;height:29px;padding:5px 5px 0 2px;background:url(/images/cssspecific/rbx2/tab_black_33h_t2.png) no-repeat right top;overflow:hidden;}
+.StandardBoxWhite {position:relative;top:-1px;background:#fff;border:1px solid #ccc;padding:8px;color:Black;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace {position:relative;top:0;width:155px;height:50px;border:1px solid #ccc;margin:0;padding:0;margin-left:auto;margin-right:auto;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;background:none;float:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace a {position:absolute;width:43px;padding-left:18px;background:url(/images/cssspecific/rbx2/head_infobox_icons.png) no-repeat 0 0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace a:hover,#Header .AlertSpace a:active {text-decoration:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .MessageAlert {border:none;background:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .MessageAlert a {left:13px;top:8px;color:#444;background-position:-2px 0;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .MessageAlert a:hover {color:#aaa;background-position:-2px -20px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .RobuxAlert {border:none;background:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .RobuxAlert a {left:13px;top:28px;color:#080;background-position:-2px -41px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .RobuxAlert a:hover {color:#0d0;background-position:-2px -61px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .FriendsAlert {border:none;background:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .FriendsAlert a {left:79px;top:8px;color:#05b;background-position:-2px -81px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .FriendsAlert a:hover {color:#0cf;background-position:-2px -101px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .TicketsAlert {border:none;background:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .TicketsAlert a {left:79px;top:28px;color:#a61;background-position:-2px -121px;}
+.StandardBox .SmallHeaderAlertSpaceLeft .AlertSpace .TicketsAlert a:hover {color:#fb6;background-position:-2px -141px;}
+.StandardBox .SmallHeaderAlertSpaceLeft div.icons,a.icons {display:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft div.message_icon {display:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft div.friends_icon {display:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft div.robux_icon {display:none;}
+.StandardBox .SmallHeaderAlertSpaceLeft div.tickets_icon {display:none;}
+.Column2a {float:left;}
+.Column3b {float:left;}
+.Column2c {float:left;margin-left:10px;}
+.MyRobloxContainer {width:890px;}

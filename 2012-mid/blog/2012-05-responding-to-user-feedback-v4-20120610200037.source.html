@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html dir="ltr" lang="en-US">
+<!--<![endif]-->
+<head>
+<script charset="utf-8" src="http://widgets.twimg.com/j/2/widget.js"></script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width" />
+<title>Responding to User Feedback, V4 | Roblox Blog</title>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style.css" />
+<link rel="pingback" href="http://blog.roblox.com/xmlrpc.php" />
+<!--[if lt IE 9]>
+<script src="http://blog.roblox.com/wp-content/themes/twentyeleven/js/html5.js" type="text/javascript"></script>
+<![endif]-->
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Feed" href="http://blog.roblox.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Comments Feed" href="http://blog.roblox.com/comments/feed/" />
+				
+	<script type="text/javascript">//<![CDATA[
+	// Google Analytics for WordPress by Yoast v4.2.3 | http://yoast.com/wordpress/google-analytics/
+	var _gaq = _gaq || [];
+	_gaq.push(['_setAccount','UA-486632-6']);
+	_gaq.push(['_trackPageview']);
+	(function() {
+		var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+	})();
+	//]]></script>
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Responding to User Feedback, V4 Comments Feed" href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/feed/" />
+<link rel='stylesheet' id='roblox-tweet-picker-css'  href='http://blog.roblox.com/wp-content/plugins/roblox-tweet-picker/style.css?ver=3.3.1' type='text/css' media='all' />
+<link rel='stylesheet' id='lightboxStyle-css'  href='http://blog.roblox.com/wp-content/plugins/lightbox-plus/css/shadowed/colorbox.css?ver=2.0.2' type='text/css' media='screen' />
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/jquery/jquery.js?ver=1.7.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/waypoints.min.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/roblox-global.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/comment-reply.js?ver=20090102'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://blog.roblox.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://blog.roblox.com/wp-includes/wlwmanifest.xml" /> 
+<link rel='prev' title='ROBLOX Game Conference: Events, Presentations and Activities' href='http://blog.roblox.com/2012/05/roblox-game-conference-events-presentations-and-activities/' />
+<link rel='next' title='How to Build a FPS in 15 Minutes with ROBLOX' href='http://blog.roblox.com/2012/06/how-to-build-a-fps-in-15-minuteswith-roblox/' />
+<meta name="generator" content="WordPress 3.3.1" />
+<link rel='shortlink' href='http://wp.me/pM5lQ-2Pk' />
+
+<!-- All in One SEO Pack 1.6.13.8 by Michael Torbert of Semper Fi Web Design[491,543] -->
+<meta name="description" content="Ever since we made the request for your ROBLOX “Top Three,” we’ve been combing through the feedback and responding to your most insightful comments and" />
+<meta name="keywords" content="news" />
+<link rel="canonical" href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/" />
+<!-- /all in one seo pack -->
+<script charset="utf-8" type="text/javascript">var switchTo5x=true;</script><script charset="utf-8" type="text/javascript" src="http://w.sharethis.com/button/buttons.js"></script><script type="text/javascript">stLight.options({publisher:'2f124f11-5f14-44c5-84ad-6c6a11bec982'});var st_type='wordpress3.3.1';</script><style type="text/css">
+body.custom-background { background-color: #fff; }
+</style>
+<meta property="og:title" content="Responding to User Feedback, V4" />
+<meta property="og:image" content="http://blog.roblox.com/wp-content/uploads/2012/04/roblox_player.jpg" />
+<meta property="fb:app_id" content="138850326224710" />
+<meta property="og:description" content="Ever since we made the request for your ROBLOX “Top Three,” we’ve been combing through the feedback and responding to your most insightful comments and pertinent questions. This week, John Shedletsky, ROBLOX’s Creative Director and Content Lead,..." />
+<!--[if lte IE 7]>
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style_ie7.css" />
+<![endif]-->
+</head>
+
+<!-- Makes the nav bar fixed when it reaches the top of the page -->
+<script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js'></script>
+<script type='text/javascript'>
+$(window).load(function(){
+    $(window).scroll(function(){
+        if($(window).scrollTop()>44){
+            $('#top_nav').css('position', 'fixed');
+            $('#top_nav').css('top', 0);
+        } else {
+            $('#top_nav').css('position', 'absolute');
+            $('#top_nav').css('top', 45);
+        }
+    });
+});
+</script>
+
+<!-- Hides thick header if javascript is disabled -->
+<noscript>
+  <style>
+  #header, .header_content {background:none;height:31px;}
+  #top_nav {position:fixed !important;top:0px;}
+  .big_logo {display:none;}
+  </style>
+</noscript>
+
+<body class="single single-post postid-10870 single-format-standard custom-background singular two-column right-sidebar">
+<header id="branding" role="banner">
+
+<div id="header">
+  <div class="header_content">
+    <a href="http://www.roblox.com" class="big_logo"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-big.png"/></a>
+    <div id="top_nav">
+      <div class="top_nav-content">
+        <a href="http://roblox.com/" style="float:left"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-small.png"/></a>
+    	<div id="menuMain">
+	  <nav id="access" role="navigation">
+	    <h3 class="assistive-text">Main menu</h3>
+	    	    <div class="skip-link"><a class="assistive-text" href="#content" title="Skip to primary content">Skip to primary content</a></div>
+	    <div class="skip-link"><a class="assistive-text" href="#secondary" title="Skip to secondary content">Skip to secondary content</a></div>
+	    	    <div class="menu-utilities-container"><ul id="menu-utilities" class="menu"><li id="menu-item-7056" class="active menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-7056"><a href="http://blog.roblox.com" >Blog</a></li>
+<li id="menu-item-6648" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6648"><a href="http://corp.roblox.com/" >About Us</a></li>
+<li id="menu-item-6649" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6649"><a href="http://corp.roblox.com/leadership" >Leadership</a></li>
+<li id="menu-item-6650" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6650"><a href="http://corp.roblox.com/jobs" >Jobs</a></li>
+<li id="menu-item-6509" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6509"><a href="http://corp.roblox.com/roblox-press" >Press</a></li>
+<li id="menu-item-8783" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8783"><a href="http://corp.roblox.com/contact-us" >Contact</a></li>
+</ul></div>	  </nav><!-- #access -->	
+	</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</header><!-- #branding -->
+
+<div id="page" class="hfeed">
+	<div id="main">
+		<div id="primary">
+			<div id="content" role="main">
+
+				<div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					
+					<nav id="nav-single">
+						<h3 class="assistive-text">Post navigation</h3>
+						<span class="nav-previous"><a href="http://blog.roblox.com/2012/05/roblox-game-conference-events-presentations-and-activities/" rel="prev"><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Previous</a></span>
+						<span class="nav-next"><a href="http://blog.roblox.com/2012/06/how-to-build-a-fps-in-15-minuteswith-roblox/" rel="next">Next <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a></span>
+					</nav><!-- #nav-single -->
+
+					
+<article id="post-10870" class="post-10870 post type-post status-publish format-standard hentry category-news">
+	<div class="article">
+		<header class="entry-header">
+			<h1 class="entry-title">Responding to User Feedback, V4</h1>
+	
+						<div class="entry-meta">
+				<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/Telamon/" title="View all posts by John Shedletsky" rel="author">John Shedletsky</a></span></span> - <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/" title="5:53 pm" rel="bookmark"><time class="entry-date" datetime="2012-05-31T17:53:29+00:00" pubdate>May 31, 2012</time></a>			</div><!-- .entry-meta -->
+					</header><!-- .entry-header -->
+	
+		<div class="entry-content">
+			<p><em><a href="http://blog.roblox.com/wp-content/uploads/2012/04/roblox_player.jpg"  rel="lightbox[10870]" title="ROBLOX Player in Thought"><img class="alignleft  wp-image-9584" style="-webkit-box-shadow: black 0px 8px 12px -6px; box-shadow: black 0px 8px 12px -6px;" title="ROBLOX Player in Thought" src="http://blog.roblox.com/wp-content/uploads/2012/04/roblox_player.jpg" alt="ROBLOX Player in Thought" width="360" height="240" /></a>Ever since we made the request for your ROBLOX “<a title="Your ROBLOX Top-Three List" href="http://blog.roblox.com/2012/04/your-roblox-top-three-list/" >Top Three</a>,” we’ve been combing through the feedback and responding to your most insightful comments and pertinent questions. This week, John Shedletsky, ROBLOX’s Creative Director and Content Lead, elaborates on a variety of topics, including non-player character (NPC) functionality, scripting tutorials and environments, character &#8220;outfits,&#8221; particle effects and more.</em><span id="more-10870"></span></p>
+<p><strong>madscientist42</strong>: More NPC functionality – walking destination, backpack, target, alliance – would allow games to always have enough players for a specific objective and/or make RPGs a whole lot more fun. (For example, instead of walking to a NPC that stands still, perhaps the NPC journeys with you.)</p>
+<p style="padding-left: 30px;"><em>You’re totally right – better NPCs would bring ROBLOX worlds to life. This is an ambitious, multi-layered project. First, we need to build awesome NPCs; then we need to build a series of plugins that make them easy to customize. There is already some work being done in this area. Our Physics Team is currently addressing performance issues that we observed in our 100-bot test level. In the medium-term future, the Content Team is going to try to build a ROBLOX RPG and better NPCs will obviously be a cornerstone of this project.</em></p>
+<p><strong>Itachi500</strong>: I would like ROBLOX to create a series of videos to help beginners learn scripting. The Wiki is nice, but many people can’t understand it and would prefer a more visual aid. Creating a “How-to-Script” YouTube video series will help beginner ROBLOXians create more high-quality games.</p>
+<p style="padding-left: 30px;"><em>For much of its history, ROBLOX has been a very small company with limited resources for producing professional-looking tutorial materials. This is rapidly changing, however. I have four new individuals joining the Content Team this summer and one of the projects we are going to tackle is creating a collection of help materials that should get more people scripting in ROBLOX. Until then, you can reference Luke Weber’s series of scripting videos from last year to get started on the basics. Click </em><a href="http://www.youtube.com/watch?v=1aXWMLhSjjM" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://www.youtube.com']);" target="_blank"><em>here</em></a><em> to watch the first.</em></p>
+<p><strong><a href="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-Screenshot.png"  rel="lightbox[10870]" title="ROBLOX Studio 2.0 Screenshot"><img class="alignright  wp-image-10611" style="-moz-box-shadow: 0 8px 12px -6px black; -webkit-box-shadow: 0 8px 12px -6px black; box-shadow: 0 8px 12px -6px black;" title="ROBLOX Studio 2.0 Screenshot" src="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-Screenshot-300x226.png" alt="ROBLOX Studio 2.0 Screenshot" width="270" height="203" /></a>EpikYummeh</strong>: I would like to see a more efficient and scripter-friendly scripting environment to increase productivity and make good programming format require less effort. I program in Visual C# a lot and having IntelliSense to auto-complete methods and field identifiers makes it easy to get a lot done in a short period of time.</p>
+<p style="padding-left: 30px;"><em>IntelliSense is a tricky feature to provide for typeless languages like Lua. However, we think it might be possible to do something here. Most of the Content Team uses </em><a title="SublimeText" href="http://www.sublimetext.com/" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://www.sublimetext.com']);" target="_blank"><em>SublimeText</em></a><em> to write code – partly because of its super-handy code-complete features for Lua. We understand that this is an important feature for scripters. There is actually a whole raft of new scripting features that we’re planning on adding to <a title="ROBLOX Studio 2.0 Nearing Public Beta Testing" href="http://blog.roblox.com/2012/05/roblox-studio-2-0-nearing-beta-testing/" >ROBLOX Studio 2.0</a> once we ship the first version.</em></p>
+<p><strong>Luckymaxer</strong>: <em>Place Teleportation Interactable Mirrors</em>. These would enable a user to see what is going on in another game before joining it. Also, a user would be able to interact with other users through different places. They would also allow data, such as bricks or stats, to transfer from place to place.</p>
+<p style="padding-left: 30px;"><em>Yup. This is something that we’ve been thinking about for a long time. I also imagine being able to build a spaceship, fly it to other levels, and abduct hapless players for use in science experiments.</em></p>
+<p><strong>333333333</strong>: An “outfits” tab in your character customization. Once you’ve made an outfit, it would give you the ability to save it and wear it at any time without recreating it again. You simply go to My ROBLOX &gt; Character &gt; Outfits &gt; select the one you want to wear.</p>
+<p style="padding-left: 30px;"><em>We’ve thought about bookmarks for character outfits. They will be especially useful once we have shipped <a title="Preview Our In-Game Wardrobe Change Interface" href="http://blog.roblox.com/2012/05/preview-in-game-wardrobe-change/" >in-game wardrobe changes</a>. We’re having trouble figuring out what to call them. Costumes? Outfits? Get-Ups? Post you favorite suggestion in the comments!</em></p>
+<p><strong><a href="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Space-Ship.jpg"  rel="lightbox[10870]" title="ROBLOX Space Ship"><img class="wp-image-10878 alignleft" style="-webkit-box-shadow: black 0px 8px 12px -6px; box-shadow: black 0px 8px 12px -6px;" title="ROBLOX Space Ship" src="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Space-Ship.jpg" alt="ROBLOX Space Ship Screenshot" width="324" height="161" /></a>Skrall2</strong>: Gravity controls. I would like to be able to set the distance to the central point of an object and control how strong the gravity is.</p>
+<p style="padding-left: 30px;"><em>Gravity and magnetism are going to have to both wait their turns. I think the next physical phenomenon we want to try to simulate is either light or fire. (Or both!)</em></p>
+<p><strong>MettaurSp</strong>: Create more Events for classes, such as some sort of “touched” event for Sparkles, Fire, etc. Also, introduce new classes, such as Electricity, for more effective electrical effects (Sparkles don’t work for everything).</p>
+<p style="padding-left: 30px;"><em>Adding additional particle effects to our library is on our list. I agree; sparkles, fire, and smoke are definitely not enough.</em></p>
+<p><strong>Jason5000</strong>: <em>ROBLOX Game Awards</em>. These would be hosted at ROBLOX Game Conference, or at the end of the year, and give users a thrilling, heart-pounding reason to create games, and feel accomplished for their creativity. It would also be a fun way for users to vote and have fun. I would suggest categories like <em>ROBLOX Game of the Year</em>, <em>Best Platformer</em>, <em>Best Strategy</em> and more, with nominees for each. There would also be a section in a game, just like a description of the game, that would show what awards the game has, if any.</p>
+<p style="padding-left: 30px;"><em><a href="http://blog.roblox.com/wp-content/uploads/2012/05/rgcLogo_small-170.jpg"  rel="lightbox[10870]" title="RGC Logo 170x170"><img class="alignright size-full wp-image-10668" style="-moz-box-shadow: 0 8px 12px -6px black; -webkit-box-shadow: 0 8px 12px -6px black; box-shadow: 0 8px 12px -6px black;" title="RGC Logo 170x170" src="http://blog.roblox.com/wp-content/uploads/2012/05/rgcLogo_small-170.jpg" alt="RGC Logo 170x170" width="170" height="170" /></a>We actually did this at last year’s ROBLOX RALLY and we intend to repeat this event at the ROBLOX Game Conference this year in Santa Clara on July 14<sup>th</sup>. It’s already listed in </em><a href="http://blog.roblox.com/2012/05/roblox-game-conference-events-presentations-and-activities/" ><em>our official schedule</em></a><em> under “ROBLOX Hall of Fame.”</em></p>
+<p style="padding-left: 30px;"><em> </em><em>As far as recognizing the awesome games that our users are building on the website with a special badge or accolades, this is something that we are thinking about. If we did implement something, it would probably happen on a more frequent schedule, like once a month.</em></p>
+<p style="padding-left: 60px;">
+			<div class='wpfblike' ><fb:like href='http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/' layout='default' show_faces='false' width='400' action='like' colorscheme='light' send='false' /></div>
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='Responding to User Feedback, V4' st_url='http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='Responding to User Feedback, V4 @ROBLOX' st_url='http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='Responding to User Feedback, V4' st_url='http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='Responding to User Feedback, V4' st_url='http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/' displayText='share'></span>
+		</div>					</div><!-- .entry-content -->
+	
+		<footer class="entry-meta">
+			Posted in <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a> by <a href="http://blog.roblox.com/author/Telamon/">John Shedletsky</a>. Bookmark the <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/" title="Permalink to Responding to User Feedback, V4" rel="bookmark">permalink</a>.				
+						<div id="author-info">
+				<div id="author-avatar">
+					<img alt='' src='http://0.gravatar.com/avatar/cacf62b2eade60e1935cc6857306d5e6?s=68&amp;d=http%3A%2F%2Fblog.roblox.com%2Fwp-includes%2Fimages%2Fblank.gif&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' />				</div><!-- #author-avatar -->
+				<div id="author-description">
+					<h2>About John Shedletsky</h2>
+					ROBLOX Creative Director <a href="http://twitter.com/Shedletsky">@Shedletsky on Twitter</a>					<div id="author-link">
+						<a href="http://blog.roblox.com/author/Telamon/" rel="author">
+							View all posts by John Shedletsky <span class="meta-nav">&rarr;</span>						</a>
+					</div><!-- #author-link	-->
+				</div><!-- #author-description -->
+			</div><!-- #entry-author-info -->
+					</footer><!-- .entry-meta -->
+	</div><!-- .article-10870 -->
+</article><!-- #post-10870 -->
+
+						<div id="comments">
+	
+	
+			<h2 id="comments-title">
+			351 thoughts on &ldquo;<span>Responding to User Feedback, V4</span>&rdquo;		</h2>
+
+				<nav id="comment-nav-above">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-3/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+		<ol class="commentlist">
+				<li class="comment even thread-even depth-1" id="li-comment-90198">
+		<article id="comment-90198" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">canny259</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-90198"><time pubdate datetime="2012-06-10T10:46:50+00:00">June 10, 2012 at 10:46 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>1. I think there should be able to change render distance or particles because alot of places are laggy when there is alot of bricks and stuff like that in one place.</p>
+<p>2. Fix the way how people walk on unachored bricks because when you&#8217;re on a moving train in ROBLOX, it is kind of glitchy.</p>
+<p>3. Add animals :)</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=90198#respond' onclick='return addComment.moveForm("comment-90198", "90198", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-90148">
+		<article id="comment-90148" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">SanityMan</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-90148"><time pubdate datetime="2012-06-10T06:37:26+00:00">June 10, 2012 at 6:37 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I agree with MadScientist42 about NPCs.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=90148#respond' onclick='return addComment.moveForm("comment-90148", "90148", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-90119">
+		<article id="comment-90119" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Alaskan boy</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-90119"><time pubdate datetime="2012-06-10T02:13:26+00:00">June 10, 2012 at 2:13 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I have one thing. Make all the RoBlox 2012 Easter eggs open into a little something. Nothing big. That way Non-BCers who got the egg can get get some free gear and hats. Just make the items like the ones you see in those little plastic eggs. Candy and cheap toys. If you got them all (By a non-exploit if you want to look through everyone&#8217;s eggs) They get like. An egg of completion wich has a little picture of every egg on it.   :3</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=90119#respond' onclick='return addComment.moveForm("comment-90119", "90119", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-90117">
+		<article id="comment-90117" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">migilvary</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-90117"><time pubdate datetime="2012-06-10T01:35:09+00:00">June 10, 2012 at 1:35 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I would love to see roblox make NPC&#8217;s work less buggy, I&#8217;m sure every player has seen a NPC spawn in a game with the MakeJoints function failing (resulting in either death or non existant arms and legs), and Character Meshes seem to be very glitchy when used on non player. Character Meshes also seem to bug on players, when you edit them with a script there is a good chance it will be reset when the player goes into first person.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=90117#respond' onclick='return addComment.moveForm("comment-90117", "90117", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-90066">
+		<article id="comment-90066" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">cjbjboy</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-90066"><time pubdate datetime="2012-06-09T15:38:42+00:00">June 9, 2012 at 3:38 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>thats would be awsome&#8230;<br />
+.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=90066#respond' onclick='return addComment.moveForm("comment-90066", "90066", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-90115">
+		<article id="comment-90115" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">migilvary</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-90115"><time pubdate datetime="2012-06-10T01:26:33+00:00">June 10, 2012 at 1:26 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I would like to see ROBLOX work on making the engine more  functional. Some of the most Vital problems I&#8217;ve noticed would be that MakeJoints function only works half the time, and when used on an NPC results in either death or non-existant Character Motors (legs and arms don&#8217;t connect)</p>
+<p>another problem I&#8217;ve had trouble with is Character meshes glitching. On NPC they may not load at all and when changed on a player, may reset when the player goes to first person</p>
+<p>please work these bugs out.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=90115#respond' onclick='return addComment.moveForm("comment-90115", "90115", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-90056">
+		<article id="comment-90056" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">tib0172</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-90056"><time pubdate datetime="2012-06-09T15:04:51+00:00">June 9, 2012 at 3:04 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Roblox admins, please let us open ROBLOX studio with our character again&#8230; recently your update (not sure if this is on purpose or not) doesn&#8217;t let ppl open it with their character&#8230;. This was how I liked to build. PLEASE FIX THIS!!!!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=90056#respond' onclick='return addComment.moveForm("comment-90056", "90056", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-90061">
+		<article id="comment-90061" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">tib0172</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-90061"><time pubdate datetime="2012-06-09T15:19:44+00:00">June 9, 2012 at 3:19 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I figured out a way that it could work, but it doesn&#8217;t usually work, so I have to try it like 10 times</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=90061#respond' onclick='return addComment.moveForm("comment-90061", "90061", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-89971">
+		<article id="comment-89971" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">EvanHolt</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89971"><time pubdate datetime="2012-06-09T05:58:02+00:00">June 9, 2012 at 5:58 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I&#8217;ve noticed that the edit tools have been taken out of Build Mode. I don&#8217;t like this. I&#8217;m a CFramer so I need to be able to drag parts around, insert new parts, resize those parts, and insert CFrame tools. I can&#8217;t do any of that now using tools to CFrame is usless. The edit tools in Build Mode should come back.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89971#respond' onclick='return addComment.moveForm("comment-89971", "89971", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-89914">
+		<article id="comment-89914" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Kodock</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89914"><time pubdate datetime="2012-06-08T22:33:03+00:00">June 8, 2012 at 10:33 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>There should be a little button in the bottom right hand corner next to the report button, record button, and all those that allows you to change your character&#8217;s shirt, pants, hats, etc in the middle of a game.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89914#respond' onclick='return addComment.moveForm("comment-89914", "89914", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-89763">
+		<article id="comment-89763" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Lavatovoke</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89763"><time pubdate datetime="2012-06-08T09:29:21+00:00">June 8, 2012 at 9:29 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>What I&#8217;ve wanted for a couple days is a water baseplate. Instead it being MegaGrasss, it could be just Water. I think it could help a lot with naval ship battles.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89763#respond' onclick='return addComment.moveForm("comment-89763", "89763", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-89668">
+		<article id="comment-89668" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">theawesomeZ</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89668"><time pubdate datetime="2012-06-07T19:22:16+00:00">June 7, 2012 at 7:22 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Fix the exploiting problem&#8230;</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89668#respond' onclick='return addComment.moveForm("comment-89668", "89668", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-89636">
+		<article id="comment-89636" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Lroufaclan</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89636"><time pubdate datetime="2012-06-07T15:36:59+00:00">June 7, 2012 at 3:36 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I would like to see a character &#8216;back item&#8217; section. For instance, you could wear a back-pack or satchel. And like packages, armor, made for standard 1.0 skin. So instead of changing the skin design with packages, it could add padding to the skin, and cost tix and robux, so everyone can get it. It should also costa BIT less than packages, since it keeps the 1.0 skin.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89636#respond' onclick='return addComment.moveForm("comment-89636", "89636", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-90196">
+		<article id="comment-90196" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">canny259</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-90196"><time pubdate datetime="2012-06-10T10:36:45+00:00">June 10, 2012 at 10:36 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>So capes are included in this idea? :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=90196#respond' onclick='return addComment.moveForm("comment-90196", "90196", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-89633">
+		<article id="comment-89633" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Redycine</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89633"><time pubdate datetime="2012-06-07T15:31:59+00:00">June 7, 2012 at 3:31 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>A massive open world server where the game would be ever changing with events and faction wars and all that stuff.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89633#respond' onclick='return addComment.moveForm("comment-89633", "89633", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-89631">
+		<article id="comment-89631" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Redycine</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89631"><time pubdate datetime="2012-06-07T15:29:36+00:00">June 7, 2012 at 3:29 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Make a black canvass Raycast weapon with instructions inside the script pointing out editable things and how something works in the script. To help noobs make better fighting games.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89631#respond' onclick='return addComment.moveForm("comment-89631", "89631", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-90057">
+		<article id="comment-90057" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">cjbjboy</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-90057"><time pubdate datetime="2012-06-09T15:12:36+00:00">June 9, 2012 at 3:12 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>did you just calll my lil bro a noob!!!!!!!!!!!!!!!!!!!!!!!!!!!!!(and my cluless cusin!!!!!!)!!!!!!(and my kinda clueless cusin!!!!)!!!!!!!!!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=90057#respond' onclick='return addComment.moveForm("comment-90057", "90057", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-89611">
+		<article id="comment-89611" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Xp3000</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89611"><time pubdate datetime="2012-06-07T12:44:55+00:00">June 7, 2012 at 12:44 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I made an npc that follows a player that meets it and will fight enemies that are not humanoid. If a humanoid enemy attacks the player the npc will attack it and if it survives, it will ask if you are all right or it&#8217;ll say &#8221; I don&#8217;t feel so good..&#8221;. You can also drop items for it to pick up and it has it&#8217;s own inventory which you can use to store items. It has a potion to which allows you to switch places wi it or witch bodies. I used some of the body swap script to make it.  Even if you swap bodies though, the npc&#8217;s scripts go into your humanoid body. It will not attack you even if you switch bodies. Unless you are not in a humanoid scripted body. When I&#8217;m in the builders club I&#8217;d gladly post it to free models. I did a short test with it too. The only way to have it as your companion is to talk to it and you will either get a nice invitation to be partners or a rude one. You need to talk a little first. You can also say &#8220;I don&#8217;t need you anymore, leave.&#8221; or &#8220;I think I can travel on by myself now, thanks for helping.&#8221;. If you choose the second sentence which is the nice one it will give you a device which you can change that you can use to call it. It still has some glitches. If you die it will wander off looking for you but you will need to befriend it by giving it an item. It will keep wandering so you need to search for it. If you attack it it will fight back. It&#8217;s 10+ speed makes it faster and it&#8217;s slateskin</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89611#respond' onclick='return addComment.moveForm("comment-89611", "89611", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-89613">
+		<article id="comment-89613" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Xp3000</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89613"><time pubdate datetime="2012-06-07T12:50:31+00:00">June 7, 2012 at 12:50 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Sorry I pressed post. The slates in makes it hard to kill so it will kill you. The pathfinding is not the best. If you are in a vehicle and there is another of the same type it will go in the second one. You can put it on your back or ride on it&#8217;s back to go around. You control it&#8217;s legs if you&#8217;re on it&#8217;s back. I&#8217;m almost done with the beta version.I&#8217;m @Xyrho5001ae on twitter. The a and the e are together so google it to find it. It looks like an a and e put together.Tweet me for ideas, questions, and updates.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89613#respond' onclick='return addComment.moveForm("comment-89613", "89613", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-90058">
+		<article id="comment-90058" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">cjbjboy</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-90058"><time pubdate datetime="2012-06-09T15:16:09+00:00">June 9, 2012 at 3:16 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>dude thats awsome&#8230;..can you make one for me and could i use it&#8230;but&#8230;ill give you all the credit exept 0.1 credit cuz i put it in the game&#8230;so plzzzzzzzzzz btw my name on roblox is cjbjboy</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=90058#respond' onclick='return addComment.moveForm("comment-90058", "90058", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-89555">
+		<article id="comment-89555" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">truckbloxxerman</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89555"><time pubdate datetime="2012-06-07T00:36:53+00:00">June 7, 2012 at 12:36 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I would like something like Whisper Chat. In a game, you could speak and only one specific player could hear you. And I would like a &#8220;Block&#8221; feature, where if someone is being mean to you, you can block them and can&#8217;t see or hear them.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89555#respond' onclick='return addComment.moveForm("comment-89555", "89555", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-89626">
+		<article id="comment-89626" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">dachickennugget</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89626"><time pubdate datetime="2012-06-07T14:22:22+00:00">June 7, 2012 at 2:22 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i would like a somthing where u can choose what gear u take with u if it like a gear wars game, so u dont have gear what ur not gonna use like i have severel gear im not gonna use to fight with,it could be were u costomize ur character like a small gui under the stuff what shows what u wear</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89626#respond' onclick='return addComment.moveForm("comment-89626", "89626", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-89647">
+		<article id="comment-89647" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">jj7m</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89647"><time pubdate datetime="2012-06-07T16:41:26+00:00">June 7, 2012 at 4:41 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I love the &#8220;Block&#8221; feature idea! SOmetimes people are mean and cyber-bully me and the &#8220;Block&#8221; feature would take care of that for good! Please listen to this idea Admins!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89647#respond' onclick='return addComment.moveForm("comment-89647", "89647", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-89538">
+		<article id="comment-89538" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">nathan</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89538"><time pubdate datetime="2012-06-06T20:34:50+00:00">June 6, 2012 at 8:34 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>3 things 1 help hackers be banned all kinds 2  NEW ideas we need new games not classey NEW! like chair raceing was and 3 poeple who been hacked need to be heard if you been hacked like me speak up report or some thing.. my hacked accont is coolshadowblockman thats all</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89538#respond' onclick='return addComment.moveForm("comment-89538", "89538", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-89301">
+		<article id="comment-89301" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">coolalexcody1</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89301"><time pubdate datetime="2012-06-05T18:56:27+00:00">June 5, 2012 at 6:56 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I you should add a join party button so all they have to do is press let join instead of waiting for the party member to go to a level to tell him/her to let him/her join</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89301#respond' onclick='return addComment.moveForm("comment-89301", "89301", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-89203">
+		<article id="comment-89203" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">JohnDoe</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89203"><time pubdate datetime="2012-06-05T14:15:27+00:00">June 5, 2012 at 2:15 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>The guy looks like drake in the picture.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89203#respond' onclick='return addComment.moveForm("comment-89203", "89203", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-89177">
+		<article id="comment-89177" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Clubber909</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89177"><time pubdate datetime="2012-06-05T13:19:16+00:00">June 5, 2012 at 1:19 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Make hats weightless.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89177#respond' onclick='return addComment.moveForm("comment-89177", "89177", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-89468">
+		<article id="comment-89468" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Treticle</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89468"><time pubdate datetime="2012-06-06T14:22:59+00:00">June 6, 2012 at 2:22 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Yes, this ruins all the gears that Add a rising velocity to you, making them practically useless..</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89468#respond' onclick='return addComment.moveForm("comment-89468", "89468", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-89504">
+		<article id="comment-89504" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">SkorSkar</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89504"><time pubdate datetime="2012-06-06T18:12:12+00:00">June 6, 2012 at 6:12 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>UMGYES.<br />
+You are smart figure.<br />
+AND MAKE THEM ALL CANCOLLIDED AND LOCKED!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89504#respond' onclick='return addComment.moveForm("comment-89504", "89504", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-89097">
+		<article id="comment-89097" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Kirby Rider</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89097"><time pubdate datetime="2012-06-05T09:02:10+00:00">June 5, 2012 at 9:02 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>1. A Ban list for non-personal-server games. Because hackers can always slip past the scripted ban list!<br />
+2. A reason to report in-game for &#8220;What did they do?&#8221; &#8211; Hacking<br />
+3. Firewalls &#8211; When any locked part of a building non-personal-server place is changed, the server shuts down.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89097#respond' onclick='return addComment.moveForm("comment-89097", "89097", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-89073">
+		<article id="comment-89073" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">MrX4353</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89073"><time pubdate datetime="2012-06-05T06:38:10+00:00">June 5, 2012 at 6:38 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I totally want the ability to fly a space ship into another game. And then get players for a mad science experiment. [Don't worry, it's painless.]</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89073#respond' onclick='return addComment.moveForm("comment-89073", "89073", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-89025">
+		<article id="comment-89025" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">John Titor</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89025"><time pubdate datetime="2012-06-05T03:30:33+00:00">June 5, 2012 at 3:30 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>A &#8220;In Game Contact&#8221; This will be very helpful for clan wars which players can contact people at other games while their playing, I can imagine when our Fort Clan is being raided we massively need backup and i cant follow the user because of full server. So i think &#8220;In Game Contact&#8221; will help a lot. Also there should be Block person system that will not allow the person you hate to comment on your game or send you message,Friend Request and coming to your place this will prevent spamming,Exploiting,Cyber bullying and other stuff that will make roblox so worst.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89025#respond' onclick='return addComment.moveForm("comment-89025", "89025", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-89008">
+		<article id="comment-89008" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">kopboy55</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89008"><time pubdate datetime="2012-06-05T01:40:41+00:00">June 5, 2012 at 1:40 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Chicken Is good But<br />
+I think wardrobes are right and<br />
+Support for linux<br />
+NON BC players get 2 places</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89008#respond' onclick='return addComment.moveForm("comment-89008", "89008", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-89137">
+		<article id="comment-89137" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">HunterCop224</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89137"><time pubdate datetime="2012-06-05T11:20:16+00:00">June 5, 2012 at 11:20 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I agree with this NBC get 2 places idea, It&#8217;s hard to experience the benefit of multiple Places with just one place.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89137#respond' onclick='return addComment.moveForm("comment-89137", "89137", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-88966">
+		<article id="comment-88966" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">souldraboy</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-88966"><time pubdate datetime="2012-06-04T20:06:08+00:00">June 4, 2012 at 8:06 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>OK I&#8217;ve posted too many things but this might be my last one so here it is.<br />
+ When people like buy something but it sucks and they dont like it they delete it but want there money back so there should be something that says TRade back and you click it and when you click it it takes away the item and gives you back your money</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=88966#respond' onclick='return addComment.moveForm("comment-88966", "88966", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-89508">
+		<article id="comment-89508" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">billytixx</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89508"><time pubdate datetime="2012-06-06T18:21:44+00:00">June 6, 2012 at 6:21 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Good idea, I also have been think that since I waster 10k robux on lightning orb.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89508#respond' onclick='return addComment.moveForm("comment-89508", "89508", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-88931">
+		<article id="comment-88931" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ShockvoltX</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-88931"><time pubdate datetime="2012-06-04T18:27:40+00:00">June 4, 2012 at 6:27 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I believe that they need to implement Friend Requests crossing over from games into your normal Friend Request area. It would make it a lot easier if someone you made friends with disconnected from the game and you couldn&#8217;t find their name.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=88931#respond' onclick='return addComment.moveForm("comment-88931", "88931", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-88926">
+		<article id="comment-88926" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">manilakila</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-88926"><time pubdate datetime="2012-06-04T18:17:25+00:00">June 4, 2012 at 6:17 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I agree with all these new things for ROBLOX.  It&#8217;s fun to experience how ROBLOX grows and all the brand new things that can be done.  I kind of think ROBLOXian players should have a trading system in mind to give other people things they don&#8217;t want anymore, but giving a BC items to someone who isn&#8217;t wouldn&#8217;t be allowed and would take a lot of work, but I bet you guys could do it.  I also think there should be an awesome TEST DRIVE or &#8220;SEE HOW IT LOOKS!&#8221; button, so you can see what the item, that you&#8217;re interested in, looks like before you buy it.  I don&#8217;t really have anything against hackers (Kinda), but I hate how they ruin your place and bother other people in your game.  Please find a way to stop the hacking just like you stopped the old Cheat Engine from giving people free money.  Also I miss the old brick baseplate, and if I try to keep deleting each terrain block by block, that would waste my building time.  Please do something about this.  And the last thing I want to have on ROBLOX that I think would make games even more fun is to have background sounds such as waves hitting shore on a beach, windy sandstorm in a desert, or even a jungle with monkey sounds, rain, etc.  All these suggestions would make my place and other ROBLOXians&#8217; places awesome.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=88926#respond' onclick='return addComment.moveForm("comment-88926", "88926", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-89087">
+		<article id="comment-89087" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">MadEthan</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89087"><time pubdate datetime="2012-06-05T08:03:32+00:00">June 5, 2012 at 8:03 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>You do know they are already developing a trade system, right?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89087#respond' onclick='return addComment.moveForm("comment-89087", "89087", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-89122">
+		<article id="comment-89122" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Tseetoo</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89122"><time pubdate datetime="2012-06-05T10:30:54+00:00">June 5, 2012 at 10:30 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Type the following code into your command bar under ROBLOX Studio:<br />
+workspace.Terrain:Clear()</p>
+<p>This removes terrain</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89122#respond' onclick='return addComment.moveForm("comment-89122", "89122", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-88919">
+		<article id="comment-88919" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">rany100</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-88919"><time pubdate datetime="2012-06-04T18:03:03+00:00">June 4, 2012 at 6:03 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I&#8217;d really like to see an update on how a Robloxian walks on a moving brick. I hate how you always fall off even if you are just standing on it. I mean you could stand on a train in real life for peaks sake.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=88919#respond' onclick='return addComment.moveForm("comment-88919", "88919", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-89213">
+		<article id="comment-89213" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">DDFfire</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89213"><time pubdate datetime="2012-06-05T14:34:02+00:00">June 5, 2012 at 2:34 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I agree with you. I mean there&#8217;s also a issue with cars. Say like your the passenger in a car moving. For some reason it jolts a lot as if the frames were slow. And having the idea of actually walking on a train without colliding into everything is good.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=89213#respond' onclick='return addComment.moveForm("comment-89213", "89213", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-88917">
+		<article id="comment-88917" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">souldraboy</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-88917"><time pubdate datetime="2012-06-04T17:34:37+00:00">June 4, 2012 at 5:34 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>1. Their should be an anti-hack on every game. An Anti-hack is a system used to ban hackers on a server. so hackers get banned. For example<br />
+____________________________<br />
+hacker: girldontmesswithme<br />
+what did they do: hack game servers.<br />
+_____________________________________</p>
+<p>2. There should be roblox moderators. Roblox Moderators will play or check out games and if someone says something inappropriate they can ban them. put their will have to be a majority of people that are willing to be a Roblox Moderator.</p>
+<p>3. YOU can sell your gameplace for a certain amount of money to anyone that wants to buy you place.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=88917#respond' onclick='return addComment.moveForm("comment-88917", "88917", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-88912">
+		<article id="comment-88912" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">souldraboy</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-88912"><time pubdate datetime="2012-06-04T17:23:07+00:00">June 4, 2012 at 5:23 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>1. When creating a game place there should be an object or insert tool that makes objects run automatically like on Kreo battleship the alien ships move and kill automatically.  </p>
+<p>2. non-BC members should be able to sell and make their own gear.</p>
+<p>3.Their should be tutorial on roblox studio or something that teaches robloxians or other people how to make stuff for example : scripts,FPS games, statues, dialogs, and more.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=88912#respond' onclick='return addComment.moveForm("comment-88912", "88912", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-88910">
+		<article id="comment-88910" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">souldraboy</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-88910"><time pubdate datetime="2012-06-04T17:14:02+00:00">June 4, 2012 at 5:14 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>1.Non BC &#8211; members should at least get a little daily robux.</p>
+<p>2.Non- BC-members should also be able to create more than one game place like this<br />
+Free account = 2 or 5 game places<br />
+BC = 10 game places<br />
+TBC = 20 game places<br />
+OBC = 25 or 30 game places</p>
+<p>3. There should be a contest every two or three months.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=88910#respond' onclick='return addComment.moveForm("comment-88910", "88910", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-90063">
+		<article id="comment-90063" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">cjbjboy</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-90063"><time pubdate datetime="2012-06-09T15:36:15+00:00">June 9, 2012 at 3:36 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>are you trying to mess up my obc 100 places becuase i get 100 groups places and alot more<br />
+also i pay alot for y stuff so stop trying to limit it jerk!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=90063#respond' onclick='return addComment.moveForm("comment-90063", "90063", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-88904">
+		<article id="comment-88904" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">DarkBlu012</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-88904"><time pubdate datetime="2012-06-04T16:24:17+00:00">June 4, 2012 at 4:24 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Call them outfits, it&#8217;s good enough.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=88904#respond' onclick='return addComment.moveForm("comment-88904", "88904", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-88901">
+		<article id="comment-88901" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ratchetandclankfan</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-88901"><time pubdate datetime="2012-06-04T16:12:34+00:00">June 4, 2012 at 4:12 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Still no Linux support?  THIS IS MADNESS!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=88901#respond' onclick='return addComment.moveForm("comment-88901", "88901", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-88898">
+		<article id="comment-88898" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">CMpunkisstraightedge</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-88898"><time pubdate datetime="2012-06-04T15:54:15+00:00">June 4, 2012 at 3:54 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I think it would be EPIC to make an Auto-AFK button that would help people that have to be out for a minute, it could be a button on the bottom and when people need to do something off ROBLOX, they can press the button and it gives the robloxian a ForceField and withstandability from exploiters who say &#8220;kill all&#8221; because it could happen.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=88898#respond' onclick='return addComment.moveForm("comment-88898", "88898", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-88914">
+		<article id="comment-88914" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">souldraboy</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-88914"><time pubdate datetime="2012-06-04T17:24:41+00:00">June 4, 2012 at 5:24 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I agree with him because there are to many exploiters and hackers or roblox</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/05/responding-to-user-feedback-v4/?replytocom=88914#respond' onclick='return addComment.moveForm("comment-88914", "88914", "respond", "10870")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-3" id="li-comment-89511">
+		<article id="comment-89511" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">SkorSkar</span> on <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-4/#comment-89511"><time pubdate datetime="2012-06-06T18:23:06+00:00">June 6, 2012 at 6:23 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I would say that there is a AFK button at the bottom and then if you click it you are basically kicked out of the game, but when the game starts filling up with players, you have a spot cued for you. Like a reservation at a restaurant.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+		</ol>
+
+				<nav id="comment-nav-below">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/comment-page-3/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+	
+											<div id="respond">
+				<h3 id="reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="/2012/05/responding-to-user-feedback-v4/#respond" style="display:none;">Cancel reply</a></small></h3>
+									<form action="http://blog.roblox.com/wp-comments-post.php" method="post" id="commentform">
+																										<p class="comment-form-author"><label for="author">Name</label> <input id="author" name="author" type="text" value="" size="30" /></p>
+
+
+
+
+<div class="captchaSizeDivLarge"><img id="si_image_com" class="si-captcha" src="http://blog.roblox.com/wp-content/plugins/si-captcha-for-wordpress/captcha/securimage_show.php?si_form_id=com&amp;prefix=0JvdmuoT08F9Ty4z" width="175" height="60" alt="CAPTCHA Image" title="CAPTCHA Image" />
+    <input id="si_code_com" name="si_code_com" type="hidden"  value="0JvdmuoT08F9Ty4z" />
+    <div id="si_refresh_com">
+<a href="#" rel="nofollow" title="Refresh Image" onclick="si_captcha_refresh('si_image_com','com','/wp-content/plugins/si-captcha-for-wordpress/captcha','http://blog.roblox.com/wp-content/plugins/si-captcha-for-wordpress/captcha/securimage_show.php?si_form_id=com&amp;prefix='); return false;">
+      <img class="captchaImgRefresh" src="http://blog.roblox.com/wp-content/plugins/si-captcha-for-wordpress/captcha/images/refresh.png" width="22" height="20" alt="Refresh Image" onclick="this.blur();" /></a>
+  </div>
+  </div>
+<br />
+<p><input id="captcha_code" name="captcha_code" type="text" size="6"  />
+<label id="captcha_code_label" for="captcha_code" >*Type the code. Lower-case letters are OK.</label><span class="required"></span>
+</p>												<p class="comment-form-comment"><label for="comment">Comment</label><textarea id="comment" name="comment" cols="45" rows="8" aria-required="true"></textarea></p>						<p class="form-allowed-tags">You may use these <abbr title="HyperText Markup Language">HTML</abbr> tags and attributes:  <code>&lt;a href=&quot;&quot; title=&quot;&quot;&gt; &lt;abbr title=&quot;&quot;&gt; &lt;acronym title=&quot;&quot;&gt; &lt;b&gt; &lt;blockquote cite=&quot;&quot;&gt; &lt;cite&gt; &lt;code&gt; &lt;del datetime=&quot;&quot;&gt; &lt;em&gt; &lt;i&gt; &lt;q cite=&quot;&quot;&gt; &lt;strike&gt; &lt;strong&gt; </code></p>						<p class="form-submit">
+							<input name="submit" type="submit" id="submit" value="Post Comment" />
+							<input type='hidden' name='comment_post_ID' value='10870' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+						</p>
+											</form>
+							</div><!-- #respond -->
+			<script type="text/javascript">
+    jQuery(document).ready(function() {
+        jQuery('#commentform').submit(function() {
+            _gaq.push(
+                ['_setAccount','UA-486632-6'],
+                ['_trackEvent','comment','submit']
+            );
+        });
+    });    
+</script>
+			
+
+</div><!-- #comments -->
+
+				
+			</div><!-- #content -->
+		</div><!-- #primary -->
+		<div id="secondary" class="widget-area" role="complementary">
+			<aside id="search-3" class="widget widget_search"><div class="aside widget_search"><h3 class="widget-title">Search</h3>	<form method="get" id="searchform" action="http://blog.roblox.com/">
+		<label for="s" class="assistive-text">Search</label>
+		<input type="text" class="field" name="s" id="s" placeholder="Search" />
+		<input type="submit" class="submit" name="submit" id="searchsubmit" value="Search" />
+	</form>
+</div></aside><aside id="text-11" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><a href="http://blog.roblox.com/roblox-conference-2012/" > <img src="http://blog.roblox.com/wp-content/uploads/2012/05/sidebar.png" alt="RGC 2012" /></a></div>
+		</div></aside><div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					<aside id="roblox_tweets" class="widget widget_text">
+	<div class="aside widget_text">	<h3 class="widget-title"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/icon-twitter.png"> Twitter</h3>
+			<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet"><p>RT @<a href="https://twitter.com/mmofallout">mmofallout</a>: MMO Fallout is rebooting @<a href="https://twitter.com/ROBLOX">ROBLOX</a> galleries. Head over to <a href="http://t.co/i5Un1HFW" title="http://mmofallout.com/events">mmofallout.com/events</a> to submit your favorite creations.		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" lang="fr"><p>Already a lot of great water content. RT @<a href="https://twitter.com/um3k_">um3k_</a>: @<a href="https://twitter.com/ROBLOX">ROBLOX</a> BattleBoats! <a href="http://t.co/4UrfCCpf" title="http://www.roblox.com/BattleBoats-place?id=465645">roblox.com/BattleBoats-pl…</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=massively"><img src="https://si0.twimg.com/profile_images/1115473487/m_tv_logo_normal.jpg" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=massively">massively</a>
+ <blockquote class="twitter-tweet"><p>Roblox CEO David Baszucki talks blocks, building, and learning through play: <a href="http://t.co/4pGL1ycQ" title="http://ow.ly/bfsEb">ow.ly/bfsEb</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet"><p>@<a href="https://twitter.com/ROBLOX">ROBLOX</a> and @<a href="https://twitter.com/stickmasterluke">stickmasterluke</a> are mentioned in a Wall Street Journal Professional article about young tech talent: <a href="http://t.co/1Xdj2hyo" title="http://ow.ly/bg41X">ow.ly/bg41X</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet"><p>Watch this video review of Lumber Tycoon, a ROBLOX game where the most efficient, business-savvy lumberjack wins. <a href="http://t.co/DitQZQBu" title="http://ow.ly/bekam">ow.ly/bekam</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+</div></aside>
+<aside id="advancedrecentposts-2" class="widget widget_advancedrecentposts"><div class="aside widget_advancedrecentposts"><h3 class="widget-title"><a href="http://blog.roblox.com/blog/">Recent Articles</a></h3><ul class="advanced-recent-posts"><li><span class="date"></span> <a href="http://blog.roblox.com/2012/06/weekly-roblox-roundup-june-10-2012/" title="Weekly ROBLOX Roundup: June 10, 2012" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/weekly_roundup.jpg" title="Weekly ROBLOX Roundup: June 10, 2012" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/06/weekly-roblox-roundup-june-10-2012/" title="Weekly ROBLOX Roundup: June 10, 2012" >Weekly ROBLOX Roundup: June 10, 2012</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/06/roblox-hosting-a-hackathon-at-game-conference-2012/" title="ROBLOX Hosting a Hackathon at Game Conference 2012" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/06/RGC-2012-Hackathon-Logo.jpg" title="ROBLOX Hosting a Hackathon at Game Conference 2012" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/06/roblox-hosting-a-hackathon-at-game-conference-2012/" title="ROBLOX Hosting a Hackathon at Game Conference 2012" >ROBLOX Hosting a Hackathon at Game Conference 2012</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/06/testing-the-accuracy-of-roblox-physics-with-potato-cannons/" title="Testing the Accuracy of ROBLOX Physics with Potato Cannons" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/06/Potato-Cannon-Screenshot.png" title="Testing the Accuracy of ROBLOX Physics with Potato Cannons" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/06/testing-the-accuracy-of-roblox-physics-with-potato-cannons/" title="Testing the Accuracy of ROBLOX Physics with Potato Cannons" >Testing the Accuracy of ROBLOX Physics with Potato Cannons</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/06/the-water-is-running-in-roblox/" title="The Water Is Running in ROBLOX" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/05/Pirate-Ship.jpg" title="The Water Is Running in ROBLOX" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/06/the-water-is-running-in-roblox/" title="The Water Is Running in ROBLOX" >The Water Is Running in ROBLOX</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/06/roblox-studio-2-0-beta-out-now/" title="ROBLOX Studio 2.0 Beta Out Now" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-1024x392.jpg" title="ROBLOX Studio 2.0 Beta Out Now" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/06/roblox-studio-2-0-beta-out-now/" title="ROBLOX Studio 2.0 Beta Out Now" >ROBLOX Studio 2.0 Beta Out Now</a></li></ul></div></aside><aside id="text-5" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><h2> <a href="http://blog.roblox.com/blog-mailing-list-signup-form/" >Sign Up for Blog Updates</a> </h2></div>
+		</div></aside><aside id="categories-3" class="widget widget_categories"><div class="aside widget_categories"><h3 class="widget-title">Categories</h3>		<ul>
+	<li class="cat-item cat-item-28"><a href="http://blog.roblox.com/category/announcements/" title="View all posts filed under Announcements">Announcements</a>
+</li>
+	<li class="cat-item cat-item-2"><a href="http://blog.roblox.com/category/news/tales-from-the-pixel-mines/" title="Discussion of technical issues related to the development of Roblox">Bits and Bytes</a>
+</li>
+	<li class="cat-item cat-item-8"><a href="http://blog.roblox.com/category/news/contests/" title="Announcements, updates, and results of official ROBLOX contests.">Contests</a>
+</li>
+	<li class="cat-item cat-item-5"><a href="http://blog.roblox.com/category/news/deep-alpha/" title="Discussion of features so new they haven&#039;t even made it to alpha status">Deep Alpha</a>
+</li>
+	<li class="cat-item cat-item-3"><a href="http://blog.roblox.com/category/news/design-docs/" title="Discussion relating to Roblox design decisions">Design Docs</a>
+</li>
+	<li class="cat-item cat-item-35"><a href="http://blog.roblox.com/category/education/" title="View all posts filed under Education">Education</a>
+</li>
+	<li class="cat-item cat-item-36"><a href="http://blog.roblox.com/category/gaming/" title="View all posts filed under Gaming">Gaming</a>
+</li>
+	<li class="cat-item cat-item-1"><a href="http://blog.roblox.com/category/news/" title="General Roblox news">News</a>
+</li>
+	<li class="cat-item cat-item-4"><a href="http://blog.roblox.com/category/news/release-notes/" title="Find out what is new in the current release of Roblox">Release Notes</a>
+</li>
+	<li class="cat-item cat-item-6"><a href="http://blog.roblox.com/category/news/reports-from-robloxia/" title="Articles about our players and staff members.">Reports From Robloxia</a>
+</li>
+	<li class="cat-item cat-item-33"><a href="http://blog.roblox.com/category/news/reviews/" title="View all posts filed under Reviews">Reviews</a>
+</li>
+	<li class="cat-item cat-item-34"><a href="http://blog.roblox.com/category/tech/" title="View all posts filed under Tech">Tech</a>
+</li>
+	<li class="cat-item cat-item-14"><a href="http://blog.roblox.com/category/news/tutorials/" title="Videos and articles about how to do almost everything on ROBLOX.">Tutorials</a>
+</li>
+	<li class="cat-item cat-item-21"><a href="http://blog.roblox.com/category/uncategorized/" title="View all posts filed under Uncategorized">Uncategorized</a>
+</li>
+		</ul>
+</div></aside><aside id="linkcat-9" class="widget widget_links"><div class="aside widget_links"><h3 class="widget-title">ROBLOX</h3>
+	<ul class='xoxo blogroll'>
+<li><a href="http://wiki.roblox.com" title="Articles for Lua scripting and building in ROBLOX Studio." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com']);">Building/Scripting Wiki</a></li>
+<li><a href="http://www.facebook.com/roblox" rel="me" title="ROBLOX Facebook Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.facebook.com/roblox']);">Facebook</a></li>
+<li><a href="http://www.roblox.com/Parents.aspx" rel="me" title="The Parent&#8217;s section of the ROBLOX website." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.roblox.com/Parents.aspx']);">Parents</a></li>
+<li><a href="http://wiki.roblox.com/index.php/Change_Log" rel="me" title="A list of changes in each update of ROBLOX." target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com/index.php/Change_Log']);">Product Change Log</a></li>
+<li><a href="http://blog.roblox.com/?feed=rss" rel="me" title="RSS feed of this blog.">RSS Feed</a></li>
+<li><a href="http://www.twitter.com/roblox" rel="me" title="ROBLOX Twitter Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.twitter.com/roblox']);">Twitter</a></li>
+<li><a href="http://community.roblox.com/wallpapers" title="ROBLOX wallpapers for your computer desktop." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://community.roblox.com/wallpapers']);">Wallpapers</a></li>
+<li><a href="http://www.youtube.com/roblox" rel="me" title="ROBLOX YouTube Channel" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.youtube.com/roblox']);">YouTube</a></li>
+
+	</ul>
+</div></aside>
+<aside id="archives-3" class="widget widget_archive"><div class="aside widget_archive"><h3 class="widget-title">Archives</h3>		<select name="archive-dropdown" onchange='document.location.href=this.options[this.selectedIndex].value;'> <option value="">Select Month</option> 	<option value='http://blog.roblox.com/2012/06/'> June 2012 </option>
+	<option value='http://blog.roblox.com/2012/05/'> May 2012 </option>
+	<option value='http://blog.roblox.com/2012/04/'> April 2012 </option>
+	<option value='http://blog.roblox.com/2012/03/'> March 2012 </option>
+	<option value='http://blog.roblox.com/2012/02/'> February 2012 </option>
+	<option value='http://blog.roblox.com/2012/01/'> January 2012 </option>
+	<option value='http://blog.roblox.com/2011/12/'> December 2011 </option>
+	<option value='http://blog.roblox.com/2011/11/'> November 2011 </option>
+	<option value='http://blog.roblox.com/2011/10/'> October 2011 </option>
+	<option value='http://blog.roblox.com/2011/09/'> September 2011 </option>
+	<option value='http://blog.roblox.com/2011/08/'> August 2011 </option>
+	<option value='http://blog.roblox.com/2011/07/'> July 2011 </option>
+	<option value='http://blog.roblox.com/2011/06/'> June 2011 </option>
+	<option value='http://blog.roblox.com/2011/05/'> May 2011 </option>
+	<option value='http://blog.roblox.com/2011/04/'> April 2011 </option>
+	<option value='http://blog.roblox.com/2011/03/'> March 2011 </option>
+	<option value='http://blog.roblox.com/2011/02/'> February 2011 </option>
+	<option value='http://blog.roblox.com/2011/01/'> January 2011 </option>
+	<option value='http://blog.roblox.com/2010/12/'> December 2010 </option>
+	<option value='http://blog.roblox.com/2010/11/'> November 2010 </option>
+	<option value='http://blog.roblox.com/2010/10/'> October 2010 </option>
+	<option value='http://blog.roblox.com/2010/09/'> September 2010 </option>
+	<option value='http://blog.roblox.com/2010/08/'> August 2010 </option>
+	<option value='http://blog.roblox.com/2010/07/'> July 2010 </option>
+	<option value='http://blog.roblox.com/2010/06/'> June 2010 </option>
+	<option value='http://blog.roblox.com/2010/05/'> May 2010 </option>
+	<option value='http://blog.roblox.com/2010/04/'> April 2010 </option>
+	<option value='http://blog.roblox.com/2010/03/'> March 2010 </option>
+	<option value='http://blog.roblox.com/2010/02/'> February 2010 </option>
+	<option value='http://blog.roblox.com/2010/01/'> January 2010 </option>
+	<option value='http://blog.roblox.com/2009/12/'> December 2009 </option>
+	<option value='http://blog.roblox.com/2009/11/'> November 2009 </option>
+	<option value='http://blog.roblox.com/2009/10/'> October 2009 </option>
+	<option value='http://blog.roblox.com/2009/09/'> September 2009 </option>
+	<option value='http://blog.roblox.com/2009/08/'> August 2009 </option>
+	<option value='http://blog.roblox.com/2009/07/'> July 2009 </option>
+	<option value='http://blog.roblox.com/2009/06/'> June 2009 </option>
+	<option value='http://blog.roblox.com/2009/05/'> May 2009 </option>
+	<option value='http://blog.roblox.com/2009/04/'> April 2009 </option>
+	<option value='http://blog.roblox.com/2009/03/'> March 2009 </option>
+	<option value='http://blog.roblox.com/2009/02/'> February 2009 </option>
+	<option value='http://blog.roblox.com/2009/01/'> January 2009 </option>
+	<option value='http://blog.roblox.com/2008/12/'> December 2008 </option>
+	<option value='http://blog.roblox.com/2008/11/'> November 2008 </option>
+	<option value='http://blog.roblox.com/2008/10/'> October 2008 </option>
+	<option value='http://blog.roblox.com/2008/09/'> September 2008 </option>
+	<option value='http://blog.roblox.com/2008/08/'> August 2008 </option>
+	<option value='http://blog.roblox.com/2008/07/'> July 2008 </option>
+	<option value='http://blog.roblox.com/2008/06/'> June 2008 </option>
+	<option value='http://blog.roblox.com/2008/05/'> May 2008 </option>
+	<option value='http://blog.roblox.com/2008/04/'> April 2008 </option>
+	<option value='http://blog.roblox.com/2008/03/'> March 2008 </option>
+	<option value='http://blog.roblox.com/2008/02/'> February 2008 </option>
+	<option value='http://blog.roblox.com/2008/01/'> January 2008 </option>
+	<option value='http://blog.roblox.com/2007/12/'> December 2007 </option>
+	<option value='http://blog.roblox.com/2007/11/'> November 2007 </option>
+	<option value='http://blog.roblox.com/2007/10/'> October 2007 </option>
+	<option value='http://blog.roblox.com/2007/09/'> September 2007 </option>
+	<option value='http://blog.roblox.com/2007/08/'> August 2007 </option>
+	<option value='http://blog.roblox.com/2007/07/'> July 2007 </option>
+	<option value='http://blog.roblox.com/2007/06/'> June 2007 </option>
+	<option value='http://blog.roblox.com/2007/05/'> May 2007 </option>
+	<option value='http://blog.roblox.com/2007/04/'> April 2007 </option>
+	<option value='http://blog.roblox.com/2007/03/'> March 2007 </option>
+	<option value='http://blog.roblox.com/2007/02/'> February 2007 </option>
+	<option value='http://blog.roblox.com/2007/01/'> January 2007 </option>
+	<option value='http://blog.roblox.com/2006/12/'> December 2006 </option>
+ </select>
+</div></aside>		</div><!-- #secondary .widget-area -->
+		<div class="clearBreak"></div>
+	</div><!-- #main -->
+	<div class="clearBreak"></div>
+</div><!-- #page -->
+	<footer id="colophon" role="contentinfo">
+		<div id="bottomFooter">
+			<div class="inner">
+				
+				
+<div id="supplementary" class="two">
+		<div id="first" class="widget-area" role="complementary">
+		<aside id="text-8" class="widget widget_text">			<div class="textwidget"><p class="logo">
+    	<a href="http://roblox.com">
+      	<span style="font-weight:900;">ROBLOX</span>
+        <span style="font-family:Arial, Helvetica, sans-serif">.com</span>
+      </a>
+    </p></div>
+		</aside>	</div><!-- #first .widget-area -->
+	
+		<div id="second" class="widget-area" role="complementary">
+		<aside id="nav_menu-3" class="widget widget_nav_menu"><div class="menu-main-footer-container"><ul id="menu-main-footer" class="menu"><li id="menu-item-6513" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6513"><a href="http://blog.roblox.com" >Blog Home</a></li>
+<li id="menu-item-8138" class="copyright menu-item menu-item-type-custom menu-item-object-custom menu-item-8138"><a href="#">©2012 ROBLOX Corporation</a></li>
+</ul></div></aside>	</div><!-- #second .widget-area -->
+	
+	</div><!-- #supplementary -->	
+				<div id="site-generator">
+										
+				</div>
+			</div>
+		</div>
+	</footer><!-- #colophon -->
+
+
+<!-- Lightbox Plus v2.3 - 2011.08.11 - Message: 0-->
+<script type="text/javascript">
+jQuery(document).ready(function($){
+  $("a[rel*=lightbox]").colorbox({opacity:0.8});
+});
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/si-captcha-for-wordpress/captcha/si_captcha.js?ver=1.0'></script>
+<script type="text/javascript">
+//<![CDATA[
+var si_captcha_styles = "\
+<!-- begin SI CAPTCHA Anti-Spam - comment form style -->\
+<style type='text/css'>\
+div#captchaImgDiv { display:block; }\
+.captchaSizeDivSmall { width:175px; height:45px; padding-top:10px; }\
+.captchaSizeDivLarge { width:250px; height:60px; padding-top:10px; }\
+img#si_image_com,#si_image_reg,#si_image_log,#si_image_side_login { border-style:none; margin:0; padding-right:5px; float:left; }\
+.captchaImgRefresh { border-style:none; margin:0; vertical-align:bottom; }\
+div#captchaInputDiv { display:block; padding-top:15px; padding-bottom:5px; }\
+label#captcha_code_label { margin:0; }\
+input#captcha_code { width:65px; }\
+</style>\
+<!-- end SI CAPTCHA Anti-Spam - comment form style -->\
+";
+jQuery(document).ready(function($) {
+$('head').append(si_captcha_styles);
+});
+//]]>
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/lightbox-plus/js/jquery.colorbox-min.js?ver=1.3.17.2'></script>
+<!--stats_footer_test--><script src="http://stats.wordpress.com/e-201223.js" type="text/javascript"></script>
+<script type="text/javascript">
+st_go({blog:'11460318',v:'ext',post:'10870'});
+var load_cmc = function(){linktracker_init(11460318,10870,2);};
+if ( typeof addLoadEvent != 'undefined' ) addLoadEvent(load_cmc);
+else load_cmc();
+</script>
+
+</body>
+</html>

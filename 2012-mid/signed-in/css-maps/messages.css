@@ -1,0 +1,32 @@
+#InboxContainer {margin-top:10px;}
+#InboxContainer #InboxPane {float:left;position:relative;top:-2px;width:700px;}
+.InboxDateField {text-align:right;}
+#InboxContainer h2 {font-family:Verdana,Sans-Serif;font-size:2.5em;font-weight:normal;letter-spacing:.5em;line-height:1em;margin:0 0 10px 0;padding:0;}
+#InboxContainer .Ads_WideSkyscraper {float:right;text-align:right;width:160px;}
+#InboxContainer #Inbox {border:solid 1px #000;}
+#InboxContainer .Buttons {margin:10px 0;text-align:center;}
+#InboxContainer .InboxHeader {background:url(/images/topNav_black.png);border:none;color:#fff;font:1.2em/normal Verdana,sans-serif;font-weight:lighter;letter-spacing:.15em;text-align:center;}
+#InboxContainer .InboxRow {cursor:pointer;font:normal 1em/normal Verdana,sans-serif;}
+#InboxContainer .InboxRow_Unread {cursor:pointer;font:bold 1em/normal Verdana,sans-serif;}
+#InboxContainer .InboxRow:hover,#InboxContainer .InboxRow_Unread:hover,#InboxContainer .SystemAlertMessage:hover,#InboxContainer .SystemAlertMessage_Unread:hover {background-color:#6e99c9;color:#fff;}
+#InboxContainer .InboxHeader a,#InboxContainer .InboxPager a,#InboxContainer .InboxRow:hover a,#InboxContainer .InboxRow_Unread:hover a,#InboxContainer .SystemAlertMessage:hover a,#InboxContainer .SystemAlertMessage_Unread:hover a {color:#fff;}
+#InboxContainer .InboxPager {background-color:#999;font:bold 1.2em/normal Verdana,sans-serif;letter-spacing:.15em;text-align:center;}
+#InboxContainer .SystemAlertMessage,#InboxContainer .SystemAlertMessage_Unread {cursor:pointer;font:normal 1em/normal Verdana,sans-serif;color:#F00;}
+#InboxContainer .SystemAlertMessage a,#InboxContainer .SystemAlertMessage_Unread a {color:#F00;}
+#InboxContainer .SystemAlertMessage_Unread {font:bold 1em/normal Verdana,sans-serif;}
+.MessageContainer #MessagePane {float:left;margin:0 0 0 60px;width:650px;}
+.MessageContainer #MessagePane .Buttons {width:622px;}
+.MessageContainer #MessagePane .Buttons .Button {margin:10px 0 0 10px;display:inline-block;}
+.MessageContainer .MessageReaderContainer {border:solid 1px #000;padding:10px;width:95%;}
+.MessageReaderContainer #Message {text-align:left;}
+#MessageEditorContainer {border:solid 1px #000;padding:10px;width:95%;}
+.MessageEditor {text-align:left;}
+.MessageEditor #From {text-align:left;width:39%;}
+.MessageEditor #To {margin:5px 0 0 0;text-align:left;width:39%;}
+.MessageEditor .CannedResponsesPanel {background-color:#eee;border:solid 1px #000;margin:30px 0;width:200px;}
+.MessageEditor .CannedResponsesPanel h4 {background-color:#ccc;border-bottom:solid 1px #000;font-size:1.3em;margin:0;text-align:center;display:block;}
+.MessageEditor #CannedResponses {margin:0;padding:5px 0;width:200px;}
+.MessageEditor .CannedResponse {margin:0;padding:7px 5px;text-align:center;width:190px;}
+.MessageEditor #CannedResponses .Button {padding:3px 5px;}
+.MessageEditor .Body {text-align:left;vertical-align:top;}
+.MessageReaderContainer #Message {float:left;text-align:left;}

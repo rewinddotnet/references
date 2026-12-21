@@ -1,0 +1,48 @@
+div.ParentsLearningContent div.StandardBoxLightHeader a {color:White!important;cursor:pointer;}
+.ParentsLearningContent {font-size:14px;}
+.ParentsLearningContent .ParentsLearningHeader {text-decoration:none;}
+.ParentsLearningContent .StandardBoxLightHeader {margin:10px 0;}
+.LoginParentAccount {text-align:left;}
+.ParentsControlPanel,.ParentsControlPanel input {font-size:14px;}
+.ParentsControlPanelTable table {border-collapse:collapse;border-spacing:0;}
+.ParentsControlPanelTable table td,.ParentsControlPanelTable table th {border:1px solid #EEE;padding:5px;}
+.ParentsControlPanelTable table tr:first-child td,.ParentsControlPanelTable table tr:first-child th {border-top:0;}
+.ParentsControlPanelTable table tr:last-child td {border-bottom:0;}
+.ParentsControlPanelTable table tr td:first-child,.ParentsControlPanelTable table tr th:first-child {border-left:0;}
+.ParentsControlPanelTable table tr td:last-child,.ParentsControlPanelTable table tr th:last-child {border-right:0;}
+.ParentCenterAlignedTable table {margin:0 auto;}
+div.ParentsSpacing a {font-weight:bold;margin:0 10px;}
+#MyAccountBalanceContainer {font-family:Verdana,Helvetica,Sans-Serif;}
+#MyAccountBalanceContainer h2 {font-family:Verdana,Helvetica,Sans-Serif;font-size:2.5em;font-weight:normal;letter-spacing:.4em;line-height:1em;margin:10px 0 0 -2px;padding:0;}
+#MyAccountBalanceContainer h3 {background-color:#ccc;border-bottom:solid 1px #000;font-family:Verdana,Helvetica,Sans-Serif;font-size:1.7em;font-weight:normal;letter-spacing:.1em;line-height:1em;margin:0;padding:5px;text-align:center;}
+#MyAccountBalanceContainer h4 {font-family:Verdana,Sans-Serif;font-size:13px;font-weight:bold;margin:5px 0;padding:5px 5px 5px 15px;color:#900;}
+#MyAccountBalanceContainer #AboutRobux {border-bottom:solid 1px #000;border-left:solid 1px #000;border-right:solid 1px #000;float:right;margin-top:20px;width:275px;}
+#MyAccountBalanceContainer #AboutRobux h3 {border-top:solid 1px #000;}
+#MyAccountBalanceContainer #AboutRobux p {margin:0;padding:10px 15px;}
+#MyAccountBalanceContainer #Earnings {border:solid 1px #000;margin-top:20px;padding-bottom:10px;width:600px;}
+#MyAccountBalanceContainer .Earnings_Period {margin-bottom:20px;}
+#MyAccountBalanceContainer .Earnings_LoginAward,#MyAccountBalanceContainer .Earnings_PlaceTrafficAward,#MyAccountBalanceContainer .Earnings_Ambassador {padding:0 0 0 50px;height:16px;background-color:#eee;}
+#MyAccountBalanceContainer .Earnings_SaleOfGoods,#MyAccountBalanceContainer .Earnings_PeriodTotal,#MyAccountBalanceContainer .Earnings_LoginAwardBC,#MyAccountBalanceContainer .Earnings_Currency {padding:0 0 0 50px;height:16px;}
+#MyAccountBalanceContainer .Earnings_LoginAward .Label,#MyAccountBalanceContainer .Earnings_LoginAwardBC .Label,#MyAccountBalanceContainer .Earnings_PlaceTrafficAward .Label,#MyAccountBalanceContainer .Earnings_SaleOfGoods .Label,#MyAccountBalanceContainer .Earnings_Ambassador .Label,#MyAccountBalanceContainer .Earnings_Currency .Label {float:left;width:380px;}
+#MyAccountBalanceContainer .Earnings_PeriodTotal .Label {float:left;padding-right:10px;text-align:right;width:370px;}
+#MyAccountBalanceContainer .Earnings_PeriodTotal .Field {color:Blue;font-weight:bold;}
+#MyAccountBalanceContainer .Field {float:right;width:75px;}
+#MyAccountBalanceContainer .Zebra {background-color:#eee;}
+.adminStyle .parents_main {width:200px;margin:0 25px 40px 0;}
+.adminStyle .parents_main img {margin:0 auto 10px auto;}
+#RobloxForParents {text-align:left;border-left:1px solid #CCC;}
+.AgeOptions #ParentAccount {margin:0;padding:0 0 0 40px;width:400px;text-align:center;}
+#ParentsContainer #BreadcrumbsContainer {margin-bottom:20px;}
+#ParentsContainer h2 {font-family:Verdana,Sans-Serif;font-size:2.5em;font-weight:normal;line-height:1em;margin:0 0 20px 0;}
+#ParentsContainer #LeftColumn {float:left;padding:0 15px 0 0;width:400px;}
+#ParentsContainer #RightColumn {float:right;padding:0 0 0 15px;width:400px;}
+#ParentsContainer .ParentsSection {background-color:#fff;border:solid 1px #ccc;height:120px;margin-bottom:20px;padding:15px 15px;width:370px;}
+#ParentsContainer h3,dt {color:Blue;font-family:Verdana,Sans-Serif;font-size:1.3em;font-weight:normal;letter-spacing:.1em;line-height:1em;}
+#ParentsContainer .SectionIcon {float:left;margin-right:20px;}
+#ParentsContainer .PageImage {float:right;}
+#EditProfileContainer #AgeGroup,#EditProfileContainer #ChatMode,#EditProfileContainer #PrivacyMode,#EditProfileContainer #ResetPassword,#EditProfileContainer #Blurb {margin:0 auto;width:60%;}
+#ParentsCorner {margin-right:0;width:300px;height:220px;_height:240px;}
+#ParentsCorner #Inside {padding:10px;}
+#AccountSettingsForm {font-size:11px;line-height:18px;}
+#AccountSettingsForm fieldset {border:1px solid #ddd;padding:5px 5px 5px 5px;}
+.transparentBkg {background-color:Transparent;}

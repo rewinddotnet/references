@@ -1,0 +1,140 @@
+.separateSignUpFromLoginWithBorder {margin-top:10px;border-top:1px solid #bdbdbd;}
+#MyAccountBalanceContainer {font-family:Verdana,Helvetica,Sans-Serif;}
+#MyAccountBalanceContainer h2 {font-family:Verdana,Helvetica,Sans-Serif;font-size:2.5em;font-weight:normal;letter-spacing:.4em;line-height:1em;margin:10px 0 0 -2px;padding:0;}
+#MyAccountBalanceContainer h3 {background-color:#ccc;border-bottom:solid 1px #000;font-family:Verdana,Helvetica,Sans-Serif;font-size:1.7em;font-weight:normal;letter-spacing:.1em;line-height:1em;margin:0;padding:5px;text-align:center;}
+#MyAccountBalanceContainer h4 {font-family:Verdana,Sans-Serif;font-size:13px;font-weight:bold;margin:5px 0;padding:5px 5px 5px 15px;color:#900;}
+#MyAccountBalanceContainer #AboutRobux {border-bottom:solid 1px #000;border-left:solid 1px #000;border-right:solid 1px #000;float:right;margin-top:20px;width:275px;}
+#MyAccountBalanceContainer #AboutRobux h3 {border-top:solid 1px #000;}
+#MyAccountBalanceContainer #AboutRobux p {margin:0;padding:10px 15px;}
+#MyAccountBalanceContainer #Earnings {border:solid 1px #000;margin-top:20px;padding-bottom:10px;width:600px;}
+#MyAccountBalanceContainer .Earnings_Period {margin-bottom:20px;}
+#MyAccountBalanceContainer .Earnings_LoginAward,#MyAccountBalanceContainer .Earnings_PlaceTrafficAward,#MyAccountBalanceContainer .Earnings_Ambassador {padding:0 0 0 50px;height:16px;background-color:#eee;}
+#MyAccountBalanceContainer .Earnings_SaleOfGoods,#MyAccountBalanceContainer .Earnings_PeriodTotal,#MyAccountBalanceContainer .Earnings_LoginAwardBC,#MyAccountBalanceContainer .Earnings_Currency {padding:0 0 0 50px;height:16px;}
+#MyAccountBalanceContainer .Earnings_LoginAward .Label,#MyAccountBalanceContainer .Earnings_LoginAwardBC .Label,#MyAccountBalanceContainer .Earnings_PlaceTrafficAward .Label,#MyAccountBalanceContainer .Earnings_SaleOfGoods .Label,#MyAccountBalanceContainer .Earnings_Ambassador .Label,#MyAccountBalanceContainer .Earnings_Currency .Label {float:left;width:380px;}
+#MyAccountBalanceContainer .Earnings_PeriodTotal .Label {float:left;padding-right:10px;text-align:right;width:370px;}
+#MyAccountBalanceContainer .Earnings_PeriodTotal .Field {color:Blue;font-weight:bold;}
+#MyAccountBalanceContainer .Field {float:right;width:75px;}
+#MyAccountBalanceContainer .Zebra {background-color:#eee;}
+#ExtraText {margin-top:16px;font:11px Arial;color:#666;}
+.GameContainerInner .Summary {width:349px;height:169px;position:absolute;top:590px;left:322px;background-color:white;}
+#CuratedGames .NavArrow {position:absolute;width:32px;height:32px;background-color:#099;top:200px;color:#EEE;font:bold 28px Arial;border-radius:12px;cursor:pointer;z-index:10;}
+#CuratedGames #NavArrowRight {right:20px;}
+#CuratedGames #NavArrowLeft {left:20px;}
+#CuratedGames .NavButton,#CuratedGames .NavButtonSelected {background-repeat:none;display:inline-block;*display:inline;width:31px;height:30px;background-image:url(/images/Games/CuratedGames/navButton-off.jpg);margin:5px;cursor:pointer;}
+#CuratedGames .NavButtonSelected {background-image:url(/images/Games/CuratedGames/navButton-on.jpg);}
+#CuratedGames #NavButtonsOuter {position:absolute;top:510px;z-index:10;left:50%;}
+#CuratedGames #NavButtonsInner {margin:0 auto;width:400px;position:relative;text-align:center;right:50%;}
+.GameContainerInner .CuratedPlayButton {background-image:url(/images/Games/CuratedGames/CuratedGames-playBtn.png);position:absolute;top:220px;right:20px;width:326px;height:82px;}
+.GameContainerInner .CuratedPlayButton:hover {background-position:0 -82px;cursor:pointer;}
+#TradeCurrencyContainer {margin-top:10px;}
+#TradeCurrencyContainer .TradeBox {width:100px;}
+#TradeCurrencyContainer h2 {font-size:2.5em;font-weight:normal;line-height:1em;margin:0 0 15px 0;padding:0;text-align:center;}
+#TradeCurrencyContainer .LeftColumn {float:left;width:230px;}
+#TradeCurrencyContainer .CenterColumn {float:left;width:410px;}
+#TradeCurrencyContainer .RightColumn {float:left;width:230px;}
+#TradeCurrencyContainer h4 {border-bottom:solid 1px #000;font-size:1em;font-weight:bold;margin:0;padding:5px;text-align:center;display:block;}
+#TradeCurrencyContainer .AccordionHeader {background-color:#ccc;border:solid 1px #000;cursor:pointer;font-size:1em;font-weight:bold;letter-spacing:.1em;margin:1px 0;padding:1px 1em;text-align:center;}
+#TradeCurrencyContainer .AccordionHeader:hover {background-color:#6e99c9;color:#fff;}
+#CurrencyOffersPane {float:right;}
+.CurrencyQuote,.CurrencyTrade,.CurrencyOffers,.CurrencyBids,.TradingDashboard {width:350px;}
+.CurrencyQuote,.CurrencyTrade,.CurrencyOffers,.CurrencyBids,.OpenBids,.OpenOffers,.TradeHistory {border:solid 1px #000;padding:0;}
+.CurrencyQuote,.CurrencyTrade,.TradingDashboard,.OpenBids,.OpenOffers,.TradeHistory,.TradingDashboard .FooterPager {margin:0 auto;}
+.CurrencyTrade,.TradingDashboard {margin-top:20px;}
+.CurrencyTradeDetails {padding:5px;}
+.CurrencyTradeDetail,.TradingDashboard .FooterPager {padding-top:5px;text-align:center;}
+.CurrencyOffers,.CurrencyBids {width:200px;}
+.CurrencyOffer,.AlternatingCurrencyOffer,.CurrencyBid,.AlternatingCurrencyBid {padding:5px;text-align:center;}
+.CurrencyQuote .TableHeader,.CurrencyOffers .TableHeader,.CurrencyBids .TableHeader {font-weight:bold;}
+.CurrencyQuote .TableRow,.CurrencyOffers .TableRow,.CurrencyBids .TableRow {border-top:solid 1px #000;}
+.CurrencyQuote .Pair,.CurrencyQuote .Rate,.CurrencyQuote .Spread,.CurrencyQuote .HighLow {float:left;padding:5px;text-align:center;width:77px;}
+.MyMoneyPage #TradeCurrencyContainer .LeftColumn,.MyMoneyPage #TradeCurrencyContainer .RightColumn {float:left;width:auto;}
+.MyMoneyPage #TradeCurrencyContainer .RightColumn {*width:180px;}
+.MyMoneyPage #TradeCurrencyContainer .CenterColumn {float:left;width:350px;margin:0 5px;}
+.MyMoneyPage .CurrencyOffers,.MyMoneyPage .CurrencyBids {width:155px;margin:0 12px;}
+div.GamesInfoIcon.Pirate {background-position:-16px 16px;}
+.PlaceItemContainer #Summary {border:none!important;background:none!important;}
+#ItemContainer #Summary {background-color:#fff;border:dashed 1px #555;display:inline;float:right;padding:7px;width:235px;}
+#ItemContainer #Summary #Creator {clear:left;}
+#ItemContainer #Summary #DescriptionLabel {margin-bottom:.4em;margin-top:.7em;}
+#ItemContainer #Summary .Description {border:solid 1px #555;font-weight:normal;font-size:1em;line-height:normal;max-height:136px;line-height:1.5em;padding:4px;overflow:auto;text-align:left;}
+#ItemContainer #Summary #ReportAbuse {margin:0 auto;padding:4px;text-align:center;}
+#ItemContainer #Summary #PublicDomainPurchase {float:left;}
+#ItemContainer #Summary #PublicDomainPurchase #PricePublicDomain {color:Blue;float:left;font-weight:bold;line-height:2em;width:100px;}
+#ItemContainer #Summary .ButtonGreyed {cursor:default;background-color:#A69FA1;border:solid 1px #000;color:Gray;font:.9em Arial,Helvetica,Sans-Serif;padding:3px 10px;}
+#ItemContainer #Summary .ButtonGreyed:hover {text-decoration:none;color:Gray;}
+#ItemContainer #Summary #PublicDomainPurchase #BuyForFree {float:left;line-height:2em;width:100px;}
+#ItemContainer #Summary #PublicDomainPurchase #BuyForFree .Button:hover {background-color:#6e99c9;border:solid 1px #000;}
+#ItemContainer #Summary #PublicDomainPurchase #BuyForFree a:hover {color:#fff;}
+#ItemContainer #Summary #RobuxPurchase #PriceInRobux {color:Green;float:left;font-weight:bold;line-height:2em;width:100px;}
+#ItemContainer #Summary #RobuxPurchase #BuyWithRobux {float:left;line-height:2em;width:100px;}
+#ItemContainer #Summary #RobuxPurchase #BuyWithRobux .Button:hover {background-color:#49b745;border:solid 1px #000;}
+#ItemContainer #Summary #RobuxPurchase #BuyWithRobux a:hover {color:#fff;}
+#ItemContainer #Summary #TicketsPurchase {clear:left;}
+#ItemContainer #Summary #TicketsPurchase #PriceInTickets {color:#fbb117;float:left;font-weight:bold;line-height:2em;width:100px;}
+#ItemContainer #Summary #TicketsPurchase #BuyWithTickets {float:left;line-height:2em;width:100px;}
+#ItemContainer #Summary #TicketsPurchase #BuyWithTickets .Button:hover {background-color:#fdd017;border:solid 1px #000;}
+#ItemContainer #Summary #TicketsPurchase #BuyWithTickets a:hover {color:#fff;}
+.CurrencyColor1 {color:#080;padding-left:20px;background:url(/images/cssspecific/rbx2/head_infobox_icons.png) no-repeat 0 -42px;}
+.CurrencyColor2 {color:#A61;padding-left:20px;background:url(/images/cssspecific/rbx2/head_infobox_icons.png) no-repeat 0 -122px;}
+.CurrencyColorFree {color:#080;}
+.btn-tradecurrency {cursor:pointer;width:200px;height:50px;background:url(/images/Buttons/btn-trade_currency.png) no-repeat;}
+.btn-tradecurrency:hover {background-position:0 -50px;}
+#Summary_tab .loading {position:absolute;top:0;left:0;background:#fff url('/images/Spinners/spinner100x100.gif') no-repeat center;width:100%;height:100%;}
+#Summary_tab .RobuxColumn,#Summary_tab .TicketsColumn {float:left;background-color:#fff;margin:0 3px;width:355px;*width:352px;}
+#Summary_tab .RobuxColumn {padding-right:2px;*padding-right:6px;border-right:1px solid #ccc;}
+#Summary_tab table,#Summary_tab table tr,#Summary_tab table td,#MyTransactions_tab table,#MyTransactions_tab table tr,#MyTransactions_tab table td {margin:0;padding:0;}
+#Summary_tab table td,#MyTransactions_tab table td {padding:5px;border-top:1px solid #ccc;margin:0;float:left;}
+#Summary_tab table .header td,#MyTransactions_tab table {border-top:1px solid #9e9e9e;}
+#Summary_tab tr.title td {border:none;}
+#Summary_tab tr.title td,#Summary_tab tr.header td,.MyMoneyPage .total td,#MyTransactions_tab tr.header td {font-weight:bold;background-color:#f1f1f1;}
+#Summary_tab .RobuxColumn tr.title td {padding-left:23px;background:url('/images/Icons/img-robux.png') no-repeat center left;}
+#Summary_tab .TicketsColumn tr.title td {padding-left:20px;background:url('/images/Tickets.png?v=2') no-repeat center left;}
+#Summary_tab tr.title img {position:relative;top:1px;}
+#Summary_tab .total .money {font-weight:normal;}
+#Summary_tab table,#MyTransactions_tab table {width:100%;}
+#Summary_tab td.Categories {width:177px;}
+#Summary_tab td.Debit,#Summary_tab td.Credit {width:72px;}
+#Summary_tab .header td.Debit,#Summary_tab .header td.Credit {width:71px;}
+#Summary_tab .header td.Debit {padding:0;width:83px;}
+#Summary_tab .header td.Debit span {border-left:1px solid #ccc;border-right:1px solid #ccc;display:block;width:71px;height:100%;padding:5px;}
+#Summary_tab .header td.Debit.NoBorder span {border-left:none;border-right:none;}
+#Summary_tab .total td {width:341px;border-top:1px solid #ccc;text-align:right;}
+#Summary_tab .RobuxColumn .total td {padding-top:9px;}
+#Summary_tab .total img {padding:0 3px;position:relative;top:2px;}
+#MyTransactions_tab .TransactionsContainer {clear:both;}
+#MyTransactions_tab .SortsAndFilters .Currency {padding-right:5px;border-right:1px solid #ccc;}
+#MyTransactions_tab .SortsAndFilters .Currency .SortFilterLabel {position:relative;top:-2px;}
+#MyTransactions_tab .SortsAndFilters .TimePeriod {margin-left:5px;}
+#MyTransactions_tab .SortsAndFilters .TimePeriod input {font-size:1em;height:1em;width:60px;}
+#MyTransactions_tab table {width:720px;}
+#MyTransactions_tab .header td {border-right:1px solid #CCC;border-top:none;}
+#MyTransactions_tab .header td.Amount {border-right:1px solid #F1F1F1;}
+#MyTransactions_tab td.Date {width:85px;}
+#MyTransactions_tab .datarow td.Date {width:86px;}
+#MyTransactions_tab td.Member {width:126px;}
+#MyTransactions_tab .datarow td.Member {width:126px;}
+#MyTransactions_tab td.Description {width:365px;}
+#MyTransactions_tab .datarow td.Description {width:367px;}
+#MyTransactions_tab td.Amount {width:100px;}
+#MyTransactions_tab .datarow td.Amount {padding-left:31px;width:75px;}
+#MyTransactions_tab td.Amount.Robux {background:url('/images/Icons/img-robux.png') no-repeat 10px 12px;}
+#MyTransactions_tab td.Amount.Tickets {background:url('/images/Tickets.png?v=2') no-repeat 10px 9px;}
+#MyTransactions_tab .Member span {padding-left:3px;top:4px;position:relative;}
+#MyTransactions_tab .datarow .Date,#MyTransactions_tab .datarow .Description,#MyTransactions_tab .datarow .Amount {padding-top:10px;}
+#MyTransactions_tab .empty {width:710px;text-align:center;}
+#MyTransactions_tab .loading {background:#fff url('/images/Spinners/spinner100x100.gif') no-repeat center;height:150px;position:relative;width:710px;}
+#MyTransactions_tab .morerecords td {text-align:center;width:100%;border-top:none;padding-top:20px;}
+#MyTransactions_tab .morerecords td a:hover {cursor:pointer;}
+#BokuOrderSummary {font-weight:bold;font-size:1.25em;padding:0 20px 0 5px;vertical-align:middle;}
+.OrderSummary #ThankYou {font:bold 18px Arial,Helvetica,Sans-Serif;}
+.OrderSummary #SummaryText {margin:12px 0 18px 10px;line-height:1.5em;}
+.OrderSummary #GiftCardContainer {margin:0 0 10px 10px;}
+.OrderSummary #GiftCardTable .Header {font-weight:bold;}
+.OrderSummary .PurchaseAnother {background:url(/images/Buttons/btn-purchase_another.png) no-repeat;display:inline-block;*display:inline;width:219px;height:50px;}
+.OrderSummary .PurchaseAnother:hover {background-position:0 -50px;}
+.Friend .Summary,.Friend .Options {margin-top:5px;text-align:center;}
+.GameCardSpecialOffer {height:40px;color:maroon;font-weight:bold;padding-top:4px;font-size:14px;}
+#ItemContainer #Summary {background-color:Transparent;border:none;font-size:11px;color:Black;}
+#ItemContainer #Summary .label {color:#888;}
+#ItemContainer #Summary .box .head {color:Black;}
+#ItemContainer #Summary .box .body {border:1px solid #CCC;padding:4px 8px 8px;color:#000;}

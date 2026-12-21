@@ -1,0 +1,42 @@
+div.friend_dock_chatbox {float:left;background-color:#E5E3E4;width:200px;margin-right:10px;border:solid 1px #7F7F7F;padding-bottom:10px;}
+div.friend_dock_chatsettings {color:Black;background-color:#E5E5E5;border:solid 1px black;width:150px;margin-right:10px;position:fixed;bottom:105px;font-size:11px;z-index:1200;right:30px;}
+div.chat_settings_group_header {font-weight:bold;margin-bottom:5px;}
+div#friend_dock_chatholder {position:fixed;bottom:106px;z-index:1022;}
+div#friend_dock_container {position:fixed;bottom:0;width:100%;font-size:10px;font-family:Verdana;z-index:1022;}
+div#friend_dock_titlebar ul {padding:0;margin:0;list-style-type:none;}
+div#friend_dock_thumb_container {border:solid 1px #7F7F7F;background-color:White;height:74px;padding:5px;width:100%;overflow:hidden;}
+div#friend_dock_thumbnails {float:left;}
+div#friend_dock_titlebar {height:18px;position:relative;}
+div#friend_dock_titlebar a {color:Black;}
+div#friend_dock_minimized_container {width:100%;position:fixed;bottom:0;z-index:1022;}
+div#friend_dock_friendzone,div#friend_dock_chatzone {float:left;height:65px;margin-top:5px;margin-right:10px;margin-left:10px;}
+div.friend_dock_chatbox_closebutton {float:right;padding-right:5px;font-weight:bold;font-size:14px;}
+div.friend_dock_chatbox_closebutton a.hover {color:#fff;text-decoration:none;}
+div.friend_dock_chatbox_username {width:150px;float:left;font-size:14px;color:White;}
+div.friend_dock_chatbox_chat {background-color:White;border:solid 1px black;margin-left:10px;margin-top:5px;margin-bottom:10px;width:176px;padding:2px;height:196px;overflow:auto;}
+textarea.friend_dock_chatbox_entry {margin-left:10px;width:176px;padding:2px;overflow:auto;overflow-x:hidden;}
+span.friend_dock_onlinestatus {position:absolute;margin-left:16px;width:16px;height:16px;background-image:url(/images/online.png);background-repeat:no-repeat;}
+span.friend_dock_offlinestatus {position:absolute;margin-left:16px;width:16px;height:16px;background-image:url(/images/offline.png);background-repeat:no-repeat;}
+div.friend_dock_onlinestatus {position:absolute;margin-top:5px;margin-left:5px;width:16px;height:16px;background-image:url(/images/online.png);background-repeat:no-repeat;}
+div.friend_dock_offlinestatus {position:absolute;margin-top:5px;margin-left:5px;width:16px;height:16px;background-image:url(/images/offline.png);background-repeat:no-repeat;}
+div.friend_dock_newmessage {position:absolute;margin-top:-5px;margin-left:42px;width:16px;height:16px;background-image:url(/images/newmessage.png);background-repeat:no-repeat;}
+div.friend_dock_friend {width:50px;height:70px;overflow:hidden;margin-right:10px;margin-bottom:10px;float:left;}
+div.friend_dock_pager {width:16px;height:16px;margin-left:0;margin-right:10px;margin-bottom:10px;margin-top:25px;}
+.friend_dock_username {height:15px;overflow:hidden;float:left;width:55px;}
+.friend_dock_username_href {color:Black!important;font-size:10px;font-family:Verdana;}
+#chatfix {position:fixed;bottom:0;left:176px;z-index:1337;}
+.chat_input {float:left;background:#eee;border-right:2px solid #6E99C9;border-left:2px solid #6E99C9;border-bottom:2px solid #6E99C9;border-top:1px solid #6E99C9;width:217px;}
+#partycontainer {position:fixed;bottom:91px;z-index:1022;}
+#partycontainer {bottom:110px;right:10px;}
+#party_none .main .btn_green21h {margin:15px 0 0 77px;}
+.main #new_party_clear {padding:40px 0 0 0;}
+#chat_messages {padding:0 3px 3px 3px;margin:5px 5px 0 5px;height:217px;overflow:auto;background-color:white;border-style:solid;border-width:1px;border-color:#aaa;}
+#chat_messages li {padding:6px 0 0 0;list-style-type:none;}
+#party_game_thumb {width:75px;margin-right:5px;float:left;}
+#party_current_game {margin:5px;}
+#party_game_name {width:140px;float:left;}
+#party_game_follow_me {margin-top:5px;}
+#chat_input {margin:5px 5px 0 5px;padding-right:2px;}
+#chat_input input {border:1px solid #ccc;width:236px;height:40px;}
+#chat_input textarea {border:1px solid #aaa;overflow:auto;width:100%;height:50px;}
+#party_my .main .btn_black21h {margin:15px 70px 0 0;}

@@ -1,0 +1,1778 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html dir="ltr" lang="en-US">
+<!--<![endif]-->
+<head>
+<script charset="utf-8" src="http://widgets.twimg.com/j/2/widget.js"></script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width" />
+<title>Building a Cutting Edge ROBLOX Website | Roblox Blog</title>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style.css" />
+<link rel="pingback" href="http://blog.roblox.com/xmlrpc.php" />
+<!--[if lt IE 9]>
+<script src="http://blog.roblox.com/wp-content/themes/twentyeleven/js/html5.js" type="text/javascript"></script>
+<![endif]-->
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Feed" href="http://blog.roblox.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Comments Feed" href="http://blog.roblox.com/comments/feed/" />
+				
+	<script type="text/javascript">//<![CDATA[
+	// Google Analytics for WordPress by Yoast v4.2.3 | http://yoast.com/wordpress/google-analytics/
+	var _gaq = _gaq || [];
+	_gaq.push(['_setAccount','UA-486632-6']);
+	_gaq.push(['_trackPageview']);
+	(function() {
+		var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+	})();
+	//]]></script>
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Building a Cutting Edge ROBLOX Website Comments Feed" href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/feed/" />
+<link rel='stylesheet' id='roblox-tweet-picker-css'  href='http://blog.roblox.com/wp-content/plugins/roblox-tweet-picker/style.css?ver=3.3.1' type='text/css' media='all' />
+<link rel='stylesheet' id='lightboxStyle-css'  href='http://blog.roblox.com/wp-content/plugins/lightbox-plus/css/shadowed/colorbox.css?ver=2.0.2' type='text/css' media='screen' />
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/jquery/jquery.js?ver=1.7.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/waypoints.min.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/roblox-global.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/comment-reply.js?ver=20090102'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://blog.roblox.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://blog.roblox.com/wp-includes/wlwmanifest.xml" /> 
+<link rel='prev' title='User Feedback v2' href='http://blog.roblox.com/2012/05/user-feedback-v2/' />
+<link rel='next' title='Preview Our In-Game Wardrobe Change Interface' href='http://blog.roblox.com/2012/05/preview-in-game-wardrobe-change/' />
+<meta name="generator" content="WordPress 3.3.1" />
+<link rel='shortlink' href='http://wp.me/pM5lQ-2CA' />
+
+<!-- All in One SEO Pack 1.6.13.8 by Michael Torbert of Semper Fi Web Design[491,550] -->
+<meta name="description" content="At ROBLOX, we believe user experience is of the utmost importance. Today, ROBLOX Software Engineer, Navin Lal, tells us about how ROBLOX is building a" />
+<meta name="keywords" content="news" />
+<link rel="canonical" href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/" />
+<!-- /all in one seo pack -->
+<script charset="utf-8" type="text/javascript">var switchTo5x=true;</script><script charset="utf-8" type="text/javascript" src="http://w.sharethis.com/button/buttons.js"></script><script type="text/javascript">stLight.options({publisher:'2f124f11-5f14-44c5-84ad-6c6a11bec982'});var st_type='wordpress3.3.1';</script><style type="text/css">
+body.custom-background { background-color: #fff; }
+</style>
+<meta property="og:title" content="Building a Cutting Edge ROBLOX Website" />
+<meta property="og:image" content="http://blog.roblox.com/wp-content/uploads/2012/05/MVCprimary.png" />
+<meta property="fb:app_id" content="138850326224710" />
+<meta property="og:description" content="At ROBLOX, we believe user experience is of the utmost importance. Today, ROBLOX Software Engineer, Navin Lal, tells us about how ROBLOX is building a faster, more responsive website with the help of MVC and a new pagelet architecture. The ROBLOX website..." />
+<!--[if lte IE 7]>
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style_ie7.css" />
+<![endif]-->
+</head>
+
+<!-- Makes the nav bar fixed when it reaches the top of the page -->
+<script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js'></script>
+<script type='text/javascript'>
+$(window).load(function(){
+    $(window).scroll(function(){
+        if($(window).scrollTop()>44){
+            $('#top_nav').css('position', 'fixed');
+            $('#top_nav').css('top', 0);
+        } else {
+            $('#top_nav').css('position', 'absolute');
+            $('#top_nav').css('top', 45);
+        }
+    });
+});
+</script>
+
+<!-- Hides thick header if javascript is disabled -->
+<noscript>
+  <style>
+  #header, .header_content {background:none;height:31px;}
+  #top_nav {position:fixed !important;top:0px;}
+  .big_logo {display:none;}
+  </style>
+</noscript>
+
+<body class="single single-post postid-10080 single-format-standard custom-background singular two-column right-sidebar">
+<header id="branding" role="banner">
+
+<div id="header">
+  <div class="header_content">
+    <a href="http://www.roblox.com" class="big_logo"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-big.png"/></a>
+    <div id="top_nav">
+      <div class="top_nav-content">
+        <a href="http://roblox.com/" style="float:left"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-small.png"/></a>
+    	<div id="menuMain">
+	  <nav id="access" role="navigation">
+	    <h3 class="assistive-text">Main menu</h3>
+	    	    <div class="skip-link"><a class="assistive-text" href="#content" title="Skip to primary content">Skip to primary content</a></div>
+	    <div class="skip-link"><a class="assistive-text" href="#secondary" title="Skip to secondary content">Skip to secondary content</a></div>
+	    	    <div class="menu-utilities-container"><ul id="menu-utilities" class="menu"><li id="menu-item-7056" class="active menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-7056"><a href="http://blog.roblox.com" >Blog</a></li>
+<li id="menu-item-6648" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6648"><a href="http://corp.roblox.com/" >About Us</a></li>
+<li id="menu-item-6649" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6649"><a href="http://corp.roblox.com/leadership" >Leadership</a></li>
+<li id="menu-item-6650" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6650"><a href="http://corp.roblox.com/jobs" >Jobs</a></li>
+<li id="menu-item-6509" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6509"><a href="http://corp.roblox.com/roblox-press" >Press</a></li>
+<li id="menu-item-8783" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8783"><a href="http://corp.roblox.com/contact-us" >Contact</a></li>
+</ul></div>	  </nav><!-- #access -->	
+	</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</header><!-- #branding -->
+
+<div id="page" class="hfeed">
+	<div id="main">
+		<div id="primary">
+			<div id="content" role="main">
+
+				<div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					
+					<nav id="nav-single">
+						<h3 class="assistive-text">Post navigation</h3>
+						<span class="nav-previous"><a href="http://blog.roblox.com/2012/05/user-feedback-v2/" rel="prev"><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Previous</a></span>
+						<span class="nav-next"><a href="http://blog.roblox.com/2012/05/preview-in-game-wardrobe-change/" rel="next">Next <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a></span>
+					</nav><!-- #nav-single -->
+
+					
+<article id="post-10080" class="post-10080 post type-post status-publish format-standard hentry category-news">
+	<div class="article">
+		<header class="entry-header">
+			<h1 class="entry-title">Building a Cutting Edge ROBLOX Website</h1>
+	
+						<div class="entry-meta">
+				<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/njay/" title="View all posts by Navin Lal" rel="author">Navin Lal</a></span></span> - <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/" title="4:57 pm" rel="bookmark"><time class="entry-date" datetime="2012-05-02T16:57:42+00:00" pubdate>May 2, 2012</time></a>			</div><!-- .entry-meta -->
+					</header><!-- .entry-header -->
+	
+		<div class="entry-content">
+			<p><em><a href="http://blog.roblox.com/wp-content/uploads/2012/05/MVCprimary.png"  rel="lightbox[10080]" title="MVCprimary"><img class="alignleft  wp-image-10081" title="MVCprimary" src="http://blog.roblox.com/wp-content/uploads/2012/05/MVCprimary.png" alt="MVCprimary" width="444" height="276" /></a></em><em></em></p>
+<p><em>At ROBLOX, we believe user experience is of the utmost importance</em><em>. Today, ROBLOX Software Engineer, Navin Lal, tells us about how ROBLOX is building a faster, more responsive website with the help of MVC and a new pagelet architecture.</em></p>
+<p><span id="more-10080"></span>The ROBLOX website is built on top of Microsoft’s ASP.NET.  Originally a Web Site project built for ASP.NET 2.0, the site has undergone several upgrades since, most notably an upgrade from ASP.NET 2.0 to 4.0 and a conversion to a Web Application project.  Our next big upgrade will be to add support for ASP.NET MVC. As you may know, MVC is a software design pattern that separates an application into three roles: models, views, and controllers.</p>
+<p>Here is a deeper look at MVC:</p>
+<ul>
+<li>Models encapsulate the core logic of the application, such as persisting state and performing actions to alter its state.</li>
+<li>Views make up the user interface.  They present model data and are the entry points for users to interact with the application.</li>
+<li>Controllers are responsible for processing user input and coordinating interactions between models and views.</li>
+</ul>
+<p style="text-align: center;"><img class="size-full wp-image-10082 aligncenter" title="MVC1" src="http://blog.roblox.com/wp-content/uploads/2012/05/MVC1.png" alt="" width="356" height="169" /></p>
+<p>MVC enforces a clean separation of concerns that makes it easy to develop, test, and maintain each role independently.</p>
+<p>For some time, we have been using ASP.NET MVC to develop components apart from the main website. The original services built to support the iPhone app were built with MVC 2. Because it provides a flexible routing system that maps naturally to RESTful services, all of our core data and API services are developed on top of MVC 3.</p>
+<p>We knew that we wanted to use MVC for the website, but there was a problem.  At over 3800 files (that’s excluding the majority of our data/business logic code, which are in separate assemblies), the website is big and migrating everything to MVC would be a monumental task.  Like everything we do at ROBLOX, we chose to take an iterative approach.  Since MVC and Web Forms are able to be run side by side in a single project, we decided to build new features in MVC and gradually migrate over older features as we update them.</p>
+<p>MVC 3 will help us eliminate a lot of boilerplate code and will make unit testing easier since it has excellent support for dependency injection and inversion of control. This translates to faster development of features and a higher level of quality. The framework is designed to be completely extensible so we will be able to customize the site to our player’s exact needs.  Thus far, the only thing we have added is our own attribute routing system after being convinced <a href="http://kevinmontrose.com/2011/07/25/why-i-love-attribute-based-routing/" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://kevinmontrose.com']);" target="_blank">by Kevin Montrose of Stack Exchange</a>.</p>
+<p>Migrating to an MVC site brings ROBLOX into the modern era of web development, but we’re planning on going beyond this and into cutting edge territory.  We’re building a pagelet infrastructure akin to Facebook’s BigPipe. If you’re unfamiliar with pagelets, the idea is to break up a single web page into small parts that can be served independently.</p>
+<p align="left">Here is an example of what this looks like.</p>
+<p style="text-align: left;"><a href="http://blog.roblox.com/wp-content/uploads/2012/05/pagelets.png"  rel="lightbox[10080]" title="pagelets"><img class="aligncenter  wp-image-10083" title="pagelets" src="http://blog.roblox.com/wp-content/uploads/2012/05/pagelets.png" alt="pagelets" width="548" height="585" /></a></p>
+<p style="text-align: left;">Conceptually what is happening is that every red box now loads separately and in parallel. Before, the entire page was essentially one big red box – it loaded all at once in a sequential manner. Processing all the content in parallel should decrease page load time and increase website responsiveness.</p>
+<p style="text-align: left;">The traditional model for serving web pages starts with the browser making a request to the web server. The web server will process the request, gather any necessary data from databases or services, take any actions, and then render the appropriate content before sending a response.  The browser will construct the DOM from the HTML, download and apply any CSS, and then download and execute any JavaScript synchronously.</p>
+<p style="text-align: left;"><a href="http://blog.roblox.com/wp-content/uploads/2012/05/MVC2.png"  rel="lightbox[10080]" title="MVC2"><img class="aligncenter  wp-image-10084" title="MVC2" src="http://blog.roblox.com/wp-content/uploads/2012/05/MVC2.png" alt="MVC2" width="155" height="274" /></a>In a pagelet model, the web server gathers only the bare minimum to serve the request, and then it renders back a page that is mostly static with scaffolding for the pagelets.  Each pagelet is then fetched in parallel.</p>
+<p style="text-align: left;"><a href="http://blog.roblox.com/wp-content/uploads/2012/05/MVC3.png"  rel="lightbox[10080]" title="MVC3"><img class="aligncenter  wp-image-10085" title="MVC3" src="http://blog.roblox.com/wp-content/uploads/2012/05/MVC3.png" alt="MVC3" width="568" height="335" /></a>Despite the cost of extra resources, parallelizing has obvious advantages for speed, and it also isolates each component so they don’t end up blocking one another.  For example, let’s say you have a page that needs to fetch data from several different data sources.  In a traditional model, if one of those sources is slow, the entire response will be blocked, and the whole page will load slowly.  With pagelets, only the components depending on the slow data source would be affected; everything else would load normally.  Pagelets allow for a fast initial page load with additional dynamic content loaded in as it becomes available.</p>
+<p>To support pagelets, we’ve built a JavaScript loader capable of lazy-loading resources asynchronously.  This allows us to load and execute scripts at the exact moment they are needed instead of loading everything at the beginning. We’re also adding support for defining re-usable modules, which is loosely based on the <a href="https://github.com/amdjs/amdjs-api/wiki/AMD" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://github.com']);" target="_blank">Asynchronous Module Definition spec</a>.  Modules have the ability to list their own dependencies and make dependency management for JavaScript files much easier, which is almost a prerequisite for loading scripts asynchronously.</p>
+<p>The migration to MVC and pagelets brings ROBLOX to the forefront of web development. This has been a large technical investment for us, but it will pay off greatly in terms of developer productivity, site performance, and most importantly, user experience.</p>
+
+			<div class='wpfblike' ><fb:like href='http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/' layout='default' show_faces='false' width='400' action='like' colorscheme='light' send='false' /></div>
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='Building a Cutting Edge ROBLOX Website' st_url='http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='Building a Cutting Edge ROBLOX Website @ROBLOX' st_url='http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='Building a Cutting Edge ROBLOX Website' st_url='http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='Building a Cutting Edge ROBLOX Website' st_url='http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/' displayText='share'></span>
+		</div>					</div><!-- .entry-content -->
+	
+		<footer class="entry-meta">
+			Posted in <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a> by <a href="http://blog.roblox.com/author/njay/">Navin Lal</a>. Bookmark the <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/" title="Permalink to Building a Cutting Edge ROBLOX Website" rel="bookmark">permalink</a>.				
+						<div id="author-info">
+				<div id="author-avatar">
+					<img alt='' src='http://1.gravatar.com/avatar/5b9709a93b089a1409e4313be4001333?s=68&amp;d=http%3A%2F%2Fblog.roblox.com%2Fwp-includes%2Fimages%2Fblank.gif&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' />				</div><!-- #author-avatar -->
+				<div id="author-description">
+					<h2>About Navin Lal</h2>
+					Software Engineer, ROBLOX <a href="http://twitter.com/#!/navinbot">@NavinBot on Twitter</a>					<div id="author-link">
+						<a href="http://blog.roblox.com/author/njay/" rel="author">
+							View all posts by Navin Lal <span class="meta-nav">&rarr;</span>						</a>
+					</div><!-- #author-link	-->
+				</div><!-- #author-description -->
+			</div><!-- #entry-author-info -->
+					</footer><!-- .entry-meta -->
+	</div><!-- .article-10080 -->
+</article><!-- #post-10080 -->
+
+						<div id="comments">
+	
+	
+			<h2 id="comments-title">
+			146 thoughts on &ldquo;<span>Building a Cutting Edge ROBLOX Website</span>&rdquo;		</h2>
+
+				<nav id="comment-nav-above">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-1/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+		<ol class="commentlist">
+				<li class="comment even thread-even depth-1" id="li-comment-88129">
+		<article id="comment-88129" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Djhothead123</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-88129"><time pubdate datetime="2012-05-31T14:27:39+00:00">May 31, 2012 at 2:27 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Looks good</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-82368">
+		<article id="comment-82368" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ToonDog1</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-82368"><time pubdate datetime="2012-05-15T14:52:52+00:00">May 15, 2012 at 2:52 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>so this will be updated tomorrow</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-82232">
+		<article id="comment-82232" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">TARDISman67</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-82232"><time pubdate datetime="2012-05-14T12:30:30+00:00">May 14, 2012 at 12:30 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>u know,i thiink we should go on with it and have the cutting edge website,who&#8217;s with me?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-82229">
+		<article id="comment-82229" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Imspartan9002</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-82229"><time pubdate datetime="2012-05-14T12:02:20+00:00">May 14, 2012 at 12:02 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>What happened to uploading meshes? And ROBLOX, why did you delete InsertService? You basically squeezed the life and fun out of ROBLOX. You may have well just lost a member.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-83453">
+		<article id="comment-83453" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">meaxmsbro</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-83453"><time pubdate datetime="2012-05-17T14:05:11+00:00">May 17, 2012 at 2:05 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Wow spart, you read my mind. Until someone told me ROBLOX deleted Insertservice, I wondered why insert games didnt work..</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-86432">
+		<article id="comment-86432" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">mil0209</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-86432"><time pubdate datetime="2012-05-25T14:29:21+00:00">May 25, 2012 at 2:29 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Wtf.. they never deleted insert service, they just simple placed it another spot.. a harder spot to get to, if you don&#8217;t have a clue.. but! They never deleted it. Send me a message for more info.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-82228">
+		<article id="comment-82228" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Imspartan9002</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-82228"><time pubdate datetime="2012-05-14T11:57:48+00:00">May 14, 2012 at 11:57 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>The new site UI update is pretty much broken when using Chrome. The UI displaying ROBUX,Tix,etc, slides up into an unusable spot. I am very frustrated with this. Why couldn&#8217;t you just leave the top bar stationary?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-83451">
+		<article id="comment-83451" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">legoPringles</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-83451"><time pubdate datetime="2012-05-17T14:03:30+00:00">May 17, 2012 at 2:03 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Exactly what I was thinking! If only Chrome had a Compatibility View like IE.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-82223">
+		<article id="comment-82223" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Shedletsky</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-82223"><time pubdate datetime="2012-05-14T11:11:58+00:00">May 14, 2012 at 11:11 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Hi :)</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-82222">
+		<article id="comment-82222" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ROBLOX</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-82222"><time pubdate datetime="2012-05-14T11:09:48+00:00">May 14, 2012 at 11:09 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Tommorow.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-81971">
+		<article id="comment-81971" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">weirdodude112</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81971"><time pubdate datetime="2012-05-12T13:27:51+00:00">May 12, 2012 at 1:27 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>sweet when will the new updates be so&#8230;they look really awesome! :3</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-81968">
+		<article id="comment-81968" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">LD2RLBX</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81968"><time pubdate datetime="2012-05-12T12:50:35+00:00">May 12, 2012 at 12:50 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Nice.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-81900">
+		<article id="comment-81900" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">CmdrJohn</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81900"><time pubdate datetime="2012-05-11T22:09:21+00:00">May 11, 2012 at 10:09 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I like the idea of less lag.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-81832">
+		<article id="comment-81832" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Cale007</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81832"><time pubdate datetime="2012-05-11T08:13:34+00:00">May 11, 2012 at 8:13 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I agree with a day called &#8216;ancient day&#8217; when will the in game charecter change be out.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-81828">
+		<article id="comment-81828" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">metheassasin</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81828"><time pubdate datetime="2012-05-11T07:09:23+00:00">May 11, 2012 at 7:09 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>&#8220;Ancient Day?&#8221; EPICNESS</p>
+<p>That should totally be a ROBLOX holiday!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-81669">
+		<article id="comment-81669" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">robloxgametester2479</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81669"><time pubdate datetime="2012-05-10T10:05:32+00:00">May 10, 2012 at 10:05 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i mean like bring old roblox back i miss it sooo much</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-81914">
+		<article id="comment-81914" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Bivv</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81914"><time pubdate datetime="2012-05-12T04:46:59+00:00">May 12, 2012 at 4:46 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I agree, I liked the force field in 2010, there was no lag, and now our modern force fields make lag&#8230;I just liked it in 2010 when the force fields were squares around your avatar and changed colours&#8230;I was so nice.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-3" id="li-comment-82006">
+		<article id="comment-82006" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Supperpieman</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-82006"><time pubdate datetime="2012-05-12T16:13:24+00:00">May 12, 2012 at 4:13 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I joined in April of 2011 and they had those color changing sqaures.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-3" id="li-comment-82277">
+		<article id="comment-82277" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">markgreen</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-82277"><time pubdate datetime="2012-05-14T15:25:51+00:00">May 14, 2012 at 3:25 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>OMG I LOVED THOSE THINGS!!!!! :D Those were so epic, now we got new ones&#8230; -_-</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-81667">
+		<article id="comment-81667" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">robloxgametester2479</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81667"><time pubdate datetime="2012-05-10T10:04:06+00:00">May 10, 2012 at 10:04 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>u know roblox u should enable all saftemodes on roblox because its not fair on the people who onlysafechatter</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-81854">
+		<article id="comment-81854" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Joe</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81854"><time pubdate datetime="2012-05-11T14:54:11+00:00">May 11, 2012 at 2:54 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Right, Ok, So Lets go join a war group where there are no shouts, Talking on walls, Or commands given in game. Wait untill your 13. -.-</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-81572">
+		<article id="comment-81572" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Makeash</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81572"><time pubdate datetime="2012-05-09T18:16:23+00:00">May 9, 2012 at 6:16 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>You know what they should to BRING BACK OLD ROBLOX or atleast have a day called ancient day once a year were roblox is how it was back in the day</p>
+<p>Makeash</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-81748">
+		<article id="comment-81748" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">BabyBronBron</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81748"><time pubdate datetime="2012-05-10T15:04:49+00:00">May 10, 2012 at 3:04 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I so agree, make it once a year called &#8221;Ancient Day&#8221; to where everything on roblox was how it was in 2006. Now THAT would be epic. Many veterans would come back just to see 2006 once again.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-3" id="li-comment-81815">
+		<article id="comment-81815" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Atbcveteran.</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81815"><time pubdate datetime="2012-05-11T01:07:07+00:00">May 11, 2012 at 1:07 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>AGREED</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-3" id="li-comment-81963">
+		<article id="comment-81963" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">warioman21</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81963"><time pubdate datetime="2012-05-12T11:56:14+00:00">May 12, 2012 at 11:56 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>yea so like one day in the whole year it be like roblox on 2006 called ancient day so it would be totallly epick to the people who havent expierenced old roblox</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-3" id="li-comment-82258">
+		<article id="comment-82258" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">mattoshadow</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-82258"><time pubdate datetime="2012-05-14T14:02:04+00:00">May 14, 2012 at 2:02 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i agree id like to see how it used to be</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-81466">
+		<article id="comment-81466" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">stewey1234</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81466"><time pubdate datetime="2012-05-08T17:22:13+00:00">May 8, 2012 at 5:22 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>can u please make it to were it goes faster and have free bc tbc and that would be awesome if obc was all free</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-81528">
+		<article id="comment-81528" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">optimuswhat</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81528"><time pubdate datetime="2012-05-09T15:18:41+00:00">May 9, 2012 at 3:18 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>BC, TBC and OBC is how they keep the site running.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-3" id="li-comment-81700">
+		<article id="comment-81700" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">leolion113</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81700"><time pubdate datetime="2012-05-10T12:58:01+00:00">May 10, 2012 at 12:58 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Well that&#8217;s not the only thing that keeps them afloat, but yes making BC free would be a disaster.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-81365">
+		<article id="comment-81365" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">idk</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81365"><time pubdate datetime="2012-05-08T06:46:12+00:00">May 8, 2012 at 6:46 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>idc what there doing i want a trade system noe&gt;=]</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-81355">
+		<article id="comment-81355" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ssd21345</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81355"><time pubdate datetime="2012-05-08T04:05:58+00:00">May 8, 2012 at 4:05 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i&#8217;m learning CSS&#8230;</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-81336">
+		<article id="comment-81336" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">obenta5</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81336"><time pubdate datetime="2012-05-07T18:49:25+00:00">May 7, 2012 at 6:49 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>cool. I think we should go with the new&#8230;. btw has anybody seen jjbagels or redlink75 lately?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-81298">
+		<article id="comment-81298" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">rainbowmario37</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81298"><time pubdate datetime="2012-05-07T15:41:19+00:00">May 7, 2012 at 3:41 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i didn,t read it because it sound like mumbo JUMBO</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-81146">
+		<article id="comment-81146" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Mew96</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81146"><time pubdate datetime="2012-05-06T16:40:09+00:00">May 6, 2012 at 4:40 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>God I hate coding CSS, HTML is easier without the complications and all.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-81014">
+		<article id="comment-81014" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Alhadream</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81014"><time pubdate datetime="2012-05-06T07:09:54+00:00">May 6, 2012 at 7:09 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>cool bro</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-81011">
+		<article id="comment-81011" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">googoo217</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81011"><time pubdate datetime="2012-05-06T06:50:36+00:00">May 6, 2012 at 6:50 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I think this is a great idea  for roblox but i still think that the people who run this should advertive all over the internet</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-81803">
+		<article id="comment-81803" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Jbug55</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81803"><time pubdate datetime="2012-05-10T21:53:43+00:00">May 10, 2012 at 9:53 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Do you not understand? It cost REAL money to run REAL ads. But the money coming from customers buying ROBLOX Cards can probably be used for it.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-81001">
+		<article id="comment-81001" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">makaroony</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81001"><time pubdate datetime="2012-05-06T06:01:16+00:00">May 6, 2012 at 6:01 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Everything is fine except the time it takes to tell you your friend has moved to a different place&#8230;.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-81440">
+		<article id="comment-81440" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">cardgamechampion</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81440"><time pubdate datetime="2012-05-08T15:44:00+00:00">May 8, 2012 at 3:44 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>OMG, this is a probably easy thing to do that EVERYONE, the admins and us, forgot completely about, the fact that it takes forever to follow someone to a game and update what place they are in. ROBLOX should fix this, it&#8217;s been about a year. I am soo glad they are taking our opinions, I think overall the admins are great, and are trying really hard, and being successful so far.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-80897">
+		<article id="comment-80897" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">xXYoungJayXx</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80897"><time pubdate datetime="2012-05-05T16:41:08+00:00">May 5, 2012 at 4:41 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Aww snap that&#8217;s my obby he played :D</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-80934">
+		<article id="comment-80934" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Yellowfang671</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80934"><time pubdate datetime="2012-05-05T19:08:48+00:00">May 5, 2012 at 7:08 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Roblox rules, and I hope that one day the creators will make it so you can wear more than three hats XD I always wear a hat, hair, and glasses, but I wanna wear wings too.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-80887">
+		<article id="comment-80887" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ANOYSMES</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80887"><time pubdate datetime="2012-05-05T15:53:41+00:00">May 5, 2012 at 3:53 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I have a question will roblox be easyer to build on like Minecraft?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-80985">
+		<article id="comment-80985" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">amy180</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80985"><time pubdate datetime="2012-05-06T03:35:38+00:00">May 6, 2012 at 3:35 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>NO!!! minecraft is classic, so is ROBLOX, keep it with the stamper tool, roblox!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-3" id="li-comment-81286">
+		<article id="comment-81286" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Koob 142</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81286"><time pubdate datetime="2012-05-07T14:55:15+00:00">May 7, 2012 at 2:55 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Dude tats AWSOME!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even depth-2" id="li-comment-81044">
+		<article id="comment-81044" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">JinKasama1</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81044"><time pubdate datetime="2012-05-06T10:08:14+00:00">May 6, 2012 at 10:08 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Would you please keep that kind oi stuff to yourself ANONYSMES, I mean,really, they are different games, don&#8217;t make me start ranting. I play both games, so I know what your getting at, but canyou please keep that between yourself and others besides ROBLOX? Thanks for co-operating.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-3" id="li-comment-81358">
+		<article id="comment-81358" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">superICH3</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81358"><time pubdate datetime="2012-05-08T05:15:54+00:00">May 8, 2012 at 5:15 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Why are we talking about MineCraft on ROBLOX?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-80791">
+		<article id="comment-80791" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Rany100</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80791"><time pubdate datetime="2012-05-05T09:57:15+00:00">May 5, 2012 at 9:57 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I like how you are helping new people out but please don&#8217;t get carried away. You need to balance out the Newbies from the Vets. I am already mad enough about the new stamper tool.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-80916">
+		<article id="comment-80916" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Starlight</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80916"><time pubdate datetime="2012-05-05T17:33:52+00:00">May 5, 2012 at 5:33 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>You guys are going overboard with accessebility.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-80923">
+		<article id="comment-80923" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">TerexEquipment</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80923"><time pubdate datetime="2012-05-05T17:54:45+00:00">May 5, 2012 at 5:54 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I completly agree.  Because of all the newbies, Roblox thinks they &#8216;HAVE&#8217; to make all these rediculous changes that destroy the origional Roblox.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-3" id="li-comment-81480">
+		<article id="comment-81480" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Shadic707</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81480"><time pubdate datetime="2012-05-08T23:25:38+00:00">May 8, 2012 at 11:25 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>But what if we could actually change our own page like on roblox i mean like give us some choices and some colours so we could change backroom or even upload on?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-80782">
+		<article id="comment-80782" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Miley541</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80782"><time pubdate datetime="2012-05-05T09:20:40+00:00">May 5, 2012 at 9:20 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I like the idea of less lag and better user experience, but as far as the interface of the roblox website goes, it&#8217;s just fine, no need to make straight edge seperations.(especially not in red, gosh) I disagree with it being &#8216;hard to understand&#8217;. The set up is somewhat simular to facebook; facebook is very easy to understand, visually anyway, and it&#8217;s not hard to tell what is going on. As for the color, just because red is the compliment of blue doesn&#8217;t mean that red is always flattering, especially in this case. :) This is just my opinion and you may not agree with it, but just take it into consideration. :)</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-83087">
+		<article id="comment-83087" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Xanderal32</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-83087"><time pubdate datetime="2012-05-16T15:59:42+00:00">May 16, 2012 at 3:59 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I believe those red lines are just to show you the sections being divided, not how they&#8217;ll ACTUALLY look.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-80769">
+		<article id="comment-80769" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Anonymous</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80769"><time pubdate datetime="2012-05-05T08:38:55+00:00">May 5, 2012 at 8:38 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i understand it all lol</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-80701">
+		<article id="comment-80701" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Muffin</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80701"><time pubdate datetime="2012-05-05T03:14:59+00:00">May 5, 2012 at 3:14 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I don&#8217;t get it&#8230; lol</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-80640">
+		<article id="comment-80640" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">LexLuthor111</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80640"><time pubdate datetime="2012-05-04T21:37:41+00:00">May 4, 2012 at 9:37 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Ummmmm&#8230;.. I have no idea what this means&#8230;</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-80604">
+		<article id="comment-80604" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">crafty505</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80604"><time pubdate datetime="2012-05-04T19:06:34+00:00">May 4, 2012 at 7:06 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Well some people on roblox are only 12 and under and such (some are older) but you really need to make this easier to understand :l</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-80695">
+		<article id="comment-80695" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Bearo123</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80695"><time pubdate datetime="2012-05-05T02:45:36+00:00">May 5, 2012 at 2:45 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I&#8217;m that age, and I understand :L</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-80586">
+		<article id="comment-80586" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Anoymous</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80586"><time pubdate datetime="2012-05-04T18:17:01+00:00">May 4, 2012 at 6:17 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Epic.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-80575">
+		<article id="comment-80575" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Malcolt3</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80575"><time pubdate datetime="2012-05-04T17:50:07+00:00">May 4, 2012 at 5:50 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Glad to see that Roblox is working to decrease lag and improve the user experience.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-81169">
+		<article id="comment-81169" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">mrgumboy</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-81169"><time pubdate datetime="2012-05-06T18:42:51+00:00">May 6, 2012 at 6:42 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I am happy they are decreasing lag. The site is horrible right now. But if the decrease the lag it will be the best site ever. Well, second best. Facebook is the best!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-80568">
+		<article id="comment-80568" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">MehCooky</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80568"><time pubdate datetime="2012-05-04T17:41:08+00:00">May 4, 2012 at 5:41 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>What does this mean..? Considering most people on this game are 14 and under it seems like you could dumb down your articles a little.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-80645">
+		<article id="comment-80645" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">joshuaM14</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80645"><time pubdate datetime="2012-05-04T21:53:47+00:00">May 4, 2012 at 9:53 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>LOl,ya they should.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-80558">
+		<article id="comment-80558" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Retroc</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80558"><time pubdate datetime="2012-05-04T17:14:10+00:00">May 4, 2012 at 5:14 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I leik</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-80546">
+		<article id="comment-80546" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Greg1999112son</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80546"><time pubdate datetime="2012-05-04T16:54:37+00:00">May 4, 2012 at 4:54 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-80534">
+		<article id="comment-80534" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Solier30</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80534"><time pubdate datetime="2012-05-04T16:29:47+00:00">May 4, 2012 at 4:29 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Nice new update, I hope it comes soon enough.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-80526">
+		<article id="comment-80526" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">cardgamechampion</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80526"><time pubdate datetime="2012-05-04T16:16:23+00:00">May 4, 2012 at 4:16 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>You admins were never bad in the first place &#8211; rumors happened. You guys were and always will be great. This is a great idea, and I am amazed at your effort to do exactly what we want. Great job. Continue to do this, and ROBLOX will be better than 08.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-80512">
+		<article id="comment-80512" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">NFC Grand Megagansta24</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80512"><time pubdate datetime="2012-05-04T15:59:24+00:00">May 4, 2012 at 3:59 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Oh my! NFC! Sweet! Hopefully this will get us members :)</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-80478">
+		<article id="comment-80478" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Crimis</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80478"><time pubdate datetime="2012-05-04T15:07:34+00:00">May 4, 2012 at 3:07 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Lol&#8217;d at your 100k. &gt;:D</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-80462">
+		<article id="comment-80462" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">rubbaduckman</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80462"><time pubdate datetime="2012-05-04T14:48:22+00:00">May 4, 2012 at 2:48 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>cool</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-80443">
+		<article id="comment-80443" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">epicsalsaman</span> on <a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-2/#comment-80443"><time pubdate datetime="2012-05-04T14:23:05+00:00">May 4, 2012 at 2:23 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>great idea.<br />
+cant wait. :)</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+		</ol>
+
+				<nav id="comment-nav-below">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2012/05/building-a-cutting-edge-roblox-website/comment-page-1/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+	
+											
+
+</div><!-- #comments -->
+
+				
+			</div><!-- #content -->
+		</div><!-- #primary -->
+		<div id="secondary" class="widget-area" role="complementary">
+			<aside id="search-3" class="widget widget_search"><div class="aside widget_search"><h3 class="widget-title">Search</h3>	<form method="get" id="searchform" action="http://blog.roblox.com/">
+		<label for="s" class="assistive-text">Search</label>
+		<input type="text" class="field" name="s" id="s" placeholder="Search" />
+		<input type="submit" class="submit" name="submit" id="searchsubmit" value="Search" />
+	</form>
+</div></aside><aside id="text-11" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><a href="http://blog.roblox.com/roblox-conference-2012/" > <img src="http://blog.roblox.com/wp-content/uploads/2012/05/sidebar.png" alt="RGC 2012" /></a></div>
+		</div></aside><div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					<aside id="roblox_tweets" class="widget widget_text">
+	<div class="aside widget_text">	<h3 class="widget-title"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/icon-twitter.png"> Twitter</h3>
+			<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet"><p>RT @<a href="https://twitter.com/mmofallout">mmofallout</a>: MMO Fallout is rebooting @<a href="https://twitter.com/ROBLOX">ROBLOX</a> galleries. Head over to <a href="http://t.co/i5Un1HFW" title="http://mmofallout.com/events">mmofallout.com/events</a> to submit your favorite creations.		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" lang="fr"><p>Already a lot of great water content. RT @<a href="https://twitter.com/um3k_">um3k_</a>: @<a href="https://twitter.com/ROBLOX">ROBLOX</a> BattleBoats! <a href="http://t.co/4UrfCCpf" title="http://www.roblox.com/BattleBoats-place?id=465645">roblox.com/BattleBoats-pl…</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=massively"><img src="https://si0.twimg.com/profile_images/1115473487/m_tv_logo_normal.jpg" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=massively">massively</a>
+ <blockquote class="twitter-tweet"><p>Roblox CEO David Baszucki talks blocks, building, and learning through play: <a href="http://t.co/4pGL1ycQ" title="http://ow.ly/bfsEb">ow.ly/bfsEb</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet"><p>@<a href="https://twitter.com/ROBLOX">ROBLOX</a> and @<a href="https://twitter.com/stickmasterluke">stickmasterluke</a> are mentioned in a Wall Street Journal Professional article about young tech talent: <a href="http://t.co/1Xdj2hyo" title="http://ow.ly/bg41X">ow.ly/bg41X</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet"><p>Watch this video review of Lumber Tycoon, a ROBLOX game where the most efficient, business-savvy lumberjack wins. <a href="http://t.co/DitQZQBu" title="http://ow.ly/bekam">ow.ly/bekam</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+</div></aside>
+<aside id="advancedrecentposts-2" class="widget widget_advancedrecentposts"><div class="aside widget_advancedrecentposts"><h3 class="widget-title"><a href="http://blog.roblox.com/blog/">Recent Articles</a></h3><ul class="advanced-recent-posts"><li><span class="date"></span> <a href="http://blog.roblox.com/2012/06/weekly-roblox-roundup-june-10-2012/" title="Weekly ROBLOX Roundup: June 10, 2012" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/weekly_roundup.jpg" title="Weekly ROBLOX Roundup: June 10, 2012" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/06/weekly-roblox-roundup-june-10-2012/" title="Weekly ROBLOX Roundup: June 10, 2012" >Weekly ROBLOX Roundup: June 10, 2012</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/06/roblox-hosting-a-hackathon-at-game-conference-2012/" title="ROBLOX Hosting a Hackathon at Game Conference 2012" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/06/RGC-2012-Hackathon-Logo.jpg" title="ROBLOX Hosting a Hackathon at Game Conference 2012" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/06/roblox-hosting-a-hackathon-at-game-conference-2012/" title="ROBLOX Hosting a Hackathon at Game Conference 2012" >ROBLOX Hosting a Hackathon at Game Conference 2012</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/06/testing-the-accuracy-of-roblox-physics-with-potato-cannons/" title="Testing the Accuracy of ROBLOX Physics with Potato Cannons" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/06/Potato-Cannon-Screenshot.png" title="Testing the Accuracy of ROBLOX Physics with Potato Cannons" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/06/testing-the-accuracy-of-roblox-physics-with-potato-cannons/" title="Testing the Accuracy of ROBLOX Physics with Potato Cannons" >Testing the Accuracy of ROBLOX Physics with Potato Cannons</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/06/the-water-is-running-in-roblox/" title="The Water Is Running in ROBLOX" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/05/Pirate-Ship.jpg" title="The Water Is Running in ROBLOX" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/06/the-water-is-running-in-roblox/" title="The Water Is Running in ROBLOX" >The Water Is Running in ROBLOX</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/06/roblox-studio-2-0-beta-out-now/" title="ROBLOX Studio 2.0 Beta Out Now" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-1024x392.jpg" title="ROBLOX Studio 2.0 Beta Out Now" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/06/roblox-studio-2-0-beta-out-now/" title="ROBLOX Studio 2.0 Beta Out Now" >ROBLOX Studio 2.0 Beta Out Now</a></li></ul></div></aside><aside id="text-5" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><h2> <a href="http://blog.roblox.com/blog-mailing-list-signup-form/" >Sign Up for Blog Updates</a> </h2></div>
+		</div></aside><aside id="categories-3" class="widget widget_categories"><div class="aside widget_categories"><h3 class="widget-title">Categories</h3>		<ul>
+	<li class="cat-item cat-item-28"><a href="http://blog.roblox.com/category/announcements/" title="View all posts filed under Announcements">Announcements</a>
+</li>
+	<li class="cat-item cat-item-2"><a href="http://blog.roblox.com/category/news/tales-from-the-pixel-mines/" title="Discussion of technical issues related to the development of Roblox">Bits and Bytes</a>
+</li>
+	<li class="cat-item cat-item-8"><a href="http://blog.roblox.com/category/news/contests/" title="Announcements, updates, and results of official ROBLOX contests.">Contests</a>
+</li>
+	<li class="cat-item cat-item-5"><a href="http://blog.roblox.com/category/news/deep-alpha/" title="Discussion of features so new they haven&#039;t even made it to alpha status">Deep Alpha</a>
+</li>
+	<li class="cat-item cat-item-3"><a href="http://blog.roblox.com/category/news/design-docs/" title="Discussion relating to Roblox design decisions">Design Docs</a>
+</li>
+	<li class="cat-item cat-item-35"><a href="http://blog.roblox.com/category/education/" title="View all posts filed under Education">Education</a>
+</li>
+	<li class="cat-item cat-item-36"><a href="http://blog.roblox.com/category/gaming/" title="View all posts filed under Gaming">Gaming</a>
+</li>
+	<li class="cat-item cat-item-1"><a href="http://blog.roblox.com/category/news/" title="General Roblox news">News</a>
+</li>
+	<li class="cat-item cat-item-4"><a href="http://blog.roblox.com/category/news/release-notes/" title="Find out what is new in the current release of Roblox">Release Notes</a>
+</li>
+	<li class="cat-item cat-item-6"><a href="http://blog.roblox.com/category/news/reports-from-robloxia/" title="Articles about our players and staff members.">Reports From Robloxia</a>
+</li>
+	<li class="cat-item cat-item-33"><a href="http://blog.roblox.com/category/news/reviews/" title="View all posts filed under Reviews">Reviews</a>
+</li>
+	<li class="cat-item cat-item-34"><a href="http://blog.roblox.com/category/tech/" title="View all posts filed under Tech">Tech</a>
+</li>
+	<li class="cat-item cat-item-14"><a href="http://blog.roblox.com/category/news/tutorials/" title="Videos and articles about how to do almost everything on ROBLOX.">Tutorials</a>
+</li>
+	<li class="cat-item cat-item-21"><a href="http://blog.roblox.com/category/uncategorized/" title="View all posts filed under Uncategorized">Uncategorized</a>
+</li>
+		</ul>
+</div></aside><aside id="linkcat-9" class="widget widget_links"><div class="aside widget_links"><h3 class="widget-title">ROBLOX</h3>
+	<ul class='xoxo blogroll'>
+<li><a href="http://wiki.roblox.com" title="Articles for Lua scripting and building in ROBLOX Studio." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com']);">Building/Scripting Wiki</a></li>
+<li><a href="http://www.facebook.com/roblox" rel="me" title="ROBLOX Facebook Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.facebook.com/roblox']);">Facebook</a></li>
+<li><a href="http://www.roblox.com/Parents.aspx" rel="me" title="The Parent&#8217;s section of the ROBLOX website." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.roblox.com/Parents.aspx']);">Parents</a></li>
+<li><a href="http://wiki.roblox.com/index.php/Change_Log" rel="me" title="A list of changes in each update of ROBLOX." target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com/index.php/Change_Log']);">Product Change Log</a></li>
+<li><a href="http://blog.roblox.com/?feed=rss" rel="me" title="RSS feed of this blog.">RSS Feed</a></li>
+<li><a href="http://www.twitter.com/roblox" rel="me" title="ROBLOX Twitter Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.twitter.com/roblox']);">Twitter</a></li>
+<li><a href="http://community.roblox.com/wallpapers" title="ROBLOX wallpapers for your computer desktop." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://community.roblox.com/wallpapers']);">Wallpapers</a></li>
+<li><a href="http://www.youtube.com/roblox" rel="me" title="ROBLOX YouTube Channel" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.youtube.com/roblox']);">YouTube</a></li>
+
+	</ul>
+</div></aside>
+<aside id="archives-3" class="widget widget_archive"><div class="aside widget_archive"><h3 class="widget-title">Archives</h3>		<select name="archive-dropdown" onchange='document.location.href=this.options[this.selectedIndex].value;'> <option value="">Select Month</option> 	<option value='http://blog.roblox.com/2012/06/'> June 2012 </option>
+	<option value='http://blog.roblox.com/2012/05/'> May 2012 </option>
+	<option value='http://blog.roblox.com/2012/04/'> April 2012 </option>
+	<option value='http://blog.roblox.com/2012/03/'> March 2012 </option>
+	<option value='http://blog.roblox.com/2012/02/'> February 2012 </option>
+	<option value='http://blog.roblox.com/2012/01/'> January 2012 </option>
+	<option value='http://blog.roblox.com/2011/12/'> December 2011 </option>
+	<option value='http://blog.roblox.com/2011/11/'> November 2011 </option>
+	<option value='http://blog.roblox.com/2011/10/'> October 2011 </option>
+	<option value='http://blog.roblox.com/2011/09/'> September 2011 </option>
+	<option value='http://blog.roblox.com/2011/08/'> August 2011 </option>
+	<option value='http://blog.roblox.com/2011/07/'> July 2011 </option>
+	<option value='http://blog.roblox.com/2011/06/'> June 2011 </option>
+	<option value='http://blog.roblox.com/2011/05/'> May 2011 </option>
+	<option value='http://blog.roblox.com/2011/04/'> April 2011 </option>
+	<option value='http://blog.roblox.com/2011/03/'> March 2011 </option>
+	<option value='http://blog.roblox.com/2011/02/'> February 2011 </option>
+	<option value='http://blog.roblox.com/2011/01/'> January 2011 </option>
+	<option value='http://blog.roblox.com/2010/12/'> December 2010 </option>
+	<option value='http://blog.roblox.com/2010/11/'> November 2010 </option>
+	<option value='http://blog.roblox.com/2010/10/'> October 2010 </option>
+	<option value='http://blog.roblox.com/2010/09/'> September 2010 </option>
+	<option value='http://blog.roblox.com/2010/08/'> August 2010 </option>
+	<option value='http://blog.roblox.com/2010/07/'> July 2010 </option>
+	<option value='http://blog.roblox.com/2010/06/'> June 2010 </option>
+	<option value='http://blog.roblox.com/2010/05/'> May 2010 </option>
+	<option value='http://blog.roblox.com/2010/04/'> April 2010 </option>
+	<option value='http://blog.roblox.com/2010/03/'> March 2010 </option>
+	<option value='http://blog.roblox.com/2010/02/'> February 2010 </option>
+	<option value='http://blog.roblox.com/2010/01/'> January 2010 </option>
+	<option value='http://blog.roblox.com/2009/12/'> December 2009 </option>
+	<option value='http://blog.roblox.com/2009/11/'> November 2009 </option>
+	<option value='http://blog.roblox.com/2009/10/'> October 2009 </option>
+	<option value='http://blog.roblox.com/2009/09/'> September 2009 </option>
+	<option value='http://blog.roblox.com/2009/08/'> August 2009 </option>
+	<option value='http://blog.roblox.com/2009/07/'> July 2009 </option>
+	<option value='http://blog.roblox.com/2009/06/'> June 2009 </option>
+	<option value='http://blog.roblox.com/2009/05/'> May 2009 </option>
+	<option value='http://blog.roblox.com/2009/04/'> April 2009 </option>
+	<option value='http://blog.roblox.com/2009/03/'> March 2009 </option>
+	<option value='http://blog.roblox.com/2009/02/'> February 2009 </option>
+	<option value='http://blog.roblox.com/2009/01/'> January 2009 </option>
+	<option value='http://blog.roblox.com/2008/12/'> December 2008 </option>
+	<option value='http://blog.roblox.com/2008/11/'> November 2008 </option>
+	<option value='http://blog.roblox.com/2008/10/'> October 2008 </option>
+	<option value='http://blog.roblox.com/2008/09/'> September 2008 </option>
+	<option value='http://blog.roblox.com/2008/08/'> August 2008 </option>
+	<option value='http://blog.roblox.com/2008/07/'> July 2008 </option>
+	<option value='http://blog.roblox.com/2008/06/'> June 2008 </option>
+	<option value='http://blog.roblox.com/2008/05/'> May 2008 </option>
+	<option value='http://blog.roblox.com/2008/04/'> April 2008 </option>
+	<option value='http://blog.roblox.com/2008/03/'> March 2008 </option>
+	<option value='http://blog.roblox.com/2008/02/'> February 2008 </option>
+	<option value='http://blog.roblox.com/2008/01/'> January 2008 </option>
+	<option value='http://blog.roblox.com/2007/12/'> December 2007 </option>
+	<option value='http://blog.roblox.com/2007/11/'> November 2007 </option>
+	<option value='http://blog.roblox.com/2007/10/'> October 2007 </option>
+	<option value='http://blog.roblox.com/2007/09/'> September 2007 </option>
+	<option value='http://blog.roblox.com/2007/08/'> August 2007 </option>
+	<option value='http://blog.roblox.com/2007/07/'> July 2007 </option>
+	<option value='http://blog.roblox.com/2007/06/'> June 2007 </option>
+	<option value='http://blog.roblox.com/2007/05/'> May 2007 </option>
+	<option value='http://blog.roblox.com/2007/04/'> April 2007 </option>
+	<option value='http://blog.roblox.com/2007/03/'> March 2007 </option>
+	<option value='http://blog.roblox.com/2007/02/'> February 2007 </option>
+	<option value='http://blog.roblox.com/2007/01/'> January 2007 </option>
+	<option value='http://blog.roblox.com/2006/12/'> December 2006 </option>
+ </select>
+</div></aside>		</div><!-- #secondary .widget-area -->
+		<div class="clearBreak"></div>
+	</div><!-- #main -->
+	<div class="clearBreak"></div>
+</div><!-- #page -->
+	<footer id="colophon" role="contentinfo">
+		<div id="bottomFooter">
+			<div class="inner">
+				
+				
+<div id="supplementary" class="two">
+		<div id="first" class="widget-area" role="complementary">
+		<aside id="text-8" class="widget widget_text">			<div class="textwidget"><p class="logo">
+    	<a href="http://roblox.com">
+      	<span style="font-weight:900;">ROBLOX</span>
+        <span style="font-family:Arial, Helvetica, sans-serif">.com</span>
+      </a>
+    </p></div>
+		</aside>	</div><!-- #first .widget-area -->
+	
+		<div id="second" class="widget-area" role="complementary">
+		<aside id="nav_menu-3" class="widget widget_nav_menu"><div class="menu-main-footer-container"><ul id="menu-main-footer" class="menu"><li id="menu-item-6513" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6513"><a href="http://blog.roblox.com" >Blog Home</a></li>
+<li id="menu-item-8138" class="copyright menu-item menu-item-type-custom menu-item-object-custom menu-item-8138"><a href="#">©2012 ROBLOX Corporation</a></li>
+</ul></div></aside>	</div><!-- #second .widget-area -->
+	
+	</div><!-- #supplementary -->	
+				<div id="site-generator">
+										
+				</div>
+			</div>
+		</div>
+	</footer><!-- #colophon -->
+
+
+<!-- Lightbox Plus v2.3 - 2011.08.11 - Message: 0-->
+<script type="text/javascript">
+jQuery(document).ready(function($){
+  $("a[rel*=lightbox]").colorbox({opacity:0.8});
+});
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/lightbox-plus/js/jquery.colorbox-min.js?ver=1.3.17.2'></script>
+<!--stats_footer_test--><script src="http://stats.wordpress.com/e-201224.js" type="text/javascript"></script>
+<script type="text/javascript">
+st_go({blog:'11460318',v:'ext',post:'10080'});
+var load_cmc = function(){linktracker_init(11460318,10080,2);};
+if ( typeof addLoadEvent != 'undefined' ) addLoadEvent(load_cmc);
+else load_cmc();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+  "url": "https://www.youtube.com/watch?v=VE_0flLVNFA",
+  "title": "How to make a cool shirt on roblox",
+  "creator": "LaNc",
+  "uploaded": "2015-02-28",
+  "format": "231",
+  "width": 854,
+  "height": 480,
+  "videoSha256": "8ab0f099389c437439d12d635a82c1ead50c8bd794528300e9180b1fdef93ce8",
+  "note": "The final day of the target. This pane is Shirts. The click establishes the destination for Shirts only.",
+  "frames": [
+    {
+      "file": "20150228-shirt-link-53.7s.png",
+      "seconds": 53.7,
+      "crop": {
+        "x": 43,
+        "y": 0,
+        "width": 543,
+        "height": 333
+      },
+      "description": "The pointer hovers over the template link in web.roblox.com/develop?View=11. The Shirts list is empty.",
+      "sha256": "ce547698ca16fc8ec4dbbf014b6f5ed75cd62093e5046bc860dda40a4c4ca1b0"
+    },
+    {
+      "file": "20150228-shirt-template-58s.png",
+      "seconds": 58,
+      "crop": {
+        "x": 43,
+        "y": 0,
+        "width": 317,
+        "height": 347
+      },
+      "description": "A separate Chrome tab shows web.roblox.com/images/ShirtTemplate.png and the Shirt Template with Left Arm and Right Arm.",
+      "sha256": "2c427a98c0d6ce6ea47529603dc1cc5c445870b00dc8714610483d2e73f525f0"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "url": "https://www.youtube.com/watch?v=N3dS8kk38cg",
+  "title": "ROBLOX- How to Make Headphones [T-Shirt]",
+  "creator": "TryingDC Tutorials",
+  "uploaded": "2015-02-16",
+  "format": "232",
+  "width": 1280,
+  "height": 720,
+  "videoSha256": "832d4cb7aadc407d304e758dccb87b10f9836b92b64e95c55a108f0fccf53b0f",
+  "note": "Within the December 2014 through February 2015 target. The T-Shirts list retains the Created date, two sales counts and gear buttons. This is a separate builder from Shirts or Pants.",
+  "frames": [
+    {
+      "file": "20150216-tshirt-form-376.5s.png",
+      "seconds": 376.5,
+      "crop": {
+        "x": 306,
+        "y": 197,
+        "width": 647,
+        "height": 403
+      },
+      "description": "Signed-in Develop after selecting T-Shirts. The form only requests an image and name.",
+      "sha256": "b8bcaaf824d9358ad1ab58dcc0b11ac5ba3798929acd8cfc2c8c3d627f4c5349"
+    },
+    {
+      "file": "20150216-tshirt-upload-390.5s.png",
+      "seconds": 390.5,
+      "crop": {
+        "x": 306,
+        "y": 197,
+        "width": 647,
+        "height": 335
+      },
+      "description": "The three-square indicator takes the place of the Upload button while the operation is pending.",
+      "sha256": "0cdcdf5dd5ffca3f688781c50232f4b48d424163fbc19aa01b8c81164337d409"
+    },
+    {
+      "file": "20150216-tshirt-success-392.5s.png",
+      "seconds": 392.5,
+      "crop": {
+        "x": 306,
+        "y": 197,
+        "width": 647,
+        "height": 335
+      },
+      "description": "Fields clear and the success message appears to the right of the Upload button.",
+      "sha256": "beb1f9e55c57e9a9dea757f2696286a121a167a4c47942d1b8bf02613db01c8c"
+    }
+  ]
+}

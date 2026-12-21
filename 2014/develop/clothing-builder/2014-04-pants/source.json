@@ -1,0 +1,85 @@
+{
+  "url": "https://www.youtube.com/watch?v=6kB6Jss2R0g",
+  "title": "Roblox Realistic Girl's Clothing Tutorial *2014*",
+  "creator": "Sora ♥",
+  "uploaded": "2014-04-03",
+  "format": "232",
+  "width": 1280,
+  "height": 720,
+  "videoSha256": "5e9f54f5fa06e5822ee31ac5bdb7854037db25c575c398739b9182cd77b85378",
+  "note": "Within the April through June 2014 target. The creator opens an existing template separately. The Develop form shows the download link but the recording does not follow it. Use the February 2014 and January 2015 Develop recordings for the destination. The original upload is dated April 3 and the newly created item displays April 2.",
+  "frames": [
+    {
+      "file": "20140403-pants-input-273s.png",
+      "seconds": 273,
+      "crop": {
+        "x": 311,
+        "y": 180,
+        "width": 539,
+        "height": 523
+      },
+      "description": "Develop shows Create Pants, populated file and name controls, the template link and a list of existing items.",
+      "sha256": "e46a596e9fefef18b875cd25fbb4c9417704ff2f2fac1f30f0944c9f387eb407"
+    },
+    {
+      "file": "20140403-pants-upload-279s.png",
+      "seconds": 279,
+      "crop": {
+        "x": 311,
+        "y": 180,
+        "width": 539,
+        "height": 274
+      },
+      "description": "An animated indicator occupies the place of Upload while the operation is pending.",
+      "sha256": "316d083ea8557e2a57e1f6d19d34ee98d88f585ce250c1210e7cbab4c2be85b7"
+    },
+    {
+      "file": "20140403-pants-success-279.6s.png",
+      "seconds": 279.6,
+      "crop": {
+        "x": 311,
+        "y": 180,
+        "width": 539,
+        "height": 274
+      },
+      "description": "The form clears and a pale blue message to the right of Upload reads “Pants successfully created!” The first word appears blue. The destination is unverified.",
+      "sha256": "c53fe996940ff80a3ab7b7f8cfe71c3274863b61c2ab33a923c0b53b78d4e98c"
+    },
+    {
+      "file": "20140403-pants-menu-280s.png",
+      "seconds": 280,
+      "crop": {
+        "x": 311,
+        "y": 180,
+        "width": 539,
+        "height": 523
+      },
+      "description": "After refresh the new item is first. Its gear menu shows Configure and Advertise, with Configure hovered.",
+      "sha256": "066cff47a90d4fec44c0b611b8f3b41b37199f8871228592e0a49f8f8f1185df"
+    },
+    {
+      "file": "20140403-pants-configure-280.5s.png",
+      "seconds": 280.5,
+      "crop": {
+        "x": 311,
+        "y": 180,
+        "width": 648,
+        "height": 523
+      },
+      "description": "Configure Pants includes the preview, name and description, Save, Cancel and Sell this Item controls.",
+      "sha256": "f88a8bb4f9d2db6b25546794192943817d9cc1b838405271d3e156d5a1f2eb2a"
+    },
+    {
+      "file": "20140403-pants-review-284s.png",
+      "seconds": 284,
+      "crop": {
+        "x": 311,
+        "y": 180,
+        "width": 648,
+        "height": 523
+      },
+      "description": "Review Pending image in Configure Pants with an edited description.",
+      "sha256": "4e5f8509fed92966116389909bc2b955b1e238269175e670ac190b8031e844bf"
+    }
+  ]
+}

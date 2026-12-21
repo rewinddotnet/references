@@ -1,0 +1,49 @@
+{
+  "url": "https://www.youtube.com/watch?v=JC1NIpZYKXs",
+  "title": "How to make a Shirt/Pants on ROBLOX 2014 AND 15!",
+  "creator": "ELProductions",
+  "uploaded": "2014-05-29",
+  "format": "136",
+  "width": 960,
+  "height": 720,
+  "videoSha256": "44410e86a72a8092054be49cd191909d660d9b299971dc446158744ddfb76944",
+  "note": "Control within the 2014 window. This is the Shirts pane, so the link shown here only establishes what the Shirts form downloaded. The browser clips the end of the file extension. The historical nonmember failure is relevant to error placement only, as Rewind permits free creation.",
+  "frames": [
+    {
+      "file": "20140529-shirt-download-95s.png",
+      "seconds": 95,
+      "crop": {
+        "x": 0,
+        "y": 91,
+        "width": 566,
+        "height": 428
+      },
+      "description": "Signed-in Develop /develop/?view=11 shows Create a Shirt and the pointer over the template link.",
+      "sha256": "05eba167f3c9b4cdee524c8ce8947f6627d18b607309847fd146ca0fbfca0de1"
+    },
+    {
+      "file": "20140529-shirt-template-98s.png",
+      "seconds": 98,
+      "crop": {
+        "x": 0,
+        "y": 91,
+        "width": 598,
+        "height": 477
+      },
+      "description": "A second Internet Explorer tab shows www.roblox.com/images/ShirtTemplate.pn… and the Shirt Template diagram labeled Left Arm and Right Arm.",
+      "sha256": "56e142360e087c2057121c94f0d4c3bc2847d0e5eb9aaa7284c965fc2f5caa3c"
+    },
+    {
+      "file": "20140529-shirt-error-245s.png",
+      "seconds": 245,
+      "crop": {
+        "x": 111,
+        "y": 291,
+        "width": 438,
+        "height": 229
+      },
+      "description": "After the upload the original nonmember form displays an error beside Upload.",
+      "sha256": "ff315c6365bb6ee70306c4a693373305a3ab14d211b7bb8f1d52f003eaac86bf"
+    }
+  ]
+}

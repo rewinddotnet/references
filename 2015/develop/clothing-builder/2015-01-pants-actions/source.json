@@ -1,0 +1,49 @@
+{
+  "url": "https://www.youtube.com/watch?v=JBWPlWz6alE",
+  "title": "How To Make Clothes On ROBLOX",
+  "creator": "Dailystitch ROBLOX Master",
+  "uploaded": "2015-01-27",
+  "format": "232",
+  "width": 1280,
+  "height": 720,
+  "videoSha256": "93ec9a3a0f89156f19108ba60b3099e4bbfc36f533a2a8927fd8d4bd1fdb8096",
+  "note": "Later in the same video as the January 27 Pants Template recording. Within the December 2014 through February 2015 target. The user reloads the page after the success message, then opens the new item’s gear menu.",
+  "frames": [
+    {
+      "file": "20150127-pants-upload-644.4s.png",
+      "seconds": 644.4,
+      "crop": {
+        "x": 304,
+        "y": 256,
+        "width": 651,
+        "height": 342
+      },
+      "description": "The three-square indicator appears where Upload had been.",
+      "sha256": "7e55f6cc1b527ef4f4a4f1a71ff24691e6cfff63e7c1dc6df44e0077feef43a7"
+    },
+    {
+      "file": "20150127-pants-success-645.7s.png",
+      "seconds": 645.7,
+      "crop": {
+        "x": 304,
+        "y": 256,
+        "width": 651,
+        "height": 342
+      },
+      "description": "The input fields clear. The pointer over Pants in “Pants successfully created!” becomes a hand.",
+      "sha256": "12708b834bd35f2123cd777dd30d2bfcfb0efa67ffa9cb653edd810aeb5df1a0"
+    },
+    {
+      "file": "20150127-pants-menu-656.2s.png",
+      "seconds": 656.2,
+      "crop": {
+        "x": 304,
+        "y": 256,
+        "width": 651,
+        "height": 410
+      },
+      "description": "The new row shows Created, Total Sales, Last 7 days and an open gear menu with Configure and Advertise.",
+      "sha256": "fc9521e931d8d9bb4f03b3c506d851e9a7f156b24f3655d6fa1ea5bc85ba15df"
+    }
+  ]
+}

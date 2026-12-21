@@ -1,0 +1,37 @@
+{
+  "url": "https://www.youtube.com/watch?v=OFIpOznHJAc",
+  "title": "How To Create Pants (ROBLOX)",
+  "creator": "pdmike",
+  "uploaded": "2014-02-14",
+  "format": "232",
+  "width": 1280,
+  "height": 720,
+  "videoSha256": "8a5ccadadfa0aaa31619c482f3307bcd5165b15ffd58cefb9273e8bf1b66aa9d",
+  "note": "Same Develop form generation, before the April through June 2014 target. The taskbar in the uncropped footage reads 2/13/2014. The date here is the video upload date.",
+  "frames": [
+    {
+      "file": "20140214-pants-download-22s.png",
+      "seconds": 22,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 748,
+        "height": 356
+      },
+      "description": "Signed-in Develop /develop/?view=12 shows Create Pants with the cursor on “download it here” and no existing pants.",
+      "sha256": "2e1d4552dd6e2f8d1a8657910159f79047f3de1a74a185afea6708b6bf50574b"
+    },
+    {
+      "file": "20140214-pants-template-24s.png",
+      "seconds": 24,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 391,
+        "height": 431
+      },
+      "description": "The new Chrome tab shows www.roblox.com/images/PantsTemplate.png and the Pants Template diagram labeled Left Leg and Right Leg.",
+      "sha256": "75b24a57c9d538b8c51ff03694338488978f5690c1c983f5b9a04ab75fdccd4f"
+    }
+  ]
+}

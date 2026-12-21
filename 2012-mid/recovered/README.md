@@ -11,19 +11,21 @@ The `content/` files came from the image CDN. Their MD5 values match the names i
 
 ## Finding evidence for a page
 
-Use [the June collection](../) for a page?s HTML and the linked source lists below for details that a public snapshot may miss. A video date normally records publication. Each crop documents the visible part of that screen. Check the account state, capture date and active tab before reusing a detail.
+Use [the June collection](../) for a page’s HTML and the linked source lists below for details that a public snapshot may miss. A video date normally records publication. Each crop documents the visible part of that screen. Check the account state, capture date and active tab before reusing a detail.
 
 | Page or question | Sources |
 | --- | --- |
 | Signing up and changing account details | [Account and signup](account/manifest.json), [optional email](account/optional-email/sources.json), [password form and gift cards](change-password/sources.json) |
 | Friends, messages and parties | [Login and messages](messages/sources.json), [June chat scripts and footage](chat/sources.json) |
-| Community | [Forum controls](forum/sources.json), [group setup and search](groups/manifest.json), [group purchase](group-purchase/sources.json), [account moderation](moderation/sources.json) |
+| Community | [Forum controls](forum/sources.json), [classic forum preview](forum/preview/sources.json), [group setup and search](groups/manifest.json), [group purchase](group-purchase/sources.json), [account moderation](moderation/sources.json) |
 | Creating and managing places | [My Places and configuration](creator/README.md), [sets](sets/sources.json), [badge instructions](badge-guide/sources.json), [badge and ad controls](badges-and-ads/sources.json) |
 | My Stuff, Character and uploads | [Creator workflows before and after the Build page release](asset-lists/sources.json) |
 | Membership and balances | [Subscriber sidebar](membership/manifest.json), [membership overlays](membership/overlays.json), [My Money](money/sources.json), [June card artwork](period-evidence/gamecard/manifest.json) |
 | When a feature appeared | [Item trading](item-trading.md), [Game Pass announcement](period-evidence/game-passes/manifest.json) |
-| Outrageous 2.0 | [Earlier styles and images](outrageous/sources.json), [June stylesheet comparisons](outrageous/june-cdx-pairs.json), [later recordings](outrageous-later/sources.json), [Group Admin](period-evidence/groups/group-admin-20120913.json) |
+| Outrageous 2.0 | [June fixed header, Games and profiles](june-shell/sources.json), [earlier styles and images](outrageous/sources.json), [June stylesheet comparisons](outrageous/june-cdx-pairs.json), [later recordings](outrageous-later/sources.json), [Group Admin](period-evidence/groups/group-admin-20120913.json) |
 | Parents, help and Studio | [Help pages](help/README.md), [Wiki](wiki/README.md) |
 | Company and Blog | [Site resources](hosts/README.md), [Blog index](blog-index/README.md), [conference registration](hosts/conference-frames/manifest.json) |
 
 Two distinctions matter when interpreting the archive. A Builders Club badge shows membership, while the stylesheet request identifies the selected skin. Some archived requests for Outrageous 2.0 returned the standard blue stylesheet. A signed-in page can also request fragments after it loads. Check the captured scripts and the matching signed-in recording when an offline page appears empty.
+
+The [June 7 Games recording](june-shell/20120607-games.png) shows the fixed dark header in use. Compare the same member’s [own profile](june-shell/20120607-owner.png) with their [public preview](june-shell/20120607-public-preview.png) and its [lower controls](june-shell/20120607-preview-actions.png). A [June 19 visitor](june-shell/20120619-visitor.png) sees the secondary navigation. The [July 20 membership notice](june-shell/20120720-visitor.png) is a later example. The June profile extracts for the same member lack that notice.

@@ -1,0 +1,59 @@
+{
+  "scope": "Classic AddPost.aspx. The older recording supplies a new-thread preview inside the same blue table design seen in the 2012 and 2013 editors. It does not confirm exact 2012 or 2013 preview spacing or reply-specific behavior. Video dates are publication dates. Crops use source pixel coordinates.",
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=g1nnLKuEcwA",
+      "title": "How to make a Thread (Forum) on ROBLOX",
+      "published": "2010-05-30",
+      "width": 960,
+      "height": 720,
+      "frames": [
+        {
+          "file": "20100530-preview.png",
+          "seconds": 318,
+          "crop": {
+            "left": 58,
+            "top": 274,
+            "width": 825,
+            "height": 266
+          },
+          "sha256": "42d5e099633651e15fca0f0ad06b296a198710e64092e888af8e3c59bfbf9f21",
+          "detail": "Preview Message shows the subject, body and actions in one blue panel. The Back to Edit Mode and Post buttons appear at lower left."
+        },
+        {
+          "file": "20100530-edit.png",
+          "seconds": 400.2,
+          "crop": {
+            "left": 58,
+            "top": 183,
+            "width": 825,
+            "height": 497
+          },
+          "sha256": "5e52e2ea13d0c4e4329a4d751a13eb938871e2a06ad0a90534be23f47dc132fa",
+          "detail": "Returning to the editor restores the draft and reply checkbox. The editor still uses the Preview Message heading in this older recording."
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=8zenc1n0y-U",
+      "title": "ROBLOX: Posting a Forum Thread (2013)",
+      "published": "2013-05-12",
+      "width": 1280,
+      "height": 718,
+      "frames": [
+        {
+          "file": "20130512-composer.png",
+          "seconds": 191.86,
+          "crop": {
+            "left": 199,
+            "top": 92,
+            "width": 858,
+            "height": 550
+          },
+          "sha256": "adc3d1e8fed07fc9f52e4d86652a56c9c3615a44fe772743a032ff64541afc1f",
+          "detail": "The Spring 2013 editor retains the blue table, message fields and three buttons. The recording submits without opening the preview."
+        }
+      ]
+    }
+  ]
+}

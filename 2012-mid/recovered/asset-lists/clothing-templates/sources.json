@@ -1,0 +1,97 @@
+{
+  "note": "These are recovered original Wiki PNGs. The video and links identify the artwork and behavior. They do not prove that every response served on June 13 and 14 had identical bytes. The Pants file page dates from 2008. No direct June Pants image response was recovered.",
+  "images": [
+    {
+      "file": "FinalShirtTemplate.png",
+      "size": [
+        585,
+        559
+      ],
+      "sha256": "3d3fdded28b83ad7624d04014f026dcbe062fa54ef9da4bf06d1b6b3999ad9dd",
+      "member": "images/FinalShirtTemplate.png",
+      "source": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20120507-wikidump.7z",
+      "archiveSha256": "3b904d3a8117b1303cbc67df5ce8babb1598799595f262aad1d355cbd2364d71",
+      "also": "The May 2018 archive contains identical bytes under images/ShirtTemplate.png. The June 22, 2012 recording shows that design."
+    },
+    {
+      "file": "PantsTemplate.png",
+      "size": [
+        585,
+        559
+      ],
+      "sha256": "2b1ab6c357754c1611e24d2fef407b9dc40ff7a964b5bdba272c02ee12e345b8",
+      "member": "images/PantsTemplate.png",
+      "source": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z",
+      "archiveSha256": "f0b2ca8a2703a7a9e84c60eb66eadf771ba7baddc80bdce150d11c5a157557a1",
+      "wiki": "http://wiki.roblox.com/images/f/fb/PantsTemplate.png",
+      "also": "The April 17, 2013 builder links to www.roblox.com/images/PantsTemplate.png. February 14, 2014 (OFIpOznHJAc, 24s) and January 27, 2015 (JBWPlWz6alE, 35s) both show this design including the examples and labeled legs. The separate 2016 ROBLOX PantsTemplate.png has different artwork."
+    }
+  ],
+  "history": {
+    "source": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-history.xml.7z",
+    "archiveSha256": "b6ba425bfe0f5b0cc6ac4d57215bbabcf0a83a790901123601aef2da4c8a3fa3",
+    "note": "Timestamps describe article or file-page revisions. They are not HTTP capture dates.",
+    "pages": [
+      {
+        "title": "Pants",
+        "pageId": "5476",
+        "timestamp": "2010-06-02T21:17:14Z",
+        "revisionId": "32620",
+        "link": "[http://www.roblox.com/images/PantsTemplate.png here], or on the Upload Screen for the [http://www.roblox.com/My/ContentBuilder.aspx?ContentType=12 Pants creator]."
+      },
+      {
+        "title": "Pants",
+        "pageId": "5476",
+        "timestamp": "2010-08-19T18:26:15Z",
+        "revisionId": "34527",
+        "link": "[http://www.roblox.com/images/PantsTemplate.png here], or on the Upload Screen for the [http://www.roblox.com/My/ContentBuilder.aspx?ContentType=12 Pants creator]."
+      },
+      {
+        "title": "File:PantsTemplate.png",
+        "pageId": "4943",
+        "timestamp": "2008-08-22T18:13:14Z",
+        "revisionId": "18359"
+      },
+      {
+        "title": "File:FinalShirtTemplate.png",
+        "pageId": "5941",
+        "timestamp": "2008-10-16T23:55:16Z",
+        "revisionId": "22798"
+      }
+    ]
+  },
+  "video": {
+    "source": "https://www.youtube.com/watch?v=M3eC8CvCqE8",
+    "title": "How to create a shirt on Roblox 2012 Version",
+    "channel": "BuildingFriendsInc",
+    "uploaded": "20120622",
+    "sha256": "4e68f617347c9f7820c4624be31ce0598d8f19e394ab52237612aa7269293e92",
+    "coordinates": "x, y, width, height in source pixels",
+    "frames": [
+      {
+        "file": "20120622-M3eC8CvCqE8-58s.png",
+        "time": 58,
+        "crop": [
+          205,
+          0,
+          840,
+          585
+        ],
+        "description": "Builder stays open behind a separate browser window at www.roblox.com/images/ShirtTemplate.png.",
+        "sha256": "43d7c228e75d4be3856e1aaf6283b87c878b2e79d3f519206cbc5266355d2bbb"
+      },
+      {
+        "file": "20120622-M3eC8CvCqE8-59s.png",
+        "time": 59,
+        "crop": [
+          0,
+          16,
+          576,
+          616
+        ],
+        "description": "Address bar and the complete shirt diagram, including the label for each arm.",
+        "sha256": "75ad00cdbb1fb0383ea33ceea264ff26ad6002126ecf5f45826932fd8909dba3"
+      }
+    ]
+  }
+}

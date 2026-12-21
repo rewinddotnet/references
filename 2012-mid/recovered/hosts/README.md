@@ -1,0 +1,14 @@
+# Website captures for the 2012 review
+
+The [manifest](manifest.json) gives the requested address, effective Wayback response, UTC capture time, file length and SHA-256 for each archival copy. Identical downloads can share one file. The records distinguish the date a response was archived from the server's Last-Modified header. A later replay with an older modification date supports the artwork or script only. It does not date a page layout.
+
+## Blog and company pages
+
+- Four [conference documents](documents/) supplement the June front page. The agenda and FAQ are June 19 captures. The hotel page is from June 7 and the conference landing page is from June 14. Seven June 11 job postings supply the destinations of the company navigation.
+- The [June 14 blog stylesheet](css/roblox2012-style.css) accompanies the June 13 blog home. The [company navigation](js/subpages-navigation.js), [fixed menu](js/roblox-global.js) and [slideshow](js/thethe-image-slider.js) are June 11 responses.
+- The June 13 capture of the [June 10 Roundup](../../blog/2012-06-weekly-roblox-roundup-june-10-2012-20120613211721.source.html) initializes grouped image links with 0.8 backdrop opacity. Its inline code also provides the comment form's CAPTCHA layout. The [June 14 script](js/colorbox.min.js) identifies itself as ColorBox 1.3.19 despite its version query. [Shadowed theme styles](css/shadowed-colorbox.css) were captured June 11 and the [assets](media/colorbox/) June 9. The original wraparound controls, title, natural dimensions, keyboard navigation and return to the triggering link were checked in an offline replay. On the narrow social-links image the original caption crosses the counter.
+- The two Studio screenshot thumbnails in the May 23 and June 4 responses have the same SHA-256. The available full-size image named ROBLOX-Studio-2.0-Screenshot2.png is a donor for the missing version without the final 2. The [additional donors](donors.json) refer to saved blog assets in earlier collections. Their dates and host changes are recorded individually.
+- The 2012 corporate Parents article specifies a 425 by 355 SlideShare embed for presentation 9526267. A [June 2013 snapshot](documents/roblox-for-parents-20130621145004.html) identifies the original [title slide](media/roblox-for-parents-cover.jpg). The image was archived in November 2017 with a May 21, 2012 Last-Modified date. The June player controls remain unverified.
+- [Friends star](media/friends-star-20210427.png) is a later same-path donor for the 16 by 16 icon in the June Edit Friends markup. The 2021 response has different natural dimensions. It does not establish the original pixels.
+
+These are source documents for offline historical research. Scripts, event handlers and external references remain in the archived bytes. Missing comments, images, dynamic responses and third-party frames cannot be inferred from a blank replay.

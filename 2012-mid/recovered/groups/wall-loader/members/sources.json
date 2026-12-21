@@ -1,0 +1,26 @@
+{
+  "url": "https://www.youtube.com/watch?v=ocZueW16gMQ",
+  "videoTitle": "group glitch!!!!!!!!",
+  "channel": "TheRandomYordle",
+  "uploaded": "2012-10-04",
+  "format": "YouTube 136, 1280x720 at 25 fps",
+  "sourceSha256": "4721242171c67d10ae08400a45d4b2a5c8df3db081b543abb3b34ab405b6eb65",
+  "scope": "Signed-in My Groups member pagination. Same roster markup and controls as June 29 with updated site header. The October 4 video shows the row cleared and a 16px spinner above the unchanged page number on a delayed second page. The duplicate member count visible mid-request is the recorded glitch, not an intended behavior. No evidence here for empty groups or pending wall posts.",
+  "frames": [
+    {
+      "file": "20121004-roster-5s.png",
+      "seconds": 5,
+      "sha256": "38d4e522502779891da71fe54194d32d6d12b3c39c9a7f1b5653543eb3ff0428"
+    },
+    {
+      "file": "20121004-loading-7.5s.png",
+      "seconds": 7.5,
+      "sha256": "86c80d11210c149dfbbbdd1e9531b5cfd956fa50eeac8e8e44d77152fbc21668"
+    },
+    {
+      "file": "20121004-page-two-10s.png",
+      "seconds": 10,
+      "sha256": "9e20d377a4be66b1066601afb539f0635133775dc02a2fd35f0759870f36a91b"
+    }
+  ]
+}

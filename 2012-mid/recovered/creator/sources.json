@@ -1,0 +1,416 @@
+{
+  "dates": "YouTube publication date. Exact recording dates unverified.",
+  "frames": "Original full video frames saved as PNG with ffmpeg. Seek links open at the preceding whole second for fractional timestamps.",
+  "crops": [
+    {
+      "file": "templates/happy-home.png",
+      "source": "2012-04-08-create-place-templates-65s.png",
+      "x": 432,
+      "y": 407,
+      "width": 90,
+      "height": 47,
+      "sha256": "1f4fe467c3a0448e83388aac0ee24d48707130dcb85ccaaecc9ce688ecb90ab0"
+    },
+    {
+      "file": "templates/brickbattle.png",
+      "source": "2012-04-08-create-place-templates-65s.png",
+      "x": 558,
+      "y": 407,
+      "width": 90,
+      "height": 47,
+      "sha256": "d43a9f9481580caf759e4b5e799f7ef6ce1032e3d80bfd384cdfed123b6db8f7"
+    },
+    {
+      "file": "templates/personal-server.png",
+      "source": "2012-04-08-create-place-templates-65s.png",
+      "x": 700,
+      "y": 407,
+      "width": 90,
+      "height": 47,
+      "sha256": "70d606b6af9c360154c5a1546b57b30dcfa36b8e730533f6e11c82cc36605f87"
+    },
+    {
+      "file": "templates/empty-baseplate.png",
+      "source": "2012-04-08-create-place-templates-65s.png",
+      "x": 432,
+      "y": 481,
+      "width": 90,
+      "height": 47,
+      "sha256": "42ddce4b168678c9d378c27aad09f3eb3f689107270ffc6e937a2d670cef0593"
+    },
+    {
+      "file": "templates/happy-home-configure.png",
+      "source": "2012-07-03-configure-place-135.3s.png",
+      "x": 195,
+      "y": 235,
+      "width": 245,
+      "height": 134,
+      "sha256": "2da35c3ff21e201ba2dbc867eaa9ca05582ec00718e61fba5bcdac30491c930e"
+    },
+    {
+      "file": "templates/empty-baseplate-configure.png",
+      "source": "2012-07-03-configure-saved-name-168s.png",
+      "x": 195,
+      "y": 260,
+      "width": 245,
+      "height": 134,
+      "sha256": "6a395af732d6b1eece9dee171ba54d6b72b61e80a0d10d19a90485b7464e51c4"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=CQDSdt-B-dY",
+      "title": "How To Make Your Place Popular On ROBLOX",
+      "channel": "Teladox Trooper",
+      "published": "2012-04-06",
+      "width": 1280,
+      "height": 720,
+      "frames": [
+        {
+          "file": "2012-04-06-configure-place-type-222s.png",
+          "atSeconds": 222,
+          "seek": "https://www.youtube.com/watch?v=CQDSdt-B-dY&t=222s",
+          "sha256": "1e39c4fe97486617375e376abde3c285c46653271edaceb20e89970c9076a90a"
+        },
+        {
+          "file": "2012-04-06-configure-access-244s.png",
+          "atSeconds": 244,
+          "seek": "https://www.youtube.com/watch?v=CQDSdt-B-dY&t=244s",
+          "sha256": "a9faa67fbfd61045bf03d4efac86cbd7faae18284b08201a380e98121a38d028"
+        },
+        {
+          "file": "2012-04-06-configure-chat-246s.png",
+          "atSeconds": 246,
+          "seek": "https://www.youtube.com/watch?v=CQDSdt-B-dY&t=246s",
+          "sha256": "08742a3854963b53e6879aaa18d91ebd8d1f0c703b5741661512c6796fb704d3"
+        },
+        {
+          "file": "2012-04-06-configure-gear-262s.png",
+          "atSeconds": 262,
+          "seek": "https://www.youtube.com/watch?v=CQDSdt-B-dY&t=262s",
+          "sha256": "d868bc103aa4858906d129de2d454b12f75c19d3478e5b9946ead47b1f7e4fe7"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=lOIMBiDQU3o",
+      "title": "Roblox create your own game bc only",
+      "channel": "juangiraldodotcom",
+      "published": "2012-04-08",
+      "width": 1280,
+      "height": 720,
+      "frames": [
+        {
+          "file": "2012-04-08-owner-profile-create-link-18s.png",
+          "atSeconds": 18,
+          "seek": "https://www.youtube.com/watch?v=lOIMBiDQU3o&t=18s",
+          "sha256": "5d040351bea2f9471f973c1fd2ba1ec39a22da43025ad7822c6bf3e1b3a631fb"
+        },
+        {
+          "file": "2012-04-08-create-place-20.5s.png",
+          "atSeconds": 20.5,
+          "seek": "https://www.youtube.com/watch?v=lOIMBiDQU3o&t=20s",
+          "sha256": "9669ddda4f5114b88904e9a4e3896600acc982c6782c6d5043ec3bc2ba1f6b05"
+        },
+        {
+          "file": "2012-04-08-create-place-player-limit-49s.png",
+          "atSeconds": 49,
+          "seek": "https://www.youtube.com/watch?v=lOIMBiDQU3o&t=49s",
+          "sha256": "2efb4074dbe9ccb7296418e2f759ce91d6acbc477c91ca4bbeab80f9a696f228"
+        },
+        {
+          "file": "2012-04-08-create-place-default-56.8s.png",
+          "atSeconds": 56.8,
+          "seek": "https://www.youtube.com/watch?v=lOIMBiDQU3o&t=56s",
+          "sha256": "a65f11ed3fa3873f407a3aaae72c1e05dfc69a5a328b63de33c3c2854a148509"
+        },
+        {
+          "file": "2012-04-08-create-place-mega-61s.png",
+          "atSeconds": 61,
+          "seek": "https://www.youtube.com/watch?v=lOIMBiDQU3o&t=61s",
+          "sha256": "cb9acc3452b13dd2788b297c0663f1257639cf5bb1e3e752fd6a7e1922509157"
+        },
+        {
+          "file": "2012-04-08-create-place-templates-65s.png",
+          "atSeconds": 65,
+          "seek": "https://www.youtube.com/watch?v=lOIMBiDQU3o&t=65s",
+          "sha256": "7a104e518f16adb46c7abf052a5743e9c3af232e60b306ffd26f573318e2fb0f"
+        },
+        {
+          "file": "2012-04-08-created-place-detail-66.2s.png",
+          "atSeconds": 66.2,
+          "seek": "https://www.youtube.com/watch?v=lOIMBiDQU3o&t=66s",
+          "sha256": "dc94f60c1db392ba2e489904102679307be10a12f763381b4922e86d3545ef52"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=8nTq6S_ZBLs",
+      "title": "Roblox: How to edit your Places Name!",
+      "channel": "binweevilsnewstuff",
+      "published": "2012-05-13",
+      "width": 640,
+      "height": 480,
+      "frames": [
+        {
+          "file": "2012-05-13-studio-my-places-91s.png",
+          "atSeconds": 91,
+          "seek": "https://www.youtube.com/watch?v=8nTq6S_ZBLs&t=91s",
+          "sha256": "474f037112e8c891bc588fdcd4ff5093b0b7406ceff281c6c3b424502c3b4d0f"
+        },
+        {
+          "file": "2012-05-13-studio-expanded-card-102.4s.png",
+          "atSeconds": 102.4,
+          "seek": "https://www.youtube.com/watch?v=8nTq6S_ZBLs&t=102s",
+          "sha256": "5853b9cc39ebb1fb13581feb3ab83bbd3d80ee79f0abe24f571b2dcc97ba3540"
+        },
+        {
+          "file": "2012-05-13-studio-configure-place-130s.png",
+          "atSeconds": 130,
+          "seek": "https://www.youtube.com/watch?v=8nTq6S_ZBLs&t=130s",
+          "sha256": "5dd48f0e5ed26130298a465dd841321c298f9ec783ad375ed6cc7d6005dc1b33"
+        },
+        {
+          "file": "2012-05-13-studio-configure-description-143s.png",
+          "atSeconds": 143,
+          "seek": "https://www.youtube.com/watch?v=8nTq6S_ZBLs&t=143s",
+          "sha256": "9ffe893390ad8d506c9086c3176b2db285937815ced4d5276ae01897cdca33e1"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=LTuUu3IcoFM",
+      "title": "Roblox 2012 How to make a set and put models in sets",
+      "channel": "FATsponge23",
+      "published": "2012-05-19",
+      "width": 960,
+      "height": 720,
+      "frames": [
+        {
+          "file": "2012-05-19-create-set-12s.png",
+          "atSeconds": 12,
+          "seek": "https://www.youtube.com/watch?v=LTuUu3IcoFM&t=12s",
+          "sha256": "bf74f060efc21febd07e3b74973ede93c7c7ff67c8b6fbed5553ce45a9930cae"
+        },
+        {
+          "file": "2012-05-19-set-empty-29s.png",
+          "atSeconds": 29,
+          "seek": "https://www.youtube.com/watch?v=LTuUu3IcoFM&t=29s",
+          "sha256": "ea9be341b4db573bdf9a4c93a88655de80c4a62bbc6223f722da0ffb1726f8e0"
+        },
+        {
+          "file": "2012-05-19-my-stuff-add-to-set-86s.png",
+          "atSeconds": 86,
+          "seek": "https://www.youtube.com/watch?v=LTuUu3IcoFM&t=86s",
+          "sha256": "90d294c8e292acedb5e5c8b56f912fe9fdfcd5470069895918bfbd08a5ee0dba"
+        },
+        {
+          "file": "2012-05-19-set-owner-96s.png",
+          "atSeconds": 96,
+          "seek": "https://www.youtube.com/watch?v=LTuUu3IcoFM&t=96s",
+          "sha256": "6e21083a284edb28c6f5164099069a73f93a83d9dee88c8d05f16247b93ba4a0"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=gAwIm2lOxmU",
+      "title": "How to create an ad on roblox",
+      "channel": "Natasha Buttel",
+      "published": "2012-05-19",
+      "width": 898,
+      "height": 720,
+      "frames": [
+        {
+          "file": "2012-05-19-create-user-ad-40s.png",
+          "atSeconds": 40,
+          "seek": "https://www.youtube.com/watch?v=gAwIm2lOxmU&t=40s",
+          "sha256": "878cc07e925514fa0b765e1a10d775015d7fbf1e3c7b1d2197532ba48e26aa52"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=LIFytL_0WIg",
+      "title": "How to remove terrain from your place on ROBLOX",
+      "channel": "DisturbedKittie",
+      "published": "2012-06-01",
+      "width": 1440,
+      "height": 1080,
+      "frames": [
+        {
+          "file": "2012-06-01-studio-places-obc-28s.png",
+          "atSeconds": 28,
+          "seek": "https://www.youtube.com/watch?v=LIFytL_0WIg&t=28s",
+          "sha256": "895113804f3454ff584fb51a92b94e13e054980cb7a2cbe60d524a37eacb15f6"
+        },
+        {
+          "file": "2012-06-01-studio-card-description-30.2s.png",
+          "atSeconds": 30.2,
+          "seek": "https://www.youtube.com/watch?v=LIFytL_0WIg&t=30s",
+          "sha256": "bbeba0e3f8c390a5f8dbbe3389b1332511df33235089230d14ce9b8b82bd8a6d"
+        },
+        {
+          "file": "2012-06-01-studio-place-expand-35.2s.png",
+          "atSeconds": 35.2,
+          "seek": "https://www.youtube.com/watch?v=LIFytL_0WIg&t=35s",
+          "sha256": "a245bf5e788e6a86b53eefe01fe25f462ab0191ec27f14acf09783e4bb8e9415"
+        },
+        {
+          "file": "2012-06-01-studio-place-build-hover-38s.png",
+          "atSeconds": 38,
+          "seek": "https://www.youtube.com/watch?v=LIFytL_0WIg&t=38s",
+          "sha256": "302542f2c3440e960bb00397cac3e5fe27511599ce3435bfaac3163ad3592c96"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5IPOx7yW92o",
+      "title": "Roblox- How to make a Good Place | lunaxods",
+      "channel": "lunahodas",
+      "published": "2012-06-11",
+      "width": 900,
+      "height": 720,
+      "frames": [
+        {
+          "file": "2012-06-11-studio-place-limit-61.4s.png",
+          "atSeconds": 61.4,
+          "seek": "https://www.youtube.com/watch?v=5IPOx7yW92o&t=61s",
+          "sha256": "93707c2a1913dac9bc39e416b5cc68705d6c281094747730b108043d81dc3ea6"
+        },
+        {
+          "file": "2012-06-11-studio-multiple-open-69s.png",
+          "atSeconds": 69,
+          "seek": "https://www.youtube.com/watch?v=5IPOx7yW92o&t=69s",
+          "sha256": "902f6591fafcf6c319770ae5310187c33140eaa3172f46a45cab988cb1d5a5d9"
+        },
+        {
+          "file": "2012-06-11-studio-place-edit-85.4s.png",
+          "atSeconds": 85.4,
+          "seek": "https://www.youtube.com/watch?v=5IPOx7yW92o&t=85s",
+          "sha256": "bdcf9c7b68b09da87c4b6fec527d8007d32d5e376adcede5d1b1cafcb942b230"
+        },
+        {
+          "file": "2012-06-11-studio-place-connecting-87s.png",
+          "atSeconds": 87,
+          "seek": "https://www.youtube.com/watch?v=5IPOx7yW92o&t=87s",
+          "sha256": "3091065ef5e8aeb1ab0be7595d18892fca41b2602f85244227ccb90330c399fb"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Nv5V5J_yvx4",
+      "title": "ROBLOX:How to add free models to your place",
+      "channel": "Massivegman",
+      "published": "2012-06-13",
+      "width": 1280,
+      "height": 720,
+      "frames": [
+        {
+          "file": "2012-06-13-studio-my-places-31.8s.png",
+          "atSeconds": 31.8,
+          "seek": "https://www.youtube.com/watch?v=Nv5V5J_yvx4&t=31s",
+          "sha256": "2b0e1fbc41846a816b29d84ee068d84ed4dbd8c3dc5d4035b541c8a726662079"
+        },
+        {
+          "file": "2012-06-13-studio-place-expand-35.7s.png",
+          "atSeconds": 35.7,
+          "seek": "https://www.youtube.com/watch?v=Nv5V5J_yvx4&t=35s",
+          "sha256": "1b815e30cb3bf5756ec09d7caecc3c4360c66ee1372f4bbe85bf20bc26acc016"
+        },
+        {
+          "file": "2012-06-13-studio-place-expanded-36.5s.png",
+          "atSeconds": 36.5,
+          "seek": "https://www.youtube.com/watch?v=Nv5V5J_yvx4&t=36s",
+          "sha256": "b1307165e39a9f0d29567fce5217bb9e6a5aa167e80d12182670a8eeec61c68f"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=kEaTmkRvCfc",
+      "title": "Beginner Building On ROBLOX: Part 1",
+      "channel": "Hunter Reynolds",
+      "published": "2012-07-03",
+      "width": 640,
+      "height": 480,
+      "frames": [
+        {
+          "file": "2012-07-03-my-places-113.2s.png",
+          "atSeconds": 113.2,
+          "seek": "https://www.youtube.com/watch?v=kEaTmkRvCfc&t=113s",
+          "sha256": "2681c04e61e99936ffdaadac2c86b290f37958939a9533753d19e8b9bbfee210"
+        },
+        {
+          "file": "2012-07-03-configure-place-link-133.5s.png",
+          "atSeconds": 133.5,
+          "seek": "https://www.youtube.com/watch?v=kEaTmkRvCfc&t=133s",
+          "sha256": "3415c00ee49a61f318aa9e225bbc2a5549eae19d1d5f1a7f39849aa2031581e6"
+        },
+        {
+          "file": "2012-07-03-configure-place-135.3s.png",
+          "atSeconds": 135.3,
+          "seek": "https://www.youtube.com/watch?v=kEaTmkRvCfc&t=135s",
+          "sha256": "ae9a2cf441708b662ea40042c6b259e44e6f97575906d226d871a22e98b9c905"
+        },
+        {
+          "file": "2012-07-03-configure-gear-145.4s.png",
+          "atSeconds": 145.4,
+          "seek": "https://www.youtube.com/watch?v=kEaTmkRvCfc&t=145s",
+          "sha256": "9a90d02b14090d1e1a8bef71b7646a6dbf62e7c89632e558efe7284a61358950"
+        },
+        {
+          "file": "2012-07-03-configure-history-146.3s.png",
+          "atSeconds": 146.3,
+          "seek": "https://www.youtube.com/watch?v=kEaTmkRvCfc&t=146s",
+          "sha256": "118439ac2e39bd85c20998bf062bb23bf33cbf13611bc678c061bafcc027073a"
+        },
+        {
+          "file": "2012-07-03-configure-reset-147.5s.png",
+          "atSeconds": 147.5,
+          "seek": "https://www.youtube.com/watch?v=kEaTmkRvCfc&t=147s",
+          "sha256": "9e829f0a8f4ff98870414d20d2a2ab31ec171bb3e2a9aed05dba0ec379d4e983"
+        },
+        {
+          "file": "2012-07-03-configure-reset-templates-149.2s.png",
+          "atSeconds": 149.2,
+          "seek": "https://www.youtube.com/watch?v=kEaTmkRvCfc&t=149s",
+          "sha256": "9fc100ab773d61546d072f5bae87517bb0312068d1dfd3a2581edba0c5d94097"
+        },
+        {
+          "file": "2012-07-03-configure-saved-name-168s.png",
+          "atSeconds": 168,
+          "seek": "https://www.youtube.com/watch?v=kEaTmkRvCfc&t=168s",
+          "sha256": "fdac5539eaef6fb1e40ba4ea07bd452e6fbc4754a1961ba93f2ab47520bb145f"
+        },
+        {
+          "file": "2012-07-03-configure-saved-170.6s.png",
+          "atSeconds": 170.6,
+          "seek": "https://www.youtube.com/watch?v=kEaTmkRvCfc&t=170s",
+          "sha256": "3d285cdaa1c430c15840141a2763b03832a2420a789e163043de86ff98352a6c"
+        },
+        {
+          "file": "2012-07-03-configure-access-185.5s.png",
+          "atSeconds": 185.5,
+          "seek": "https://www.youtube.com/watch?v=kEaTmkRvCfc&t=185s",
+          "sha256": "ae60003d5479b8d2d8b4d454a4160c1943ed95fd12be73dd355d43630333b5e8"
+        },
+        {
+          "file": "2012-07-03-configure-genre-225.2s.png",
+          "atSeconds": 225.2,
+          "seek": "https://www.youtube.com/watch?v=kEaTmkRvCfc&t=225s",
+          "sha256": "625410ed252119a5ef391a803a56df7944f99c721fcd0b7d2646c90cc307b11f"
+        },
+        {
+          "file": "2012-07-03-configure-gear-checked-230.3s.png",
+          "atSeconds": 230.3,
+          "seek": "https://www.youtube.com/watch?v=kEaTmkRvCfc&t=230s",
+          "sha256": "8ec75b6cd674b1d9616b72703fa46e81e8fff4c6cce625eba4f1c5da45ddb71a"
+        },
+        {
+          "file": "2012-07-03-owner-place-detail-275.3s.png",
+          "atSeconds": 275.3,
+          "seek": "https://www.youtube.com/watch?v=kEaTmkRvCfc&t=275s",
+          "sha256": "a711e007bcb0dd2538fdbc85a6441c8a93693f6ffe0d6d89098bdcf15af4a6ae"
+        }
+      ]
+    }
+  ]
+}

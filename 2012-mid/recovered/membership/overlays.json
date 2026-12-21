@@ -1,0 +1,53 @@
+{
+  "scope": "The full and small OBC overlays in the June 2012 Chrome, June–July 2012 and April 2012 public asset caches agree byte for byte. The times below are file listing metadata. The June Chrome timestamps indicate later extraction. These are badge images only and establish no details about the OBC website theme.",
+  "overlays": [
+    {
+      "reference": "2012-mid/media/images/Icons/overlay_obc_small.png",
+      "width": 22,
+      "height": 12,
+      "bytes": 731,
+      "md5": "626b14fd98570fc175adc5fdfe683f6f",
+      "sha256": "7447609b2218c246f1bcd4066a35a1d94fe359e84645427f99c874a755bf5a15",
+      "sources": [
+        {
+          "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June%202012%20%28Chrome%29/http%20roblox.com/overlay_obc_small.png",
+          "lastModified": "2021-04-16 10:17"
+        },
+        {
+          "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/http%20roblox.com/overlay_obc_small%5B1%5D.png",
+          "lastModified": "2012-06-26 14:19"
+        },
+        {
+          "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/April%202012/http%20roblox.com/overlay_obc_small%5B1%5D.png",
+          "lastModified": "2012-04-17 01:12"
+        }
+      ]
+    },
+    {
+      "reference": "2012-mid/recovered/media/images/icons/overlay_obcOnly.png",
+      "width": 66,
+      "height": 19,
+      "bytes": 2039,
+      "md5": "57ede1145c87db28cf51e2355909ee49",
+      "sha256": "6fd028b6d8bab6c34e6e5fcc6fc45b8addc8a2d619f6d7d93d68de93a638370c",
+      "sources": [
+        {
+          "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June%202012%20%28Chrome%29/http%20roblox.com/overlay_obcOnly.png",
+          "lastModified": "2021-04-16 10:17"
+        },
+        {
+          "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/http%20roblox.com/overlay_obcOnly%5B1%5D.png",
+          "lastModified": "2012-06-26 16:37"
+        },
+        {
+          "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/April%202012/http%20roblox.com/overlay_obcOnly%5B1%5D.png",
+          "lastModified": "2012-04-17 01:24"
+        },
+        {
+          "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/April%202012/http%20roblox.com/overlay_obcOnly%5B1%5D~1.png",
+          "lastModified": "2012-04-19 18:26"
+        }
+      ]
+    }
+  ]
+}

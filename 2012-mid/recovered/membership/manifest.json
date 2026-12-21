@@ -1,0 +1,75 @@
+{
+  "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June%202012%20%28Chrome%29/https%20roblox.com/BuildersClubMemberships.aspx.html",
+  "period": "June 2012 Chrome archive",
+  "version": "20120621qrwefu&t=RBX2",
+  "membership": "HasBCMembership=True",
+  "file": "subscriber-20120621.fragment.html",
+  "sha256": "1ecdb9de4f59f72f699e5957173d4b30c21bbc0adf74a45ab79c6a51c468e1d3",
+  "scope": "Only the Manage Account panel and the one unavailable product are retained. Account-specific values are replaced with placeholders, and event handlers and comments have been removed. The archived source has 12 product containers and one grey, disabled current plan. The stylesheet version identifies the deployment, not the exact capture date.",
+  "styles": {
+    "file": "AllCSS-20120621qrwefu-RBX2.css",
+    "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June%202012%20%28Chrome%29/https%20roblox.com/v%3D20120621qrwefu%26t%3DRBX2.css",
+    "lastModified": "2021-04-16 10:15",
+    "bytes": 253253,
+    "md5": "932eb6bb2927ab651a1d3298a89fbf00",
+    "sha256": "2e1386e77b1c9700873181f24cc9b2f8dc2dea52a8922e6be46f5a3d0bab6148"
+  },
+  "buttons": [
+    {
+      "file": "CancelButton.png",
+      "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June%202012%20%28Chrome%29/https%20roblox.com/CancelButton.png",
+      "width": 60,
+      "height": 25,
+      "bytes": 1829,
+      "md5": "46f33e5dea692a6eb7c5464546694ac1",
+      "sha256": "e68b52e55d7215c30778b0c04a18140b5ae82dee10a6f81084d4ee96d35b8132"
+    },
+    {
+      "file": "CancelButtonMouseOver.png",
+      "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June%202012%20%28Chrome%29/https%20roblox.com/CancelButtonMouseOver.png",
+      "width": 60,
+      "height": 25,
+      "bytes": 1778,
+      "md5": "b8700ad07cf7176e6377b096b1c07b2f",
+      "sha256": "32d9054fbf8ca82e24176d44192ce6e8a489e421733f3203fd8d07d8aab20bc8"
+    },
+    {
+      "file": "UpdateCreditCardButton130.png",
+      "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June%202012%20%28Chrome%29/https%20roblox.com/UpdateCreditCardButton130.png",
+      "width": 130,
+      "height": 25,
+      "bytes": 2881,
+      "md5": "b0f91cc9edd85b4acb25fa5de847bf2a",
+      "sha256": "9311ee73aa6cb5dbd188a8a1f94fcdff7ddf6f6eb598418a0b010a4d4b0c07a3"
+    },
+    {
+      "file": "UpdateCreditCardButtonMouseOver130.png",
+      "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June%202012%20%28Chrome%29/https%20roblox.com/UpdateCreditCardButtonMouseOver130.png",
+      "width": 130,
+      "height": 25,
+      "bytes": 3287,
+      "md5": "df28f6afd0b72b15a7ecfb7ae33f8b1e",
+      "sha256": "947fe51da655898dc5c2bbc1d47bf65e0e494884a298fe35c4014afce39b16d7"
+    }
+  ],
+  "sprites": [
+    {
+      "reference": "2012-mid/media/images/BuyBC/bc_sprites_math_disabled.png",
+      "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June%202012%20%28Chrome%29/https%20roblox.com/bc_sprites_math_disabled.png",
+      "width": 512,
+      "height": 285,
+      "bytes": 57250,
+      "md5": "0d63c4f713c61f2d67306febccde531a",
+      "sha256": "8aaa8fa1de4163bff961c6c3785b2d62aa96a53f0acb3c3412fef9b87ac64fc6"
+    },
+    {
+      "reference": "2012-mid/media/images/BuyBC/bc_sprites_math_enabled.png",
+      "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June%202012%20%28Chrome%29/https%20roblox.com/bc_sprites_math_enabled.png",
+      "width": 512,
+      "height": 285,
+      "bytes": 110109,
+      "md5": "6998bf813a09b0b10f403d548073f914",
+      "sha256": "473c87b5b55d4b5be4dacbf3df535ef8d5be3db51b09a44f523af70337b2b939"
+    }
+  ]
+}

@@ -1,0 +1,1525 @@
+{
+  "scope": "Mid-June 2012 RBX2. Wayback timestamps in UTC. Content-addressed files match an image name in the listed period documents. No current named URL is treated as an original.",
+  "files": {
+    "content/21e504e643e6c21e0c90e5a1b03325f9.gif": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/21e504e643e6c21e0c90e5a1b03325f9.gif",
+      "source": "https://images.rbxcdn.com/21e504e643e6c21e0c90e5a1b03325f9.gif",
+      "width": 36,
+      "height": 36,
+      "md5": "21e504e643e6c21e0c90e5a1b03325f9",
+      "referencedBy": [
+        "signed-in/gamecard/jun21-2012_Gamecard.aspx.html"
+      ],
+      "bytes": 3480,
+      "sha256": "bf901e79b4fea71dfc26f6d723d6a0e09c62ba46da8327e8999945e62cecea13"
+    },
+    "content/3c501aea44200fb26a4139cd23f03be1.png": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/3c501aea44200fb26a4139cd23f03be1.png",
+      "source": "https://images.rbxcdn.com/3c501aea44200fb26a4139cd23f03be1.png",
+      "width": 209,
+      "height": 46,
+      "md5": "3c501aea44200fb26a4139cd23f03be1",
+      "referencedBy": [
+        "pages/gamecard.html"
+      ],
+      "bytes": 6713,
+      "sha256": "e39e45cda0bf988c5395d7bdc517f333bb4d48dff32a5bd1ba89108c4887af7f"
+    },
+    "content/40e8e87027161ccd81486cabbca65af9.png": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/40e8e87027161ccd81486cabbca65af9.png",
+      "source": "https://images.rbxcdn.com/40e8e87027161ccd81486cabbca65af9.png",
+      "width": 128,
+      "height": 96,
+      "md5": "40e8e87027161ccd81486cabbca65af9",
+      "referencedBy": [
+        "info/builders-club-membership-20120611210931.source.html",
+        "pages/builders-club-memberships.html"
+      ],
+      "bytes": 11946,
+      "sha256": "bb1f953e0b1b828b2d93eff345589ffc64ecd71dbf2f9ad0f036025eb9f92c53"
+    },
+    "content/44bf8b61b3c2d5f76837b2209dfb99b0.png": {
+      "kind": "content-addressed",
+      "original": "http://imagesak.roblox.com/44bf8b61b3c2d5f76837b2209dfb99b0.png",
+      "source": "https://images.rbxcdn.com/44bf8b61b3c2d5f76837b2209dfb99b0.png",
+      "width": 89,
+      "height": 78,
+      "md5": "44bf8b61b3c2d5f76837b2209dfb99b0",
+      "referencedBy": [
+        "pages/error-default.html"
+      ],
+      "bytes": 2737,
+      "sha256": "bc5ec978ad811c1a843573e4616fa7293254460f4f67a8795651518f29d93d4f"
+    },
+    "content/4c792571feaf5ace01d2da52e49e31de.gif": {
+      "kind": "content-addressed",
+      "original": "http://imagesak.roblox.com/4c792571feaf5ace01d2da52e49e31de.gif",
+      "source": "https://images.rbxcdn.com/4c792571feaf5ace01d2da52e49e31de.gif",
+      "width": 59,
+      "height": 96,
+      "md5": "4c792571feaf5ace01d2da52e49e31de",
+      "referencedBy": [
+        "info/contests-default-51-20120428153253.source.html",
+        "info/contests-leaders-51-20120502225825.source.html",
+        "info/privacy-20120527132924.source.html",
+        "info/terms-20120527133108.source.html",
+        "pages/error-default.html",
+        "pages/group-7.html",
+        "pages/install.html",
+        "pages/item-dominus-frigidus-48545806.html",
+        "pages/item-gear-gravity-coil-16688968.html",
+        "pages/item-shaggy-20573078.html",
+        "pages/privacy.html",
+        "pages/sets.html",
+        "pages/tos.html"
+      ],
+      "bytes": 1296,
+      "sha256": "d30db1b8152b3f4c6ecf531dc3351fc92e1bb61ebe12c5d06ee1715b1b49ef60"
+    },
+    "content/4f47987bd9f079251ce881d4e242aee2.png": {
+      "kind": "content-addressed",
+      "original": "http://imagesak.roblox.com/4f47987bd9f079251ce881d4e242aee2.png",
+      "source": "https://images.rbxcdn.com/4f47987bd9f079251ce881d4e242aee2.png",
+      "width": 150,
+      "height": 150,
+      "md5": "4f47987bd9f079251ce881d4e242aee2",
+      "referencedBy": [
+        "pages/default-root.html",
+        "pages/default.html",
+        "pages/place-crossroads-1818.html",
+        "pages/place-work-at-a-pizza-place-192800.html",
+        "pages/user-1-roblox.html",
+        "pages/user-10000.html",
+        "pages/user-103129.html"
+      ],
+      "bytes": 7814,
+      "sha256": "8b4f97bb8868e30e9864083652a41a6d41ab5453ca9286182ef6ca7fddabed9e"
+    },
+    "content/59ae08258d4d504a4af2146a462f737d.jpg": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/59ae08258d4d504a4af2146a462f737d.jpg",
+      "source": "https://images.rbxcdn.com/59ae08258d4d504a4af2146a462f737d.jpg",
+      "width": 728,
+      "height": 90,
+      "md5": "59ae08258d4d504a4af2146a462f737d",
+      "referencedBy": [
+        "info/builders-club-membership-20120611210931.source.html",
+        "pages/builders-club-memberships.html"
+      ],
+      "bytes": 23631,
+      "sha256": "fde1f3260a8b950f2a4fb7ac55eb9dc6640f0c727fd998bfe2d908584553a729"
+    },
+    "content/6acd50d6f06cb4801309f2334d6728ab.png": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/6acd50d6f06cb4801309f2334d6728ab.png",
+      "source": "https://images.rbxcdn.com/6acd50d6f06cb4801309f2334d6728ab.png",
+      "width": 50,
+      "height": 50,
+      "md5": "6acd50d6f06cb4801309f2334d6728ab",
+      "referencedBy": [
+        "info/builders-club-membership-20120611210931.source.html",
+        "pages/builders-club-memberships.html"
+      ],
+      "bytes": 1089,
+      "sha256": "384651e0ce6840633408f0736fd50c58051fc9454acfcce3e23a291581f94f9c"
+    },
+    "content/7373772141a4fbe5ea31b4063f70c92f.png": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/7373772141a4fbe5ea31b4063f70c92f.png",
+      "source": "https://images.rbxcdn.com/7373772141a4fbe5ea31b4063f70c92f.png",
+      "width": 50,
+      "height": 50,
+      "md5": "7373772141a4fbe5ea31b4063f70c92f",
+      "referencedBy": [
+        "signed-in/gamecard/jun21-2012_Gamecard.aspx.html"
+      ],
+      "bytes": 2311,
+      "sha256": "2a013ba0f7a0291ef34aad038e296de77ac65dcddd01f99f0fe1d4f056ba7594"
+    },
+    "content/74104129fdb7cfdc52df5a4ced47b914.jpg": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/74104129fdb7cfdc52df5a4ced47b914.jpg",
+      "source": "https://images.rbxcdn.com/74104129fdb7cfdc52df5a4ced47b914.jpg",
+      "width": 113,
+      "height": 85,
+      "md5": "74104129fdb7cfdc52df5a4ced47b914",
+      "referencedBy": [
+        "pages/gamecard.html"
+      ],
+      "bytes": 5040,
+      "sha256": "350b2d13c1fd3c834142083144f129eaac1b732b161001f48743a17558da7d60"
+    },
+    "content/745dd5e4b95c4394dad35a4ce95169d3.png": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/745dd5e4b95c4394dad35a4ce95169d3.png",
+      "source": "https://images.rbxcdn.com/745dd5e4b95c4394dad35a4ce95169d3.png",
+      "width": 192,
+      "height": 54,
+      "md5": "745dd5e4b95c4394dad35a4ce95169d3",
+      "referencedBy": [
+        "pages/gamecard.html"
+      ],
+      "bytes": 10638,
+      "sha256": "39514269fa2fb7020838d8a504daf8ba2f790e5ac03a404ce02f6e982b9e33b3"
+    },
+    "content/76e72313110e023fcdb577302205b21b.png": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/76e72313110e023fcdb577302205b21b.png",
+      "source": "https://images.rbxcdn.com/76e72313110e023fcdb577302205b21b.png",
+      "width": 216,
+      "height": 29,
+      "md5": "76e72313110e023fcdb577302205b21b",
+      "referencedBy": [
+        "pages/gamecard.html"
+      ],
+      "bytes": 4226,
+      "sha256": "5d73d97c83d0885633095a90e3d59d610bdfc37a6cd54f8b875b0f5bb19c01b4"
+    },
+    "content/89643386849588ef1b8aa93e858b0b1c.png": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/89643386849588ef1b8aa93e858b0b1c.png",
+      "source": "https://images.rbxcdn.com/89643386849588ef1b8aa93e858b0b1c.png",
+      "width": 210,
+      "height": 38,
+      "md5": "89643386849588ef1b8aa93e858b0b1c",
+      "referencedBy": [
+        "pages/gamecard.html"
+      ],
+      "bytes": 3430,
+      "sha256": "057476cd9b7ced0529aff964af7ec92e1e79781dc90041125fbe64d451311a02"
+    },
+    "content/8b8cf1f183013f7f57bf47f6962cfb42.png": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/8b8cf1f183013f7f57bf47f6962cfb42.png",
+      "source": "https://images.rbxcdn.com/8b8cf1f183013f7f57bf47f6962cfb42.png",
+      "width": 126,
+      "height": 88,
+      "md5": "8b8cf1f183013f7f57bf47f6962cfb42",
+      "referencedBy": [
+        "pages/gamecard.html"
+      ],
+      "bytes": 17198,
+      "sha256": "742de1e856b763679290bf4d2322e08ac295634bd2a03a52f30334c11022cac0"
+    },
+    "content/8ebb2881fce3e607b89fd0ecd9273f64.png": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/8ebb2881fce3e607b89fd0ecd9273f64.png",
+      "source": "https://images.rbxcdn.com/8ebb2881fce3e607b89fd0ecd9273f64.png",
+      "width": 50,
+      "height": 50,
+      "md5": "8ebb2881fce3e607b89fd0ecd9273f64",
+      "referencedBy": [
+        "signed-in/gamecard/jun21-2012_Gamecard.aspx.html"
+      ],
+      "bytes": 2067,
+      "sha256": "ec1d9f05d057f0e77aa895e32eacb7f3e027d62a560bf153719a8ce3ff8ef9ac"
+    },
+    "content/a6074b0f9c0711ee85255486fc8dc82f.png": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/a6074b0f9c0711ee85255486fc8dc82f.png",
+      "source": "https://images.rbxcdn.com/a6074b0f9c0711ee85255486fc8dc82f.png",
+      "width": 253,
+      "height": 63,
+      "md5": "a6074b0f9c0711ee85255486fc8dc82f",
+      "referencedBy": [
+        "pages/gamecard.html"
+      ],
+      "bytes": 6683,
+      "sha256": "4d176ce7dee94ea65c35438e9b9293c85f2405f25636d30ed58cd5eee9ace7c8"
+    },
+    "content/ae49a0737dafa0b3c5fcd175bf5f8ef7.jpg": {
+      "kind": "content-addressed",
+      "original": "http://imagesak.roblox.com/ae49a0737dafa0b3c5fcd175bf5f8ef7.jpg",
+      "source": "https://images.rbxcdn.com/ae49a0737dafa0b3c5fcd175bf5f8ef7.jpg",
+      "width": 13,
+      "height": 13,
+      "md5": "ae49a0737dafa0b3c5fcd175bf5f8ef7",
+      "referencedBy": [
+        "signed-in/messages/jun29-2012_My-Messages.aspx.html"
+      ],
+      "bytes": 661,
+      "sha256": "7f26be40cae19fcb8310aa3cdc4b2905e8e6fb28a21daa7a9732ab6fddab6420"
+    },
+    "content/b570eae4af5a1e056c7a9b9f2fcc1213.png": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/b570eae4af5a1e056c7a9b9f2fcc1213.png",
+      "source": "https://images.rbxcdn.com/b570eae4af5a1e056c7a9b9f2fcc1213.png",
+      "width": 199,
+      "height": 39,
+      "md5": "b570eae4af5a1e056c7a9b9f2fcc1213",
+      "referencedBy": [
+        "pages/gamecard.html"
+      ],
+      "bytes": 3561,
+      "sha256": "52cdbba7fa66eb54646f271d5b0727cf945078ef86f3e0b8d0bb160509eca61c"
+    },
+    "content/b92246c852ef789ec8edba47fabed179.png": {
+      "kind": "content-addressed",
+      "original": "http://imagesak.roblox.com/b92246c852ef789ec8edba47fabed179.png",
+      "source": "https://images.rbxcdn.com/b92246c852ef789ec8edba47fabed179.png",
+      "width": 59,
+      "height": 81,
+      "md5": "b92246c852ef789ec8edba47fabed179",
+      "referencedBy": [
+        "info/contests-default-51-20120428153253.source.html",
+        "info/contests-leaders-51-20120502225825.source.html",
+        "info/privacy-20120527132924.source.html",
+        "info/terms-20120527133108.source.html",
+        "pages/error-default.html",
+        "pages/group-7.html",
+        "pages/install.html",
+        "pages/item-dominus-frigidus-48545806.html",
+        "pages/item-gear-gravity-coil-16688968.html",
+        "pages/item-shaggy-20573078.html",
+        "pages/privacy.html",
+        "pages/sets.html",
+        "pages/tos.html"
+      ],
+      "bytes": 8251,
+      "sha256": "b1cf51d1fb242cbffbd4a67706a7d2c994f29ac848044608d3b03963f3eb44ba"
+    },
+    "content/ca1f8751be9a2d991e0beb2ef057d92c.png": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/ca1f8751be9a2d991e0beb2ef057d92c.png",
+      "source": "https://images.rbxcdn.com/ca1f8751be9a2d991e0beb2ef057d92c.png",
+      "width": 192,
+      "height": 43,
+      "md5": "ca1f8751be9a2d991e0beb2ef057d92c",
+      "referencedBy": [
+        "pages/gamecard.html"
+      ],
+      "bytes": 3064,
+      "sha256": "fec4457cddbb0588e97698c9439c16f3ce05eff8dc2c554861f2c3c061a079e5"
+    },
+    "content/d336ee04da07fc0727f82eee90be2ec3.png": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/d336ee04da07fc0727f82eee90be2ec3.png",
+      "source": "https://images.rbxcdn.com/d336ee04da07fc0727f82eee90be2ec3.png",
+      "width": 187,
+      "height": 33,
+      "md5": "d336ee04da07fc0727f82eee90be2ec3",
+      "referencedBy": [
+        "pages/gamecard.html"
+      ],
+      "bytes": 2605,
+      "sha256": "43a6c6c55e5a04128ddcb878e5beb5dc4db6b341edf9c23ffcaa272e71f25143"
+    },
+    "content/d54d2aaebc53f81707286632ff0dfe41.jpg": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/d54d2aaebc53f81707286632ff0dfe41.jpg",
+      "source": "https://images.rbxcdn.com/d54d2aaebc53f81707286632ff0dfe41.jpg",
+      "width": 555,
+      "height": 261,
+      "md5": "d54d2aaebc53f81707286632ff0dfe41",
+      "referencedBy": [
+        "pages/gamecard.html"
+      ],
+      "bytes": 35745,
+      "sha256": "234dd1784beb731d3157603b7bfe44495960b22d6b401af5561d7834f6a97d85"
+    },
+    "content/d6e42c80c3ce1777817a2b418ae1fa90.png": {
+      "kind": "content-addressed",
+      "original": "http://imagesak.roblox.com/d6e42c80c3ce1777817a2b418ae1fa90.png",
+      "source": "https://images.rbxcdn.com/d6e42c80c3ce1777817a2b418ae1fa90.png",
+      "width": 12,
+      "height": 12,
+      "md5": "d6e42c80c3ce1777817a2b418ae1fa90",
+      "referencedBy": [
+        "signed-in/chat-party/jun25-2012_chat-and-party-dock.fragment.html",
+        "signed-in/friends/jun25-2012_My-EditFriends-2.aspx.html",
+        "signed-in/friends/jun29-2012_My-EditFriends-1.aspx.html",
+        "signed-in/friends/jun29-2012_My-FriendInvitation.aspx.html",
+        "signed-in/groups/jun29-2012_Groups-group.aspx.html",
+        "signed-in/groups/jun29-2012_My-GroupAdmin-1.aspx.html",
+        "signed-in/groups/jun29-2012_My-GroupAdmin-2.aspx.html",
+        "signed-in/groups/jun29-2012_My-GroupAdmin-3.aspx.html",
+        "signed-in/groups/jun29-2012_My-Groups.aspx.html",
+        "signed-in/home/jun25-2012_My-Home.aspx.html",
+        "signed-in/messages/jun25-2012_My-PrivateMessage.aspx.html",
+        "signed-in/messages/jun29-2012_My-Messages.aspx.html"
+      ],
+      "bytes": 122,
+      "sha256": "95bf15498972fffae1f7b0587db98253682d762aa4902e7e1e9bdb0a63e71a46"
+    },
+    "content/e4ea14a2abc036fb2f3a62132e8a15a5.png": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/e4ea14a2abc036fb2f3a62132e8a15a5.png",
+      "source": "https://images.rbxcdn.com/e4ea14a2abc036fb2f3a62132e8a15a5.png",
+      "width": 75,
+      "height": 75,
+      "md5": "e4ea14a2abc036fb2f3a62132e8a15a5",
+      "referencedBy": [
+        "pages/gamecard.html",
+        "signed-in/gamecard/jun21-2012_Gamecard.aspx.html"
+      ],
+      "bytes": 5597,
+      "sha256": "656bd63d49b79561a4a6bb466b3fb5809a38785d81b72d97607f9ea84930bc92"
+    },
+    "content/f09e8a2958496c8e472caef9e0d685ec.png": {
+      "kind": "content-addressed",
+      "original": "https://s3.amazonaws.com/images.roblox.com/f09e8a2958496c8e472caef9e0d685ec.png",
+      "source": "https://images.rbxcdn.com/f09e8a2958496c8e472caef9e0d685ec.png",
+      "width": 107,
+      "height": 107,
+      "md5": "f09e8a2958496c8e472caef9e0d685ec",
+      "referencedBy": [
+        "pages/gamecard.html"
+      ],
+      "bytes": 6086,
+      "sha256": "7342dc0b301babd40509d05e39213fc1db683f16c69ccd8716f3858c730ff204"
+    },
+    "css/AllCSS-20120426-RBX2.css": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20120426&t=RBX2",
+      "source": "https://web.archive.org/web/20120429031242id_/http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20120426&t=RBX2",
+      "timestamp": "20120429031242",
+      "lastModified": "Sat, 28 Apr 2012 18:44:15 GMT",
+      "mime": "text/css",
+      "md5": "bafc1c2ed317e5c2fc994a6225afc888",
+      "sha256": "53db83f0c41a262b843f9787a708143deeec9ee448085551d752b268779c836f",
+      "referencedBy": [
+        "info/builders-club-membership-20120611210931.source.html",
+        "info/contests-default-20120120011926.source.html",
+        "info/contests-default-51-20120428153253.source.html",
+        "info/contests-history-20120614071310.source.html",
+        "info/contests-leaders-50-20120320225921.source.html",
+        "info/contests-leaders-51-20120502225825.source.html",
+        "info/contests-prizes-50-20120320225929.source.html",
+        "info/contests-prizes-51-20120807063528.source.html",
+        "info/help-builderman-20120614070902.source.html",
+        "info/parents-20120614070928.source.html",
+        "info/parents-builders-club-20120611200817.source.html",
+        "info/parents-faqs-20120611200350.source.html",
+        "info/parents-keeping-kids-safe-20120611201246.source.html",
+        "info/parents-learning-20120611201346.source.html",
+        "info/parents-what-parents-are-saying-20120611201329.source.html",
+        "info/privacy-20120527132924.source.html",
+        "info/privacy-mode-20120614070504.source.html",
+        "info/terms-20120527133108.source.html",
+        "pages/badges.html",
+        "pages/browse.html",
+        "pages/builders-club-memberships.html",
+        "pages/buy-robux.html",
+        "pages/catalog-bestselling-c10.html",
+        "pages/catalog-publicdomain-c10.html",
+        "pages/catalog.html",
+        "pages/contests-june.html",
+        "pages/contests.html",
+        "pages/default-root.html",
+        "pages/default.html",
+        "pages/error-default.html",
+        "pages/forum-default.html",
+        "pages/forum-search.html",
+        "pages/forum-showforum-13.html",
+        "pages/forum-showforum-14.html",
+        "pages/forum-showpost-69896236.html",
+        "pages/games-pastweek.html",
+        "pages/games-relevance.html",
+        "pages/games-topfavorites.html",
+        "pages/games.html",
+        "pages/group-7.html",
+        "pages/group-8.html",
+        "pages/help-builderman.html",
+        "pages/install.html",
+        "pages/item-2009-roblox-visor-7135977.html",
+        "pages/item-bluesteel-egg-of-genius-1533893.html",
+        "pages/item-dominus-frigidus-48545806.html",
+        "pages/item-gear-gravity-coil-16688968.html",
+        "pages/item-shaggy-20573078.html",
+        "pages/item-shirt-alien-82713101.html",
+        "pages/login-newage.html",
+        "pages/login-reset.html",
+        "pages/login.html",
+        "pages/parents.html",
+        "pages/place-crossroads-1818.html",
+        "pages/place-work-at-a-pizza-place-192800.html",
+        "pages/privacy.html",
+        "pages/sets.html",
+        "pages/tos.html",
+        "pages/user-1-roblox.html",
+        "pages/user-10000.html",
+        "pages/user-103129.html",
+        "signed-in/friends/jun25-2012_My-EditFriends-2.aspx.html",
+        "signed-in/friends/jun29-2012_My-EditFriends-1.aspx.html",
+        "signed-in/friends/jun29-2012_My-FriendInvitation.aspx.html",
+        "signed-in/gamecard/jun21-2012_Gamecard.aspx.html",
+        "signed-in/groups/jun29-2012_Groups-group.aspx.html",
+        "signed-in/groups/jun29-2012_My-GroupAdmin-1.aspx.html",
+        "signed-in/groups/jun29-2012_My-GroupAdmin-2.aspx.html",
+        "signed-in/groups/jun29-2012_My-GroupAdmin-3.aspx.html",
+        "signed-in/groups/jun29-2012_My-Groups.aspx.html",
+        "signed-in/home/jun25-2012_My-Home.aspx.html",
+        "signed-in/messages/jun25-2012_My-PrivateMessage.aspx.html",
+        "signed-in/messages/jun29-2012_My-Messages.aspx.html"
+      ],
+      "bytes": 248037
+    },
+    "css/AllCSS-20120607bqrwefu-RBX2.css": {
+      "kind": "wayback",
+      "original": "https://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20120607bqrwefu&t=RBX2",
+      "source": "https://web.archive.org/web/20120611211431id_/http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20120607bqrwefu&t=RBX2",
+      "timestamp": "20120611211431",
+      "lastModified": "Mon, 11 Jun 2012 21:09:49 GMT",
+      "mime": "text/css",
+      "md5": "4bbfcbf60c6905118f9b57448784ec0c",
+      "sha256": "a17d63062ed5d69148b6648e3d6ed6ef5e54cee3a5ccc1b8f608bbfad78dc404",
+      "referencedBy": [
+        "info/builders-club-membership-20120611210931.source.html",
+        "info/contests-default-20120120011926.source.html",
+        "info/contests-default-51-20120428153253.source.html",
+        "info/contests-history-20120614071310.source.html",
+        "info/contests-leaders-50-20120320225921.source.html",
+        "info/contests-leaders-51-20120502225825.source.html",
+        "info/contests-prizes-50-20120320225929.source.html",
+        "info/contests-prizes-51-20120807063528.source.html",
+        "info/help-builderman-20120614070902.source.html",
+        "info/parents-20120614070928.source.html",
+        "info/parents-builders-club-20120611200817.source.html",
+        "info/parents-faqs-20120611200350.source.html",
+        "info/parents-keeping-kids-safe-20120611201246.source.html",
+        "info/parents-learning-20120611201346.source.html",
+        "info/parents-what-parents-are-saying-20120611201329.source.html",
+        "info/privacy-20120527132924.source.html",
+        "info/privacy-mode-20120614070504.source.html",
+        "info/terms-20120527133108.source.html",
+        "pages/badges.html",
+        "pages/browse.html",
+        "pages/builders-club-memberships.html",
+        "pages/buy-robux.html",
+        "pages/catalog-bestselling-c10.html",
+        "pages/catalog-publicdomain-c10.html",
+        "pages/catalog.html",
+        "pages/contests-june.html",
+        "pages/contests.html",
+        "pages/default-root.html",
+        "pages/default.html",
+        "pages/error-default.html",
+        "pages/forum-default.html",
+        "pages/forum-search.html",
+        "pages/forum-showforum-13.html",
+        "pages/forum-showforum-14.html",
+        "pages/forum-showpost-69896236.html",
+        "pages/games-pastweek.html",
+        "pages/games-relevance.html",
+        "pages/games-topfavorites.html",
+        "pages/games.html",
+        "pages/group-7.html",
+        "pages/group-8.html",
+        "pages/help-builderman.html",
+        "pages/install.html",
+        "pages/item-2009-roblox-visor-7135977.html",
+        "pages/item-bluesteel-egg-of-genius-1533893.html",
+        "pages/item-dominus-frigidus-48545806.html",
+        "pages/item-gear-gravity-coil-16688968.html",
+        "pages/item-shaggy-20573078.html",
+        "pages/item-shirt-alien-82713101.html",
+        "pages/login-newage.html",
+        "pages/login-reset.html",
+        "pages/login.html",
+        "pages/parents.html",
+        "pages/place-crossroads-1818.html",
+        "pages/place-work-at-a-pizza-place-192800.html",
+        "pages/privacy.html",
+        "pages/sets.html",
+        "pages/tos.html",
+        "pages/user-1-roblox.html",
+        "pages/user-10000.html",
+        "pages/user-103129.html",
+        "signed-in/friends/jun25-2012_My-EditFriends-2.aspx.html",
+        "signed-in/friends/jun29-2012_My-EditFriends-1.aspx.html",
+        "signed-in/friends/jun29-2012_My-FriendInvitation.aspx.html",
+        "signed-in/gamecard/jun21-2012_Gamecard.aspx.html",
+        "signed-in/groups/jun29-2012_Groups-group.aspx.html",
+        "signed-in/groups/jun29-2012_My-GroupAdmin-1.aspx.html",
+        "signed-in/groups/jun29-2012_My-GroupAdmin-2.aspx.html",
+        "signed-in/groups/jun29-2012_My-GroupAdmin-3.aspx.html",
+        "signed-in/groups/jun29-2012_My-Groups.aspx.html",
+        "signed-in/home/jun25-2012_My-Home.aspx.html",
+        "signed-in/messages/jun25-2012_My-PrivateMessage.aspx.html",
+        "signed-in/messages/jun29-2012_My-Messages.aspx.html"
+      ],
+      "bytes": 251483
+    },
+    "js/Item.js": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/js/Item.js",
+      "source": "https://web.archive.org/web/20120612220616id_/http://www.roblox.com/js/Item.js",
+      "timestamp": "20120612220616",
+      "lastModified": "Tue, 01 May 2012 21:03:36 GMT",
+      "mime": "application/x-javascript",
+      "sha256": "d1ab67f6d38b80c3ca409bc59feb91ee7573368bc915735249e52df533207c72",
+      "bytes": 1659,
+      "md5": "e5b234f938f49af75d28d1d3f4a87b45"
+    },
+    "media/c505e3141b0b74ca6bc0d506d17263c5.png": {
+      "kind": "wayback",
+      "original": "https://s3.amazonaws.com/t4.roblox.com/c505e3141b0b74ca6bc0d506d17263c5",
+      "source": "https://web.archive.org/web/20120901134818id_/https://s3.amazonaws.com/t4.roblox.com/c505e3141b0b74ca6bc0d506d17263c5",
+      "timestamp": "20120901134818",
+      "lastModified": "Wed, 23 Mar 2011 23:19:51 GMT",
+      "mime": "image/png",
+      "width": 150,
+      "height": 200,
+      "md5": "c505e3141b0b74ca6bc0d506d17263c5",
+      "sha256": "57cb252a540beef406f072bc9c1764cea216766c901e7ecc58bb64b79af640ea",
+      "referencedBy": [
+        "pages/login-newage.html",
+        "pages/login.html"
+      ],
+      "bytes": 16079
+    },
+    "media/da0d41666e584e46909c5960b7ec9682.jpg": {
+      "kind": "wayback",
+      "original": "http://t1ak.roblox.com/da0d41666e584e46909c5960b7ec9682",
+      "source": "https://web.archive.org/web/20120615211243id_/http://t1ak.roblox.com/da0d41666e584e46909c5960b7ec9682",
+      "timestamp": "20120615211243",
+      "lastModified": "Tue, 15 May 2012 18:11:55 GMT",
+      "mime": "image/jpeg",
+      "width": 420,
+      "height": 230,
+      "md5": "da0d41666e584e46909c5960b7ec9682",
+      "sha256": "86832e89551fa04ce8fd66472ac899211eefdc076aa1fe0d8a1f06cb204c1e4e",
+      "referencedBy": [
+        "pages/default-root.html",
+        "pages/default.html",
+        "pages/place-crossroads-1818.html",
+        "pages/user-1-roblox.html"
+      ],
+      "bytes": 48396
+    },
+    "media/ff9dcf4bbfb9b53fd208d894815e7dcb.png": {
+      "kind": "wayback",
+      "original": "https://s3.amazonaws.com/t0.roblox.com/ff9dcf4bbfb9b53fd208d894815e7dcb",
+      "source": "https://web.archive.org/web/20120901134821id_/https://s3.amazonaws.com/t0.roblox.com/ff9dcf4bbfb9b53fd208d894815e7dcb",
+      "timestamp": "20120901134821",
+      "lastModified": "Wed, 23 Mar 2011 23:12:28 GMT",
+      "mime": "image/png",
+      "width": 150,
+      "height": 200,
+      "md5": "ff9dcf4bbfb9b53fd208d894815e7dcb",
+      "sha256": "536e6225d43174334a39dde5bcf9ed564bc4f106811eee7c89cf8f3dab10e274",
+      "referencedBy": [
+        "pages/login-newage.html",
+        "pages/login.html"
+      ],
+      "bytes": 20371
+    },
+    "media/Forum/skins/default/images/icon_mini_topic.gif": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/Forum/skins/default/images/icon_mini_topic.gif",
+      "source": "https://web.archive.org/web/20120612035330id_/http://www.roblox.com/Forum/skins/default/images/icon_mini_topic.gif",
+      "timestamp": "20120612035330",
+      "lastModified": "Tue, 14 Feb 2012 00:00:40 GMT",
+      "mime": "image/gif",
+      "width": 15,
+      "height": 10,
+      "md5": "e0d5bc53c0a61897bf54d1e1ff1c2ff1",
+      "sha256": "384ec76472406b3baf0c70436c7b18bdbe63cf5080ecfe3ca783873a0d771988",
+      "referencedBy": [
+        "pages/forum-default.html",
+        "pages/forum-showforum-13.html",
+        "pages/forum-showforum-14.html"
+      ],
+      "bytes": 100
+    },
+    "media/Forum/skins/default/images/newpost.gif": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/Forum/skins/default/images/newpost.gif",
+      "source": "https://web.archive.org/web/20120426172938id_/http://www.roblox.com/Forum/skins/default/images/newpost.gif",
+      "timestamp": "20120426172938",
+      "lastModified": "Tue, 14 Feb 2012 00:00:40 GMT",
+      "mime": "image/gif",
+      "width": 77,
+      "height": 18,
+      "md5": "4b64c0c65f2baf3dea3ebaae926eaf5e",
+      "sha256": "de05dc0565c16f4f8d8b0d4449464f3820d504c52b28eed54e11c6bfee9acabc",
+      "referencedBy": [
+        "pages/forum-showpost-69896236.html"
+      ],
+      "bytes": 2365
+    },
+    "media/Forum/skins/default/images/newtopic.gif": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/Forum/skins/default/images/newtopic.gif",
+      "source": "https://web.archive.org/web/20120329205737id_/http://www.roblox.com/Forum/skins/default/images/newtopic.gif",
+      "timestamp": "20120329205737",
+      "lastModified": "Tue, 14 Feb 2012 00:00:40 GMT",
+      "mime": "image/gif",
+      "width": 113,
+      "height": 24,
+      "md5": "1c46531bbde0361f912f5c20dcc489c3",
+      "sha256": "b276770cc261e0946a3c9419bc38ec4c8d534b22d57bb8ce85871477d8784d4d",
+      "referencedBy": [
+        "pages/forum-showforum-13.html",
+        "pages/forum-showforum-14.html"
+      ],
+      "bytes": 2355
+    },
+    "media/images/abuse.PNG": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/abuse.PNG?v=2",
+      "source": "https://web.archive.org/web/20120329190544id_/http://www.roblox.com/images/abuse.PNG?v=2",
+      "timestamp": "20120329190544",
+      "lastModified": "Tue, 14 Feb 2012 00:00:40 GMT",
+      "mime": "image/png",
+      "width": 19,
+      "height": 19,
+      "md5": "ba5bc1c87912d364aa377f8368e86ee9",
+      "sha256": "54d4c816151fc2f95c82c06a8a65f9b62808ff0378fe7b9aadbe8e75097c9d02",
+      "referencedBy": [
+        "pages/group-7.html",
+        "pages/group-8.html",
+        "pages/sets.html",
+        "signed-in/groups/jun29-2012_Groups-group.aspx.html",
+        "signed-in/groups/jun29-2012_My-Groups.aspx.html"
+      ],
+      "bytes": 3529
+    },
+    "media/images/arrow_36px_left.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/arrow_36px_left.png",
+      "source": "https://web.archive.org/web/20120614032936id_/http://www.roblox.com/images/arrow_36px_left.png",
+      "timestamp": "20120614032936",
+      "lastModified": "Thu, 05 Apr 2012 00:04:04 GMT",
+      "mime": "image/png",
+      "width": 36,
+      "height": 36,
+      "md5": "9eef81d37a8965f6209c4d1000bebf38",
+      "sha256": "4c94a025318d732662ff2523228bd59a237c09fb96ea4689dc3d6d84d37a7076",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css"
+      ],
+      "bytes": 966
+    },
+    "media/images/arrow_36px_right.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/arrow_36px_right.png",
+      "source": "https://web.archive.org/web/20120612021613id_/http://www.roblox.com/images/arrow_36px_right.png",
+      "timestamp": "20120612021613",
+      "lastModified": "Thu, 05 Apr 2012 00:04:04 GMT",
+      "mime": "image/png",
+      "width": 36,
+      "height": 36,
+      "md5": "15d5488e5acb0640c4381bed002f1a17",
+      "sha256": "d0bd82f77bd1be86860f0224b4aaa2e4130fc8a8fc28af0ea1b6329fb6248cd9",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css"
+      ],
+      "bytes": 973
+    },
+    "media/images/assetIcons/limited.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/assetIcons/limited.png",
+      "source": "https://web.archive.org/web/20120410052625id_/http://www.roblox.com/images/assetIcons/limited.png",
+      "timestamp": "20120410052625",
+      "lastModified": "Thu, 05 Apr 2012 00:04:06 GMT",
+      "mime": "image/png",
+      "width": 66,
+      "height": 13,
+      "md5": "532e54e5ff6266bbf26e583dab4d6765",
+      "sha256": "4fc72171e46eff22a0876b3428b95961899e26303f6163988fafc4045a3dfdff",
+      "referencedBy": [
+        "pages/catalog-bestselling-c10.html",
+        "pages/catalog-publicdomain-c10.html",
+        "pages/catalog.html",
+        "pages/user-1-roblox.html",
+        "pages/user-10000.html",
+        "pages/user-103129.html"
+      ],
+      "bytes": 697
+    },
+    "media/images/BattleIcon.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/BattleIcon.png",
+      "source": "https://web.archive.org/web/20120418222357id_/http://www.roblox.com/images/BattleIcon.png",
+      "timestamp": "20120418222357",
+      "lastModified": "Tue, 14 Feb 2012 00:00:40 GMT",
+      "mime": "image/png",
+      "width": 50,
+      "height": 50,
+      "md5": "66cdb803d34043ab0b776ba88baffdf0",
+      "sha256": "799731a99009d7a636cd1ea911153abef97a5e5454b3df0868222c5d56529f58",
+      "referencedBy": [
+        "pages/install.html"
+      ],
+      "bytes": 2093
+    },
+    "media/images/bbbsealh1US.gif": {
+      "kind": "wayback",
+      "original": "https://www.roblox.com/images/bbbsealh1US.gif",
+      "source": "https://web.archive.org/web/20120410054139id_/http://www.roblox.com/images/bbbsealh1US.gif",
+      "timestamp": "20120410054139",
+      "lastModified": "Tue, 14 Feb 2012 00:00:40 GMT",
+      "mime": "image/gif",
+      "width": 135,
+      "height": 51,
+      "md5": "c61151883c4965d0465d04aee015d7cc",
+      "sha256": "837900f7144853c370c5d2bc151973060183560b19daa451a3279080d7c39dc7",
+      "referencedBy": [
+        "info/parents-20120614070928.source.html",
+        "pages/login-newage.html",
+        "pages/parents.html"
+      ],
+      "bytes": 1492
+    },
+    "media/images/bc_page_icon_sprites.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/bc_page_icon_sprites.png?v=2",
+      "source": "https://web.archive.org/web/20120612011612id_/http://www.roblox.com/images/bc_page_icon_sprites.png?v=2",
+      "timestamp": "20120612011612",
+      "lastModified": "Thu, 05 Apr 2012 00:04:04 GMT",
+      "mime": "image/png",
+      "width": 34,
+      "height": 360,
+      "md5": "d3f32aff34d6015f1e429fcf9bd944ae",
+      "sha256": "6407acd4006b9b3fedd98ed3d4d9807d613b5e0937f95ceee95546e4a5ee6a1c",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css"
+      ],
+      "bytes": 20064
+    },
+    "media/images/btn_green_30h_t1.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/btn_green_30h_t1.png",
+      "source": "https://web.archive.org/web/20120612002321id_/http://www.roblox.com/images/btn_green_30h_t1.png",
+      "timestamp": "20120612002321",
+      "lastModified": "Thu, 05 Apr 2012 00:04:04 GMT",
+      "mime": "image/png",
+      "width": 4,
+      "height": 60,
+      "md5": "0fe6c2d66401526596a383f859972300",
+      "sha256": "f89911af8bac609d29e68a214c004da6fe18f8bc9ebb6034cf750eb3e8b4b2c5",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css",
+        "signed-in/css-maps/modals-buttons-boxes.css"
+      ],
+      "bytes": 350
+    },
+    "media/images/btn_green_30h_t2.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/btn_green_30h_t2.png",
+      "source": "https://web.archive.org/web/20120611220828id_/http://www.roblox.com/images/btn_green_30h_t2.png",
+      "timestamp": "20120611220828",
+      "lastModified": "Thu, 05 Apr 2012 00:04:04 GMT",
+      "mime": "image/png",
+      "width": 846,
+      "height": 60,
+      "md5": "da40756f2f22dd87ff61a7a6f68cfec0",
+      "sha256": "ef6ce2bfd6104ac21fa3be4c083fbe5381686817aac13dccc7a380c2cc1355a5",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css",
+        "signed-in/css-maps/modals-buttons-boxes.css"
+      ],
+      "bytes": 1007
+    },
+    "media/images/btn_red_30h_t1.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/btn_red_30h_t1.png",
+      "source": "https://web.archive.org/web/20120614025513id_/http://www.roblox.com/images/btn_red_30h_t1.png",
+      "timestamp": "20120614025513",
+      "lastModified": "Thu, 05 Apr 2012 00:04:04 GMT",
+      "mime": "image/png",
+      "width": 4,
+      "height": 60,
+      "md5": "665153db5b87a5f3464096611c67a2ea",
+      "sha256": "5780e03b168769b5cf2143a7a76806a6ebe49eee290aa28320f51992862827be",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css",
+        "signed-in/css-maps/modals-buttons-boxes.css"
+      ],
+      "bytes": 425
+    },
+    "media/images/btn_red_30h_t2.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/btn_red_30h_t2.png",
+      "source": "https://web.archive.org/web/20120614025509id_/http://www.roblox.com/images/btn_red_30h_t2.png",
+      "timestamp": "20120614025509",
+      "lastModified": "Thu, 05 Apr 2012 00:04:04 GMT",
+      "mime": "image/png",
+      "width": 846,
+      "height": 60,
+      "md5": "814c90c6dff8cdd7363af988a66bdae3",
+      "sha256": "2658bf6dc53f42c64c598c86bade849160c5b2585a7dcfff77f698be0260f1b3",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css",
+        "signed-in/css-maps/modals-buttons-boxes.css"
+      ],
+      "bytes": 1060
+    },
+    "media/images/btn-login_dropdown.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/btn-login_dropdown.png",
+      "source": "https://web.archive.org/web/20120614034141id_/http://www.roblox.com/images/btn-login_dropdown.png",
+      "timestamp": "20120614034141",
+      "lastModified": "Tue, 29 May 2012 22:51:32 GMT",
+      "mime": "image/png",
+      "width": 62,
+      "height": 81,
+      "md5": "27bbfc0e1e9cae14b23fe520c1ac5162",
+      "sha256": "641a5352f53b71f264fc086dca26121f82144445d33673faa18170e8166096ff",
+      "referencedBy": [
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css",
+        "signed-in/css-maps/header-subnav.css"
+      ],
+      "bytes": 1534
+    },
+    "media/images/buildersClubPage_buyRobux_44px.png": {
+      "kind": "wayback",
+      "original": "https://www.roblox.com/images/buildersClubPage_buyRobux_44px.png",
+      "source": "https://web.archive.org/web/20120612013912id_/http://www.roblox.com/images/buildersClubPage_buyRobux_44px.png",
+      "timestamp": "20120612013912",
+      "lastModified": "Thu, 05 Apr 2012 00:04:04 GMT",
+      "mime": "image/png",
+      "width": 205,
+      "height": 88,
+      "md5": "e389e0316fb7b0c7e38219a411a12993",
+      "sha256": "539c44a065ff7be923e48525e0612490b1dc5d2ece47dd005675b83ba7d364f3",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css"
+      ],
+      "bytes": 12884
+    },
+    "media/images/BuildIcon.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/BuildIcon.png",
+      "source": "https://web.archive.org/web/20120418222340id_/http://www.roblox.com/images/BuildIcon.png",
+      "timestamp": "20120418222340",
+      "lastModified": "Tue, 14 Feb 2012 00:00:40 GMT",
+      "mime": "image/png",
+      "width": 50,
+      "height": 50,
+      "md5": "186e01a151793a17e032ef3ea2fed4b4",
+      "sha256": "8c65b5cfde48dd9a3c157361c457f77eb8c256642e28c5c32855488dd55d1372",
+      "referencedBy": [
+        "pages/install.html"
+      ],
+      "bytes": 4102
+    },
+    "media/images/BulletPointArrow.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/BulletPointArrow.png",
+      "source": "https://web.archive.org/web/20120622184755id_/http://www.roblox.com/images/BulletPointArrow.png",
+      "timestamp": "20120622184755",
+      "lastModified": "Thu, 05 Apr 2012 00:04:04 GMT",
+      "mime": "image/png",
+      "width": 10,
+      "height": 10,
+      "md5": "e89a3874dfd0139a3f01b84ebf13a6b1",
+      "sha256": "dd498745e94e8e21284c99711782fc169fbc4b1dad363720f8f4dd1027d39618",
+      "referencedBy": [
+        "pages/default-root.html",
+        "pages/default.html"
+      ],
+      "bytes": 340
+    },
+    "media/images/buttons/btn-playnow_big2.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/buttons/btn-playnow_big2.png",
+      "source": "https://web.archive.org/web/20120612161953id_/http://www.roblox.com/images/buttons/btn-playnow_big2.png",
+      "timestamp": "20120612161953",
+      "lastModified": "Tue, 03 Apr 2012 00:55:04 GMT",
+      "mime": "image/png",
+      "width": 215,
+      "height": 428,
+      "md5": "fdbe197c401cb63ec9bd60b4f8a5c58b",
+      "sha256": "0d388589fd21a7a1bc9ce7f6de8fd9c3ef2c19b6da8dfd7a84f6aabbad8f0082",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css"
+      ],
+      "bytes": 43215
+    },
+    "media/images/buttons/gray_arrow.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/buttons/gray_arrow.png",
+      "source": "https://web.archive.org/web/20120410052134id_/http://www.roblox.com/images/buttons/gray_arrow.png",
+      "timestamp": "20120410052134",
+      "lastModified": "Thu, 05 Apr 2012 00:04:06 GMT",
+      "mime": "image/png",
+      "width": 9,
+      "height": 8,
+      "md5": "efe86a4cae90d4c37a5d73480dea4cb1",
+      "sha256": "3e61d5c29717ca09dbccc64e3853db138ec7cb11194b04fd78356dfcc484dde1",
+      "referencedBy": [
+        "pages/default-root.html",
+        "pages/default.html",
+        "signed-in/home/jun25-2012_My-Home.aspx.html"
+      ],
+      "bytes": 136
+    },
+    "media/images/buttons/ManageAccountButton.png": {
+      "kind": "wayback",
+      "original": "https://www.roblox.com/images/Buttons/ManageAccountButton.png?v=2",
+      "source": "https://web.archive.org/web/20120613003518id_/http://www.roblox.com/images/Buttons/ManageAccountButton.png?v=2",
+      "timestamp": "20120613003518",
+      "lastModified": "Thu, 05 Apr 2012 00:04:06 GMT",
+      "mime": "image/png",
+      "width": 140,
+      "height": 45,
+      "md5": "d3fd65a836bdc33607573c2705caad6b",
+      "sha256": "738012e98bce26eaf9cb425d51ca9f86eab256ace650738cee199479e7fb7793",
+      "referencedBy": [
+        "info/builders-club-membership-20120611210931.source.html",
+        "pages/builders-club-memberships.html"
+      ],
+      "bytes": 3162
+    },
+    "media/images/buttons/questionmark-25x25.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/Buttons/questionmark-25x25.png",
+      "source": "https://web.archive.org/web/20120509195459id_/https://www.roblox.com/images/Buttons/questionmark-25x25.png",
+      "timestamp": "20120509195459",
+      "lastModified": "Thu, 05 Apr 2012 00:04:06 GMT",
+      "mime": "image/png",
+      "width": 25,
+      "height": 25,
+      "md5": "8768cc7968d7d87ac506733e6795abf7",
+      "sha256": "9cb5ab68adb44a660e1a462a69fc7666e4e521b751026786685e088ce3b1a6b7",
+      "referencedBy": [
+        "info/builders-club-membership-20120611210931.source.html",
+        "pages/builders-club-memberships.html"
+      ],
+      "bytes": 1654
+    },
+    "media/images/Facebook/btn-fb_connect.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/Facebook/btn-fb_connect.png",
+      "source": "https://web.archive.org/web/20120611220906id_/http://www.roblox.com/images/Facebook/btn-fb_connect.png",
+      "timestamp": "20120611220906",
+      "lastModified": "Fri, 20 Apr 2012 22:20:00 GMT",
+      "mime": "image/png",
+      "width": 186,
+      "height": 50,
+      "md5": "cf382cb672b06eef58d19b54e6024f9f",
+      "sha256": "76cb837929f19474047e317d2bebede9b3289d6ee7cfc8b5093088931c1ea6f8",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css"
+      ],
+      "bytes": 6133
+    },
+    "media/images/Facebook/btn-login_w_fb.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/Facebook/btn-login_w_fb.png",
+      "source": "https://web.archive.org/web/20120626150216id_/http://www.roblox.com/images/Facebook/btn-login_w_fb.png",
+      "timestamp": "20120626150216",
+      "lastModified": "Tue, 29 May 2012 22:51:32 GMT",
+      "mime": "image/png",
+      "width": 153,
+      "height": 44,
+      "md5": "76d666678ff84642dbad8ebe0e767212",
+      "sha256": "6dbc7b53d0ca50cdc60244406a8ad3877105f9a86ab701e8d8d63cd6bc2c5ecf",
+      "referencedBy": [
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css"
+      ],
+      "bytes": 6398
+    },
+    "media/images/FriendsIcon.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/FriendsIcon.png",
+      "source": "https://web.archive.org/web/20120418222352id_/http://www.roblox.com/images/FriendsIcon.png",
+      "timestamp": "20120418222352",
+      "lastModified": "Tue, 14 Feb 2012 00:00:40 GMT",
+      "mime": "image/png",
+      "width": 50,
+      "height": 50,
+      "md5": "0077dee95516a5c897290467fcfe9dbe",
+      "sha256": "32f122d5706cf703a7f803151cf7d067405d8ea80b00eb1f97e14f549c132137",
+      "referencedBy": [
+        "pages/install.html"
+      ],
+      "bytes": 4138
+    },
+    "media/images/gamesPage_filterArrow.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/gamesPage_filterArrow.png",
+      "source": "https://web.archive.org/web/20120616050011id_/http://www.roblox.com/images/gamesPage_filterArrow.png",
+      "timestamp": "20120616050011",
+      "lastModified": "Thu, 05 Apr 2012 00:04:06 GMT",
+      "mime": "image/png",
+      "width": 6,
+      "height": 11,
+      "md5": "3053d0f158b29d6d72e137c35336ad04",
+      "sha256": "c37ae2c4736741fddda5d0f3c704a9103b21433fa36e93c8858b7a03e4168db3",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css",
+        "css/Groups.css",
+        "css/Sets.css",
+        "signed-in/css-maps/groups.css",
+        "signed-in/css-maps/stuff-sets.css",
+        "signed-in/groups/2012_Groups.css"
+      ],
+      "bytes": 106
+    },
+    "media/images/GenreSuitcase16x16.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/GenreSuitcase16x16.png",
+      "source": "https://web.archive.org/web/20120614032534id_/http://www.roblox.com/images/GenreSuitcase16x16.png",
+      "timestamp": "20120614032534",
+      "lastModified": "Thu, 05 Apr 2012 00:04:06 GMT",
+      "mime": "image/png",
+      "width": 16,
+      "height": 16,
+      "md5": "4794de8e02742b20218b2263f9bde45b",
+      "sha256": "53bac569bc6d77d35156752e9916541435e39ea179508c9a43878dc061592a4b",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css",
+        "css/ItemNew-v6-20120704.css"
+      ],
+      "bytes": 110
+    },
+    "media/images/Gifting/img-gifting160-1.jpg": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/Gifting/img-gifting160-1.jpg",
+      "source": "https://web.archive.org/web/20120611225057id_/http://www.roblox.com/images/Gifting/img-gifting160-1.jpg",
+      "timestamp": "20120611225057",
+      "lastModified": "Thu, 26 Apr 2012 19:14:00 GMT",
+      "mime": "image/jpeg",
+      "width": 160,
+      "height": 1200,
+      "md5": "0338db68a2ae2e16db3f4876ce62c950",
+      "sha256": "0273de503de9f74a62aeaa410910151d0372137725a00a08e183ca6fabf4aa58",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css"
+      ],
+      "bytes": 63147
+    },
+    "media/images/Gifting/img-gifting270-1.jpg": {
+      "kind": "wayback",
+      "original": "https://www.roblox.com/images/Gifting/img-gifting270-1.jpg",
+      "source": "https://web.archive.org/web/20120611220747id_/http://www.roblox.com/images/Gifting/img-gifting270-1.jpg",
+      "timestamp": "20120611220747",
+      "lastModified": "Thu, 26 Apr 2012 19:14:00 GMT",
+      "mime": "image/jpeg",
+      "width": 285,
+      "height": 180,
+      "md5": "83cb9738c131d0510643bedc3eed0db2",
+      "sha256": "5fafff110c0b88f509e6d7fb2617568b8cc4789fccc25f7acf0c303513765a5a",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css"
+      ],
+      "bytes": 23524
+    },
+    "media/images/Holiday3Button.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/Holiday3Button.png",
+      "source": "https://web.archive.org/web/20120531073251id_/http://www.roblox.com/images/Holiday3Button.png",
+      "timestamp": "20120531073251",
+      "lastModified": "Thu, 05 Apr 2012 00:04:06 GMT",
+      "mime": "image/png",
+      "width": 145,
+      "height": 39,
+      "md5": "9ef7414ff2db8de6d09eea67469c4e85",
+      "sha256": "f5644b23de7df87a86485f862e584ee73f3b7d6a495df785faf47727234ef54d",
+      "referencedBy": [
+        "info/contests-default-20120120011926.source.html",
+        "info/contests-leaders-50-20120320225921.source.html",
+        "info/contests-prizes-50-20120320225929.source.html",
+        "pages/contests.html"
+      ],
+      "bytes": 3497
+    },
+    "media/images/icons/overlay_bcOnly.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/icons/overlay_bcOnly.png",
+      "source": "https://web.archive.org/web/20120615131427id_/http://www.roblox.com/images/icons/overlay_bcOnly.png",
+      "timestamp": "20120615131427",
+      "lastModified": "Thu, 05 Apr 2012 00:04:08 GMT",
+      "mime": "image/png",
+      "width": 66,
+      "height": 19,
+      "md5": "53e3c888e8953ce69ff43e6ba12237dc",
+      "sha256": "bf1fcb8459effb629974ff9d4b28800bb7104418d57192154dd6046c29b22090",
+      "referencedBy": [
+        "info/contests-leaders-50-20120320225921.source.html",
+        "info/contests-leaders-51-20120502225825.source.html",
+        "pages/catalog-bestselling-c10.html",
+        "pages/catalog-publicdomain-c10.html",
+        "pages/catalog.html",
+        "signed-in/friends/jun25-2012_My-EditFriends-2.aspx.html",
+        "signed-in/friends/jun29-2012_My-EditFriends-1.aspx.html"
+      ],
+      "bytes": 1952
+    },
+    "media/images/icons/overlay_obcOnly.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/icons/overlay_obcOnly.png",
+      "source": "https://web.archive.org/web/20120620081551id_/http://www.roblox.com/images/icons/overlay_obcOnly.png",
+      "timestamp": "20120620081551",
+      "lastModified": "Thu, 05 Apr 2012 00:04:08 GMT",
+      "mime": "image/png",
+      "width": 66,
+      "height": 19,
+      "md5": "57ede1145c87db28cf51e2355909ee49",
+      "sha256": "6fd028b6d8bab6c34e6e5fcc6fc45b8addc8a2d619f6d7d93d68de93a638370c",
+      "referencedBy": [
+        "info/contests-leaders-50-20120320225921.source.html",
+        "info/contests-leaders-51-20120502225825.source.html",
+        "signed-in/friends/jun29-2012_My-EditFriends-1.aspx.html"
+      ],
+      "bytes": 2039
+    },
+    "media/images/Install/ConfirmPrompt.PNG": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/Install/ConfirmPrompt.PNG",
+      "source": "https://web.archive.org/web/20120418222347id_/http://www.roblox.com/images/Install/ConfirmPrompt.PNG",
+      "timestamp": "20120418222347",
+      "lastModified": "Thu, 05 Apr 2012 00:04:08 GMT",
+      "mime": "image/png",
+      "width": 386,
+      "height": 182,
+      "md5": "e64f4b80aa771939e27bfd0754b45ebf",
+      "sha256": "958d05bb5d912a72f9f730785960424bc08490770160f69bfcdff64fe97b387e",
+      "referencedBy": [
+        "pages/install.html"
+      ],
+      "bytes": 24030
+    },
+    "media/images/Install/DownloadPrompt.PNG": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/Install/DownloadPrompt.PNG",
+      "source": "https://web.archive.org/web/20120418222334id_/http://www.roblox.com/images/Install/DownloadPrompt.PNG",
+      "timestamp": "20120418222334",
+      "lastModified": "Thu, 05 Apr 2012 00:04:08 GMT",
+      "mime": "image/png",
+      "width": 375,
+      "height": 227,
+      "md5": "0b155b9aa116f0d6426dccbed5c10c95",
+      "sha256": "9ac8c593cb8b5083599b77112264f84fe8686787eafe86ea1e6d25d1ad0d7030",
+      "referencedBy": [
+        "pages/install.html"
+      ],
+      "bytes": 25582
+    },
+    "media/images/NoSuitcase16x16.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/NoSuitcase16x16.png",
+      "source": "https://web.archive.org/web/20120612021046id_/http://www.roblox.com/images/NoSuitcase16x16.png",
+      "timestamp": "20120612021046",
+      "lastModified": "Thu, 05 Apr 2012 00:04:06 GMT",
+      "mime": "image/png",
+      "width": 16,
+      "height": 16,
+      "md5": "9997459f4c25d8f2ecfa04d7fc21245c",
+      "sha256": "5f3e00e11ff4e4e6e1bee2b970b1eba2389d56cac172fcc5574695e01d3ec366",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css",
+        "css/ItemNew-v6-20120704.css"
+      ],
+      "bytes": 281
+    },
+    "media/images/offline.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/offline.png",
+      "source": "https://web.archive.org/web/20120507073813id_/http://www.roblox.com/images/offline.png",
+      "timestamp": "20120507073813",
+      "lastModified": "Thu, 05 Apr 2012 00:04:06 GMT",
+      "mime": "image/png",
+      "width": 9,
+      "height": 9,
+      "md5": "3a3aa21b169be06d20de7586e56e3739",
+      "sha256": "500b7e84fabface2cb52faa0187b51d7178943598fa883d5ae06e84d68ce4c94",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css",
+        "pages/group-7.html",
+        "pages/group-8.html",
+        "signed-in/css-maps/chat-party.css",
+        "signed-in/friends/jun25-2012_My-EditFriends-2.aspx.html",
+        "signed-in/friends/jun29-2012_My-EditFriends-1.aspx.html",
+        "signed-in/groups/jun29-2012_Groups-group.aspx.html",
+        "signed-in/groups/jun29-2012_My-Groups.aspx.html"
+      ],
+      "bytes": 264
+    },
+    "media/images/online.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/online.png",
+      "source": "https://web.archive.org/web/20120507074029id_/http://www.roblox.com/images/online.png",
+      "timestamp": "20120507074029",
+      "lastModified": "Thu, 05 Apr 2012 00:04:06 GMT",
+      "mime": "image/png",
+      "width": 9,
+      "height": 9,
+      "md5": "164e80229d83c8b6e55b1eb671887e54",
+      "sha256": "5531358589fa0c4592e2019de0a695d61b5a89836f28d3cbda0601ab4309bc0a",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css",
+        "pages/group-7.html",
+        "pages/group-8.html",
+        "signed-in/css-maps/chat-party.css",
+        "signed-in/friends/jun25-2012_My-EditFriends-2.aspx.html",
+        "signed-in/friends/jun29-2012_My-EditFriends-1.aspx.html",
+        "signed-in/groups/jun29-2012_Groups-group.aspx.html",
+        "signed-in/groups/jun29-2012_My-Groups.aspx.html"
+      ],
+      "bytes": 259
+    },
+    "media/images/overlay_limited_big.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/overlay_limited_big.png",
+      "source": "https://web.archive.org/web/20120503100117id_/http://www.roblox.com/images/overlay_limited_big.png",
+      "timestamp": "20120503100117",
+      "lastModified": "Thu, 05 Apr 2012 00:04:06 GMT",
+      "mime": "image/png",
+      "width": 138,
+      "height": 27,
+      "md5": "426789f870cd804cc515219756a4fb6f",
+      "sha256": "13378c650a3bb85631f12ff6efeeb7e887e4d3158a15a2774e095e907f1bbc6b",
+      "bytes": 1660
+    },
+    "media/images/overlay_limitedUnique_big.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/overlay_limitedUnique_big.png",
+      "source": "https://web.archive.org/web/20120602224139id_/http://www.roblox.com/images/overlay_limitedUnique_big.png",
+      "timestamp": "20120602224139",
+      "lastModified": "Thu, 05 Apr 2012 00:04:06 GMT",
+      "mime": "image/png",
+      "width": 180,
+      "height": 27,
+      "md5": "6a53181d4927284a9d021f20c8412d9f",
+      "sha256": "438c677443695b0529ee71cc15a6d1625c8a7f10a4c0c928ecf1a476d13565c4",
+      "bytes": 2337
+    },
+    "media/images/ProgressIndicator3.gif": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/ProgressIndicator3.gif",
+      "source": "https://web.archive.org/web/20120118192514id_/http://www.roblox.com/images/ProgressIndicator3.gif",
+      "timestamp": "20120118192514",
+      "lastModified": "Mon, 02 Jan 2012 15:47:28 GMT",
+      "mime": "image/gif",
+      "width": 32,
+      "height": 32,
+      "md5": "e998fb4c03e8c2e30792f2f3436e9416",
+      "sha256": "9ac3dbbd74d9f0bb0a6b0aa4a0a6f155a2df9b1ab3d949130786c5b58b37eac7",
+      "referencedBy": [
+        "info/builders-club-membership-20120611210931.source.html",
+        "info/contests-default-20120120011926.source.html",
+        "info/contests-default-51-20120428153253.source.html",
+        "info/contests-history-20120614071310.source.html",
+        "info/contests-leaders-50-20120320225921.source.html",
+        "info/contests-leaders-51-20120502225825.source.html",
+        "info/contests-prizes-50-20120320225929.source.html",
+        "info/contests-prizes-51-20120807063528.source.html",
+        "info/help-builderman-20120614070902.source.html",
+        "info/parents-20120614070928.source.html",
+        "info/parents-builders-club-20120611200817.source.html",
+        "info/parents-faqs-20120611200350.source.html",
+        "info/parents-keeping-kids-safe-20120611201246.source.html",
+        "info/parents-learning-20120611201346.source.html",
+        "info/parents-what-parents-are-saying-20120611201329.source.html",
+        "pages/badges.html",
+        "pages/browse.html",
+        "pages/builders-club-memberships.html",
+        "pages/buy-robux.html",
+        "pages/catalog-bestselling-c10.html",
+        "pages/catalog-publicdomain-c10.html",
+        "pages/catalog.html",
+        "pages/contests-june.html",
+        "pages/contests.html",
+        "pages/default-root.html",
+        "pages/default.html",
+        "pages/forum-default.html",
+        "pages/forum-search.html",
+        "pages/forum-showforum-13.html",
+        "pages/forum-showforum-14.html",
+        "pages/forum-showpost-69896236.html",
+        "pages/gamecard.html",
+        "pages/games-pastweek.html",
+        "pages/games-relevance.html",
+        "pages/games-topfavorites.html",
+        "pages/games.html",
+        "pages/group-7.html",
+        "pages/group-8.html",
+        "pages/help-builderman.html",
+        "pages/item-2009-roblox-visor-7135977.html",
+        "pages/item-bluesteel-egg-of-genius-1533893.html",
+        "pages/item-dominus-frigidus-48545806.html",
+        "pages/item-gear-gravity-coil-16688968.html",
+        "pages/item-shaggy-20573078.html",
+        "pages/item-shirt-alien-82713101.html",
+        "pages/login-newage.html",
+        "pages/login-reset.html",
+        "pages/login.html",
+        "pages/parents.html",
+        "pages/place-crossroads-1818.html",
+        "pages/place-work-at-a-pizza-place-192800.html",
+        "pages/sets.html",
+        "pages/user-1-roblox.html",
+        "pages/user-10000.html",
+        "pages/user-103129.html",
+        "signed-in/friends/jun25-2012_My-EditFriends-2.aspx.html",
+        "signed-in/friends/jun29-2012_My-EditFriends-1.aspx.html",
+        "signed-in/friends/jun29-2012_My-FriendInvitation.aspx.html",
+        "signed-in/gamecard/jun21-2012_Gamecard.aspx.html",
+        "signed-in/groups/jun29-2012_Groups-group.aspx.html",
+        "signed-in/groups/jun29-2012_My-GroupAdmin-1.aspx.html",
+        "signed-in/groups/jun29-2012_My-GroupAdmin-2.aspx.html",
+        "signed-in/groups/jun29-2012_My-GroupAdmin-3.aspx.html",
+        "signed-in/groups/jun29-2012_My-Groups.aspx.html",
+        "signed-in/home/jun25-2012_My-Home.aspx.html",
+        "signed-in/messages/jun25-2012_My-PrivateMessage.aspx.html",
+        "signed-in/messages/jun29-2012_My-Messages.aspx.html",
+        "signed-in/modals/jun25-2012_install-placelauncher-preroll.fragment.html"
+      ],
+      "bytes": 4176
+    },
+    "media/images/searchIcon.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/searchIcon.png",
+      "source": "https://web.archive.org/web/20120611232751id_/http://www.roblox.com/images/searchIcon.png",
+      "timestamp": "20120611232751",
+      "lastModified": "Thu, 05 Apr 2012 00:04:06 GMT",
+      "mime": "image/png",
+      "width": 16,
+      "height": 16,
+      "md5": "d1dde0cc072ce657cd3a5456fabe05dc",
+      "sha256": "970606159a4a2da5e635beb72f3de376f06117b7527100309203313a6c5eb95a",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css"
+      ],
+      "bytes": 296
+    },
+    "media/images/star.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/star.png",
+      "source": "https://web.archive.org/web/20120704101446id_/http://www.roblox.com/images/star.png",
+      "timestamp": "20120704101446",
+      "lastModified": "Thu, 05 Apr 2012 00:04:06 GMT",
+      "mime": "image/png",
+      "width": 16,
+      "height": 16,
+      "md5": "95948f232b444e3efbe45bf2b8e1a336",
+      "sha256": "d5b47ebde3ff8853a0ee90cd51c58711a43c9eccc69e67c12494ea75c67ba1a2",
+      "referencedBy": [
+        "css/ItemNew-v6-20120704.css"
+      ],
+      "bytes": 617
+    },
+    "media/images/Suitcase16x16.png": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/Suitcase16x16.png",
+      "source": "https://web.archive.org/web/20120612021012id_/http://www.roblox.com/images/Suitcase16x16.png",
+      "timestamp": "20120612021012",
+      "lastModified": "Thu, 05 Apr 2012 00:04:06 GMT",
+      "mime": "image/png",
+      "width": 16,
+      "height": 16,
+      "md5": "ffb27d31d37a9d75c6bceffa3c1b2ef6",
+      "sha256": "6a6deb92535cec0b26007ba88b632ba108341274b01c1e51289e2ba16bd018d3",
+      "referencedBy": [
+        "css/AllCSS-20120510-RBX2.css",
+        "css/AllCSS-20120613-RBX2.css",
+        "css/AllCSS-20120614b-RBX2.css",
+        "css/ItemNew-v6-20120704.css"
+      ],
+      "bytes": 111
+    },
+    "media/images/truste_kids_ctv.jpg": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/truste_kids_ctv.jpg",
+      "source": "https://web.archive.org/web/20120527132928id_/http://www.roblox.com/images/truste_kids_ctv.jpg",
+      "timestamp": "20120527132928",
+      "lastModified": "Thu, 05 Apr 2012 00:04:06 GMT",
+      "mime": "image/jpeg",
+      "width": 144,
+      "height": 204,
+      "md5": "2679fdd26965c2fd5e0913e83e6e7ef8",
+      "sha256": "eb1b064596650fc2ae5d2a2572a1bfdde6d2e32df826474360beb76187de08a5",
+      "referencedBy": [
+        "info/privacy-20120527132924.source.html",
+        "pages/privacy.html"
+      ],
+      "bytes": 10679
+    },
+    "media/images/truste_seal_kids.gif": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/images/truste_seal_kids.gif",
+      "source": "https://web.archive.org/web/20120410054138id_/http://www.roblox.com/images/truste_seal_kids.gif",
+      "timestamp": "20120410054138",
+      "lastModified": "Tue, 14 Feb 2012 00:00:40 GMT",
+      "mime": "image/gif",
+      "width": 140,
+      "height": 47,
+      "md5": "fa1921eb4e443c92cf61e281b80ba233",
+      "sha256": "0e884e1e95cd5669833dc9e81588dd823608a56b23548b0da354e336f589f7c0",
+      "referencedBy": [
+        "info/parents-20120614070928.source.html",
+        "pages/login-newage.html",
+        "pages/parents.html"
+      ],
+      "bytes": 3181
+    },
+    "media/robloxteamsitedownimage1.jpg": {
+      "kind": "wayback",
+      "original": "http://c0.roblox.com/robloxteamsitedownimage1",
+      "source": "https://web.archive.org/web/20121102061256id_/http://c0.roblox.com/robloxteamsitedownimage1",
+      "timestamp": "20121102061256",
+      "lastModified": "Tue, 05 Jan 2010 23:11:08 GMT",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 200,
+      "md5": "c7e1aadc0f156da3f4faa695357b9128",
+      "sha256": "2efe6eef48708db652d93eb5af70eae6b3c69717eca2ee3db0914a41eb9368dc",
+      "bytes": 31500
+    },
+    "pages/fulfill-constraint-20120428170649.html": {
+      "kind": "wayback",
+      "original": "http://www.roblox.com/Login/FulfillConstraint.aspx",
+      "source": "https://web.archive.org/web/20120428170649id_/http://www.roblox.com/Login/FulfillConstraint.aspx",
+      "timestamp": "20120428170649",
+      "mime": "text/html; charset=utf-8",
+      "md5": "b4ac79d9552e59bc182e64f28c56e393",
+      "sha256": "8bd1210cd7980020ae9bbaaa1f174c116c31f3fea2692a1cd6a82cc13fd808c0",
+      "bytes": 13806
+    },
+    "pages/item-trading-20120714092531.html": {
+      "kind": "wayback",
+      "original": "http://blog.roblox.com/2012/07/trading-system-available-soon-to-all-builders-club-members/",
+      "source": "https://web.archive.org/web/20120714092531id_/http://blog.roblox.com/2012/07/trading-system-available-soon-to-all-builders-club-members/",
+      "timestamp": "20120714092531",
+      "mime": "text/html; charset=UTF-8",
+      "md5": "4b08a60974aa651ffe202838012c8c39",
+      "sha256": "3fb9d531f18e33ff77da1faaac391b3d2eac2f8377a1c7b40a99c1bfd2b5ff14",
+      "bytes": 93519
+    }
+  }
+}

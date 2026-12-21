@@ -1,0 +1,98 @@
+{
+  "page": "../documents/blog-roblox-conference-2012-20120614072854.source.html",
+  "eid": "1782512543",
+  "notes": [
+    "Both iframe URLs and dimensions appear on the June 14 page. The May 23 countdown script shows 0 and Event Started! once the start date is in the past.",
+    "The January 26, 2013 stylesheet is from the original widget URL. The January 26 ticket page shows registration after it closed. These are donors for the closed state only. The open ticket selection is unverified.",
+    "Original historical responses, for offline inspection only. No remote scripts or ticketing are required to render the disabled panels."
+  ],
+  "files": [
+    {
+      "file": "conf-count.html",
+      "target": "http://www.eventbrite.com/countdown-widget?eid=1782512543",
+      "requested": "https://web.archive.org/web/20120614072854id_/http://www.eventbrite.com/countdown-widget?eid=1782512543",
+      "source": "https://web.archive.org/web/20120523210210id_/http://www.eventbrite.com/countdown-widget?eid=1782512543",
+      "type": "text/html; charset=UTF-8",
+      "bytes": 10670,
+      "md5": "d1de52e0e44ba23de7992c291c7c5cfd",
+      "sha256": "3b7239398f9f9ddc2366b1e9e3537d4c7de754c09304af81e980d7fab5f33934",
+      "originalDate": "Wed, 23 May 2012 21:02:10 GMT"
+    },
+    {
+      "file": "conf-count.css",
+      "target": "http://www.eventbrite.com/widget-css?eid=1782512543",
+      "requested": "https://web.archive.org/web/20120523210210id_/http://www.eventbrite.com/widget-css?eid=1782512543",
+      "source": "https://web.archive.org/web/20130126234607id_/http://www.eventbrite.com/widget-css?eid=1782512543",
+      "type": "text/css",
+      "bytes": 11230,
+      "md5": "6863981310fc43d0e5f92ab7fc601b68",
+      "sha256": "f9ad3226ee4752c9ee8a459dbd034fe257d27dd11afa55dadcd4010441eaa9a4",
+      "originalDate": "Sat, 26 Jan 2013 23:46:07 GMT"
+    },
+    {
+      "file": "conf-script.js",
+      "target": "http://www.eventbrite.com/min/?b=static/js&f=prototype16-min.js,common.js,widget.js,countdown.js&v=7",
+      "requested": "https://web.archive.org/web/20120523210210id_/http://www.eventbrite.com/min/?b=static/js&f=prototype16-min.js,common.js,widget.js,countdown.js&v=7",
+      "source": "https://web.archive.org/web/20120523182003id_/http://www.eventbrite.com/min/?b=static/js&f=prototype16-min.js,common.js,widget.js,countdown.js&v=7",
+      "type": "application/x-javascript; charset=UTF-8",
+      "bytes": 149736,
+      "md5": "7d641bab60a2033b737e063a83d2744a",
+      "sha256": "20699ce66c640e16ea59edc584de523c28c3dc68db23ab33cf3b8ca905859b5c",
+      "originalDate": "Wed, 23 May 2012 18:20:03 GMT",
+      "lastModified": "Mon, 30 Apr 2012 22:22:33 GMT"
+    },
+    {
+      "file": "conf-gradient.png",
+      "target": "http://www.eventbrite.com/static/images/manage/count_gradient.png",
+      "requested": "https://web.archive.org/web/20120523210210id_/http://www.eventbrite.com/static/images/manage/count_gradient.png",
+      "source": "https://web.archive.org/web/20120524084217id_/http://www.eventbrite.com/static/images/manage/count_gradient.png",
+      "type": "image/png",
+      "bytes": 433,
+      "md5": "c90351260df76490bffef2debef7115c",
+      "sha256": "4e033f43047047c89ad87a6bc718ed499bf1015c69a5addf9ee1a460160eb10b",
+      "originalDate": "Thu, 24 May 2012 08:42:18 GMT",
+      "lastModified": "Sat, 31 Dec 2011 06:02:37 GMT",
+      "width": 188,
+      "height": 112,
+      "format": "png"
+    },
+    {
+      "file": "conf-register.html",
+      "target": "http://www.eventbrite.com/tickets-external?eid=1782512543&ref=etckt",
+      "requested": "https://web.archive.org/web/20120614072854id_/http://www.eventbrite.com/tickets-external?eid=1782512543&ref=etckt",
+      "source": "https://web.archive.org/web/20130126234607id_/http://www.eventbrite.com/tickets-external?eid=1782512543&ref=etckt",
+      "type": "text/html",
+      "bytes": 29063,
+      "md5": "539f41981265a92554794207375d08d7",
+      "sha256": "8e8a5492f850f87b2ca559c71199d38b63061fc440895306c24c0fbe58ec1f32",
+      "originalDate": "Sat, 26 Jan 2013 23:46:06 GMT"
+    },
+    {
+      "file": "conf-order.css",
+      "target": "http://ebmedia.eventbrite.com/s3-build/12739-rc01-21-1577a5b/django/css/src/event.legacy_styles.css",
+      "requested": "https://web.archive.org/web/20130126234607id_/http://ebmedia.eventbrite.com/s3-build/12739-rc01-21-1577a5b/django/css/src/event.legacy_styles.css",
+      "source": "https://web.archive.org/web/20130126234608id_/http://ebmedia.eventbrite.com/s3-build/12739-rc01-21-1577a5b/django/css/src/event.legacy_styles.css",
+      "type": "text/css",
+      "bytes": 22994,
+      "md5": "ea258fe085f9726a3f35207f927e1c78",
+      "sha256": "30a7bfe5b0b179de8fa4f0996f47aa5b4997e5e3f1fc1dd824c3dbe579d84be0",
+      "originalDate": "Sat, 26 Jan 2013 23:46:08 GMT",
+      "lastModified": "Thu, 24 Jan 2013 21:36:08 GMT"
+    },
+    {
+      "file": "conf-tiny.png",
+      "target": "http://ebmedia.eventbrite.com/s3-build/12739-rc01-21-1577a5b/django/images/logos/eb_logo_tiny_tm-trans.png",
+      "requested": "https://web.archive.org/web/20130126234607id_/http://ebmedia.eventbrite.com/s3-build/12739-rc01-21-1577a5b/django/images/logos/eb_logo_tiny_tm-trans.png",
+      "source": "https://web.archive.org/web/20130126173610id_/http://ebmedia.eventbrite.com/s3-build/12739-rc01-21-1577a5b/django/images/logos/eb_logo_tiny_tm-trans.png",
+      "type": "image/png",
+      "bytes": 2686,
+      "md5": "41556e7171e9ade046ef415291f647f9",
+      "sha256": "4d9bfc2f091cf95e0180babe93c95cc28ee65793d3ad6cef7448b527c867c199",
+      "originalDate": "Sat, 26 Jan 2013 17:36:10 GMT",
+      "lastModified": "Thu, 24 Jan 2013 21:34:41 GMT",
+      "width": 70,
+      "height": 24,
+      "format": "png"
+    }
+  ]
+}

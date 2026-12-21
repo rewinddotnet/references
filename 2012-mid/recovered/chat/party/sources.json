@@ -1,0 +1,42 @@
+[
+  {
+    "title": "How To : Start A ROBLOX Party",
+    "attribution": "Zervarus",
+    "url": "https://www.youtube.com/watch?v=bhgS7p4sjmM",
+    "published": "2013-01-17",
+    "publishedUTC": "2013-01-17T17:18:27.000Z",
+    "width": 1280,
+    "height": 720,
+    "formatId": "136",
+    "frames": [
+      {
+        "file": "bhgS7p4sjmM-100s-creating-party.png",
+        "seconds": 100,
+        "source": "https://www.youtube.com/watch?v=bhgS7p4sjmM&t=100s",
+        "crop": {
+          "left": 908,
+          "top": 543,
+          "width": 191,
+          "height": 102
+        },
+        "frameSha256": "7ab713e58df5848f2adfae424d6aa58a0b942332e440b56b45125aae622ffe38",
+        "sha256": "79ccb4edc5a68079986e3e5c7ce50ecf7c2819d45b28f2fc62f8da6daa24c0ff",
+        "note": "Later site header. This Party panel in the older dock shows Invitation sent and Creating party."
+      },
+      {
+        "file": "bhgS7p4sjmM-111s-leader-pending.png",
+        "seconds": 111,
+        "source": "https://www.youtube.com/watch?v=bhgS7p4sjmM&t=111s",
+        "crop": {
+          "left": 908,
+          "top": 244,
+          "width": 191,
+          "height": 402
+        },
+        "frameSha256": "78239e8127e79dd48fb080115040a2441d241d55ccbfdbaa4b060dae72c04ff5",
+        "sha256": "d230a193a376af04ecb10ba0c0aa2f1c7c8e7a27a0f4e4ba8eafa76300a70d29",
+        "note": "Later site header, same dock generation as the June 25 script. The party leader sees a pending member, Kick, Invite, the two fields, instructions and Leave Party. This is not a personal chat."
+      }
+    ]
+  }
+]

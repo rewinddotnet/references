@@ -4,6 +4,7 @@ The target is June 13–14, 2012. [The manifest](manifest.json) records the capt
 
 - [April 28 maintenance](pages/fulfill-constraint-20120428170649.html) uses the [April 26 RBX2 stylesheet](css/AllCSS-20120426-RBX2.css) and the [800 × 200 team image](media/robloxteamsitedownimage1.jpg). The November 2 snapshot reports a January 5, 2010 modification date. Use June pages to establish the June footer links.
 - [June 11 login](../pages/login.html) and [NewAge](../pages/login-newage.html) request the [June 7 stylesheet](css/AllCSS-20120607bqrwefu-RBX2.css). The two 150 × 200 avatar files replayed September 1 match the image identifiers in the June markup.
+- [The Badges accordion script](js/accordion-sources.json) records the sections? sizing, collapse and slide behavior.
 - [June 13 Games script bundles](js/frame-sources.json) include the fixed header rules in MasterPageUI.js and the June 4 guest character selector.
 - [June 12 Item.js](js/Item.js) documents the item page controls. The June 15 Crossroads image matches the identifier on the June 13 landing page. The installer prompt images are from April 18.
 - [Item trading](item-trading.md) distinguishes the May preview from the July release. [The September user ad screenshot](../../2013/spring/blog/media/blog-2012-09-userads2.jpg) supplies a later view of the classic advertising page. June-specific details of that page remain uncertain.
@@ -17,10 +18,10 @@ Use [the June collection](../) for a page’s HTML and the linked source lists b
 | Page or question | Sources |
 | --- | --- |
 | Signing up and changing account details | [Account and signup](account/manifest.json), [June validation and completion](account/signup-validation/sources.json), [optional email](account/optional-email/sources.json), [password form and gift cards](change-password/sources.json) |
-| Friends, messages and parties | [Login and messages](messages/sources.json), [June chat scripts and footage](chat/sources.json) |
+| Friends, messages and parties | [Login and messages](messages/sources.json), [June Inbox and replies](messages/inbox/sources.json), [June chat scripts and footage](chat/sources.json), [January 2013 party panel](chat/party/sources.json) |
 | Community | [Forum controls](forum/sources.json), [classic forum preview](forum/preview/sources.json), [group setup and search](groups/manifest.json), [group purchase](group-purchase/sources.json), [account moderation](moderation/sources.json) |
 | Creating and managing places | [My Places and configuration](creator/README.md), [sets](sets/sources.json), [badge instructions](badge-guide/sources.json), [badge and ad controls](badges-and-ads/sources.json) |
-| My Stuff, Character and uploads | [Creator workflows before and after the Build page release](asset-lists/sources.json) |
+| My Stuff, Character and uploads | [Creator workflows before and after the Build page release](asset-lists/sources.json), [Character categories and colors](character/sources.json), [uploads and empty Gear](character/attire/sources.json) |
 | Membership and balances | [Subscriber sidebar](membership/manifest.json), [membership overlays](membership/overlays.json), [My Money](money/sources.json), [June card artwork](period-evidence/gamecard/manifest.json), [gift design responses](gift-art/manifest.json) |
 | When a feature appeared | [Item trading](item-trading.md), [Game Pass announcement](period-evidence/game-passes/manifest.json) |
 | Outrageous 2.0 | [June fixed header, Games and profiles](june-shell/sources.json), [earlier styles and images](outrageous/sources.json), [June stylesheet comparisons](outrageous/june-cdx-pairs.json), [later recordings](outrageous-later/sources.json), [Group Admin](period-evidence/groups/group-admin-20120913.json) |

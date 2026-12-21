@@ -1,0 +1,29 @@
+{
+  "file": "accordion.js",
+  "document": "../../pages/badges.html",
+  "description": "Badges.aspx on June 13 loads /js/accordion.js. The April and June 2012 caches have the same 300-byte script. The guest page serves all four sections. The script enables a variable-height, collapsible jQuery UI accordion with a 400 ms slide.",
+  "sha256": "f3d8048f7b74f85d4222eca7acaccda539689856e84accbf58a39cfcdea612ce",
+  "sources": [
+    {
+      "url": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/April%202012/http%20roblox.com/accordion%5B1%5D.js",
+      "cacheListing": "accordion[1].js2012-04-17 01:140 KB",
+      "modified": "Tue, 17 Apr 2012 01:14:53 GMT"
+    },
+    {
+      "url": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June%202012%20%28Chrome%29/http%20roblox.com/accordion.js",
+      "cacheListing": "accordion.js2021-04-16 10:170 KB",
+      "modified": "Fri, 16 Apr 2021 10:17:17 GMT"
+    },
+    {
+      "url": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/http%20roblox.com/accordion%5B1%5D.js",
+      "cacheListing": "accordion[1].js2012-06-26 17:110 KB",
+      "modified": "Tue, 26 Jun 2012 17:11:27 GMT"
+    }
+  ],
+  "note": "The June Chrome dump has 2021 file timestamps. The other two cached files have dated April 17 and June 26, 2012 responses.",
+  "keyboard": {
+    "library": "jQuery UI 1.8.18 as linked at lines 48?49 of the June 13 capture",
+    "source": "https://github.com/jquery/jquery-ui/blob/1.8.18/ui/jquery.ui.accordion.js#L200-L231",
+    "observation": "Arrow keys cycle focus through headings. Space and Enter activate the focused heading."
+  }
+}

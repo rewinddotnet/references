@@ -1,0 +1,167 @@
+{
+  "scope": "Signed-in desktop Inbox, private messages and replies in June 2012. The script is preserved byte-for-byte. Video frames are lossless unscaled rectangular crops. Only the tutorial author’s self-addressed example is shown. Other correspondents and their messages are excluded.",
+  "script": {
+    "file": "20120626-MessagesOld.js",
+    "servedPath": "/js/My/MessagesOld.js",
+    "url": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/http%20roblox.com/MessagesOld%5B1%5D.js",
+    "modified": "Tue, 26 Jun 2012 16:38:17 GMT",
+    "bytes": 18232,
+    "sha256": "6efdf20cb4af430be39af214b9c545aeb656179f732b5fcb2b1866b617534451",
+    "alsoAt": [
+      {
+        "url": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June%202012%20%28Chrome%29/http%20roblox.com/MessagesOld.js",
+        "modified": "Fri, 16 Apr 2021 10:17:17 GMT"
+      },
+      {
+        "url": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/April%202012/http%20roblox.com/MessagesOld%5B1%5D.js",
+        "modified": "Tue, 17 Apr 2012 01:14:15 GMT"
+      }
+    ],
+    "dating": "The June 26 archive entry and its HTTP Last-Modified agree. Byte-identical versions exist in the April 17 and June Chrome caches. The June 29 signed-in My/Messages.aspx source references this path. Archive timestamps do not prove first deployment.",
+    "observations": "20 messages per page, groups of ten, boundary ellipses, page-one bulk moves, newest-first tab changes, empty folder logic, ROBLOX-only system labels, and Sent and Expires headings for notifications."
+  },
+  "video": {
+    "url": "https://www.youtube.com/watch?v=ADVd5YDSUzQ",
+    "id": "ADVd5YDSUzQ",
+    "title": "ROBLOX: How To Send Yourself A Message",
+    "published": "2012-06-07",
+    "dating": "Publication date. Recording day is not independently established.",
+    "width": 1280,
+    "height": 646,
+    "videoSha256": "13fea7cc481dea77fa889eaea7293ffdd0a2818ae0134c01750e36ebf1e4855a",
+    "frames": [
+      {
+        "file": "20120607-inbox-dates.png",
+        "seconds": 8,
+        "crop": {
+          "left": 796,
+          "top": 250,
+          "width": 94,
+          "height": 265
+        },
+        "observation": "Read messages from the same day use times. Older dates show the month and day. The second line of the first subject makes its row taller.",
+        "sha256": "7bc32bc877aa23615fbbb074ce53ccf4094b56ee65816c4f5439feadca11bf86"
+      },
+      {
+        "file": "20120607-compose-send.png",
+        "seconds": 37.5,
+        "crop": {
+          "left": 209,
+          "top": 209,
+          "width": 683,
+          "height": 73
+        },
+        "observation": "Compose has a single upper-right Send button, here hovered.",
+        "sha256": "56fc70a2759a9e8220ce1872dcf4f48d7f898c1d302678f2f0da178c181ed50d"
+      },
+      {
+        "file": "20120607-compose-confirmed.png",
+        "seconds": 39.9,
+        "crop": {
+          "left": 209,
+          "top": 209,
+          "width": 683,
+          "height": 111
+        },
+        "observation": "Composing leads to a separate Message Sent panel with regular-weight recipient and a centered Continue button.",
+        "sha256": "4ed6831f822101f08a0d8ff44b5c99e587207c2022563e1967839bce8781940d"
+      },
+      {
+        "file": "20120607-inbox-unread.png",
+        "seconds": 43.9,
+        "crop": {
+          "left": 209,
+          "top": 209,
+          "width": 683,
+          "height": 101
+        },
+        "observation": "Inbox after Continue. The newly received row uses bold author, subject and time.",
+        "sha256": "f5e1f62cf984b21a8c1ee1e563ea92a91d44b20521eb1dd94fea129f5a115f1e"
+      },
+      {
+        "file": "20120607-inbox-hover.png",
+        "seconds": 47,
+        "crop": {
+          "left": 209,
+          "top": 209,
+          "width": 683,
+          "height": 100
+        },
+        "observation": "Hovering the subject gives the entire unread row blue shading and white text.",
+        "sha256": "4e0554d6a59755c91b345f9e558ba66269db8918ca04fcf755586d33ea76aef0"
+      },
+      {
+        "file": "20120607-reader.png",
+        "seconds": 50.4,
+        "crop": {
+          "left": 209,
+          "top": 209,
+          "width": 683,
+          "height": 357
+        },
+        "observation": "The reader in a member session shows an OBC ribbon on the avatar. The reporting link and three reader actions sit below the body, here with Reply hovered.",
+        "sha256": "5779d83b96701ce58a41cde0a5049389f5006c38270622fd0fddd9ad771f57e9"
+      },
+      {
+        "file": "20120607-reply-open.png",
+        "seconds": 53.9,
+        "crop": {
+          "left": 209,
+          "top": 298,
+          "width": 683,
+          "height": 348
+        },
+        "observation": "The open editor shows two Send buttons, an editable subject and the prefilled quotation.",
+        "sha256": "5fce2f1e7564639e382c75b899e029510b2b96090b03cce0d0a5c45a954b4c28"
+      },
+      {
+        "file": "20120607-reply-send.png",
+        "seconds": 60.2,
+        "crop": {
+          "left": 209,
+          "top": 298,
+          "width": 683,
+          "height": 125
+        },
+        "observation": "The tutorial author selects Send in the reply editor.",
+        "sha256": "8a539a2fd2aac53f740fec1856ab365a2d4101316ab79a48e32071ad6fdaca5e"
+      },
+      {
+        "file": "20120607-reply-confirmed.png",
+        "seconds": 62,
+        "crop": {
+          "left": 209,
+          "top": 209,
+          "width": 683,
+          "height": 111
+        },
+        "observation": "After sending a reply the reader and editor are both gone. The confirmation has the same heading, recipient line, and Continue button as after composing.",
+        "sha256": "32f3eabf39a7afa685bd43cfa4849464c3b7db1afb5f59b6a72c2dd80ba8b9e9"
+      },
+      {
+        "file": "20120607-reply-continue.png",
+        "seconds": 64.1,
+        "crop": {
+          "left": 209,
+          "top": 209,
+          "width": 683,
+          "height": 111
+        },
+        "observation": "Continue on the reply confirmation, hovered.",
+        "sha256": "b73dd8d9dfa39ff3ed76ff453b833c5c56a4984a49c767cfae950bb43fb19ae2"
+      },
+      {
+        "file": "20120607-return-inbox.png",
+        "seconds": 65.5,
+        "crop": {
+          "left": 209,
+          "top": 209,
+          "width": 683,
+          "height": 170
+        },
+        "observation": "Continue returns to Inbox with the loading indicator shown. The recovered June 29 signed-in HTML contains this loading state.",
+        "sha256": "dd7cf8d146940cdcedf8da42f301fb971fc139378019e98bd2de8c9aff5131c0"
+      }
+    ]
+  }
+}

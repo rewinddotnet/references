@@ -1,0 +1,286 @@
+[
+  {
+    "originalUrl": "https://www.youtube.com/watch?v=DcfLHuBAqs4",
+    "title": "Changing my character on roblox. :/",
+    "channel": "Alex Mason",
+    "date": "20130208",
+    "dateSource": "YouTube upload_date",
+    "publishedUtc": "2013-02-08T03:49:49.000Z",
+    "source": {
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "10/1",
+      "duration": "171.000000"
+    },
+    "sourceSha256": "32ec2f5b2fc21f1ccfdfe5e3d2b5c1b3090c4eac7e10b2ee7f1f3819443e0298",
+    "method": "FFmpeg -ss, one native-resolution frame. Crop in source pixels (left, top, width, height). No scaling.",
+    "crop": [
+      160,
+      0,
+      950,
+      696
+    ],
+    "frames": [
+      {
+        "file": "20130208-DcfLHuBAqs4-78.2s-arrival.png",
+        "url": "https://www.youtube.com/watch?v=DcfLHuBAqs4&t=78s",
+        "seconds": 78.2,
+        "observed": "Initial visit via Friends > Character. A BC account with hats loads T-Shirts at the bare /My/Character.aspx. Browser title and one-page wardrobe visible.",
+        "sha256": "75ec2090f16fb3376f26ca0779d72bd92631e47e7e2328656416a33e384e7c99"
+      },
+      {
+        "file": "20130208-DcfLHuBAqs4-83.5s-hat-hover.png",
+        "url": "https://www.youtube.com/watch?v=DcfLHuBAqs4&t=83s",
+        "seconds": 83.5,
+        "observed": "Hats page with pointer over the first thumbnail. A hand cursor, no item URL, Wear and Shop.",
+        "sha256": "11294dcf936c4d3669630923e4baeb98b9afe82e6a43bddd6fea28d7d79309eb"
+      },
+      {
+        "file": "20130208-DcfLHuBAqs4-92s-wear.png",
+        "url": "https://www.youtube.com/watch?v=DcfLHuBAqs4&t=92s",
+        "seconds": 92,
+        "observed": "Blue 300 px spinner scaled with a 350 px avatar area. No BC ribbon during loading. Hover hint on Wear. Final block shows an ellipsis followed by page 6.",
+        "sha256": "b8d7158de4559ca13f61dd35ccb1cb9c7777d4858e34448b6f29bdfca2b3bea7"
+      },
+      {
+        "file": "20130208-DcfLHuBAqs4-130.4s-outfit.png",
+        "url": "https://www.youtube.com/watch?v=DcfLHuBAqs4&t=130s",
+        "seconds": 130.4,
+        "observed": "Two rows of Current Outfit. Remove controls, Type rows and a disabled single-page pager below. Body-color leg selected.",
+        "sha256": "01bd0497087fe1633b72ea53e847d49f81e75211e729c50712609c323b56ad45"
+      },
+      {
+        "file": "20130208-DcfLHuBAqs4-131s-palette.png",
+        "url": "https://www.youtube.com/watch?v=DcfLHuBAqs4&t=131s",
+        "seconds": 131,
+        "observed": "Square color grid with gray header and rim, white swatch edges, round close control, and the page still visible behind it.",
+        "sha256": "8a861cdf6c39a5b07762f947bd796225008ea1986856099dae4f37dcb7ca84be"
+      }
+    ]
+  },
+  {
+    "originalUrl": "https://www.youtube.com/watch?v=FdlgNfgn4-o",
+    "title": "How To Look Good In Roblox For Boys (Thanks for over 2.5k views!!!",
+    "channel": "RobloxNick",
+    "date": "20130215",
+    "dateSource": "YouTube upload_date",
+    "publishedUtc": "2013-02-15T21:53:07.000Z",
+    "source": {
+      "width": 854,
+      "height": 328,
+      "r_frame_rate": "30/1",
+      "duration": "192.900000"
+    },
+    "sourceSha256": "df2d16d82890fcb94a85bfcc8aa4ea09d08a856249b94a9a6204a641297702ba",
+    "method": "FFmpeg -ss, one native-resolution frame. Crop in source pixels (left, top, width, height). No scaling.",
+    "crop": [
+      0,
+      0,
+      854,
+      328
+    ],
+    "frames": [
+      {
+        "file": "20130215-FdlgNfgn4-o-34s-faces.png",
+        "url": "https://www.youtube.com/watch?v=FdlgNfgn4-o&t=34s",
+        "seconds": 34,
+        "observed": "Faces Wardrobe, Shop and blue loading spinner.",
+        "sha256": "357f82b288d178a2569b42940b2e90b1c1f6f1239dc28faaae42a6de5266c9e7"
+      },
+      {
+        "file": "20130215-FdlgNfgn4-o-52s-left-arms.png",
+        "url": "https://www.youtube.com/watch?v=FdlgNfgn4-o&t=52s",
+        "seconds": 52,
+        "observed": "L Arms. No Shop or bold limb selector. The TBC overlay is visible under the ready avatar.",
+        "sha256": "f29af7f140180b2e7447e6b2401ed148270055cc41a8cf065a46ca53b6f0778e"
+      },
+      {
+        "file": "20130215-FdlgNfgn4-o-61s-right-arms.png",
+        "url": "https://www.youtube.com/watch?v=FdlgNfgn4-o&t=61s",
+        "seconds": 61,
+        "observed": "R Arms. No Shop, active loading spinner without TBC overlay.",
+        "sha256": "464e20229e4f448419ec0fdf51fd6d6e4d9b871fa7e3ebffe4344d6e9aa22aa1"
+      }
+    ]
+  },
+  {
+    "originalUrl": "https://www.youtube.com/watch?v=rIevmWjwFm4",
+    "title": "How to join the USSF full vid.",
+    "channel": "USSF 3IC Ghostttpro",
+    "date": "20130405",
+    "dateSource": "Prior 2013 manifest in Pacific time",
+    "publishedUtc": "2013-04-06T03:11:06.000Z",
+    "source": {
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "30/1",
+      "duration": "90.333333"
+    },
+    "sourceSha256": "c40f7389c4b2c741bf614479dc6ff6fbf7164db385877b43bd789b3c4a83a226",
+    "method": "FFmpeg -ss, one native-resolution frame. Crop in source pixels (left, top, width, height). No scaling.",
+    "crop": [
+      168,
+      26,
+      968,
+      628
+    ],
+    "frames": [
+      {
+        "file": "20130405-rIevmWjwFm4-77s-arrival.png",
+        "url": "https://www.youtube.com/watch?v=rIevmWjwFm4&t=77s",
+        "seconds": 77,
+        "observed": "New visit to /My/Character.aspx. T-Shirts selected with Shop and Create, despite a worn red cap.",
+        "sha256": "0c226c134114b8756b738ce43883dd2351c24cbeea8b5de81ddddfaa0cc8aa3e"
+      }
+    ]
+  },
+  {
+    "originalUrl": "https://www.youtube.com/watch?v=SZU47VraDfk",
+    "title": "roblox: how to get an invisible head",
+    "channel": "Leroy",
+    "date": "20130412",
+    "dateSource": "YouTube upload_date",
+    "publishedUtc": "2013-04-12T02:50:38.000Z",
+    "source": {
+      "width": 1254,
+      "height": 720,
+      "r_frame_rate": "30/1",
+      "duration": "126.833333"
+    },
+    "sourceSha256": "74161ca0415952a61f7d16c680c6ea048c7c5ef78dbf534c05f78c7322762cae",
+    "method": "FFmpeg -ss, one native-resolution frame. Crop in source pixels (left, top, width, height). No scaling.",
+    "crop": [
+      0,
+      0,
+      1254,
+      720
+    ],
+    "frames": [
+      {
+        "file": "20130412-SZU47VraDfk-71s-arrival.png",
+        "url": "https://www.youtube.com/watch?v=SZU47VraDfk&t=71s",
+        "seconds": 71,
+        "observed": "New account arriving at bare /My/Character.aspx with a red cap on. T-Shirts, single-page navigation, avatar hover showing the account name.",
+        "sha256": "14399d66170a8b80bd87a05afb1189328f847e9f4b8296a1d9a2b67786515673"
+      },
+      {
+        "file": "20130412-SZU47VraDfk-97s-empty-outfit.png",
+        "url": "https://www.youtube.com/watch?v=SZU47VraDfk&t=97s",
+        "seconds": 97,
+        "observed": "Empty Current Outfit after removing the cap, including the message and four disabled links without a page number.",
+        "sha256": "e2698be473783cf72ab7452e40ccc8099e59253a57ef2d6a9282a76837271423"
+      }
+    ]
+  },
+  {
+    "originalUrl": "https://www.youtube.com/watch?v=K6qziWGxpkY",
+    "title": "How to look like a n00b on ROBLOX",
+    "channel": "SuperROBLOXtuts",
+    "date": "20130422",
+    "dateSource": "YouTube upload_date",
+    "publishedUtc": "2013-04-22T15:58:25.000Z",
+    "source": {
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "25/1",
+      "duration": "247.960000"
+    },
+    "sourceSha256": "877063d3a98ba77a9e6776bb9060d94ffe57dac09f617221f5aa54c7d7e41f19",
+    "method": "FFmpeg -ss, one native-resolution frame. Crop in source pixels (left, top, width, height). No scaling.",
+    "crop": [
+      66,
+      0,
+      1146,
+      690
+    ],
+    "frames": [
+      {
+        "file": "20130422-K6qziWGxpkY-56s-arrival.png",
+        "url": "https://www.youtube.com/watch?v=K6qziWGxpkY&t=56s",
+        "seconds": 56,
+        "observed": "Signed-in BC account arriving at /My/Character.aspx. T-Shirts selected. Wardrobe has four pages. Current Outfit has a single two-item row and its own pager.",
+        "sha256": "b040f36c82ddddde2c23c9357674d1dd02e47322ae82f2b4d758445c1724dee9"
+      },
+      {
+        "file": "20130422-K6qziWGxpkY-118s-palette.png",
+        "url": "https://www.youtube.com/watch?v=K6qziWGxpkY&t=118s",
+        "seconds": 118,
+        "observed": "Choose a Body Color dialog, 8 by 8 swatches, gray frame, round close control.",
+        "sha256": "686cbcbc69a49f6f989c7828f80e0714f35e7a2a4d969064197904dde9adbb83"
+      },
+      {
+        "file": "20130422-K6qziWGxpkY-163s-view-link.png",
+        "url": "https://www.youtube.com/watch?v=K6qziWGxpkY&t=163s",
+        "seconds": 163,
+        "observed": "Pointer over the equipped Blockhead name shows click to view before opening its item details.",
+        "sha256": "38145236f27cec19ec847ad48292db1568565a9195881d01d2506f6c426f91c3"
+      }
+    ]
+  },
+  {
+    "originalUrl": "https://www.youtube.com/watch?v=u2pQzJqDTaQ",
+    "title": "How To Look Cool On Roblox",
+    "channel": "XTheExpertGamerX",
+    "date": "20130510",
+    "dateSource": "YouTube upload_date",
+    "publishedUtc": "2013-05-10T05:20:18.000Z",
+    "source": {
+      "width": 1152,
+      "height": 720,
+      "r_frame_rate": "30/1",
+      "duration": "334.333333"
+    },
+    "sourceSha256": "a1c3abf185d03cd77e517351159493468388710585dea15419507fc5d57ad691",
+    "method": "FFmpeg -ss, one native-resolution frame. Crop in source pixels (left, top, width, height). No scaling.",
+    "crop": [
+      38,
+      80,
+      1100,
+      584
+    ],
+    "frames": [
+      {
+        "file": "20130510-u2pQzJqDTaQ-105s-spinner.png",
+        "url": "https://www.youtube.com/watch?v=u2pQzJqDTaQ&t=105s",
+        "seconds": 105,
+        "observed": "Busy avatar after wearing Blue Beats by Dre. Blue spinner, Shirts tab selected.",
+        "sha256": "7397c221e7a68d62cdee3a770e324d64c2e9c1032a52d96adf125191e377ad5d"
+      },
+      {
+        "file": "20130510-u2pQzJqDTaQ-108s-first.png",
+        "url": "https://www.youtube.com/watch?v=u2pQzJqDTaQ&t=108s",
+        "seconds": 108,
+        "observed": "Disabled First and Previous, selected page 1, ellipsis, Type row on the equipped T-Shirt.",
+        "sha256": "7a3ee496d5b9123ceca4ea14c3fcee24e18dfad079c168a3a4162e4e1fd5a2b6"
+      },
+      {
+        "file": "20130510-u2pQzJqDTaQ-109.4s-retry.png",
+        "url": "https://www.youtube.com/watch?v=u2pQzJqDTaQ&t=109s",
+        "seconds": 109.4,
+        "observed": "The blue spinner has cleared, leaving a gray R on the avatar square during the transition.",
+        "sha256": "81289a9e56956accc8db86d1f6515640b560bfca98ae11c4f4223bc3fd8c639b"
+      },
+      {
+        "file": "20130510-u2pQzJqDTaQ-110.1s-ready.png",
+        "url": "https://www.youtube.com/watch?v=u2pQzJqDTaQ&t=110s",
+        "seconds": 110.1,
+        "observed": "The equipped Blue Beats by Dre shirt is now rendered, still on Shirts.",
+        "sha256": "2badb9f6440147ade752b3c686b9b040cb07a8cdf11150e0dfcf7f059b172a6b"
+      },
+      {
+        "file": "20130510-u2pQzJqDTaQ-129s-fifth.png",
+        "url": "https://www.youtube.com/watch?v=u2pQzJqDTaQ&t=129s",
+        "seconds": 129,
+        "observed": "Selected page 5 at the end of the first group of five numbers.",
+        "sha256": "c1d7140d3eb010bb1b9364c5475b31bf28c8401c8f1886190fb64ed7bf48ec63"
+      },
+      {
+        "file": "20130510-u2pQzJqDTaQ-132s-sixth.png",
+        "url": "https://www.youtube.com/watch?v=u2pQzJqDTaQ&t=132s",
+        "seconds": 132,
+        "observed": "Following Next opens the second group, starting with 6 and showing 7 through 10.",
+        "sha256": "f851fb35b7b4e76ed7bc3c171cf8a84134b481ea647ce4bff499967318546594"
+      }
+    ]
+  }
+]

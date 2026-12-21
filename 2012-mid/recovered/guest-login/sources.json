@@ -1,0 +1,64 @@
+{
+  "scope": "June 2012 RBX2 guest dropdown. Website controls and appearance only. The XHTML login panel is already preserved as recovered/messages/guest-login-20120628.fragment.html. No account data or personalized HTML included here.",
+  "dates": "The June 29 time comes from the public archive index (time zone unspecified). The guest HTML fragment links the June 28 RBX2 stylesheet. Same-generation evidence, not a direct observation of every June 13 or June 14 interaction.",
+  "documents": [
+    {
+      "existing": "pages/games.html",
+      "captureUtc": "2012-06-13T23:17:40Z",
+      "observed": "Lines 246-254 show the Sign Up or Login control and hidden iFrameLogin. Lines 403 and 654 use IframeAdHide on both the 728x90 and 300x250 ad. The Report link is separate."
+    },
+    {
+      "existing": "css/AllCSS-20120613-RBX2.css",
+      "observed": "The LoginFormLabel through iFrameBlueLogin hover declarations are identical to those in the June 29 cache. The button is 54x23, the hover sprite moves by 23px, and the path is /images/btn-login.png.",
+      "relatedStyle": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/https%20roblox.com/AllCSS%5B1%5D.css",
+      "relatedStyleSha256": "30343409e16d47717036340b81ab3ec25dd064e7bcd46e7b4a5c4796f160fe90"
+    }
+  ],
+  "evidence": [
+    {
+      "file": "btn-login.png",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/https%20roblox.com/btn-login%5B1%5D.png",
+      "directoryTime": "2012-06-29 03:39",
+      "bytes": 1592,
+      "sha256": "f4b542b1b13229d08908501d56ab7f759b19ba26b58a77ac69d3e1f1cee09168",
+      "original": "http://www.roblox.com/images/btn-login.png",
+      "waybackUrl": "https://web.archive.org/web/20120807044902id_/http://www.roblox.com/images/btn-login.png",
+      "waybackDigest": "Z66RZNJGPD3SRMUCCTUZ4YZKDP6ZXMOC",
+      "observed": "June 29 cache and August 7 Wayback bytes agree with the April 10 2013 sprite. The image covers both the normal and hover states."
+    },
+    {
+      "file": "iframe-login-20120629.js",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/https%20roblox.com/iframelogin___fG-D6_-O0fTyEtCyKYHhooE_C3Ji44EcVPo3TogG7CQ1_m%5B1%5D.js",
+      "directoryTime": "2012-06-29 03:39",
+      "bytes": 3609,
+      "sha256": "58bc7439ee86f309e9148d3817c0d1da5888a095edc5d4b4f44fb5e7ef58db5e",
+      "linkedBy": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/https%20roblox.com/iFrameLogin%5B1%5D.aspx",
+      "linkedPath": "/js/m/iframelogin___fG-D6_-O0fTyEtCyKYHhooE_C3Ji44EcVPo3TogG7CQ1_m.js",
+      "observed": "iFrameLogin.js requests 128px at rest and 145px for a general service error. Blank fields turn #FDD. Spaces are stripped from the name on blur. Submission swaps the blue Login for the status. Incorrect credentials color the password field, clear it and return focus there."
+    },
+    {
+      "file": "nonLoggedIn-20120629.js",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/http%20roblox.com/nonLoggedIn___iqBnxmepIKr6S1M1W9oZBvFnZtpCg9pQIn0Ma2dynOg1_m%5B1%5D.js",
+      "directoryTime": "2012-06-29 03:39",
+      "bytes": 3189,
+      "sha256": "ae5211410c9898d1697f4cc739951422aa9eb2a1f9d9ad5e462e154bbb8ecef6",
+      "linkedBy": "pages/item-bluesteel-egg-of-genius-1533893.html:62",
+      "linkedPath": "/js/m/nonLoggedIn___iqBnxmepIKr6S1M1W9oZBvFnZtpCg9pQIn0Ma2dynOg1_m.js",
+      "observed": "parentFrameLogin.js toggles the active button and form, dismisses on outside clicks and applies visibility:hidden to 728x90 IframeAdHide ads only. This exact public bundle is also linked by the July 4 item capture. The nonLoggedIn script linked by June 13 Games contains only CharacterSelect, so the parent behavior uses the later June donor."
+    }
+  ],
+  "corroborated": [
+    {
+      "existing": "recovered/media/images/Facebook/btn-login_w_fb.png",
+      "sha256": "6dbc7b53d0ca50cdc60244406a8ad3877105f9a86ab701e8d8d63cd6bc2c5ecf",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/https%20roblox.com/btn-login_w_fb%5B1%5D.png",
+      "directoryTime": "2012-06-29 03:39"
+    },
+    {
+      "existing": "recovered/media/images/btn-login_dropdown.png",
+      "sha256": "641a5352f53b71f264fc086dca26121f82144445d33673faa18170e8166096ff",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/http%20roblox.com/btn-login_dropdown%5B1%5D.png",
+      "directoryTime": "2012-06-29 03:39"
+    }
+  ]
+}

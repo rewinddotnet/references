@@ -1,0 +1,206 @@
+{
+  "scope": "ROBLOX website, June 2012 guest login and personal messages",
+  "method": "Original public archive fragments retain page structure, control labels and inline styles only. Excluded account data, messages, query values, script, postbacks, forms outside the named selector, inactive dialogs and tracking. Guest spinner URL retained for attribution. The dates on tutorial posters are the publication dates of the recordings. Poster numbers cannot establish playback timestamps. All private-message screenshots are rectangular, unscaled crops of public tutorial posters excluding names, addresses, personal data and message content.",
+  "sources": [
+    {
+      "file": "reply-20120629.fragment.html",
+      "sha256": "9c219f1d620d0064f63081ab686b857a2f068f65e7ceda67408abeb5f491bafc",
+      "bytes": 5621,
+      "url": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/http%20roblox.com/PrivateMessage%5B1%5D~3.aspx",
+      "sourceSha256": "9c455ca92fdc2013b169703ddb9bc1fcbe5eb231c8ef0097d0350ec24328f3a5",
+      "date": "2012-06-29",
+      "dating": "Deployment date from linked AllCSS.ashx?v=20120629&t=RBX2. Exact capture timestamp unverified. The directory listing date in 2021 reflects archiving.",
+      "coordinates": {
+        "selector": "#MessagePane"
+      },
+      "observations": "A 700px StandardBox contains the reader and a separate Your Message h3 above a 680px editor with an upper-right Send and Send & Archive row. Subject is editable and prefixed RE: with one space. The textarea is 300px tall and prefilled with three line feeds, 30 hyphens, one line feed, On M/D/YYYY at h:mm AM/PM {sender} wrote: then two line feeds and the original text. No separate quote toggle. User content has been removed."
+    },
+    {
+      "file": "guest-login-20120628.fragment.html",
+      "sha256": "903df955dc5b4642ad57b093bd66858de1c3c61437066146f3003b915a59e53e",
+      "bytes": 1763,
+      "url": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/https%20roblox.com/iFrameLogin%5B1%5D.aspx",
+      "sourceSha256": "c9e221ad7003bdae670536a0d7360a6b0411d3a2b3a34c757a33a24878ceca43",
+      "date": "2012-06-30 01:05",
+      "dating": "Public archive directory listing, time zone unspecified. Linked AllCSS.ashx?v=20120628&t=RBX2.",
+      "coordinates": {
+        "selector": "#newLoginContainer"
+      },
+      "observations": "Guest frame. Gray #e1e1e1 body, password field 152px, Forgot password?, Not a member? Sign up!, Facebook link and blue Login button. Pending state has a 20 by 20 icon plus Logging in...",
+      "indicator": {
+        "src": "https://s3.amazonaws.com/images.roblox.com/6ec6fa292c1dcdb130dcf316ac050719.gif",
+        "width": 20,
+        "height": 20,
+        "marginRight": 5,
+        "title": "Logging in..."
+      }
+    },
+    {
+      "file": "personal-20120628.fragment.html",
+      "sha256": "860c23dd597e997625056e593b09cf4ebf69215664f6a0e2b8944b84ad32e111",
+      "bytes": 2553,
+      "url": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/http%20roblox.com/PrivateMessage%5B1%5D~1.aspx",
+      "sourceSha256": "b6dd691d48cf375e5070f5b369ffa6b41bbe33703b25183fce082b291270792d",
+      "date": "2012-06-28",
+      "dating": "Deployment date from linked AllCSS.ashx?v=20120628&t=RBX2. Exact capture timestamp unverified. The directory listing date in 2021 reflects archiving.",
+      "coordinates": {
+        "selector": "#MessagePane"
+      },
+      "observations": "The personal reader has a 100px sender area, Report Abuse and separate right-aligned Cancel, Archive and Reply actions. No form opens until requested."
+    },
+    {
+      "file": "private-message-controls-20120607.png",
+      "sha256": "2bdc0009c2819e11ebaca3c4c681735f5f21ce190433009a5d830801b3c7cec1",
+      "bytes": 10357,
+      "url": "https://i.ytimg.com/vi/ADVd5YDSUzQ/maxres2.jpg",
+      "watch": "https://www.youtube.com/watch?v=ADVd5YDSUzQ",
+      "title": "ROBLOX: How To Send Yourself A Message",
+      "date": "2012-06-07T10:36:06-07:00",
+      "sourceSha256": "0c3fd7cdfcb5058bcb050600fc8fb54a5969d92b4fda54d83b2a2c9f34ff8f89",
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "posterNumber": "2",
+      "coordinates": {
+        "left": 210,
+        "top": 429,
+        "width": 677,
+        "height": 61
+      },
+      "observations": "Report Abuse appears on the line above the right-aligned Cancel, Archive and Reply controls."
+    },
+    {
+      "file": "private-message-reply-20120607.png",
+      "sha256": "43ba4317e82ff8f837e953854f6e491fb8e0f7ccba041a47efaad113d820ad5c",
+      "bytes": 13478,
+      "url": "https://i.ytimg.com/vi/ADVd5YDSUzQ/maxres2.jpg",
+      "watch": "https://www.youtube.com/watch?v=ADVd5YDSUzQ",
+      "title": "ROBLOX: How To Send Yourself A Message",
+      "date": "2012-06-07T10:36:06-07:00",
+      "sourceSha256": "0c3fd7cdfcb5058bcb050600fc8fb54a5969d92b4fda54d83b2a2c9f34ff8f89",
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "posterNumber": "2",
+      "coordinates": {
+        "left": 210,
+        "top": 530,
+        "width": 677,
+        "height": 61
+      },
+      "observations": "The June 7 reply editor shows Your Message over a thin outlined editor, with Send and Send & Archive in its upper-right corner. Areas showing message text or account data were excluded."
+    },
+    {
+      "file": "private-message-compose-20120630.png",
+      "sha256": "1ab946e8eab26cae265a44026cc15b6d98601b130c1c65acccf805e08cafe1c6",
+      "bytes": 3527,
+      "url": "https://i.ytimg.com/vi/ENr-InAnXTQ/sd3.jpg",
+      "watch": "https://www.youtube.com/watch?v=ENr-InAnXTQ",
+      "title": "ROBLOX ~ How To Send A Message To Yourself",
+      "date": "2012-06-30T01:17:10-07:00",
+      "sourceSha256": "e06fd894843fafe944fb5cd9ee469b0da72dc89dfc47adbc7f730eec0bb2fef9",
+      "sourceSize": [
+        640,
+        480
+      ],
+      "posterNumber": "3",
+      "coordinates": {
+        "left": 103,
+        "top": 220,
+        "width": 335,
+        "height": 32
+      },
+      "observations": "June 30, blue browsing frame. Your Message is a plain, left-aligned heading inside the box with one Send action on the right beneath it."
+    },
+    {
+      "file": "private-message-compose-labels-20120630.png",
+      "sha256": "6042b065582b4237022c794bc32495d43cf9fb05f4a2447a0ceacf96602020bc",
+      "bytes": 3207,
+      "url": "https://i.ytimg.com/vi/ENr-InAnXTQ/sd3.jpg",
+      "watch": "https://www.youtube.com/watch?v=ENr-InAnXTQ",
+      "title": "ROBLOX ~ How To Send A Message To Yourself",
+      "date": "2012-06-30T01:17:10-07:00",
+      "sourceSha256": "e06fd894843fafe944fb5cd9ee469b0da72dc89dfc47adbc7f730eec0bb2fef9",
+      "sourceSize": [
+        640,
+        480
+      ],
+      "posterNumber": "3",
+      "coordinates": {
+        "left": 177,
+        "top": 250,
+        "width": 245,
+        "height": 38
+      },
+      "observations": "Subject and Message fields. Text area content and recipient names excluded."
+    },
+    {
+      "file": "private-message-compose-button-20120811.png",
+      "sha256": "c6dedf4530b02f0d8bdff63dac33072131b3076430a3cabea00313febb6a319d",
+      "bytes": 3747,
+      "url": "https://i.ytimg.com/vi/Qvg4XMxTKa8/sd2.jpg",
+      "watch": "https://www.youtube.com/watch?v=Qvg4XMxTKa8",
+      "title": "How to send yourself a message on roblox!",
+      "date": "2012-08-11T05:08:15-07:00",
+      "sourceSha256": "31b19c2a6710021a2b5eb99f22752a02f48a985994f0052bfc626303f967855b",
+      "sourceSize": [
+        640,
+        480
+      ],
+      "posterNumber": "2",
+      "coordinates": {
+        "left": 135,
+        "top": 210,
+        "width": 252,
+        "height": 77
+      },
+      "observations": "August 11, same MessageEditor. The single Send action sits in the top right. The header in this recording has the later Build link."
+    },
+    {
+      "file": "private-message-sent-20120616.png",
+      "sha256": "a7a6b836edbfb8e782f8c959b37c151e9e553cf710c5003dad98e3c5f36d5050",
+      "bytes": 10091,
+      "url": "https://i.ytimg.com/vi/IaNFjmyQcFw/maxres2.jpg",
+      "watch": "https://www.youtube.com/watch?v=IaNFjmyQcFw",
+      "title": "Funny message glitch on ROBLOX",
+      "date": "2012-06-16T08:08:30-07:00",
+      "sourceSha256": "4888b058593beb4ca631ac0f731251c58041069f669fec915f50f99409d89537",
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "posterNumber": "2",
+      "coordinates": {
+        "left": 207,
+        "top": 251,
+        "width": 668,
+        "height": 29
+      },
+      "observations": "June 16. Message Sent appears as a small, bold heading inside the gray panel above a thinly outlined confirmation."
+    },
+    {
+      "file": "private-message-continue-20120616.png",
+      "sha256": "8886ed4ebfeb2d65a2bfc35bf95dc413f86987804b8180bd1aeae76ae5d75cbb",
+      "bytes": 7461,
+      "url": "https://i.ytimg.com/vi/IaNFjmyQcFw/maxres2.jpg",
+      "watch": "https://www.youtube.com/watch?v=IaNFjmyQcFw",
+      "title": "Funny message glitch on ROBLOX",
+      "date": "2012-06-16T08:08:30-07:00",
+      "sourceSha256": "4888b058593beb4ca631ac0f731251c58041069f669fec915f50f99409d89537",
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "posterNumber": "2",
+      "coordinates": {
+        "left": 207,
+        "top": 318,
+        "width": 668,
+        "height": 58
+      },
+      "observations": "June 16. The centered Continue control shows its blue hover state immediately under the confirmation. Recipient text has been excluded."
+    }
+  ]
+}

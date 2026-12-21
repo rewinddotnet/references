@@ -1,0 +1,29 @@
+[
+  {
+    "file": "featured-20120619.json",
+    "original": "http://www.roblox.com/GetGames.ashx?GameType=Play&m=Featured&t=Now&g=all&MinBCLevel=None&p=1&PageSize=16",
+    "capture": "20120619191328",
+    "archive_url": "https://web.archive.org/web/20120619191328id_/http://www.roblox.com/GetGames.ashx?GameType=Play&m=Featured&t=Now&g=all&MinBCLevel=None&p=1&PageSize=16",
+    "archived_digest": "GUEJT3D27BRBMIIAUGLTJTJUP5WPDA56",
+    "sha256": "c5525a5f31c458517752c2f28ab653f3b90eaac0c0ec67fd2c61a42ec871d527",
+    "note": "The Featured listing for GameType Play. The request asks for 16 results. Thirteen are present, none has a BC ribbon. Crossroads has a Mega ribbon."
+  },
+  {
+    "file": "featured-club-20120619.json",
+    "original": "http://www.roblox.com/GetGames.ashx?GameType=Play&m=Featured&t=Now&g=all&MinBCLevel=BuildersClub&p=1&PageSize=2",
+    "capture": "20120619191328",
+    "archive_url": "https://web.archive.org/web/20120619191328id_/http://www.roblox.com/GetGames.ashx?GameType=Play&m=Featured&t=Now&g=all&MinBCLevel=BuildersClub&p=1&PageSize=2",
+    "archived_digest": "KKZEDET44NBRIV2FQTMHYFOKW22RTP3Y",
+    "sha256": "5f2d7c5f06936025fb0c80b28cfab9a57dafedd9237a27ae723eb08b37f4885b",
+    "note": "The matching Featured request at the same timestamp asks for two Builders Club games. Both results have a BC ribbon."
+  },
+  {
+    "file": "personal-servers-20120924.json",
+    "original": "http://www.roblox.com/GetGames.ashx?GameType=Build&m=Relevance&t=Now&g=all&MinBCLevel=None&p=1&PageSize=12",
+    "capture": "20120924051340",
+    "archive_url": "https://web.archive.org/web/20120924051340id_/http://www.roblox.com/GetGames.ashx?GameType=Build&m=Relevance&t=Now&g=all&MinBCLevel=None&p=1&PageSize=12",
+    "archived_digest": "XTZQ6F4U7UGWJRMN455LLVY4VYSEKXA5",
+    "sha256": "b26b5867731ba564a225556455d20120f2f6698aec858dbd1cf01188792954dc",
+    "note": "GameType Build, Relevance, 12 results. All include both PersonalPlaceOverlay and MegaOverlay, with BCOverlay on item 91795069 too. The renderer preserved in ../js/games-2012.js chooses the personal ribbon over Mega. September is a donor for June."
+  }
+]

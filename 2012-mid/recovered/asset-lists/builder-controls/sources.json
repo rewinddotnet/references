@@ -1,0 +1,91 @@
+{
+  "scope": "Website upload forms and the template link. Public upload dates. The 2012 recordings span both sides of the June target. The native file control varies by browser.",
+  "method": "Native-resolution frames extracted with FFmpeg. Crop rectangles in source pixels are left, top, width, height.",
+  "sources": [
+    {
+      "file": "20120331-YW4dzkzkFQk-48s-tshirt-builder.png",
+      "title": "How To Make A T-Shirt Or Roblox 2012",
+      "channel": "RobloxKiiNGFR3SH",
+      "published": "20120331",
+      "source": "https://www.youtube.com/watch?v=YW4dzkzkFQk&t=48s",
+      "seconds": 48,
+      "crop": [
+        209,
+        180,
+        848,
+        378
+      ],
+      "observed": "The blank file control and native submit button on an earlier RBX2 page, with plain instructions.",
+      "sourceSha256": "244f39db8e11defe0fa9db5b75065198e7de3453e2af69224757f03cb8cec8f0",
+      "sha256": "4fbf295c6bfe01f62b73e049cca7a59d1c3d09f293771e314cd2a7f7350cf7f1"
+    },
+    {
+      "file": "20120518-SBTvysKfqhM-120s-tshirt-builder.png",
+      "title": "How to make and sell a T-shirt on Roblox [2012]",
+      "channel": "MegaRobloxhelpers",
+      "published": "20120518",
+      "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=120s",
+      "seconds": 120,
+      "crop": [
+        123,
+        205,
+        641,
+        260
+      ],
+      "observed": "Blank file picker, native submit button and Image rules. The first instruction is plain text.",
+      "sourceSha256": "2c0796c1fe6794952b25d506de20ccc6c9c331b73f300fee776a4694e6941724",
+      "sha256": "19900defe9050349c919e04c883fb84863ff5da3286928163f938c7312567801"
+    },
+    {
+      "file": "20120622-M3eC8CvCqE8-56s-shirt-builder.png",
+      "title": "How to create a shirt on Roblox 2012 Version",
+      "channel": "BuildingFriendsInc",
+      "published": "20120622",
+      "source": "https://www.youtube.com/watch?v=M3eC8CvCqE8&t=56s",
+      "seconds": 56,
+      "crop": [
+        201,
+        353,
+        860,
+        292
+      ],
+      "observed": "A legacy Studio browser viewing the web builder. The Shirt Template link is under the cursor.",
+      "sourceSha256": "4e68f617347c9f7820c4624be31ce0598d8f19e394ab52237612aa7269293e92",
+      "sha256": "830ee63012d4900c0eef598f884fe1c6e86dc91abb720693ee13ea392375131c"
+    },
+    {
+      "file": "20120622-M3eC8CvCqE8-56s-shirt-template-url.png",
+      "title": "How to create a shirt on Roblox 2012 Version",
+      "channel": "BuildingFriendsInc",
+      "published": "20120622",
+      "source": "https://www.youtube.com/watch?v=M3eC8CvCqE8&t=56s",
+      "seconds": 56,
+      "crop": [
+        0,
+        662,
+        373,
+        20
+      ],
+      "observed": "The target in the status bar of the same frame is www.roblox.com/images/ShirtTemplate.png.",
+      "sourceSha256": "4e68f617347c9f7820c4624be31ce0598d8f19e394ab52237612aa7269293e92",
+      "sha256": "01efcaa80c1ce33e1bcfce8fcd397bc37bbf05173a3a564d32c2d7b6d4aaec11"
+    },
+    {
+      "file": "20120731-Rz3WOjbzCH0-112s-decal-builder.png",
+      "title": "HOW TO MAKE A DECAL ON ROBLOX",
+      "channel": "TheCHRISTIAN9108",
+      "published": "20120731",
+      "source": "https://www.youtube.com/watch?v=Rz3WOjbzCH0&t=112s",
+      "seconds": 112,
+      "crop": [
+        47,
+        334,
+        848,
+        330
+      ],
+      "observed": "Decal Builder with native file and submit controls. The bottom of the page is out of frame.",
+      "sourceSha256": "3f220dcdcbac663eb82f0f3607ab4bdbb28616e240896673b9fc57ff14f8cc47",
+      "sha256": "442696e83071f785d9e0b2147d4c6f1411ced0c10d77fac7f17ae2da83dab4a7"
+    }
+  ]
+}

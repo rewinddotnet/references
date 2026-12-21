@@ -1,0 +1,47 @@
+{
+  "scope": "The knight was promoted on the June 14, 2012 Parents page and in the Buy ROBUX ad. Neither establishes the order, default choice or complete set in the gift card editor.",
+  "file": "2a90b4572db207d55c14e1dd1ba4d1d7.jpg",
+  "sha256": "57914b3d7c88015ee7e3ebaa8e1c15ef33c9ef423b1a624ef17ba8ecd0e5e115",
+  "md5": "2a90b4572db207d55c14e1dd1ba4d1d7",
+  "bytes": 6035,
+  "width": 110,
+  "height": 110,
+  "original": "http://imagesak.roblox.com/2a90b4572db207d55c14e1dd1ba4d1d7.jpg",
+  "retrieval": {
+    "url": "https://images.rbxcdn.com/2a90b4572db207d55c14e1dd1ba4d1d7.jpg",
+    "source": "https://images.rbxcdn.com/2a90b4572db207d55c14e1dd1ba4d1d7.jpg",
+    "lastModified": "Tue, 08 Oct 2013 15:26:59 GMT",
+    "date": "Mon, 21 Dec 2026 23:04:43 GMT",
+    "etag": "\"2a90b4572db207d55c14e1dd1ba4d1d7\""
+  },
+  "identity": "The file recovered from the CDN has the exact MD5 in the June 14 source URL. The CDN modification date is later than the HTML.",
+  "source": {
+    "file": "2012-mid/info/parents-20120614070928.source.html",
+    "sha256": "1c9077582caab2c02175481b5c438862cbcc3473ccedc5ec8ceec3e303aae991",
+    "capture": "https://web.archive.org/web/20120614070928id_/http://www.roblox.com:80/Parents.aspx",
+    "selector": "#GiftingXLink a[href=\"/Upgrades/GiftCards.aspx\"] img.SectionIcon",
+    "observation": "The section links to the gift card builder using a red Just For You knight card."
+  },
+  "support": [
+    {
+      "file": "2012-mid/pages/buy-robux.html",
+      "sha256": "e47f3199e470c408b327c564dbf2bd640a2226069d564ddbbf9a6e126f59f591",
+      "capture": "https://web.archive.org/web/20120614072129id_/http://www.roblox.com:80/Upgrades/Robux.aspx",
+      "selector": "a[href=\"/Upgrades/GiftCards.aspx\"] #GiftCardCrossLink"
+    },
+    {
+      "file": "2012-mid/css/AllCSS-20120613-RBX2.css",
+      "sha256": "c26cf0468ccc54e6949e79416226fdcc6f62a31d3a4d05c7f9a0d62a3d7ef94a",
+      "capture": "https://web.archive.org/web/20120614034131id_/http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20120613dqrwefu&t=RBX2",
+      "selector": "#GiftCardCrossLink",
+      "observation": "The cross-link uses the 160 by 600 pixel banner. For the builder itself, .GiftCards .GiftFieldLabel is an inline-block, with a 120 pixel width and 10 pixel left padding."
+    },
+    {
+      "file": "2012-mid/recovered/media/images/Gifting/img-gifting160-1.jpg",
+      "sha256": "0273de503de9f74a62aeaa410910151d0372137725a00a08e183ca6fabf4aa58",
+      "capture": "https://web.archive.org/web/20120611225057id_/http://www.roblox.com/images/Gifting/img-gifting160-1.jpg",
+      "digest": "DXH6CDAP3DS7BRRVUV6PJN5GSIFEALKW",
+      "observation": "The Buy Now banner uses the same knight."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "file": "20130325-visitor-gallery-15s.png",
+    "publicationDate": "2013-03-25",
+    "videoId": "Ef2kliN9_T0",
+    "url": "https://www.youtube.com/watch?v=Ef2kliN9_T0&t=15s",
+    "seconds": 15,
+    "sourceWidth": 1280,
+    "sourceHeight": 720,
+    "crop": {
+      "x": 6,
+      "y": 44,
+      "width": 1084,
+      "height": 582
+    },
+    "sha256": "7e0bf46afcf1822e8c4ee72beaaf983e82ec7732aa121523d4ecdeeb96f5717b",
+    "role": "Signed-in visitor, TBC creator, copy lock and no gear icons, second thumbnail selected."
+  },
+  {
+    "file": "20130325-visitor-play-22s.png",
+    "publicationDate": "2013-03-25",
+    "videoId": "Ef2kliN9_T0",
+    "url": "https://www.youtube.com/watch?v=Ef2kliN9_T0&t=22s",
+    "seconds": 22,
+    "sourceWidth": 1280,
+    "sourceHeight": 720,
+    "crop": {
+      "x": 84,
+      "y": 40,
+      "width": 1084,
+      "height": 626
+    },
+    "sha256": "0c76957ad8650891469034f85fe54119653c0a898979acfdeb3f0e4b578f7e83",
+    "role": "Same place, third thumbnail selected and pointer on Play."
+  },
+  {
+    "file": "20130325-visitor-launch-24s.png",
+    "publicationDate": "2013-03-25",
+    "videoId": "Ef2kliN9_T0",
+    "url": "https://www.youtube.com/watch?v=Ef2kliN9_T0&t=24s",
+    "seconds": 24,
+    "sourceWidth": 1280,
+    "sourceHeight": 720,
+    "crop": {
+      "x": 84,
+      "y": 40,
+      "width": 1084,
+      "height": 604
+    },
+    "sha256": "f5d2f5d17229d9212537539559f3cf47b99e02b8de27537820126813fcd10e33",
+    "role": "Same place during launch. Play keeps its original label behind the panel."
+  },
+  {
+    "file": "20130327-visitor-favorite-60s.png",
+    "publicationDate": "2013-03-27",
+    "videoId": "mJWIzg0UmwU",
+    "url": "https://www.youtube.com/watch?v=mJWIzg0UmwU&t=60s",
+    "seconds": 60,
+    "sourceWidth": 820,
+    "sourceHeight": 480,
+    "crop": {
+      "x": 42,
+      "y": 98,
+      "width": 580,
+      "height": 358
+    },
+    "sha256": "522b5afbc2fafa38b3461924359cde4de178ce21f877c381910b68ca1bed3321",
+    "role": "Signed-in visitor, collapsed description and Report Abuse hover, horizontal gallery, active Favorite, and ruled Badges heading."
+  },
+  {
+    "file": "20130407-inactive-owner-73.34s.png",
+    "publicationDate": "2013-04-07",
+    "videoId": "4xd_STs58FU",
+    "url": "https://www.youtube.com/watch?v=4xd_STs58FU&t=73s",
+    "seconds": 73.34,
+    "sourceWidth": 854,
+    "sourceHeight": 478,
+    "crop": {
+      "x": 120,
+      "y": 48,
+      "width": 500,
+      "height": 400
+    },
+    "sha256": "34882337e49d704c55b2a667ed9d1f9fbe86850a3e71321938238be60776a53f",
+    "role": "New inactive place with Options, no title icons, closed notice instead of Play, and creator links. The thumbnail is still loading."
+  },
+  {
+    "file": "20130413-studio-owner-27s.png",
+    "publicationDate": "2013-04-13",
+    "videoId": "maaNfGW_9EM",
+    "url": "https://www.youtube.com/watch?v=maaNfGW_9EM&t=27s",
+    "seconds": 27,
+    "sourceWidth": 1276,
+    "sourceHeight": 720,
+    "crop": {
+      "x": 208,
+      "y": 284,
+      "width": 682,
+      "height": 338
+    },
+    "sha256": "5df7ca84d2ab768cd84a7aebba840092c806caa72c10a026d52c4a6794138d09",
+    "role": "Owner in Studio, with separate Edit beside Build. Context for excluding that separate button from the regular browser layout."
+  }
+]

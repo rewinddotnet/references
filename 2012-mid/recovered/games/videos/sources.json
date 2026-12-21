@@ -1,0 +1,33 @@
+{
+  "url": "https://www.youtube.com/watch?v=0PHTVX4JAtw",
+  "title": "ROBLOX tutorials: How to signup!",
+  "published": "2012-06-18",
+  "width": 1152,
+  "height": 720,
+  "frames": [
+    {
+      "file": "20120617-loading.png",
+      "seconds": 247.4,
+      "crop": {
+        "left": 202,
+        "top": 230,
+        "width": 729,
+        "height": 416
+      },
+      "sha256": "a29dd049c3baa17b8f6c25da3a54ce40c24f946fa1dcc91b6e647478df3e2276",
+      "detail": "Games.aspx loading after signup, before the game lists and rectangle ad appear. The video clock shows June 17."
+    },
+    {
+      "file": "20120617-loaded.png",
+      "seconds": 252.1,
+      "crop": {
+        "left": 202,
+        "top": 230,
+        "width": 729,
+        "height": 416
+      },
+      "sha256": "13bacf5401a72557e7b6fdb208173622fd7ce5f11368ff34ab12b711dbcf6d07",
+      "detail": "Relevance for a new account. Two Builders Club games and the rectangle ad share one row. Four ordinary games fit on the following row. Compare the empty ad in account/optional-email/2012-06-17-games-168s.png."
+    }
+  ]
+}

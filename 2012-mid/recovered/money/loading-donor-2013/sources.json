@@ -1,0 +1,69 @@
+{
+  "file": "f8ad80c43cce799728147bb47db6ed2e.js.gzip",
+  "url": "https://js.rbxcdn.com/f8ad80c43cce799728147bb47db6ed2e.js.gzip",
+  "headers": {
+    "Content-Type": "application/javascript",
+    "Content-Length": "15249",
+    "Date": "Mon, 21 Dec 2026 22:49:31 GMT",
+    "Last-Modified": "Tue, 01 Oct 2013 22:54:07 GMT",
+    "ETag": "\"f8ad80c43cce799728147bb47db6ed2e\"",
+    "Content-Encoding": "gzip"
+  },
+  "contentEncoding": "gzip",
+  "md5": "f8ad80c43cce799728147bb47db6ed2e",
+  "sha256": "dec5e57f1bae5150f068ad5bdfa54bba55fd748c6dce99f4bf1aaf1051f85e60",
+  "decodedBytes": 43306,
+  "decodedSha256": "00d1781a479dbd38d566901ee2346b4f380d9410a06015bdab14279bdc6319fb",
+  "linkedFrom": "2013/spring/authed-html/2013-money.html:52",
+  "markup": "2013/spring/authed-html/2013-money.html:440-478",
+  "scope": "October 1, 2013 cross-generation interaction donor. No June 2012 copy of this script or authenticated money HTML was located.",
+  "observations": [
+    "The My Transactions tab and transaction-type handler remove prior data and More Records before fetching. A td.loading spans four columns below the header. More Records leaves earlier rows in place until the next batch arrives.",
+    "The Summary tab and #TimePeriod handler append div.loading to #Summary_tab. The script removes it after GetSummary succeeds.",
+    "Rewind already has data during an ordinary server render. The GIF appears during actual in-page waits only. Rewind keeps its existing endpoints and query parameters."
+  ],
+  "corroboration": [
+    {
+      "file": "2012-mid/css/AllCSS-20120613-RBX2.css",
+      "observed": "June 13 CSS centers /images/Spinners/spinner100x100.gif in a 710 by 150 transaction cell or a full-width, full-height white overlay on Summary."
+    },
+    {
+      "file": "2012-mid/recovered/money/sources.json",
+      "note": "Dates are public YouTube publication dates. The recordings may be older. Full frames or original-size rectangular extracts, without resizing, retouching or overlay. Crop arrays give x, y, width, height in source pixels. Cross-page navigation, private form material and unrelated screen content are excluded. Time links round down.",
+      "frames": [
+        {
+          "file": "2012-mid/recovered/money/2012-06-12-transactions-loading-8.2s.png",
+          "seek": "https://www.youtube.com/watch?v=pjwy33pRwNY&t=8s",
+          "atSeconds": 8.2,
+          "published": "2012-06-12",
+          "sha256": "004882090d2f48052c53974b3ee818fbcadd82dc14cc8161ab54efc703284412",
+          "observation": "Original asynchronous transaction load with headers and a spinner. The source recording cuts off its bottom."
+        },
+        {
+          "file": "2012-mid/recovered/money/2012-06-12-purchases-12.5s.png",
+          "seek": "https://www.youtube.com/watch?v=pjwy33pRwNY&t=12s",
+          "atSeconds": 12.5,
+          "published": "2012-06-12",
+          "sha256": "655655c42e71bf57ec8c605f455af6a53ba528040a825494042ee0b7fec94ea2",
+          "observation": "Three tabs, Purchase dropdown, plain seller column, titled item links after the Purchased prefix, a positive Tickets amount and Buy ROBUX."
+        },
+        {
+          "file": "2012-mid/recovered/money/2012-06-23-summary-filter-2.8s.png",
+          "seek": "https://www.youtube.com/watch?v=6xoCktUR-wc&t=2s",
+          "atSeconds": 2.8,
+          "published": "2012-06-23",
+          "sha256": "3c002579509d4e51ba0e2f5bb27eb20b23e0f5519fafce3192000b117527e061",
+          "observation": "Past Year selected. Icons appear on both titles above separate credit columns."
+        },
+        {
+          "file": "2012-mid/recovered/money/2012-06-23-summary-credits-3.7s.png",
+          "seek": "https://www.youtube.com/watch?v=6xoCktUR-wc&t=3s",
+          "atSeconds": 3.7,
+          "published": "2012-06-23",
+          "sha256": "c4dd9d5250ffeaab03cb1c59c74decee1d6142eccf8792e2167ad5a9ae31f377",
+          "observation": "ROBUX and Tickets earnings, each with a help icon. Currency Purchase and Purchase of Goods appear as ROBUX categories. Purchase of Goods has a blank credit cell."
+        }
+      ]
+    }
+  ]
+}

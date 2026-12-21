@@ -1,0 +1,330 @@
+{
+  "scope": "Creator paths before and after the first Build release. Video dates are public upload dates. All video frames are unscaled crops. No account bars, balances, usernames, filenames or unrelated window contents are included. Later and earlier donors are identified in the notes.",
+  "sources": [
+    {
+      "title": "Roblox Configuring Models",
+      "attribution": "Gameplay and Tutorials",
+      "url": "https://www.youtube.com/watch?v=DtBbYXlIC20",
+      "published": "2012-04-29",
+      "width": 576,
+      "height": 360,
+      "frames": [
+        {
+          "file": "DtBbYXlIC20-3s-profile-models.png",
+          "seconds": 3,
+          "source": "https://www.youtube.com/watch?v=DtBbYXlIC20&t=3s",
+          "crop": {
+            "left": 121,
+            "top": 79,
+            "width": 325,
+            "height": 65
+          },
+          "sha256": "88342cf72dbb03574973616914b8651afc96fe046e3159fadbaa1c6f6816d466",
+          "note": "Profile Stuff. Shop is centered over the owner grid. Hovering a starred tile exposes Add to Set."
+        },
+        {
+          "file": "DtBbYXlIC20-3s-profile-models-tab.png",
+          "seconds": 3,
+          "source": "https://www.youtube.com/watch?v=DtBbYXlIC20&t=3s",
+          "crop": {
+            "left": 124,
+            "top": 152,
+            "width": 55,
+            "height": 96
+          },
+          "sha256": "1a322d441c30b0a0473820c27e7c113f2859e71397b6ef8a6087f49b9c2c22af",
+          "note": "Models is active in the same viewport."
+        },
+        {
+          "file": "DtBbYXlIC20-4.5s-owner-model-buttons.png",
+          "seconds": 4.5,
+          "source": "https://www.youtube.com/watch?v=DtBbYXlIC20&t=4s",
+          "crop": {
+            "left": 288,
+            "top": 239,
+            "width": 93,
+            "height": 27
+          },
+          "sha256": "ec6d0518fa20cc699c6631ba897332b03a1efcc4f38a5df37ea5a49b322a5312",
+          "note": "Configure this Model and Advertise this Model on the item page."
+        },
+        {
+          "file": "DtBbYXlIC20-7.1s-configure-model.png",
+          "seconds": 7.1,
+          "source": "https://www.youtube.com/watch?v=DtBbYXlIC20&t=7s",
+          "crop": {
+            "left": 121,
+            "top": 92,
+            "width": 325,
+            "height": 23
+          },
+          "sha256": "98675d16a1493bf473301cb6a19fd0b3e64d3079fd766113fa6bb086723c393b",
+          "note": "Following Configure opens the separate Configure Model editor with Back."
+        }
+      ]
+    },
+    {
+      "title": "How to make and sell a T-shirt on Roblox [2012]",
+      "attribution": "MegaRobloxhelpers",
+      "url": "https://www.youtube.com/watch?v=SBTvysKfqhM",
+      "published": "2012-05-18",
+      "width": 900,
+      "height": 720,
+      "frames": [
+        {
+          "file": "SBTvysKfqhM-108s-shirt-wardrobe.png",
+          "seconds": 108,
+          "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=108s",
+          "crop": {
+            "left": 398,
+            "top": 226,
+            "width": 345,
+            "height": 88
+          },
+          "sha256": "9a809bc7a1898254a39f3c0d75bab17e1fa9fcf12df05d777104c3cf50295290",
+          "note": "My Wardrobe, T-Shirts selected. The pointer is over Create next to Shop."
+        },
+        {
+          "file": "SBTvysKfqhM-108s-tshirt-target.png",
+          "seconds": 108,
+          "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=108s",
+          "crop": {
+            "left": 650,
+            "top": 685,
+            "width": 250,
+            "height": 14
+          },
+          "sha256": "eea7961623b769b3a1af686ad0b79b08104df40ba64cb2bb6306262b1e695552",
+          "note": "The hovered link targets /My/ContentBuilder.aspx?ContentType=2."
+        },
+        {
+          "file": "SBTvysKfqhM-156s-tshirt-owner-actions.png",
+          "seconds": 156,
+          "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=156s",
+          "crop": {
+            "left": 449,
+            "top": 488,
+            "width": 176,
+            "height": 90
+          },
+          "sha256": "07f8cdd7229e48181bad040dfd2618374e121101147ade101d224c5c153ec7f6",
+          "note": "After returning to Character and selecting the uploaded T-Shirt, the owner sees Configure this T-Shirt and Advertise this T-Shirt directly on its item page, above Delete from My Stuff."
+        },
+        {
+          "file": "SBTvysKfqhM-164s-configure-tshirt.png",
+          "seconds": 164,
+          "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=164s",
+          "crop": {
+            "left": 128,
+            "top": 207,
+            "width": 633,
+            "height": 42
+          },
+          "sha256": "9605e98beb5e9291bc1c339002f907f12ee80a03eee52abfd7d6a2ade5a01d52",
+          "note": "The Configure action opens the Configure T-Shirt editor with Back."
+        }
+      ]
+    },
+    {
+      "title": "How to create a shirt on Roblox 2012 Version",
+      "attribution": "BuildingFriendsInc",
+      "url": "https://www.youtube.com/watch?v=M3eC8CvCqE8",
+      "published": "2012-06-22",
+      "width": 1278,
+      "height": 720,
+      "frames": [
+        {
+          "file": "M3eC8CvCqE8-48.8s-shirt-creator.png",
+          "seconds": 48.8,
+          "source": "https://www.youtube.com/watch?v=M3eC8CvCqE8&t=48s",
+          "crop": {
+            "left": 178,
+            "top": 199,
+            "width": 909,
+            "height": 229
+          },
+          "sha256": "05e51e81d4c1fbbf36465e2158c1c48f1eaee9581af03ef3e1453919b0f02f85",
+          "note": "Direct June frame at the moment Create is activated in My Stuff. Stuff is selected, Places and Advertising are separate, the main navigation has no Build, Shop and Create are centered above five thumbnails, one pending review."
+        },
+        {
+          "file": "M3eC8CvCqE8-48.8s-shirts-tab.png",
+          "seconds": 48.8,
+          "source": "https://www.youtube.com/watch?v=M3eC8CvCqE8&t=48s",
+          "crop": {
+            "left": 226,
+            "top": 444,
+            "width": 129,
+            "height": 189
+          },
+          "sha256": "c74f6eeb5374e1d777d44794b0ebbb80108b8517b335619bccaccb75b42e5d8d",
+          "note": "T-Shirts, Shirts (selected), Pants, Decals and Models occur in this order at the left of the same frame."
+        },
+        {
+          "file": "M3eC8CvCqE8-48.8s-stuff-url.png",
+          "seconds": 48.8,
+          "source": "https://www.youtube.com/watch?v=M3eC8CvCqE8&t=48s",
+          "crop": {
+            "left": 93,
+            "top": 140,
+            "width": 263,
+            "height": 22
+          },
+          "sha256": "f26c82ab3372fe4f51c7989fc649ed68ea59bc6004d34494ed675e976de7c59e",
+          "note": "The current address is /My/Stuff.aspx."
+        },
+        {
+          "file": "M3eC8CvCqE8-56s-shirt-target.png",
+          "seconds": 56,
+          "source": "https://www.youtube.com/watch?v=M3eC8CvCqE8&t=56s",
+          "crop": {
+            "left": 93,
+            "top": 140,
+            "width": 407,
+            "height": 22
+          },
+          "sha256": "7e42862f30b7d57649b4d4d6edcfda66acf0eaefc66d7c6310063476686632ee",
+          "note": "The next document is Shirt Builder at /My/ContentBuilder.aspx?ContentType=11."
+        }
+      ]
+    },
+    {
+      "title": "HOW TO MAKE A DECAL ON ROBLOX",
+      "attribution": "TheCHRISTIAN9108",
+      "url": "https://www.youtube.com/watch?v=Rz3WOjbzCH0",
+      "published": "2012-07-31",
+      "width": 960,
+      "height": 720,
+      "frames": [
+        {
+          "file": "Rz3WOjbzCH0-106s-decals-tab.png",
+          "seconds": 106,
+          "source": "https://www.youtube.com/watch?v=Rz3WOjbzCH0&t=106s",
+          "crop": {
+            "left": 66,
+            "top": 308,
+            "width": 126,
+            "height": 224
+          },
+          "sha256": "4f17208165e25430667bf15cdb66ddb61c083d74d4e852c63cff4e5a405149b3",
+          "note": "Decals is selected between Pants and Models."
+        },
+        {
+          "file": "Rz3WOjbzCH0-109s-decal-creator.png",
+          "seconds": 109,
+          "source": "https://www.youtube.com/watch?v=Rz3WOjbzCH0&t=109s",
+          "crop": {
+            "left": 43,
+            "top": 350,
+            "width": 855,
+            "height": 71
+          },
+          "sha256": "75f221b43f6ae00764b33477c2525cbde1fe2f6e2b15f54bebe769c368a1809d",
+          "note": "The same My Stuff page. The pointer hovers Create in the centered Shop and Create link pair."
+        },
+        {
+          "file": "Rz3WOjbzCH0-109s-decal-target.png",
+          "seconds": 109,
+          "source": "https://www.youtube.com/watch?v=Rz3WOjbzCH0&t=109s",
+          "crop": {
+            "left": 0,
+            "top": 673,
+            "width": 318,
+            "height": 18
+          },
+          "sha256": "f4c8ae8879c4c1a4a0c4e7ca11fc68b5451953d416b81e8aa5e94639952238e7",
+          "note": "The browser status bar at that instant explicitly reports /My/ContentBuilder.aspx?ContentType=13."
+        },
+        {
+          "file": "Rz3WOjbzCH0-112s-decal-builder.png",
+          "seconds": 112,
+          "source": "https://www.youtube.com/watch?v=Rz3WOjbzCH0&t=112s",
+          "crop": {
+            "left": 49,
+            "top": 336,
+            "width": 846,
+            "height": 61
+          },
+          "sha256": "7609edf6f611ba66ee4adb7cf15898410876f06a126ceadfc5a32f5b3423345a",
+          "note": "Create opens Decal Builder directly."
+        }
+      ]
+    },
+    {
+      "title": "How To Make A T-Shirt Or Roblox 2012",
+      "attribution": "RobloxKiiNGFR3SH",
+      "url": "https://www.youtube.com/watch?v=YW4dzkzkFQk",
+      "published": "2012-03-31",
+      "width": 1276,
+      "height": 720,
+      "frames": [
+        {
+          "file": "YW4dzkzkFQk-34.2s-my-stuff-tshirts.png",
+          "seconds": 34.2,
+          "source": "https://www.youtube.com/watch?v=YW4dzkzkFQk&t=34s",
+          "crop": {
+            "left": 211,
+            "top": 246,
+            "width": 845,
+            "height": 175
+          },
+          "sha256": "81ef0bb04e9e19ca532effdfb74cf2c84718041b4487fa4bb30aa6339a01a3ea",
+          "note": "Earlier navigation, same My Stuff body. Shop and Create above five T-Shirt thumbnails. At 37 seconds the browser reaches T-Shirt Builder, ContentType=2."
+        },
+        {
+          "file": "YW4dzkzkFQk-34.2s-tshirts-tab.png",
+          "seconds": 34.2,
+          "source": "https://www.youtube.com/watch?v=YW4dzkzkFQk&t=34s",
+          "crop": {
+            "left": 226,
+            "top": 440,
+            "width": 129,
+            "height": 147
+          },
+          "sha256": "742a381fb2d149945d68cfaacf6ae3f82b13402e947bef5ba704a3edb8c7938c",
+          "note": "T-Shirts is selected. Shirts, Pants and Decals follow it."
+        }
+      ]
+    },
+    {
+      "title": "Item builder.png",
+      "attribution": "ROBLOX Wiki, Gordonrox24",
+      "url": "http://wiki.roblox.com/images/0/0e/Item_builder.png",
+      "published": "2012-05-21",
+      "archive": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z/images%2FItem%20builder.png",
+      "file": "2012-05-21-shirt-builder.png",
+      "sha256": "16299d736d5e1893874d418e817a187f8ea29c476ae3f0351ebc5fc2267b0578",
+      "note": "Original file as stored in the WikiTeam archive. The two file-page revisions 59023 and 59024 both date to May 21, 2012. The same-day guide links this illustration, corroborated by the June 22 Shirt Builder footage. The archive gives file-page dates, not a byte-level guarantee about the versions."
+    },
+    {
+      "title": "How to Make Shirts and Pants",
+      "attribution": "ROBLOX Wiki contributors",
+      "url": "http://wiki.roblox.com/index.php?title=How_to_Make_Shirts_and_Pants&oldid=59025",
+      "published": "2012-05-21",
+      "archive": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-history.xml.7z",
+      "archiveSha256": "b6ba425bfe0f5b0cc6ac4d57215bbabcf0a83a790901123601aef2da4c8a3fa3",
+      "file": "2012-05-21-wardrobe-instructions.txt",
+      "sha256": "8894334df3d3946312629adde8b68b224b693a05d9dad9f735cc4110ac87496d",
+      "note": "The May 21 revision instructs readers to use character customization for either Shirts or Pants and click Create. Its old image named CreatePants.png actually depicts Shirts in 2008. It does not prove the 2012 Pants screen."
+    },
+    {
+      "title": "Build Page to Fuel Game Development and Content Creation",
+      "published": "2012-08-07",
+      "attribution": "TobotRobot, ROBLOX Blog",
+      "url": "https://blog.roblox.com/2012/08/build-page-to-fuel-game-development-and-content-creation/",
+      "archive": "https://archive.org/download/roblox-blog/Pages/2012/08/build-page-to-fuel-game-development-and-content-creation.html",
+      "articleSha256": "e35f4ecca83e65e8b1b4270fe478d7a850503ebf7c1b209897093d67867c82a7",
+      "note": "Post-target chronology only. The author reports the recent introduction of the first Build page, linked as http://www.roblox.com/Build/Default.aspx, for managing creations separately from the inventory. The photo rehosted under 2017/02 is the image linked from the preserved August 2012 article. The article does not establish the exact launch day.",
+      "file": "2012-08-07-new-build-models.png",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 718,
+        "height": 294
+      },
+      "sha256": "1abd776c79005bfe5a910280de5396e98d3f207967947e2110d9bdf0c2f629a1",
+      "imageUrl": "https://blog.roblox.com/wp-content/uploads/2017/02/Build-Page-Models.jpg",
+      "imageArchive": "https://archive.org/download/roblox-blog/Assets.zip/Assets%2F2017%2F02%2FBuild-Page-Models.jpg",
+      "imageSha256": "11f1a49916f1e0f82c09a54812449ae8f680c4f29a75776f1d95deec1c8afc12"
+    }
+  ]
+}

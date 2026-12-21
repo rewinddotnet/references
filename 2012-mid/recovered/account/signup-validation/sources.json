@@ -1,0 +1,233 @@
+{
+  "provenance": "Public YouTube signup tutorials. Publication times come from the watch pages, not the recording clocks. Frames decoded to PNG at native resolution with FFmpeg. Crops use top-left coordinates to exclude identifying details. Only masked password fields appear. The June 18 video takes the child route, so its evidence covers only the common registration controls before the email step. Rewind keeps its 13+ requirement and does not provide historical newsletter, referral or reward services.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=tktWbKUdpUc",
+      "title": "how to make a roblox account",
+      "published": "2012-06-06T00:23:14-07:00",
+      "durationSeconds": 154,
+      "width": 854,
+      "height": 420,
+      "frames": [
+        {
+          "file": "2012-06-06-name-tip-81s.png",
+          "seconds": 81,
+          "seek": "https://www.youtube.com/watch?v=tktWbKUdpUc&t=81s",
+          "crop": {
+            "x": 43,
+            "y": 78,
+            "width": 520,
+            "height": 330
+          },
+          "observation": "Guest registration. The empty Character Name field shows the fieldset legend as its native tooltip.",
+          "sha256": "10fede83adefe2f8bef3f52af109bf19746e0845f01845afc6389b474d876893"
+        },
+        {
+          "file": "2012-06-06-too-short-98s.png",
+          "seconds": 98,
+          "seek": "https://www.youtube.com/watch?v=tktWbKUdpUc&t=98s",
+          "crop": {
+            "x": 98,
+            "y": 215,
+            "width": 410,
+            "height": 175
+          },
+          "observation": "The shorter masked entry shows Too short in red.",
+          "sha256": "47eb0049c0f8d95f60fa3560169e22c060b0794e0883d1846432f0f4eaad14da"
+        },
+        {
+          "file": "2012-06-06-numbers-99s.png",
+          "seconds": 99,
+          "seek": "https://www.youtube.com/watch?v=tktWbKUdpUc&t=99s",
+          "crop": {
+            "x": 98,
+            "y": 215,
+            "width": 410,
+            "height": 175
+          },
+          "observation": "Further typing changes the warning to Need 2 numbers.",
+          "sha256": "0d8944396bf0fc741104805a0dff4c79bdf180e075856d1235901be33587adcd"
+        },
+        {
+          "file": "2012-06-06-password-tip-101.5s.png",
+          "seconds": 101.5,
+          "seek": "https://www.youtube.com/watch?v=tktWbKUdpUc&t=101s",
+          "crop": {
+            "x": 98,
+            "y": 215,
+            "width": 410,
+            "height": 184
+          },
+          "observation": "The accepted password shows Good! in green and the pointer over the password fieldset shows the legend in a tooltip.",
+          "sha256": "dd87d9150fc5afa959f09e7b2e1c55536534d3d02a5f9dec8bf669ea71c93d8d"
+        },
+        {
+          "file": "2012-06-06-confirm-empty-102s.png",
+          "seconds": 102,
+          "seek": "https://www.youtube.com/watch?v=tktWbKUdpUc&t=102s",
+          "crop": {
+            "x": 98,
+            "y": 215,
+            "width": 410,
+            "height": 175
+          },
+          "observation": "No warning in the newly focused empty Confirm Password field.",
+          "sha256": "d61ae69e4ef095e530e31d4102a4cab6b61d0a6ab6da1b7d9f223eb7c71c54ad"
+        },
+        {
+          "file": "2012-06-06-confirm-typing-103s.png",
+          "seconds": 103,
+          "seek": "https://www.youtube.com/watch?v=tktWbKUdpUc&t=103s",
+          "crop": {
+            "x": 98,
+            "y": 215,
+            "width": 410,
+            "height": 175
+          },
+          "observation": "Does not match appears while typing in Confirm Password. The confirmation input shows the password fieldset tooltip.",
+          "sha256": "dffe730bdc83297a36d1382431f28db0dd2d1bde03018539cdc4519f9eb471b2"
+        },
+        {
+          "file": "2012-06-06-confirm-match-107s.png",
+          "seconds": 107,
+          "seek": "https://www.youtube.com/watch?v=tktWbKUdpUc&t=107s",
+          "crop": {
+            "x": 98,
+            "y": 215,
+            "width": 410,
+            "height": 175
+          },
+          "observation": "The mismatch warning disappears without an additional label when the masked entries match.",
+          "sha256": "ee6f09efeef6850cefcb66ac5fbdc86775252ef874d72c1966c4b9b1e8a3dc2c"
+        },
+        {
+          "file": "2012-06-06-email-upper-120s.png",
+          "seconds": 120,
+          "seek": "https://www.youtube.com/watch?v=tktWbKUdpUc&t=120s",
+          "crop": {
+            "x": 43,
+            "y": 110,
+            "width": 520,
+            "height": 167
+          },
+          "observation": "The optional Your Email version of the Bonus Round with the historical reward language. No value is shown in this crop.",
+          "sha256": "d8db45a3673dc7b637a70faa9b10b61a6c2ca9a9d8d877af8893c6348213e0f1"
+        },
+        {
+          "file": "2012-06-06-email-lower-132s.png",
+          "seconds": 132,
+          "seek": "https://www.youtube.com/watch?v=tktWbKUdpUc&t=132s",
+          "crop": {
+            "x": 96,
+            "y": 172,
+            "width": 705,
+            "height": 225
+          },
+          "observation": "The optional referrer panel and age sidebar, checked newsletter, and Ok, Done button. The email field is outside the crop.",
+          "sha256": "e5d9f36f82f09d97676082162a782138b967905bed35a5a591adc4a55da00692"
+        },
+        {
+          "file": "2012-06-06-email-hover-133.5s.png",
+          "seconds": 133.5,
+          "seek": "https://www.youtube.com/watch?v=tktWbKUdpUc&t=133s",
+          "crop": {
+            "x": 96,
+            "y": 172,
+            "width": 705,
+            "height": 225
+          },
+          "observation": "The pointer is over the orange Ok, Done control after entry of an address. No email address is retained.",
+          "sha256": "9f30480ffe4e9c553902012f3994234871b7cf136848d0b8db0b0982d1fd3dea"
+        },
+        {
+          "file": "2012-06-06-games-loading-136s.png",
+          "seconds": 136,
+          "seek": "https://www.youtube.com/watch?v=tktWbKUdpUc&t=136s",
+          "crop": {
+            "x": 0,
+            "y": 114,
+            "width": 820,
+            "height": 280
+          },
+          "observation": "Games loads behind a notes window. Its left sidebar and game cards are visible.",
+          "sha256": "ad55289ca25e96e24938258564e6004c3459ce90557bf1b871b6f556bec38bec"
+        },
+        {
+          "file": "2012-06-06-games-141s.png",
+          "seconds": 141,
+          "seek": "https://www.youtube.com/watch?v=tktWbKUdpUc&t=141s",
+          "crop": {
+            "x": 0,
+            "y": 114,
+            "width": 820,
+            "height": 280
+          },
+          "observation": "The Games page after the optional email panel. A notes window obscures the upper portion.",
+          "sha256": "77183047228e625d265e3e576d87e015ddcc2ee26d2b54a53520d75944f40a0a"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=0PHTVX4JAtw",
+      "title": "ROBLOX tutorials: How to signup!",
+      "published": "2012-06-18T09:50:48-07:00",
+      "durationSeconds": 384,
+      "width": 1152,
+      "height": 720,
+      "frames": [
+        {
+          "file": "2012-06-18-account-blank-107s.png",
+          "seconds": 107,
+          "seek": "https://www.youtube.com/watch?v=0PHTVX4JAtw&t=107s",
+          "crop": {
+            "x": 204,
+            "y": 170,
+            "width": 731,
+            "height": 437
+          },
+          "observation": "The username and password step with an empty form and disabled Sign Up! button.",
+          "sha256": "19dab77297503c8596c4955fa5d999195e5013a190b92feef679cd36ee75097e"
+        },
+        {
+          "file": "2012-06-18-confirm-empty-157s.png",
+          "seconds": 157,
+          "seek": "https://www.youtube.com/watch?v=0PHTVX4JAtw&t=157s",
+          "crop": {
+            "x": 259,
+            "y": 356,
+            "width": 397,
+            "height": 223
+          },
+          "observation": "The caret is visible in the empty confirmation field. The Sign Up! button remains gray.",
+          "sha256": "1e14dfa29c9cd535e1e2a3bbf717ed7cadd1d7445b877470e4c9005c8549b8b5"
+        },
+        {
+          "file": "2012-06-18-confirm-typing-159s.png",
+          "seconds": 159,
+          "seek": "https://www.youtube.com/watch?v=0PHTVX4JAtw&t=159s",
+          "crop": {
+            "x": 259,
+            "y": 356,
+            "width": 397,
+            "height": 223
+          },
+          "observation": "The partial confirmation shows Does not match in red, while the account form button remains gray.",
+          "sha256": "6a5099e873efaf9d81fccabfca91dea3b0e6534b4501c887c96879d5db41368d"
+        },
+        {
+          "file": "2012-06-18-confirm-match-160s.png",
+          "seconds": 160,
+          "seek": "https://www.youtube.com/watch?v=0PHTVX4JAtw&t=160s",
+          "crop": {
+            "x": 259,
+            "y": 356,
+            "width": 397,
+            "height": 223
+          },
+          "observation": "The warning is gone and the button is yellow after confirmation.",
+          "sha256": "db200b91b5c0e03a124d44a8210e4df678ee156167281f3e566e55c2ad72994d"
+        }
+      ]
+    }
+  ]
+}

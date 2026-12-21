@@ -1,0 +1,22 @@
+{
+  "source": "The June 13 Games page and other guest documents name these bundles. The file names below include Wayback timestamps in UTC. Preserve these scripts for offline reading.",
+  "document": "../../pages/games.html",
+  "scripts": [
+    {
+      "file": "js/nonLoggedIn-20120604203518.js",
+      "source": "http://www.roblox.com/js/m/nonLoggedIn___dQi5BK9MVedeSrkZtN04tjH371dGEuG8sJqHcP06qBg1_m.js",
+      "replay": "https://web.archive.org/web/20120604203518id_/http://www.roblox.com/js/m/nonLoggedIn___dQi5BK9MVedeSrkZtN04tjH371dGEuG8sJqHcP06qBg1_m.js",
+      "timestamp": "20120604203518",
+      "sha256": "f8d2df2c1676b80d0d15f4c1ddfca313bc9d7b56c1ff0f86d4dadb9d84f657ab",
+      "contents": "CharacterSelect.js. Guest character choices and lazy-loaded avatar images."
+    },
+    {
+      "file": "js/master-20120613192432.js",
+      "source": "http://www.roblox.com/js/m/master___QvrpSOMQoEHMYk_l4ZP-tIAk0kXndRM4AKyEvSRunHY1_m.js",
+      "replay": "https://web.archive.org/web/20120613192432id_/http://www.roblox.com/js/m/master___QvrpSOMQoEHMYk_l4ZP-tIAk0kXndRM4AKyEvSRunHY1_m.js",
+      "timestamp": "20120613192432",
+      "sha256": "6df4e2cdec7cde715279de7f550a4e9b0c20d64aa29eda37a8ece93d61bdae91",
+      "contents": "Includes MasterPageUI.js. FixedUI changes the navigation from fixed to scrolling on mobile user agents or at window widths below 978 CSS pixels."
+    }
+  ]
+}

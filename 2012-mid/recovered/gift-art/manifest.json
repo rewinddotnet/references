@@ -1,0 +1,119 @@
+{
+  "provenance": "June 2012 Internet Archive CDX 200 records for the assets named in 2012-mid/css/AllCSS-20120613-RBX2.css, matched to the public Rewind media files by the archived digest. The CDX digest is SHA-1 in Base32. File names are relative to apps/web/src/lib/themes/shared/pages/gift-cards/media/. Timestamps are in UTC and index refers to the zero-based list of CDX queries. The corresponding Classic and Christmas selectors also existed, so asset availability alone cannot establish which designs were offered or selected.",
+  "queries": [
+    "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fimages%2FGifting%2F*&from=20110101&to=20131231&output=json&filter=statuscode:200&limit=500&fl=timestamp,original,statuscode,digest,mimetype",
+    "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2Fimages%2Fgifting%2Ftheme-thumb-*&from=20110101&to=20131231&output=json&filter=statuscode:200&limit=500&fl=timestamp,original,statuscode,digest,mimetype"
+  ],
+  "assets": [
+    {
+      "file": "gifting_anyAmount.jpg",
+      "original": "http://www.roblox.com/images/gifting/new/gifting_anyAmount.jpg",
+      "archive": "https://web.archive.org/web/20120612003257id_/http://www.roblox.com/images/gifting/new/gifting_anyAmount.jpg",
+      "utc": "20120612003257",
+      "digest": "3GWFX2MTFMU7ZMBI6JPAIRLTR3HVDNRE",
+      "sha256": "fbddda777ff9d7118ced49355c93db4e8e728552a35a443546044fe3bbe16dd8",
+      "bytes": 15381,
+      "index": 0
+    },
+    {
+      "file": "gifting_bc.jpg",
+      "original": "http://www.roblox.com/images/gifting/new/gifting_bc.jpg",
+      "archive": "https://web.archive.org/web/20120611233313id_/http://www.roblox.com/images/gifting/new/gifting_bc.jpg",
+      "utc": "20120611233313",
+      "digest": "BTFFQNU2WOS45ETZGN35C63D6MRPIJN3",
+      "sha256": "76c8684256d0b2d104b1eacf4f7ec7a21903de3168c2bd1db51099a797b51878",
+      "bytes": 20206,
+      "index": 0
+    },
+    {
+      "file": "gifting_obc.jpg",
+      "original": "http://www.roblox.com/images/gifting/new/gifting_obc.jpg",
+      "archive": "https://web.archive.org/web/20120611220511id_/http://www.roblox.com/images/gifting/new/gifting_obc.jpg",
+      "utc": "20120611220511",
+      "digest": "FAMPJ4RBY3YF5PJ6TMTZU4FPKWVEVPTA",
+      "sha256": "21b5da86d53e515bcfa363892391f641b1f001e5b47ed8044e17ee36bbbf06da",
+      "bytes": 22021,
+      "index": 0
+    },
+    {
+      "file": "gifting_tbc.jpg",
+      "original": "http://www.roblox.com/images/gifting/new/gifting_tbc.jpg",
+      "archive": "https://web.archive.org/web/20120611220706id_/http://www.roblox.com/images/gifting/new/gifting_tbc.jpg",
+      "utc": "20120611220706",
+      "digest": "SSXMSFEP6U6EUNJ6PSJE3ZT3QDM6T5U3",
+      "sha256": "86e182bebdb8b8b82b59bdde7881cc5ce8d3c6c732dc5effdb21ad5292dbfddd",
+      "bytes": 25988,
+      "index": 0
+    },
+    {
+      "file": "img-checked-small.png",
+      "original": "http://www.roblox.com/images/Gifting/img-checked-small.png",
+      "archive": "https://web.archive.org/web/20120614033035id_/http://www.roblox.com/images/Gifting/img-checked-small.png",
+      "utc": "20120614033035",
+      "digest": "JZW32X6MPYC4XKOI6WISTFHKQA45G6NW",
+      "sha256": "efad8708647d1493d8e6cdb83674131390974aca4c9eec9de5024ddc52152dff",
+      "bytes": 331,
+      "index": 0
+    },
+    {
+      "file": "img-checked.png",
+      "original": "http://www.roblox.com/images/Gifting/img-checked.png",
+      "archive": "https://web.archive.org/web/20120614032528id_/http://www.roblox.com/images/Gifting/img-checked.png",
+      "utc": "20120614032528",
+      "digest": "AAWIHR6JXXA5EGWSNSKNNWICQJRMZBMR",
+      "sha256": "1d505fa3198b04c3d24331bc5f1090d0c96f13e556f8b3e493267acbe467a405",
+      "bytes": 1024,
+      "index": 0
+    },
+    {
+      "file": "img-unchecked.png",
+      "original": "http://www.roblox.com/images/Gifting/img-unchecked.png",
+      "archive": "https://web.archive.org/web/20120612003413id_/http://www.roblox.com/images/Gifting/img-unchecked.png",
+      "utc": "20120612003413",
+      "digest": "FOLEV3C3EUA3NO6SFB7XM2JSMQGOPWMK",
+      "sha256": "02f20afee5833ea96dafd7ba3fa3c4261649462b4da42669047cdd788bf04411",
+      "bytes": 114,
+      "index": 0
+    },
+    {
+      "file": "theme-preview-justforyou1.png",
+      "original": "http://www.roblox.com/images/gifting/theme-preview-justforyou1.png",
+      "archive": "https://web.archive.org/web/20120611220542id_/http://www.roblox.com/images/gifting/theme-preview-justforyou1.png",
+      "utc": "20120611220542",
+      "digest": "RY4FL5UBY2OWDNZZPKE3PMTK4OWWH4JZ",
+      "sha256": "06843e07003059b8286ccaa6064efc66ee429d1ca82c3060ea0613aa8425b101",
+      "bytes": 31270,
+      "index": 0
+    },
+    {
+      "file": "theme-preview-justforyou2.png",
+      "original": "http://www.roblox.com/images/gifting/theme-preview-justforyou2.png",
+      "archive": "https://web.archive.org/web/20120612013211id_/http://www.roblox.com/images/gifting/theme-preview-justforyou2.png",
+      "utc": "20120612013211",
+      "digest": "HZXHKITOUGALU7YHUZNY67ARWYM52X6F",
+      "sha256": "64c936f7e9548e85d19737ffefdee06e2e09fcc2ec57faadb942271276fdcb89",
+      "bytes": 18126,
+      "index": 0
+    },
+    {
+      "file": "theme-thumb-justforyou1.png",
+      "original": "http://www.roblox.com/images/gifting/theme-thumb-justforyou1.png",
+      "archive": "https://web.archive.org/web/20120611220538id_/http://www.roblox.com/images/gifting/theme-thumb-justforyou1.png",
+      "utc": "20120611220538",
+      "digest": "MEFSDBVPJPPFTVSTYRU4QQ7ERT6JXDXH",
+      "sha256": "eb4d35d985135a6228f38075642ee596464753e87800c2f67f04709b3ef4df97",
+      "bytes": 9663,
+      "index": 1
+    },
+    {
+      "file": "theme-thumb-justforyou2.png",
+      "original": "http://www.roblox.com/images/gifting/theme-thumb-justforyou2.png",
+      "archive": "https://web.archive.org/web/20120612013032id_/http://www.roblox.com/images/gifting/theme-thumb-justforyou2.png",
+      "utc": "20120612013032",
+      "digest": "XAKBQ4WG3JZXBPKHZIBWDXEZHVPMUNBA",
+      "sha256": "8fd7a5e2aaea0f6123fc7e949abc2a8df610d76ac24520fab9871d950ea8a54f",
+      "bytes": 8010,
+      "index": 1
+    }
+  ]
+}

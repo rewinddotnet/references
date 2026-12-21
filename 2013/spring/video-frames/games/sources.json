@@ -16,7 +16,31 @@
           "height": 678
         },
         "sha256": "a78e1f13fc9d4969e517602ee71ddafe8abb8212f18a7bc21de8812eaf8c45c5",
-        "detail": "Signed-in Relevance without a club panel. Four public game cards wrap beside the user ad. The session does not explicitly indicate membership."
+        "detail": "Signed-in Relevance with no club panel beside a user ad. The same session shows the subscriber ribbon and renewal in 20130204-subscriber.png."
+      },
+      {
+        "file": "20130204-games-header.png",
+        "seconds": 42.5,
+        "crop": {
+          "left": 274,
+          "top": 71,
+          "width": 1358,
+          "height": 475
+        },
+        "sha256": "ad17460ce68c544abf8f1047ccbd51f7df37ca5d09b1f170a897e66dab03efc9",
+        "detail": "Signed in on Games, Relevance and All. The public listing begins under the tabs with no Builders Club section."
+      },
+      {
+        "file": "20130204-subscriber.png",
+        "seconds": 167.5,
+        "crop": {
+          "left": 274,
+          "top": 71,
+          "width": 1358,
+          "height": 345
+        },
+        "sha256": "e2cbd541b8be38f7d2b30ae5bdf0fb479c26a58179742c3b53d76c95cfde31ea",
+        "detail": "The same session shows the Builders Club ribbon and subscriber status with a March renewal. February 4 predates the later reported return of the Builders Club section."
       }
     ]
   },
@@ -37,7 +61,19 @@
           "height": 766
         },
         "sha256": "f7e8ff8dc2f5833ef4e58a7182a3d3fffc5e0887594bf07237d686dd5ec81eaf",
-        "detail": "Signed-in Relevance with Builders Club Games over a four-wide grid, first panel with a right arrow only. The video clock shows February 25. The viewer membership is not established by the balance."
+        "detail": "Signed-in Relevance with two Builders Club games above a four-wide grid. The first pair has a right arrow only. The narrator says they do not have BC. The recording clock shows February 25."
+      },
+      {
+        "file": "20130225-header.png",
+        "seconds": 16.67,
+        "crop": {
+          "left": 352,
+          "top": 72,
+          "width": 1220,
+          "height": 662
+        },
+        "sha256": "e966aaa584dae992d7f444c560bf7de734e56430951a8417dda282496634f90b",
+        "detail": "Signed in, 13+ marker, Games, Relevance and All. The narrator reports that the section recently returned and explicitly describes having no BC membership at 18–22 seconds. The recording date on the desktop clock is February 25."
       },
       {
         "file": "20130225-next.png",
@@ -52,6 +88,54 @@
         "detail": "The following pair has both arrows, and the main list stays on the same page."
       },
       {
+        "file": "20130225-main-next.png",
+        "seconds": 22.5,
+        "crop": {
+          "left": 580,
+          "top": 149,
+          "width": 916,
+          "height": 452
+        },
+        "sha256": "8324be1d3e989692845d6b6d7c4bc5af67e49caf199794cb626bd524625d4df3",
+        "detail": "The pointer advances the main listing from page 2."
+      },
+      {
+        "file": "20130225-main-page-three.png",
+        "seconds": 23.85,
+        "crop": {
+          "left": 580,
+          "top": 149,
+          "width": 916,
+          "height": 452
+        },
+        "sha256": "358e492c39474802432cdbc3713313b8b71a8d59acac4e9e45b85711e5906df0",
+        "detail": "The main listing now displays page 3."
+      },
+      {
+        "file": "20130225-pair-retained.png",
+        "seconds": 27.5,
+        "crop": {
+          "left": 392,
+          "top": 151,
+          "width": 1130,
+          "height": 531
+        },
+        "sha256": "8c04a06e1ff85571e4e1eca9e9d80fcf6e18b61f35dea078837c3a9ab12d5402",
+        "detail": "The second club pair is still visible above page 3. The main pager did not reset the club pager."
+      },
+      {
+        "file": "20130225-pair-previous.png",
+        "seconds": 28.5,
+        "crop": {
+          "left": 392,
+          "top": 151,
+          "width": 1130,
+          "height": 531
+        },
+        "sha256": "04aa91a56b6f2a36d2246e0e800a41c3989dfafa7a5fd051088419c2c55ed8c1",
+        "detail": "The pointer selects the separate club Previous arrow before the first pair returns at 29.75 seconds."
+      },
+      {
         "file": "20130225-hover.png",
         "seconds": 29.75,
         "crop": {
@@ -61,7 +145,31 @@
           "height": 766
         },
         "sha256": "d1435e72c8183671ea22ea70ae8012da16fdd53591de4e11243c049bc6df1e41",
-        "detail": "Moving to the next main listing resets the pair. Hovering its first game reveals author and counts."
+        "detail": "After the viewer explicitly selects the club Previous arrow, hovering the first card of the original pair reveals its author and counts. The main listing had already advanced to page three."
+      },
+      {
+        "file": "20130225-main-inclusion.png",
+        "seconds": 158.2,
+        "crop": {
+          "left": 582,
+          "top": 216,
+          "width": 900,
+          "height": 623
+        },
+        "sha256": "85e6e69219a6284dada14299d680e42d2c9ca58b08ee790831a1c6896a18b5fd",
+        "detail": "The BC and MEGA game with 93 players appears at the lower left of page 4 of the main listing."
+      },
+      {
+        "file": "20130225-pair-inclusion.png",
+        "seconds": 158.8,
+        "crop": {
+          "left": 352,
+          "top": 72,
+          "width": 1220,
+          "height": 940
+        },
+        "sha256": "f7f8f23ca0350f50899d04deec5d996cad06e5ec82171789d9ff8fc2d7fe5416",
+        "detail": "The same game with 93 players also appears in the club pair. The two lists can overlap."
       }
     ]
   },
@@ -83,6 +191,123 @@
         },
         "sha256": "8c32d7a29b6cc0df88032c540794a9c1474076ddb7c172573771cd1cb5ee389c",
         "detail": "Spring restyle, signed-in Games. Green player counts including visible zeroes, with a floating hover card over the following row."
+      }
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=P4SSwE9TCtU",
+    "title": "Roblox tutrioal: how to make your own account",
+    "published": "2013-04-17",
+    "width": 1280,
+    "height": 670,
+    "frames": [
+      {
+        "file": "20130417-games-rectangle.png",
+        "seconds": 220.25,
+        "crop": {
+          "left": 240,
+          "top": 31,
+          "width": 785,
+          "height": 582
+        },
+        "sha256": "8098f41de2cbef00570a87c2d7c43e61f8e8bce4ba06af2a349b0c6032d27d60",
+        "detail": "After account creation, a signed-in viewer with the 13+ marker sees Games, Relevance and All. A rectangle ad appears beside the Builders Club Games section."
+      }
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=8oAZGdXw7_Y",
+    "title": "how to make an account on roblox",
+    "published": "2013-04-24",
+    "width": 1280,
+    "height": 720,
+    "frames": [
+      {
+        "file": "20130424-games-server.png",
+        "seconds": 188.5,
+        "crop": {
+          "left": 178,
+          "top": 57,
+          "width": 902,
+          "height": 445
+        },
+        "sha256": "2ce0cfedf0c8c39e716955d29153a721fbc476d6fdc60828f1d947a93a2aa907",
+        "detail": "After account creation, Games, Relevance and All are active with a 13+ marker. The Builders Club Games section has two cards and no visible rectangle ad. The second thumbnail has both a BC ribbon and a purple Server ribbon."
+      }
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=slBca3WExP0",
+    "title": "How to create a roblox account",
+    "published": "2013-04-27",
+    "width": 640,
+    "height": 352,
+    "frames": [
+      {
+        "file": "20130427-games.png",
+        "seconds": 237.08,
+        "crop": {
+          "left": 0,
+          "top": 0,
+          "width": 634,
+          "height": 315
+        },
+        "sha256": "33b709a25c29a3190ccdff80130c4b2d5e7e74838d5b0302afdcac117bb81ce8",
+        "detail": "Signed in after registration with the 13+ marker. Relevance and All are selected on Games. Both Games cards have BC ribbons. One also has a MEGA ribbon."
+      }
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=8zenc1n0y-U",
+    "title": "ROBLOX: Posting a Forum Thread (2013)",
+    "published": "2013-05-12",
+    "width": 1280,
+    "height": 718,
+    "frames": [
+      {
+        "file": "20130512-games.png",
+        "seconds": 47.25,
+        "crop": {
+          "left": 176,
+          "top": 62,
+          "width": 915,
+          "height": 607
+        },
+        "sha256": "430192ce786f5437262dead253e76eddd4bbbaef200eca6e9be42959b3cd413e",
+        "detail": "Signed-in Games on May 12 with the 13+ marker, Relevance and All. No rectangle ad is visible. The club section precedes the divider and the full four-wide list. The recording clock also shows May 12."
+      }
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=_IiDVlva2O0",
+    "title": "ROBLOX website review",
+    "published": "2013-06-18",
+    "width": 1278,
+    "height": 720,
+    "frames": [
+      {
+        "file": "20130618-games.png",
+        "seconds": 1,
+        "crop": {
+          "left": 176,
+          "top": 57,
+          "width": 916,
+          "height": 626
+        },
+        "sha256": "4d859d0fb362dda619378e37f40da1d1aff6b3bc8aec21a42e8f3cc0ee0f76b3",
+        "detail": "Later corroboration outside Spring. Signed-in Games, Relevance and All with a 13+ marker, a rectangle ad and the club pair. Top Grossing appears in this later version."
+      },
+      {
+        "file": "20130618-games-next-hover.png",
+        "seconds": 60,
+        "crop": {
+          "left": 344,
+          "top": 316,
+          "width": 410,
+          "height": 210
+        },
+        "sha256": "345fffdfababf21f0800089adeb6a8696b8935609a23019e41c29d0a02d68d13",
+        "detail": "Later corroboration outside Spring. The pointer hovers over the club Next arrow."
       }
     ]
   }

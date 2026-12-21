@@ -1,0 +1,31 @@
+{
+  "file": "spinner100x100.gif",
+  "originalUrl": "http://www.roblox.com/images/spinners/spinner100x100.gif",
+  "archiveUrl": "https://web.archive.org/web/20110924151156id_/http://www.roblox.com/images/spinners/spinner100x100.gif",
+  "archiveDigest": "LBH2LYRGGJYRQH5DJRBKZLWXHI6ZRAT3",
+  "captureUtc": "2011-09-24T15:11:56Z",
+  "lastModifiedUtc": "2011-09-19T18:23:00Z",
+  "bytes": 8238,
+  "sha256": "ac87229a9d77ed14f5e6af8315ab265b7f3a1a5bc2262e7d291fcd18004b89e4",
+  "pixels": [
+    100,
+    100
+  ],
+  "frames": 12,
+  "frameDurationMs": 70,
+  "scope": "Group wall pager, RBX2 desktop. The September 2011 GIF comes from the identical URL used by the June 2012 stylesheet. The bytes at the precise June 13-14 dates remain unverified.",
+  "evidence": [
+    {
+      "source": "2012-mid/css/Groups.css:503-528",
+      "observed": "A white background obscures the wall, with the original GIF centered in the loading layer."
+    },
+    {
+      "source": "2012-mid/recovered/js/groups-and-carousel-2012.js:4",
+      "observed": "A wall request inserts .loading before .FooterPager, with .content followed by .background. It waits 500 milliseconds before displaying the layer."
+    },
+    {
+      "source": "2012-mid/signed-in/groups/jun29-2012_My-Groups.aspx.html:977,1343,1350",
+      "observed": "The group wall pagers invoke the loader on an arrow click or page number submission."
+    }
+  ]
+}

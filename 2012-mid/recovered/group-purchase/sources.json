@@ -1,0 +1,165 @@
+{
+  "purpose": "Mid-2012 Create A Group purchase confirmation and group creation link references.",
+  "method": "All images are native-size PNG crops. No retouching or compositing. YouTube watch metadata dates include timezone. Storyboard times are nominal sample offsets calculated from the public storyboard interval. Video frames decoded with ffmpeg -ss TIME -i SOURCE -frames:v 1. Source hashes are SHA-256.",
+  "limits": "The 2012 public storyboard tiles establish layout and action order only. Wording and close detail use the brighter April 2013 donor. The ring link is a 2011 active creation control. The My Groups page with zero groups remains directly unverified for June 2012.",
+  "context": [
+    "2012-mid/css/AllCSS-20120613-RBX2.css and 2013/spring/css/main-9.css share the same modalPopup, blueAndWhite, titleBar, GreenButton, RedButton and closeBtnCircle_35h rules.",
+    "2012-mid/signed-in/groups/jun29-2012_My-GroupAdmin-1.aspx.html, lines 1029 to 1081, contains the 400px CreateRoleSetPanel with 15px bottom gap, Purchase and Cancel and 80 percent black backdrop. It is a related donor for group administration actions.",
+    "2012-mid/css/Groups.css, lines 88 to 101 and 321 to 347, gives the group creation and search styles. See also the March 2011 control in 2013/groups/artwork/20110308-create-new-group.html and the April and July 2013 zero-membership images in 2013/groups/no-groups/."
+  ],
+  "files": [
+    {
+      "file": "group-purchase-20120223-114s.png",
+      "title": "How To Make A Group On ROBLOX",
+      "watch": "https://www.youtube.com/watch?v=_qOQDf4xfns",
+      "published": "2012-02-23T15:17:20-08:00",
+      "timestampSeconds": 114,
+      "url": "https://www.youtube.com/watch?v=_qOQDf4xfns&t=114s",
+      "kind": "YouTube public storyboard sample",
+      "intervalMs": 2000,
+      "storyboardIndex": 2,
+      "storyboardSha256": "2dc8afe6a198c789002a2d581e2fc79be286e1e1cb17d54c943a6ec22a940748",
+      "storyboardFrameRect": {
+        "left": 318,
+        "top": 90,
+        "width": 159,
+        "height": 90
+      },
+      "observation": "A small centered white confirmation with black title bar, a circular close control, green action on the left and red on the right. Visible from 112 to 116 seconds between the form at 110 and the refusal at 118. No readable wording.",
+      "sourceWidth": 159,
+      "sourceHeight": 90,
+      "frameSha256": "7abf8cc9fda2d66387e88ebfe307d18edf5828946fc331314ceadbb792d8323e",
+      "crop": {
+        "left": 15,
+        "top": 5,
+        "width": 126,
+        "height": 78
+      },
+      "sha256": "2f8dc3b77c06553f000150537d9d4dab122ddf77af64ef81b4b3e77ce811a019"
+    },
+    {
+      "file": "group-purchase-20120706-86s.png",
+      "title": "How to creat a Group on Roblox",
+      "watch": "https://www.youtube.com/watch?v=ELWe9ro7FIU",
+      "published": "2012-07-06T15:13:02-07:00",
+      "timestampSeconds": 86,
+      "url": "https://www.youtube.com/watch?v=ELWe9ro7FIU&t=86s",
+      "kind": "YouTube public storyboard sample",
+      "intervalMs": 2000,
+      "storyboardIndex": 1,
+      "storyboardSha256": "afac4da8e85faf1ef0946d4a4c6b708179a212c24ec10fdf7c8484085e52b985",
+      "storyboardFrameRect": {
+        "left": 480,
+        "top": 270,
+        "width": 160,
+        "height": 90
+      },
+      "observation": "The camera cuts off the top of the form. The two actions are visible on a white panel over a darkened page at 86 and 88 seconds. The filled creation form at 84 seconds gives way to the group page by 90 seconds. Unreadable wording.",
+      "sourceWidth": 160,
+      "sourceHeight": 90,
+      "frameSha256": "8fbbe555f893de4a782d447b8753d767f0518ea834e5c5cdfae824ba0e911277",
+      "crop": {
+        "left": 5,
+        "top": 0,
+        "width": 146,
+        "height": 80
+      },
+      "sha256": "87729ced6ef71d91e971dcb5dd5fe82777890b883a0dcd80cea6c2808e3f320b"
+    },
+    {
+      "file": "group-purchase-donor-20130425-18.70s.png",
+      "title": "How To Make a Group On Roblox",
+      "watch": "https://www.youtube.com/watch?v=2POz_6mPdm8",
+      "published": "2013-04-25T18:22:57-07:00",
+      "timestampSeconds": 18.7,
+      "url": "https://www.youtube.com/watch?v=2POz_6mPdm8&t=18s",
+      "kind": "April 2013 donor. Same group dialog styling in a later header generation.",
+      "videoSha256": "415c5aa656444b8bee60cd0cf7a674a65bd739effebe24f0ddcfedb3ba6c1a27",
+      "videoFormat": 137,
+      "observation": "The full confirmation before hovering. Title, red price, green Purchase and red Cancel are legible. The frame below the close button is visible.",
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "frameSha256": "25e932e6fdd440e7dfa501efb9f8e0f6062f54c3f543896330261e9a56956032",
+      "crop": {
+        "left": 708,
+        "top": 277,
+        "width": 486,
+        "height": 123
+      },
+      "sha256": "e789be336b1d5ca1c97af53468889ca4a55c76a723f9728210f0745a79f24786"
+    },
+    {
+      "file": "group-purchase-close-donor-20130425-18.70s.png",
+      "title": "How To Make a Group On Roblox",
+      "watch": "https://www.youtube.com/watch?v=2POz_6mPdm8",
+      "published": "2013-04-25T18:22:57-07:00",
+      "timestampSeconds": 18.7,
+      "url": "https://www.youtube.com/watch?v=2POz_6mPdm8&t=18s",
+      "kind": "April 2013 donor. Same group dialog styling in a later header generation.",
+      "videoSha256": "415c5aa656444b8bee60cd0cf7a674a65bd739effebe24f0ddcfedb3ba6c1a27",
+      "videoFormat": 137,
+      "observation": "The circular close control straddles the top right corner.",
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "frameSha256": "25e932e6fdd440e7dfa501efb9f8e0f6062f54c3f543896330261e9a56956032",
+      "crop": {
+        "left": 1177,
+        "top": 255,
+        "width": 45,
+        "height": 48
+      },
+      "sha256": "5a1893f4f3c1fa8462246c4e4e34ba1c3e7924fd1280899400d65da6e4fd1ecb"
+    },
+    {
+      "file": "group-purchase-hover-donor-20130425-19.45s.png",
+      "title": "How To Make a Group On Roblox",
+      "watch": "https://www.youtube.com/watch?v=2POz_6mPdm8",
+      "published": "2013-04-25T18:22:57-07:00",
+      "timestampSeconds": 19.45,
+      "url": "https://www.youtube.com/watch?v=2POz_6mPdm8&t=19s",
+      "kind": "April 2013 donor. Same group dialog styling in a later header generation.",
+      "videoSha256": "415c5aa656444b8bee60cd0cf7a674a65bd739effebe24f0ddcfedb3ba6c1a27",
+      "videoFormat": 137,
+      "observation": "Hover state of the green Purchase button beside Cancel.",
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "frameSha256": "d7163b85ee6c9ad7a26717ccf6dd26255b36b9ecb25074ec3b228d04b7472582",
+      "crop": {
+        "left": 843,
+        "top": 331,
+        "width": 217,
+        "height": 62
+      },
+      "sha256": "7583ce651ec61773bbd92cea3164eb8b479e7f9e8ad5a30e0e3ec4b333c01d68"
+    },
+    {
+      "file": "group-create-link-donor-20110210-7s.png",
+      "title": "roblox how to create a group",
+      "watch": "https://www.youtube.com/watch?v=wdXZxQv0Q3k",
+      "published": "2011-02-10T13:12:39-08:00",
+      "timestampSeconds": 7,
+      "url": "https://www.youtube.com/watch?v=wdXZxQv0Q3k&t=7s",
+      "kind": "YouTube public storyboard sample",
+      "intervalMs": 1000,
+      "storyboardIndex": 0,
+      "storyboardSha256": "3e27fe0835e882f548be6a730ac525320c74559da46a528b5605569dafe8f5c5",
+      "storyboardFrameRect": {
+        "left": 320,
+        "top": 360,
+        "width": 320,
+        "height": 180
+      },
+      "observation": "Older populated My Groups page. The ring and blue Create a group link lead to the purchase form by 9 seconds. This shows a working creation link, not a 2012 empty state.",
+      "sourceWidth": 320,
+      "sourceHeight": 180,
+      "frameSha256": "ce9791fc365ca5dacd67021061b02d9fe525665813ce36b1547df3ee6f32ba93",
+      "crop": {
+        "left": 63,
+        "top": 2,
+        "width": 203,
+        "height": 175
+      },
+      "sha256": "ed70e651a2c51ce8cf4d610821b5283041b4230cf7dd8c4f93fcd238c0ea46c4"
+    }
+  ]
+}

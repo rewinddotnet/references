@@ -1,0 +1,86 @@
+{
+  "media": [
+    {
+      "page": "2012-mid/recovered/blog-index/documents/blog-2012-04-promote-your-roblox-place-with-video-20120420233659.source.html",
+      "source": "http://blog.roblox.com/wp-content/uploads/2012/03/ConfigureMyPlace.jpg",
+      "originalIndex": 5,
+      "file": "ConfigureMyPlace.jpg",
+      "copy": "https://web.archive.org/web/20220903165243id_/https://blog.roblox.com/wp-content/uploads/2017/02/ConfigureMyPlace.jpg",
+      "capture": "20220903165243",
+      "sha256": "743c97891830d332f628c5a26e2a9b96c29ae17cac595e93f945586806d8eeee",
+      "sha1Cdx": "NLUBN6Q2EEPK2JSNEVTUME5YX7UORPK2",
+      "width": 445,
+      "height": 435,
+      "evidence": "The April 20 article shows the image at 312 × 305. The same filename survived the February 2017 media migration. The 445 × 435 crop shows Choose File, the 1,000 R$ YouTube option and the gallery submit button. Compare the separate signed-in/configure-item-place/classic_ConfigurePlace-Thumbnails.png example."
+    },
+    {
+      "page": "2012-mid/blog/2012-05-responding-to-user-feedback-v4-20120610200037.source.html",
+      "source": "http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Space-Ship.jpg",
+      "originalIndex": 6,
+      "file": "ROBLOX-Space-Ship.jpg",
+      "copy": "https://web.archive.org/web/20220904121423id_/https://blog.roblox.com/wp-content/uploads/2017/02/ROBLOX-Space-Ship.jpg",
+      "capture": "20220904121423",
+      "sha256": "452146faf95a20b3f090ff061e7842894b745d247235edb7b33d3ee46f02fd87",
+      "sha1Cdx": "7FPF4SYEXVQGT3YRQ37TQXNORPMTIYD5",
+      "width": 600,
+      "height": 298,
+      "evidence": "The June 10 article names this file and displays it at 324 × 161. This 600 × 298 reprint has the same filename and shows the ship approaching a red planet. The September corporate press gallery shows a different illustration."
+    },
+    {
+      "page": "2012-mid/blog/2012-05-responding-to-user-feedback-v4-20120610200037.source.html",
+      "source": "http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Space-Ship.jpg",
+      "originalIndex": 6,
+      "file": "spaceship-1024x509.png",
+      "copy": "https://web.archive.org/web/20130308195205id_/http://blog.roblox.com/wp-content/uploads/2011/09/spaceship-1024x509.png",
+      "capture": "20130308195205",
+      "sha256": "e5e5ef364aef2091e73819795eec5e6742f719baad403d8584ee98c0f2cfc6f7",
+      "sha1Cdx": "GCJCT7XTITSCVHIISRU3JUWVUPCJYOMI",
+      "width": 1024,
+      "height": 509,
+      "evidence": "Independent corroboration. The 2011 Blog original shows the same silhouette, star field and red planet as the reprint. It does not establish the separately titled 1024 × 614 corporate press image."
+    },
+    {
+      "page": "2012-mid/corp/roblox-press-images-video-20120611201025.source.html",
+      "source": "http://corp.roblox.com/wp-content/uploads/2011/09/pirateShip-1024x509.jpg",
+      "originalIndex": 5,
+      "file": "Pirate-Ship.jpg",
+      "copy": "https://web.archive.org/web/20120605220850id_/http://blog.roblox.com/wp-content/uploads/2012/05/Pirate-Ship.jpg",
+      "capture": "20120605220850",
+      "sha256": "bc6c4a4c211c5870f46c36b8d77cc0944124c3e3d4dd0db8c01d8fefecc90b3d",
+      "sha1Cdx": "UKG6XDCYRFTCGQ4PWAMWYAKQVP5FS65W",
+      "width": 800,
+      "height": 398,
+      "evidence": "The June 5 Blog copy is the same composition as the September 2012 corporate press file at 1024 × 509. The June 11 press markup identifies a 1024 × 509 pirateShip image with that title. The original press bytes remain unverified."
+    },
+    {
+      "page": "2012-mid/corp/roblox-press-images-video-20120611201025.source.html",
+      "source": "http://corp.roblox.com/wp-content/uploads/2011/09/robloxLogo_big1.png",
+      "originalIndex": 9,
+      "file": "robloxLogo_small.png",
+      "copy": "https://web.archive.org/web/20160126070331id_/http://blog.roblox.com/wp-content/uploads/2012/06/robloxLogo_small.png",
+      "capture": "20160126070331",
+      "sha256": "5d2dd55063590f189ff423738feaaafb4bbc9f8e01e071a184cf9d120c07e8b8",
+      "sha1Cdx": "S5YGEEAUKO2SGBOGWS2F3N6IQ7MEGJUR",
+      "width": 400,
+      "height": 101,
+      "evidence": "The smaller June 2012 Blog logo uses the same lockup as the 1551 × 391 September 2012 press image. The June 11 markup gives these exact intrinsic dimensions. The original 2011/09/robloxLogo_big1.png bytes remain unverified."
+    }
+  ],
+  "press": [
+    {
+      "file": "2013/spring/corp/media/ROBLOX-Pirate-Ship.jpg",
+      "source": "http://corp.roblox.com/wp-content/uploads/2011/09/pirateShip-1024x509.jpg",
+      "copy": "https://web.archive.org/web/20160112175506id_/http://corp.roblox.com/wp-content/uploads/2012/09/ROBLOX-Pirate-Ship.jpg",
+      "sha256": "5fc822fba0736d5961fc53a76478a81baf31dd8d335d72190ad173e3ceb2a3cd",
+      "linkedFrom": "spring/corp/information-assets-20121015001718.html"
+    },
+    {
+      "file": "2014/corp/media/ROBLOX-Logo.png",
+      "source": "http://corp.roblox.com/wp-content/uploads/2011/09/robloxLogo_big1.png",
+      "copy": "https://web.archive.org/web/20131201172005id_/http://corp.roblox.com/wp-content/uploads/2012/09/ROBLOX-Logo.png",
+      "sha256": "4d49f5110ec2f7d69fc2a74c5c27d7a0e91746678a8f5f0206f829b4d8983940",
+      "linkedFrom": "../2013/spring/corp/roblox-logo.html"
+    }
+  ],
+  "limits": "Later reprints substantiate the illustration, not a particular encoding or a change to the surrounding 2012 page. All original page URLs and dates remain in the existing article and press captures."
+}

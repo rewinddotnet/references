@@ -1,0 +1,51 @@
+{
+  "source": "https://archive.org/details/wiki-wikirobloxcom",
+  "image": {
+    "name": "PluginEditButton.png",
+    "url": "http://wiki.roblox.com/images/1/1f/PluginEditButton.png",
+    "dump": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z/images%2FPluginEditButton.png",
+    "page": "15241",
+    "revision": "68617",
+    "date": "2014-02-10T22:54:42Z",
+    "size": [
+      42,
+      29
+    ],
+    "sha256": "c4987200c69b655ae926559260d7ba35abe4d41a747efcaa964c28a62277830d"
+  },
+  "history": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-history.xml.7z",
+  "historySha256": "b6ba425bfe0f5b0cc6ac4d57215bbabcf0a83a790901123601aef2da4c8a3fa3",
+  "note": "The June and July 2014 ROBLOX Developer Wiki revisions and a June 2015 follow-up explicitly identify the gear dropdown and Configure on Develop > Plugins. The screenshot is a control only. No other menu entry or date label is established by this source. The historical thumbnail fee does not apply to Rewind. SHA256 for each full revision uses the UTF-8 encoding of the unescaped MediaWiki text.",
+  "revisions": [
+    {
+      "url": "http://wiki.roblox.com/index.php?title=Tutorial:Plugins&oldid=72284",
+      "title": "Tutorial:Plugins",
+      "pageId": "15238",
+      "revision": "72284",
+      "date": "2014-06-25T17:58:02Z",
+      "textSha256": "f6c12c0edbaeba82598e799a5537c962a36baaa2ba8b3c5aea3d9f6437f233be",
+      "line": 91,
+      "excerpt": "Plugins can have an associated thumbnail to display in the Catalog and Plugin Manager. To set the thumbnail for one of your plugins, log into the ROBLOX website, navigate to the Develop tab and select Plugins. Choose Configure from the edit button's [[File:PluginEditButton.png]] dropdown menu. Uploading a thumbnail image costs {{Robux|20}}."
+    },
+    {
+      "url": "http://wiki.roblox.com/index.php?title=Tutorial:Plugins&oldid=73312",
+      "title": "Tutorial:Plugins",
+      "pageId": "15238",
+      "revision": "73312",
+      "date": "2014-07-19T20:48:37Z",
+      "textSha256": "f942c42f0d59e5847846ed46c7dc41deee523d61d96c2d38e0a633cb68912a21",
+      "line": 91,
+      "excerpt": "Plugins can have an associated thumbnail to display in the Catalog and Plugin Manager. To set the thumbnail for one of your plugins, log into the ROBLOX website, navigate to the Develop tab and select Plugins. Choose Configure from the edit button's [[File:PluginEditButton.png]] dropdown menu. Uploading a thumbnail image costs {{Robux|20}}."
+    },
+    {
+      "url": "http://wiki.roblox.com/index.php?title=Tutorial:Plugins&oldid=78888",
+      "title": "Tutorial:Plugins",
+      "pageId": "15238",
+      "revision": "78888",
+      "date": "2015-06-16T00:05:33Z",
+      "textSha256": "66d07fb075c1493b081cdefdc18d132412a12f95a613a746015975f328f2f240",
+      "line": 91,
+      "excerpt": "Plugins can have an associated thumbnail to display in the Catalog and Plugin Manager. To set the thumbnail for one of your plugins, log into the ROBLOX website, navigate to the Develop tab and select Plugins. Choose Configure from the edit button's [[File:PluginEditButton.png]] dropdown menu. Uploading a thumbnail image costs {{Robux|20}}."
+    }
+  ]
+}

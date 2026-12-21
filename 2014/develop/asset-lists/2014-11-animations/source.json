@@ -1,0 +1,39 @@
+{
+  "url": "https://www.youtube.com/watch?v=bhW_zLE81kE",
+  "published": "20141111",
+  "title": "Roblox Animation Tutorial",
+  "channel": "Dev 0mar",
+  "width": 1152,
+  "height": 720,
+  "format": "298",
+  "sha256": "9b45e944abf3ec88aa867d3bd9a099c6b8b6b2cfc523a3ec77fbd0cc640595db",
+  "note": "November 11, 2014. This is a donor shortly before December 2014. The navigation still has Build New, but the rows use the same layout as December shirts, January decals and March models. The gear menu is closed.",
+  "frames": [
+    {
+      "file": "20141111-animations-list-300s.png",
+      "second": 300,
+      "source": "https://www.youtube.com/watch?v=bhW_zLE81kE&t=300s",
+      "cropXYWH": [
+        246,
+        207,
+        650,
+        338
+      ],
+      "sha256": "194c904160045149275dd04e9f8c545882667b5bcbaa0aafc91edbf85f3b3e2d",
+      "observation": "Animations is selected. Three published rows show a thumbnail, linked title, Created, Total Sales, Last 7 days and gear. The creator follows the first asset link."
+    },
+    {
+      "file": "20141111-animation-item-303s.png",
+      "second": 303,
+      "source": "https://www.youtube.com/watch?v=bhW_zLE81kE&t=303s",
+      "cropXYWH": [
+        246,
+        192,
+        650,
+        360
+      ],
+      "sha256": "0d38f2339f601c9b087e26e86d0cdd8ef7ca354d2765ff6b1660633e47fb4c6f",
+      "observation": "The first animation item opens."
+    }
+  ]
+}

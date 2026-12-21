@@ -1,0 +1,39 @@
+{
+  "url": "https://www.youtube.com/watch?v=l7LiYDKMkGQ",
+  "published": "20150311",
+  "title": "Roblox How To Correct Model Thumbnail's!",
+  "channel": "ViridisWrath",
+  "width": 1280,
+  "height": 546,
+  "format": "136",
+  "sha256": "a86146e66668222a64ecd36ddbbd611de5af978e6dede56e7f8d0f717219ae66",
+  "note": "Recorded March 10 and published March 11, 2015. This is a same-layout donor just after February. The date, counter labels and thumbnails change between the Places and Models tabs. The toolbar action matches the March 19 empty Models capture. The menu is closed.",
+  "frames": [
+    {
+      "file": "20150311-places-and-models-tab-215s.png",
+      "second": 215,
+      "source": "https://www.youtube.com/watch?v=l7LiYDKMkGQ&t=215s",
+      "cropXYWH": [
+        167,
+        86,
+        760,
+        402
+      ],
+      "sha256": "8e63f03f08fb5bae041bcd49f00f186822814f01120e50e2a025ef60ed3bda47",
+      "observation": "The creator hovers over Models. Place rows have Updated and Total Visitors."
+    },
+    {
+      "file": "20150311-models-218s.png",
+      "second": 218,
+      "source": "https://www.youtube.com/watch?v=l7LiYDKMkGQ&t=218s",
+      "cropXYWH": [
+        167,
+        86,
+        760,
+        402
+      ],
+      "sha256": "a4af3fc6f0a478aa5f540036ceb6e2f661eda9791045a9770de855c34926ec94",
+      "observation": "The Models page opens. Create New Model sits above Models. Each row shows Created, Total Sales, Last 7 days and a gear."
+    }
+  ]
+}

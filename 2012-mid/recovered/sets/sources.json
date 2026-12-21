@@ -1,0 +1,60 @@
+{
+  "dates": "Public YouTube publication date, exact recording date unverified. Full unmodified frame images. Seek links round down to whole seconds.",
+  "url": "https://www.youtube.com/watch?v=LTuUu3IcoFM",
+  "title": "Roblox 2012 How to make a set and put models in sets",
+  "channel": "FATsponge23",
+  "published": "2012-05-19",
+  "width": 960,
+  "height": 720,
+  "frames": [
+    {
+      "file": "2012-05-19-create-ready-4.5s.png",
+      "atSeconds": 4.5,
+      "seek": "https://www.youtube.com/watch?v=LTuUu3IcoFM&t=4s",
+      "observation": "The white modal has a focused name field, empty draft and disabled Create Set.",
+      "sha256": "3ca69987c2c894036ce25730632abed1c6ac797fd92432f3f5c04c749d2c6934"
+    },
+    {
+      "file": "2012-05-19-create-image-selected-17.5s.png",
+      "atSeconds": 17.5,
+      "seek": "https://www.youtube.com/watch?v=LTuUu3IcoFM&t=17s",
+      "observation": "The file selection enables Create Set without filling in the description.",
+      "sha256": "ac472ed94f7b2a99b39c3be2eeb49878fecbcf3f238c11588f5d933fc4db43d3"
+    },
+    {
+      "file": "2012-05-19-edit-set-empty-21.5s.png",
+      "atSeconds": 21.5,
+      "seek": "https://www.youtube.com/watch?v=LTuUu3IcoFM&t=21s",
+      "observation": "The edit view has a title overlay on the image, Save and Cancel at top right and at bottom, and no sorting message in the empty grid.",
+      "sha256": "8de3b5a870cf6b91c72f97d4e38628a636326fee9ae87ac86fc0f56fdae31732"
+    },
+    {
+      "file": "2012-05-19-edit-set-image-26.6s.png",
+      "atSeconds": 26.6,
+      "seek": "https://www.youtube.com/watch?v=LTuUu3IcoFM&t=26s",
+      "observation": "The artwork is visible under Choose Image.",
+      "sha256": "982857558e0502ce9711e633adf421a82b8d4d887428f9ce5d199f4d3231bde9"
+    },
+    {
+      "file": "2012-05-19-my-stuff-menu-60.5s.png",
+      "atSeconds": 60.5,
+      "seek": "https://www.youtube.com/watch?v=LTuUu3IcoFM&t=60s",
+      "observation": "Model thumbnails display stars. The popover shows the Add to Set heading, an existing name and Add a new set.",
+      "sha256": "9027cb619ff787d9c92884be669cec001b4c880763b7290717613011e46e6258"
+    },
+    {
+      "file": "2012-05-19-my-stuff-added-61.2s.png",
+      "atSeconds": 61.2,
+      "seek": "https://www.youtube.com/watch?v=LTuUu3IcoFM&t=61s",
+      "observation": "The same menu displays a green checkmark and pale text for the added item.",
+      "sha256": "bd92094e1e941b340b828e5fa71f7fc1973a789bc1928d585a446000dd832a47"
+    },
+    {
+      "file": "2012-05-19-my-sets-owner-100.5s.png",
+      "atSeconds": 100.5,
+      "seek": "https://www.youtube.com/watch?v=LTuUu3IcoFM&t=100s",
+      "observation": "Six model cards fill five columns. The selected row, inactive list controls, two-line sharing text and Edit and Delete actions are visible.",
+      "sha256": "777fc410f393cc6b6b8c881f65bbe159beec80fcdca2625d942180d765f0ce44"
+    }
+  ]
+}

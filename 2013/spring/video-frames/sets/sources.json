@@ -1,0 +1,155 @@
+[
+  {
+    "url": "https://www.youtube.com/watch?v=6HpVI2hiK60",
+    "title": "Roblox - How to make a set",
+    "published": "2013-05-05",
+    "width": 854,
+    "height": 480,
+    "frames": [
+      {
+        "file": "20130505-my-sets-empty.png",
+        "seconds": 77,
+        "crop": {
+          "left": 206,
+          "top": 108,
+          "width": 445,
+          "height": 262
+        },
+        "sha256": "6a91b92d958b048e3ffbb476539e2f606ea6f7a45c06438680311172099d12f7",
+        "detail": "Signed-in owner with no sets. Create New and the inline link."
+      },
+      {
+        "file": "20130505-create-hover.png",
+        "seconds": 105,
+        "crop": {
+          "left": 206,
+          "top": 108,
+          "width": 445,
+          "height": 262
+        },
+        "sha256": "0ca6053dc87a24d94afbdcad2c2345f0d850ec2a08cfc64f5abdf4f812527728",
+        "detail": "Green hover before opening the dialog."
+      },
+      {
+        "file": "20130505-create-set.png",
+        "seconds": 107,
+        "crop": {
+          "left": 320,
+          "top": 74,
+          "width": 215,
+          "height": 179
+        },
+        "sha256": "1b9dd1b4c5bfd75a38650063eadd29f1636da8692aae6c0d31b1563894ef4626",
+        "detail": "Create Set with the Name input focused."
+      },
+      {
+        "file": "20130505-name-preview.png",
+        "seconds": 132,
+        "crop": {
+          "left": 320,
+          "top": 74,
+          "width": 215,
+          "height": 179
+        },
+        "sha256": "92427cb2628462c2425a981e4f9a315491e4f659f6211d7b5292a8eef1130fb5",
+        "detail": "The preview prefix remains after the user clears the name."
+      },
+      {
+        "file": "20130505-set-draft.png",
+        "seconds": 147,
+        "crop": {
+          "left": 320,
+          "top": 74,
+          "width": 215,
+          "height": 179
+        },
+        "sha256": "b9f9c8093ec82dfff80a885e0f79c43525610f0adb3c7875249b03134d80fd70",
+        "detail": "Preview includes the username. Description is filled."
+      },
+      {
+        "file": "20130505-image-selected.png",
+        "seconds": 155,
+        "crop": {
+          "left": 320,
+          "top": 74,
+          "width": 215,
+          "height": 179
+        },
+        "sha256": "fe6630caa56eb48fa322f1596337fd3409312c64c0ccdc9352b098fb80b6a38e",
+        "detail": "The file name appears after image selection."
+      },
+      {
+        "file": "20130505-owner-set.png",
+        "seconds": 198,
+        "crop": {
+          "left": 206,
+          "top": 108,
+          "width": 445,
+          "height": 262
+        },
+        "sha256": "2296ea32a922d93faf134942c1cbb081cba92eeffaecaa090188a5d3001f8c2f",
+        "detail": "Owner after creating a set. Its image is pending and the contents are empty."
+      },
+      {
+        "file": "20130505-set-options.png",
+        "seconds": 261.5,
+        "crop": {
+          "left": 350,
+          "top": 207,
+          "width": 82,
+          "height": 64
+        },
+        "sha256": "79f08d912d3983865184008486359b4cc91933a1f9bf3b475bed09a348750a6b",
+        "detail": "The menu on the model page lists one set, a line and Create New Set."
+      },
+      {
+        "file": "20130505-model-added.png",
+        "seconds": 262,
+        "crop": {
+          "left": 350,
+          "top": 207,
+          "width": 82,
+          "height": 64
+        },
+        "sha256": "70a87175bd105bd8bb458df89a34d31806c6c1d48b7cea7ed782db4d72b87372",
+        "detail": "The selected set has a green check at right."
+      },
+      {
+        "file": "20130505-model-hover.png",
+        "seconds": 262.55,
+        "crop": {
+          "left": 350,
+          "top": 207,
+          "width": 82,
+          "height": 64
+        },
+        "sha256": "a31ea5ab31c9d97025dd48ba8489f5b2c45e739c13ce022290eb5d7bbc5ecd44",
+        "detail": "Hovering the selected set keeps its check over the blue background."
+      },
+      {
+        "file": "20130505-populated-set.png",
+        "seconds": 274,
+        "crop": {
+          "left": 206,
+          "top": 108,
+          "width": 445,
+          "height": 262
+        },
+        "sha256": "4bfa26dcb4f6e8c5d00748029da34065cafe2f85cc5a6d079712a32f4598979f",
+        "detail": "One model in My Sets with Edit and Delete under the set thumbnail."
+      },
+      {
+        "file": "20130505-edit-set.png",
+        "seconds": 282,
+        "crop": {
+          "left": 206,
+          "top": 108,
+          "width": 445,
+          "height": 262
+        },
+        "sha256": "d49b938ace5f277db51e11d099a6cf1690befcd96e3c9beb35eb2255ff503f19",
+        "detail": "Edit Set uses inline fields and drag-and-drop reordering."
+      }
+    ]
+  }
+]

@@ -1,0 +1,133 @@
+{
+  "note": "Every listed June capture of an Outrageous2 request in this archival query matches the payload digest of a standard RBX2 response. This does not establish what was served to members. The 2010 query version is an old request captured in June 2012. Dates below are capture timestamps.",
+  "outrageousIndex": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/CSS/Base/CSS/AllCSS.ashx*&from=20120501&to=20120710&filter=original:.*[Oo]utrageous.*&output=json&limit=200",
+  "rbxIndex": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/CSS/Base/CSS/AllCSS.ashx*&from=20120101&to=20120731&filter=original:.*(rbx2|RBX2).*&output=json&limit=3500&collapse=digest",
+  "pairs": [
+    {
+      "date": "20120602134821",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100913qrwef&t=Outrageous2",
+      "digest": "WVRLZTKW6L3TCXLU7KXAULK4N5S2ILRN",
+      "matchedDate": "20120602053748",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20110323qrwef&t=RBX2"
+    },
+    {
+      "date": "20120609084119",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100913qrwef&t=Outrageous2",
+      "digest": "TCI4EUU43C4X2JM2ESYAEGOVCS2C4B5B",
+      "matchedDate": "20120609183454",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20110323qrwef&t=RBX2"
+    },
+    {
+      "date": "20120613172121",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100913qrwef&t=Outrageous2",
+      "digest": "UAADXVZHZ5HFY5CKDIV3RTAQTMCEL6IP",
+      "matchedDate": "20120613181548",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20120613qrwefu&t=RBX2"
+    },
+    {
+      "date": "20120621190257",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100913qrwef&t=Outrageous2",
+      "digest": "WANBB763GSJP3YJFD7BEWIFYWEH4FOUJ",
+      "matchedDate": "20120621180239",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100903qr3dfff&t=RBX2"
+    },
+    {
+      "date": "20120624134812",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100913qrwef&t=Outrageous2",
+      "digest": "WANBB763GSJP3YJFD7BEWIFYWEH4FOUJ",
+      "matchedDate": "20120623031530",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20110323qrwef&t=RBX2"
+    },
+    {
+      "date": "20120603075146",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100924qrwef&t=Outrageous2",
+      "digest": "WVRLZTKW6L3TCXLU7KXAULK4N5S2ILRN",
+      "matchedDate": "20120603164231",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20110407qrwef&t=RBX2"
+    },
+    {
+      "date": "20120611033115",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100924qrwef&t=Outrageous2",
+      "digest": "TCI4EUU43C4X2JM2ESYAEGOVCS2C4B5B",
+      "matchedDate": "20120611204430",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20120510&t=RBX2"
+    },
+    {
+      "date": "20120620072026",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100924qrwef&t=Outrageous2",
+      "digest": "LMAFU7HNUJNF3DR2X7WGWG4OEKJDKX5F",
+      "matchedDate": "20120620031517",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100903qr3dfff&t=RBX2"
+    },
+    {
+      "date": "20120621205917",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100924qrwef&t=Outrageous2",
+      "digest": "WANBB763GSJP3YJFD7BEWIFYWEH4FOUJ",
+      "matchedDate": "20120621180239",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100903qr3dfff&t=RBX2"
+    },
+    {
+      "date": "20120622004505",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100924qrwef&t=Outrageous2",
+      "digest": "WANBB763GSJP3YJFD7BEWIFYWEH4FOUJ",
+      "matchedDate": "20120621180239",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100903qr3dfff&t=RBX2"
+    },
+    {
+      "date": "20120630205810",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100924qrwef&t=Outrageous2",
+      "digest": "F4VJRS4VDBRVFXRJ3YT6LDWJQALGWJ2F",
+      "matchedDate": "20120628213033",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20110323qrwef&t=RBX2"
+    },
+    {
+      "date": "20120606105837",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20101105qrwef&t=Outrageous2",
+      "digest": "ETSXQXAIOZVW5ANB5CY4TVWJR353H2GC",
+      "matchedDate": "20120605212334",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100913qrwef&t=RBX2"
+    },
+    {
+      "date": "20120607011843",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20101105qrwef&t=Outrageous2",
+      "digest": "LBU32SP7Y2FXFNSI7JXW2PD5FQ6OULYJ",
+      "matchedDate": "20120607012817",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100913qrwef&t=RBX2"
+    },
+    {
+      "date": "20120610182843",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20101105qrwef&t=Outrageous2",
+      "digest": "TCI4EUU43C4X2JM2ESYAEGOVCS2C4B5B",
+      "matchedDate": "20120609183454",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20110323qrwef&t=RBX2"
+    },
+    {
+      "date": "20120613212341",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20101105qrwef&t=Outrageous2",
+      "digest": "YI7KFURV3OCII5B6Y3A5WYBWDI3FKTWN",
+      "matchedDate": "20120613192433",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20120613cqrwefu&t=RBX2"
+    },
+    {
+      "date": "20120614204419",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20101105qrwef&t=Outrageous2",
+      "digest": "YI7KFURV3OCII5B6Y3A5WYBWDI3FKTWN",
+      "matchedDate": "20120614191817",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100924qrwef&t=RBX2"
+    },
+    {
+      "date": "20120615202547",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20101105qrwef&t=Outrageous2",
+      "digest": "P3YYXG57CP6HVZ7O7K26GHRFR2SWRCEI",
+      "matchedDate": "20120615055921",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100913qrwef&t=RBX2"
+    },
+    {
+      "date": "20120620072035",
+      "url": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20101105qrwef&t=Outrageous2",
+      "digest": "LMAFU7HNUJNF3DR2X7WGWG4OEKJDKX5F",
+      "matchedDate": "20120620031517",
+      "matchedUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20100903qr3dfff&t=RBX2"
+    }
+  ]
+}

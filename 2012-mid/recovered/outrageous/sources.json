@@ -1,0 +1,110 @@
+{
+  "sources": [
+    {
+      "index": "https://archive.miikart.co/2012/2012.html",
+      "url": "https://archive.miikart.co/2012/2012.html_Files/2012Mhomepage-8ba288769611373c.htm",
+      "originalSha256": "fa41a5371ecd06ae294979b00c1e645b1d548fea51f7c79f9c378723403baf53",
+      "cssUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20120529qrwefu&t=Outrageous2",
+      "build": "20120529",
+      "file": "home-outrageous2.txt",
+      "sha256": "f9838e2aeb13ce78a2dd6c36e909412c99e71fa11a764a4145bb20e46ba483d5",
+      "note": "The original public stylesheet tag, with all other content omitted. Date is the CSS build query date. The ASP.NET import control ID is static."
+    },
+    {
+      "index": "https://archive.miikart.co/2012/2012.html",
+      "url": "https://archive.miikart.co/2012/2012.html_Files/2012Mhomeapgeobcagain-4f0271ae8bec57b9.html",
+      "originalSha256": "fec813c3e53fbf58bf8c59f8715ca87104a0dbdfe8473fb5abb6f0a9be27293a",
+      "cssUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20120515qrwefu&t=RBX2",
+      "build": "20120515",
+      "file": "home-rbx2.txt",
+      "sha256": "fe6bc38a189222ece6f6c43e132324630814308163149a5dfb19e70f06303b54",
+      "note": "The original public stylesheet tag, with all other content omitted. Date is the CSS build query date. The ASP.NET import control ID is static."
+    },
+    {
+      "file": "AllCSS-20120413-Outrageous2.css",
+      "url": "https://web.archive.org/web/20120413154817id_/http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20120412qrwef&t=Outrageous2",
+      "source": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20120412qrwef&t=Outrageous2",
+      "capture": "20120413154817",
+      "contentType": "text/css",
+      "sha1Cdx": "3C4B5Q3GSWBGKENKPUKPXWC5SUARYGVA",
+      "sha256": "214e8f64fb5cb1c3e90fb2d15bfcb3e93108c171481fc5bc3fea145db2acefa2",
+      "bytes": 249664,
+      "index": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/CSS/Base/CSS/AllCSS.ashx*&from=20120101&to=20120731&filter=original:.*[Oo]utrageous2.*&output=json&limit=3500&collapse=digest"
+    },
+    {
+      "file": "AllCSS-20120414-RBX2.css",
+      "url": "https://web.archive.org/web/20120414223126id_/http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20120117bqrwef&t=RBX2",
+      "source": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20120117bqrwef&t=RBX2",
+      "capture": "20120414223126",
+      "contentType": "text/css",
+      "sha1Cdx": "GHIKV66B76Q324475SG5C7J7TN2EPQPF",
+      "sha256": "2be9d117e1353b017e2847e84e631cc6ff174b98b77800b1d168151f4e347a9b",
+      "bytes": 248475,
+      "index": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/CSS/Base/CSS/AllCSS.ashx*&from=20120101&to=20120731&filter=original:.*(rbx2|RBX2).*&output=json&limit=3500&collapse=digest"
+    },
+    {
+      "file": "bkg.jpg",
+      "url": "https://web.archive.org/web/20120320221543id_/http://www.roblox.com/images/cssthemes/outrageous2/bkg.jpg",
+      "source": "http://www.roblox.com/images/cssthemes/outrageous2/bkg.jpg",
+      "capture": "20120320221543",
+      "contentType": "image/jpeg",
+      "sha1Cdx": "OI5IKCJQAQZZR75PHE3JLYXOX6SFUA3K",
+      "sha256": "b228815cba04cdaef43e4a56caaa240e51b17b9dd72822310ced427d26fed306",
+      "bytes": 62139,
+      "width": 196,
+      "height": 1000,
+      "index": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/images/cssthemes/outrageous2/*&from=2010&to=2015&filter=statuscode:200&output=json&limit=200"
+    },
+    {
+      "file": "head_02.jpg",
+      "url": "https://web.archive.org/web/20120320221544id_/http://www.roblox.com/images/cssthemes/outrageous2/head_02.jpg",
+      "source": "http://www.roblox.com/images/cssthemes/outrageous2/head_02.jpg",
+      "capture": "20120320221544",
+      "contentType": "image/jpeg",
+      "sha1Cdx": "BFKSXT5K6GGBYNAIIBRFQCOXU3WLDTYQ",
+      "sha256": "d7ea4f2149b05f979b1fa7524891ed7fb80a5a821f498a4d26b72bee12184a96",
+      "bytes": 53653,
+      "width": 900,
+      "height": 195,
+      "index": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/images/cssthemes/outrageous2/*&from=2010&to=2015&filter=statuscode:200&output=json&limit=200"
+    },
+    {
+      "file": "img-robloxlogo-obc2.png",
+      "url": "https://web.archive.org/web/20120320221546id_/http://www.roblox.com/images/cssthemes/outrageous2/img-robloxlogo-obc2.png",
+      "source": "http://www.roblox.com/images/cssthemes/outrageous2/img-robloxlogo-obc2.png",
+      "capture": "20120320221546",
+      "contentType": "image/png",
+      "sha1Cdx": "O2EZCKCKBEDAJS2PQIPL7XOKWYRKACPA",
+      "sha256": "894a48670738ed7813beac6f77a315a82ae2926f8604b6879451442960c52621",
+      "bytes": 12976,
+      "width": 143,
+      "height": 35,
+      "index": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/images/cssthemes/outrageous2/*&from=2010&to=2015&filter=statuscode:200&output=json&limit=200"
+    },
+    {
+      "file": "topNav_black.png",
+      "url": "https://web.archive.org/web/20120320221546id_/http://www.roblox.com/images/cssthemes/outrageous2/topNav_black.png",
+      "source": "http://www.roblox.com/images/cssthemes/outrageous2/topNav_black.png",
+      "capture": "20120320221546",
+      "contentType": "image/png",
+      "sha1Cdx": "XS7KKKTJ7VXSL5ARN7S4ZODMWBVKV4TJ",
+      "sha256": "8a1de0d0bb79bc889ac5ff81719aa47e63fa183a5246c6c7a6ba89773601b23f",
+      "bytes": 1386,
+      "width": 900,
+      "height": 60,
+      "index": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com/images/cssthemes/outrageous2/*&from=2010&to=2015&filter=statuscode:200&output=json&limit=200"
+    },
+    {
+      "file": "Outrageous2-added-rules.css",
+      "derivedFrom": [
+        "AllCSS-20120413-Outrageous2.css",
+        "AllCSS-20120414-RBX2.css"
+      ],
+      "sha256": "4ed96a262b413e8a4f0b802fea6b03c2ba24fee0e5a150f0a139809c30a4ae08",
+      "zeroBasedOffset": 240051,
+      "bytes": 1189,
+      "note": "This one insertion in the RBX2 response produces the exact captured dark sheet. Fixed-header test CSS after this insertion overrides some rules in both April sheets. The May 29 signed-in Home uses a.btn-logo instead of legacy #Logo. The April CSS is evidence of an earlier implementation, not proof of all June states."
+    }
+  ],
+  "scope": "Original public site artwork, CSS and stylesheet links. Outrageous2 is a website theme. An OBC membership badge alone does not indicate the selected theme. No signed-in HTML, account identifiers or other user data retained."
+}

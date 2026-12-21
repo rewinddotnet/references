@@ -1,0 +1,52 @@
+{
+  "url": "https://www.youtube.com/watch?v=eINYisYUWVI",
+  "published": "20150122",
+  "title": "How to make a model on roblox",
+  "channel": "DoomBuckut Games",
+  "width": 1276,
+  "height": 720,
+  "format": "136",
+  "sha256": "23a3f94a22de33aa966691117ecbb2671e4034018a793ba9239a543e537c0f32",
+  "note": "Direct January 2015 evidence. The device reads January 21 and publication was January 22 UTC. The creator follows the third title to its item page. Neither Create New Model nor the gear is clicked in this visit.",
+  "frames": [
+    {
+      "file": "20150122-models-address-34.7s.png",
+      "second": 34.7,
+      "source": "https://www.youtube.com/watch?v=eINYisYUWVI&t=34s",
+      "cropXYWH": [
+        63,
+        22,
+        349,
+        30
+      ],
+      "sha256": "ad34ddcb5ef02b4895c89a546ac26188ebb549193ad0b360c173d6867620b2a7",
+      "observation": "The address bar shows www.roblox.com/develop?View=10."
+    },
+    {
+      "file": "20150122-models-list-43s.png",
+      "second": 43,
+      "source": "https://www.youtube.com/watch?v=eINYisYUWVI&t=43s",
+      "cropXYWH": [
+        168,
+        177,
+        757,
+        400
+      ],
+      "sha256": "46af13d91f31e4996a7e098185f4bdeae22058ed4f48a15a0afa2cd81eaa9eb8",
+      "observation": "Models is selected under My Creations. Create New Model appears above the heading. The published rows have a title, Created, Total Sales, Last 7 days and a gear. The third model has 17 and 1 respectively."
+    },
+    {
+      "file": "20150122-empty-party-43s.png",
+      "second": 43,
+      "source": "https://www.youtube.com/watch?v=eINYisYUWVI&t=43s",
+      "cropXYWH": [
+        1018,
+        329,
+        248,
+        275
+      ],
+      "sha256": "5cda87167b346fe2b21cf88fd63fd012122c369258aa9769178b73d4d900321d",
+      "observation": "The open empty Party box in the same frame has a minimize control, centered prompt, username field and Invite. No private conversation is visible."
+    }
+  ]
+}

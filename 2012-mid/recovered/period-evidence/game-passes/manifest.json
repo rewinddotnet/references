@@ -1,0 +1,48 @@
+{
+  "title": "ROBLOX Introduces Game Passes",
+  "source": "http://blog.roblox.com/2012/09/roblox-introduces-game-passes/",
+  "published": "2012-09-17T01:06:55-07:00",
+  "modified": "2017-07-13T17:08:24-07:00",
+  "articleArchive": "https://archive.org/download/roblox-blog/Pages/2012/09/roblox-introduces-game-passes.html",
+  "articleSha256": "ba9155d21e6ac820aaec166ae7cfb496612a2f9060dfdd70ad0cdc14df7d7019",
+  "archiveDateTags": [
+    "<meta property=\"article:published_time\" content=\"2012-09-17T01:06:55-07:00\" />",
+    "<meta property=\"article:modified_time\" content=\"2017-07-13T17:08:24-07:00\" />"
+  ],
+  "introduction": "new feature: Game Passes.",
+  "finding": "The September launch article describes a new feature and directs creators to Create Game Pass in a place’s Options menu. It contrasts this workflow with earlier VIP T-shirts. There is no support here for a June 2012 creation route.",
+  "provenance": "The published timestamp and displayed article date are September 17, 2012. Internet Archive preserves a later copy of the official blog, so its HTML and 2017 media paths do not establish the visual design of the original blog or the exact deployment time. Both JPEGs were copied without re-encoding from the archive’s Assets.zip. These are documentation images, not a June screenshot.",
+  "contemporarySnapshotAvailability": {
+    "timestamp": "20120919233042",
+    "url": "http://web.archive.org/web/20120919233042/http://blog.roblox.com:80/2012/09/roblox-introduces-game-passes/",
+    "source": "https://archive.org/wayback/available?url=http%3A%2F%2Fblog.roblox.com%2F2012%2F09%2Froblox-introduces-game-passes%2F&timestamp=20120919",
+    "note": "Availability metadata only. The archived article above supplied the text and images."
+  },
+  "corroboration": {
+    "title": "Weekly ROBLOX Roundup: September 23, 2012",
+    "source": "https://archive.org/download/roblox-blog/Pages/2012/09/weekly-roblox-roundup-september-23-2012.html",
+    "published": "2012-09-23T01:00:32-07:00",
+    "sha256": "e6233f740e294feb4a5d3cd2d276d927e54b7b4b9e584a659213efb47fbf1e99",
+    "note": "The following week’s roundup links to the original launch article."
+  },
+  "images": [
+    {
+      "articleImage": "https://blog.roblox.com/wp-content/uploads/2017/02/creategamepass.jpg",
+      "file": "creategamepass.jpg",
+      "source": "https://archive.org/download/roblox-blog/Assets.zip/Assets%2F2017%2F02%2Fcreategamepass.jpg",
+      "width": 406,
+      "height": 375,
+      "bytes": 14244,
+      "sha256": "0a20e55d8842b78af9ca5f0e31720a4d7c58c1ec236936115950372878878c7c"
+    },
+    {
+      "articleImage": "https://blog.roblox.com/wp-content/uploads/2017/02/gamepassbuilder1.jpg",
+      "file": "gamepassbuilder1.jpg",
+      "source": "https://archive.org/download/roblox-blog/Assets.zip/Assets%2F2017%2F02%2Fgamepassbuilder1.jpg",
+      "width": 993,
+      "height": 347,
+      "bytes": 60644,
+      "sha256": "e18b29c35641539effe6161e8a2dc2ad3560ef6e8e000483a4e471cc63c556e3"
+    }
+  ]
+}

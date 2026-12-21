@@ -1,0 +1,60 @@
+{
+  "document": "2012-mid/signed-in/gamecard/jun21-2012_Gamecard.aspx.html",
+  "documentDate": "2012-06-21",
+  "documentSha256": "ba5c53d3d743b34e20b5ccf471b71aa451f708d1b05767479fdd32743c1a49c7",
+  "corroboratingPage": {
+    "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June%202012%20%28Chrome%29/https%20roblox.com/Gamecard.html",
+    "sha256": "b44e5c142d1a57e5bda25f78fee4cd2d95a00581d6643db5752f4c4fdc8c8210",
+    "bytes": 62170
+  },
+  "provenance": "The signed-in page in this collection and the June 2012 Chrome cache on Hamblo contain the same three image keys. The two HTML files differ. Each unmodified 75 × 75 PNG in this directory has an MD5 equal to the complete image key in the document. The Redsteel Ranger card price marker is a separate overlay.",
+  "thumbnails": [
+    {
+      "itemId": 82707577,
+      "title": "Serpent Staff",
+      "lines": [
+        659
+      ],
+      "original": "https://s3.amazonaws.com:443/t6.roblox.com/d49f3ca39b226d73dfb3ccfe8cad13e0",
+      "md5": "d49f3ca39b226d73dfb3ccfe8cad13e0",
+      "file": "d49f3ca39b226d73dfb3ccfe8cad13e0.png",
+      "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June%202012%20%28Chrome%29/thumbnail/d49f3ca39b226d73dfb3ccfe8cad13e0.png",
+      "width": 75,
+      "height": 75,
+      "bytes": 2144,
+      "sha256": "5409af8e0755aa7255c75f6bef8186c1ad6cf833d3660410e2bfb83823bba76b"
+    },
+    {
+      "itemId": 82707568,
+      "title": "Rockin' Axe",
+      "lines": [
+        674,
+        695,
+        766
+      ],
+      "original": "https://s3.amazonaws.com:443/t2.roblox.com/010cfb8df25f98c43aee778a898311fa",
+      "md5": "010cfb8df25f98c43aee778a898311fa",
+      "file": "010cfb8df25f98c43aee778a898311fa.png",
+      "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June%202012%20%28Chrome%29/thumbnail/010cfb8df25f98c43aee778a898311fa.png",
+      "width": 75,
+      "height": 75,
+      "bytes": 2085,
+      "sha256": "0a49176d89a753c4ffce1d6d8d55f875db2c51e775c2efad49d1f89b4d5db386"
+    },
+    {
+      "itemId": 65957004,
+      "title": "Redsteel Ranger- A Gamestop Exclusive!",
+      "lines": [
+        681
+      ],
+      "original": "https://s3.amazonaws.com:443/t5.roblox.com/08e7ac38056a35e7b818f5a83ceef0dd",
+      "md5": "08e7ac38056a35e7b818f5a83ceef0dd",
+      "file": "08e7ac38056a35e7b818f5a83ceef0dd.png",
+      "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June%202012%20%28Chrome%29/thumbnail/08e7ac38056a35e7b818f5a83ceef0dd.png",
+      "width": 75,
+      "height": 75,
+      "bytes": 4648,
+      "sha256": "c8f4953f6957defc6bdbec9195e7d1aade0c1fe08bf8ab5140536a17916015bd"
+    }
+  ]
+}

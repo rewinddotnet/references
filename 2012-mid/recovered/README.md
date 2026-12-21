@@ -26,6 +26,9 @@ Use [the June collection](../) for a page’s HTML and the linked source lists b
 | When a feature appeared | [Item trading](item-trading.md), [Game Pass announcement](period-evidence/game-passes/manifest.json) |
 | Outrageous 2.0 | [June fixed header, Games and profiles](june-shell/sources.json), [earlier styles and images](outrageous/sources.json), [June stylesheet comparisons](outrageous/june-cdx-pairs.json), [later recordings](outrageous-later/sources.json), [Group Admin](period-evidence/groups/group-admin-20120913.json) |
 | Parents, help and Studio | [Help pages](help/README.md), [Wiki](wiki/README.md) |
+| Games and interactive controls | [Games, Groups, Sets, inventory and sales scripts](js/classic-page-sources.json), [April 2013 Games bundle](../../2013/spring/js/games-20130406.json) |
+| Social controls | [Clothing return links](character/attire-routes/sources.json), [pending party invitation](chat/party-2012/sources.json), [message report forms](messages/inbox/report-path.json) |
+| Blog artwork | [Gallery images](hosts/blog-galleries/sources.json), [release note illustration](hosts/blog-galleries/release-notes/sources.json) |
 | Company and Blog | [Site resources](hosts/README.md), [Blog index](blog-index/README.md), [conference registration](hosts/conference-frames/manifest.json) |
 
 Two distinctions matter when interpreting the archive. A Builders Club badge shows membership, while the stylesheet request identifies the selected skin. Some archived requests for Outrageous 2.0 returned the standard blue stylesheet. A signed-in page can also request fragments after it loads. Check the captured scripts and the matching signed-in recording when an offline page appears empty.

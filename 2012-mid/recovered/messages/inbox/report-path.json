@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2012-06-29",
+    "dating": "Deployment date from linked AllCSS.ashx?v=20120629&t=RBX2. Exact capture timestamp unverified. The directory listing date in 2021 reflects archiving.",
+    "sourceSha256": "9c455ca92fdc2013b169703ddb9bc1fcbe5eb231c8ef0097d0350ec24328f3a5",
+    "url": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/http%20roblox.com/PrivateMessage%5B1%5D~3.aspx",
+    "selector": "#MessagePane .ReportAbuse .AbuseButton a",
+    "path": "/AbuseReport/Message.aspx",
+    "keys": [
+      "ID",
+      "RedirectUrl"
+    ]
+  },
+  {
+    "date": "2012-06-28",
+    "dating": "Deployment date from linked AllCSS.ashx?v=20120628&t=RBX2. Exact capture timestamp unverified. The directory listing date in 2021 reflects archiving.",
+    "sourceSha256": "b6dd691d48cf375e5070f5b369ffa6b41bbe33703b25183fce082b291270792d",
+    "url": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/http%20roblox.com/PrivateMessage%5B1%5D~1.aspx",
+    "selector": "#MessagePane .ReportAbuse .AbuseButton a",
+    "path": "/AbuseReport/Message.aspx",
+    "keys": [
+      "ID",
+      "RedirectUrl"
+    ]
+  }
+]

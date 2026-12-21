@@ -1,0 +1,23 @@
+{
+  "media": [
+    {
+      "pages": [
+        "2012-mid/blog/cat-release-notes-20120611201918.source.html"
+      ],
+      "source": "http://community.roblox.com/wp-content/uploads/2011/11/image6.png",
+      "file": "image6.png",
+      "copy": "https://archive.org/download/roblox-blog/Assets.zip",
+      "archiveEntry": "Assets/2017/02/image6.png",
+      "dateInZip": "2022-09-09 15:52:52",
+      "crc32": "76b87f32",
+      "sha256": "cb7b1a5c3f1978f2d668da99f74bef67d03f2e4a1c3ad4beeb29af384e4afef2",
+      "width": 1518,
+      "height": 897,
+      "thumbnail": "http://community.roblox.com/wp-content/uploads/2011/11/image_thumb6.png",
+      "thumbnailFile": "2014/blog/media/fb9f22a3fdd9239b370e.png",
+      "thumbnailSha256": "fb9f22a3fdd9239b370e1292271049900ae5cd6d629dce95ccf52184be172878",
+      "thumbnailCopy": "https://web.archive.org/web/20131015162026id_/http://community.roblox.com/wp-content/uploads/2011/11/image_thumb6.png",
+      "evidence": "The November 2011 personal server post in the June 11, 2012 Release Notes page links image6.png to image_thumb6.png. The 2017 Blog migration preserved the same filename. The copy in the September 2022 ZIP matches the archived thumbnail, including the avatar on the cream floor, the green avatar at the lower right, the toolbar and the pointer over the television stand."
+    }
+  ]
+}

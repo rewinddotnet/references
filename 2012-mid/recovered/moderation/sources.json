@@ -1,0 +1,234 @@
+{
+  "scope": "ROBLOX Membership/NotApproved.aspx, 2012. Public YouTube preview frames. Publication dates come from the public watch page. Recording dates and exact timestamps of the preview frames are unknown.",
+  "method": "Unscaled PNG crops of public numbered JPEG previews. Crop coordinates are pixels from top left. Full previews are excluded to omit personal information, user content and unrelated windows.",
+  "frames": [
+    {
+      "file": "2012-05-20-agree-unchecked.png",
+      "publication": "2012-05-20T17:58:09-07:00",
+      "watch": "https://www.youtube.com/watch?v=d8g2ntW8bwg",
+      "preview": "https://i.ytimg.com/vi/d8g2ntW8bwg/hq3.jpg",
+      "originalSize": [
+        480,
+        360
+      ],
+      "originalSha256": "a033d3cf333a3a71d561c1a30bfadf08d16be68274611c5b3144893f41883b30",
+      "crop": {
+        "left": 27,
+        "top": 236,
+        "width": 421,
+        "height": 121
+      },
+      "sha256": "e8bea3697c1539392bf4fca91f208ccc184feffefa4a184da9423af0c4a0afdc",
+      "observation": "Reminder. The native reactivation button is disabled until agreement."
+    },
+    {
+      "file": "2012-05-20-agree-checked.png",
+      "publication": "2012-05-20T17:58:09-07:00",
+      "watch": "https://www.youtube.com/watch?v=d8g2ntW8bwg",
+      "preview": "https://i.ytimg.com/vi/d8g2ntW8bwg/hq2.jpg",
+      "originalSize": [
+        480,
+        360
+      ],
+      "originalSha256": "07101482b8b8eb6f3eeb7f5555c8008c6ecd4f36d8c88cd5356312b564a951d4",
+      "crop": {
+        "left": 27,
+        "top": 236,
+        "width": 421,
+        "height": 121
+      },
+      "sha256": "adcae3862cada741334bbf1afbce3b0d3f742db059ceb7f95b75c7fa67e41177",
+      "observation": "Reminder. The checked box and enabled button are centered."
+    },
+    {
+      "file": "2012-06-11-one-day-heading.png",
+      "publication": "2012-06-11T16:24:16-07:00",
+      "watch": "https://www.youtube.com/watch?v=wRjtUD8EDZI",
+      "preview": "https://i.ytimg.com/vi/wRjtUD8EDZI/maxres1.jpg",
+      "originalSize": [
+        1280,
+        720
+      ],
+      "originalSha256": "55c46c89e59a30fff63eeb5697976f04ab9d153a133ecd457da704229018ac64",
+      "crop": {
+        "left": 360,
+        "top": 147,
+        "width": 552,
+        "height": 120
+      },
+      "sha256": "909d31ecdcc3b12b510d41d57f4502b4f4ff1c2b279221c6dcc657a255583592",
+      "observation": "Account restriction heading, intro and column width. The viewport is scrolled."
+    },
+    {
+      "file": "2012-06-11-one-day-labels.png",
+      "publication": "2012-06-11T16:24:16-07:00",
+      "watch": "https://www.youtube.com/watch?v=wRjtUD8EDZI",
+      "preview": "https://i.ytimg.com/vi/wRjtUD8EDZI/maxres1.jpg",
+      "originalSize": [
+        1280,
+        720
+      ],
+      "originalSha256": "55c46c89e59a30fff63eeb5697976f04ab9d153a133ecd457da704229018ac64",
+      "crop": {
+        "left": 359,
+        "top": 344,
+        "width": 550,
+        "height": 57
+      },
+      "sha256": "5611eecc81fc770046d452991f4e8eb49ca34a5b43304ee3c04e9f7900084095",
+      "observation": "The Reason and Offensive Item labels inside the evidence panel."
+    },
+    {
+      "file": "2012-06-11-one-day-guidelines.png",
+      "publication": "2012-06-11T16:24:16-07:00",
+      "watch": "https://www.youtube.com/watch?v=wRjtUD8EDZI",
+      "preview": "https://i.ytimg.com/vi/wRjtUD8EDZI/maxres1.jpg",
+      "originalSize": [
+        1280,
+        720
+      ],
+      "originalSha256": "55c46c89e59a30fff63eeb5697976f04ab9d153a133ecd457da704229018ac64",
+      "crop": {
+        "left": 359,
+        "top": 481,
+        "width": 550,
+        "height": 62
+      },
+      "sha256": "0e96be22ef9b52029fe18fa0d0a89d6e5d6c7ff2dad6f592261b19fd0b73c6ac",
+      "observation": "The indented evidence panel ends before the two-line Community Guidelines paragraph."
+    },
+    {
+      "file": "2012-06-11-one-day-appeal.png",
+      "publication": "2012-06-11T16:24:16-07:00",
+      "watch": "https://www.youtube.com/watch?v=wRjtUD8EDZI",
+      "preview": "https://i.ytimg.com/vi/wRjtUD8EDZI/maxres1.jpg",
+      "originalSize": [
+        1280,
+        720
+      ],
+      "originalSha256": "55c46c89e59a30fff63eeb5697976f04ab9d153a133ecd457da704229018ac64",
+      "crop": {
+        "left": 359,
+        "top": 583,
+        "width": 550,
+        "height": 68
+      },
+      "sha256": "70940d2b5022a40499e110f5f7b7ff7f4db2f66f73fa39f46b3c355b73f6753a",
+      "observation": "The appeal ends the panel. The Rewind logout is a deliberate addition."
+    },
+    {
+      "file": "2012-06-29-one-day-header.png",
+      "publication": "2012-06-29T15:25:55-07:00",
+      "watch": "https://www.youtube.com/watch?v=deUG_7mvVAk",
+      "preview": "https://i.ytimg.com/vi/deUG_7mvVAk/maxres1.jpg",
+      "originalSize": [
+        1280,
+        720
+      ],
+      "originalSha256": "8f91fa98952bcbdaa34e7c2a9a804b7d9e735c1cc1ccc182f37376b0c313c0bb",
+      "crop": {
+        "left": 145,
+        "top": 17,
+        "width": 871,
+        "height": 200
+      },
+      "sha256": "81d87b748505be809742beaa49c24adb73171450defaf2f811ce8fe65cece370",
+      "observation": "The unscrolled page has the logo bar, a white gap and the centered notice."
+    },
+    {
+      "file": "2012-07-16-reminder-header.png",
+      "publication": "2012-07-16T09:49:05-07:00",
+      "watch": "https://www.youtube.com/watch?v=Y3AJEGSsqrQ",
+      "preview": "https://i.ytimg.com/vi/Y3AJEGSsqrQ/maxres1.jpg",
+      "originalSize": [
+        1280,
+        720
+      ],
+      "originalSha256": "41a8a4442b8036e706afb877bc4534e26509893d963cef480cb76b1767bb824a",
+      "crop": {
+        "left": 225,
+        "top": 54,
+        "width": 684,
+        "height": 206
+      },
+      "sha256": "df6f59b5cbe09a3932896d289673f484b19cb2d622e8a8824d13bcb4f27d6abc",
+      "observation": "Reminder has the same header, introductory copy and line breaks as the June one-day state."
+    },
+    {
+      "file": "2012-07-16-reminder-terms.png",
+      "publication": "2012-07-16T09:49:05-07:00",
+      "watch": "https://www.youtube.com/watch?v=Y3AJEGSsqrQ",
+      "preview": "https://i.ytimg.com/vi/Y3AJEGSsqrQ/maxres1.jpg",
+      "originalSize": [
+        1280,
+        720
+      ],
+      "originalSha256": "41a8a4442b8036e706afb877bc4534e26509893d963cef480cb76b1767bb824a",
+      "crop": {
+        "left": 400,
+        "top": 582,
+        "width": 470,
+        "height": 121
+      },
+      "sha256": "634b36b09e7b4fe6e95e59b6880a2352b12c4ff0ec3bf336be1dac07d7779b34",
+      "observation": "Guidelines, underlined terms and centered checkbox. Only the top of the button is visible."
+    },
+    {
+      "file": "2012-08-03-deleted-heading.png",
+      "publication": "2012-08-03T03:20:07-07:00",
+      "watch": "https://www.youtube.com/watch?v=3opC0ExIOcc",
+      "preview": "https://i.ytimg.com/vi/3opC0ExIOcc/maxres3.jpg",
+      "originalSize": [
+        1280,
+        720
+      ],
+      "originalSha256": "a3db08456ed6c82336dfa10f56fd476d02f824647a4a3bc41f53e81820e4ddb1",
+      "crop": {
+        "left": 380,
+        "top": 229,
+        "width": 487,
+        "height": 108
+      },
+      "sha256": "792a7843ccb47a866398a6fa7e6952c27e3926bf7a9baf4a4155bc2e3c46dab3",
+      "observation": "The permanent restriction heading is Account Deleted."
+    },
+    {
+      "file": "2012-08-03-deleted-footer.png",
+      "publication": "2012-08-03T03:20:07-07:00",
+      "watch": "https://www.youtube.com/watch?v=3opC0ExIOcc",
+      "preview": "https://i.ytimg.com/vi/3opC0ExIOcc/maxres3.jpg",
+      "originalSize": [
+        1280,
+        720
+      ],
+      "originalSha256": "a3db08456ed6c82336dfa10f56fd476d02f824647a4a3bc41f53e81820e4ddb1",
+      "crop": {
+        "left": 380,
+        "top": 395,
+        "width": 487,
+        "height": 121
+      },
+      "sha256": "3e6d627896f837d85684aa11ec18b98f7ca5f990eca1805706e747eb140c247f",
+      "observation": "The termination line precedes the appeal."
+    },
+    {
+      "file": "2012-10-11-warning-heading.png",
+      "publication": "2012-10-11T13:53:10-07:00",
+      "watch": "https://www.youtube.com/watch?v=QBTgHZfuEz4",
+      "preview": "https://i.ytimg.com/vi/QBTgHZfuEz4/maxres1.jpg",
+      "originalSize": [
+        1280,
+        720
+      ],
+      "originalSha256": "c17ba3cd07d71b4e6f4f974db50cc4fccf4e56bbdd11e7d28f30c024fb05b4f7",
+      "crop": {
+        "left": 66,
+        "top": 212,
+        "width": 297,
+        "height": 64
+      },
+      "sha256": "f8fab157a19d1d6f01cc43208d47527f6e50ddb2b4f65158bda5f4ce79bce0c1",
+      "observation": "A later example of a Warning, distinct from a Reminder. Used only for the heading text."
+    }
+  ]
+}

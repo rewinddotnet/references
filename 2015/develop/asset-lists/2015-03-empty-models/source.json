@@ -1,0 +1,26 @@
+{
+  "url": "https://www.youtube.com/watch?v=YG9zinDL1I8",
+  "published": "20150320",
+  "title": "Roblox Guide, soy234 OBC, Episode 10 Develop",
+  "channel": "Soy234",
+  "width": 1280,
+  "height": 720,
+  "format": "136",
+  "sha256": "8d95a1aff24bb450d97906c363f344ae0764e692ff52c16ecc6d3b435fad4ae8",
+  "note": "March 19, 2015 local recording, March 20 UTC upload. Later verification of the populated January button and of the adjacent empty state. The address bar before cropping shows /develop?View=10. No click on Create New Model in either visit at 37-39s or 106-111s. The visible wiki path is for the inline link.",
+  "frames": [
+    {
+      "file": "20150320-models-studio-hover-106.12s.png",
+      "second": 106.12,
+      "source": "https://www.youtube.com/watch?v=YG9zinDL1I8&t=106s",
+      "cropXYWH": [
+        0,
+        229,
+        922,
+        453
+      ],
+      "sha256": "3d44e0838291e4ce5c7ba861d7904bc7241a72d97067342209a8de2c6166191d",
+      "observation": "The empty Models page has a green Create New Model button above Models. The message below the heading links ROBLOX Studio. The cursor is over that inline link, and the browser status bar at bottom left ends with /index.php/Studio. The watermark obscures much of the hostname."
+    }
+  ]
+}

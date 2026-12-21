@@ -1,0 +1,2083 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html dir="ltr" lang="en-US">
+<!--<![endif]-->
+<head>
+<script charset="utf-8" src="http://widgets.twimg.com/j/2/widget.js"></script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width" />
+<title>How We Built an FPS in ROBLOX | Roblox Blog</title>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style.css" />
+<link rel="pingback" href="http://blog.roblox.com/xmlrpc.php" />
+<!--[if lt IE 9]>
+<script src="http://blog.roblox.com/wp-content/themes/twentyeleven/js/html5.js" type="text/javascript"></script>
+<![endif]-->
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Feed" href="http://blog.roblox.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Comments Feed" href="http://blog.roblox.com/comments/feed/" />
+				
+	<script type="text/javascript">//<![CDATA[
+	// Google Analytics for WordPress by Yoast v4.2.3 | http://yoast.com/wordpress/google-analytics/
+	var _gaq = _gaq || [];
+	_gaq.push(['_setAccount','UA-486632-6']);
+	_gaq.push(['_trackPageview']);
+	(function() {
+		var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+	})();
+	//]]></script>
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; How We Built an FPS in ROBLOX Comments Feed" href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/feed/" />
+<link rel='stylesheet' id='roblox-tweet-picker-css'  href='http://blog.roblox.com/wp-content/plugins/roblox-tweet-picker/style.css?ver=3.3.1' type='text/css' media='all' />
+<link rel='stylesheet' id='lightboxStyle-css'  href='http://blog.roblox.com/wp-content/plugins/lightbox-plus/css/shadowed/colorbox.css?ver=2.0.2' type='text/css' media='screen' />
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/jquery/jquery.js?ver=1.7.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/waypoints.min.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/roblox-global.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/comment-reply.js?ver=20090102'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://blog.roblox.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://blog.roblox.com/wp-includes/wlwmanifest.xml" /> 
+<link rel='prev' title='ROBLOX Game Conference Hotels, Commemorative Items' href='http://blog.roblox.com/2012/03/roblox-game-conference-hotels-commemorative-items/' />
+<link rel='next' title='New Algorithms for the Games Page' href='http://blog.roblox.com/2012/03/new-algorithms-for-the-games-page/' />
+<meta name="generator" content="WordPress 3.3.1" />
+<link rel='shortlink' href='http://wp.me/pM5lQ-2dh' />
+
+<!-- All in One SEO Pack 1.6.13.8 by Michael Torbert of Semper Fi Web Design[491,541] -->
+<meta name="description" content="The ROBLOX team is using the same tools as players to create high-quality games. Right now, we're wrapping up a new version of competitive FPS Base Wars." />
+<meta name="keywords" content="fps, roblox, shooter, paintball game,base wars,paintball game,roblox,shooter,gaming,news" />
+<link rel="canonical" href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/" />
+<!-- /all in one seo pack -->
+<script charset="utf-8" type="text/javascript">var switchTo5x=true;</script><script charset="utf-8" type="text/javascript" src="http://w.sharethis.com/button/buttons.js"></script><script type="text/javascript">stLight.options({publisher:'2f124f11-5f14-44c5-84ad-6c6a11bec982'});var st_type='wordpress3.3.1';</script><style type="text/css">
+body.custom-background { background-color: #fff; }
+</style>
+<meta property="og:title" content="How We Built an FPS in ROBLOX" />
+<meta property="og:image" content="http://blog.roblox.com/wp-content/uploads/2012/03/baseWars.jpg" />
+<meta property="fb:app_id" content="138850326224710" />
+<meta property="og:description" content="The ROBLOX Content Team is wrapping up version 1.0 of ROBLOX Base Wars, a competitive first-person shooter (FPS). The concept is familiar: up to 30 players join a game, and each player is randomly assigned to a team. Players contribute to their team’s..." />
+<!--[if lte IE 7]>
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style_ie7.css" />
+<![endif]-->
+</head>
+
+<!-- Makes the nav bar fixed when it reaches the top of the page -->
+<script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js'></script>
+<script type='text/javascript'>
+$(window).load(function(){
+    $(window).scroll(function(){
+        if($(window).scrollTop()>44){
+            $('#top_nav').css('position', 'fixed');
+            $('#top_nav').css('top', 0);
+        } else {
+            $('#top_nav').css('position', 'absolute');
+            $('#top_nav').css('top', 45);
+        }
+    });
+});
+</script>
+
+<!-- Hides thick header if javascript is disabled -->
+<noscript>
+  <style>
+  #header, .header_content {background:none;height:31px;}
+  #top_nav {position:fixed !important;top:0px;}
+  .big_logo {display:none;}
+  </style>
+</noscript>
+
+<body class="single single-post postid-8511 single-format-standard custom-background singular two-column right-sidebar">
+<header id="branding" role="banner">
+
+<div id="header">
+  <div class="header_content">
+    <a href="http://www.roblox.com" class="big_logo"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-big.png"/></a>
+    <div id="top_nav">
+      <div class="top_nav-content">
+        <a href="http://roblox.com/" style="float:left"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-small.png"/></a>
+    	<div id="menuMain">
+	  <nav id="access" role="navigation">
+	    <h3 class="assistive-text">Main menu</h3>
+	    	    <div class="skip-link"><a class="assistive-text" href="#content" title="Skip to primary content">Skip to primary content</a></div>
+	    <div class="skip-link"><a class="assistive-text" href="#secondary" title="Skip to secondary content">Skip to secondary content</a></div>
+	    	    <div class="menu-utilities-container"><ul id="menu-utilities" class="menu"><li id="menu-item-7056" class="active menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-7056"><a href="http://blog.roblox.com" >Blog</a></li>
+<li id="menu-item-6648" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6648"><a href="http://corp.roblox.com/" >About Us</a></li>
+<li id="menu-item-6649" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6649"><a href="http://corp.roblox.com/leadership" >Leadership</a></li>
+<li id="menu-item-6650" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6650"><a href="http://corp.roblox.com/jobs" >Jobs</a></li>
+<li id="menu-item-6509" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6509"><a href="http://corp.roblox.com/roblox-press" >Press</a></li>
+<li id="menu-item-8783" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8783"><a href="http://corp.roblox.com/contact-us" >Contact</a></li>
+</ul></div>	  </nav><!-- #access -->	
+	</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</header><!-- #branding -->
+
+<div id="page" class="hfeed">
+	<div id="main">
+		<div id="primary">
+			<div id="content" role="main">
+
+				<div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					
+					<nav id="nav-single">
+						<h3 class="assistive-text">Post navigation</h3>
+						<span class="nav-previous"><a href="http://blog.roblox.com/2012/03/roblox-game-conference-hotels-commemorative-items/" rel="prev"><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Previous</a></span>
+						<span class="nav-next"><a href="http://blog.roblox.com/2012/03/new-algorithms-for-the-games-page/" rel="next">Next <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a></span>
+					</nav><!-- #nav-single -->
+
+					
+<article id="post-8511" class="post-8511 post type-post status-publish format-standard hentry category-gaming category-news tag-base-wars tag-fps tag-paintball-game tag-roblox tag-shooter">
+	<div class="article">
+		<header class="entry-header">
+			<h1 class="entry-title">How We Built an FPS in ROBLOX</h1>
+	
+						<div class="entry-meta">
+				<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/ahaak/" title="View all posts by Andrew Haak" rel="author">Andrew Haak</a></span></span> - <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/" title="10:00 am" rel="bookmark"><time class="entry-date" datetime="2012-03-28T10:00:03+00:00" pubdate>March 28, 2012</time></a>			</div><!-- .entry-meta -->
+					</header><!-- .entry-header -->
+	
+		<div class="entry-content">
+			<p><a href="http://blog.roblox.com/wp-content/uploads/2012/03/baseWars.jpg"  rel="lightbox[8511]" title="baseWars"><img class="alignleft size-full wp-image-8569" title="baseWars" src="http://blog.roblox.com/wp-content/uploads/2012/03/baseWars.jpg" alt="ROBLOX Base Wars" width="400" height="258" /></a>The ROBLOX Content Team is wrapping up version 1.0 of ROBLOX Base Wars, a competitive first-person shooter (FPS).</p>
+<p>The concept is familiar: up to 30 players join a game, and each player is randomly assigned to a team. Players contribute to their team’s score by taking out opponents and capturing control points. It’s a little like Team Fortress 2, but without the hats. We created Base Wars to show that an exciting first-person experience is possible in ROBLOX, as well as to give ROBLOX builders a resource they can draw upon for their own FPS creations. The source code for ROBLOX Base Wars is free, so <a href="http://www.roblox.com/ROBLOX-Base-Wars-FPS-place?id=50430"  target="_blank">download – or play – the most recent version here</a>.<br />
+<span id="more-8511"></span></p>
+<h2>New Game, New Challenges</h2>
+<p>ROBLOX developers <a href="http://www.roblox.com/User.aspx?ID=13268404"  target="_blank">Deepak Chandrasekaran</a> and <a href="http://www.roblox.com/User.aspx?ID=80254"  target="_blank">Luke Weber</a> built Base Wars using <a href="http://wiki.roblox.com/index.php/Studio"  target="_blank">ROBLOX Studio</a>, the same tool that ROBLOX players use to create games. Our developers encountered some challenges that had no solution in ROBLOX Lua and, in these cases, we added to the existing Lua functionality, which should help power users&#8217; own FPSs in the future.</p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2012/03/baseWarsScreenshot.jpg"  rel="lightbox[8511]" title="baseWarsScreenshot"><img class="aligncenter" style="margin-top: 12px; margin-bottom: 12px;" title="baseWarsScreenshot" src="http://blog.roblox.com/wp-content/uploads/2012/03/baseWarsScreenshot.jpg" alt="Base Wars Screenshot" width="540" height="266" /></a></p>
+<p><strong>First-person camera</strong><br />
+Traditionally, ROBLOX uses a third-person camera. We lobbied Ben Tkacheff to add support to the ROBLOX engine for a “force-first-person-camera mode”, so that players see from eye-level and can aim accurately. Base Wars uses the new <a href="http://wiki.roblox.com/index.php/CameraMode_(Property)"  target="_blank">Player.CameraMode</a> property, set to “LockFirstPerson”, to make the first-person view happen.</p>
+<p><strong>Low-lag guns<br />
+</strong>Weber designed most of the weapons for Base Wars. He spent a fair amount of time experimenting with ways to reduce perceptible trigger lag on the guns. The solution we decided on was to use server-side <a href="http://wiki.roblox.com/index.php/Raycasting_Basics"  target="_blank">raycasts</a> for hit detection. We&#8217;ll flesh out the technical details of our implementation in a future blog post.</p>
+<p><strong>Character classes</strong><br />
+Base Wars uses character classes to encourage strategy and add replay value. There’s the basic, well-rounded Trooper, the nimble Assault class, the long-ranged Sniper, the damage-soaking Brute and healing Support class, each of which was play-tested time and again by the developers at ROBLOX. Testing Base Wars <em>sounds</em> like pure fun, our own little LAN party, but it was actually a tedious search for bugs and imbalances – a lot of work.</p>
+<p>As Chandrasekaran said, “you can’t be sure it feels right until you sit down and play it.”</p>
+<h5 style="text-align: center;"><iframe src="http://www.youtube.com/embed/tEDtDi2gluE?rel=0" frameborder="0" width="530" height="350" allowfullscreen></iframe><br />
+Above: Gameplay footage from Base Wars</h5>
+<p><strong>Capture points</strong><br />
+Base Wars features a modified version of the capture points from our <a href="http://www.roblox.com/Halloween-Paintball-2011-Crypts-of-the-Dunfort-place?id=63557496"  target="_blank">2011 Halloween level</a>, which we drew from one of Weber&#8217;s prior levels. Players gain control of them by holding their position for 10 seconds while in close proximity. Chandrasekaran and crew created four states for the capture point, each one indicating whether either team controls it in full or in part. There’s a lot of math going on behind the scenes, as controlling a capture point gives the controlling team points every five seconds, and the more teammates on a capture point, the faster you capture it.</p>
+<p><strong>Leaderboard</strong><a href="http://blog.roblox.com/wp-content/uploads/2012/03/baseWarsLeaderboard.jpg"><br />
+</a>The Content team dove into uncharted territory when it decided to add a custom leaderboard. The leaderboard was necessary because Base Wars is a competitive, <strong><a href="http://blog.roblox.com/wp-content/uploads/2012/03/baseWarsLeaderboard.jpg"  rel="lightbox[8511]" title="baseWarsLeaderboard"><img class="alignright" style="margin-top: 18px;" title="baseWarsLeaderboard" src="http://blog.roblox.com/wp-content/uploads/2012/03/baseWarsLeaderboard-300x234.jpg" alt="Base Wars Leaderboard (and MVP)" width="300" height="234" /></a></strong>score-driven game, and players need to know where they rank. The leaderboard constantly grabs data from the game server and updates with the latest player and team scores. Plus, the best player gets showcased at the end of the round.</p>
+<p>If you look at the source code for the Base Wars leaderboard, you’ll see that, at the time of this post, we’re using a clever hack to crash the default ROBLOX leaderboard script and insert our own. (This trick was inspired by ROBLOX pro-scripter <a href="http://www.roblox.com/User.aspx?ID=4397833"  target="_blank">Quenty</a>.) We&#8217;re working on a better, more official way to make specific CoreGui elements optional in the future.</p>
+<p><strong>Minimap<br />
+</strong>Pressing “V” or “E” in Base Wars will bring up a minimap of the level, which will show, most importantly, which team controls which control points. Due to current limitations of our scripting API, this only works when your character has a weapon equipped. In the future, we&#8217;ll have a more elegant solution for this, too, which should benefit many scripters.</p>
+<h2><strong>The Future</strong></h2>
+<p><strong></strong>ROBLOX Base Wars is the Content Team’s first big project. We’re almost finished with version 1.0 and, from there, we plan to launch a new project in a completely different genre. What kind of content – strategy, role-playing, action – would you like to see from ROBLOX’s official developers in the future?</p>
+			<div class='wpfblike' ><fb:like href='http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/' layout='default' show_faces='false' width='400' action='like' colorscheme='light' send='false' /></div>
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='How We Built an FPS in ROBLOX' st_url='http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='How We Built an FPS in ROBLOX @ROBLOX' st_url='http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='How We Built an FPS in ROBLOX' st_url='http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='How We Built an FPS in ROBLOX' st_url='http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/' displayText='share'></span>
+		</div>					</div><!-- .entry-content -->
+	
+		<footer class="entry-meta">
+			Posted in <a href="http://blog.roblox.com/category/gaming/" title="View all posts in Gaming" rel="category tag">Gaming</a>, <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a> and tagged <a href="http://blog.roblox.com/tag/base-wars/" rel="tag">Base Wars</a>, <a href="http://blog.roblox.com/tag/fps/" rel="tag">FPS</a>, <a href="http://blog.roblox.com/tag/paintball-game/" rel="tag">paintball game</a>, <a href="http://blog.roblox.com/tag/roblox/" rel="tag">ROBLOX</a>, <a href="http://blog.roblox.com/tag/shooter/" rel="tag">shooter</a> by <a href="http://blog.roblox.com/author/ahaak/">Andrew Haak</a>. Bookmark the <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/" title="Permalink to How We Built an FPS in ROBLOX" rel="bookmark">permalink</a>.				
+						<div id="author-info">
+				<div id="author-avatar">
+					<img alt='' src='http://1.gravatar.com/avatar/9004ed844d26c4848fa76382b8a9d9a9?s=68&amp;d=http%3A%2F%2Fblog.roblox.com%2Fwp-includes%2Fimages%2Fblank.gif&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' />				</div><!-- #author-avatar -->
+				<div id="author-description">
+					<h2>About Andrew Haak</h2>
+					Communications/PR at ROBLOX. <a href="http://twitter.com/andrewjhaak">@andrewjhaak</a>					<div id="author-link">
+						<a href="http://blog.roblox.com/author/ahaak/" rel="author">
+							View all posts by Andrew Haak <span class="meta-nav">&rarr;</span>						</a>
+					</div><!-- #author-link	-->
+				</div><!-- #author-description -->
+			</div><!-- #entry-author-info -->
+					</footer><!-- .entry-meta -->
+	</div><!-- .article-8511 -->
+</article><!-- #post-8511 -->
+
+						<div id="comments">
+	
+	
+			<h2 id="comments-title">
+			180 thoughts on &ldquo;<span>How We Built an FPS in ROBLOX</span>&rdquo;		</h2>
+
+				<nav id="comment-nav-above">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-1/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+		<ol class="commentlist">
+				<li class="comment even thread-even depth-1" id="li-comment-77517">
+		<article id="comment-77517" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">mrchangcooler</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-77517"><time pubdate datetime="2012-04-26T15:30:51+00:00">April 26, 2012 at 3:30 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>The heads and body are junk&#8230;Plain junk&#8230;If you make them, and leave out the original, you will lose millions of players.Your taking a turn for the worst, ROBLOX.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74184">
+		<article id="comment-74184" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">EmperorPlasma</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-74184"><time pubdate datetime="2012-04-09T20:05:39+00:00">April 9, 2012 at 8:05 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Well, OK, or&#8230;.Buy Modern Warfare for your PC, Wii, XBox, or PS3.   (Watch me get banned for this comment, check on me in like a week or so).</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-73597">
+		<article id="comment-73597" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">captinsoap</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-73597"><time pubdate datetime="2012-04-08T19:09:30+00:00">April 8, 2012 at 7:09 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Sci fi game? maybe</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-73511">
+		<article id="comment-73511" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">tkcooldude8</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-73511"><time pubdate datetime="2012-04-08T16:47:37+00:00">April 8, 2012 at 4:47 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Woah, I never saw this game.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-72384">
+		<article id="comment-72384" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Kyle Kuczkowski [nice332]</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-72384"><time pubdate datetime="2012-04-07T13:41:40+00:00">April 7, 2012 at 1:41 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>hi</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-72129">
+		<article id="comment-72129" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">nederlanders (roblox name)</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-72129"><time pubdate datetime="2012-04-07T07:14:50+00:00">April 7, 2012 at 7:14 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i like pie!!!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-72119">
+		<article id="comment-72119" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">roadman78</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-72119"><time pubdate datetime="2012-04-07T06:44:42+00:00">April 7, 2012 at 6:44 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>cool game like the graphics</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-71983">
+		<article id="comment-71983" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">RCJJ</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71983"><time pubdate datetime="2012-04-06T15:54:32+00:00">April 6, 2012 at 3:54 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I would love to see a good role playing game&#8230; Post Apocalyptic would be nice though&#8230; :3</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-71817">
+		<article id="comment-71817" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Scienceboy0</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71817"><time pubdate datetime="2012-04-06T03:49:50+00:00">April 6, 2012 at 3:49 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I would LOVE to see a good roleplaying me on Roblox! The ones I&#8217;ve seen haven&#8217;t been very good.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-71758">
+		<article id="comment-71758" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">harrypotterlover901</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71758"><time pubdate datetime="2012-04-05T16:18:05+00:00">April 5, 2012 at 4:18 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i think they should team up with lego to let players buy thier places</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-71654">
+		<article id="comment-71654" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">callum4568</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71654"><time pubdate datetime="2012-04-05T02:56:40+00:00">April 5, 2012 at 2:56 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I think they should like create an new building tool like stamper tool but much better were You could like make your own brick.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-71639">
+		<article id="comment-71639" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">feattypicalnut</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71639"><time pubdate datetime="2012-04-05T01:28:07+00:00">April 5, 2012 at 1:28 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I think ROBLOX needs a properly good racing game and one with a decent collision system.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-71600">
+		<article id="comment-71600" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Someone on ROBLOX...</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71600"><time pubdate datetime="2012-04-04T20:35:42+00:00">April 4, 2012 at 8:35 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>ROBLOX use to look like some kind of lego game (it maybe does still look like it to new users on Roblox) but now it&#8217;s even BETTER</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-71532">
+		<article id="comment-71532" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">techie</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71532"><time pubdate datetime="2012-04-04T15:45:00+00:00">April 4, 2012 at 3:45 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>ROBLOX needs to make something like an MMORPG. That would be cool.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-71531">
+		<article id="comment-71531" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">hugenazobaned4ever</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71531"><time pubdate datetime="2012-04-04T15:43:31+00:00">April 4, 2012 at 3:43 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Im in the picture!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-71505">
+		<article id="comment-71505" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">brokenawsomeman123</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71505"><time pubdate datetime="2012-04-04T13:36:31+00:00">April 4, 2012 at 1:36 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>if u see this builderman i got to ask u to check out my place and say if i did good.ok?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-71418">
+		<article id="comment-71418" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Bearo123</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71418"><time pubdate datetime="2012-04-04T02:16:44+00:00">April 4, 2012 at 2:16 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It&#8217;s a great game, I&#8217;ll give that to you. Could do with more maps, and less TF2 monopolisation :L</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-71379">
+		<article id="comment-71379" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">DriftRacer14</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71379"><time pubdate datetime="2012-04-03T20:09:31+00:00">April 3, 2012 at 8:09 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I bet the ROBLOX team could DESTROY all other ROBLOX Racing maps if they tried&#8230; they&#8217;d have to make a whole new driving system though, one that the front wheels actually turn left and right in&#8230; I bet they could do it. :D</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-71513">
+		<article id="comment-71513" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">legodudeZU</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71513"><time pubdate datetime="2012-04-04T13:59:30+00:00">April 4, 2012 at 1:59 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Someone did that wheel turn thing, I have the model of it.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-75922">
+		<article id="comment-75922" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Minimaster7</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-75922"><time pubdate datetime="2012-04-19T14:38:34+00:00">April 19, 2012 at 2:38 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Depends on wich user is making the game. (I bet Me, grappler123, and stealthyninja588 could if we could build together!) :D</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-71353">
+		<article id="comment-71353" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">legodudeZU</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71353"><time pubdate datetime="2012-04-03T18:56:13+00:00">April 3, 2012 at 6:56 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I always wondered how to make CoreGuis disapear.One day, I was experimenting with leaderstats and to see what happened if you inserted something besides an IntValue. LOL</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-71155">
+		<article id="comment-71155" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">awsome</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71155"><time pubdate datetime="2012-04-03T10:29:53+00:00">April 3, 2012 at 10:29 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i have school left righ now but i added it to muh facz so when im done u better nelieve that im gonna b doing this epic work :U quack.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-71214">
+		<article id="comment-71214" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Merely</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71214"><time pubdate datetime="2012-04-03T12:53:37+00:00">April 3, 2012 at 12:53 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool Game.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-71140">
+		<article id="comment-71140" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Knight69</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71140"><time pubdate datetime="2012-04-03T09:30:30+00:00">April 3, 2012 at 9:30 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Will you release those guns? They&#8217;re very cool!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-71504">
+		<article id="comment-71504" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">brokenawsomeman123</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71504"><time pubdate datetime="2012-04-04T13:34:42+00:00">April 4, 2012 at 1:34 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i know i really want those guns! :P</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-71110">
+		<article id="comment-71110" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Anonymous</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71110"><time pubdate datetime="2012-04-03T08:36:55+00:00">April 3, 2012 at 8:36 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Can you make a base war with like different modes such as deathmatch and capture the flag?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-71081">
+		<article id="comment-71081" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">elfboy2001</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71081"><time pubdate datetime="2012-04-03T08:11:43+00:00">April 3, 2012 at 8:11 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>that video made my disision, I want to</p>
+<p>play ROBLOX BASE WARS!!!!!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-71067">
+		<article id="comment-71067" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">...</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71067"><time pubdate datetime="2012-04-03T08:00:42+00:00">April 3, 2012 at 8:00 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I&#8217;d like to see Roblox make a space based game.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-71475">
+		<article id="comment-71475" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Nenen</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71475"><time pubdate datetime="2012-04-04T10:56:17+00:00">April 4, 2012 at 10:56 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Great idea</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-70904">
+		<article id="comment-70904" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">OwningDutchMan</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-70904"><time pubdate datetime="2012-04-03T05:46:13+00:00">April 3, 2012 at 5:46 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>We need something like this designed for clan warfare, ;)</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-70898">
+		<article id="comment-70898" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">kabhes</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-70898"><time pubdate datetime="2012-04-03T05:37:39+00:00">April 3, 2012 at 5:37 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i want to make a game like that it wil be the best i got always good places only not good script</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-70841">
+		<article id="comment-70841" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ninjaguy47</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-70841"><time pubdate datetime="2012-04-03T04:53:08+00:00">April 3, 2012 at 4:53 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Please give me a template for this game so I can edit it an make my own.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-70839">
+		<article id="comment-70839" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">FieldWolf (Roblox Username)</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-70839"><time pubdate datetime="2012-04-03T04:51:36+00:00">April 3, 2012 at 4:51 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Not to be rude or anything. It is a very awesome game! Though, I think you should change the name from &#8220;Base Wars&#8221; to something else. Base Wars AKA Base War was already made by Roblox user dark886 (d4rk886). I&#8217;d say change the name to &#8220;Roblox Fort Wars FPS&#8221; or Roblox Bloxxer Arena FPS&#8221; instead of Base Wars, &#8216;kay? =) If you use Base Wars, it kind of goes into a copyright.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-71518">
+		<article id="comment-71518" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">jesseph</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71518"><time pubdate datetime="2012-04-04T14:28:59+00:00">April 4, 2012 at 2:28 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>was up</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-70818">
+		<article id="comment-70818" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Raven</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-70818"><time pubdate datetime="2012-04-03T04:34:28+00:00">April 3, 2012 at 4:34 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I think you guys should also refine ta sound aspect of your game, I mean, it really helps the atmosphere!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-70429">
+		<article id="comment-70429" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Xlego99saguaro</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-70429"><time pubdate datetime="2012-04-02T19:21:07+00:00">April 2, 2012 at 7:21 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Play Green vs. Yellow Base War. It is awesome. My little brother got 20 KOs in 1 hour</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-70241">
+		<article id="comment-70241" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">CorynTheCyndaquil</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-70241"><time pubdate datetime="2012-04-02T16:22:13+00:00">April 2, 2012 at 4:22 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>wow! i want to learn how to build like this</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-70024">
+		<article id="comment-70024" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">poseidon132</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-70024"><time pubdate datetime="2012-04-02T14:16:12+00:00">April 2, 2012 at 2:16 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>does anyone have a raycasting script that works cause when i try using roblox&#8217;s against my friends well it does not shoot&#8230;Please send me (poseidon132) a raycasting that wont break while play with my friends. Please help</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-69680">
+		<article id="comment-69680" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Katashi1538</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69680"><time pubdate datetime="2012-04-02T09:58:42+00:00">April 2, 2012 at 9:58 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I would love to learn to build like this but i cant really figure out how.One of my biggest troubles is (Scripting?) sCripting&#8230;.I test with ppls scriptz and cant figure out how to work them or make my own. Ive learned some of the basics but i pretty much need help from a grownup but dont want to bug anyone.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-71517">
+		<article id="comment-71517" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">jesseph</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-71517"><time pubdate datetime="2012-04-04T14:28:30+00:00">April 4, 2012 at 2:28 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I would love to learn to build like this but i cant really figure out how.One of my biggest troubles is (Scripting?) scripting…I test with pols script and cant figure out how to work them or make my own. Ive learned some of the basics but i pretty much need help from a grownup but don&#8217;t want to bug anyone.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-69655">
+		<article id="comment-69655" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">froufrou21</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69655"><time pubdate datetime="2012-04-02T09:42:51+00:00">April 2, 2012 at 9:42 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>If you&#8217;re doing all that, you might want to add an option so that you can see your body, such as arms, in first person by choice. That may increase players wanting to play.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-69567">
+		<article id="comment-69567" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">mrpizza8</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69567"><time pubdate datetime="2012-04-02T08:40:44+00:00">April 2, 2012 at 8:40 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Great</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-69391">
+		<article id="comment-69391" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Gcckiller</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69391"><time pubdate datetime="2012-04-01T22:16:48+00:00">April 1, 2012 at 10:16 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I would play it but i cant at the momment xD</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-69286">
+		<article id="comment-69286" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">walt999</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69286"><time pubdate datetime="2012-04-01T19:30:01+00:00">April 1, 2012 at 7:30 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>:D lol xD I see my self (name, walt999) as last killed and 2 kills in the pics xS</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-69264">
+		<article id="comment-69264" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Edward17904</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69264"><time pubdate datetime="2012-04-01T18:45:21+00:00">April 1, 2012 at 6:45 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Well, I was thinking. This game is just a copy of the BETTER Base War by d4rk886, that is ALWAYS on the front page. Even the name is copied!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-69262">
+		<article id="comment-69262" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ROBLOXplayer</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69262"><time pubdate datetime="2012-04-01T18:41:22+00:00">April 1, 2012 at 6:41 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This looks really cool. i have to play it</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-69118">
+		<article id="comment-69118" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">toon2</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69118"><time pubdate datetime="2012-04-01T11:33:58+00:00">April 1, 2012 at 11:33 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Role-Play in a realistic environment. I haven&#8217;t seen Roblox employees make an RPG before, while the other genres they mentioned have been done by them before. It&#8217;d be interesting to see what you guys can come up with&#8230;..</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-69277">
+		<article id="comment-69277" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">startart4</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69277"><time pubdate datetime="2012-04-01T19:09:50+00:00">April 1, 2012 at 7:09 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i think they should make a half life like place.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-69082">
+		<article id="comment-69082" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">H1998</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69082"><time pubdate datetime="2012-04-01T09:51:33+00:00">April 1, 2012 at 9:51 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Umm&#8230; FPS actually stands for Frames Per Second&#8230;</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-69278">
+		<article id="comment-69278" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">startart4</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69278"><time pubdate datetime="2012-04-01T19:10:13+00:00">April 1, 2012 at 7:10 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>also first person shooter lol</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-69329">
+		<article id="comment-69329" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">HatHelper</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69329"><time pubdate datetime="2012-04-01T20:22:51+00:00">April 1, 2012 at 8:22 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>First Person Shooter</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-69549">
+		<article id="comment-69549" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">tahu157</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69549"><time pubdate datetime="2012-04-02T07:25:49+00:00">April 2, 2012 at 7:25 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>or it might mean Feet per second if you are talking airsoft</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-68970">
+		<article id="comment-68970" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">BIgboy4560</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68970"><time pubdate datetime="2012-04-01T04:16:10+00:00">April 1, 2012 at 4:16 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>ADD AI!!!!!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-68724">
+		<article id="comment-68724" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Grayssake</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68724"><time pubdate datetime="2012-03-31T13:46:30+00:00">March 31, 2012 at 1:46 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>that to me is a good idea</p>
+<p>some games im planning are actully first person shooter games</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-68597">
+		<article id="comment-68597" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">TanBrEaKeR2012</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68597"><time pubdate datetime="2012-03-31T11:48:02+00:00">March 31, 2012 at 11:48 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Sometimes Roblox is getting on my nerves, Not that I hate Roblox, I just think we should not copy the layouts of things in other games, Team Fortress Leaderboard?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-68801">
+		<article id="comment-68801" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Hakuto1</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68801"><time pubdate datetime="2012-03-31T16:34:42+00:00">March 31, 2012 at 4:34 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Everything we see is copied from another source, with only about %10 originality. Since Team Fortess is a familiar layout for most gamers, they might as well &#8220;copy&#8221; the layout.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-68581">
+		<article id="comment-68581" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">shadowsithninja</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68581"><time pubdate datetime="2012-03-31T11:35:36+00:00">March 31, 2012 at 11:35 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Love the idea, I also like how ROBLOX doesn&#8217;t use a capital letter when he chats in a game, and ROBLOX looked epic when he fought, he&#8217;s just so GOOD at stuff, and I know ROBLOX is the whole Roblox Team so it might be some one else.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-68547">
+		<article id="comment-68547" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Ipwnatfail</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68547"><time pubdate datetime="2012-03-31T10:28:29+00:00">March 31, 2012 at 10:28 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Too bad many people on ROBLOX are lazy at building and scripting, relying on free models and coping other places so they can get rich.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-68504">
+		<article id="comment-68504" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">x3z8</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68504"><time pubdate datetime="2012-03-31T08:20:25+00:00">March 31, 2012 at 8:20 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>You&#8217;re kidding right?<br />
+Have you guys not seen Litozinnamon&#8217;s game?<br />
+The one that&#8217;s been on the front 3 pages for around a year?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-68471">
+		<article id="comment-68471" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Cloud1120</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68471"><time pubdate datetime="2012-03-31T06:04:30+00:00">March 31, 2012 at 6:04 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I met Shedletsky when he was testing this game :D</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-69164">
+		<article id="comment-69164" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">JMan42064</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69164"><time pubdate datetime="2012-04-01T13:11:12+00:00">April 1, 2012 at 1:11 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Me too, it was a server test to see how many people could fit in one server. I saw TELAMON (aka Shedletsky) and SORCUS even, and I KILLED SORCUS ONCE :P! I have it on video too!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-68466">
+		<article id="comment-68466" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">TherodontoX</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68466"><time pubdate datetime="2012-03-31T05:16:33+00:00">March 31, 2012 at 5:16 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I love the game, but the rounds seem to go pretty fast. Just 1-2 mins and the round is over&#8230;</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-68460">
+		<article id="comment-68460" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">YuGiOhEX</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68460"><time pubdate datetime="2012-03-31T05:03:53+00:00">March 31, 2012 at 5:03 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>A FP Ninja game would be EPIC!!!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-68437">
+		<article id="comment-68437" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">nower</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68437"><time pubdate datetime="2012-03-31T01:52:18+00:00">March 31, 2012 at 1:52 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Personaly i dont like these new bricks, i liked the old ones. Still theyr were aq bit lagy to, but i still think th eold tools and starter places is better. But now it would be a bit stupit if teh Admins put it back, much hate.<br />
+But i would be glad</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-68423">
+		<article id="comment-68423" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">nickjonas1324</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68423"><time pubdate datetime="2012-03-30T22:30:04+00:00">March 30, 2012 at 10:30 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I would like to see where you can use mics to talk to other players just make the voices where can change them becasue its awesome. But my dad cusses alot so make it where the voice is only yours not someone in the background</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-68441">
+		<article id="comment-68441" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">TheCapacitor</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68441"><time pubdate datetime="2012-03-31T02:17:30+00:00">March 31, 2012 at 2:17 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>A mic system would be impossible to moderate. Plus, you just _HAVE_ to expect mic spam, just look at TF2. PLUS, Roblox is a kids game, you&#8217;d hear loads of angry kids over the mic every time you say, kill them in a game similar to this.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-68519">
+		<article id="comment-68519" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">jbjgang2</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68519"><time pubdate datetime="2012-03-31T08:48:58+00:00">March 31, 2012 at 8:48 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>@nickjonas1324<br />
+that would be cool but using your own voice is kind of impossible,so there should be a key you press when you want to talk</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-68697">
+		<article id="comment-68697" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">BCGames</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68697"><time pubdate datetime="2012-03-31T13:17:59+00:00">March 31, 2012 at 1:17 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>They will never add voice chat. Period.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-68706">
+		<article id="comment-68706" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">gladoxia</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68706"><time pubdate datetime="2012-03-31T13:26:27+00:00">March 31, 2012 at 1:26 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>How are they meant only to be able to make yourself hearable. This isn&#8217;t year 9001.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-3" id="li-comment-69427">
+		<article id="comment-69427" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Chequeredflag1.</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69427"><time pubdate datetime="2012-04-02T00:51:28+00:00">April 2, 2012 at 12:51 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Gladoxia, it isn&#8217;t hard. A webcam would easily do the trick. Anyway, I completely agree with BCGames and all the guys that say they won&#8217;t add it because of harrasment. Can you image some of the abuse Guests would have to put up with? And what if they could talk themselves&#8230;?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even depth-2" id="li-comment-68862">
+		<article id="comment-68862" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">stupidideas</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68862"><time pubdate datetime="2012-03-31T19:20:24+00:00">March 31, 2012 at 7:20 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Ok, have you opend your eyes? This is a childs game. If they allow mics then the older people will start yelling and harasing the younger children and i belive harasment is bullying and i dont think roblox allows that.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-3" id="li-comment-69166">
+		<article id="comment-69166" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">JMan42064</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69166"><time pubdate datetime="2012-04-01T13:12:45+00:00">April 1, 2012 at 1:12 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>They could use VOCALOID* :D!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-68416">
+		<article id="comment-68416" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">iResentment</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68416"><time pubdate datetime="2012-03-30T21:13:17+00:00">March 30, 2012 at 9:13 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is cool. I just equally wish, however, we could go back to the simple days where things made sense to users of all kinds and you didn&#8217;t need to be a delevoping admin in order to get some action.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-69428">
+		<article id="comment-69428" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Chequeredflag1.</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69428"><time pubdate datetime="2012-04-02T00:53:47+00:00">April 2, 2012 at 12:53 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>ROBLOX has changed dramatically, we can&#8217;t expect anything to be like 08&#8242; ROBLOX. The site has to cater to its users, being the most used gaming site for kids in the US. With the immense size of ROBLOX these days, the action is intense, mostly because ROBLOX have to keep up to date with rivalry. You can&#8217;t expect them to keep us continually updated with what is happening, they&#8217;re busy people.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-68387">
+		<article id="comment-68387" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">captinsoap</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68387"><time pubdate datetime="2012-03-30T18:47:43+00:00">March 30, 2012 at 6:47 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>A Rpg would be cool</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-68328">
+		<article id="comment-68328" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">scooby8snacks</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68328"><time pubdate datetime="2012-03-30T16:00:55+00:00">March 30, 2012 at 4:00 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I&#8217;d like to see something like a driving game, where there are other drivers, not players, so if your alone, there are still other drivers, that would be cool.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-69143">
+		<article id="comment-69143" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Me</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-69143"><time pubdate datetime="2012-04-01T12:30:29+00:00">April 1, 2012 at 12:30 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>There are driving games out there like that. they just haven&#8217;t been made yet.<br />
+Some of the great scripters of roblox could probably make AIs, as that I have seen a few myself.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-68326">
+		<article id="comment-68326" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">YourJuicyjuice</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68326"><time pubdate datetime="2012-03-30T15:55:52+00:00">March 30, 2012 at 3:55 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I HATE ALL THESE UPDATES PUT OLD ROBLOX BACK ON!!!!!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-68322">
+		<article id="comment-68322" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">2ndRound</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68322"><time pubdate datetime="2012-03-30T15:36:29+00:00">March 30, 2012 at 3:36 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I&#8217;d like a well scripted rpg like RangeMeludE&#8217;s, But  better core implementer screen gui&#8217;s controlling the stats and such and free so that users can use all the base scripts out of it.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-68259">
+		<article id="comment-68259" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Atorixy</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68259"><time pubdate datetime="2012-03-30T13:21:37+00:00">March 30, 2012 at 1:21 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I&#8217;d like to see an RPG&#8230; that&#8217;s well scripted and stuff.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-68253">
+		<article id="comment-68253" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">gladoxia</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68253"><time pubdate datetime="2012-03-30T13:12:17+00:00">March 30, 2012 at 1:12 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Gear? Meh.<br />
+A first person shooter? Alright.<br />
+A first person shooter with viewmodel? I&#8217;LL GIVE YOU A MILLION DOLLARS IF YOU MAKE THAT EASY TO IMPLENT!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-68241">
+		<article id="comment-68241" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">St0rmx</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68241"><time pubdate datetime="2012-03-30T12:54:31+00:00">March 30, 2012 at 12:54 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Bravo comrades, bravo!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-68218">
+		<article id="comment-68218" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">dylanbuider</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68218"><time pubdate datetime="2012-03-30T12:16:41+00:00">March 30, 2012 at 12:16 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>The ROBLOX Team should develop a RPG style game, similar to what RangeMeludE and others have built, but way better and better scripted and planned out like this!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-68254">
+		<article id="comment-68254" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Stevejan7</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68254"><time pubdate datetime="2012-03-30T13:12:53+00:00">March 30, 2012 at 1:12 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Nice but Make it so you can see your arms and put First person shooter games in their own category.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-68201">
+		<article id="comment-68201" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">buck10me</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68201"><time pubdate datetime="2012-03-30T11:12:56+00:00">March 30, 2012 at 11:12 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is a little like Counter-Strike don&#8217;t yall think?</p>
+<p>Anyway&#8230;<br />
+EPIC!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-68186">
+		<article id="comment-68186" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Megathunder732</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68186"><time pubdate datetime="2012-03-30T10:26:57+00:00">March 30, 2012 at 10:26 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is wellmade&#8230;HAHHAHAHAHAHA I have seen better. Made by users.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-68289">
+		<article id="comment-68289" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">30ward1234</span> on <a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-2/#comment-68289"><time pubdate datetime="2012-03-30T14:36:09+00:00">March 30, 2012 at 2:36 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Dude, this isn&#8217;t even past version 1.0, it&#8217;s still in beta testing. Cut them some slack.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+		</ol>
+
+				<nav id="comment-nav-below">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/comment-page-1/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+	
+											
+
+</div><!-- #comments -->
+
+				
+			</div><!-- #content -->
+		</div><!-- #primary -->
+		<div id="secondary" class="widget-area" role="complementary">
+			<aside id="search-3" class="widget widget_search"><div class="aside widget_search"><h3 class="widget-title">Search</h3>	<form method="get" id="searchform" action="http://blog.roblox.com/">
+		<label for="s" class="assistive-text">Search</label>
+		<input type="text" class="field" name="s" id="s" placeholder="Search" />
+		<input type="submit" class="submit" name="submit" id="searchsubmit" value="Search" />
+	</form>
+</div></aside><aside id="text-11" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><a href="http://blog.roblox.com/roblox-conference-2012/" > <img src="http://blog.roblox.com/wp-content/uploads/2012/05/rgcLogo_small-170.jpg" alt="RGC 2012 Logo" /></a></div>
+		</div></aside><div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					<aside id="roblox_tweets" class="widget widget_text">
+	<div class="aside widget_text">	<h3 class="widget-title"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/icon-twitter.png"> Twitter</h3>
+			<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" lang="fr"><p>@<a href="https://twitter.com/FPSGuruDotCom">FPSGuruDotCom</a> covers three of the best user-created FPS games in ROBLOX: <a href="http://t.co/4XRxQCxf" title="http://bit.ly/JCbqFp">bit.ly/JCbqFp</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" lang="fr"><p>Exciting news: We've reduced ROBLOX Game Conference 2012 tickets to $10 each! <a href="http://t.co/rjn5hpb2" title="http://ow.ly/b8BA2">ow.ly/b8BA2</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" lang="fr"><p>Max Benedek reviews the fast-paced, vehicle-based ROBLOX shooter, Armored Ship Battle, in this video: <a href="http://t.co/BO2MusQY" title="http://ow.ly/b6Q9a">ow.ly/b6Q9a</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet"><p>Two prolific ROBLOX users comment on their creations and ROBLOX Studio (spoiler: they like it) - <a href="http://t.co/QISAbVrG" title="http://bit.ly/Ms0DgH">bit.ly/Ms0DgH</a> via @<a href="https://twitter.com/mmofallout">mmofallout</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=Shedletsky"><img src="https://si0.twimg.com/profile_images/947945684/184_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=Shedletsky">Shedletsky</a>
+ <blockquote class="twitter-tweet" lang="fr"><p>Going to be wandering around at the Maker Faire this Saturday - <a href="http://t.co/MrAc6UEg" title="http://bit.ly/JWfDkW">bit.ly/JWfDkW</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+</div></aside>
+<aside id="advancedrecentposts-2" class="widget widget_advancedrecentposts"><div class="aside widget_advancedrecentposts"><h3 class="widget-title"><a href="http://blog.roblox.com/blog/">Recent Articles</a></h3><ul class="advanced-recent-posts"><li><span class="date"></span> <a href="http://blog.roblox.com/2012/05/10698/" title="Weekly ROBLOX Roundup: May 27, 2012" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/weekly_roundup.jpg" title="Weekly ROBLOX Roundup: May 27, 2012" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/05/10698/" title="Weekly ROBLOX Roundup: May 27, 2012" >Weekly ROBLOX Roundup: May 27, 2012</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/05/join-roblox-for-a-ro-quake-play-test-today-at-430-pt/" title="Join ROBLOX for a Network Performance Playtest Today at 4:30 PST" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Vs-Quake-Comparison.png" title="Join ROBLOX for a Network Performance Playtest Today at 4:30 PST" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/05/join-roblox-for-a-ro-quake-play-test-today-at-430-pt/" title="Join ROBLOX for a Network Performance Playtest Today at 4:30 PST" >Join ROBLOX for a Network Performance Playtest Today at 4:30 PST</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/05/roblox-game-conference-10/" title="ROBLOX Game Conference: $10" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/05/IMG_0523_thumb.jpg" title="ROBLOX Game Conference: $10" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/05/roblox-game-conference-10/" title="ROBLOX Game Conference: $10" >ROBLOX Game Conference: $10</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/05/roblox-studio-2-0-nearing-beta-testing/" title="ROBLOX Studio 2.0 Nearing Public Beta Testing" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Studio-2.0-1024x392.jpg" title="ROBLOX Studio 2.0 Nearing Public Beta Testing" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/05/roblox-studio-2-0-nearing-beta-testing/" title="ROBLOX Studio 2.0 Nearing Public Beta Testing" >ROBLOX Studio 2.0 Nearing Public Beta Testing</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/05/behind-the-roblox-booth-at-maker-faire-2012/" title="Behind the ROBLOX Booth at Maker Faire 2012" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/05/Roblox-and-Maker-Faire.jpg" title="Behind the ROBLOX Booth at Maker Faire 2012" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/05/behind-the-roblox-booth-at-maker-faire-2012/" title="Behind the ROBLOX Booth at Maker Faire 2012" >Behind the ROBLOX Booth at Maker Faire 2012</a></li></ul></div></aside><aside id="text-5" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><h2> <a href="http://blog.roblox.com/blog-mailing-list-signup-form/" >Sign Up for Blog Updates</a> </h2></div>
+		</div></aside><aside id="categories-3" class="widget widget_categories"><div class="aside widget_categories"><h3 class="widget-title">Categories</h3>		<ul>
+	<li class="cat-item cat-item-28"><a href="http://blog.roblox.com/category/announcements/" title="View all posts filed under Announcements">Announcements</a>
+</li>
+	<li class="cat-item cat-item-2"><a href="http://blog.roblox.com/category/news/tales-from-the-pixel-mines/" title="Discussion of technical issues related to the development of Roblox">Bits and Bytes</a>
+</li>
+	<li class="cat-item cat-item-8"><a href="http://blog.roblox.com/category/news/contests/" title="Announcements, updates, and results of official ROBLOX contests.">Contests</a>
+</li>
+	<li class="cat-item cat-item-5"><a href="http://blog.roblox.com/category/news/deep-alpha/" title="Discussion of features so new they haven&#039;t even made it to alpha status">Deep Alpha</a>
+</li>
+	<li class="cat-item cat-item-3"><a href="http://blog.roblox.com/category/news/design-docs/" title="Discussion relating to Roblox design decisions">Design Docs</a>
+</li>
+	<li class="cat-item cat-item-35"><a href="http://blog.roblox.com/category/education/" title="View all posts filed under Education">Education</a>
+</li>
+	<li class="cat-item cat-item-36"><a href="http://blog.roblox.com/category/gaming/" title="View all posts filed under Gaming">Gaming</a>
+</li>
+	<li class="cat-item cat-item-1"><a href="http://blog.roblox.com/category/news/" title="General Roblox news">News</a>
+</li>
+	<li class="cat-item cat-item-4"><a href="http://blog.roblox.com/category/news/release-notes/" title="Find out what is new in the current release of Roblox">Release Notes</a>
+</li>
+	<li class="cat-item cat-item-6"><a href="http://blog.roblox.com/category/news/reports-from-robloxia/" title="Articles about our players and staff members.">Reports From Robloxia</a>
+</li>
+	<li class="cat-item cat-item-33"><a href="http://blog.roblox.com/category/news/reviews/" title="View all posts filed under Reviews">Reviews</a>
+</li>
+	<li class="cat-item cat-item-34"><a href="http://blog.roblox.com/category/tech/" title="View all posts filed under Tech">Tech</a>
+</li>
+	<li class="cat-item cat-item-14"><a href="http://blog.roblox.com/category/news/tutorials/" title="Videos and articles about how to do almost everything on ROBLOX.">Tutorials</a>
+</li>
+	<li class="cat-item cat-item-21"><a href="http://blog.roblox.com/category/uncategorized/" title="View all posts filed under Uncategorized">Uncategorized</a>
+</li>
+		</ul>
+</div></aside><aside id="linkcat-9" class="widget widget_links"><div class="aside widget_links"><h3 class="widget-title">ROBLOX</h3>
+	<ul class='xoxo blogroll'>
+<li><a href="http://wiki.roblox.com" title="Articles for Lua scripting and building in ROBLOX Studio." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com']);">Building/Scripting Wiki</a></li>
+<li><a href="http://www.facebook.com/roblox" rel="me" title="ROBLOX Facebook Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.facebook.com/roblox']);">Facebook</a></li>
+<li><a href="http://www.roblox.com/Parents.aspx" rel="me" title="The Parent&#8217;s section of the ROBLOX website." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.roblox.com/Parents.aspx']);">Parents</a></li>
+<li><a href="http://wiki.roblox.com/index.php/Change_Log" rel="me" title="A list of changes in each update of ROBLOX." target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com/index.php/Change_Log']);">Product Change Log</a></li>
+<li><a href="http://blog.roblox.com/?feed=rss" rel="me" title="RSS feed of this blog.">RSS Feed</a></li>
+<li><a href="http://www.twitter.com/roblox" rel="me" title="ROBLOX Twitter Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.twitter.com/roblox']);">Twitter</a></li>
+<li><a href="http://community.roblox.com/wallpapers" title="ROBLOX wallpapers for your computer desktop." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://community.roblox.com/wallpapers']);">Wallpapers</a></li>
+<li><a href="http://www.youtube.com/roblox" rel="me" title="ROBLOX YouTube Channel" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.youtube.com/roblox']);">YouTube</a></li>
+
+	</ul>
+</div></aside>
+<aside id="archives-3" class="widget widget_archive"><div class="aside widget_archive"><h3 class="widget-title">Archives</h3>		<select name="archive-dropdown" onchange='document.location.href=this.options[this.selectedIndex].value;'> <option value="">Select Month</option> 	<option value='http://blog.roblox.com/2012/05/'> May 2012 </option>
+	<option value='http://blog.roblox.com/2012/04/'> April 2012 </option>
+	<option value='http://blog.roblox.com/2012/03/'> March 2012 </option>
+	<option value='http://blog.roblox.com/2012/02/'> February 2012 </option>
+	<option value='http://blog.roblox.com/2012/01/'> January 2012 </option>
+	<option value='http://blog.roblox.com/2011/12/'> December 2011 </option>
+	<option value='http://blog.roblox.com/2011/11/'> November 2011 </option>
+	<option value='http://blog.roblox.com/2011/10/'> October 2011 </option>
+	<option value='http://blog.roblox.com/2011/09/'> September 2011 </option>
+	<option value='http://blog.roblox.com/2011/08/'> August 2011 </option>
+	<option value='http://blog.roblox.com/2011/07/'> July 2011 </option>
+	<option value='http://blog.roblox.com/2011/06/'> June 2011 </option>
+	<option value='http://blog.roblox.com/2011/05/'> May 2011 </option>
+	<option value='http://blog.roblox.com/2011/04/'> April 2011 </option>
+	<option value='http://blog.roblox.com/2011/03/'> March 2011 </option>
+	<option value='http://blog.roblox.com/2011/02/'> February 2011 </option>
+	<option value='http://blog.roblox.com/2011/01/'> January 2011 </option>
+	<option value='http://blog.roblox.com/2010/12/'> December 2010 </option>
+	<option value='http://blog.roblox.com/2010/11/'> November 2010 </option>
+	<option value='http://blog.roblox.com/2010/10/'> October 2010 </option>
+	<option value='http://blog.roblox.com/2010/09/'> September 2010 </option>
+	<option value='http://blog.roblox.com/2010/08/'> August 2010 </option>
+	<option value='http://blog.roblox.com/2010/07/'> July 2010 </option>
+	<option value='http://blog.roblox.com/2010/06/'> June 2010 </option>
+	<option value='http://blog.roblox.com/2010/05/'> May 2010 </option>
+	<option value='http://blog.roblox.com/2010/04/'> April 2010 </option>
+	<option value='http://blog.roblox.com/2010/03/'> March 2010 </option>
+	<option value='http://blog.roblox.com/2010/02/'> February 2010 </option>
+	<option value='http://blog.roblox.com/2010/01/'> January 2010 </option>
+	<option value='http://blog.roblox.com/2009/12/'> December 2009 </option>
+	<option value='http://blog.roblox.com/2009/11/'> November 2009 </option>
+	<option value='http://blog.roblox.com/2009/10/'> October 2009 </option>
+	<option value='http://blog.roblox.com/2009/09/'> September 2009 </option>
+	<option value='http://blog.roblox.com/2009/08/'> August 2009 </option>
+	<option value='http://blog.roblox.com/2009/07/'> July 2009 </option>
+	<option value='http://blog.roblox.com/2009/06/'> June 2009 </option>
+	<option value='http://blog.roblox.com/2009/05/'> May 2009 </option>
+	<option value='http://blog.roblox.com/2009/04/'> April 2009 </option>
+	<option value='http://blog.roblox.com/2009/03/'> March 2009 </option>
+	<option value='http://blog.roblox.com/2009/02/'> February 2009 </option>
+	<option value='http://blog.roblox.com/2009/01/'> January 2009 </option>
+	<option value='http://blog.roblox.com/2008/12/'> December 2008 </option>
+	<option value='http://blog.roblox.com/2008/11/'> November 2008 </option>
+	<option value='http://blog.roblox.com/2008/10/'> October 2008 </option>
+	<option value='http://blog.roblox.com/2008/09/'> September 2008 </option>
+	<option value='http://blog.roblox.com/2008/08/'> August 2008 </option>
+	<option value='http://blog.roblox.com/2008/07/'> July 2008 </option>
+	<option value='http://blog.roblox.com/2008/06/'> June 2008 </option>
+	<option value='http://blog.roblox.com/2008/05/'> May 2008 </option>
+	<option value='http://blog.roblox.com/2008/04/'> April 2008 </option>
+	<option value='http://blog.roblox.com/2008/03/'> March 2008 </option>
+	<option value='http://blog.roblox.com/2008/02/'> February 2008 </option>
+	<option value='http://blog.roblox.com/2008/01/'> January 2008 </option>
+	<option value='http://blog.roblox.com/2007/12/'> December 2007 </option>
+	<option value='http://blog.roblox.com/2007/11/'> November 2007 </option>
+	<option value='http://blog.roblox.com/2007/10/'> October 2007 </option>
+	<option value='http://blog.roblox.com/2007/09/'> September 2007 </option>
+	<option value='http://blog.roblox.com/2007/08/'> August 2007 </option>
+	<option value='http://blog.roblox.com/2007/07/'> July 2007 </option>
+	<option value='http://blog.roblox.com/2007/06/'> June 2007 </option>
+	<option value='http://blog.roblox.com/2007/05/'> May 2007 </option>
+	<option value='http://blog.roblox.com/2007/04/'> April 2007 </option>
+	<option value='http://blog.roblox.com/2007/03/'> March 2007 </option>
+	<option value='http://blog.roblox.com/2007/02/'> February 2007 </option>
+	<option value='http://blog.roblox.com/2007/01/'> January 2007 </option>
+	<option value='http://blog.roblox.com/2006/12/'> December 2006 </option>
+ </select>
+</div></aside>		</div><!-- #secondary .widget-area -->
+		<div class="clearBreak"></div>
+	</div><!-- #main -->
+	<div class="clearBreak"></div>
+</div><!-- #page -->
+	<footer id="colophon" role="contentinfo">
+		<div id="bottomFooter">
+			<div class="inner">
+				
+				
+<div id="supplementary" class="two">
+		<div id="first" class="widget-area" role="complementary">
+		<aside id="text-8" class="widget widget_text">			<div class="textwidget"><p class="logo">
+    	<a href="http://roblox.com">
+      	<span style="font-weight:900;">ROBLOX</span>
+        <span style="font-family:Arial, Helvetica, sans-serif">.com</span>
+      </a>
+    </p></div>
+		</aside>	</div><!-- #first .widget-area -->
+	
+		<div id="second" class="widget-area" role="complementary">
+		<aside id="nav_menu-3" class="widget widget_nav_menu"><div class="menu-main-footer-container"><ul id="menu-main-footer" class="menu"><li id="menu-item-6513" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6513"><a href="http://blog.roblox.com" >Blog Home</a></li>
+<li id="menu-item-8138" class="copyright menu-item menu-item-type-custom menu-item-object-custom menu-item-8138"><a href="#">©2012 ROBLOX Corporation</a></li>
+</ul></div></aside>	</div><!-- #second .widget-area -->
+	
+	</div><!-- #supplementary -->	
+				<div id="site-generator">
+										
+				</div>
+			</div>
+		</div>
+	</footer><!-- #colophon -->
+
+
+<!-- Lightbox Plus v2.3 - 2011.08.11 - Message: 0-->
+<script type="text/javascript">
+jQuery(document).ready(function($){
+  $("a[rel*=lightbox]").colorbox({opacity:0.8});
+});
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/lightbox-plus/js/jquery.colorbox-min.js?ver=1.3.17.2'></script>
+<!--stats_footer_test--><script src="http://stats.wordpress.com/e-201222.js" type="text/javascript"></script>
+<script type="text/javascript">
+st_go({blog:'11460318',v:'ext',post:'8511'});
+var load_cmc = function(){linktracker_init(11460318,8511,2);};
+if ( typeof addLoadEvent != 'undefined' ) addLoadEvent(load_cmc);
+else load_cmc();
+</script>
+
+</body>
+</html>

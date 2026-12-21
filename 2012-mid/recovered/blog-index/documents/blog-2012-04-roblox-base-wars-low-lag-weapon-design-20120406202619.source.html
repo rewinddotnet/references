@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html dir="ltr" lang="en-US">
+<!--<![endif]-->
+<head>
+<script charset="utf-8" src="http://widgets.twimg.com/j/2/widget.js"></script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width" />
+<title>ROBLOX Base Wars’ Low-lag Weapon Design | Roblox Blog</title>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style.css" />
+<link rel="pingback" href="http://blog.roblox.com/xmlrpc.php" />
+<!--[if lt IE 9]>
+<script src="http://blog.roblox.com/wp-content/themes/twentyeleven/js/html5.js" type="text/javascript"></script>
+<![endif]-->
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Feed" href="http://blog.roblox.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Comments Feed" href="http://blog.roblox.com/comments/feed/" />
+				
+	<script type="text/javascript">//<![CDATA[
+	// Google Analytics for WordPress by Yoast v4.2.3 | http://yoast.com/wordpress/google-analytics/
+	var _gaq = _gaq || [];
+	_gaq.push(['_setAccount','UA-486632-6']);
+	_gaq.push(['_trackPageview']);
+	(function() {
+		var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+	})();
+	//]]></script>
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; ROBLOX Base Wars’ Low-lag Weapon Design Comments Feed" href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/feed/" />
+<link rel='stylesheet' id='roblox-tweet-picker-css'  href='http://blog.roblox.com/wp-content/plugins/roblox-tweet-picker/style.css?ver=3.3.1' type='text/css' media='all' />
+<link rel='stylesheet' id='lightboxStyle-css'  href='http://blog.roblox.com/wp-content/plugins/lightbox-plus/css/shadowed/colorbox.css?ver=2.0.2' type='text/css' media='screen' />
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/jquery/jquery.js?ver=1.7.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/waypoints.min.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/roblox-global.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/comment-reply.js?ver=20090102'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://blog.roblox.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://blog.roblox.com/wp-includes/wlwmanifest.xml" /> 
+<link rel='prev' title='ROBLOX and 20th Century Fox Partner on Three Stooges Game' href='http://blog.roblox.com/2012/04/roblox-and-20th-century-fox-partner-on-stoogeville-game/' />
+<meta name="generator" content="WordPress 3.3.1" />
+<link rel='shortlink' href='http://wp.me/pM5lQ-2iS' />
+
+<!-- All in One SEO Pack 1.6.13.8 by Michael Torbert of Semper Fi Web Design[491,553] -->
+<meta name="description" content="Luke Weber describes how he achieved ROBLOX Base Wars FPS's fast-paced, first-person shooting using raycasting techniques and a couple crafty scripts." />
+<meta name="keywords" content="roblox, base wars, fps, raycasting, raycast, weber, weapons, scripting,gaming,news" />
+<link rel="canonical" href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/" />
+<!-- /all in one seo pack -->
+<link rel="stylesheet" type="text/css" href="http://blog.roblox.com/wp-content/plugins/picatcha/picatchaWP.css" /><script charset="utf-8" type="text/javascript">var switchTo5x=true;</script><script charset="utf-8" type="text/javascript" src="http://w.sharethis.com/button/buttons.js"></script><script type="text/javascript">stLight.options({publisher:'2f124f11-5f14-44c5-84ad-6c6a11bec982'});var st_type='wordpress3.3.1';</script><style type="text/css">
+body.custom-background { background-color: #fff; }
+</style>
+<meta property="og:title" content="ROBLOX Base Wars’ Low-lag Weapon Design" />
+<meta property="og:image" content="http://blog.roblox.com/wp-content/uploads/2012/04/baseWarsWeapons_ft.jpg" />
+<meta property="fb:app_id" content="138850326224710" />
+<meta property="og:description" content="Last week, ROBLOX introduced version 1.0 of Base Wars FPS. As promised in the post, Luke Weber is spilling the beans on how he achieved its fast-paced, first-person-shooter feel using raycasting techniques and a couple crafty scripts. Low-lag weapons..." />
+<!--[if lte IE 7]>
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style_ie7.css" />
+<![endif]-->
+</head>
+
+<body class="single single-post postid-8858 single-format-standard custom-background singular two-column right-sidebar">
+<header id="branding" role="banner">
+	<div id="header">
+		<div class="inner">
+			<div id="header_logo_big">
+				<a href="http://roblox.com/"><img src="http://blog.roblox.com/wp-content/themes/roblox2012/_images/img-header_big.jpg" /></a>	
+			</div>
+			
+			<div id="menuMain">
+				<nav id="access" role="navigation">
+					<h3 class="assistive-text">Main menu</h3>
+										<div class="skip-link"><a class="assistive-text" href="#content" title="Skip to primary content">Skip to primary content</a></div>
+					<div class="skip-link"><a class="assistive-text" href="#secondary" title="Skip to secondary content">Skip to secondary content</a></div>
+										<div class="menu-utilities-container"><ul id="menu-utilities" class="menu"><li id="menu-item-7056" class="active menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-7056"><a href="http://blog.roblox.com" >Blog</a></li>
+<li id="menu-item-6648" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6648"><a href="http://corp.roblox.com/" >About Us</a></li>
+<li id="menu-item-6649" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6649"><a href="http://corp.roblox.com/leadership" >Leadership</a></li>
+<li id="menu-item-6650" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6650"><a href="http://corp.roblox.com/jobs" >Jobs</a></li>
+<li id="menu-item-6509" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6509"><a href="http://corp.roblox.com/roblox-press" >Press</a></li>
+<li id="menu-item-8783" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8783"><a href="http://corp.roblox.com/contact-us" >Contact</a></li>
+</ul></div>				</nav><!-- #access -->	
+			</div>
+			
+			
+			<div id="header_small">
+				<div class="inner">
+					<div id="header_logo_small">
+						<a href="http://roblox.com/"><img src="http://blog.roblox.com/wp-content/themes/roblox2012/_images/img-header_small.jpg "/></a>
+					</div>					
+				</div>
+			</div>
+			
+			
+			
+		</div>
+	</div>
+</header><!-- #branding -->
+
+<div id="page" class="hfeed">
+	<div id="main">
+		<div id="primary">
+			<div id="content" role="main">
+
+				<div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					
+					<nav id="nav-single">
+						<h3 class="assistive-text">Post navigation</h3>
+						<span class="nav-previous"><a href="http://blog.roblox.com/2012/04/roblox-and-20th-century-fox-partner-on-stoogeville-game/" rel="prev"><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Previous</a></span>
+						<span class="nav-next"></span>
+					</nav><!-- #nav-single -->
+
+					
+<article id="post-8858" class="post-8858 post type-post status-publish format-standard hentry category-gaming category-news">
+	<div class="article">
+		<header class="entry-header">
+			<h1 class="entry-title">ROBLOX Base Wars’ Low-lag Weapon Design</h1>
+	
+						<div class="entry-meta">
+				<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/ahaak/" title="View all posts by Andrew Haak" rel="author">Andrew Haak</a></span></span> - <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/" title="1:00 pm" rel="bookmark"><time class="entry-date" datetime="2012-04-04T13:00:41+00:00" pubdate>April 4, 2012</time></a>			</div><!-- .entry-meta -->
+					</header><!-- .entry-header -->
+	
+		<div class="entry-content">
+			<p><a href="http://blog.roblox.com/wp-content/uploads/2012/04/baseWarsWeapons_ft.jpg"  rel="lightbox[8858]" title="baseWarsWeapons_ft"><img class="alignleft size-full wp-image-8869" title="baseWarsWeapons_ft" src="http://blog.roblox.com/wp-content/uploads/2012/04/baseWarsWeapons_ft.jpg" alt="ROBLOX Base Wars Weapons" width="300" height="297" /></a></p>
+<p>Last week, ROBLOX <a title="How We Built an FPS in ROBLOX" href="http://blog.roblox.com/2012/03/the-development-of-roblox-base-wars/" >introduced</a> version 1.0 of <a href="http://www.roblox.com/ROBLOX-Base-Wars-FPS-place?id=50430"  target="_blank">Base Wars FPS</a>. As promised in the post, Luke Weber is spilling the beans on how he achieved its fast-paced, first-person-shooter feel using raycasting techniques and a couple crafty scripts.</p>
+<p><span id="more-8858"></span></p>
+<h2>Low-lag weapons</h2>
+<p>First-person shooters (FPS) rely on solid, responsive shooting. Before Luke even started constructing the weapons, he decided to take advantage of <a title="Raycasting (ROBLOX Wiki)" href="http://wiki.roblox.com/index.php/Raycasting"  target="_blank">raycasting</a>, which is the use of a function or algorithm to mathematically determine where a ray – or a weapon’s bullet, in Base Wars’ case – hits an object. Raycasting was the obvious choice for several reasons: it’s a quick, efficient and consistent alternative to the old method of firing a projectile, and it allows for instantaneous shooting (a trademark of most FPSs on the market). Better yet, raycasting gave him a foundation of code he could use for other weapons, only having to tweak certain variables to change the effect.</p>
+<p>Since ROBLOX Base Wars was originally a paintball game, Luke considered segmenting the raycast to create the effect of a shot actually flying through the air. This ended up detracting from the game’s FPS feel, so he nixed the idea.</p>
+<h2>Implementation</h2>
+<p>Luke has scripted a lot of weapons for ROBLOX. He has access to his and the community’s pool of resources, meaning the equipped, unequipped, reloading and ammo-holding styles already existed. There wasn’t any obvious code for him to innovate or improve.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2012/04/baseWarsRifle.jpg"  rel="lightbox[8858]" title="baseWarsRifle"><img title="baseWarsRifle" src="http://blog.roblox.com/wp-content/uploads/2012/04/baseWarsRifle.jpg" alt="Base Wars Target Practice" width="600" height="231" /></a></p>
+<p>Instead, he spent time experimenting with Base Wars’ weapons to find out whether they performed best when running on the user’s computer or the ROBLOX server. With everything running on the user’s computer (i.e., <a title="Client-side Scripting (ROBLOX Wiki)" href="http://wiki.roblox.com/index.php/Client-Side_Scripting_and_Server-Side_Scripting"  target="_blank">client-side</a>), the weapons were smooth and exact. However, there were bugs that arose from the delay of information between players and the server. Players could shoot other players around corners, and we even noticed players shooting after they were killed.</p>
+<p>Those are major problems, and two reasons why Luke decided to try running the weapons on the ROBLOX server (i.e., <a title="Server-side Scripting (ROBLOX Wiki)" href="http://wiki.roblox.com/index.php/Client-Side_Scripting_and_Server-Side_Scripting"  target="_blank">server-side</a>) for the next test. That caused problems, too, including the one thing that’ll doom (get it?) any FPS: lag.</p>
+<p>Luke’s solution was to split the duties between the user’s computer and the ROBLOX server for Base Wars 1.0.</p>
+<p style="padding-left: 30px;"><em><em>“I finally decided on running the user interface on the user’s computer, and the raycasting on the game server,” Luke said. “I have a client-side script run everything but the raycast. The client-side script actually tells the server-side script to cast rays when needed.”</em></em></p>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2012/04/baseWarsWeap_code.jpg"  rel="lightbox[8858]" title="baseWarsWeap_code"><img class="alignright" title="baseWarsWeap_code" src="http://blog.roblox.com/wp-content/uploads/2012/04/baseWarsWeap_code.jpg" alt="Base Wars Weapon Code Snippet" width="304" height="376" /></a>Translation?</h2>
+<p>The guns feel silky smooth. There’s a bit of trigger lag, since the server is processing the weapons, but it’s hardly perceivable. This solution makes the matches fair because there aren’t any weapon bugs to exploit, and the gameplay remains quick and responsive.</p>
+<p>Since ROBLOX Base Wars is not copy-locked, advanced users can browse and potentially re-use Luke’s code. He does admit that it’s complicated, so you might only want to <a href="http://www.roblox.com/ROBLOX-Base-Wars-FPS-place?id=50430"  target="_blank">download and enter</a> if you&#8217;re sure your coding skills are up to snuff.</p>
+			<div class='wpfblike' ><fb:like href='http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/' layout='default' show_faces='false' width='400' action='like' colorscheme='light' send='false' /></div>
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='ROBLOX Base Wars’ Low-lag Weapon Design' st_url='http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='ROBLOX Base Wars’ Low-lag Weapon Design @ROBLOX' st_url='http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='ROBLOX Base Wars’ Low-lag Weapon Design' st_url='http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='ROBLOX Base Wars’ Low-lag Weapon Design' st_url='http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/' displayText='share'></span>
+		</div>					</div><!-- .entry-content -->
+	
+		<footer class="entry-meta">
+			Posted in <a href="http://blog.roblox.com/category/gaming/" title="View all posts in Gaming" rel="category tag">Gaming</a>, <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a> by <a href="http://blog.roblox.com/author/ahaak/">Andrew Haak</a>. Bookmark the <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/" title="Permalink to ROBLOX Base Wars’ Low-lag Weapon Design" rel="bookmark">permalink</a>.				
+					</footer><!-- .entry-meta -->
+	</div><!-- .article-8858 -->
+</article><!-- #post-8858 -->
+
+						<div id="comments">
+	
+	
+			<h2 id="comments-title">
+			57 thoughts on &ldquo;<span>ROBLOX Base Wars’ Low-lag Weapon Design</span>&rdquo;		</h2>
+
+		
+		<ol class="commentlist">
+				<li class="comment even thread-even depth-1" id="li-comment-71876">
+		<article id="comment-71876" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Stickmasterluke</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71876"><time pubdate datetime="2012-04-06T09:43:41+00:00">April 6, 2012 at 9:43 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Thank you guys for all thinking this about the raycasting. I find it very efficent and I hope you do to! It only takes a little bit of scripting but if you aren&#8217;t up for the job, then this isn&#8217;t a project for you.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71876#respond' onclick='return addComment.moveForm("comment-71876", "71876", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-71869">
+		<article id="comment-71869" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Intimidationman</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71869"><time pubdate datetime="2012-04-06T09:13:00+00:00">April 6, 2012 at 9:13 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>The epic admins do it again.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71869#respond' onclick='return addComment.moveForm("comment-71869", "71869", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-71814">
+		<article id="comment-71814" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">AwsomeAndrewD</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71814"><time pubdate datetime="2012-04-06T02:13:09+00:00">April 6, 2012 at 2:13 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>If only I could script like that&#8230;</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71814#respond' onclick='return addComment.moveForm("comment-71814", "71814", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-71810">
+		<article id="comment-71810" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">rashiel123</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71810"><time pubdate datetime="2012-04-06T01:38:00+00:00">April 6, 2012 at 1:38 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Thanks to this, now I can learn to minimize my raycast-based weapons for good!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71810#respond' onclick='return addComment.moveForm("comment-71810", "71810", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-71809">
+		<article id="comment-71809" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">R0n0n8</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71809"><time pubdate datetime="2012-04-06T00:42:34+00:00">April 6, 2012 at 12:42 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I WANT IT GIMMEGIMMEGIMMEGIMME GIMME!!!!!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71809#respond' onclick='return addComment.moveForm("comment-71809", "71809", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-71803">
+		<article id="comment-71803" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">yomomma128</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71803"><time pubdate datetime="2012-04-05T22:45:08+00:00">April 5, 2012 at 10:45 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>That Luke Webster is something else! :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71803#respond' onclick='return addComment.moveForm("comment-71803", "71803", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-71837">
+		<article id="comment-71837" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">skylernum1</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71837"><time pubdate datetime="2012-04-06T06:24:30+00:00">April 6, 2012 at 6:24 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Amazing..</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71837#respond' onclick='return addComment.moveForm("comment-71837", "71837", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-71801">
+		<article id="comment-71801" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">DriftRacer14</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71801"><time pubdate datetime="2012-04-05T22:18:57+00:00">April 5, 2012 at 10:18 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>There&#8217;s a part in every brick called a fire. When disabled it&#8217;s just sitting there being a mini lag bomb. When enabled it sets fire to the whole server evntually because of the Spread part and causes 10X MORE lag. Best way to reduce lag in any game? Open every part and delete the fire. Or for you scripters out there you can script it out.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71801#respond' onclick='return addComment.moveForm("comment-71801", "71801", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-71800">
+		<article id="comment-71800" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">powerminer1885</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71800"><time pubdate datetime="2012-04-05T21:35:45+00:00">April 5, 2012 at 9:35 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It seems like What I builta long time ago the most simplest thing I have built</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71800#respond' onclick='return addComment.moveForm("comment-71800", "71800", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-71795">
+		<article id="comment-71795" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Crazyshadowlink24</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71795"><time pubdate datetime="2012-04-05T20:00:24+00:00">April 5, 2012 at 8:00 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Where are those meshes. Must&#8230; RETEXTURE!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71795#respond' onclick='return addComment.moveForm("comment-71795", "71795", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-71791">
+		<article id="comment-71791" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">pingy8881</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71791"><time pubdate datetime="2012-04-05T19:33:45+00:00">April 5, 2012 at 7:33 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Awesome!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71791#respond' onclick='return addComment.moveForm("comment-71791", "71791", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-71779">
+		<article id="comment-71779" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">SanityMan</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71779"><time pubdate datetime="2012-04-05T17:26:32+00:00">April 5, 2012 at 5:26 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Coolio</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71779#respond' onclick='return addComment.moveForm("comment-71779", "71779", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-71719">
+		<article id="comment-71719" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Desingmaster36</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71719"><time pubdate datetime="2012-04-05T13:21:00+00:00">April 5, 2012 at 1:21 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool More Weapon Advantage=More Kills! &gt;:D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71719#respond' onclick='return addComment.moveForm("comment-71719", "71719", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-71754">
+		<article id="comment-71754" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">peaceman2121</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71754"><time pubdate datetime="2012-04-05T15:49:55+00:00">April 5, 2012 at 3:49 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>ME LIKEY &gt;:)</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71754#respond' onclick='return addComment.moveForm("comment-71754", "71754", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-71777">
+		<article id="comment-71777" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">FireThundra</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71777"><time pubdate datetime="2012-04-05T17:20:38+00:00">April 5, 2012 at 5:20 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I am in FEAR and this may be a great place for them to train.</p>
+<p>THIS GAME IS GOING TO BE FLIPPIN&#8217; EPIC!!!!!!!!!!!!!!!!!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71777#respond' onclick='return addComment.moveForm("comment-71777", "71777", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-71717">
+		<article id="comment-71717" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">TheBlockMan55</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71717"><time pubdate datetime="2012-04-05T13:19:56+00:00">April 5, 2012 at 1:19 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Ha, I get it&#8230;. DOOM the game on N64 and I think on some other platforms</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71717#respond' onclick='return addComment.moveForm("comment-71717", "71717", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-71716">
+		<article id="comment-71716" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Kingdestroyah</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71716"><time pubdate datetime="2012-04-05T13:13:42+00:00">April 5, 2012 at 1:13 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Bah. I&#8217;ve seen better.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71716#respond' onclick='return addComment.moveForm("comment-71716", "71716", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-71697">
+		<article id="comment-71697" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Strider97</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71697"><time pubdate datetime="2012-04-05T09:06:02+00:00">April 5, 2012 at 9:06 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>wow, its a good script, thats for sure. and guys dont harp on him for not having it as good, this was one of the prodigys for the fps style or Roblox, id like to see YOU come up with a script like that on your own.<br />
+all in all, very well scripted, besides the lag part, unless i misread, but who cares?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71697#respond' onclick='return addComment.moveForm("comment-71697", "71697", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-71690">
+		<article id="comment-71690" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Imafirinmahlazer95</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71690"><time pubdate datetime="2012-04-05T07:56:33+00:00">April 5, 2012 at 7:56 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>That seems like an incredibly easy scriptyou have on display there. :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71690#respond' onclick='return addComment.moveForm("comment-71690", "71690", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-71684">
+		<article id="comment-71684" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">bballer13sn</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71684"><time pubdate datetime="2012-04-05T05:47:51+00:00">April 5, 2012 at 5:47 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Nice script, stickmaster.  If only I cared to script weapons&#8230;I prefer scripting GUIs.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71684#respond' onclick='return addComment.moveForm("comment-71684", "71684", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-71682">
+		<article id="comment-71682" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">matthewcrackers</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71682"><time pubdate datetime="2012-04-05T05:28:26+00:00">April 5, 2012 at 5:28 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>nice</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71682#respond' onclick='return addComment.moveForm("comment-71682", "71682", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-71681">
+		<article id="comment-71681" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Rukiryo</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71681"><time pubdate datetime="2012-04-05T05:15:21+00:00">April 5, 2012 at 5:15 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>You can simulate a projectile by casting a ray, then set a mesh where the ray went, scale it down based on how long the ray was then use offset to move it, with magnitude for player detection. Easy.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71681#respond' onclick='return addComment.moveForm("comment-71681", "71681", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-71669">
+		<article id="comment-71669" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Anon</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71669"><time pubdate datetime="2012-04-05T04:22:45+00:00">April 5, 2012 at 4:22 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Problem with client-side scripting is it&#8217;s more vulnerable to memory editing, either custom coded or using tools</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71669#respond' onclick='return addComment.moveForm("comment-71669", "71669", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-71666">
+		<article id="comment-71666" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Delta</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71666"><time pubdate datetime="2012-04-05T04:05:22+00:00">April 5, 2012 at 4:05 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71666#respond' onclick='return addComment.moveForm("comment-71666", "71666", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-71660">
+		<article id="comment-71660" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">YelloAllo</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71660"><time pubdate datetime="2012-04-05T03:38:20+00:00">April 5, 2012 at 3:38 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Whoah o.o</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71660#respond' onclick='return addComment.moveForm("comment-71660", "71660", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-71659">
+		<article id="comment-71659" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">whabthesmasher</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71659"><time pubdate datetime="2012-04-05T03:34:38+00:00">April 5, 2012 at 3:34 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Please if there is a roblox update just write it in the news and what it is i dont know what this update did plaese do that</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71659#respond' onclick='return addComment.moveForm("comment-71659", "71659", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-71621">
+		<article id="comment-71621" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ultraninjamaster</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71621"><time pubdate datetime="2012-04-04T23:02:55+00:00">April 4, 2012 at 11:02 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>joing roblox right now</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71621#respond' onclick='return addComment.moveForm("comment-71621", "71621", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-71599">
+		<article id="comment-71599" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">oldgreg</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71599"><time pubdate datetime="2012-04-04T20:31:44+00:00">April 4, 2012 at 8:31 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>ftw!!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71599#respond' onclick='return addComment.moveForm("comment-71599", "71599", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-71597">
+		<article id="comment-71597" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">chairer</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71597"><time pubdate datetime="2012-04-04T20:00:13+00:00">April 4, 2012 at 8:00 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Awesome!<br />
+Well i need some help scripting so ill look at his scripts to help me.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71597#respond' onclick='return addComment.moveForm("comment-71597", "71597", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-71591">
+		<article id="comment-71591" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Dualswordman</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71591"><time pubdate datetime="2012-04-04T19:22:08+00:00">April 4, 2012 at 7:22 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71591#respond' onclick='return addComment.moveForm("comment-71591", "71591", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-71577">
+		<article id="comment-71577" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Epiccrazyspeedy</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71577"><time pubdate datetime="2012-04-04T18:33:51+00:00">April 4, 2012 at 6:33 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>how do you put the quality higher?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71577#respond' onclick='return addComment.moveForm("comment-71577", "71577", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-71572">
+		<article id="comment-71572" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Robloxinator9011</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71572"><time pubdate datetime="2012-04-04T17:58:35+00:00">April 4, 2012 at 5:58 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>SilentSwords has developed this earlier than Roblox.</p>
+<p>WIJ best tech evar!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71572#respond' onclick='return addComment.moveForm("comment-71572", "71572", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-71712">
+		<article id="comment-71712" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Kurath</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71712"><time pubdate datetime="2012-04-05T12:37:31+00:00">April 5, 2012 at 12:37 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>LOLNO</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71712#respond' onclick='return addComment.moveForm("comment-71712", "71712", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-71567">
+		<article id="comment-71567" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">DrAgonmoray</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71567"><time pubdate datetime="2012-04-04T17:39:13+00:00">April 4, 2012 at 5:39 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>If everything but raycasting is client-sided, doesn&#8217;t that mean that a user could- I dare say -modify the code to cheat?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71567#respond' onclick='return addComment.moveForm("comment-71567", "71567", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-71608">
+		<article id="comment-71608" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Marioh10</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71608"><time pubdate datetime="2012-04-04T21:12:45+00:00">April 4, 2012 at 9:12 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It sends from server to the client all the lua code&#8230;  Lawl, how do I know that?  The scripts run on the server&#8230;  Been in test server mode before.  Been there, done that.  :)</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71608#respond' onclick='return addComment.moveForm("comment-71608", "71608", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-71561">
+		<article id="comment-71561" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">CrosbyKirby</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71561"><time pubdate datetime="2012-04-04T17:08:08+00:00">April 4, 2012 at 5:08 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Im gonna try.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71561#respond' onclick='return addComment.moveForm("comment-71561", "71561", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-71557">
+		<article id="comment-71557" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">invinciblebob123</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71557"><time pubdate datetime="2012-04-04T16:56:31+00:00">April 4, 2012 at 4:56 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Dude! So cool!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71557#respond' onclick='return addComment.moveForm("comment-71557", "71557", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-71556">
+		<article id="comment-71556" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Anonymous</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71556"><time pubdate datetime="2012-04-04T16:47:51+00:00">April 4, 2012 at 4:47 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Glad he posted the scripts, I&#8217;v been trying to tweak my guns to make my guns have ray-cast, But couldnt&#8230; Thanks for the help!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71556#respond' onclick='return addComment.moveForm("comment-71556", "71556", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-71657">
+		<article id="comment-71657" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">POLICEBOT</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71657"><time pubdate datetime="2012-04-05T03:09:42+00:00">April 5, 2012 at 3:09 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>..I don&#8217;t understand anything I just read..</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71657#respond' onclick='return addComment.moveForm("comment-71657", "71657", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-71553">
+		<article id="comment-71553" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Regi8401</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71553"><time pubdate datetime="2012-04-04T16:43:05+00:00">April 4, 2012 at 4:43 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I think you guys could&#8217;ve done better and still made it not lag. If users are able to make better gun scripts without any lag problems, you guys can too. On the plus side though, the meshes aren&#8217;t bad.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71553#respond' onclick='return addComment.moveForm("comment-71553", "71553", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-71550">
+		<article id="comment-71550" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Yoshibub</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71550"><time pubdate datetime="2012-04-04T16:39:42+00:00">April 4, 2012 at 4:39 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Wow that looks like pwnage</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71550#respond' onclick='return addComment.moveForm("comment-71550", "71550", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-71548">
+		<article id="comment-71548" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Cold</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71548"><time pubdate datetime="2012-04-04T16:35:48+00:00">April 4, 2012 at 4:35 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Very nice.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71548#respond' onclick='return addComment.moveForm("comment-71548", "71548", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-71543">
+		<article id="comment-71543" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">sonic1234511</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71543"><time pubdate datetime="2012-04-04T16:21:11+00:00">April 4, 2012 at 4:21 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>sweet is look cool</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71543#respond' onclick='return addComment.moveForm("comment-71543", "71543", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-71542">
+		<article id="comment-71542" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">1Riblock1</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71542"><time pubdate datetime="2012-04-04T16:19:59+00:00">April 4, 2012 at 4:19 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Are those MESHES? New MESHES? :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71542#respond' onclick='return addComment.moveForm("comment-71542", "71542", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-71538">
+		<article id="comment-71538" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">robloxredcode</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71538"><time pubdate datetime="2012-04-04T16:06:48+00:00">April 4, 2012 at 4:06 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i hate scripting</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71538#respond' onclick='return addComment.moveForm("comment-71538", "71538", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-71539">
+		<article id="comment-71539" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">robloxredcode</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71539"><time pubdate datetime="2012-04-04T16:07:10+00:00">April 4, 2012 at 4:07 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>its sooooooooooooooooo hard</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71539#respond' onclick='return addComment.moveForm("comment-71539", "71539", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-3" id="li-comment-71560">
+		<article id="comment-71560" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">LightedRoblox</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71560"><time pubdate datetime="2012-04-04T17:05:39+00:00">April 4, 2012 at 5:05 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It&#8217;s sooooooo easy. :3</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-3" id="li-comment-71570">
+		<article id="comment-71570" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">SecretAgentWolf</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71570"><time pubdate datetime="2012-04-04T17:53:22+00:00">April 4, 2012 at 5:53 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Show me how???</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-3" id="li-comment-71582">
+		<article id="comment-71582" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">"-</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71582"><time pubdate datetime="2012-04-04T18:44:14+00:00">April 4, 2012 at 6:44 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>its easy if you copy and paste but that would make it lukes version so theres no point of veiwing it cause its basicly Free Models ._.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-3" id="li-comment-71609">
+		<article id="comment-71609" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Petu12345</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71609"><time pubdate datetime="2012-04-04T21:20:35+00:00">April 4, 2012 at 9:20 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Its sooooo easy :D</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-3" id="li-comment-71616">
+		<article id="comment-71616" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">VideoGameScientist</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71616"><time pubdate datetime="2012-04-04T22:20:23+00:00">April 4, 2012 at 10:20 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>RBLX.Lua is easiest to learn.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-3" id="li-comment-71796">
+		<article id="comment-71796" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">cjcool12345</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71796"><time pubdate datetime="2012-04-05T20:52:59+00:00">April 5, 2012 at 8:52 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It&#8217;s only as hard as you make it</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even depth-2" id="li-comment-71554">
+		<article id="comment-71554" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Stackings</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71554"><time pubdate datetime="2012-04-04T16:44:20+00:00">April 4, 2012 at 4:44 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Then don&#8217;t script -_-</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71554#respond' onclick='return addComment.moveForm("comment-71554", "71554", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-71571">
+		<article id="comment-71571" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Sonicya100</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71571"><time pubdate datetime="2012-04-04T17:55:17+00:00">April 4, 2012 at 5:55 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It&#8217;s soooo Medium-level for me.. :3<br />
+(I taught myself Basics, but need to be taught Advanced but can&#8217;t find a &#8216;teacher&#8217;)</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71571#respond' onclick='return addComment.moveForm("comment-71571", "71571", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-71670">
+		<article id="comment-71670" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Anon</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71670"><time pubdate datetime="2012-04-05T04:23:13+00:00">April 5, 2012 at 4:23 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I hate Lua, but not coding in general :)</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71670#respond' onclick='return addComment.moveForm("comment-71670", "71670", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-71759">
+		<article id="comment-71759" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">MettaurSp</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71759"><time pubdate datetime="2012-04-05T16:23:59+00:00">April 5, 2012 at 4:23 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Scripting is fun :3 Well as long as you know what you are doing.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71759#respond' onclick='return addComment.moveForm("comment-71759", "71759", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-71537">
+		<article id="comment-71537" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Cyber</span> on <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/comment-page-1/#comment-71537"><time pubdate datetime="2012-04-04T16:03:10+00:00">April 4, 2012 at 4:03 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Wow, interesting design.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/roblox-base-wars-low-lag-weapon-design/?replytocom=71537#respond' onclick='return addComment.moveForm("comment-71537", "71537", "respond", "8858")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+		</ol>
+
+		
+	
+											<div id="respond">
+				<h3 id="reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="/2012/04/roblox-base-wars-low-lag-weapon-design/#respond" style="display:none;">Cancel reply</a></small></h3>
+									<form action="http://blog.roblox.com/wp-comments-post.php" method="post" id="commentform">
+																										<p class="comment-form-author"><label for="author">Name</label> <input id="author" name="author" type="text" value="" size="30" /></p>
+
+
+
+												<p class="comment-form-comment"><label for="comment">Comment</label><textarea id="comment" name="comment" cols="45" rows="8" aria-required="true"></textarea></p>						<p class="form-allowed-tags">You may use these <abbr title="HyperText Markup Language">HTML</abbr> tags and attributes:  <code>&lt;a href=&quot;&quot; title=&quot;&quot;&gt; &lt;abbr title=&quot;&quot;&gt; &lt;acronym title=&quot;&quot;&gt; &lt;b&gt; &lt;blockquote cite=&quot;&quot;&gt; &lt;cite&gt; &lt;code&gt; &lt;del datetime=&quot;&quot;&gt; &lt;em&gt; &lt;i&gt; &lt;q cite=&quot;&quot;&gt; &lt;strike&gt; &lt;strong&gt; </code></p>						<p class="form-submit">
+							<input name="submit" type="submit" id="submit" value="Post Comment" />
+							<input type='hidden' name='comment_post_ID' value='8858' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+						</p>
+											</form>
+							</div><!-- #respond -->
+			<script type="text/javascript">
+    jQuery(document).ready(function() {
+        jQuery('#commentform').submit(function() {
+            _gaq.push(
+                ['_setAccount','UA-486632-6'],
+                ['_trackEvent','comment','submit']
+            );
+        });
+    });    
+</script>
+			
+
+</div><!-- #comments -->
+
+				
+			</div><!-- #content -->
+		</div><!-- #primary -->
+		<div id="secondary" class="widget-area" role="complementary">
+			<aside id="search-3" class="widget widget_search"><div class="aside widget_search"><h3 class="widget-title">Search</h3>	<form method="get" id="searchform" action="http://blog.roblox.com/">
+		<label for="s" class="assistive-text">Search</label>
+		<input type="text" class="field" name="s" id="s" placeholder="Search" />
+		<input type="submit" class="submit" name="submit" id="searchsubmit" value="Search" />
+	</form>
+</div></aside><aside id="text-11" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><h2><a href="http://blog.roblox.com/roblox-conference-2012/" >ROBLOX Game Conference 2012</a></h2></div>
+		</div></aside><div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					<aside id="roblox_tweets" class="widget widget_text">
+	<div class="aside widget_text">	<h3 class="widget-title">Twitter</h3>
+			<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/919790633/robloxTwitter_icon_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" lang="fr"><p>ROBLOX Recruiting: We're looking for a Sr. Web Developer.Here is more information: <a href="http://t.co/3crgG6fX" title="http://ow.ly/9UWvL">ow.ly/9UWvL</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=Shedletsky"><img src="https://si0.twimg.com/profile_images/947945684/184_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=Shedletsky">Shedletsky</a>
+ <blockquote class="twitter-tweet" lang="fr"><p>Actually it sounds like the PSP is murdering the Vita too. Does anyone have a game console that is not murdering the Vita?		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=Shedletsky"><img src="https://si0.twimg.com/profile_images/947945684/184_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=Shedletsky">Shedletsky</a>
+ <blockquote class="twitter-tweet"><p>Tracking down missing items through dark corridors of SQL and caffiene		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=DavidBaszucki"><img src="https://si0.twimg.com/profile_images/1751539043/06__1__normal.jpg" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=DavidBaszucki">DavidBaszucki</a>
+ <blockquote class="twitter-tweet" lang="fr"><p><a href="https://twitter.com/search/%2523ROBLOX">#ROBLOX</a> partners with 20th Century Fox to promote @<a href="https://twitter.com/thethreestooges">thethreestooges</a> movie <a href="http://t.co/4PCtbX8g" title="http://blog.roblox.com/2012/04/roblox-and-20th-century-fox-partner-on-stoogeville-game/">blog.roblox.com/2012/04/roblox…</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=TimothyBrownSF"><img src="https://si0.twimg.com/profile_images/1769686099/me_normal.jpg" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=TimothyBrownSF">TimothyBrownSF</a>
+ <blockquote class="twitter-tweet"><p>Game makers: what do you think about being paid Robux to place brand advertisements in your game? Would you do it?		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+</div></aside>
+<aside id="advancedrecentposts-2" class="widget widget_advancedrecentposts"><div class="aside widget_advancedrecentposts"><h3 class="widget-title"><a href="http://blog.roblox.com/blog/">Recent Articles</a></h3><ul class="advanced-recent-posts"><li><span class="date"></span> <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/" title="ROBLOX Base Wars’ Low-lag Weapon Design" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/baseWarsWeapons_ft.jpg" title="ROBLOX Base Wars’ Low-lag Weapon Design" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/" title="ROBLOX Base Wars’ Low-lag Weapon Design" >ROBLOX Base Wars’ Low-lag Weapon Design</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/04/roblox-and-20th-century-fox-partner-on-stoogeville-game/" title="ROBLOX and 20th Century Fox Partner on Three Stooges Game" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/3stooges.png" title="ROBLOX and 20th Century Fox Partner on Three Stooges Game" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/04/roblox-and-20th-century-fox-partner-on-stoogeville-game/" title="ROBLOX and 20th Century Fox Partner on Three Stooges Game" >ROBLOX and 20th Century Fox Partner on Three Stooges Game</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/04/april-1st-site-issue-and-update/" title="Site Issue Resolved" class="recent_thumbnail"><img src="/wp-content/themes/roblox2012/_images/recent_articles_default_thumb.png" title="Site Issue Resolved" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/04/april-1st-site-issue-and-update/" title="Site Issue Resolved" >Site Issue Resolved</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/03/revamping-roblox-icons/" title="Revamping ROBLOX Icons" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/03/IconSlider.png" title="Revamping ROBLOX Icons" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/03/revamping-roblox-icons/" title="Revamping ROBLOX Icons" >Revamping ROBLOX Icons</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/03/new-algorithms-for-the-games-page/" title="New Algorithms for the Games Page" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/03/zombie_shootout-1024x682.png" title="New Algorithms for the Games Page" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/03/new-algorithms-for-the-games-page/" title="New Algorithms for the Games Page" >New Algorithms for the Games Page</a></li></ul></div></aside><aside id="categories-3" class="widget widget_categories"><div class="aside widget_categories"><h3 class="widget-title">Categories</h3>		<ul>
+	<li class="cat-item cat-item-28"><a href="http://blog.roblox.com/category/announcements/" title="View all posts filed under Announcements">Announcements</a>
+</li>
+	<li class="cat-item cat-item-2"><a href="http://blog.roblox.com/category/news/tales-from-the-pixel-mines/" title="Discussion of technical issues related to the development of Roblox">Bits and Bytes</a>
+</li>
+	<li class="cat-item cat-item-8"><a href="http://blog.roblox.com/category/news/contests/" title="Announcements, updates, and results of official ROBLOX contests.">Contests</a>
+</li>
+	<li class="cat-item cat-item-5"><a href="http://blog.roblox.com/category/news/deep-alpha/" title="Discussion of features so new they haven&#039;t even made it to alpha status">Deep Alpha</a>
+</li>
+	<li class="cat-item cat-item-3"><a href="http://blog.roblox.com/category/news/design-docs/" title="Discussion relating to Roblox design decisions">Design Docs</a>
+</li>
+	<li class="cat-item cat-item-35"><a href="http://blog.roblox.com/category/education/" title="View all posts filed under Education">Education</a>
+</li>
+	<li class="cat-item cat-item-36"><a href="http://blog.roblox.com/category/gaming/" title="View all posts filed under Gaming">Gaming</a>
+</li>
+	<li class="cat-item cat-item-1"><a href="http://blog.roblox.com/category/news/" title="General Roblox news">News</a>
+</li>
+	<li class="cat-item cat-item-4"><a href="http://blog.roblox.com/category/news/release-notes/" title="Find out what is new in the current release of Roblox">Release Notes</a>
+</li>
+	<li class="cat-item cat-item-6"><a href="http://blog.roblox.com/category/news/reports-from-robloxia/" title="Articles about our players and staff members.">Reports From Robloxia</a>
+</li>
+	<li class="cat-item cat-item-33"><a href="http://blog.roblox.com/category/news/reviews/" title="View all posts filed under Reviews">Reviews</a>
+</li>
+	<li class="cat-item cat-item-34"><a href="http://blog.roblox.com/category/tech/" title="View all posts filed under Tech">Tech</a>
+</li>
+	<li class="cat-item cat-item-14"><a href="http://blog.roblox.com/category/news/tutorials/" title="Videos and articles about how to do almost everything on ROBLOX.">Tutorials</a>
+</li>
+	<li class="cat-item cat-item-21"><a href="http://blog.roblox.com/category/uncategorized/" title="View all posts filed under Uncategorized">Uncategorized</a>
+</li>
+		</ul>
+</div></aside><aside id="linkcat-9" class="widget widget_links"><div class="aside widget_links"><h3 class="widget-title">ROBLOX</h3>
+	<ul class='xoxo blogroll'>
+<li><a href="http://wiki.roblox.com" title="Articles for Lua scripting and building in ROBLOX Studio." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com']);">Building/Scripting Wiki</a></li>
+<li><a href="http://www.facebook.com/roblox" rel="me" title="ROBLOX Facebook Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.facebook.com/roblox']);">Facebook</a></li>
+<li><a href="http://wiki.roblox.com/index.php/Change_Log" rel="me" title="A list of changes in each update of ROBLOX." target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com/index.php/Change_Log']);">Product Change Log</a></li>
+<li><a href="http://blog.roblox.com/?feed=rss" rel="me" title="RSS feed of this blog.">RSS Feed</a></li>
+<li><a href="http://www.twitter.com/roblox" rel="me" title="ROBLOX Twitter Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.twitter.com/roblox']);">Twitter</a></li>
+<li><a href="http://community.roblox.com/wallpapers" title="ROBLOX wallpapers for your computer desktop." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://community.roblox.com/wallpapers']);">Wallpapers</a></li>
+<li><a href="http://www.youtube.com/roblox" rel="me" title="ROBLOX YouTube Channel" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.youtube.com/roblox']);">YouTube</a></li>
+
+	</ul>
+</div></aside>
+<aside id="archives-3" class="widget widget_archive"><div class="aside widget_archive"><h3 class="widget-title">Archives</h3>		<select name="archive-dropdown" onchange='document.location.href=this.options[this.selectedIndex].value;'> <option value="">Select Month</option> 	<option value='http://blog.roblox.com/2012/04/'> April 2012 </option>
+	<option value='http://blog.roblox.com/2012/03/'> March 2012 </option>
+	<option value='http://blog.roblox.com/2012/02/'> February 2012 </option>
+	<option value='http://blog.roblox.com/2012/01/'> January 2012 </option>
+	<option value='http://blog.roblox.com/2011/12/'> December 2011 </option>
+	<option value='http://blog.roblox.com/2011/11/'> November 2011 </option>
+	<option value='http://blog.roblox.com/2011/10/'> October 2011 </option>
+	<option value='http://blog.roblox.com/2011/09/'> September 2011 </option>
+	<option value='http://blog.roblox.com/2011/08/'> August 2011 </option>
+	<option value='http://blog.roblox.com/2011/07/'> July 2011 </option>
+	<option value='http://blog.roblox.com/2011/06/'> June 2011 </option>
+	<option value='http://blog.roblox.com/2011/05/'> May 2011 </option>
+	<option value='http://blog.roblox.com/2011/04/'> April 2011 </option>
+	<option value='http://blog.roblox.com/2011/03/'> March 2011 </option>
+	<option value='http://blog.roblox.com/2011/02/'> February 2011 </option>
+	<option value='http://blog.roblox.com/2011/01/'> January 2011 </option>
+	<option value='http://blog.roblox.com/2010/12/'> December 2010 </option>
+	<option value='http://blog.roblox.com/2010/11/'> November 2010 </option>
+	<option value='http://blog.roblox.com/2010/10/'> October 2010 </option>
+	<option value='http://blog.roblox.com/2010/09/'> September 2010 </option>
+	<option value='http://blog.roblox.com/2010/08/'> August 2010 </option>
+	<option value='http://blog.roblox.com/2010/07/'> July 2010 </option>
+	<option value='http://blog.roblox.com/2010/06/'> June 2010 </option>
+	<option value='http://blog.roblox.com/2010/05/'> May 2010 </option>
+	<option value='http://blog.roblox.com/2010/04/'> April 2010 </option>
+	<option value='http://blog.roblox.com/2010/03/'> March 2010 </option>
+	<option value='http://blog.roblox.com/2010/02/'> February 2010 </option>
+	<option value='http://blog.roblox.com/2010/01/'> January 2010 </option>
+	<option value='http://blog.roblox.com/2009/12/'> December 2009 </option>
+	<option value='http://blog.roblox.com/2009/11/'> November 2009 </option>
+	<option value='http://blog.roblox.com/2009/10/'> October 2009 </option>
+	<option value='http://blog.roblox.com/2009/09/'> September 2009 </option>
+	<option value='http://blog.roblox.com/2009/08/'> August 2009 </option>
+	<option value='http://blog.roblox.com/2009/07/'> July 2009 </option>
+	<option value='http://blog.roblox.com/2009/06/'> June 2009 </option>
+	<option value='http://blog.roblox.com/2009/05/'> May 2009 </option>
+	<option value='http://blog.roblox.com/2009/04/'> April 2009 </option>
+	<option value='http://blog.roblox.com/2009/03/'> March 2009 </option>
+	<option value='http://blog.roblox.com/2009/02/'> February 2009 </option>
+	<option value='http://blog.roblox.com/2009/01/'> January 2009 </option>
+	<option value='http://blog.roblox.com/2008/12/'> December 2008 </option>
+	<option value='http://blog.roblox.com/2008/11/'> November 2008 </option>
+	<option value='http://blog.roblox.com/2008/10/'> October 2008 </option>
+	<option value='http://blog.roblox.com/2008/09/'> September 2008 </option>
+	<option value='http://blog.roblox.com/2008/08/'> August 2008 </option>
+	<option value='http://blog.roblox.com/2008/07/'> July 2008 </option>
+	<option value='http://blog.roblox.com/2008/06/'> June 2008 </option>
+	<option value='http://blog.roblox.com/2008/05/'> May 2008 </option>
+	<option value='http://blog.roblox.com/2008/04/'> April 2008 </option>
+	<option value='http://blog.roblox.com/2008/03/'> March 2008 </option>
+	<option value='http://blog.roblox.com/2008/02/'> February 2008 </option>
+	<option value='http://blog.roblox.com/2008/01/'> January 2008 </option>
+	<option value='http://blog.roblox.com/2007/12/'> December 2007 </option>
+	<option value='http://blog.roblox.com/2007/11/'> November 2007 </option>
+	<option value='http://blog.roblox.com/2007/10/'> October 2007 </option>
+	<option value='http://blog.roblox.com/2007/09/'> September 2007 </option>
+	<option value='http://blog.roblox.com/2007/08/'> August 2007 </option>
+	<option value='http://blog.roblox.com/2007/07/'> July 2007 </option>
+	<option value='http://blog.roblox.com/2007/06/'> June 2007 </option>
+	<option value='http://blog.roblox.com/2007/05/'> May 2007 </option>
+	<option value='http://blog.roblox.com/2007/04/'> April 2007 </option>
+	<option value='http://blog.roblox.com/2007/03/'> March 2007 </option>
+	<option value='http://blog.roblox.com/2007/02/'> February 2007 </option>
+	<option value='http://blog.roblox.com/2007/01/'> January 2007 </option>
+	<option value='http://blog.roblox.com/2006/12/'> December 2006 </option>
+ </select>
+</div></aside>		</div><!-- #secondary .widget-area -->
+		<div class="clearBreak"></div>
+	</div><!-- #main -->
+	<div class="clearBreak"></div>
+</div><!-- #page -->
+	<footer id="colophon" role="contentinfo">
+		<div id="bottomFooter">
+			<div class="inner">
+				
+				
+<div id="supplementary" class="two">
+		<div id="first" class="widget-area" role="complementary">
+		<aside id="text-8" class="widget widget_text">			<div class="textwidget"><p class="logo">
+    	<a href="http://roblox.com">
+      	<span style="font-weight:900;">ROBLOX</span>
+        <span style="font-family:Arial, Helvetica, sans-serif">.com</span>
+      </a>
+    </p></div>
+		</aside>	</div><!-- #first .widget-area -->
+	
+		<div id="second" class="widget-area" role="complementary">
+		<aside id="nav_menu-3" class="widget widget_nav_menu"><div class="menu-main-footer-container"><ul id="menu-main-footer" class="menu"><li id="menu-item-6513" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6513"><a href="http://blog.roblox.com" >Blog Home</a></li>
+<li id="menu-item-8138" class="copyright menu-item menu-item-type-custom menu-item-object-custom menu-item-8138"><a href="#">©2012 ROBLOX Corporation</a></li>
+</ul></div></aside>	</div><!-- #second .widget-area -->
+	
+	</div><!-- #supplementary -->	
+				<div id="site-generator">
+										
+				</div>
+			</div>
+		</div>
+	</footer><!-- #colophon -->
+
+
+<!-- Lightbox Plus v2.3 - 2011.08.11 - Message: 0-->
+<script type="text/javascript">
+jQuery(document).ready(function($){
+  $("a[rel*=lightbox]").colorbox({opacity:0.8});
+});
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/lightbox-plus/js/jquery.colorbox-min.js?ver=1.3.17.2'></script>
+<!--stats_footer_test--><script src="http://stats.wordpress.com/e-201214.js" type="text/javascript"></script>
+<script type="text/javascript">
+st_go({blog:'11460318',v:'ext',post:'8858'});
+var load_cmc = function(){linktracker_init(11460318,8858,2);};
+if ( typeof addLoadEvent != 'undefined' ) addLoadEvent(load_cmc);
+else load_cmc();
+</script>
+
+</body>
+</html>

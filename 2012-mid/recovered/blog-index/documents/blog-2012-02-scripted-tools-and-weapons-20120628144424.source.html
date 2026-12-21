@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html dir="ltr" lang="en-US">
+<!--<![endif]-->
+<head>
+<script charset="utf-8" src="http://widgets.twimg.com/j/2/widget.js"></script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width" />
+<title>Tech Note: Scripted tools and weapons | Roblox Blog</title>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style.css" />
+<link rel="pingback" href="http://blog.roblox.com/xmlrpc.php" />
+<!--[if lt IE 9]>
+<script src="http://blog.roblox.com/wp-content/themes/twentyeleven/js/html5.js" type="text/javascript"></script>
+<![endif]-->
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Feed" href="http://blog.roblox.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Comments Feed" href="http://blog.roblox.com/comments/feed/" />
+				
+	<script type="text/javascript">//<![CDATA[
+	// Google Analytics for WordPress by Yoast v4.2.3 | http://yoast.com/wordpress/google-analytics/
+	var _gaq = _gaq || [];
+	_gaq.push(['_setAccount','UA-486632-6']);
+	_gaq.push(['_trackPageview']);
+	(function() {
+		var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+	})();
+	//]]></script>
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Tech Note: Scripted tools and weapons Comments Feed" href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/feed/" />
+<link rel='stylesheet' id='roblox-tweet-picker-css'  href='http://blog.roblox.com/wp-content/plugins/roblox-tweet-picker/style.css?ver=3.3.1' type='text/css' media='all' />
+<link rel='stylesheet' id='lightboxStyle-css'  href='http://blog.roblox.com/wp-content/plugins/lightbox-plus/css/shadowed/colorbox.css?ver=2.0.2' type='text/css' media='screen' />
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/jquery/jquery.js?ver=1.7.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/waypoints.min.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/roblox-global.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/comment-reply.js?ver=20090102'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://blog.roblox.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://blog.roblox.com/wp-includes/wlwmanifest.xml" /> 
+<link rel='prev' title='ROBLOX Game Conference 2012 &#8211; save the date' href='http://blog.roblox.com/2012/01/roblox-game-conference-2012-save-the-date/' />
+<link rel='next' title='ROBLOX cards available at F.Y.E. and EB Games' href='http://blog.roblox.com/2012/02/roblox-cards-available-at-f-y-e-and-eb-games/' />
+<meta name="generator" content="WordPress 3.3.1" />
+<link rel='shortlink' href='http://wp.me/pM5lQ-1QJ' />
+
+<!-- All in One SEO Pack 1.6.13.8 by Michael Torbert of Semper Fi Web Design[491,549] -->
+<meta name="description" content="ROBLOX head gear programmer Deepak Chandrasekaran explains the steps that went into creating The Dagger of Shattered Dimensions." />
+<meta name="keywords" content="roblox, lua, programming, virtual good, virtual item, weapon,bits and bytes,tech" />
+<link rel="canonical" href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/" />
+<!-- /all in one seo pack -->
+<script charset="utf-8" type="text/javascript">var switchTo5x=true;</script><script charset="utf-8" type="text/javascript" src="http://w.sharethis.com/button/buttons.js"></script><script type="text/javascript">stLight.options({publisher:'2f124f11-5f14-44c5-84ad-6c6a11bec982'});var st_type='wordpress3.3.1';</script><style type="text/css">
+body.custom-background { background-color: #fff; }
+</style>
+<meta property="og:title" content="Tech Note: Scripted tools and weapons" />
+<meta property="og:image" content="http://blog.roblox.com/wp-content/uploads/2012/02/9c486d28c2a03a041c2188a969349e44.png" />
+<meta property="fb:app_id" content="138850326224710" />
+<meta property="og:description" content="Our head gear programmer Deepak Chandrasekaran explains the steps that went into creating The Dagger of Shattered Dimensions. The ROBLOX creative team meets regularly to plan new items for publication in the Catalog. Recently they were inspired to..." />
+<!--[if lte IE 7]>
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style_ie7.css" />
+<![endif]-->
+</head>
+
+<!-- Makes the nav bar fixed when it reaches the top of the page -->
+<script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js'></script>
+<script type='text/javascript'>
+$(window).load(function(){
+    $(window).scroll(function(){
+        if($(window).scrollTop()>44){
+            $('#top_nav').css('position', 'fixed');
+            $('#top_nav').css('top', 0);
+        } else {
+            $('#top_nav').css('position', 'absolute');
+            $('#top_nav').css('top', 45);
+        }
+    });
+});
+</script>
+
+<!-- Hides thick header if javascript is disabled -->
+<noscript>
+  <style>
+  #header, .header_content {background:none;height:31px;}
+  #top_nav {position:fixed !important;top:0px;}
+  .big_logo {display:none;}
+  </style>
+</noscript>
+
+<body class="single single-post postid-7113 single-format-standard custom-background singular two-column right-sidebar">
+<header id="branding" role="banner">
+
+<div id="header">
+  <div class="header_content">
+    <a href="http://www.roblox.com" class="big_logo"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-big.png"/></a>
+    <div id="top_nav">
+      <div class="top_nav-content">
+        <a href="http://roblox.com/" style="float:left"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-small.png"/></a>
+    	<div id="menuMain">
+	  <nav id="access" role="navigation">
+	    <h3 class="assistive-text">Main menu</h3>
+	    	    <div class="skip-link"><a class="assistive-text" href="#content" title="Skip to primary content">Skip to primary content</a></div>
+	    <div class="skip-link"><a class="assistive-text" href="#secondary" title="Skip to secondary content">Skip to secondary content</a></div>
+	    	    <div class="menu-utilities-container"><ul id="menu-utilities" class="menu"><li id="menu-item-7056" class="active menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-7056"><a href="http://blog.roblox.com" >Blog</a></li>
+<li id="menu-item-6648" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6648"><a href="http://corp.roblox.com/" >About Us</a></li>
+<li id="menu-item-6649" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6649"><a href="http://corp.roblox.com/leadership" >Leadership</a></li>
+<li id="menu-item-6650" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6650"><a href="http://corp.roblox.com/jobs" >Jobs</a></li>
+<li id="menu-item-6509" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6509"><a href="http://corp.roblox.com/roblox-press" >Press</a></li>
+<li id="menu-item-8783" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8783"><a href="http://corp.roblox.com/contact-us" >Contact</a></li>
+</ul></div>	  </nav><!-- #access -->	
+	</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</header><!-- #branding -->
+
+<div id="page" class="hfeed">
+	<div id="main">
+		<div id="primary">
+			<div id="content" role="main">
+
+				<div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					
+					<nav id="nav-single">
+						<h3 class="assistive-text">Post navigation</h3>
+						<span class="nav-previous"><a href="http://blog.roblox.com/2012/01/roblox-game-conference-2012-save-the-date/" rel="prev"><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Previous</a></span>
+						<span class="nav-next"><a href="http://blog.roblox.com/2012/02/roblox-cards-available-at-f-y-e-and-eb-games/" rel="next">Next <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a></span>
+					</nav><!-- #nav-single -->
+
+					
+<article id="post-7113" class="post-7113 post type-post status-publish format-standard hentry category-tales-from-the-pixel-mines category-tech">
+	<div class="article">
+		<header class="entry-header">
+			<h1 class="entry-title">Tech Note: Scripted tools and weapons</h1>
+	
+						<div class="entry-meta">
+				<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/reesemcblox/" title="View all posts by Becky Lee Herndon" rel="author">Becky Lee Herndon</a></span></span> - <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/" title="6:15 pm" rel="bookmark"><time class="entry-date" datetime="2012-02-07T18:15:24+00:00" pubdate>February 7, 2012</time></a>			</div><!-- .entry-meta -->
+					</header><!-- .entry-header -->
+	
+		<div class="entry-content">
+			<p><em><a href="http://blog.roblox.com/wp-content/uploads/2012/02/9c486d28c2a03a041c2188a969349e44.png"  rel="lightbox[7113]" title="Dagger of Shattered Dimensions"><img class="wp-image-7117 alignleft" title="Dagger of Shattered Dimensions" src="http://blog.roblox.com/wp-content/uploads/2012/02/9c486d28c2a03a041c2188a969349e44-300x300.png" alt="Dagger of Shattered Dimensions" width="180" height="180" /></a><em>Our head gear programmer <a href="http://blog.roblox.com/author/sorcus/" >Deepak Chandrasekaran </a>explains the steps that went into creating </em><a href="http://www.roblox.com/Dagger-of-Shattered-Dimensions-item?id=71037101" >The Dagger of Shattered Dimensions</a>.</em></p>
+<p>The ROBLOX creative team meets regularly to plan new items for publication in the <a href="http://www.roblox.com/Catalog.aspx" >Catalog</a>. Recently they were inspired to create an Arabian Nights collection which included a <a href="http://www.roblox.com/Flying-Magic-Carpet-item?id=71037028" >Flying Magic Carpet</a>, <a href="http://www.roblox.com/Arabian-Knight-Scimitar-item?id=71037076" >Arabian Knight Scimitar</a>, <a href="http://www.roblox.com/Magic-Lamp-item?id=71037056" >Magic Lamp</a>, <a href="http://www.roblox.com/Desert-King-item?id=68352656" >Desert King</a> hat, and the technically advanced <a href="http://www.roblox.com/Dagger-of-Shattered-Dimensions-item?id=71037101" >Dagger of Shattered Dimensions</a>. Once ideas have been selected, our team of 3D artists creates the item and hat models using Maya, Blender and 3DS Max.  The models are then delivered to the gear programmers.</p>
+<p><span id="more-7113"></span>Required specs for the Dagger include:</p>
+<ul>
+<li>Red flames along the blade</li>
+<li>Maintain an advantage in melee versus larger weapons</li>
+<li>Freeze all the players and NPCs around the wielder for 2-3 seconds</li>
+</ul>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2012/02/BlogScreenShotJan27th.jpg"  rel="lightbox[7113]" title="Dagger Freeze Effect"><img class="aligncenter  wp-image-7128" title="Dagger Freeze Effect" src="http://blog.roblox.com/wp-content/uploads/2012/02/BlogScreenShotJan27th-300x119.jpg" alt="Dagger Freeze Effect" width="300" height="119" /></a>Gear items are programmed using ROBLOX Studio, the same 3D place building and model scripting tool that our players use to develop their games. Gear is coded in the Lua scripting language. The first step in scripting the sword was to add red particle fire along the blade by inserting a Fire object to the model. It&#8217;s a bit trickier than it sounds due to the model&#8217;s directional facing, but Deepak developed a custom solution.</p>
+<p>A dagger is a fast and light weapon, but the range is very short. Unlike longer weapons, such as swords and pole-arms, a dagger wielder will be struck before they can close in on their opponent. To give the Dagger of Shattered Dimensions combat advantage, Deepak programmed in a special ability. By double-clicking, the wielder is able to rapidly lunge at their opponent and get in a hit. Wielding the dagger also grants a run speed boost.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2012/02/DaggerOfShatteredDimensionsCodeSample.png"  rel="lightbox[7113]" title="Dagger Of Shattered Dimensions Code Sample"><img class="aligncenter size-medium wp-image-7129" title="Dagger Of Shattered Dimensions Code Sample" src="http://blog.roblox.com/wp-content/uploads/2012/02/DaggerOfShatteredDimensionsCodeSample-300x186.png" alt="Dagger Of Shattered Dimensions Code Sample" width="300" height="186" /></a></p>
+<p>The key requirement of the Dagger of Shattered Dimensions is that it must freeze the players and NPCs around the wielder. By pressing &#8220;Q&#8221; the wielder is able to generate a ring of effect that stops all others in their tracks. This gear item required intense client-server communication, because the affected players must experience the exact same thing at the same time. A frozen player should not be able to move, strike with a weapon or bring out a new weapon. Freezing the players and NPCs was the most technically demanding part of coding the Dagger.</p>
+<p>Testing gear items is an integral part of development. Deepak tests during the whole creation process. First items are tested in Studio using Test &gt; Play Solo. If the item seems to be working there he tries it out using Test &gt; Start Player and Start Server. The ultimate test of a gear item is to take it onto one of the test servers and see how it performs in its final destination. The finishing touches were sound and visual effects. Once those were complete, the Dagger was ready to be added to the <a href="http://www.roblox.com/Catalog.aspx" >Catalog</a>.</p>
+<p>Here is a recap of last week&#8217;s gear items:</p>
+<ul class="imageList">
+<li><a href="http://www.roblox.com/Steelshanks-Armament-item?id=71597048" ><img class="alignnone  wp-image-7137" title="Steelshank Armament" src="http://blog.roblox.com/wp-content/uploads/2012/02/PirateFlintlockCutlass.png" alt="Steelshank Armament" width="134" height="110" /></a><a href="http://www.roblox.com/Steelshanks-Armament-item?id=71597048">Steelshanks Armament<br />
+</a>Melee Weapon, Ranged Weapon. This a rare duo weapon ensemble is good for close and long range battles. Pressing &#8220;Q&#8221; fires the Flinkock while while clicking will swing the poisoned sword. The Limited Unique run of only 500 is definitely one to watch given its versatility.</li>
+<li><a href="http://www.roblox.com/The-Seas-Revenge-item?id=71597027"><img class="alignnone" title="The Sea's Revenge" src="http://t4ak.roblox.com/647694e7e3bf048ed91e45bcc1ab998d" alt="The Sea's Revenge" width="110" height="110" />The Sea&#8217;s Revenge<br />
+</a>Ranged Weapon. This potion creates a large ghostly pirate ship that rushes towards the enemy and hits them for a lot of damage. The ghost-ship animation is impressive in how the ship breaks apart when it hits.</li>
+<li><a href="http://www.roblox.com/Creepy-Zombie-Monkey-item?id=71597072"><img class="alignnone" title="Creepy Zombie Monkey" src="http://t1ak.roblox.com/84971cdec64a4cd1777de7cd10d2bc05" alt="Creepy Zombie Monkey" width="110" height="110" />Creepy Zombie Monkey<br />
+</a>Ranged Weapon, Power Up. Target an enemy and the monkey will leap to attack them, then it leaps back. It does damage and also heals its owner. 1250 of this Limited Unique item were sold, and it&#8217;s currently re-selling for about 140R$ over original price.</li>
+<li><a href="http://www.roblox.com/Captain-Steelshanks-Recruiting-Staff-item?id=71597060"><img class="alignnone" title="Captain Steelshanks Recruiting Staff" src="http://t4ak.roblox.com/3163a5d6824604ab3f6c212e3def0de4" alt="Captain Steelshanks Recruiting Staff" width="110" height="110" />Captain Steelshanks Recruiting Staff<br />
+</a>Social Item, Power Up. The bearer of this staff is able to force other players to look like pirates, one body part at a time. Movement speed is also increased after each hit on an opponent.</li>
+<li><a href="http://www.roblox.com/Hammer-of-Eternal-Frost-item?id=71422327" ><img class="alignnone" title="Hammer of Eternal Frost" src="http://t4ak.roblox.com/3556afbb4d70f48a584f187e370cf080" alt="Hammer of Eternal Frost" width="110" height="110" /></a><a href="http://www.roblox.com/Hammer-of-Eternal-Frost-item?id=71422327" >Hammer of Eternal Frost</a><a href="http://www.roblox.com/Hammer-of-Eternal-Frost-item?id=71422327"><br />
+</a>The Hammer has a giant swing arc in the front, hitting several enemies at once, stunning them and slowing their movement. You can also throw it to hit enemies at range. It comes back to your pack after a brief wait. This item is only available by redeeming a <a href="https://www.roblox.com/Gamecard/" >ROBLOX Gamecard</a> from Walmart in the month of February.</li>
+</ul>
+			<div class='wpfblike' ><fb:like href='http://blog.roblox.com/2012/02/scripted-tools-and-weapons/' layout='default' show_faces='false' width='400' action='like' colorscheme='light' send='false' /></div>
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='Tech Note: Scripted tools and weapons' st_url='http://blog.roblox.com/2012/02/scripted-tools-and-weapons/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='Tech Note: Scripted tools and weapons @ROBLOX' st_url='http://blog.roblox.com/2012/02/scripted-tools-and-weapons/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='Tech Note: Scripted tools and weapons' st_url='http://blog.roblox.com/2012/02/scripted-tools-and-weapons/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='Tech Note: Scripted tools and weapons' st_url='http://blog.roblox.com/2012/02/scripted-tools-and-weapons/' displayText='share'></span>
+		</div>					</div><!-- .entry-content -->
+	
+		<footer class="entry-meta">
+			Posted in <a href="http://blog.roblox.com/category/news/tales-from-the-pixel-mines/" title="View all posts in Bits and Bytes" rel="category tag">Bits and Bytes</a>, <a href="http://blog.roblox.com/category/tech/" title="View all posts in Tech" rel="category tag">Tech</a> by <a href="http://blog.roblox.com/author/reesemcblox/">Becky Lee Herndon</a>. Bookmark the <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/" title="Permalink to Tech Note: Scripted tools and weapons" rel="bookmark">permalink</a>.				
+						<div id="author-info">
+				<div id="author-avatar">
+					<img alt='' src='http://1.gravatar.com/avatar/9cf6fe480042436dada45f1e4b82a0d7?s=68&amp;d=http%3A%2F%2Fblog.roblox.com%2Fwp-includes%2Fimages%2Fblank.gif&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' />				</div><!-- #author-avatar -->
+				<div id="author-description">
+					<h2>About Becky Lee Herndon</h2>
+					ROBLOX Community Manager. <a href="http://twitter.com/#!/BeckyLeeH_RBLX">@BeckyLeeH_RBLX on Twitter</a>					<div id="author-link">
+						<a href="http://blog.roblox.com/author/reesemcblox/" rel="author">
+							View all posts by Becky Lee Herndon <span class="meta-nav">&rarr;</span>						</a>
+					</div><!-- #author-link	-->
+				</div><!-- #author-description -->
+			</div><!-- #entry-author-info -->
+					</footer><!-- .entry-meta -->
+	</div><!-- .article-7113 -->
+</article><!-- #post-7113 -->
+
+						<div id="comments">
+	
+	
+			<h2 id="comments-title">
+			24 thoughts on &ldquo;<span>Tech Note: Scripted tools and weapons</span>&rdquo;		</h2>
+
+		
+		<ol class="commentlist">
+				<li class="comment even thread-even depth-1" id="li-comment-62375">
+		<article id="comment-62375" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Rukiryo</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-62375"><time pubdate datetime="2012-03-07T18:07:37+00:00">March 7, 2012 at 6:07 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I don&#8217;t see why this needed a blog post :/ I want to hear about what they&#8217;re adding. This is simple Lua scripting. The guy in charge of the gear scripting, has a fairly easy job. Make an animation, script an easy to script weapon. I respect the 3D modellers. That stuff is somewhat difficult.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-62038">
+		<article id="comment-62038" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/8252294bbe954cd2f3498e3805b92d12?s=68&amp;d=http%3A%2F%2Fblog.roblox.com%2Fwp-includes%2Fimages%2Fblank.gif&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' /><span class="fn"><a href="http://rosaundlimone.de/2012/02/05/linchens-kleiderschrank-wir-lieben-oilily/" onclick="javascript:_gaq.push(['_trackEvent','outbound-commentauthor','http://rosaundlimone.de']);"  rel='external nofollow' class='url'>Jeanelle</a></span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-62038"><time pubdate datetime="2012-03-03T20:16:42+00:00">March 3, 2012 at 8:16 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Book marked, I love your blog! :)</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-60841">
+		<article id="comment-60841" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/802ed84742efe2faff6f865ba8fb2421?s=68&amp;d=http%3A%2F%2Fblog.roblox.com%2Fwp-includes%2Fimages%2Fblank.gif&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' /><span class="fn"><a href="http://wunderwicks.com/gardening/locating-the-best-plants-for-your-backyard-garden" onclick="javascript:_gaq.push(['_trackEvent','outbound-commentauthor','http://wunderwicks.com']);"  rel='external nofollow' class='url'>Arron</a></span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-60841"><time pubdate datetime="2012-02-19T05:47:15+00:00">February 19, 2012 at 5:47 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Hi and thanks for spending some time to explain the terminlogy towards the newbies!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-60599">
+		<article id="comment-60599" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://1.gravatar.com/avatar/3412f3887044c795e6d4cc0efdb6e9df?s=68&amp;d=http%3A%2F%2Fblog.roblox.com%2Fwp-includes%2Fimages%2Fblank.gif&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' /><span class="fn"><a href="http://atlantadjpartyentertainment.com/2012/01/can-be-a-whole-residential-home-water-filtering-purifier-required/" onclick="javascript:_gaq.push(['_trackEvent','outbound-commentauthor','http://atlantadjpartyentertainment.com']);"  rel='external nofollow' class='url'>Sadye</a></span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-60599"><time pubdate datetime="2012-02-17T04:29:39+00:00">February 17, 2012 at 4:29 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Large lover of the blog, quite a few your articles or blog posts have seriously helped me out. Looking towards improvements!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-60185">
+		<article id="comment-60185" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Ryan</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-60185"><time pubdate datetime="2012-02-12T17:40:35+00:00">February 12, 2012 at 5:40 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is some pretty nice scripting. I&#8217;m working on a random dungeon generator in roblox</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-60159">
+		<article id="comment-60159" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://1.gravatar.com/avatar/b25e29905b7122c379ed667abd76eb79?s=68&amp;d=http%3A%2F%2Fblog.roblox.com%2Fwp-includes%2Fimages%2Fblank.gif&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' /><span class="fn"><a href="http://roblox.com"   rel='external nofollow' class='url'>AnthonyJF</a></span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-60159"><time pubdate datetime="2012-02-12T07:14:01+00:00">February 12, 2012 at 7:14 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Nice, I also script too. I spend my time (when I have) re-scripting gears in the catalog. Right now I&#8217;m re-scripting the clasic rocket to turn it into a dimensional rocket.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-59979">
+		<article id="comment-59979" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">evilmaker89</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59979"><time pubdate datetime="2012-02-09T18:14:50+00:00">February 9, 2012 at 6:14 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>K9, Congress finally gave in, and stopped the bill short.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-59959">
+		<article id="comment-59959" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">k9lego</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59959"><time pubdate datetime="2012-02-09T11:41:03+00:00">February 9, 2012 at 11:41 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Does anyone know what happened to SOPA? If it was stopped or what?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-59980">
+		<article id="comment-59980" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">scienceboy0</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59980"><time pubdate datetime="2012-02-09T18:21:57+00:00">February 9, 2012 at 6:21 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Hey, wasn&#8217;t K9 that robot dog from Doctor Who?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-59872">
+		<article id="comment-59872" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Anonymous</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59872"><time pubdate datetime="2012-02-08T15:37:34+00:00">February 8, 2012 at 3:37 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I understood this completly!Thats epic! I usally don&#8217;t get scripting becuase my scripting never works&#8230;</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-59858">
+		<article id="comment-59858" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">John</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59858"><time pubdate datetime="2012-02-08T14:35:05+00:00">February 8, 2012 at 2:35 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I approve of this weapon!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-59813">
+		<article id="comment-59813" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">timothyrulze</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59813"><time pubdate datetime="2012-02-08T07:53:54+00:00">February 8, 2012 at 7:53 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Awesome! I understood how the script works completely because I script too!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-59807">
+		<article id="comment-59807" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">AlexS08</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59807"><time pubdate datetime="2012-02-08T06:36:35+00:00">February 8, 2012 at 6:36 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool tools!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-59803">
+		<article id="comment-59803" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Curent</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59803"><time pubdate datetime="2012-02-08T05:54:31+00:00">February 8, 2012 at 5:54 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Dude that really rules on &#8220;Eternal Frost&#8221;!:)</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-59801">
+		<article id="comment-59801" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Dom2d2</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59801"><time pubdate datetime="2012-02-08T05:42:39+00:00">February 8, 2012 at 5:42 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I use blender but my models don&#8217;t look as good as most gear :/       Friend Me</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-59791">
+		<article id="comment-59791" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">iHtc</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59791"><time pubdate datetime="2012-02-08T04:10:31+00:00">February 8, 2012 at 4:10 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool.<br />
+BUT WHERE HAS THE TECH BLOG GONE?!?!?! &#8211; My Fansite users are going bonkers!!!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment byuser comment-author-reesemcblox bypostauthor even depth-2" id="li-comment-59817">
+		<article id="comment-59817" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://1.gravatar.com/avatar/9cf6fe480042436dada45f1e4b82a0d7?s=39&amp;d=http%3A%2F%2Fblog.roblox.com%2Fwp-includes%2Fimages%2Fblank.gif&amp;r=G' class='avatar avatar-39 photo' height='39' width='39' /><span class="fn"><a href="http://www.roblox.com"   rel='external nofollow' class='url'>Becky Lee Herndon</a></span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59817"><time pubdate datetime="2012-02-08T08:53:03+00:00">February 8, 2012 at 8:53 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>The tech blog and community blog were merged into one &#8211; Blog. All the articles are here.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-59789">
+		<article id="comment-59789" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">TheEpicGum</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59789"><time pubdate datetime="2012-02-08T03:28:02+00:00">February 8, 2012 at 3:28 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>THIS IS AWESOME! I can&#8217;t wait to use these against my friends.. If I get it.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-59758">
+		<article id="comment-59758" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">crazyman32</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59758"><time pubdate datetime="2012-02-07T19:26:18+00:00">February 7, 2012 at 7:26 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Pretty cool!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-59757">
+		<article id="comment-59757" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">@DragetherV</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59757"><time pubdate datetime="2012-02-07T19:25:46+00:00">February 7, 2012 at 7:25 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I think it is a good creation.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-59756">
+		<article id="comment-59756" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Crush47</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59756"><time pubdate datetime="2012-02-07T19:21:50+00:00">February 7, 2012 at 7:21 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I think that the dagger mesh looks great!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-59753">
+		<article id="comment-59753" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">AustinRayBurn</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59753"><time pubdate datetime="2012-02-07T18:59:33+00:00">February 7, 2012 at 6:59 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>EPIC!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-59748">
+		<article id="comment-59748" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">coolbakugan2244</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59748"><time pubdate datetime="2012-02-07T18:45:19+00:00">February 7, 2012 at 6:45 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>And cool. Now I know how you guys make gear.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-59810">
+		<article id="comment-59810" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Spyest</span> on <a href="http://blog.roblox.com/2012/02/scripted-tools-and-weapons/comment-page-1/#comment-59810"><time pubdate datetime="2012-02-08T06:55:58+00:00">February 8, 2012 at 6:55 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>they make gear and hats by software. if you notice, the artical says what software they used. Maya, 3DS Max, and Blender. I have Blender and it is very easy to master.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+		</ol>
+
+		
+	
+											
+
+</div><!-- #comments -->
+
+				
+			</div><!-- #content -->
+		</div><!-- #primary -->
+		<div id="secondary" class="widget-area" role="complementary">
+			<aside id="search-3" class="widget widget_search"><div class="aside widget_search"><h3 class="widget-title">Search</h3>	<form method="get" id="searchform" action="http://blog.roblox.com/">
+		<label for="s" class="assistive-text">Search</label>
+		<input type="text" class="field" name="s" id="s" placeholder="Search" />
+		<input type="submit" class="submit" name="submit" id="searchsubmit" value="Search" />
+	</form>
+</div></aside><aside id="text-11" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><a href="http://blog.roblox.com/roblox-conference-2012/" > <img src="http://blog.roblox.com/wp-content/uploads/2012/05/sidebar.png" alt="RGC 2012" /></a></div>
+		</div></aside><div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					<aside id="roblox_tweets" class="widget widget_text">
+	<div class="aside widget_text">	<h3 class="widget-title"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/icon-twitter.png"> Twitter</h3>
+			<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" lang="fr"><p>Video review of Sharks and Minnows, a ROBLOX rendition of the classic pool game, by BCGames: <a href="http://t.co/SCPhYAA5" title="http://ow.ly/bH2H7">ow.ly/bH2H7</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" lang="fr"><p>"Roblox is part computer science, part game design, part multiplayer-game, and part lemonade stand." <a href="http://t.co/nUGITknh" title="http://ow.ly/bAa5q">ow.ly/bAa5q</a> via @<a href="https://twitter.com/massively">massively</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=DavidBaszucki"><img src="https://si0.twimg.com/profile_images/1751539043/06__1__normal.jpg" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=DavidBaszucki">DavidBaszucki</a>
+ <blockquote class="twitter-tweet" lang="fr"><p>Comscore May - more minutes spent on <a href="https://twitter.com/search/%2523ROBLOX">#ROBLOX</a>.com than LinkedIn		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet"><p>RT @<a href="https://twitter.com/mmofallout">mmofallout</a>: MMO Fallout is rebooting @<a href="https://twitter.com/ROBLOX">ROBLOX</a> galleries. Head over to <a href="http://t.co/i5Un1HFW" title="http://mmofallout.com/events">mmofallout.com/events</a> to submit your favorite creations.		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" lang="fr"><p>Already a lot of great water content. RT @<a href="https://twitter.com/um3k_">um3k_</a>: @<a href="https://twitter.com/ROBLOX">ROBLOX</a> BattleBoats! <a href="http://t.co/4UrfCCpf" title="http://www.roblox.com/BattleBoats-place?id=465645">roblox.com/BattleBoats-pl…</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+</div></aside>
+<aside id="advancedrecentposts-2" class="widget widget_advancedrecentposts"><div class="aside widget_advancedrecentposts"><h3 class="widget-title"><a href="http://blog.roblox.com/blog/">Recent Articles</a></h3><ul class="advanced-recent-posts"><li><span class="date"></span> <a href="http://blog.roblox.com/2012/06/buy-tickets-online-and-avoid-the-lines-at-rgc-2012/" title="Buy Tickets Online and Avoid the Lines at RGC 2012" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/06/ROBLOX-Game-Conference.jpg" title="Buy Tickets Online and Avoid the Lines at RGC 2012" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/06/buy-tickets-online-and-avoid-the-lines-at-rgc-2012/" title="Buy Tickets Online and Avoid the Lines at RGC 2012" >Buy Tickets Online and Avoid the Lines at RGC 2012</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/06/speeding-roblox-com-with-message-queuing/" title="Speeding ROBLOX.com with Message Queuing" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/06/ROBLOX-Catalog-Screenshot-809x1024.png" title="Speeding ROBLOX.com with Message Queuing" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/06/speeding-roblox-com-with-message-queuing/" title="Speeding ROBLOX.com with Message Queuing" >Speeding ROBLOX.com with Message Queuing</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/06/weekly-roblox-roundup-june-17-201/" title="Weekly ROBLOX Roundup: June 17, 2012" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/weekly_roundup.jpg" title="Weekly ROBLOX Roundup: June 17, 2012" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/06/weekly-roblox-roundup-june-17-201/" title="Weekly ROBLOX Roundup: June 17, 2012" >Weekly ROBLOX Roundup: June 17, 2012</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/06/preview-robloxs-new-prototype-character-bodies/" title="Preview ROBLOX's New Prototype Character Bodies" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/06/Character-Prototype-Screenshot.jpg" title="Preview ROBLOX's New Prototype Character Bodies" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/06/preview-robloxs-new-prototype-character-bodies/" title="Preview ROBLOX's New Prototype Character Bodies" >Preview ROBLOX's New Prototype Character Bodies</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/06/defining-a-new-genre-with-roblox-build-and-battle/" title="Defining a New Genre with ROBLOX “Build and Battle”" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/06/Build-and-Battle-Logo.png" title="Defining a New Genre with ROBLOX “Build and Battle”" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/06/defining-a-new-genre-with-roblox-build-and-battle/" title="Defining a New Genre with ROBLOX “Build and Battle”" >Defining a New Genre with ROBLOX “Build and Battle”</a></li></ul></div></aside><aside id="text-5" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><h2> <a href="http://blog.roblox.com/blog-mailing-list-signup-form/" >Sign Up for Blog Updates</a> </h2></div>
+		</div></aside><aside id="categories-3" class="widget widget_categories"><div class="aside widget_categories"><h3 class="widget-title">Categories</h3>		<ul>
+	<li class="cat-item cat-item-28"><a href="http://blog.roblox.com/category/announcements/" title="View all posts filed under Announcements">Announcements</a>
+</li>
+	<li class="cat-item cat-item-2"><a href="http://blog.roblox.com/category/news/tales-from-the-pixel-mines/" title="Discussion of technical issues related to the development of Roblox">Bits and Bytes</a>
+</li>
+	<li class="cat-item cat-item-8"><a href="http://blog.roblox.com/category/news/contests/" title="Announcements, updates, and results of official ROBLOX contests.">Contests</a>
+</li>
+	<li class="cat-item cat-item-5"><a href="http://blog.roblox.com/category/news/deep-alpha/" title="Discussion of features so new they haven&#039;t even made it to alpha status">Deep Alpha</a>
+</li>
+	<li class="cat-item cat-item-3"><a href="http://blog.roblox.com/category/news/design-docs/" title="Discussion relating to Roblox design decisions">Design Docs</a>
+</li>
+	<li class="cat-item cat-item-35"><a href="http://blog.roblox.com/category/education/" title="View all posts filed under Education">Education</a>
+</li>
+	<li class="cat-item cat-item-36"><a href="http://blog.roblox.com/category/gaming/" title="View all posts filed under Gaming">Gaming</a>
+</li>
+	<li class="cat-item cat-item-1"><a href="http://blog.roblox.com/category/news/" title="General Roblox news">News</a>
+</li>
+	<li class="cat-item cat-item-4"><a href="http://blog.roblox.com/category/news/release-notes/" title="Find out what is new in the current release of Roblox">Release Notes</a>
+</li>
+	<li class="cat-item cat-item-6"><a href="http://blog.roblox.com/category/news/reports-from-robloxia/" title="Articles about our players and staff members.">Reports From Robloxia</a>
+</li>
+	<li class="cat-item cat-item-33"><a href="http://blog.roblox.com/category/news/reviews/" title="View all posts filed under Reviews">Reviews</a>
+</li>
+	<li class="cat-item cat-item-34"><a href="http://blog.roblox.com/category/tech/" title="View all posts filed under Tech">Tech</a>
+</li>
+	<li class="cat-item cat-item-14"><a href="http://blog.roblox.com/category/news/tutorials/" title="Videos and articles about how to do almost everything on ROBLOX.">Tutorials</a>
+</li>
+	<li class="cat-item cat-item-21"><a href="http://blog.roblox.com/category/uncategorized/" title="View all posts filed under Uncategorized">Uncategorized</a>
+</li>
+		</ul>
+</div></aside><aside id="linkcat-9" class="widget widget_links"><div class="aside widget_links"><h3 class="widget-title">ROBLOX</h3>
+	<ul class='xoxo blogroll'>
+<li><a href="http://wiki.roblox.com" title="Articles for Lua scripting and building in ROBLOX Studio." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com']);">Building/Scripting Wiki</a></li>
+<li><a href="http://www.facebook.com/roblox" rel="me" title="ROBLOX Facebook Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.facebook.com/roblox']);">Facebook</a></li>
+<li><a href="http://www.roblox.com/Parents.aspx" rel="me" title="The Parent&#8217;s section of the ROBLOX website." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.roblox.com/Parents.aspx']);">Parents</a></li>
+<li><a href="http://wiki.roblox.com/index.php/Change_Log" rel="me" title="A list of changes in each update of ROBLOX." target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com/index.php/Change_Log']);">Product Change Log</a></li>
+<li><a href="http://blog.roblox.com/?feed=rss" rel="me" title="RSS feed of this blog.">RSS Feed</a></li>
+<li><a href="http://www.twitter.com/roblox" rel="me" title="ROBLOX Twitter Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.twitter.com/roblox']);">Twitter</a></li>
+<li><a href="http://community.roblox.com/wallpapers" title="ROBLOX wallpapers for your computer desktop." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://community.roblox.com/wallpapers']);">Wallpapers</a></li>
+<li><a href="http://www.youtube.com/roblox" rel="me" title="ROBLOX YouTube Channel" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.youtube.com/roblox']);">YouTube</a></li>
+
+	</ul>
+</div></aside>
+<aside id="archives-3" class="widget widget_archive"><div class="aside widget_archive"><h3 class="widget-title">Archives</h3>		<select name="archive-dropdown" onchange='document.location.href=this.options[this.selectedIndex].value;'> <option value="">Select Month</option> 	<option value='http://blog.roblox.com/2012/06/'> June 2012 </option>
+	<option value='http://blog.roblox.com/2012/05/'> May 2012 </option>
+	<option value='http://blog.roblox.com/2012/04/'> April 2012 </option>
+	<option value='http://blog.roblox.com/2012/03/'> March 2012 </option>
+	<option value='http://blog.roblox.com/2012/02/'> February 2012 </option>
+	<option value='http://blog.roblox.com/2012/01/'> January 2012 </option>
+	<option value='http://blog.roblox.com/2011/12/'> December 2011 </option>
+	<option value='http://blog.roblox.com/2011/11/'> November 2011 </option>
+	<option value='http://blog.roblox.com/2011/10/'> October 2011 </option>
+	<option value='http://blog.roblox.com/2011/09/'> September 2011 </option>
+	<option value='http://blog.roblox.com/2011/08/'> August 2011 </option>
+	<option value='http://blog.roblox.com/2011/07/'> July 2011 </option>
+	<option value='http://blog.roblox.com/2011/06/'> June 2011 </option>
+	<option value='http://blog.roblox.com/2011/05/'> May 2011 </option>
+	<option value='http://blog.roblox.com/2011/04/'> April 2011 </option>
+	<option value='http://blog.roblox.com/2011/03/'> March 2011 </option>
+	<option value='http://blog.roblox.com/2011/02/'> February 2011 </option>
+	<option value='http://blog.roblox.com/2011/01/'> January 2011 </option>
+	<option value='http://blog.roblox.com/2010/12/'> December 2010 </option>
+	<option value='http://blog.roblox.com/2010/11/'> November 2010 </option>
+	<option value='http://blog.roblox.com/2010/10/'> October 2010 </option>
+	<option value='http://blog.roblox.com/2010/09/'> September 2010 </option>
+	<option value='http://blog.roblox.com/2010/08/'> August 2010 </option>
+	<option value='http://blog.roblox.com/2010/07/'> July 2010 </option>
+	<option value='http://blog.roblox.com/2010/06/'> June 2010 </option>
+	<option value='http://blog.roblox.com/2010/05/'> May 2010 </option>
+	<option value='http://blog.roblox.com/2010/04/'> April 2010 </option>
+	<option value='http://blog.roblox.com/2010/03/'> March 2010 </option>
+	<option value='http://blog.roblox.com/2010/02/'> February 2010 </option>
+	<option value='http://blog.roblox.com/2010/01/'> January 2010 </option>
+	<option value='http://blog.roblox.com/2009/12/'> December 2009 </option>
+	<option value='http://blog.roblox.com/2009/11/'> November 2009 </option>
+	<option value='http://blog.roblox.com/2009/10/'> October 2009 </option>
+	<option value='http://blog.roblox.com/2009/09/'> September 2009 </option>
+	<option value='http://blog.roblox.com/2009/08/'> August 2009 </option>
+	<option value='http://blog.roblox.com/2009/07/'> July 2009 </option>
+	<option value='http://blog.roblox.com/2009/06/'> June 2009 </option>
+	<option value='http://blog.roblox.com/2009/05/'> May 2009 </option>
+	<option value='http://blog.roblox.com/2009/04/'> April 2009 </option>
+	<option value='http://blog.roblox.com/2009/03/'> March 2009 </option>
+	<option value='http://blog.roblox.com/2009/02/'> February 2009 </option>
+	<option value='http://blog.roblox.com/2009/01/'> January 2009 </option>
+	<option value='http://blog.roblox.com/2008/12/'> December 2008 </option>
+	<option value='http://blog.roblox.com/2008/11/'> November 2008 </option>
+	<option value='http://blog.roblox.com/2008/10/'> October 2008 </option>
+	<option value='http://blog.roblox.com/2008/09/'> September 2008 </option>
+	<option value='http://blog.roblox.com/2008/08/'> August 2008 </option>
+	<option value='http://blog.roblox.com/2008/07/'> July 2008 </option>
+	<option value='http://blog.roblox.com/2008/06/'> June 2008 </option>
+	<option value='http://blog.roblox.com/2008/05/'> May 2008 </option>
+	<option value='http://blog.roblox.com/2008/04/'> April 2008 </option>
+	<option value='http://blog.roblox.com/2008/03/'> March 2008 </option>
+	<option value='http://blog.roblox.com/2008/02/'> February 2008 </option>
+	<option value='http://blog.roblox.com/2008/01/'> January 2008 </option>
+	<option value='http://blog.roblox.com/2007/12/'> December 2007 </option>
+	<option value='http://blog.roblox.com/2007/11/'> November 2007 </option>
+	<option value='http://blog.roblox.com/2007/10/'> October 2007 </option>
+	<option value='http://blog.roblox.com/2007/09/'> September 2007 </option>
+	<option value='http://blog.roblox.com/2007/08/'> August 2007 </option>
+	<option value='http://blog.roblox.com/2007/07/'> July 2007 </option>
+	<option value='http://blog.roblox.com/2007/06/'> June 2007 </option>
+	<option value='http://blog.roblox.com/2007/05/'> May 2007 </option>
+	<option value='http://blog.roblox.com/2007/04/'> April 2007 </option>
+	<option value='http://blog.roblox.com/2007/03/'> March 2007 </option>
+	<option value='http://blog.roblox.com/2007/02/'> February 2007 </option>
+	<option value='http://blog.roblox.com/2007/01/'> January 2007 </option>
+	<option value='http://blog.roblox.com/2006/12/'> December 2006 </option>
+ </select>
+</div></aside>		</div><!-- #secondary .widget-area -->
+		<div class="clearBreak"></div>
+	</div><!-- #main -->
+	<div class="clearBreak"></div>
+</div><!-- #page -->
+	<footer id="colophon" role="contentinfo">
+		<div id="bottomFooter">
+			<div class="inner">
+				
+				
+<div id="supplementary" class="two">
+		<div id="first" class="widget-area" role="complementary">
+		<aside id="text-8" class="widget widget_text">			<div class="textwidget"><p class="logo">
+    	<a href="http://roblox.com">
+      	<span style="font-weight:900;">ROBLOX</span>
+        <span style="font-family:Arial, Helvetica, sans-serif">.com</span>
+      </a>
+    </p></div>
+		</aside>	</div><!-- #first .widget-area -->
+	
+		<div id="second" class="widget-area" role="complementary">
+		<aside id="nav_menu-3" class="widget widget_nav_menu"><div class="menu-main-footer-container"><ul id="menu-main-footer" class="menu"><li id="menu-item-6513" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6513"><a href="http://blog.roblox.com" >Blog Home</a></li>
+<li id="menu-item-8138" class="copyright menu-item menu-item-type-custom menu-item-object-custom menu-item-8138"><a href="#">©2012 ROBLOX Corporation</a></li>
+</ul></div></aside>	</div><!-- #second .widget-area -->
+	
+	</div><!-- #supplementary -->	
+				<div id="site-generator">
+										
+				</div>
+			</div>
+		</div>
+	</footer><!-- #colophon -->
+
+
+<!-- Lightbox Plus v2.3 - 2011.08.11 - Message: 0-->
+<script type="text/javascript">
+jQuery(document).ready(function($){
+  $("a[rel*=lightbox]").colorbox({opacity:0.8});
+});
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/lightbox-plus/js/jquery.colorbox-min.js?ver=1.3.17.2'></script>
+<!--stats_footer_test--><script src="http://stats.wordpress.com/e-201226.js" type="text/javascript"></script>
+<script type="text/javascript">
+st_go({blog:'11460318',v:'ext',post:'7113'});
+var load_cmc = function(){linktracker_init(11460318,7113,2);};
+if ( typeof addLoadEvent != 'undefined' ) addLoadEvent(load_cmc);
+else load_cmc();
+</script>
+
+</body>
+</html>

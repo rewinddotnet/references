@@ -1,0 +1,2549 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html dir="ltr" lang="en-US">
+<!--<![endif]-->
+<head>
+<script charset="utf-8" src="http://widgets.twimg.com/j/2/widget.js"></script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width" />
+<title>ROBLOX: Built for Cross-Platform Play | Roblox Blog</title>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style.css" />
+<link rel="pingback" href="http://blog.roblox.com/xmlrpc.php" />
+<!--[if lt IE 9]>
+<script src="http://blog.roblox.com/wp-content/themes/twentyeleven/js/html5.js" type="text/javascript"></script>
+<![endif]-->
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Feed" href="http://blog.roblox.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Comments Feed" href="http://blog.roblox.com/comments/feed/" />
+				
+	<script type="text/javascript">//<![CDATA[
+	// Google Analytics for WordPress by Yoast v4.2.3 | http://yoast.com/wordpress/google-analytics/
+	var _gaq = _gaq || [];
+	_gaq.push(['_setAccount','UA-486632-6']);
+	_gaq.push(['_trackPageview']);
+	(function() {
+		var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+	})();
+	//]]></script>
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; ROBLOX: Built for Cross-Platform Play Comments Feed" href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/feed/" />
+<link rel='stylesheet' id='roblox-tweet-picker-css'  href='http://blog.roblox.com/wp-content/plugins/roblox-tweet-picker/style.css?ver=3.3.1' type='text/css' media='all' />
+<link rel='stylesheet' id='lightboxStyle-css'  href='http://blog.roblox.com/wp-content/plugins/lightbox-plus/css/shadowed/colorbox.css?ver=2.0.2' type='text/css' media='screen' />
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/jquery/jquery.js?ver=1.7.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/waypoints.min.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/roblox-global.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/comment-reply.js?ver=20090102'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://blog.roblox.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://blog.roblox.com/wp-includes/wlwmanifest.xml" /> 
+<link rel='prev' title='Advertisements and Age Segmentation' href='http://blog.roblox.com/2012/03/advertisements-and-age-segmentation/' />
+<link rel='next' title='How ROBLOX Is Improving Its Network Physics' href='http://blog.roblox.com/2012/03/how-roblox-is-improving-its-network-physics/' />
+<meta name="generator" content="WordPress 3.3.1" />
+<link rel='shortlink' href='http://wp.me/pM5lQ-25t' />
+
+<!-- All in One SEO Pack 1.6.13.8 by Michael Torbert of Semper Fi Web Design[491,549] -->
+<meta name="description" content="ROBLOX is Mac-compatible because the core C++ code – the nuts and bolts – is platform-independent. This opens the doors to more platforms and players." />
+<meta name="keywords" content="roblox, mac, pc, code,gaming,news,tech" />
+<link rel="canonical" href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/" />
+<!-- /all in one seo pack -->
+<script charset="utf-8" type="text/javascript">var switchTo5x=true;</script><script charset="utf-8" type="text/javascript" src="http://w.sharethis.com/button/buttons.js"></script><script type="text/javascript">stLight.options({publisher:'2f124f11-5f14-44c5-84ad-6c6a11bec982'});var st_type='wordpress3.3.1';</script><style type="text/css">
+body.custom-background { background-color: #fff; }
+</style>
+<meta property="og:title" content="ROBLOX: Built for Cross-Platform Play" />
+<meta property="og:image" content="http://blog.roblox.com/wp-content/uploads/2012/03/iMac_27inch_PR_PRINT-640x487.jpg" />
+<meta property="fb:app_id" content="138850326224710" />
+<meta property="og:description" content="Last weekend, a friend and I set aside a day to delve into the trenches of Civilization V’s multiplayer mode. She purchased her Mac copy via Steam, slogged through the two-gigabyte download and fired it up – only to find out it isn’t compatible with..." />
+<!--[if lte IE 7]>
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style_ie7.css" />
+<![endif]-->
+</head>
+
+<!-- Makes the nav bar fixed when it reaches the top of the page -->
+<script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js'></script>
+<script type='text/javascript'>
+$(window).load(function(){
+    $(window).scroll(function(){
+        if($(window).scrollTop()>44){
+            $('#top_nav').css('position', 'fixed');
+            $('#top_nav').css('top', 0);
+        } else {
+            $('#top_nav').css('position', 'absolute');
+            $('#top_nav').css('top', 45);
+        }
+    });
+});
+</script>
+
+<!-- Hides thick header if javascript is disabled -->
+<noscript>
+  <style>
+  #header, .header_content {background:none;height:31px;}
+  #top_nav {position:fixed !important;top:0px;}
+  .big_logo {display:none;}
+  </style>
+</noscript>
+
+<body class="single single-post postid-8027 single-format-standard custom-background singular two-column right-sidebar">
+<header id="branding" role="banner">
+
+<div id="header">
+  <div class="header_content">
+    <a href="http://www.roblox.com" class="big_logo"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-big.png"/></a>
+    <div id="top_nav">
+      <div class="top_nav-content">
+        <a href="http://roblox.com/" style="float:left"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-small.png"/></a>
+    	<div id="menuMain">
+	  <nav id="access" role="navigation">
+	    <h3 class="assistive-text">Main menu</h3>
+	    	    <div class="skip-link"><a class="assistive-text" href="#content" title="Skip to primary content">Skip to primary content</a></div>
+	    <div class="skip-link"><a class="assistive-text" href="#secondary" title="Skip to secondary content">Skip to secondary content</a></div>
+	    	    <div class="menu-utilities-container"><ul id="menu-utilities" class="menu"><li id="menu-item-7056" class="active menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-7056"><a href="http://blog.roblox.com" >Blog</a></li>
+<li id="menu-item-6648" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6648"><a href="http://corp.roblox.com/" >About Us</a></li>
+<li id="menu-item-6649" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6649"><a href="http://corp.roblox.com/leadership" >Leadership</a></li>
+<li id="menu-item-6650" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6650"><a href="http://corp.roblox.com/jobs" >Jobs</a></li>
+<li id="menu-item-6509" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6509"><a href="http://corp.roblox.com/roblox-press" >Press</a></li>
+<li id="menu-item-8783" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8783"><a href="http://corp.roblox.com/contact-us" >Contact</a></li>
+</ul></div>	  </nav><!-- #access -->	
+	</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</header><!-- #branding -->
+
+<div id="page" class="hfeed">
+	<div id="main">
+		<div id="primary">
+			<div id="content" role="main">
+
+				<div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					
+					<nav id="nav-single">
+						<h3 class="assistive-text">Post navigation</h3>
+						<span class="nav-previous"><a href="http://blog.roblox.com/2012/03/advertisements-and-age-segmentation/" rel="prev"><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Previous</a></span>
+						<span class="nav-next"><a href="http://blog.roblox.com/2012/03/how-roblox-is-improving-its-network-physics/" rel="next">Next <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a></span>
+					</nav><!-- #nav-single -->
+
+					
+<article id="post-8027" class="post-8027 post type-post status-publish format-standard hentry category-gaming category-news category-tech">
+	<div class="article">
+		<header class="entry-header">
+			<h1 class="entry-title">ROBLOX: Built for Cross-Platform Play</h1>
+	
+						<div class="entry-meta">
+				<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/Telamon/" title="View all posts by John Shedletsky" rel="author">John Shedletsky</a></span></span> - <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/" title="8:31 am" rel="bookmark"><time class="entry-date" datetime="2012-03-16T08:31:34+00:00" pubdate>March 16, 2012</time></a>			</div><!-- .entry-meta -->
+					</header><!-- .entry-header -->
+	
+		<div class="entry-content">
+			<p><a href="http://blog.roblox.com/wp-content/uploads/2012/03/iMac_27inch_PR_PRINT-640x487.jpg"  rel="lightbox[8027]" title="Mac Computer"><img class="alignleft size-medium wp-image-8092" title="Mac Computer" src="http://blog.roblox.com/wp-content/uploads/2012/03/iMac_27inch_PR_PRINT-640x487-300x228.jpg" alt="Mac computer" width="300" height="228" /></a></p>
+<p>Last weekend, a friend and I set aside a day to delve into the trenches of Civilization V’s multiplayer mode. She purchased her Mac copy via Steam, slogged through the two-gigabyte download and fired it up – only to find out it isn’t compatible with Mac OSX 10.5. Making matters worse, our plans were destined to fail, as Aspyr’s Mac port doesn’t allow Mac and PC players to join the same online game.</p>
+<p>Game development is littered with these sorts of porting blunders, but my experience with Civilization V got me thinking about how we approach compatibility at ROBLOX. Our engineers are committed to building ROBLOX in such a way that works well on many platforms, including Macs (and <a title="iPad Tech Demo" href="http://blog.roblox.com/2012/01/ipad-tech-demo/" >soon, mobile iOS devices</a>).</p>
+<p><span id="more-8027"></span></p>
+<p>ROBLOX is Mac-compatible because the core C++ code – the nuts and bolts behind your games – is platform-independent. Our engineers take that core code and add tweaks and interface changes using special Mac tools to ensure it runs just as smooth as it does on the PC. Think of it like putting on a pair of running shoes before going for a jog: same feet underneath, but optimized for a unique situation.</p>
+<p>Whether you&#8217;re playing ROBLOX on a PC or Mac, there&#8217;s no difference in appearance or experience. You can even join games with a blend of PC and Mac players, a type of cross-platform play that troubles online gaming services and triple-A game developers to this day. Just look at my experience with Civilization V.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2012/03/macOSBreakdown.png"  rel="lightbox[8027]" title="macOSBreakdown"><img class="wp-image-8113 alignright" title="macOSBreakdown" src="http://blog.roblox.com/wp-content/uploads/2012/03/macOSBreakdown-300x300.png" alt="Mac OS popularity among ROBLOX users" width="300" height="300" /></a>ROBLOX is available to all Mac users running Mac OSX 10.5 Leopard and up. We decided to work from 10.5 because our web data on Mac users show that 28% use 10.7, 54% use 10.6, 15% use 10.5, and just 0.24% use a pre-10.5 version with the PowerPC processor.</p>
+<p>Our doors are open to both Mac and PC users – and more platforms in the future, thanks to our flexible core code. That&#8217;s just one of the many reasons we see, on average, more than 21 million hours of game time per month.</p>
+			<div class='wpfblike' ><fb:like href='http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/' layout='default' show_faces='false' width='400' action='like' colorscheme='light' send='false' /></div>
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='ROBLOX: Built for Cross-Platform Play' st_url='http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='ROBLOX: Built for Cross-Platform Play @ROBLOX' st_url='http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='ROBLOX: Built for Cross-Platform Play' st_url='http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='ROBLOX: Built for Cross-Platform Play' st_url='http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/' displayText='share'></span>
+		</div>					</div><!-- .entry-content -->
+	
+		<footer class="entry-meta">
+			Posted in <a href="http://blog.roblox.com/category/gaming/" title="View all posts in Gaming" rel="category tag">Gaming</a>, <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a>, <a href="http://blog.roblox.com/category/tech/" title="View all posts in Tech" rel="category tag">Tech</a> by <a href="http://blog.roblox.com/author/Telamon/">John Shedletsky</a>. Bookmark the <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/" title="Permalink to ROBLOX: Built for Cross-Platform Play" rel="bookmark">permalink</a>.				
+						<div id="author-info">
+				<div id="author-avatar">
+					<img alt='' src='http://0.gravatar.com/avatar/cacf62b2eade60e1935cc6857306d5e6?s=68&amp;d=http%3A%2F%2Fblog.roblox.com%2Fwp-includes%2Fimages%2Fblank.gif&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' />				</div><!-- #author-avatar -->
+				<div id="author-description">
+					<h2>About John Shedletsky</h2>
+					ROBLOX Creative Director <a href="http://twitter.com/Shedletsky">@Shedletsky on Twitter</a>					<div id="author-link">
+						<a href="http://blog.roblox.com/author/Telamon/" rel="author">
+							View all posts by John Shedletsky <span class="meta-nav">&rarr;</span>						</a>
+					</div><!-- #author-link	-->
+				</div><!-- #author-description -->
+			</div><!-- #entry-author-info -->
+					</footer><!-- .entry-meta -->
+	</div><!-- .article-8027 -->
+</article><!-- #post-8027 -->
+
+						<div id="comments">
+	
+	
+			<h2 id="comments-title">
+			112 thoughts on &ldquo;<span>ROBLOX: Built for Cross-Platform Play</span>&rdquo;		</h2>
+
+		
+		<ol class="commentlist">
+				<li class="comment even thread-even depth-1" id="li-comment-75082">
+		<article id="comment-75082" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">techytbone</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-75082"><time pubdate datetime="2012-04-13T18:22:17+00:00">April 13, 2012 at 6:22 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>please put it on ubuntu linix!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-75084">
+		<article id="comment-75084" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">techytbone</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-75084"><time pubdate datetime="2012-04-13T18:23:19+00:00">April 13, 2012 at 6:23 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i mean ubuntu linux</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-72134">
+		<article id="comment-72134" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Unknown [:3] [Hint: I love hugs]</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-72134"><time pubdate datetime="2012-04-07T07:31:35+00:00">April 7, 2012 at 7:31 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>LINUX LINUX LINUX PLZ PLZ I BEGG CHU!!!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-71671">
+		<article id="comment-71671" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Anon</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-71671"><time pubdate datetime="2012-04-05T04:25:19+00:00">April 5, 2012 at 4:25 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Linux next!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-71496">
+		<article id="comment-71496" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Jamsiedude</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-71496"><time pubdate datetime="2012-04-04T13:04:16+00:00">April 4, 2012 at 1:04 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Why not put it on android as well? and psp</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-70921">
+		<article id="comment-70921" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">djboy130</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-70921"><time pubdate datetime="2012-04-03T06:01:22+00:00">April 3, 2012 at 6:01 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I have been having lots of problems with ROBLOX on my Mac Book Pro on Mac OS X 10.7.3.<br />
+Every time i go on a game it tells me the game has shut down.<br />
+Does anyone else with mac have the same problem and have they figured out how to fix the problem? If you have can you please message me (djboy130) with any information.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-68493">
+		<article id="comment-68493" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Windershiro</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-68493"><time pubdate datetime="2012-03-31T07:46:51+00:00">March 31, 2012 at 7:46 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>What about Linux? It&#8217;s kinda inconvenient to have to switch OS&#8217;s every time I feel like an hour at the Crossroads.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-68457">
+		<article id="comment-68457" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">TherodontoX</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-68457"><time pubdate datetime="2012-03-31T04:57:36+00:00">March 31, 2012 at 4:57 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>If only there was a little ROBLOX app on the Nintendo DSi Shop&#8230;</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-68275">
+		<article id="comment-68275" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Smoozo4</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-68275"><time pubdate datetime="2012-03-30T13:54:55+00:00">March 30, 2012 at 1:54 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>it would be cool on the iPod/iPhone but&#8230;<br />
+it would probs take up loads of my space&#8230;</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-67885">
+		<article id="comment-67885" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Emilylacee</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-67885"><time pubdate datetime="2012-03-29T10:31:25+00:00">March 29, 2012 at 10:31 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Roblox, on possibly an iPod Touch?</p>
+<p>Whoa. Talk about tons of space being taken up&#8230;</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-67810">
+		<article id="comment-67810" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">awsomedude546</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-67810"><time pubdate datetime="2012-03-28T23:55:11+00:00">March 28, 2012 at 11:55 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I think this is a great ALPHA breakthrough for ROBLOX and now all we need is for it to go on android and OIS which is possible considering they already have a beta for IOS and android devices use similar platforming.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-67754">
+		<article id="comment-67754" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Talariaishiana</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-67754"><time pubdate datetime="2012-03-28T17:53:53+00:00">March 28, 2012 at 5:53 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>thats too bad.. it reminds me of segregation (Jim Crow Laws) i learned from school. people couldnt go to the same schools or drink the same water fountains&#8230; now, Macs and PC&#8217;s cant join the same online game! its so similar! :(</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-67154">
+		<article id="comment-67154" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">syfyguy</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-67154"><time pubdate datetime="2012-03-27T10:12:56+00:00">March 27, 2012 at 10:12 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i want it on dah 3ds</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-67096">
+		<article id="comment-67096" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">im posting this with my 3ds!</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-67096"><time pubdate datetime="2012-03-27T02:13:27+00:00">March 27, 2012 at 2:13 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>it would be awsome if it was on 3ds because well da you could play it in 3D!!!!!!!!!!!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-67017">
+		<article id="comment-67017" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">MightyColossus</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-67017"><time pubdate datetime="2012-03-26T17:25:52+00:00">March 26, 2012 at 5:25 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>my mac broke down now it goes slow on roblox and roblox studio</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-67768">
+		<article id="comment-67768" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">kittycat</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-67768"><time pubdate datetime="2012-03-28T18:58:02+00:00">March 28, 2012 at 6:58 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>What does 3ds mean</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-3" id="li-comment-68160">
+		<article id="comment-68160" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">YaYaBinks3</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-68160"><time pubdate datetime="2012-03-30T08:44:57+00:00">March 30, 2012 at 8:44 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It&#8217;s a gaming console &#8216;-_-</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-3" id="li-comment-71606">
+		<article id="comment-71606" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Anonymous</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-71606"><time pubdate datetime="2012-04-04T21:03:47+00:00">April 4, 2012 at 9:03 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Nintendo 3DS</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-66916">
+		<article id="comment-66916" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Codygreen3</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-66916"><time pubdate datetime="2012-03-26T13:18:55+00:00">March 26, 2012 at 1:18 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>To bad roblox isnt for powerpc :(</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-67233">
+		<article id="comment-67233" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Anonymous</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-67233"><time pubdate datetime="2012-03-27T16:35:19+00:00">March 27, 2012 at 4:35 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Ike I won&#8217;t roblox on iPad iPod iphone4 too!!!!!!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-66751">
+		<article id="comment-66751" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">pottymouthh21</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-66751"><time pubdate datetime="2012-03-25T19:49:18+00:00">March 25, 2012 at 7:49 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I cant wait for ROBLOX to come out on Ipod, Ipad, Iphone, kindle fire, etc.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-66504">
+		<article id="comment-66504" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Romel</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-66504"><time pubdate datetime="2012-03-25T10:44:48+00:00">March 25, 2012 at 10:44 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I really hope ROBLOX comes out on kindle fire</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-66447">
+		<article id="comment-66447" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ultimatecreatorA1</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-66447"><time pubdate datetime="2012-03-25T08:44:28+00:00">March 25, 2012 at 8:44 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Can&#8217;t wait for mobile Roblox, I will sooo be getting it when it comes out! :D</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-65750">
+		<article id="comment-65750" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">jayjay6969</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-65750"><time pubdate datetime="2012-03-24T05:20:25+00:00">March 24, 2012 at 5:20 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i have bc but i wondered why it expirers</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-66132">
+		<article id="comment-66132" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">PwnedN00b10</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-66132"><time pubdate datetime="2012-03-24T17:37:14+00:00">March 24, 2012 at 5:37 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Because you don&#8217;t renew it.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-64129">
+		<article id="comment-64129" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Shroomish</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-64129"><time pubdate datetime="2012-03-22T13:28:23+00:00">March 22, 2012 at 1:28 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Yes. Good, Good. How about you start making ROBLOX For Linux after you finish The IOS Version?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-64121">
+		<article id="comment-64121" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Matt1234509876</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-64121"><time pubdate datetime="2012-03-22T12:39:01+00:00">March 22, 2012 at 12:39 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It would be good if they could make games for players in a room only (you make the name of the room and then when you play it starts a room only sever, players will have to enter the name of the room if they want to join it)</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-64027">
+		<article id="comment-64027" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Stackings</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-64027"><time pubdate datetime="2012-03-21T17:34:46+00:00">March 21, 2012 at 5:34 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I suggest the ability to host Roblox servers offline yet amongst computers in a network.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-63942">
+		<article id="comment-63942" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">celticbob</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63942"><time pubdate datetime="2012-03-21T12:02:16+00:00">March 21, 2012 at 12:02 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>why dont you send out a roblox game which you complete levels and if you have a internet connection you can go on roblox for the real thing</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-64098">
+		<article id="comment-64098" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Dexteroo</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-64098"><time pubdate datetime="2012-03-22T07:50:17+00:00">March 22, 2012 at 7:50 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I think he means some kind of &#8220;offline mode&#8221; in case you have internet problems. That would be a good idea, I&#8217;m tired of n00b spammers. Please make an offline mode!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-3" id="li-comment-66017">
+		<article id="comment-66017" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">ash bianchi</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-66017"><time pubdate datetime="2012-03-24T13:09:47+00:00">March 24, 2012 at 1:09 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>They all ready did.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt depth-2" id="li-comment-72054">
+		<article id="comment-72054" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Weskerx</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-72054"><time pubdate datetime="2012-04-06T22:20:17+00:00">April 6, 2012 at 10:20 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Thanks will be awesome if they made a warfare roblox game that your a soldier and you have to escape this place and regroup with teammates on missions like black Ops I would call it Campaign for roblox</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-63882">
+		<article id="comment-63882" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Rose1240</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63882"><time pubdate datetime="2012-03-20T23:45:19+00:00">March 20, 2012 at 11:45 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Heh. I wonder if it would be possible to play Roblox on and iPhone. Anything is possible, we&#8217;ll just have to wait and see how this turns out.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-63608">
+		<article id="comment-63608" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Joe Wama</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63608"><time pubdate datetime="2012-03-19T15:58:49+00:00">March 19, 2012 at 3:58 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Will roblox be available for consoles?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-63701">
+		<article id="comment-63701" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">ledlites1996</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63701"><time pubdate datetime="2012-03-20T07:00:41+00:00">March 20, 2012 at 7:00 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Never.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-3" id="li-comment-63782">
+		<article id="comment-63782" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">flamingiceriver</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63782"><time pubdate datetime="2012-03-20T15:12:40+00:00">March 20, 2012 at 3:12 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>they are planning on it.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-3" id="li-comment-63923">
+		<article id="comment-63923" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Jacob</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63923"><time pubdate datetime="2012-03-21T09:37:19+00:00">March 21, 2012 at 9:37 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Sure hope not. It&#8217;d be worse than the minecraft for Xbox!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-63601">
+		<article id="comment-63601" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">person748</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63601"><time pubdate datetime="2012-03-19T14:45:02+00:00">March 19, 2012 at 2:45 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>RELEASE IT ON THE SPOON!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-63595">
+		<article id="comment-63595" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">jacob simpson</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63595"><time pubdate datetime="2012-03-19T14:03:06+00:00">March 19, 2012 at 2:03 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i think that it should also be for ps2</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-63593">
+		<article id="comment-63593" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">EpicToro</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63593"><time pubdate datetime="2012-03-19T13:57:35+00:00">March 19, 2012 at 1:57 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Oh yesh</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-63577">
+		<article id="comment-63577" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">pokemon771</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63577"><time pubdate datetime="2012-03-19T10:43:41+00:00">March 19, 2012 at 10:43 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Will there ever be a linux port?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-63736">
+		<article id="comment-63736" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Wikkedwigg</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63736"><time pubdate datetime="2012-03-20T11:32:27+00:00">March 20, 2012 at 11:32 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Most likely. Due to the low amount of children using linux though,it may be a while.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-63565">
+		<article id="comment-63565" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Jheyho</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63565"><time pubdate datetime="2012-03-19T07:04:39+00:00">March 19, 2012 at 7:04 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>ROBLOX on the new high-resolution iPad would be awesome. Looking forward to that. :)</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-63545">
+		<article id="comment-63545" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ASCHU1</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63545"><time pubdate datetime="2012-03-18T20:13:15+00:00">March 18, 2012 at 8:13 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Hay i have a question will roblox be avalable on the nook color by barnes and noble because I own one and no ipads and my computer is slow so will it be avalable to nook color users? Please respond roblox.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-63578">
+		<article id="comment-63578" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">pokemon771</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63578"><time pubdate datetime="2012-03-19T10:44:38+00:00">March 19, 2012 at 10:44 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It would run 100% better on your computer.<br />
+A nook color prob couldn&#8217;t run it.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-3" id="li-comment-66020">
+		<article id="comment-66020" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">ash bianchi</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-66020"><time pubdate datetime="2012-03-24T13:11:46+00:00">March 24, 2012 at 1:11 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Can u install roblox on a nookcolor? Plz anwser this roblox!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-63523">
+		<article id="comment-63523" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">MarkSill</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63523"><time pubdate datetime="2012-03-18T16:17:49+00:00">March 18, 2012 at 4:17 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Hehe&#8230; I have Linux and Windows on my laptop, but I still use Linux every now and then, so please make a Linux platform soon! But first finish the iOS versions and put it on iPod/iPhone as well as iPad.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-63511">
+		<article id="comment-63511" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">TEF</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63511"><time pubdate datetime="2012-03-18T15:07:05+00:00">March 18, 2012 at 3:07 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Port Roblox to Linux and it&#8217;ll be the greatest thing Roblox devs done in their life. I&#8217;m not saying it&#8217;s gonna be easy. I&#8217;m just telling you to force VMProtect to port their system to Linux somehow. c:</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-63504">
+		<article id="comment-63504" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">adolwa</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63504"><time pubdate datetime="2012-03-18T13:22:06+00:00">March 18, 2012 at 1:22 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Will Roblox ever be available for calculator?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-63507">
+		<article id="comment-63507" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">kolwalski</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63507"><time pubdate datetime="2012-03-18T14:26:19+00:00">March 18, 2012 at 2:26 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I dunno, but I&#8217;m more interested in having roblox on a boombox. Lol.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-3" id="li-comment-63981">
+		<article id="comment-63981" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">stix619</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63981"><time pubdate datetime="2012-03-21T14:15:14+00:00">March 21, 2012 at 2:15 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Err, is that even possable?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt depth-2" id="li-comment-63526">
+		<article id="comment-63526" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Luke C.</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63526"><time pubdate datetime="2012-03-18T17:04:22+00:00">March 18, 2012 at 5:04 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>No.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-63492">
+		<article id="comment-63492" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Ajc08</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63492"><time pubdate datetime="2012-03-18T10:52:30+00:00">March 18, 2012 at 10:52 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>@Emy I have the same problem on my old Compaq. I already downloaded it but everytime I want to play it says I have to download it. Then it doesn&#8217;t even let me play. Makes me mad.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-63737">
+		<article id="comment-63737" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Wikkedwigg</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63737"><time pubdate datetime="2012-03-20T11:33:22+00:00">March 20, 2012 at 11:33 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I had the same problem, Use Google chrome! It works much better!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-3" id="li-comment-63781">
+		<article id="comment-63781" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Buddy033</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63781"><time pubdate datetime="2012-03-20T15:09:20+00:00">March 20, 2012 at 3:09 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Actualy, it will let you, just go on Start &gt; ROBLOX &gt; Play ROBLOX. It wants you to use that feature. Coinsidentily, I also have a Compaq.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-63491">
+		<article id="comment-63491" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">halariousbob22</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63491"><time pubdate datetime="2012-03-18T10:44:48+00:00">March 18, 2012 at 10:44 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>That picture of the mac there looks like the mac I&#8217;m using right now!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-64029">
+		<article id="comment-64029" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Stackings</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-64029"><time pubdate datetime="2012-03-21T17:36:12+00:00">March 21, 2012 at 5:36 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>iMac with Mac OS X Lion?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-63484">
+		<article id="comment-63484" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">juan pablo barrera(rioma212)</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63484"><time pubdate datetime="2012-03-18T09:44:31+00:00">March 18, 2012 at 9:44 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>good to know!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-63465">
+		<article id="comment-63465" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Crazystich519</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63465"><time pubdate datetime="2012-03-18T07:24:13+00:00">March 18, 2012 at 7:24 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>They aready have it on Ipod. but it wont let you play games, just manage friends, and send messages, and buy BC. But at the moment, i wish they would go to The new ipad (Ipad3)<br />
+Also, the ps3, and for everyone else, it seems, Xbox, (I personally, use PS3, but im not about to start a flame war between the two)</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-63614">
+		<article id="comment-63614" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Sithlord2054</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63614"><time pubdate datetime="2012-03-19T17:28:28+00:00">March 19, 2012 at 5:28 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>its not called the ipad 3 smartone &gt;.&gt;</p>
+<p>it doesnt have a name yet. and beside the new ipad isnt called an ipad 3 or an ipadHD, it doesnt have any real major updates to it.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-63403">
+		<article id="comment-63403" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">awesomekevin101</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63403"><time pubdate datetime="2012-03-17T17:58:17+00:00">March 17, 2012 at 5:58 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Food for thought: Make this available for consoles like the XBox 360 and the Wii.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-63462">
+		<article id="comment-63462" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Emoticon64</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63462"><time pubdate datetime="2012-03-18T07:07:05+00:00">March 18, 2012 at 7:07 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>@awesomekevin101<br />
+Wii? No, 3DS. Everyone needs ROBLOX in 3D. EVERYONE!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-63477">
+		<article id="comment-63477" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">robloxredcode</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63477"><time pubdate datetime="2012-03-18T08:48:09+00:00">March 18, 2012 at 8:48 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>yea make i available on wii</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-63502">
+		<article id="comment-63502" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">ferrari194</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63502"><time pubdate datetime="2012-03-18T12:54:45+00:00">March 18, 2012 at 12:54 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>and playstation   (playstation better than xbox)</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-3" id="li-comment-63579">
+		<article id="comment-63579" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Darksora505</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63579"><time pubdate datetime="2012-03-19T10:48:10+00:00">March 19, 2012 at 10:48 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Amen ferrari194 amen</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-63401">
+		<article id="comment-63401" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Connor</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63401"><time pubdate datetime="2012-03-17T17:43:49+00:00">March 17, 2012 at 5:43 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>@Emy</p>
+<p>I remembered when I first joined Roblox, and we had an older laptop. I mean not super old, it ran Windows XP and everything, but in today&#8217;s standards, it was old. I remember I was unable to play Roblox back then as well, and had the same problems you did, even though I was running Windows. I&#8217;m not sure what it was, but when we acquired a new computer, it worked fine and has been working fine since. I have purchased a laptop for my grade ten studies, and it aswell works fine with roblox. I can&#8217;t seem to figure out what the problem ever was. I&#8217;m sorry I cannot help but you are probably (and weren&#8217;t) the only one with the problem.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-63499">
+		<article id="comment-63499" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">ColeBannon</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63499"><time pubdate datetime="2012-03-18T12:25:40+00:00">March 18, 2012 at 12:25 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>The problem was probably an outdated graphic driver</p>
+<p>-ColeBannon</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-63400">
+		<article id="comment-63400" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">coolbakugan2244</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63400"><time pubdate datetime="2012-03-17T17:41:37+00:00">March 17, 2012 at 5:41 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>According to my other MAC, It says (when it says it won&#8217;t let me download roblox) Mac OS X. So could you guys fix that too? thanks.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-63399">
+		<article id="comment-63399" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Zegion</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63399"><time pubdate datetime="2012-03-17T17:28:28+00:00">March 17, 2012 at 5:28 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Make ROBLOX run on Linux?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-63389">
+		<article id="comment-63389" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">idontkno</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63389"><time pubdate datetime="2012-03-17T15:46:52+00:00">March 17, 2012 at 3:46 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>You should develop it on the blackberry playbook too :3</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-63387">
+		<article id="comment-63387" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">crusader583</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63387"><time pubdate datetime="2012-03-17T15:29:53+00:00">March 17, 2012 at 3:29 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>IPAD NEXT, PLEASE!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-63476">
+		<article id="comment-63476" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Doog150</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63476"><time pubdate datetime="2012-03-18T08:46:47+00:00">March 18, 2012 at 8:46 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I have an iPad and that would be GLORIUS</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-63515">
+		<article id="comment-63515" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Zelloplop</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63515"><time pubdate datetime="2012-03-18T15:42:02+00:00">March 18, 2012 at 3:42 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Roblox is currently making an iPad version.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-3" id="li-comment-63580">
+		<article id="comment-63580" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Darksora505</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63580"><time pubdate datetime="2012-03-19T10:50:18+00:00">March 19, 2012 at 10:50 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Im posting this using my ipad please make ipad version next</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-63358">
+		<article id="comment-63358" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Nick</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63358"><time pubdate datetime="2012-03-17T09:51:49+00:00">March 17, 2012 at 9:51 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>100.24%&#8230;</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-63353">
+		<article id="comment-63353" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Emy</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63353"><time pubdate datetime="2012-03-17T08:45:13+00:00">March 17, 2012 at 8:45 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I have a Mac OSX and i&#8217;ve been searching all over the web for a solution to ROBLOX. Everytime I go on and I press play for a game, it makes me install it even when I already installed it! Is anyone else having this problem?</p>
+<p>Any solutions?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-63382">
+		<article id="comment-63382" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Zaki1325</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63382"><time pubdate datetime="2012-03-17T15:05:50+00:00">March 17, 2012 at 3:05 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It might be on your mainscreen already it should say &#8220;Play Roblox&#8221;. If you find that just click it.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-63397">
+		<article id="comment-63397" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">hey</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63397"><time pubdate datetime="2012-03-17T17:13:44+00:00">March 17, 2012 at 5:13 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>If you have the version from the test site, and you try to use it on the regular website, it does that. And vice versa, I think.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-63405">
+		<article id="comment-63405" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">squirtydog</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63405"><time pubdate datetime="2012-03-17T18:18:21+00:00">March 17, 2012 at 6:18 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i do</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-63409">
+		<article id="comment-63409" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">chicka123</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63409"><time pubdate datetime="2012-03-17T18:48:26+00:00">March 17, 2012 at 6:48 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>You may be using a 64-bit browser. I recommend using Google Chrome.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-63352">
+		<article id="comment-63352" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">nurdislnklvm</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63352"><time pubdate datetime="2012-03-17T08:22:16+00:00">March 17, 2012 at 8:22 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i love civ 5</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-63351">
+		<article id="comment-63351" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">kingx</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63351"><time pubdate datetime="2012-03-17T08:20:51+00:00">March 17, 2012 at 8:20 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>roblox on 3ds &#8230;heck yeah&#8230; start working on that now developer people &#8230;</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-63361">
+		<article id="comment-63361" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Zeta</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63361"><time pubdate datetime="2012-03-17T10:45:11+00:00">March 17, 2012 at 10:45 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>You do realize that by &#8220;mobile devices&#8221; they mean ipad/iphone/ipod? If it was 3ds/ds/ it would take a large amomount of money and time to get it on a device that big&#8230; then again, apple and nineno are equally famous&#8230; whatever.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-63408">
+		<article id="comment-63408" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">chicka123</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63408"><time pubdate datetime="2012-03-17T18:47:06+00:00">March 17, 2012 at 6:47 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Heck no. 3DS dosen&#8217;t have nearly a gigabyte of RAM. ROBLOX probaly uses a few gigabites of RAM.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-3" id="li-comment-63437">
+		<article id="comment-63437" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">ROBLOXian</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63437"><time pubdate datetime="2012-03-18T02:05:51+00:00">March 18, 2012 at 2:05 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>A few GB OF RAM?! You gotta be kidding me thats impossible.. -_-<br />
+the 3ds has only 128mb of RAM. A Iphone 4s and Ipad 2(i think it has) has only a 512mb of RAM.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-3" id="li-comment-63985">
+		<article id="comment-63985" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Quenty</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63985"><time pubdate datetime="2012-03-21T14:31:53+00:00">March 21, 2012 at 2:31 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Networking would be a nightmare on the 3Ds.  The games themselves would be extremely laggy.  </p>
+<p>It would be better just to do something like the IPod app.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-63325">
+		<article id="comment-63325" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Mojang Representative of ROBLOX</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63325"><time pubdate datetime="2012-03-17T01:15:13+00:00">March 17, 2012 at 1:15 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>ROBLOX on Nintendo DS.<br />
+ROBLOX on iPad 1/2/3.<br />
+ROBLOX on Blackberry Playbook.</p>
+<p>All amazing ideas.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-63359">
+		<article id="comment-63359" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Aj1260</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63359"><time pubdate datetime="2012-03-17T10:15:07+00:00">March 17, 2012 at 10:15 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Studio on 3ds and mobile phones like smartphones</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-3" id="li-comment-63464">
+		<article id="comment-63464" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">mousercar</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63464"><time pubdate datetime="2012-03-18T07:23:53+00:00">March 18, 2012 at 7:23 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>PS3 compability?LINUX :D</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt depth-2" id="li-comment-63436">
+		<article id="comment-63436" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">ROBLOXian</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63436"><time pubdate datetime="2012-03-18T01:59:21+00:00">March 18, 2012 at 1:59 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>for the 3ds=AWESOMENESS!<br />
+for the wii=;D tears of joy<br />
+for the ps3=*faints*<br />
+for the xbox360=*heartattack*</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-63302">
+		<article id="comment-63302" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">catycat333</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63302"><time pubdate datetime="2012-03-16T19:12:25+00:00">March 16, 2012 at 7:12 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Civilization 5 is slow on my computer. My graphics card is integrated, sadly.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-63292">
+		<article id="comment-63292" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Bhug101</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63292"><time pubdate datetime="2012-03-16T18:03:41+00:00">March 16, 2012 at 6:03 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I hope to be able to use my iPad to play roblox games soon!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-63289">
+		<article id="comment-63289" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">MooDogCow</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63289"><time pubdate datetime="2012-03-16T17:25:00+00:00">March 16, 2012 at 5:25 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Not quite so. I have experiences playing with a user on a Mac-it lagged a ton. Although the system works, it needs a lot of fixing before ROBLOX is considered cross-platform.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-63287">
+		<article id="comment-63287" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">matthewcrackers</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63287"><time pubdate datetime="2012-03-16T17:19:55+00:00">March 16, 2012 at 5:19 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>sweet!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-63271">
+		<article id="comment-63271" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">subspacetabuu11</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63271"><time pubdate datetime="2012-03-16T15:46:30+00:00">March 16, 2012 at 3:46 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>great idea man</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-63267">
+		<article id="comment-63267" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">2sean12</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63267"><time pubdate datetime="2012-03-16T15:19:10+00:00">March 16, 2012 at 3:19 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Hope you make us a Roblox  for android.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-63328">
+		<article id="comment-63328" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Roflcopterkicker</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63328"><time pubdate datetime="2012-03-17T02:46:45+00:00">March 17, 2012 at 2:46 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I completely agree, my tablet may have a small battery life but it would be pretty awesome</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-63368">
+		<article id="comment-63368" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">SN0X</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63368"><time pubdate datetime="2012-03-17T11:55:15+00:00">March 17, 2012 at 11:55 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Yes! There are some people that don&#8217;t own or like Apple products, like me, you know! Android pwns!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-63261">
+		<article id="comment-63261" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Brickmason</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63261"><time pubdate datetime="2012-03-16T14:42:44+00:00">March 16, 2012 at 2:42 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It&#8217;s not really fair to call this a fail.  If Civ V were cross-platform compatible, you might have been stuck playing Civ V, which is a horrible fate.  </p>
+<p>Instead, you now have a bunch of hours free to delete Civ V and install Civ IV instead.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-63258">
+		<article id="comment-63258" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Quenty</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63258"><time pubdate datetime="2012-03-16T14:36:05+00:00">March 16, 2012 at 2:36 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Oh man.  ROBLOX is just getting more awesome by the day! I wish I could use ROBLOX anywhere, but I don&#8217;t see phones or Nintendo DS&#8217;s anytime soon. But you guys look like you might be able to create something cool &#8211; you can really get people&#8217;s hopes up.  I remember when Macs seemed like they wouldn&#8217;t work!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-63226">
+		<article id="comment-63226" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Maxwellgames</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63226"><time pubdate datetime="2012-03-16T11:38:53+00:00">March 16, 2012 at 11:38 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Relly I just want to see roblox running on iOS my self. Man I just wish you guys would let us have a preview of roblox running iOS but if I was roblox I would submit it today and schelde it to come out the day of the roblox game conference (have plenty of time to fix it if they don&#8217;t accept it). Like make a video of it progress so far David.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-63245">
+		<article id="comment-63245" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Brain97storm</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63245"><time pubdate datetime="2012-03-16T13:29:36+00:00">March 16, 2012 at 1:29 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Fyi &#8211; ROBLOX has posted a video!! You just have to look for it&#8230; The video shows a game run on the IPAD</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-63220">
+		<article id="comment-63220" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Halomaster771</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63220"><time pubdate datetime="2012-03-16T11:29:41+00:00">March 16, 2012 at 11:29 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>pumped</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-63211">
+		<article id="comment-63211" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Interesting</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63211"><time pubdate datetime="2012-03-16T10:40:09+00:00">March 16, 2012 at 10:40 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>So that&#8217;s why you were playing Civilization V this week?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-63210">
+		<article id="comment-63210" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Someone</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63210"><time pubdate datetime="2012-03-16T10:38:16+00:00">March 16, 2012 at 10:38 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>What about someone playing on a IPad with someone on a WII with someone on an XBox?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-63275">
+		<article id="comment-63275" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">dewpower123</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63275"><time pubdate datetime="2012-03-16T16:20:44+00:00">March 16, 2012 at 4:20 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I would love that roblox was sory      was moble our on a syetem but that will take a lot of money and about three years.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-63208">
+		<article id="comment-63208" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">doombringer42</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63208"><time pubdate datetime="2012-03-16T10:35:31+00:00">March 16, 2012 at 10:35 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>C++ is not &#8220;platform-independent&#8221;; the correct terminology is &#8220;cross-platform&#8221;, as referred to in the title.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-63204">
+		<article id="comment-63204" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Gangstaboy21</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63204"><time pubdate datetime="2012-03-16T10:31:30+00:00">March 16, 2012 at 10:31 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>So cool! now maybe i can play at school hehe</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-63197">
+		<article id="comment-63197" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Jason5000</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63197"><time pubdate datetime="2012-03-16T10:00:02+00:00">March 16, 2012 at 10:00 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Hope it&#8217;s out for other iOS devices besides iPad, then roblox would be outstanding.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-63187">
+		<article id="comment-63187" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">IrIshvampire</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63187"><time pubdate datetime="2012-03-16T08:44:26+00:00">March 16, 2012 at 8:44 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>IOS ROBLOX sounds cool but laggy at first</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-63254">
+		<article id="comment-63254" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Fortitudo</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63254"><time pubdate datetime="2012-03-16T13:56:59+00:00">March 16, 2012 at 1:56 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Yeah, he has a point. It can be laggy for me on PC, I&#8217;m afraid to imagine it on my iPod Touch. And wouldn&#8217;t it be a fairly large app to download?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-3" id="li-comment-63282">
+		<article id="comment-63282" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Zippers08</span> on <a href="http://blog.roblox.com/2012/03/roblox-built-for-cross-platform-play/comment-page-1/#comment-63282"><time pubdate datetime="2012-03-16T17:07:16+00:00">March 16, 2012 at 5:07 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>No. It wouldn&#8217;t. Just like many of Iphone-Ipod-Ipad apps would have all their data over the internet. Other wise you would be play out of date games by yourself all the time.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+		</ol>
+
+		
+	
+											
+
+</div><!-- #comments -->
+
+				
+			</div><!-- #content -->
+		</div><!-- #primary -->
+		<div id="secondary" class="widget-area" role="complementary">
+			<aside id="search-3" class="widget widget_search"><div class="aside widget_search"><h3 class="widget-title">Search</h3>	<form method="get" id="searchform" action="http://blog.roblox.com/">
+		<label for="s" class="assistive-text">Search</label>
+		<input type="text" class="field" name="s" id="s" placeholder="Search" />
+		<input type="submit" class="submit" name="submit" id="searchsubmit" value="Search" />
+	</form>
+</div></aside><aside id="text-11" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><a href="http://blog.roblox.com/roblox-conference-2012/" > <img src="http://blog.roblox.com/wp-content/uploads/2012/05/sidebar.png" alt="RGC 2012" /></a></div>
+		</div></aside><div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					<aside id="roblox_tweets" class="widget widget_text">
+	<div class="aside widget_text">	<h3 class="widget-title"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/icon-twitter.png"> Twitter</h3>
+			<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=massively"><img src="https://si0.twimg.com/profile_images/1115473487/m_tv_logo_normal.jpg" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=massively">massively</a>
+ <blockquote class="twitter-tweet"><p>Roblox CEO David Baszucki talks blocks, building, and learning through play: <a href="http://t.co/4pGL1ycQ" title="http://ow.ly/bfsEb">ow.ly/bfsEb</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet"><p>@<a href="https://twitter.com/ROBLOX">ROBLOX</a> and @<a href="https://twitter.com/stickmasterluke">stickmasterluke</a> are mentioned in a Wall Street Journal Professional article about young tech talent: <a href="http://t.co/1Xdj2hyo" title="http://ow.ly/bg41X">ow.ly/bg41X</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet"><p>Watch this video review of Lumber Tycoon, a ROBLOX game where the most efficient, business-savvy lumberjack wins. <a href="http://t.co/DitQZQBu" title="http://ow.ly/bekam">ow.ly/bekam</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" lang="fr"><p>@<a href="https://twitter.com/FPSGuruDotCom">FPSGuruDotCom</a> covers three of the best user-created FPS games in ROBLOX: <a href="http://t.co/4XRxQCxf" title="http://bit.ly/JCbqFp">bit.ly/JCbqFp</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet" lang="fr"><p>Exciting news: We've reduced ROBLOX Game Conference 2012 tickets to $10 each! <a href="http://t.co/rjn5hpb2" title="http://ow.ly/b8BA2">ow.ly/b8BA2</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+</div></aside>
+<aside id="advancedrecentposts-2" class="widget widget_advancedrecentposts"><div class="aside widget_advancedrecentposts"><h3 class="widget-title"><a href="http://blog.roblox.com/blog/">Recent Articles</a></h3><ul class="advanced-recent-posts"><li><span class="date"></span> <a href="http://blog.roblox.com/2012/06/how-to-build-a-fps-in-15-minuteswith-roblox/" title="How to Build a FPS in 15 Minutes with ROBLOX" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/06/ROBLOX-FPS-Screenshot-1024x669.png" title="How to Build a FPS in 15 Minutes with ROBLOX" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/06/how-to-build-a-fps-in-15-minuteswith-roblox/" title="How to Build a FPS in 15 Minutes with ROBLOX" >How to Build a FPS in 15 Minutes with ROBLOX</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/" title="Responding to User Feedback, V4" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/roblox_player.jpg" title="Responding to User Feedback, V4" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/05/responding-to-user-feedback-v4/" title="Responding to User Feedback, V4" >Responding to User Feedback, V4</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/05/roblox-game-conference-events-presentations-and-activities/" title="ROBLOX Game Conference: Events, Presentations and Activities" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/02/rgcLogo_small-150x150.jpg" title="ROBLOX Game Conference: Events, Presentations and Activities" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/05/roblox-game-conference-events-presentations-and-activities/" title="ROBLOX Game Conference: Events, Presentations and Activities" >ROBLOX Game Conference: Events, Presentations and Activities</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/05/10698/" title="Weekly ROBLOX Roundup: May 27, 2012" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/weekly_roundup.jpg" title="Weekly ROBLOX Roundup: May 27, 2012" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/05/10698/" title="Weekly ROBLOX Roundup: May 27, 2012" >Weekly ROBLOX Roundup: May 27, 2012</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/05/join-roblox-for-a-ro-quake-play-test-today-at-430-pt/" title="Join ROBLOX for a Network Performance Playtest Today at 4:30 PST" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/05/ROBLOX-Vs-Quake-Comparison.png" title="Join ROBLOX for a Network Performance Playtest Today at 4:30 PST" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/05/join-roblox-for-a-ro-quake-play-test-today-at-430-pt/" title="Join ROBLOX for a Network Performance Playtest Today at 4:30 PST" >Join ROBLOX for a Network Performance Playtest Today at 4:30 PST</a></li></ul></div></aside><aside id="text-5" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><h2> <a href="http://blog.roblox.com/blog-mailing-list-signup-form/" >Sign Up for Blog Updates</a> </h2></div>
+		</div></aside><aside id="categories-3" class="widget widget_categories"><div class="aside widget_categories"><h3 class="widget-title">Categories</h3>		<ul>
+	<li class="cat-item cat-item-28"><a href="http://blog.roblox.com/category/announcements/" title="View all posts filed under Announcements">Announcements</a>
+</li>
+	<li class="cat-item cat-item-2"><a href="http://blog.roblox.com/category/news/tales-from-the-pixel-mines/" title="Discussion of technical issues related to the development of Roblox">Bits and Bytes</a>
+</li>
+	<li class="cat-item cat-item-8"><a href="http://blog.roblox.com/category/news/contests/" title="Announcements, updates, and results of official ROBLOX contests.">Contests</a>
+</li>
+	<li class="cat-item cat-item-5"><a href="http://blog.roblox.com/category/news/deep-alpha/" title="Discussion of features so new they haven&#039;t even made it to alpha status">Deep Alpha</a>
+</li>
+	<li class="cat-item cat-item-3"><a href="http://blog.roblox.com/category/news/design-docs/" title="Discussion relating to Roblox design decisions">Design Docs</a>
+</li>
+	<li class="cat-item cat-item-35"><a href="http://blog.roblox.com/category/education/" title="View all posts filed under Education">Education</a>
+</li>
+	<li class="cat-item cat-item-36"><a href="http://blog.roblox.com/category/gaming/" title="View all posts filed under Gaming">Gaming</a>
+</li>
+	<li class="cat-item cat-item-1"><a href="http://blog.roblox.com/category/news/" title="General Roblox news">News</a>
+</li>
+	<li class="cat-item cat-item-4"><a href="http://blog.roblox.com/category/news/release-notes/" title="Find out what is new in the current release of Roblox">Release Notes</a>
+</li>
+	<li class="cat-item cat-item-6"><a href="http://blog.roblox.com/category/news/reports-from-robloxia/" title="Articles about our players and staff members.">Reports From Robloxia</a>
+</li>
+	<li class="cat-item cat-item-33"><a href="http://blog.roblox.com/category/news/reviews/" title="View all posts filed under Reviews">Reviews</a>
+</li>
+	<li class="cat-item cat-item-34"><a href="http://blog.roblox.com/category/tech/" title="View all posts filed under Tech">Tech</a>
+</li>
+	<li class="cat-item cat-item-14"><a href="http://blog.roblox.com/category/news/tutorials/" title="Videos and articles about how to do almost everything on ROBLOX.">Tutorials</a>
+</li>
+	<li class="cat-item cat-item-21"><a href="http://blog.roblox.com/category/uncategorized/" title="View all posts filed under Uncategorized">Uncategorized</a>
+</li>
+		</ul>
+</div></aside><aside id="linkcat-9" class="widget widget_links"><div class="aside widget_links"><h3 class="widget-title">ROBLOX</h3>
+	<ul class='xoxo blogroll'>
+<li><a href="http://wiki.roblox.com" title="Articles for Lua scripting and building in ROBLOX Studio." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com']);">Building/Scripting Wiki</a></li>
+<li><a href="http://www.facebook.com/roblox" rel="me" title="ROBLOX Facebook Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.facebook.com/roblox']);">Facebook</a></li>
+<li><a href="http://www.roblox.com/Parents.aspx" rel="me" title="The Parent&#8217;s section of the ROBLOX website." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.roblox.com/Parents.aspx']);">Parents</a></li>
+<li><a href="http://wiki.roblox.com/index.php/Change_Log" rel="me" title="A list of changes in each update of ROBLOX." target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com/index.php/Change_Log']);">Product Change Log</a></li>
+<li><a href="http://blog.roblox.com/?feed=rss" rel="me" title="RSS feed of this blog.">RSS Feed</a></li>
+<li><a href="http://www.twitter.com/roblox" rel="me" title="ROBLOX Twitter Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.twitter.com/roblox']);">Twitter</a></li>
+<li><a href="http://community.roblox.com/wallpapers" title="ROBLOX wallpapers for your computer desktop." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://community.roblox.com/wallpapers']);">Wallpapers</a></li>
+<li><a href="http://www.youtube.com/roblox" rel="me" title="ROBLOX YouTube Channel" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.youtube.com/roblox']);">YouTube</a></li>
+
+	</ul>
+</div></aside>
+<aside id="archives-3" class="widget widget_archive"><div class="aside widget_archive"><h3 class="widget-title">Archives</h3>		<select name="archive-dropdown" onchange='document.location.href=this.options[this.selectedIndex].value;'> <option value="">Select Month</option> 	<option value='http://blog.roblox.com/2012/06/'> June 2012 </option>
+	<option value='http://blog.roblox.com/2012/05/'> May 2012 </option>
+	<option value='http://blog.roblox.com/2012/04/'> April 2012 </option>
+	<option value='http://blog.roblox.com/2012/03/'> March 2012 </option>
+	<option value='http://blog.roblox.com/2012/02/'> February 2012 </option>
+	<option value='http://blog.roblox.com/2012/01/'> January 2012 </option>
+	<option value='http://blog.roblox.com/2011/12/'> December 2011 </option>
+	<option value='http://blog.roblox.com/2011/11/'> November 2011 </option>
+	<option value='http://blog.roblox.com/2011/10/'> October 2011 </option>
+	<option value='http://blog.roblox.com/2011/09/'> September 2011 </option>
+	<option value='http://blog.roblox.com/2011/08/'> August 2011 </option>
+	<option value='http://blog.roblox.com/2011/07/'> July 2011 </option>
+	<option value='http://blog.roblox.com/2011/06/'> June 2011 </option>
+	<option value='http://blog.roblox.com/2011/05/'> May 2011 </option>
+	<option value='http://blog.roblox.com/2011/04/'> April 2011 </option>
+	<option value='http://blog.roblox.com/2011/03/'> March 2011 </option>
+	<option value='http://blog.roblox.com/2011/02/'> February 2011 </option>
+	<option value='http://blog.roblox.com/2011/01/'> January 2011 </option>
+	<option value='http://blog.roblox.com/2010/12/'> December 2010 </option>
+	<option value='http://blog.roblox.com/2010/11/'> November 2010 </option>
+	<option value='http://blog.roblox.com/2010/10/'> October 2010 </option>
+	<option value='http://blog.roblox.com/2010/09/'> September 2010 </option>
+	<option value='http://blog.roblox.com/2010/08/'> August 2010 </option>
+	<option value='http://blog.roblox.com/2010/07/'> July 2010 </option>
+	<option value='http://blog.roblox.com/2010/06/'> June 2010 </option>
+	<option value='http://blog.roblox.com/2010/05/'> May 2010 </option>
+	<option value='http://blog.roblox.com/2010/04/'> April 2010 </option>
+	<option value='http://blog.roblox.com/2010/03/'> March 2010 </option>
+	<option value='http://blog.roblox.com/2010/02/'> February 2010 </option>
+	<option value='http://blog.roblox.com/2010/01/'> January 2010 </option>
+	<option value='http://blog.roblox.com/2009/12/'> December 2009 </option>
+	<option value='http://blog.roblox.com/2009/11/'> November 2009 </option>
+	<option value='http://blog.roblox.com/2009/10/'> October 2009 </option>
+	<option value='http://blog.roblox.com/2009/09/'> September 2009 </option>
+	<option value='http://blog.roblox.com/2009/08/'> August 2009 </option>
+	<option value='http://blog.roblox.com/2009/07/'> July 2009 </option>
+	<option value='http://blog.roblox.com/2009/06/'> June 2009 </option>
+	<option value='http://blog.roblox.com/2009/05/'> May 2009 </option>
+	<option value='http://blog.roblox.com/2009/04/'> April 2009 </option>
+	<option value='http://blog.roblox.com/2009/03/'> March 2009 </option>
+	<option value='http://blog.roblox.com/2009/02/'> February 2009 </option>
+	<option value='http://blog.roblox.com/2009/01/'> January 2009 </option>
+	<option value='http://blog.roblox.com/2008/12/'> December 2008 </option>
+	<option value='http://blog.roblox.com/2008/11/'> November 2008 </option>
+	<option value='http://blog.roblox.com/2008/10/'> October 2008 </option>
+	<option value='http://blog.roblox.com/2008/09/'> September 2008 </option>
+	<option value='http://blog.roblox.com/2008/08/'> August 2008 </option>
+	<option value='http://blog.roblox.com/2008/07/'> July 2008 </option>
+	<option value='http://blog.roblox.com/2008/06/'> June 2008 </option>
+	<option value='http://blog.roblox.com/2008/05/'> May 2008 </option>
+	<option value='http://blog.roblox.com/2008/04/'> April 2008 </option>
+	<option value='http://blog.roblox.com/2008/03/'> March 2008 </option>
+	<option value='http://blog.roblox.com/2008/02/'> February 2008 </option>
+	<option value='http://blog.roblox.com/2008/01/'> January 2008 </option>
+	<option value='http://blog.roblox.com/2007/12/'> December 2007 </option>
+	<option value='http://blog.roblox.com/2007/11/'> November 2007 </option>
+	<option value='http://blog.roblox.com/2007/10/'> October 2007 </option>
+	<option value='http://blog.roblox.com/2007/09/'> September 2007 </option>
+	<option value='http://blog.roblox.com/2007/08/'> August 2007 </option>
+	<option value='http://blog.roblox.com/2007/07/'> July 2007 </option>
+	<option value='http://blog.roblox.com/2007/06/'> June 2007 </option>
+	<option value='http://blog.roblox.com/2007/05/'> May 2007 </option>
+	<option value='http://blog.roblox.com/2007/04/'> April 2007 </option>
+	<option value='http://blog.roblox.com/2007/03/'> March 2007 </option>
+	<option value='http://blog.roblox.com/2007/02/'> February 2007 </option>
+	<option value='http://blog.roblox.com/2007/01/'> January 2007 </option>
+	<option value='http://blog.roblox.com/2006/12/'> December 2006 </option>
+ </select>
+</div></aside>		</div><!-- #secondary .widget-area -->
+		<div class="clearBreak"></div>
+	</div><!-- #main -->
+	<div class="clearBreak"></div>
+</div><!-- #page -->
+	<footer id="colophon" role="contentinfo">
+		<div id="bottomFooter">
+			<div class="inner">
+				
+				
+<div id="supplementary" class="two">
+		<div id="first" class="widget-area" role="complementary">
+		<aside id="text-8" class="widget widget_text">			<div class="textwidget"><p class="logo">
+    	<a href="http://roblox.com">
+      	<span style="font-weight:900;">ROBLOX</span>
+        <span style="font-family:Arial, Helvetica, sans-serif">.com</span>
+      </a>
+    </p></div>
+		</aside>	</div><!-- #first .widget-area -->
+	
+		<div id="second" class="widget-area" role="complementary">
+		<aside id="nav_menu-3" class="widget widget_nav_menu"><div class="menu-main-footer-container"><ul id="menu-main-footer" class="menu"><li id="menu-item-6513" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6513"><a href="http://blog.roblox.com" >Blog Home</a></li>
+<li id="menu-item-8138" class="copyright menu-item menu-item-type-custom menu-item-object-custom menu-item-8138"><a href="#">©2012 ROBLOX Corporation</a></li>
+</ul></div></aside>	</div><!-- #second .widget-area -->
+	
+	</div><!-- #supplementary -->	
+				<div id="site-generator">
+										
+				</div>
+			</div>
+		</div>
+	</footer><!-- #colophon -->
+
+
+<!-- Lightbox Plus v2.3 - 2011.08.11 - Message: 0-->
+<script type="text/javascript">
+jQuery(document).ready(function($){
+  $("a[rel*=lightbox]").colorbox({opacity:0.8});
+});
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/lightbox-plus/js/jquery.colorbox-min.js?ver=1.3.17.2'></script>
+<!--stats_footer_test--><script src="http://stats.wordpress.com/e-201222.js" type="text/javascript"></script>
+<script type="text/javascript">
+st_go({blog:'11460318',v:'ext',post:'8027'});
+var load_cmc = function(){linktracker_init(11460318,8027,2);};
+if ( typeof addLoadEvent != 'undefined' ) addLoadEvent(load_cmc);
+else load_cmc();
+</script>
+
+</body>
+</html>

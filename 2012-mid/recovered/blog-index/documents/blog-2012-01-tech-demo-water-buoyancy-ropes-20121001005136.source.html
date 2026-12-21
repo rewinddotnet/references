@@ -1,0 +1,1737 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html dir="ltr" lang="en-US">
+<!--<![endif]-->
+<head>
+<script charset="utf-8" src="http://widgets.twimg.com/j/2/widget.js"></script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width" />
+<title>Tech Demo: Water, Buoyancy and Ropes | Roblox Blog</title>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style.css" />
+<link rel="pingback" href="http://blog.roblox.com/xmlrpc.php" />
+<!--[if lt IE 9]>
+<script src="http://blog.roblox.com/wp-content/themes/twentyeleven/js/html5.js" type="text/javascript"></script>
+<![endif]-->
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Feed" href="http://blog.roblox.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Comments Feed" href="http://blog.roblox.com/comments/feed/" />
+				
+	<script type="text/javascript">//<![CDATA[
+	// Google Analytics for WordPress by Yoast v4.2.3 | http://yoast.com/wordpress/google-analytics/
+	var _gaq = _gaq || [];
+	_gaq.push(['_setAccount','UA-486632-6']);
+	_gaq.push(['_trackPageview']);
+	(function() {
+		var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+	})();
+	//]]></script>
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Tech Demo: Water, Buoyancy and Ropes Comments Feed" href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/feed/" />
+<link rel='stylesheet' id='roblox-tweet-picker-css'  href='http://blog.roblox.com/wp-content/plugins/roblox-tweet-picker/style.css?ver=3.3.1' type='text/css' media='all' />
+<link rel='stylesheet' id='lightboxStyle-css'  href='http://blog.roblox.com/wp-content/plugins/lightbox-plus/css/shadowed/colorbox.css?ver=2.0.2' type='text/css' media='screen' />
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/jquery/jquery.js?ver=1.7.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/waypoints.min.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/roblox-global.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/comment-reply.js?ver=20090102'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://blog.roblox.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://blog.roblox.com/wp-includes/wlwmanifest.xml" /> 
+<link rel='prev' title='iPad Tech Demo' href='http://blog.roblox.com/2012/01/ipad-tech-demo/' />
+<link rel='next' title='Tech Demo: Dynamic Lighting Exploration' href='http://blog.roblox.com/2012/01/tech-demo-dynamic-lighting-exploration/' />
+<meta name="generator" content="WordPress 3.3.1" />
+<link rel='shortlink' href='http://wp.me/pM5lQ-1PG' />
+
+<!-- All in One SEO Pack 1.6.13.8 by Michael Torbert of Semper Fi Web Design[491,548] -->
+<meta name="description" content="Demo of upcoming feature: Improvements to the physics engine and realistic features of ROBLOX including ropes, springs, water, and buoyancy in water." />
+<meta name="keywords" content="roblox, water, ropes, springs, physics, simulation, particle,buoyancy,physics,rope,water,deep alpha,tech" />
+<link rel="canonical" href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/" />
+<!-- /all in one seo pack -->
+<script charset="utf-8" type="text/javascript">var switchTo5x=true;</script><script charset="utf-8" type="text/javascript" src="http://w.sharethis.com/button/buttons.js"></script><script type="text/javascript">stLight.options({publisher:'2f124f11-5f14-44c5-84ad-6c6a11bec982'});var st_type='wordpress3.3.1';</script><link rel="stylesheet" type="text/css" href="http://blog.roblox.com/wp-content/plugins/social-media-widget/social_widget.css" />
+<style type="text/css">
+body.custom-background { background-color: #fff; }
+</style>
+<meta property="og:title" content="Tech Demo: Water, Buoyancy and Ropes" />
+<meta property="og:image" content="http://community.roblox.com/wp-content/uploads/2012/01/circleR_128px.png" />
+<meta property="fb:app_id" content="138850326224710" />
+<meta property="og:description" content="Hack Week coverage continues with a unified tech demo by Dan Ignatoff, Erik Cassel and Tim Loduha showing water, buoyancy and ropes working together.  Water and Buoyancy Dan and Erik teamed up on the water..." />
+<!--[if lte IE 7]>
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style_ie7.css" />
+<![endif]-->
+</head>
+
+<!-- Makes the nav bar fixed when it reaches the top of the page -->
+<script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js'></script>
+<script type='text/javascript'>
+$(window).load(function(){
+    $(window).scroll(function(){
+        if($(window).scrollTop()>44){
+            $('#top_nav').css('position', 'fixed');
+            $('#top_nav').css('top', 0);
+        } else {
+            $('#top_nav').css('position', 'absolute');
+            $('#top_nav').css('top', 45);
+        }
+    });
+});
+</script>
+
+<!-- Hides thick header if javascript is disabled -->
+<noscript>
+  <style>
+  #header, .header_content {background:none;height:31px;}
+  #top_nav {position:fixed !important;top:0px;}
+  .big_logo {display:none;}
+  </style>
+</noscript>
+
+<body class="single single-post postid-7048 single-format-standard custom-background singular two-column right-sidebar">
+<header id="branding" role="banner">
+
+<div id="header">
+  <div class="header_content">
+    <a href="http://www.roblox.com" class="big_logo"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-big.png"/></a>
+    <div id="top_nav">
+      <div class="top_nav-content">
+        <a href="http://roblox.com/" style="float:left"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/img-logo-small.png"/></a>
+    	<div id="menuMain">
+	  <nav id="access" role="navigation">
+	    <h3 class="assistive-text">Main menu</h3>
+	    	    <div class="skip-link"><a class="assistive-text" href="#content" title="Skip to primary content">Skip to primary content</a></div>
+	    <div class="skip-link"><a class="assistive-text" href="#secondary" title="Skip to secondary content">Skip to secondary content</a></div>
+	    	    <div class="menu-utilities-container"><ul id="menu-utilities" class="menu"><li id="menu-item-7056" class="active menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-7056"><a href="http://blog.roblox.com" >Blog</a></li>
+<li id="menu-item-6648" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6648"><a href="http://corp.roblox.com/" >About Us</a></li>
+<li id="menu-item-6649" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6649"><a href="http://corp.roblox.com/leadership" >Leadership</a></li>
+<li id="menu-item-6650" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6650"><a href="http://corp.roblox.com/jobs" >Jobs</a></li>
+<li id="menu-item-6509" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6509"><a href="http://corp.roblox.com/roblox-press" >Press</a></li>
+<li id="menu-item-8783" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8783"><a href="http://corp.roblox.com/contact-us" >Contact</a></li>
+</ul></div>	  </nav><!-- #access -->	
+	</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</header><!-- #branding -->
+
+<div id="page" class="hfeed">
+	<div id="main">
+		<div id="primary">
+			<div id="content" role="main">
+
+				<div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					
+					<nav id="nav-single">
+						<h3 class="assistive-text">Post navigation</h3>
+						<span class="nav-previous"><a href="http://blog.roblox.com/2012/01/ipad-tech-demo/" rel="prev"><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Previous</a></span>
+						<span class="nav-next"><a href="http://blog.roblox.com/2012/01/tech-demo-dynamic-lighting-exploration/" rel="next">Next <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a></span>
+					</nav><!-- #nav-single -->
+
+					
+<article id="post-7048" class="post-7048 post type-post status-publish format-standard hentry category-deep-alpha category-tech tag-buoyancy tag-physics tag-rope tag-water">
+	<div class="article">
+		<header class="entry-header">
+			<h1 class="entry-title">Tech Demo: Water, Buoyancy and Ropes</h1>
+	
+						<div class="entry-meta">
+				<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/builderman/" title="View all posts by David Baszucki" rel="author">David Baszucki</a></span></span> - <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/" title="8:14 pm" rel="bookmark"><time class="entry-date" datetime="2012-01-18T20:14:09+00:00" pubdate>January 18, 2012</time></a>			</div><!-- .entry-meta -->
+					</header><!-- .entry-header -->
+	
+		<div class="entry-content">
+			<p><em><a href="http://community.roblox.com/archives/6751" >Hack Week</a> coverage continues with a unified tech demo by Dan Ignatoff, <a href="http://community.roblox.com/archives/2083" >Erik Cassel</a> and Tim Loduha showing water, buoyancy and ropes working together.</em></p>
+<iframe src="http://www.youtube.com/embed/6WLs1_Ndv9w?rel=0" frameborder="0" width="530" height="350" allowfullscreen></iframe>
+<p><span id="more-7048"></span></p>
+<h1>Water and Buoyancy</h1>
+<p>Dan and Erik teamed up on the water and buoyancy simulation shown in the video. Dan has been working with many types of water simulation, including grid-based and particle based methods. We are showing a grid-based method here, but Dan has also mocked up a Smoothed Particle Hydrodynamics (SPH) model. We have not finalized the method we will use or ship date. In the demo you can see wedging at the lake/shore interface, which we will work out prior to shipping.</p>
+<p>Erik Cassel has created a buoyancy enhancement to the <a href="http://blog.roblox.com/2011/12/brief-history-physics-video-games/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=brief-history-physics-video-games" >physics engine</a> that interacts with Dan&#8217;s water simulator. Erik is modelling both density and viscosity in the simulation.  He is keying object density off material, so that less dense objects (wood, plastic) float, while denser objects (metal, rock) sink. The equations of motion and collision detection methods governing buoyancy are very similar to those used for rigid body motion in ROBLOX, so the integration was relatively straightforward.</p>
+<p>The demo does not include swim and wade states for characters (in development), so in Erik&#8217;s demo his character just walks along the bottom of the lake.</p>
+<p>Tim Loduha has been improving our rigid body physics engine and gives a peek at more mechanical parts with the rope bridge. As the bridge falls into the water you get to see water, buoyancy and ropes all working together in the same physics simulation. This is a tech demo from hack week at ROBLOX, so right now we do not have specific ship dates.</p>
+			<div class='wpfblike' ><fb:like href='http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/' layout='default' show_faces='false' width='400' action='like' colorscheme='light' send='false' /></div>
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='Tech Demo: Water, Buoyancy and Ropes' st_url='http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='Tech Demo: Water, Buoyancy and Ropes @ROBLOX' st_url='http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='Tech Demo: Water, Buoyancy and Ropes' st_url='http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='Tech Demo: Water, Buoyancy and Ropes' st_url='http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/' displayText='share'></span>
+		</div>					</div><!-- .entry-content -->
+	
+		<footer class="entry-meta">
+			Posted in <a href="http://blog.roblox.com/category/news/deep-alpha/" title="View all posts in Deep Alpha" rel="category tag">Deep Alpha</a>, <a href="http://blog.roblox.com/category/tech/" title="View all posts in Tech" rel="category tag">Tech</a> and tagged <a href="http://blog.roblox.com/tag/buoyancy/" rel="tag">buoyancy</a>, <a href="http://blog.roblox.com/tag/physics/" rel="tag">physics</a>, <a href="http://blog.roblox.com/tag/rope/" rel="tag">rope</a>, <a href="http://blog.roblox.com/tag/water/" rel="tag">Water</a> by <a href="http://blog.roblox.com/author/builderman/">David Baszucki</a>. Bookmark the <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/" title="Permalink to Tech Demo: Water, Buoyancy and Ropes" rel="bookmark">permalink</a>.				
+						<div id="author-info">
+				<div id="author-avatar">
+					<img alt='' src='http://0.gravatar.com/avatar/281e7ce3641328019e5c23842166591e?s=68&amp;d=http%3A%2F%2Fblog.roblox.com%2Fwp-includes%2Fimages%2Fblank.gif&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' />				</div><!-- #author-avatar -->
+				<div id="author-description">
+					<h2>About David Baszucki</h2>
+					Founder, co-creator and CEO of ROBLOX. <a href="http://twitter.com/#!/DavidBaszucki">@DavidBaszucki on Twitter</a>					<div id="author-link">
+						<a href="http://blog.roblox.com/author/builderman/" rel="author">
+							View all posts by David Baszucki <span class="meta-nav">&rarr;</span>						</a>
+					</div><!-- #author-link	-->
+				</div><!-- #author-description -->
+			</div><!-- #entry-author-info -->
+					</footer><!-- .entry-meta -->
+	</div><!-- .article-7048 -->
+</article><!-- #post-7048 -->
+
+						<div id="comments">
+	
+	
+			<h2 id="comments-title">
+			153 thoughts on &ldquo;<span>Tech Demo: Water, Buoyancy and Ropes</span>&rdquo;		</h2>
+
+				<nav id="comment-nav-above">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-1/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+		<ol class="commentlist">
+				<li class="comment even thread-even depth-1" id="li-comment-69867">
+		<article id="comment-69867" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Morph365the3rd</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-69867"><time pubdate datetime="2012-04-02T12:43:24+00:00">April 2, 2012 at 12:43 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>When is it relased??</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-68891">
+		<article id="comment-68891" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">jwald123</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-68891"><time pubdate datetime="2012-03-31T20:58:56+00:00">March 31, 2012 at 8:58 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>COME ON JUST RELEASE IT I NEED IT SO BAD :/</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-67202">
+		<article id="comment-67202" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">mark1023</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-67202"><time pubdate datetime="2012-03-27T14:55:36+00:00">March 27, 2012 at 2:55 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>not cool your copyrighting minecraft!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-67703">
+		<article id="comment-67703" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">SpeedRacer817</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-67703"><time pubdate datetime="2012-03-28T14:44:48+00:00">March 28, 2012 at 2:44 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This doesnt even look like minecraft -.- and roblox isn&#8217;t copying them so stop accusing roblox for copying minecraft!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-66391">
+		<article id="comment-66391" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">ziplocBag</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-66391"><time pubdate datetime="2012-03-25T06:48:29+00:00">March 25, 2012 at 6:48 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>NO WAY! EPIC!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-66293">
+		<article id="comment-66293" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Questesep</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-66293"><time pubdate datetime="2012-03-25T01:11:32+00:00">March 25, 2012 at 1:11 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Love it when is it published?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-66138">
+		<article id="comment-66138" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">onion978</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-66138"><time pubdate datetime="2012-03-24T17:47:06+00:00">March 24, 2012 at 5:47 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>when does it come out :P</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-64453">
+		<article id="comment-64453" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">varickpwnsall1</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-64453"><time pubdate datetime="2012-03-22T17:44:12+00:00">March 22, 2012 at 5:44 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>FORGET THE DEMO! PUT IT UP NOW PLEASE :P</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-62839">
+		<article id="comment-62839" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">pchoo1006</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-62839"><time pubdate datetime="2012-03-13T05:26:30+00:00">March 13, 2012 at 5:26 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Love the idea. :D!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-61856">
+		<article id="comment-61856" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">nickyboy160160</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-61856"><time pubdate datetime="2012-03-01T18:58:18+00:00">March 1, 2012 at 6:58 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>COOL! CANT WAIT! :D</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-60540">
+		<article id="comment-60540" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/0a268514f54d58439829ccfba4ce957b?s=68&amp;d=http%3A%2F%2Fblog.roblox.com%2Fwp-includes%2Fimages%2Fblank.gif&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' /><span class="fn"><a href="http://www4.pf-x.net/%7Ezippawa/kakoblog/index.php?mode=res_view&#038;no=176" onclick="javascript:_gaq.push(['_trackEvent','outbound-commentauthor','http://www4.pf-x.net']);"  rel='external nofollow' class='url'>Shannon</a></span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-60540"><time pubdate datetime="2012-02-16T08:42:00+00:00">February 16, 2012 at 8:42 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Visited your site through Reddit. You know I am signing up to your feed.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-60519">
+		<article id="comment-60519" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">coolransom12</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-60519"><time pubdate datetime="2012-02-15T22:02:17+00:00">February 15, 2012 at 10:02 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cant wait :D</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-60513">
+		<article id="comment-60513" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">tHEDUdE649</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-60513"><time pubdate datetime="2012-02-15T18:26:52+00:00">February 15, 2012 at 6:26 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Configure it so that a certain amount on studs you go inside to the water.<br />
+Like if you&#8217;re 100 studs in the sky or something and you jump off, you wont just go like, WHEEEW, plop, and not sink to the bottom and come back up.<br />
+Make it so that Its REALLY buoyancy. New material, Carbon Fibre. Thank you for your time.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-60469">
+		<article id="comment-60469" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Jeffrey Smith</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-60469"><time pubdate datetime="2012-02-15T11:42:45+00:00">February 15, 2012 at 11:42 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Bless you for the material, and the website certainly looks terrific. Just what word press theme are you using?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-60449">
+		<article id="comment-60449" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Tonystark1180</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-60449"><time pubdate datetime="2012-02-15T01:09:28+00:00">February 15, 2012 at 1:09 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Hurry up I cant wait!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-60268">
+		<article id="comment-60268" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://1.gravatar.com/avatar/7883fec3957dca32641580c41784f707?s=68&amp;d=http%3A%2F%2Fblog.roblox.com%2Fwp-includes%2Fimages%2Fblank.gif&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' /><span class="fn"><a href="http://roblox.com"   rel='external nofollow' class='url'>Nullmario45</a></span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-60268"><time pubdate datetime="2012-02-13T12:35:54+00:00">February 13, 2012 at 12:35 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>When will this come out? I can&#8217;t wait!!! But what would happen if u shoot the water with the rocket, would the water turn into particals and fly up into the air?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-60006">
+		<article id="comment-60006" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://0.gravatar.com/avatar/e357fb50da719f8efccdaaedd4c056b7?s=68&amp;d=http%3A%2F%2Fblog.roblox.com%2Fwp-includes%2Fimages%2Fblank.gif&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' /><span class="fn">Shaydesilva</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-60006"><time pubdate datetime="2012-02-10T10:41:42+00:00">February 10, 2012 at 10:41 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>REALLY lookin forward to this, can you make a bungee jump game???</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-59998">
+		<article id="comment-59998" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://1.gravatar.com/avatar/fe2a0e328580a9fb9a8b1b31174a7dbb?s=68&amp;d=http%3A%2F%2Fblog.roblox.com%2Fwp-includes%2Fimages%2Fblank.gif&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' /><span class="fn">ANONYMOUSGUYLOLO</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-59998"><time pubdate datetime="2012-02-10T09:30:59+00:00">February 10, 2012 at 9:30 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Maybe, a primitve particle/voxel hybrid system could be used to make relatively chunky particle simulation for waterfalls or whatever your little hearts desire. Another thing to minimize lag with particle fluid would be &#8220;baking&#8221; any water that isn&#8217;t going to change position, or is unreachable to players, so that it already knows the transformations and stuff it has to undergo (yep, I use blender).</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-59509">
+		<article id="comment-59509" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Joker</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-59509"><time pubdate datetime="2012-02-06T04:23:21+00:00">February 6, 2012 at 4:23 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>The Water should Fill Up spaces. Would we be Able to Create Spheres with Landmine Scripts that Float Around ?? I would love to make Water Mines. Anyway I think it should be Particle-Based and not Grid-Based.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-59388">
+		<article id="comment-59388" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">zugabup</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-59388"><time pubdate datetime="2012-02-05T08:29:36+00:00">February 5, 2012 at 8:29 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I love the new things the creators are making, it makes Roblox feel so real. What will they come up with next? The skys the limit, next thing you know they&#8217;re making dragons that breath ice cream. That the dream. :3</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-59382">
+		<article id="comment-59382" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">SayThatAgain</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-59382"><time pubdate datetime="2012-02-05T07:33:23+00:00">February 5, 2012 at 7:33 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I love this so much; can&#8217;t wait!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58124">
+		<article id="comment-58124" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">discreetairsoft</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58124"><time pubdate datetime="2012-02-02T16:24:57+00:00">February 2, 2012 at 4:24 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Make it take the form of its suroundings like real water.<br />
+Change the amount that it stick and breaks apart and look so you can make (for example) oil or elmers glue. Please put my ideas into consiteration.</p>
+<p>Thank you david for another amazing demo.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58123">
+		<article id="comment-58123" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">goteks909</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58123"><time pubdate datetime="2012-02-02T13:46:38+00:00">February 2, 2012 at 1:46 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Nice job, but I agree with Skatertater, the particle based fluids method, and it&#8217;ll be better</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58119">
+		<article id="comment-58119" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Skatertater</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58119"><time pubdate datetime="2012-02-01T18:58:09+00:00">February 1, 2012 at 6:58 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I don&#8217;t like the grid based method. Go with the particle and maybe I&#8217;ll be interested in ROBLOX fluids&#8230;</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58118">
+		<article id="comment-58118" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Wapple8</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58118"><time pubdate datetime="2012-02-01T18:40:29+00:00">February 1, 2012 at 6:40 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>When this comes out, they should make it so when your generating terrain you could choose to generate it as several small islands.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58117">
+		<article id="comment-58117" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Markpizza</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58117"><time pubdate datetime="2012-02-01T10:33:12+00:00">February 1, 2012 at 10:33 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This idea is Awesome! I still don&#8217;t get why a lot of people hate this idea&#8230;</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58115">
+		<article id="comment-58115" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">legostarwars28</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58115"><time pubdate datetime="2012-02-01T07:33:22+00:00">February 1, 2012 at 7:33 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Can&#8217;t wait until this is out!!!!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58112">
+		<article id="comment-58112" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Zeta501</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58112"><time pubdate datetime="2012-01-31T09:29:39+00:00">January 31, 2012 at 9:29 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Sea battles will be 100x better</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58111">
+		<article id="comment-58111" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Simbuilder</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58111"><time pubdate datetime="2012-01-30T17:48:43+00:00">January 30, 2012 at 5:48 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Use the particle method! I hope rope has a min and a max setting to it so i can make a grappling hook.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58105">
+		<article id="comment-58105" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">beachbum</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58105"><time pubdate datetime="2012-01-29T19:27:03+00:00">January 29, 2012 at 7:27 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Take out the Minecraft Blocks! Btw love the water effects and the rope especially!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58104">
+		<article id="comment-58104" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">pointlessdavid42</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58104"><time pubdate datetime="2012-01-29T12:44:44+00:00">January 29, 2012 at 12:44 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This looks like something that isn&#8217;t ROBLOX.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58103">
+		<article id="comment-58103" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Aerr0w</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58103"><time pubdate datetime="2012-01-29T11:38:50+00:00">January 29, 2012 at 11:38 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Wow, add it now! I love it!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58097">
+		<article id="comment-58097" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">SirRedCliff</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58097"><time pubdate datetime="2012-01-28T05:50:25+00:00">January 28, 2012 at 5:50 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Really epic, When it comes out someone could make a titanic that really SINKS down and now just falls  down. plus if it floats it can move around and hit the iceberg and every time it could be different!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58096">
+		<article id="comment-58096" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Tochicool</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58096"><time pubdate datetime="2012-01-28T04:04:32+00:00">January 28, 2012 at 4:04 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>ROBLOX is moving in the right direction again. You guys will kick Minecraft Blocks!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-59565">
+		<article id="comment-59565" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">PrinceKallie</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-59565"><time pubdate datetime="2012-02-06T14:41:26+00:00">February 6, 2012 at 2:41 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Don&#8217;t compare ROBLOX to Minecraft. Minecraft is an Indie Sandbox game, where the users create almost all of the additional features in the form of mods. ROBLOX however, all of the actual features are created by the development team and the users use scripts and creativity to make creative games.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-3" id="li-comment-66247">
+		<article id="comment-66247" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Jason</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-66247"><time pubdate datetime="2012-03-24T22:49:15+00:00">March 24, 2012 at 10:49 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Mitzi I can answer this bceuase my family lives down there! You are outside of my color planting schedule by about a month. The trick is, Las Vegas gets so hot in the summer, but you can grow almost all winter long. My book is really for a spring-summer-fall planting schedule. The dates I offer might work for you and others who live in warmer climates, but really have a spring-summer and a fall-winter season. I am very aware of your needs, and it’s on my list of things to research and write about. But honestly, I can’t speak from experience, only from my research. I encourage you to contact your local extension service (www.extension.org) for a recommended planting schedule.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58094">
+		<article id="comment-58094" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Jordan6299</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58094"><time pubdate datetime="2012-01-27T21:13:26+00:00">January 27, 2012 at 9:13 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I think this is an Amazing Idea, With most Boats, there is usually a Script called &#8220;Hover&#8221; And the &#8220;Hover&#8221;&#8216;s  value can be changed to make it look like it&#8217;s floating. And It took me, like, months to Figure that out. Lol. The new Update will sure have my vote! ;D Keep up the Good work!!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58089">
+		<article id="comment-58089" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">toontownrabbit</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58089"><time pubdate datetime="2012-01-26T17:53:51+00:00">January 26, 2012 at 5:53 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>YAY! Now I have an update to look forward to! :D</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58087">
+		<article id="comment-58087" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">SilverSlayer2341</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58087"><time pubdate datetime="2012-01-26T14:59:24+00:00">January 26, 2012 at 2:59 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Nice addition to ROBLOX! I can&#8217;t wait until its published!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58086">
+		<article id="comment-58086" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Don Mann</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58086"><time pubdate datetime="2012-01-26T14:44:55+00:00">January 26, 2012 at 2:44 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>The grid-based water is cool, and would work really well for large bodies of water, but I really hope we will also be able to play with the particle water, which to what i understand, would be able to move like a river, ripple like tides, and flow like in pipes. :D</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58083">
+		<article id="comment-58083" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Treckodon</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58083"><time pubdate datetime="2012-01-25T19:25:47+00:00">January 25, 2012 at 7:25 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Oh my god, I never tought this was possible when I was here in 2009, now I see the you go to the infinite and beyond!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58078">
+		<article id="comment-58078" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">mrchangcooler</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58078"><time pubdate datetime="2012-01-25T15:24:49+00:00">January 25, 2012 at 3:24 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Awesome I want to know when it comes out.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58069">
+		<article id="comment-58069" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Maxkiller98</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58069"><time pubdate datetime="2012-01-24T15:56:21+00:00">January 24, 2012 at 3:56 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Ah, the possibilities are endless!  Hope to see this soon!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58067">
+		<article id="comment-58067" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">MrPhelps</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58067"><time pubdate datetime="2012-01-24T15:44:28+00:00">January 24, 2012 at 3:44 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>That would be really cool.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58060">
+		<article id="comment-58060" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">CrostferTheGreat</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58060"><time pubdate datetime="2012-01-24T12:56:16+00:00">January 24, 2012 at 12:56 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Very nice, but you should make a waterfall or something. Keep it up ROBLOX! :)</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58059">
+		<article id="comment-58059" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">keeltoll3456</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58059"><time pubdate datetime="2012-01-24T12:04:49+00:00">January 24, 2012 at 12:04 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This feature looks very promising. If it hasn&#8217;t been suggested yet, aim towards a system where you can make water flow downhill!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58057">
+		<article id="comment-58057" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">BartPotter226</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58057"><time pubdate datetime="2012-01-24T09:46:05+00:00">January 24, 2012 at 9:46 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>If we were to make pirate ships could there be a tool to show what path it has to go? That would be really good for traveling.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58051">
+		<article id="comment-58051" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Macee444</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58051"><time pubdate datetime="2012-01-23T23:50:44+00:00">January 23, 2012 at 11:50 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Next step &#8211; Swimming<br />
+Second step &#8211; Clear quality water texture</p>
+<p>Third Step &#8211; THUMBS UP!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58048">
+		<article id="comment-58048" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">wolfman451</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58048"><time pubdate datetime="2012-01-23T20:20:45+00:00">January 23, 2012 at 8:20 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool physics, but aesthetically speaking it looks terrible, because, like terrain, it doesn&#8217;t really fit in with what roblox originally looked like.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58044">
+		<article id="comment-58044" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">HamroGeek</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58044"><time pubdate datetime="2012-01-23T15:55:17+00:00">January 23, 2012 at 3:55 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>NOTE: I&#8217;m talking about all of the different things they&#8217;re working on, not just the water.<br />
+These are tools that could let all players (not just super awesome scripters) be able to make awesome places. I&#8217;m pretty sure this might increase the quality of games coming from players who don&#8217;t spend as much time on building and scripting their games (great for group leaders, and I mean all of the stuff you&#8217;re doing).</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58042">
+		<article id="comment-58042" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">CrazyCoconut2</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58042"><time pubdate datetime="2012-01-23T14:53:27+00:00">January 23, 2012 at 2:53 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This would be good for games like pool tycoon and build-a-boat and sail it to the end.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58037">
+		<article id="comment-58037" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">AX94</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58037"><time pubdate datetime="2012-01-23T12:54:27+00:00">January 23, 2012 at 12:54 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This doesn&#8217;t look ANYTHING like what I saw in the textures folder&#8230;&#8230;&#8230;. I saw a transparent texture with bubbles. Please make it like REAL water rather than Minecraft water.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58032">
+		<article id="comment-58032" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Cowkiller</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58032"><time pubdate datetime="2012-01-22T19:43:35+00:00">January 22, 2012 at 7:43 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This looks alright, I just don&#8217;t like the fact that there concentrating on Voxels or whatever so much. Voxels is nice for landscapes but for detailed building or mini building this renders completely useless.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58018">
+		<article id="comment-58018" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Spikeman389</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58018"><time pubdate datetime="2012-01-22T13:20:21+00:00">January 22, 2012 at 1:20 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>To be honest, it looks a lot like Minecraft. I hope that Minecraft is okay with this stuff going on, but I guess that it&#8217;s just a step within an entire lifetime of development.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58009">
+		<article id="comment-58009" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">wyattdalton</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58009"><time pubdate datetime="2012-01-22T09:46:48+00:00">January 22, 2012 at 9:46 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>What about Creating a Waterfall?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58004">
+		<article id="comment-58004" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">loopy1222</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58004"><time pubdate datetime="2012-01-22T07:24:53+00:00">January 22, 2012 at 7:24 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Now if only you would make reolistic water.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58003">
+		<article id="comment-58003" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">optimalbenson</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58003"><time pubdate datetime="2012-01-22T07:15:14+00:00">January 22, 2012 at 7:15 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>this video was interesting and i look forward to the new features of ROBLOX</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58002">
+		<article id="comment-58002" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Miley541</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58002"><time pubdate datetime="2012-01-22T06:55:00+00:00">January 22, 2012 at 6:55 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It sounds really good to me, our fellow robloxians, for as long as I can remember, sence 08&#8242; we have been faking all of these physics, it sounds like a great idea to me! But, I have to say, the spreading of the water was poor, thats probably needs to be next on your list along with swimming. Also, the motioning of the water doesn&#8217;t look right to me, maybe tweek that a little bit too. Over all; Very good idea, I can&#8217;t wait for the release :)</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-58001">
+		<article id="comment-58001" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">R3gebiscuit</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58001"><time pubdate datetime="2012-01-22T05:33:37+00:00">January 22, 2012 at 5:33 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Looks pretty good so far,the buoyancy looks like it&#8217;s almost finished,though the water grahics are ok,im sure you can make it look alot better.<br />
+Im hoping there&#8217;s also a swimming engine in roblox that lets you dive and swim  and also how long you can stay underwater before dieing (Which can be changed in roblox sutdio settings) but also have current of water to<br />
+When you look underwater i hope the screen or display becomes slighty blue.<br />
+I also wish to see that you can change colour of water,murkness and how many things are found in it,e.g fish etc.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-58000">
+		<article id="comment-58000" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Colorshy</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-58000"><time pubdate datetime="2012-01-22T01:26:18+00:00">January 22, 2012 at 1:26 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It seems like it would help a lot for when making like an RPG or something of that sort, but just one question, how will you make the suspension bridge? Would you be able to build it for Example a Private Server or would you have to build it in RBLX Studio?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-57999">
+		<article id="comment-57999" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">jamesfi7</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-57999"><time pubdate datetime="2012-01-22T00:25:29+00:00">January 22, 2012 at 12:25 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>make it happen now</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-57998">
+		<article id="comment-57998" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Zelpher</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-57998"><time pubdate datetime="2012-01-21T22:18:14+00:00">January 21, 2012 at 10:18 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Brilliant! The water doesn&#8217;t collide with the Corner mesh though.<br />
+Maybe Tides could be added later on. :)</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-57996">
+		<article id="comment-57996" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">shysun</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-57996"><time pubdate datetime="2012-01-21T19:41:41+00:00">January 21, 2012 at 7:41 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Is it out yet? If it is, how do you get it?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-57982">
+		<article id="comment-57982" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">GreenWho</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-57982"><time pubdate datetime="2012-01-21T12:23:28+00:00">January 21, 2012 at 12:23 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Will there be a speed controll feature?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-57981">
+		<article id="comment-57981" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Saymyname</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-57981"><time pubdate datetime="2012-01-21T11:46:49+00:00">January 21, 2012 at 11:46 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>So this would allow players to make transparent orbs that float upwards now in place of scripted bubbles? Nice.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-57974">
+		<article id="comment-57974" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Halo2268</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-57974"><time pubdate datetime="2012-01-21T08:21:58+00:00">January 21, 2012 at 8:21 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is just EPIC!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-57972">
+		<article id="comment-57972" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">UberCake</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-57972"><time pubdate datetime="2012-01-21T08:00:12+00:00">January 21, 2012 at 8:00 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>How about waterfalls?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-57971">
+		<article id="comment-57971" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Rocket Science</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-57971"><time pubdate datetime="2012-01-21T07:55:41+00:00">January 21, 2012 at 7:55 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Does the water take over the pit or does it HAVE to come in a shape like terrain? It would be cool if it took over a pit instead of finding the perfect size to make it look like a flooded pit..</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-57969">
+		<article id="comment-57969" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">CallmeLegoBob</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-57969"><time pubdate datetime="2012-01-21T07:08:02+00:00">January 21, 2012 at 7:08 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Very nice&#8230; I have some ideas that may go along well with this&#8230;</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-57968">
+		<article id="comment-57968" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">goldenarrow97</span> on <a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-2/#comment-57968"><time pubdate datetime="2012-01-21T06:29:12+00:00">January 21, 2012 at 6:29 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>What will ROBLOX think of next.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+		</ol>
+
+				<nav id="comment-nav-below">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2012/01/tech-demo-water-buoyancy-ropes/comment-page-1/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+	
+											
+
+</div><!-- #comments -->
+
+				
+			</div><!-- #content -->
+		</div><!-- #primary -->
+		<div id="secondary" class="widget-area" role="complementary">
+			<aside id="search-3" class="widget widget_search"><div class="aside widget_search"><h3 class="widget-title">Search</h3>	<form method="get" id="searchform" action="http://blog.roblox.com/">
+		<label for="s" class="assistive-text">Search</label>
+		<input type="text" class="field" name="s" id="s" placeholder="Search" />
+		<input type="submit" class="submit" name="submit" id="searchsubmit" value="Search" />
+	</form>
+</div></aside><aside id="social-widget-2" class="widget Social_Widget"><div class="aside Social_Widget"><h3 class="widget-title">Connect with ROBLOX</h3><div class="socialmedia-buttons smw_left"><a href="http://on.fb.me/Qep9Dq" rel="nofollow" target="_blank"><img src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/facebook.png" alt=" Facebook" title=" Facebook"  style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://bit.ly/PS8gw8" rel="nofollow" target="_blank"><img src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/twitter.png" alt=" Twitter" title=" Twitter"  style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://linkd.in/OXvYFa" rel="nofollow" target="_blank"><img  src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/linkedin.png" alt=" LinkedIn" title=" LinkedIn"  style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://bit.ly/UzrZFu" rel="nofollow" target="_blank"><img  src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/youtube.png" alt=" YouTube" title=" YouTube"  style="opacity: 1; -moz-opacity: 1;" class="fade" /></a><a href="http://blog.roblox.com/feed/" rel="nofollow" target="_blank"><img  src="http://blog.roblox.com/wp-content/plugins/social-media-widget/images/default/32/rss.png" alt=" RSS" title=" RSS"  style="opacity: 1; -moz-opacity: 1;" class="fade" /></a></div></div></aside><aside id="advancedrecentposts-2" class="widget widget_advancedrecentposts"><div class="aside widget_advancedrecentposts"><h3 class="widget-title"><a href="http://blog.roblox.com/blog/">Recent Articles</a></h3><ul class="advanced-recent-posts"><li><span class="date"></span> <a href="http://blog.roblox.com/2012/09/weekly-roblox-roundup-september-30-2012/" title="Weekly ROBLOX Roundup: September 30, 2012" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/weekly_roundup.jpg" title="Weekly ROBLOX Roundup: September 30, 2012" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/09/weekly-roblox-roundup-september-30-2012/" title="Weekly ROBLOX Roundup: September 30, 2012" >Weekly ROBLOX Roundup: September 30, 2012</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/09/groups-the-armies-organizations-think-tanks-and-clubs-of-roblox/" title="Groups: The Armies, Organizations, Think-tanks and Clubs of ROBLOX" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/09/ROBLOX-Groups.jpg" title="Groups: The Armies, Organizations, Think-tanks and Clubs of ROBLOX" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/09/groups-the-armies-organizations-think-tanks-and-clubs-of-roblox/" title="Groups: The Armies, Organizations, Think-tanks and Clubs of ROBLOX" >Groups: The Armies, Organizations, Think-tanks and Clubs of ROBLOX</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/09/robloxs-wealthiest-users-part-2/" title="ROBLOX's Wealthiest Users: Part 2 " class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/09/cashmoney4.png" title="ROBLOX's Wealthiest Users: Part 2 " class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/09/robloxs-wealthiest-users-part-2/" title="ROBLOX's Wealthiest Users: Part 2 " >ROBLOX's Wealthiest Users: Part 2 </a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/09/responding-to-user-feedback-v9/" title="Responding to User Feedback, V9" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/09/Responding-to-User-Feedback-Arrows.png" title="Responding to User Feedback, V9" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/09/responding-to-user-feedback-v9/" title="Responding to User Feedback, V9" >Responding to User Feedback, V9</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/09/game-passes-raking-it-in-for-some-roblox-developers/" title="Game Passes “Raking It In” for Some ROBLOX Developers  " class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/09/Game-Pass1-300x195.jpg" title="Game Passes “Raking It In” for Some ROBLOX Developers  " class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/09/game-passes-raking-it-in-for-some-roblox-developers/" title="Game Passes “Raking It In” for Some ROBLOX Developers  " >Game Passes “Raking It In” for Some ROBLOX Developers  </a></li></ul></div></aside><aside id="text-5" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><h2> <a href="http://blog.roblox.com/blog-mailing-list-signup-form/" ><img src="http://blog.roblox.com/wp-content/uploads/2012/07/Blog-Subscription.jpg" width="240" height="75"></a> </h2></div>
+		</div></aside><div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					<aside id="roblox_tweets" class="widget widget_text">
+	<div class="aside widget_text">	<h3 class="widget-title"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/icon-twitter.png"> Twitter</h3>
+			<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=TIME"><img src="https://si0.twimg.com/profile_images/1700796190/Picture_24_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=TIME">TIME</a>
+ <blockquote class="twitter-tweet"><p>@<a href="https://twitter.com/roblox">roblox</a> Congratulations! You've been featured on our 50 Best Websites 2012 | <a href="http://t.co/inNrWBl2" title="http://ti.me/SYzQNr">ti.me/SYzQNr</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet"><p>Our latest Spotlight shines on user TakeoverTom, who's created some of the most complex machines on ROBLOX: <a href="http://t.co/fjW55LOV" title="http://ow.ly/dFE88">ow.ly/dFE88</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=BloombergNews"><img src="https://si0.twimg.com/profile_images/1573194528/News_tw_normal.jpg" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=BloombergNews">BloombergNews</a>
+ <blockquote class="twitter-tweet" lang="fr"><p>These 12-year-old programmers may help fuel the iPhone game frenzy | <a href="http://t.co/F9OMvatU" title="http://bloom.bg/UaSCxW">bloom.bg/UaSCxW</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=Shedletsky"><img src="https://si0.twimg.com/profile_images/947945684/184_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=Shedletsky">Shedletsky</a>
+ <blockquote class="twitter-tweet"><p>1.98 Billion - the number of tickets spent running user ads on <a href="http://t.co/9uZ5fKon" title="http://ROBLOX.com">ROBLOX.com</a> since Jan 1, 2010		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/2218390078/circleR_128px_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet"><p>ROBLOX could help fill the shortfall in engineering talent by introducing techies to software dev: <a href="http://t.co/8CjmkdYt" title="http://ow.ly/dkhzP">ow.ly/dkhzP</a> via <a href="https://twitter.com/bloombergnews"><s>@</s><b>bloombergnews</b></a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+</div></aside>
+<aside id="categories-3" class="widget widget_categories"><div class="aside widget_categories"><h3 class="widget-title">Categories</h3>		<ul>
+	<li class="cat-item cat-item-28"><a href="http://blog.roblox.com/category/announcements/" title="View all posts filed under Announcements">Announcements</a>
+</li>
+	<li class="cat-item cat-item-2"><a href="http://blog.roblox.com/category/news/tales-from-the-pixel-mines/" title="Discussion of technical issues related to the development of Roblox">Bits and Bytes</a>
+</li>
+	<li class="cat-item cat-item-8"><a href="http://blog.roblox.com/category/news/contests/" title="Announcements, updates, and results of official ROBLOX contests.">Contests</a>
+</li>
+	<li class="cat-item cat-item-5"><a href="http://blog.roblox.com/category/news/deep-alpha/" title="Discussion of features so new they haven&#039;t even made it to alpha status">Deep Alpha</a>
+</li>
+	<li class="cat-item cat-item-3"><a href="http://blog.roblox.com/category/news/design-docs/" title="Discussion relating to Roblox design decisions">Design Docs</a>
+</li>
+	<li class="cat-item cat-item-35"><a href="http://blog.roblox.com/category/education/" title="View all posts filed under Education">Education</a>
+</li>
+	<li class="cat-item cat-item-36"><a href="http://blog.roblox.com/category/gaming/" title="View all posts filed under Gaming">Gaming</a>
+</li>
+	<li class="cat-item cat-item-1"><a href="http://blog.roblox.com/category/news/" title="General Roblox news">News</a>
+</li>
+	<li class="cat-item cat-item-4"><a href="http://blog.roblox.com/category/news/release-notes/" title="Find out what is new in the current release of Roblox">Release Notes</a>
+</li>
+	<li class="cat-item cat-item-6"><a href="http://blog.roblox.com/category/news/reports-from-robloxia/" title="Articles about our players and staff members.">Reports From Robloxia</a>
+</li>
+	<li class="cat-item cat-item-33"><a href="http://blog.roblox.com/category/news/reviews/" title="View all posts filed under Reviews">Reviews</a>
+</li>
+	<li class="cat-item cat-item-34"><a href="http://blog.roblox.com/category/tech/" title="View all posts filed under Tech">Tech</a>
+</li>
+	<li class="cat-item cat-item-14"><a href="http://blog.roblox.com/category/news/tutorials/" title="Videos and articles about how to do almost everything on ROBLOX.">Tutorials</a>
+</li>
+	<li class="cat-item cat-item-21"><a href="http://blog.roblox.com/category/uncategorized/" title="View all posts filed under Uncategorized">Uncategorized</a>
+</li>
+		</ul>
+</div></aside><aside id="linkcat-9" class="widget widget_links"><div class="aside widget_links"><h3 class="widget-title">ROBLOX</h3>
+	<ul class='xoxo blogroll'>
+<li><a href="http://wiki.roblox.com" title="Articles for Lua scripting and building in ROBLOX Studio." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com']);">Building/Scripting Wiki</a></li>
+<li><a href="http://www.facebook.com/roblox" rel="me" title="ROBLOX Facebook Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.facebook.com/roblox']);">Facebook</a></li>
+<li><a href="http://www.roblox.com/Parents.aspx" rel="me" title="The Parent&#8217;s section of the ROBLOX website." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.roblox.com/Parents.aspx']);">Parents</a></li>
+<li><a href="http://wiki.roblox.com/index.php/Change_Log" rel="me" title="A list of changes in each update of ROBLOX." target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com/index.php/Change_Log']);">Product Change Log</a></li>
+<li><a href="http://blog.roblox.com/?feed=rss" rel="me" title="RSS feed of this blog.">RSS Feed</a></li>
+<li><a href="http://www.twitter.com/roblox" rel="me" title="ROBLOX Twitter Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.twitter.com/roblox']);">Twitter</a></li>
+<li><a href="http://community.roblox.com/wallpapers" title="ROBLOX wallpapers for your computer desktop." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://community.roblox.com/wallpapers']);">Wallpapers</a></li>
+<li><a href="http://www.youtube.com/roblox" rel="me" title="ROBLOX YouTube Channel" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.youtube.com/roblox']);">YouTube</a></li>
+
+	</ul>
+</div></aside>
+<aside id="archives-3" class="widget widget_archive"><div class="aside widget_archive"><h3 class="widget-title">Archives</h3>		<select name="archive-dropdown" onchange='document.location.href=this.options[this.selectedIndex].value;'> <option value="">Select Month</option> 	<option value='http://blog.roblox.com/2012/09/'> September 2012 </option>
+	<option value='http://blog.roblox.com/2012/08/'> August 2012 </option>
+	<option value='http://blog.roblox.com/2012/07/'> July 2012 </option>
+	<option value='http://blog.roblox.com/2012/06/'> June 2012 </option>
+	<option value='http://blog.roblox.com/2012/05/'> May 2012 </option>
+	<option value='http://blog.roblox.com/2012/04/'> April 2012 </option>
+	<option value='http://blog.roblox.com/2012/03/'> March 2012 </option>
+	<option value='http://blog.roblox.com/2012/02/'> February 2012 </option>
+	<option value='http://blog.roblox.com/2012/01/'> January 2012 </option>
+	<option value='http://blog.roblox.com/2011/12/'> December 2011 </option>
+	<option value='http://blog.roblox.com/2011/11/'> November 2011 </option>
+	<option value='http://blog.roblox.com/2011/10/'> October 2011 </option>
+	<option value='http://blog.roblox.com/2011/09/'> September 2011 </option>
+	<option value='http://blog.roblox.com/2011/08/'> August 2011 </option>
+	<option value='http://blog.roblox.com/2011/07/'> July 2011 </option>
+	<option value='http://blog.roblox.com/2011/06/'> June 2011 </option>
+	<option value='http://blog.roblox.com/2011/05/'> May 2011 </option>
+	<option value='http://blog.roblox.com/2011/04/'> April 2011 </option>
+	<option value='http://blog.roblox.com/2011/03/'> March 2011 </option>
+	<option value='http://blog.roblox.com/2011/02/'> February 2011 </option>
+	<option value='http://blog.roblox.com/2011/01/'> January 2011 </option>
+	<option value='http://blog.roblox.com/2010/12/'> December 2010 </option>
+	<option value='http://blog.roblox.com/2010/11/'> November 2010 </option>
+	<option value='http://blog.roblox.com/2010/10/'> October 2010 </option>
+	<option value='http://blog.roblox.com/2010/09/'> September 2010 </option>
+	<option value='http://blog.roblox.com/2010/08/'> August 2010 </option>
+	<option value='http://blog.roblox.com/2010/07/'> July 2010 </option>
+	<option value='http://blog.roblox.com/2010/06/'> June 2010 </option>
+	<option value='http://blog.roblox.com/2010/05/'> May 2010 </option>
+	<option value='http://blog.roblox.com/2010/04/'> April 2010 </option>
+	<option value='http://blog.roblox.com/2010/03/'> March 2010 </option>
+	<option value='http://blog.roblox.com/2010/02/'> February 2010 </option>
+	<option value='http://blog.roblox.com/2010/01/'> January 2010 </option>
+	<option value='http://blog.roblox.com/2009/12/'> December 2009 </option>
+	<option value='http://blog.roblox.com/2009/11/'> November 2009 </option>
+	<option value='http://blog.roblox.com/2009/10/'> October 2009 </option>
+	<option value='http://blog.roblox.com/2009/09/'> September 2009 </option>
+	<option value='http://blog.roblox.com/2009/08/'> August 2009 </option>
+	<option value='http://blog.roblox.com/2009/07/'> July 2009 </option>
+	<option value='http://blog.roblox.com/2009/06/'> June 2009 </option>
+	<option value='http://blog.roblox.com/2009/05/'> May 2009 </option>
+	<option value='http://blog.roblox.com/2009/04/'> April 2009 </option>
+	<option value='http://blog.roblox.com/2009/03/'> March 2009 </option>
+	<option value='http://blog.roblox.com/2009/02/'> February 2009 </option>
+	<option value='http://blog.roblox.com/2009/01/'> January 2009 </option>
+	<option value='http://blog.roblox.com/2008/12/'> December 2008 </option>
+	<option value='http://blog.roblox.com/2008/11/'> November 2008 </option>
+	<option value='http://blog.roblox.com/2008/10/'> October 2008 </option>
+	<option value='http://blog.roblox.com/2008/09/'> September 2008 </option>
+	<option value='http://blog.roblox.com/2008/08/'> August 2008 </option>
+	<option value='http://blog.roblox.com/2008/07/'> July 2008 </option>
+	<option value='http://blog.roblox.com/2008/06/'> June 2008 </option>
+	<option value='http://blog.roblox.com/2008/05/'> May 2008 </option>
+	<option value='http://blog.roblox.com/2008/04/'> April 2008 </option>
+	<option value='http://blog.roblox.com/2008/03/'> March 2008 </option>
+	<option value='http://blog.roblox.com/2008/02/'> February 2008 </option>
+	<option value='http://blog.roblox.com/2008/01/'> January 2008 </option>
+	<option value='http://blog.roblox.com/2007/12/'> December 2007 </option>
+	<option value='http://blog.roblox.com/2007/11/'> November 2007 </option>
+	<option value='http://blog.roblox.com/2007/10/'> October 2007 </option>
+	<option value='http://blog.roblox.com/2007/09/'> September 2007 </option>
+	<option value='http://blog.roblox.com/2007/08/'> August 2007 </option>
+	<option value='http://blog.roblox.com/2007/07/'> July 2007 </option>
+	<option value='http://blog.roblox.com/2007/06/'> June 2007 </option>
+	<option value='http://blog.roblox.com/2007/05/'> May 2007 </option>
+	<option value='http://blog.roblox.com/2007/04/'> April 2007 </option>
+	<option value='http://blog.roblox.com/2007/03/'> March 2007 </option>
+	<option value='http://blog.roblox.com/2007/02/'> February 2007 </option>
+	<option value='http://blog.roblox.com/2007/01/'> January 2007 </option>
+	<option value='http://blog.roblox.com/2006/12/'> December 2006 </option>
+ </select>
+</div></aside>		</div><!-- #secondary .widget-area -->
+		<div class="clearBreak"></div>
+	</div><!-- #main -->
+	<div class="clearBreak"></div>
+</div><!-- #page -->
+	<footer id="colophon" role="contentinfo">
+		<div id="bottomFooter">
+			<div class="inner">
+				
+				
+<div id="supplementary" class="two">
+		<div id="first" class="widget-area" role="complementary">
+		<aside id="text-8" class="widget widget_text">			<div class="textwidget"><p class="logo">
+    	<a href="http://roblox.com">
+      	<span style="font-weight:900;">ROBLOX</span>
+        <span style="font-family:Arial, Helvetica, sans-serif">.com</span>
+      </a>
+    </p></div>
+		</aside>	</div><!-- #first .widget-area -->
+	
+		<div id="second" class="widget-area" role="complementary">
+		<aside id="nav_menu-3" class="widget widget_nav_menu"><div class="menu-main-footer-container"><ul id="menu-main-footer" class="menu"><li id="menu-item-6513" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6513"><a href="http://blog.roblox.com" >Blog Home</a></li>
+<li id="menu-item-8138" class="copyright menu-item menu-item-type-custom menu-item-object-custom menu-item-8138"><a href="#">©2012 ROBLOX Corporation</a></li>
+</ul></div></aside>	</div><!-- #second .widget-area -->
+	
+	</div><!-- #supplementary -->	
+				<div id="site-generator">
+										
+				</div>
+			</div>
+		</div>
+	</footer><!-- #colophon -->
+
+
+<!-- Lightbox Plus v2.3 - 2011.08.11 - Message: 0-->
+<script type="text/javascript">
+jQuery(document).ready(function($){
+  $("a[rel*=lightbox]").colorbox({opacity:0.8});
+});
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/lightbox-plus/js/jquery.colorbox-min.js?ver=1.3.17.2'></script>
+<!--stats_footer_test--><script src="http://stats.wordpress.com/e-201240.js" type="text/javascript"></script>
+<script type="text/javascript">
+st_go({blog:'11460318',v:'ext',post:'7048'});
+var load_cmc = function(){linktracker_init(11460318,7048,2);};
+if ( typeof addLoadEvent != 'undefined' ) addLoadEvent(load_cmc);
+else load_cmc();
+</script>
+
+</body>
+</html>

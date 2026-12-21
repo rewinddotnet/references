@@ -1,0 +1,2230 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html dir="ltr" lang="en-US">
+<!--<![endif]-->
+<head>
+<script charset="utf-8" src="http://widgets.twimg.com/j/2/widget.js"></script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width" />
+<title>Speeding ROBLOX Development with Continuous Testing | Roblox Blog</title>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style.css" />
+<link rel="pingback" href="http://blog.roblox.com/xmlrpc.php" />
+<!--[if lt IE 9]>
+<script src="http://blog.roblox.com/wp-content/themes/twentyeleven/js/html5.js" type="text/javascript"></script>
+<![endif]-->
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Feed" href="http://blog.roblox.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Comments Feed" href="http://blog.roblox.com/comments/feed/" />
+				
+	<script type="text/javascript">//<![CDATA[
+	// Google Analytics for WordPress by Yoast v4.2.3 | http://yoast.com/wordpress/google-analytics/
+	var _gaq = _gaq || [];
+	_gaq.push(['_setAccount','UA-486632-6']);
+	_gaq.push(['_trackPageview']);
+	(function() {
+		var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+	})();
+	//]]></script>
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Speeding ROBLOX Development with Continuous Testing Comments Feed" href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/feed/" />
+<link rel='stylesheet' id='roblox-tweet-picker-css'  href='http://blog.roblox.com/wp-content/plugins/roblox-tweet-picker/style.css?ver=3.3.1' type='text/css' media='all' />
+<link rel='stylesheet' id='lightboxStyle-css'  href='http://blog.roblox.com/wp-content/plugins/lightbox-plus/css/shadowed/colorbox.css?ver=2.0.2' type='text/css' media='screen' />
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/jquery/jquery.js?ver=1.7.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/waypoints.min.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/roblox-global.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/comment-reply.js?ver=20090102'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://blog.roblox.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://blog.roblox.com/wp-includes/wlwmanifest.xml" /> 
+<link rel='prev' title='Interpo-what? Smoothing the Motion of Networked Objects' href='http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/' />
+<link rel='next' title='Promote Your Game with Video' href='http://blog.roblox.com/2012/04/promote-your-roblox-place-with-video/' />
+<meta name="generator" content="WordPress 3.3.1" />
+<link rel='shortlink' href='http://wp.me/pM5lQ-2h9' />
+
+<!-- All in One SEO Pack 1.6.13.8 by Michael Torbert of Semper Fi Web Design[491,563] -->
+<meta name="description" content="There is a relatively unseen process that ensures changes to ROBLOX's code don’t break the game for players: Testing. This article explores the many varieties." />
+<meta name="keywords" content="roblox, testing, manual testing, unit testing, automated testing,news,tech" />
+<link rel="canonical" href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/" />
+<!-- /all in one seo pack -->
+<script charset="utf-8" type="text/javascript">var switchTo5x=true;</script><script charset="utf-8" type="text/javascript" src="http://w.sharethis.com/button/buttons.js"></script><script type="text/javascript">stLight.options({publisher:'2f124f11-5f14-44c5-84ad-6c6a11bec982'});var st_type='wordpress3.3.1';</script><style type="text/css">
+body.custom-background { background-color: #fff; }
+</style>
+<meta property="og:title" content="Speeding ROBLOX Development with Continuous Testing" />
+<meta property="og:image" content="http://blog.roblox.com/wp-content/uploads/2012/04/noBugs.jpg" />
+<meta property="fb:app_id" content="138850326224710" />
+<meta property="og:description" content="We’ve been talking a lot lately about the new features and engine improvements coming to ROBLOX. But behind the development is a relatively unseen – and extensive – process that ensures the changes don’t break the game for players: Testing. ROBLOX..." />
+<!--[if lte IE 7]>
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style_ie7.css" />
+<![endif]-->
+</head>
+
+<body class="single single-post postid-8751 single-format-standard custom-background singular two-column right-sidebar">
+<header id="branding" role="banner">
+	<div id="header">
+		<div class="inner">
+			<div id="header_logo_big">
+				<a href="http://roblox.com/"><img src="http://blog.roblox.com/wp-content/themes/roblox2012/_images/img-header_big.jpg" /></a>	
+			</div>
+			
+			<div id="menuMain">
+				<nav id="access" role="navigation">
+					<h3 class="assistive-text">Main menu</h3>
+										<div class="skip-link"><a class="assistive-text" href="#content" title="Skip to primary content">Skip to primary content</a></div>
+					<div class="skip-link"><a class="assistive-text" href="#secondary" title="Skip to secondary content">Skip to secondary content</a></div>
+										<div class="menu-utilities-container"><ul id="menu-utilities" class="menu"><li id="menu-item-7056" class="active menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-7056"><a href="http://blog.roblox.com" >Blog</a></li>
+<li id="menu-item-6648" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6648"><a href="http://corp.roblox.com/" >About Us</a></li>
+<li id="menu-item-6649" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6649"><a href="http://corp.roblox.com/leadership" >Leadership</a></li>
+<li id="menu-item-6650" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6650"><a href="http://corp.roblox.com/jobs" >Jobs</a></li>
+<li id="menu-item-6509" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6509"><a href="http://corp.roblox.com/roblox-press" >Press</a></li>
+<li id="menu-item-8783" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8783"><a href="http://corp.roblox.com/contact-us" >Contact</a></li>
+</ul></div>				</nav><!-- #access -->	
+			</div>
+			
+			
+			<div id="header_small">
+				<div class="inner">
+					<div id="header_logo_small">
+						<a href="http://roblox.com/"><img src="http://blog.roblox.com/wp-content/themes/roblox2012/_images/img-header_small.jpg "/></a>
+					</div>					
+				</div>
+			</div>
+			
+			
+			
+		</div>
+	</div>
+</header><!-- #branding -->
+
+<div id="page" class="hfeed">
+	<div id="main">
+		<div id="primary">
+			<div id="content" role="main">
+
+				<div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					
+					<nav id="nav-single">
+						<h3 class="assistive-text">Post navigation</h3>
+						<span class="nav-previous"><a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/" rel="prev"><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Previous</a></span>
+						<span class="nav-next"><a href="http://blog.roblox.com/2012/04/promote-your-roblox-place-with-video/" rel="next">Next <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a></span>
+					</nav><!-- #nav-single -->
+
+					
+<article id="post-8751" class="post-8751 post type-post status-publish format-standard hentry category-news category-tech">
+	<div class="article">
+		<header class="entry-header">
+			<h1 class="entry-title">Speeding ROBLOX Development with Continuous Testing</h1>
+	
+						<div class="entry-meta">
+				<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/erik-cassel/" title="View all posts by Erik Cassel" rel="author">Erik Cassel</a></span></span> - <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/" title="12:00 pm" rel="bookmark"><time class="entry-date" datetime="2012-04-09T12:00:54+00:00" pubdate>April 9, 2012</time></a>			</div><!-- .entry-meta -->
+					</header><!-- .entry-header -->
+	
+		<div class="entry-content">
+			<p><a href="http://blog.roblox.com/wp-content/uploads/2012/04/noBugs.jpg"  rel="lightbox[8751]" title="No Bugs"><img class="alignleft  wp-image-9132" style="margin-top: 8px;" title="No Bugs" src="http://blog.roblox.com/wp-content/uploads/2012/04/noBugs.jpg" alt="No bugs" width="260" height="260" /></a><em>We’ve been talking a lot lately about the new features and engine improvements coming to ROBLOX. But behind the development is a relatively unseen – and extensive – process that ensures the changes don’t break the game for players: Testing.</em></p>
+<p>ROBLOX undergoes constant, rigorous, automated tests. Every time a developer “checks in” a new line of code, our testing system creates a trial version of ROBLOX and runs it through a battery of automated tests. This not only ensures the new code works, but also that it didn’t inadvertently introduce new bugs somewhere else.<span id="more-8751"></span></p>
+<h2>Testing: All day, all night</h2>
+<p>We run full test suites on ROBLOX dozens of times each day. Each test suite consists of hundreds of tests – and this number is growing daily – for multiple platforms. Do the math and that means we run tens of thousands of tests per day, with each test covering hundreds of thousands of lines of code.</p>
+<h5 style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2012/04/testActivity.jpg"  rel="lightbox[8751]" title="ROBLOX Testing Activity"><img style="margin-top: 12px;" title="ROBLOX Testing Activity" src="http://blog.roblox.com/wp-content/uploads/2012/04/testActivity.jpg" alt="ROBLOX testing activity chart" width="560" height="117" /></a><br />
+<strong>Each colored block represents activity by ROBLOX’s various testing systems.<br />
+As you can see, our PC and Mac testing machines are active throughout the day. </strong></h5>
+<h2>Testing: Any type, anywhere</h2>
+<p>Our testing framework consists of three varieties of tests: manual, unit and automated. Considering the size of ROBLOX, each one is necessary for us to release regular, quality updates.</p>
+<p><strong>Manual tests<br />
+</strong>Manual testing, in the most basic sense, consists of jumping into a ROBLOX game and seeing whether a specific behavior works. ROBLOX is too complex for us to test it in this <a href="http://blog.roblox.com/wp-content/uploads/2012/04/manualTestSample.jpg"  rel="lightbox[8751]" title="Manual test description"><img class="alignright  wp-image-9172" style="margin-top: 12px;" title="Manual test description" src="http://blog.roblox.com/wp-content/uploads/2012/04/manualTestSample.jpg" alt="Manual test description" width="425" height="218" /></a>way, so we’ve built up a library of testing scripts, written with very specific steps, that we send to a dedicated testing house. Using their extensive resources, they run the tests – usually overnight – and return detailed diagnostics the next day.</p>
+<p>For example, we wrote a script that tests whether rockets function as they should. If a code change causes them to, say, fall to the ground, the test fails and we know there’s a regression that needs fixing. We have a lot of these scripts, covering a spectrum of ROBLOX behaviors.</p>
+<p><strong>Unit tests</strong><br />
+Unit testing refers to ROBLOX running tests on itself. If ROBLOX were a car, its unit tests would be checking its own oil level, transmission temperature, etc., and reporting problems – like being low on oil. We have a bank of machines that almost always have ROBLOX running tests on itself because the tests fire up each time a developer checks in a line of code.</p>
+<p>To write unit tests, we use the <a href="http://www.boost.org/doc/libs/1_49_0/libs/test/doc/html/index.html" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://www.boost.org']);" target="_blank">boost::test</a> framework. Here’s an example of a test that makes sure our <a href="http://wiki.roblox.com/index.php/Raycasting"  target="_blank">raycasting</a> code works:</p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2012/04/testSampleCode1.jpg"  rel="lightbox[8751]" title="Sample Test Code (Raycast)"><img class="wp-image-9125 aligncenter" style="margin-bottom: 18px;" title="Sample Test Code (Raycast)" src="http://blog.roblox.com/wp-content/uploads/2012/04/testSampleCode1.jpg" alt="Test code sample" width="458" height="123" /></a></p>
+<p><strong>Automated tests<br />
+</strong>Automated testing determines whether a specific behavior happens as it should. The tests actually open instances of ROBLOX and run Lua scripts – the same language ROBLOX players use to create games – to determine whether the behavior happened as desired. For instance, an automated test might open ROBLOX and run for 30 seconds to ensure a ball continues bouncing until 30 seconds have passed (as opposed to bouncing away, falling through the floor or some other buggy behavior).</p>
+<h2>Testing: You can, too</h2>
+<p>To make writing automated tests easy, we extended the <a href="http://www.boost.org/doc/libs/1_49_0/libs/test/doc/html/index.html" onclick="javascript:_gaq.push(['_trackEvent','outbound-article','http://www.boost.org']);" target="_blank">boost::test</a> framework into our Lua environment. If you’re an advanced ROBLOX Studio user, you might have noticed a new TestService feature. This lets you write sophisticated tests right inside a game. All scripts inside the TestService are executed when a test is run, but not during normal gameplay.</p>
+<p>Here’s a script we run to make sure the BindableEvent feature is working:</p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2012/04/testSampleCode2.jpg"  rel="lightbox[8751]" title="Sample Test Code (BindableEvent)"><img class="wp-image-9126 aligncenter" style="margin-bottom: 18px;" title="Sample Test Code (BindableEvent)" src="http://blog.roblox.com/wp-content/uploads/2012/04/testSampleCode2.jpg" alt="Test code sample" width="458" height="196" /></a></p>
+<p>Let’s say there was a bug in BindableEvent. In that case, when we run the test we might see the following output:</p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2012/04/testSampleCode3.jpg"  rel="lightbox[8751]" title="Sample Test Code (Error report)"><img class="wp-image-9127 aligncenter" style="margin-bottom: 18px;" title="Sample Test Code (Error report)" src="http://blog.roblox.com/wp-content/uploads/2012/04/testSampleCode3.jpg" alt="Test code sample" width="464" height="80" /></a></p>
+<p>What good does all this testing do you? Continuously testing ROBLOX is allowing us develop new functionality more quickly, and with less risk of causing regressions in the process. This ultimately means a better gaming experience and more consistent releases for our users.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2012/04/testActivity.jpg"><br />
+</a></p>
+			<div class='wpfblike' ><fb:like href='http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/' layout='default' show_faces='false' width='400' action='like' colorscheme='light' send='false' /></div>
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='Speeding ROBLOX Development with Continuous Testing' st_url='http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='Speeding ROBLOX Development with Continuous Testing @ROBLOX' st_url='http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='Speeding ROBLOX Development with Continuous Testing' st_url='http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='Speeding ROBLOX Development with Continuous Testing' st_url='http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/' displayText='share'></span>
+		</div>					</div><!-- .entry-content -->
+	
+		<footer class="entry-meta">
+			Posted in <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a>, <a href="http://blog.roblox.com/category/tech/" title="View all posts in Tech" rel="category tag">Tech</a> by <a href="http://blog.roblox.com/author/erik-cassel/">Erik Cassel</a>. Bookmark the <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/" title="Permalink to Speeding ROBLOX Development with Continuous Testing" rel="bookmark">permalink</a>.				
+						<div id="author-info">
+				<div id="author-avatar">
+					<img alt='' src='http://1.gravatar.com/avatar/f555e725bef831fdd725e3f45880105d?s=68&amp;d=http%3A%2F%2Fblog.roblox.com%2Fwp-includes%2Fimages%2Fblank.gif&amp;r=G' class='avatar avatar-68 photo' height='68' width='68' />				</div><!-- #author-avatar -->
+				<div id="author-description">
+					<h2>About Erik Cassel</h2>
+					Co-Founder &amp; Chief Scientist of ROBLOX. <a href="http://twitter.com/#!/CasselErik">@CasselErik on Twitter</a>					<div id="author-link">
+						<a href="http://blog.roblox.com/author/erik-cassel/" rel="author">
+							View all posts by Erik Cassel <span class="meta-nav">&rarr;</span>						</a>
+					</div><!-- #author-link	-->
+				</div><!-- #author-description -->
+			</div><!-- #entry-author-info -->
+					</footer><!-- .entry-meta -->
+	</div><!-- .article-8751 -->
+</article><!-- #post-8751 -->
+
+						<div id="comments">
+	
+	
+			<h2 id="comments-title">
+			93 thoughts on &ldquo;<span>Speeding ROBLOX Development with Continuous Testing</span>&rdquo;		</h2>
+
+		
+		<ol class="commentlist">
+				<li class="comment even thread-even depth-1" id="li-comment-74929">
+		<article id="comment-74929" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">GLaDOS</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74929"><time pubdate datetime="2012-04-12T19:48:31+00:00">April 12, 2012 at 7:48 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Testing? Oh, yes. I love testing! Let&#8217;s just hope that you don&#8217;t die like last time. Maybe I&#8217;ll even let you keep the Portal Gun if you succeed.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74929#respond' onclick='return addComment.moveForm("comment-74929", "74929", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74838">
+		<article id="comment-74838" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">cadelaser77</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74838"><time pubdate datetime="2012-04-12T13:36:09+00:00">April 12, 2012 at 1:36 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>ive had problems with the connenction too. the internet status on my pc taskbar is 5 bars and i just got a new router and its in the same room as my computer. i can connect to a game, but after a while of playing, the game freezes and it says the connection was lost. please fix it as soon as possible.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74838#respond' onclick='return addComment.moveForm("comment-74838", "74838", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74795">
+		<article id="comment-74795" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Zxczxczbfgman</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74795"><time pubdate datetime="2012-04-12T06:57:40+00:00">April 12, 2012 at 6:57 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Yep, that&#8217;s Portal all right. Are  you sure Shedletsky/Telamon isn&#8217;t just a fake account run by GlaDOS?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74795#respond' onclick='return addComment.moveForm("comment-74795", "74795", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74767">
+		<article id="comment-74767" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">rockyo11</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74767"><time pubdate datetime="2012-04-12T04:43:15+00:00">April 12, 2012 at 4:43 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I know having the same trouble here ever since the latest update I&#8217;m losing connection all the time!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74767#respond' onclick='return addComment.moveForm("comment-74767", "74767", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74550">
+		<article id="comment-74550" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Rany100r</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74550"><time pubdate datetime="2012-04-11T14:02:48+00:00">April 11, 2012 at 2:02 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>All this testing reminds me of Portal 2. :3</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74550#respond' onclick='return addComment.moveForm("comment-74550", "74550", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-74711">
+		<article id="comment-74711" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">robloxguybro476</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74711"><time pubdate datetime="2012-04-11T20:18:32+00:00">April 11, 2012 at 8:18 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>then wheres wheatley? xD</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74711#respond' onclick='return addComment.moveForm("comment-74711", "74711", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-74465">
+		<article id="comment-74465" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">anonymous</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74465"><time pubdate datetime="2012-04-11T08:42:29+00:00">April 11, 2012 at 8:42 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Bug Bug Bug! Squash the BUG.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74465#respond' onclick='return addComment.moveForm("comment-74465", "74465", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-74459">
+		<article id="comment-74459" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">stellabear1</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74459"><time pubdate datetime="2012-04-11T07:22:23+00:00">April 11, 2012 at 7:22 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Ermm&#8230; I can&#8217;t log in to my account and my sister can&#8217;t eather&#8230; Whats wrong?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74459#respond' onclick='return addComment.moveForm("comment-74459", "74459", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-74547">
+		<article id="comment-74547" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">wardjedii</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74547"><time pubdate datetime="2012-04-11T13:59:20+00:00">April 11, 2012 at 1:59 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Kill the cookies. Then try.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74547#respond' onclick='return addComment.moveForm("comment-74547", "74547", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-74637">
+		<article id="comment-74637" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Quenty</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74637"><time pubdate datetime="2012-04-11T16:26:42+00:00">April 11, 2012 at 4:26 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Make sure your system clock is correct.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74637#respond' onclick='return addComment.moveForm("comment-74637", "74637", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-74455">
+		<article id="comment-74455" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">HintCore</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74455"><time pubdate datetime="2012-04-11T06:45:17+00:00">April 11, 2012 at 6:45 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I just scrolled through the page and I kept seeing the word &#8220;test,&#8221; so I immediately thought of Portal.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74455#respond' onclick='return addComment.moveForm("comment-74455", "74455", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-74453">
+		<article id="comment-74453" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">LikeABAUS</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74453"><time pubdate datetime="2012-04-11T06:19:11+00:00">April 11, 2012 at 6:19 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Hah, I bet if you made BC packages TBC, BC would be louder than NBC. And, there would be less ODing.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74453#respond' onclick='return addComment.moveForm("comment-74453", "74453", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-74793">
+		<article id="comment-74793" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Anonymous</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74793"><time pubdate datetime="2012-04-12T06:50:29+00:00">April 12, 2012 at 6:50 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Guess what? They got rid of standard BC.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74793#respond' onclick='return addComment.moveForm("comment-74793", "74793", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74444">
+		<article id="comment-74444" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Memzi</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74444"><time pubdate datetime="2012-04-11T05:32:56+00:00">April 11, 2012 at 5:32 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Mannnnn i hate the new updates.<br />
+I haven&#8217;t been able to get on a game ever since.<br />
+ALways losing connection while Loading the game up.<br />
+I even missed the egg hunt :(</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74444#respond' onclick='return addComment.moveForm("comment-74444", "74444", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-74818">
+		<article id="comment-74818" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Wackykittylover2</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74818"><time pubdate datetime="2012-04-12T11:32:37+00:00">April 12, 2012 at 11:32 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Meh 2 watz up with tht???</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74818#respond' onclick='return addComment.moveForm("comment-74818", "74818", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-3" id="li-comment-74912">
+		<article id="comment-74912" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">amazingfirewind</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74912"><time pubdate datetime="2012-04-12T17:28:37+00:00">April 12, 2012 at 5:28 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>yeah me too</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74417">
+		<article id="comment-74417" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">GenericBloxxer's Urgent Question!</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74417"><time pubdate datetime="2012-04-10T20:37:38+00:00">April 10, 2012 at 8:37 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Hello there,</p>
+<p>I&#8217;ve lost all access to my older accounts created in 08 today. At the time when these were created, roblox passwords only required 2 number character, as opposed to 2 for current accounts.</p>
+<p>It appears that all of these accounts containing 1 number passwords have been suspended from access, as I can no longer use even one of my 3 old accounts. Please help!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74417#respond' onclick='return addComment.moveForm("comment-74417", "74417", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74413">
+		<article id="comment-74413" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">kingsealifesaver</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74413"><time pubdate datetime="2012-04-10T19:40:09+00:00">April 10, 2012 at 7:40 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Is that a bed bug i see on the picture?<br />
+:c Horrible vreatures they are</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74413#respond' onclick='return addComment.moveForm("comment-74413", "74413", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74410">
+		<article id="comment-74410" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">n00b</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74410"><time pubdate datetime="2012-04-10T19:09:12+00:00">April 10, 2012 at 7:09 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I don&#8217;t know WHAT you did, but since the latest roblox update, ive lost connection 10x as much</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74410#respond' onclick='return addComment.moveForm("comment-74410", "74410", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-74438">
+		<article id="comment-74438" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">coulson8880</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74438"><time pubdate datetime="2012-04-11T03:33:40+00:00">April 11, 2012 at 3:33 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>nothing is going wrong with roblox every thing is fine I havent had any problems this update that roblox is doigng is going to be great I hope it works</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74438#respond' onclick='return addComment.moveForm("comment-74438", "74438", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-74440">
+		<article id="comment-74440" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">mick894noonoo</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74440"><time pubdate datetime="2012-04-11T04:47:14+00:00">April 11, 2012 at 4:47 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I agree. I&#8217;m also losing connection too.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74440#respond' onclick='return addComment.moveForm("comment-74440", "74440", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-3" id="li-comment-74478">
+		<article id="comment-74478" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Questesep</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74478"><time pubdate datetime="2012-04-11T10:35:43+00:00">April 11, 2012 at 10:35 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>i am losing connection more 2</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even depth-2" id="li-comment-74470">
+		<article id="comment-74470" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">TheBlockMan55</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74470"><time pubdate datetime="2012-04-11T09:09:09+00:00">April 11, 2012 at 9:09 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>IKR</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74470#respond' onclick='return addComment.moveForm("comment-74470", "74470", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74401">
+		<article id="comment-74401" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">kozumi</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74401"><time pubdate datetime="2012-04-10T18:12:37+00:00">April 10, 2012 at 6:12 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>glad again that yur working on game play. i noticed intervals of my screen freezing when i was building on a place with only a plate and a basic humanoid i was working on. why?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74401#respond' onclick='return addComment.moveForm("comment-74401", "74401", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74344">
+		<article id="comment-74344" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Avery Walker</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74344"><time pubdate datetime="2012-04-10T14:34:27+00:00">April 10, 2012 at 2:34 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Epic! :3. I agree. Above, Well.. Sorta.. But Yeah, We need less Od-ers, Less Hack, Less Ban.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74344#respond' onclick='return addComment.moveForm("comment-74344", "74344", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-74387">
+		<article id="comment-74387" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">spookygengar</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74387"><time pubdate datetime="2012-04-10T17:08:30+00:00">April 10, 2012 at 5:08 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I agree with you. So many exploiters&#8230;</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74387#respond' onclick='return addComment.moveForm("comment-74387", "74387", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-74452">
+		<article id="comment-74452" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">LikeABAUS</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74452"><time pubdate datetime="2012-04-11T06:18:23+00:00">April 11, 2012 at 6:18 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>And ODers&#8230;.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74452#respond' onclick='return addComment.moveForm("comment-74452", "74452", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-74469">
+		<article id="comment-74469" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Noob</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74469"><time pubdate datetime="2012-04-11T08:56:52+00:00">April 11, 2012 at 8:56 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Agreed.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74469#respond' onclick='return addComment.moveForm("comment-74469", "74469", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-3" id="li-comment-74702">
+		<article id="comment-74702" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">HADLMaD</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74702"><time pubdate datetime="2012-04-11T19:32:30+00:00">April 11, 2012 at 7:32 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Exploiters! ODers! Scammers! Omi!</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74339">
+		<article id="comment-74339" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">skppiy4000</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74339"><time pubdate datetime="2012-04-10T14:14:32+00:00">April 10, 2012 at 2:14 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Pretty Awesome Hope this helps the Site More!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74339#respond' onclick='return addComment.moveForm("comment-74339", "74339", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74328">
+		<article id="comment-74328" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">jimmysnow02</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74328"><time pubdate datetime="2012-04-10T13:43:46+00:00">April 10, 2012 at 1:43 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Anyone notice the video ads and game pics are realeased? :D. The bad part is they are 1k robux. D:.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74328#respond' onclick='return addComment.moveForm("comment-74328", "74328", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-74361">
+		<article id="comment-74361" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">robloxredcode</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74361"><time pubdate datetime="2012-04-10T15:27:41+00:00">April 10, 2012 at 3:27 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>yea there to much R$</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74361#respond' onclick='return addComment.moveForm("comment-74361", "74361", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-74407">
+		<article id="comment-74407" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">peacelove2002</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74407"><time pubdate datetime="2012-04-10T18:58:23+00:00">April 10, 2012 at 6:58 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I know right! Cant they be 500! Oh and TheAmazeMan did the vid on his titanic game.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74407#respond' onclick='return addComment.moveForm("comment-74407", "74407", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74318">
+		<article id="comment-74318" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">bestfiretop</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74318"><time pubdate datetime="2012-04-10T13:06:53+00:00">April 10, 2012 at 1:06 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>That would better =D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74318#respond' onclick='return addComment.moveForm("comment-74318", "74318", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74306">
+		<article id="comment-74306" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">gigabicgigabic</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74306"><time pubdate datetime="2012-04-10T12:18:41+00:00">April 10, 2012 at 12:18 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Great work on tsting and fixing new stuff, but maybe you should&#8230;. Idk, MAKE ROBLOX MORE SECURE FROM HACKERS ( Also known as exploiters but people apparently use hackers as the correct word )</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74306#respond' onclick='return addComment.moveForm("comment-74306", "74306", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-74629">
+		<article id="comment-74629" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Scooby8snacks</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74629"><time pubdate datetime="2012-04-11T16:15:30+00:00">April 11, 2012 at 4:15 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>So, thats what Exploiters means, thanks for saying that.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74629#respond' onclick='return addComment.moveForm("comment-74629", "74629", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-74280">
+		<article id="comment-74280" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">LeafTalon</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74280"><time pubdate datetime="2012-04-10T08:18:23+00:00">April 10, 2012 at 8:18 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>=D Yeah, If they made a trading system, That would be cool.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74280#respond' onclick='return addComment.moveForm("comment-74280", "74280", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-74276">
+		<article id="comment-74276" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Johny511</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74276"><time pubdate datetime="2012-04-10T07:55:10+00:00">April 10, 2012 at 7:55 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is cool, haven&#8217;t noticed it yet&#8230; but won&#8217;t this bring up even more exploits?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74276#respond' onclick='return addComment.moveForm("comment-74276", "74276", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-74260">
+		<article id="comment-74260" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">warninja97</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74260"><time pubdate datetime="2012-04-10T05:16:15+00:00">April 10, 2012 at 5:16 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Awesome job I can&#8217;t wait to not have all those bugs and while your at it could you make a *Cough* Trading *Cough* System? Troll =3</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74260#respond' onclick='return addComment.moveForm("comment-74260", "74260", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-74255">
+		<article id="comment-74255" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Anonymous</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74255"><time pubdate datetime="2012-04-10T04:34:51+00:00">April 10, 2012 at 4:34 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>hmmmmmmm, maybe i wont leave ROBLOX&#8230;. now that  ROBLOX is getting beter&#8230;</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74255#respond' onclick='return addComment.moveForm("comment-74255", "74255", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-74251">
+		<article id="comment-74251" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Tom</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74251"><time pubdate datetime="2012-04-10T04:06:10+00:00">April 10, 2012 at 4:06 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Now fix the bugs that exploiters use to &#8220;hack&#8221; games.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74251#respond' onclick='return addComment.moveForm("comment-74251", "74251", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-74250">
+		<article id="comment-74250" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">rsfretgas</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74250"><time pubdate datetime="2012-04-10T04:00:05+00:00">April 10, 2012 at 4:00 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Man I Wish I Could Build My Place With Free Models Without Computer Freeze. Btw Thats Pretty Cool Roblox.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74250#respond' onclick='return addComment.moveForm("comment-74250", "74250", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-74247">
+		<article id="comment-74247" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">nagazxcvbnm</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74247"><time pubdate datetime="2012-04-10T03:16:47+00:00">April 10, 2012 at 3:16 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Nice.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74247#respond' onclick='return addComment.moveForm("comment-74247", "74247", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-74246">
+		<article id="comment-74246" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">THEC</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74246"><time pubdate datetime="2012-04-10T03:08:46+00:00">April 10, 2012 at 3:08 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Erik Cassel looks a bit like Tony hawk ._.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74246#respond' onclick='return addComment.moveForm("comment-74246", "74246", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-74302">
+		<article id="comment-74302" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">mrhammm of roblox veteran</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74302"><time pubdate datetime="2012-04-10T11:51:03+00:00">April 10, 2012 at 11:51 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>IKR! :3</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74302#respond' onclick='return addComment.moveForm("comment-74302", "74302", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-3" id="li-comment-74309">
+		<article id="comment-74309" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">DanMan106</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74309"><time pubdate datetime="2012-04-10T12:36:42+00:00">April 10, 2012 at 12:36 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>IKR :3</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even depth-2" id="li-comment-74329">
+		<article id="comment-74329" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">GreedySkipper21</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74329"><time pubdate datetime="2012-04-10T13:47:02+00:00">April 10, 2012 at 1:47 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>IKR! XD</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74329#respond' onclick='return addComment.moveForm("comment-74329", "74329", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-3" id="li-comment-74357">
+		<article id="comment-74357" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Sonicya100</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74357"><time pubdate datetime="2012-04-10T15:08:45+00:00">April 10, 2012 at 3:08 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Ikr?</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-3" id="li-comment-74379">
+		<article id="comment-74379" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Anonymous</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74379"><time pubdate datetime="2012-04-10T16:26:30+00:00">April 10, 2012 at 4:26 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Ikr&#8230; XD</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-3" id="li-comment-74423">
+		<article id="comment-74423" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Fools3092</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74423"><time pubdate datetime="2012-04-10T21:32:54+00:00">April 10, 2012 at 9:32 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>IkR</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-3" id="li-comment-74449">
+		<article id="comment-74449" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Unknown</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74449"><time pubdate datetime="2012-04-11T06:08:56+00:00">April 11, 2012 at 6:08 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>IKR?! &#8230;XD</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74245">
+		<article id="comment-74245" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">niels22</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74245"><time pubdate datetime="2012-04-10T02:55:09+00:00">April 10, 2012 at 2:55 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Great. Keep improving roblox.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74245#respond' onclick='return addComment.moveForm("comment-74245", "74245", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74240">
+		<article id="comment-74240" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Nooby</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74240"><time pubdate datetime="2012-04-10T01:04:54+00:00">April 10, 2012 at 1:04 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Well, we&#8217;ve seen Universes, high scalability water, performance updates, video clips, ropes and new physics, but when is it going to be added?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74240#respond' onclick='return addComment.moveForm("comment-74240", "74240", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74235">
+		<article id="comment-74235" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">johncenathereal2</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74235"><time pubdate datetime="2012-04-10T00:48:44+00:00">April 10, 2012 at 12:48 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>If I Knew You RL I Would Say &#8220;Thats A Epic Update</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74235#respond' onclick='return addComment.moveForm("comment-74235", "74235", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74234">
+		<article id="comment-74234" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">star1144</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74234"><time pubdate datetime="2012-04-10T00:46:53+00:00">April 10, 2012 at 12:46 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I like the fact that roblox is always so awesome and is hardly ever breaking :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74234#respond' onclick='return addComment.moveForm("comment-74234", "74234", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74219">
+		<article id="comment-74219" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Eminem117796</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74219"><time pubdate datetime="2012-04-10T00:00:37+00:00">April 10, 2012 at 12:00 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Im really excited for the upcoming features &amp; adjustments that are being made for ROBLOX. I honestly have to say this, ROBLOX has surely gotten better over the years mostly this year [2012] without a doubt! Keep up the AMAZING work ROBLOX Staff&#8230;ROBLOX just keeps getting better &amp; better :)</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74219#respond' onclick='return addComment.moveForm("comment-74219", "74219", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74209">
+		<article id="comment-74209" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Anonymous</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74209"><time pubdate datetime="2012-04-09T23:16:54+00:00">April 9, 2012 at 11:16 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>So that&#8217;s what the TestService is for? I&#8217;ve been wondering for some time&#8230;</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74209#respond' onclick='return addComment.moveForm("comment-74209", "74209", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74207">
+		<article id="comment-74207" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">1red56</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74207"><time pubdate datetime="2012-04-09T23:04:52+00:00">April 9, 2012 at 11:04 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>OMG Erik is AWSOME!!! You are my fav admin Erik!!!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74207#respond' onclick='return addComment.moveForm("comment-74207", "74207", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74199">
+		<article id="comment-74199" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">BrandonFong</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74199"><time pubdate datetime="2012-04-09T21:40:15+00:00">April 9, 2012 at 9:40 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74199#respond' onclick='return addComment.moveForm("comment-74199", "74199", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74195">
+		<article id="comment-74195" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Blues714</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74195"><time pubdate datetime="2012-04-09T21:11:24+00:00">April 9, 2012 at 9:11 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Awesome Features!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74195#respond' onclick='return addComment.moveForm("comment-74195", "74195", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74192">
+		<article id="comment-74192" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">VIPdude007</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74192"><time pubdate datetime="2012-04-09T20:51:14+00:00">April 9, 2012 at 8:51 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Just type smaller code, seriously your putting code in that wrecks your project.</p>
+<p>Simply make it simpler.</p>
+<p>I know this sounds dumb but the more deeper into code you get the worse it gets.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74192#respond' onclick='return addComment.moveForm("comment-74192", "74192", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-74335">
+		<article id="comment-74335" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">patrizl001</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74335"><time pubdate datetime="2012-04-10T14:04:50+00:00">April 10, 2012 at 2:04 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>actually kind of true. the more scripts needed to make the creation work means some scripts cant respond properly with all the other scripts</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74335#respond' onclick='return addComment.moveForm("comment-74335", "74335", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-74189">
+		<article id="comment-74189" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">spt188</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74189"><time pubdate datetime="2012-04-09T20:41:57+00:00">April 9, 2012 at 8:41 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool :)</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74189#respond' onclick='return addComment.moveForm("comment-74189", "74189", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-74186">
+		<article id="comment-74186" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">tweetytime</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74186"><time pubdate datetime="2012-04-09T20:17:21+00:00">April 9, 2012 at 8:17 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I still believe that Roblox should realease their updates sooner and at least not tell us when its in development. Cause what we dont know wont hurt us. Like if you are making a trade system and it is just being thought of dont get us all excited over lost hopes D:* , and i still belive you sould hire me :D Tweetytime :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74186#respond' onclick='return addComment.moveForm("comment-74186", "74186", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-74182">
+		<article id="comment-74182" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">RRuS</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74182"><time pubdate datetime="2012-04-09T20:00:16+00:00">April 9, 2012 at 8:00 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Hey GLaDoS Glad to see you having your minions test vigorously day and night for years to come.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74182#respond' onclick='return addComment.moveForm("comment-74182", "74182", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-74176">
+		<article id="comment-74176" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">crazyman32</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74176"><time pubdate datetime="2012-04-09T19:47:03+00:00">April 9, 2012 at 7:47 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is fantastic!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74176#respond' onclick='return addComment.moveForm("comment-74176", "74176", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-74173">
+		<article id="comment-74173" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Nameless</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74173"><time pubdate datetime="2012-04-09T19:40:29+00:00">April 9, 2012 at 7:40 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I don&#8217;t entirely see the truth in this post. I do appreciate the effort that you guys put into testing everything, however with each update, there&#8217;s always something, mostly scripting wise that breaks. That is truly frustrating.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74173#respond' onclick='return addComment.moveForm("comment-74173", "74173", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-74170">
+		<article id="comment-74170" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Abaw7</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74170"><time pubdate datetime="2012-04-09T19:33:47+00:00">April 9, 2012 at 7:33 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Wish you guys did this on the last update. You guys broke startergui so it wouldn&#8217;t render gui&#8217;s.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74170#respond' onclick='return addComment.moveForm("comment-74170", "74170", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-74168">
+		<article id="comment-74168" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">thedestroyer115</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74168"><time pubdate datetime="2012-04-09T19:25:57+00:00">April 9, 2012 at 7:25 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>There is a major problem, the guis do not show up in edit mode but show up in the Test/PlaySolo and in regular games. Fix this please!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74168#respond' onclick='return addComment.moveForm("comment-74168", "74168", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-74188">
+		<article id="comment-74188" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">GreenDayDude75</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74188"><time pubdate datetime="2012-04-09T20:40:25+00:00">April 9, 2012 at 8:40 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>That&#8217;s been doing that since Studio Mode (What you now call Edit Mode) was created. GUI&#8217;s are for the player. On Studio Mode, you are not a player (Technically, there is no player you control) during that time. If you want to work with GUI, I suggest opening ROBLOX Studio and use Solo Mode (Build Mode today) and use the tools as a player.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74188#respond' onclick='return addComment.moveForm("comment-74188", "74188", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even depth-2" id="li-comment-74258">
+		<article id="comment-74258" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">coolboy10000</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74258"><time pubdate datetime="2012-04-10T05:05:08+00:00">April 10, 2012 at 5:05 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>There is no &#8220;bug&#8221; with edit mode. Obviously what is happening in edit mode is it&#8217;s showing the GUI before any scripts are run. So if your GUI is off the screen before a script changes its position you wont see it until you hit the &#8220;play&#8221; button in tools.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74258#respond' onclick='return addComment.moveForm("comment-74258", "74258", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-2" id="li-comment-74273">
+		<article id="comment-74273" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Anouymous</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74273"><time pubdate datetime="2012-04-10T07:44:40+00:00">April 10, 2012 at 7:44 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>The game is paused. Press the green arrow.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74273#respond' onclick='return addComment.moveForm("comment-74273", "74273", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-3" id="li-comment-74312">
+		<article id="comment-74312" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">nickcool9999</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74312"><time pubdate datetime="2012-04-10T12:46:54+00:00">April 10, 2012 at 12:46 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It just doesn&#8217;t work.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt depth-2" id="li-comment-74315">
+		<article id="comment-74315" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Rcm</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74315"><time pubdate datetime="2012-04-10T12:53:38+00:00">April 10, 2012 at 12:53 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>The other replies are wrong, there IS a bug where GUIs don&#8217;t show in studio, but the admins are working on fixing it: <a href="http://www.roblox.com/Forum/ShowPost.aspx?PostID=65641889"  rel="nofollow">http://www.roblox.com/Forum/ShowPost.aspx?PostID=65641889</a></p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74315#respond' onclick='return addComment.moveForm("comment-74315", "74315", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74164">
+		<article id="comment-74164" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">coolbot6</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74164"><time pubdate datetime="2012-04-09T19:16:25+00:00">April 9, 2012 at 7:16 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Interesting..</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74164#respond' onclick='return addComment.moveForm("comment-74164", "74164", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74163">
+		<article id="comment-74163" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">LordDefiant</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74163"><time pubdate datetime="2012-04-09T19:07:35+00:00">April 9, 2012 at 7:07 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Sounds sweet, I can&#8217;t wait to see what&#8217;s in-store for ROBLOX. *cough* tradingsystem *cough*</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74163#respond' onclick='return addComment.moveForm("comment-74163", "74163", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74156">
+		<article id="comment-74156" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">josh</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74156"><time pubdate datetime="2012-04-09T18:47:29+00:00">April 9, 2012 at 6:47 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I love roblox.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74156#respond' onclick='return addComment.moveForm("comment-74156", "74156", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74150">
+		<article id="comment-74150" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Pieguardian</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74150"><time pubdate datetime="2012-04-09T18:41:14+00:00">April 9, 2012 at 6:41 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>That&#8217;s pretty cool. You guys amaze me. Updates have been getting better. No more ones like bodies.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74150#respond' onclick='return addComment.moveForm("comment-74150", "74150", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-74179">
+		<article id="comment-74179" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">-Random-</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74179"><time pubdate datetime="2012-04-09T19:50:27+00:00">April 9, 2012 at 7:50 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Agreed.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74179#respond' onclick='return addComment.moveForm("comment-74179", "74179", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-74148">
+		<article id="comment-74148" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Robloxian25537811</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74148"><time pubdate datetime="2012-04-09T18:39:48+00:00">April 9, 2012 at 6:39 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>No bugs huh? havent seeen any recently&#8230;</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74148#respond' onclick='return addComment.moveForm("comment-74148", "74148", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-74147">
+		<article id="comment-74147" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">undeadCobra139</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74147"><time pubdate datetime="2012-04-09T18:36:25+00:00">April 9, 2012 at 6:36 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Squash those bugs! :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74147#respond' onclick='return addComment.moveForm("comment-74147", "74147", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-74285">
+		<article id="comment-74285" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">crazycoolmario</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74285"><time pubdate datetime="2012-04-10T08:29:42+00:00">April 10, 2012 at 8:29 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Ok, hand me some bug spray.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74285#respond' onclick='return addComment.moveForm("comment-74285", "74285", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-3" id="li-comment-74406">
+		<article id="comment-74406" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">pengcheng1</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74406"><time pubdate datetime="2012-04-10T18:48:44+00:00">April 10, 2012 at 6:48 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>He said &#8220;squash&#8221;.</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt depth-3" id="li-comment-74441">
+		<article id="comment-74441" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Rayblon</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74441"><time pubdate datetime="2012-04-11T04:56:43+00:00">April 11, 2012 at 4:56 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Lemme get my big boot. ):3</p>
+</div>
+
+			<div class="reply">
+							</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74139">
+		<article id="comment-74139" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">m2mm4m</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74139"><time pubdate datetime="2012-04-09T18:25:49+00:00">April 9, 2012 at 6:25 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Does that mean I can now remove my DEBUG.Lua file from my Rbx games?  ( I hope so.)<br />
+I would be nice to have some more debugging and loging tools those&#8230;</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74139#respond' onclick='return addComment.moveForm("comment-74139", "74139", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74138">
+		<article id="comment-74138" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Bombz99</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74138"><time pubdate datetime="2012-04-09T18:19:33+00:00">April 9, 2012 at 6:19 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Wow, a lot more intricate than I thought. Very interesting.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74138#respond' onclick='return addComment.moveForm("comment-74138", "74138", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74137">
+		<article id="comment-74137" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">tahu157</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74137"><time pubdate datetime="2012-04-09T18:19:04+00:00">April 9, 2012 at 6:19 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Sounds great, keepm up the good work!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74137#respond' onclick='return addComment.moveForm("comment-74137", "74137", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74136">
+		<article id="comment-74136" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">CloneTrooper1019</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74136"><time pubdate datetime="2012-04-09T18:14:49+00:00">April 9, 2012 at 6:14 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Keep &#8220;Killing those bugs&#8221;</p>
+<p>Hope to see some awesome new featuers soon</p>
+<p>;)</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74136#respond' onclick='return addComment.moveForm("comment-74136", "74136", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74135">
+		<article id="comment-74135" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">LikeABAUS</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74135"><time pubdate datetime="2012-04-09T18:05:28+00:00">April 9, 2012 at 6:05 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Fancy.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74135#respond' onclick='return addComment.moveForm("comment-74135", "74135", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-74286">
+		<article id="comment-74286" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">crazycoolmario</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74286"><time pubdate datetime="2012-04-10T08:31:31+00:00">April 10, 2012 at 8:31 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I&#8217;m going zat route.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74286#respond' onclick='return addComment.moveForm("comment-74286", "74286", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-74132">
+		<article id="comment-74132" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Keeti</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74132"><time pubdate datetime="2012-04-09T17:57:25+00:00">April 9, 2012 at 5:57 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Sweet. I like.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74132#respond' onclick='return addComment.moveForm("comment-74132", "74132", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-74125">
+		<article id="comment-74125" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">bloxking6960</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74125"><time pubdate datetime="2012-04-09T17:31:03+00:00">April 9, 2012 at 5:31 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Glad to know the staff is working hard everyday.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74125#respond' onclick='return addComment.moveForm("comment-74125", "74125", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-74124">
+		<article id="comment-74124" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">killerrrrrr45</span> on <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/comment-page-1/#comment-74124"><time pubdate datetime="2012-04-09T17:22:15+00:00">April 9, 2012 at 5:22 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>cool</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/speeding-roblox-development-with-continuous-testing/?replytocom=74124#respond' onclick='return addComment.moveForm("comment-74124", "74124", "respond", "8751")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+		</ol>
+
+		
+	
+											<div id="respond">
+				<h3 id="reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="/2012/04/speeding-roblox-development-with-continuous-testing/#respond" style="display:none;">Cancel reply</a></small></h3>
+									<form action="http://blog.roblox.com/wp-comments-post.php" method="post" id="commentform">
+																										<p class="comment-form-author"><label for="author">Name</label> <input id="author" name="author" type="text" value="" size="30" /></p>
+
+
+
+
+<div class="captchaSizeDivLarge"><img id="si_image_com" class="si-captcha" src="http://blog.roblox.com/wp-content/plugins/si-captcha-for-wordpress/captcha/securimage_show.php?si_form_id=com&amp;prefix=o5W8OnOQilxDgc1s" width="175" height="60" alt="CAPTCHA Image" title="CAPTCHA Image" />
+    <input id="si_code_com" name="si_code_com" type="hidden"  value="o5W8OnOQilxDgc1s" />
+    <div id="si_refresh_com">
+<a href="#" rel="nofollow" title="Refresh Image" onclick="si_captcha_refresh('si_image_com','com','/wp-content/plugins/si-captcha-for-wordpress/captcha','http://blog.roblox.com/wp-content/plugins/si-captcha-for-wordpress/captcha/securimage_show.php?si_form_id=com&amp;prefix='); return false;">
+      <img class="captchaImgRefresh" src="http://blog.roblox.com/wp-content/plugins/si-captcha-for-wordpress/captcha/images/refresh.png" width="22" height="20" alt="Refresh Image" onclick="this.blur();" /></a>
+  </div>
+  </div>
+<br />
+<p><input id="captcha_code" name="captcha_code" type="text" size="6"  />
+<label id="captcha_code_label" for="captcha_code" >*Type the code. Lower-case letters are OK.</label><span class="required"></span>
+</p>												<p class="comment-form-comment"><label for="comment">Comment</label><textarea id="comment" name="comment" cols="45" rows="8" aria-required="true"></textarea></p>						<p class="form-allowed-tags">You may use these <abbr title="HyperText Markup Language">HTML</abbr> tags and attributes:  <code>&lt;a href=&quot;&quot; title=&quot;&quot;&gt; &lt;abbr title=&quot;&quot;&gt; &lt;acronym title=&quot;&quot;&gt; &lt;b&gt; &lt;blockquote cite=&quot;&quot;&gt; &lt;cite&gt; &lt;code&gt; &lt;del datetime=&quot;&quot;&gt; &lt;em&gt; &lt;i&gt; &lt;q cite=&quot;&quot;&gt; &lt;strike&gt; &lt;strong&gt; </code></p>						<p class="form-submit">
+							<input name="submit" type="submit" id="submit" value="Post Comment" />
+							<input type='hidden' name='comment_post_ID' value='8751' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+						</p>
+											</form>
+							</div><!-- #respond -->
+			<script type="text/javascript">
+    jQuery(document).ready(function() {
+        jQuery('#commentform').submit(function() {
+            _gaq.push(
+                ['_setAccount','UA-486632-6'],
+                ['_trackEvent','comment','submit']
+            );
+        });
+    });    
+</script>
+			
+
+</div><!-- #comments -->
+
+				
+			</div><!-- #content -->
+		</div><!-- #primary -->
+		<div id="secondary" class="widget-area" role="complementary">
+			<aside id="search-3" class="widget widget_search"><div class="aside widget_search"><h3 class="widget-title">Search</h3>	<form method="get" id="searchform" action="http://blog.roblox.com/">
+		<label for="s" class="assistive-text">Search</label>
+		<input type="text" class="field" name="s" id="s" placeholder="Search" />
+		<input type="submit" class="submit" name="submit" id="searchsubmit" value="Search" />
+	</form>
+</div></aside><aside id="text-11" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><h2><a href="http://blog.roblox.com/roblox-conference-2012/" >ROBLOX Game Conference 2012</a></h2></div>
+		</div></aside><div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					<aside id="roblox_tweets" class="widget widget_text">
+	<div class="aside widget_text">	<h3 class="widget-title">Twitter</h3>
+			<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/919790633/robloxTwitter_icon_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet"><p>ROBLOX creators: You can now promote your games with full video and image galleries. Learn how: <a href="http://t.co/uQ3zqvVx" title="http://ow.ly/adsde">ow.ly/adsde</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=Shedletsky"><img src="https://si0.twimg.com/profile_images/947945684/184_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=Shedletsky">Shedletsky</a>
+ <blockquote class="twitter-tweet" lang="fr"><p>ROBLOX does 1 petabyte/month of CDN traffic - we represent %1 of all objects saved at Amazon S3 - <a href="http://t.co/oR5dC7Uy" title="http://bit.ly/HMxSbu">bit.ly/HMxSbu</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=Shedletsky"><img src="https://si0.twimg.com/profile_images/947945684/184_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=Shedletsky">Shedletsky</a>
+ <blockquote class="twitter-tweet tw-hide-media"><p>Seems legit. Our users are writing books now. <a href="http://t.co/oczGHc8f" title="http://twitter.com/Shedletsky/status/189818351504195584/photo/1">twitter.com/Shedletsky/sta…</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/919790633/robloxTwitter_icon_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet"><p>ROBLOX Recruiting: We're looking for a Sr. Rendering Engineer, C++ 3D Graphics.More information is here: <a href="http://t.co/zOu3XkmO" title="http://ow.ly/a6P2K">ow.ly/a6P2K</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=Shedletsky"><img src="https://si0.twimg.com/profile_images/947945684/184_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=Shedletsky">Shedletsky</a>
+ <blockquote class="twitter-tweet"><p>It's official - 2012 <a href="https://twitter.com/search/%2523ROBLOX">#ROBLOX</a> Egg Hunt is the most popular game ever - 6000 concurrent players <a href="http://t.co/9k5SJzfE" title="http://bit.ly/Hmqiq5">bit.ly/Hmqiq5</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+</div></aside>
+<aside id="advancedrecentposts-2" class="widget widget_advancedrecentposts"><div class="aside widget_advancedrecentposts"><h3 class="widget-title"><a href="http://blog.roblox.com/blog/">Recent Articles</a></h3><ul class="advanced-recent-posts"><li><span class="date"></span> <a href="http://blog.roblox.com/2012/04/base-wars-level-design-from-concept-to-completion/" title="Base Wars' Level Design, from Concept to Completion" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/baseWarsLevelDesign.jpg" title="Base Wars' Level Design, from Concept to Completion" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/04/base-wars-level-design-from-concept-to-completion/" title="Base Wars' Level Design, from Concept to Completion" >Base Wars' Level Design, from Concept to Completion</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/04/supporting-millions-of-players-at-roblox/" title="Supporting Millions of Players at ROBLOX" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/scalability.jpg" title="Supporting Millions of Players at ROBLOX" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/04/supporting-millions-of-players-at-roblox/" title="Supporting Millions of Players at ROBLOX" >Supporting Millions of Players at ROBLOX</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/04/promote-your-roblox-place-with-video/" title="Promote Your Game with Video" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/03/MyPlaceGallery-300x182.jpg" title="Promote Your Game with Video" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/04/promote-your-roblox-place-with-video/" title="Promote Your Game with Video" >Promote Your Game with Video</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/" title="Speeding ROBLOX Development with Continuous Testing" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/noBugs.jpg" title="Speeding ROBLOX Development with Continuous Testing" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/" title="Speeding ROBLOX Development with Continuous Testing" >Speeding ROBLOX Development with Continuous Testing</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/" title="Interpo-what? Smoothing the Motion of Networked Objects" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/interpolate.jpg" title="Interpo-what? Smoothing the Motion of Networked Objects" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/" title="Interpo-what? Smoothing the Motion of Networked Objects" >Interpo-what? Smoothing the Motion of Networked Objects</a></li></ul></div></aside><aside id="categories-3" class="widget widget_categories"><div class="aside widget_categories"><h3 class="widget-title">Categories</h3>		<ul>
+	<li class="cat-item cat-item-28"><a href="http://blog.roblox.com/category/announcements/" title="View all posts filed under Announcements">Announcements</a>
+</li>
+	<li class="cat-item cat-item-2"><a href="http://blog.roblox.com/category/news/tales-from-the-pixel-mines/" title="Discussion of technical issues related to the development of Roblox">Bits and Bytes</a>
+</li>
+	<li class="cat-item cat-item-8"><a href="http://blog.roblox.com/category/news/contests/" title="Announcements, updates, and results of official ROBLOX contests.">Contests</a>
+</li>
+	<li class="cat-item cat-item-5"><a href="http://blog.roblox.com/category/news/deep-alpha/" title="Discussion of features so new they haven&#039;t even made it to alpha status">Deep Alpha</a>
+</li>
+	<li class="cat-item cat-item-3"><a href="http://blog.roblox.com/category/news/design-docs/" title="Discussion relating to Roblox design decisions">Design Docs</a>
+</li>
+	<li class="cat-item cat-item-35"><a href="http://blog.roblox.com/category/education/" title="View all posts filed under Education">Education</a>
+</li>
+	<li class="cat-item cat-item-36"><a href="http://blog.roblox.com/category/gaming/" title="View all posts filed under Gaming">Gaming</a>
+</li>
+	<li class="cat-item cat-item-1"><a href="http://blog.roblox.com/category/news/" title="General Roblox news">News</a>
+</li>
+	<li class="cat-item cat-item-4"><a href="http://blog.roblox.com/category/news/release-notes/" title="Find out what is new in the current release of Roblox">Release Notes</a>
+</li>
+	<li class="cat-item cat-item-6"><a href="http://blog.roblox.com/category/news/reports-from-robloxia/" title="Articles about our players and staff members.">Reports From Robloxia</a>
+</li>
+	<li class="cat-item cat-item-33"><a href="http://blog.roblox.com/category/news/reviews/" title="View all posts filed under Reviews">Reviews</a>
+</li>
+	<li class="cat-item cat-item-34"><a href="http://blog.roblox.com/category/tech/" title="View all posts filed under Tech">Tech</a>
+</li>
+	<li class="cat-item cat-item-14"><a href="http://blog.roblox.com/category/news/tutorials/" title="Videos and articles about how to do almost everything on ROBLOX.">Tutorials</a>
+</li>
+	<li class="cat-item cat-item-21"><a href="http://blog.roblox.com/category/uncategorized/" title="View all posts filed under Uncategorized">Uncategorized</a>
+</li>
+		</ul>
+</div></aside><aside id="linkcat-9" class="widget widget_links"><div class="aside widget_links"><h3 class="widget-title">ROBLOX</h3>
+	<ul class='xoxo blogroll'>
+<li><a href="http://wiki.roblox.com" title="Articles for Lua scripting and building in ROBLOX Studio." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com']);">Building/Scripting Wiki</a></li>
+<li><a href="http://www.facebook.com/roblox" rel="me" title="ROBLOX Facebook Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.facebook.com/roblox']);">Facebook</a></li>
+<li><a href="http://www.roblox.com/Parents.aspx" rel="me" title="The Parent&#8217;s section of the ROBLOX website." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.roblox.com/Parents.aspx']);">Parents</a></li>
+<li><a href="http://wiki.roblox.com/index.php/Change_Log" rel="me" title="A list of changes in each update of ROBLOX." target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com/index.php/Change_Log']);">Product Change Log</a></li>
+<li><a href="http://blog.roblox.com/?feed=rss" rel="me" title="RSS feed of this blog.">RSS Feed</a></li>
+<li><a href="http://www.twitter.com/roblox" rel="me" title="ROBLOX Twitter Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.twitter.com/roblox']);">Twitter</a></li>
+<li><a href="http://community.roblox.com/wallpapers" title="ROBLOX wallpapers for your computer desktop." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://community.roblox.com/wallpapers']);">Wallpapers</a></li>
+<li><a href="http://www.youtube.com/roblox" rel="me" title="ROBLOX YouTube Channel" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.youtube.com/roblox']);">YouTube</a></li>
+
+	</ul>
+</div></aside>
+<aside id="archives-3" class="widget widget_archive"><div class="aside widget_archive"><h3 class="widget-title">Archives</h3>		<select name="archive-dropdown" onchange='document.location.href=this.options[this.selectedIndex].value;'> <option value="">Select Month</option> 	<option value='http://blog.roblox.com/2012/04/'> April 2012 </option>
+	<option value='http://blog.roblox.com/2012/03/'> March 2012 </option>
+	<option value='http://blog.roblox.com/2012/02/'> February 2012 </option>
+	<option value='http://blog.roblox.com/2012/01/'> January 2012 </option>
+	<option value='http://blog.roblox.com/2011/12/'> December 2011 </option>
+	<option value='http://blog.roblox.com/2011/11/'> November 2011 </option>
+	<option value='http://blog.roblox.com/2011/10/'> October 2011 </option>
+	<option value='http://blog.roblox.com/2011/09/'> September 2011 </option>
+	<option value='http://blog.roblox.com/2011/08/'> August 2011 </option>
+	<option value='http://blog.roblox.com/2011/07/'> July 2011 </option>
+	<option value='http://blog.roblox.com/2011/06/'> June 2011 </option>
+	<option value='http://blog.roblox.com/2011/05/'> May 2011 </option>
+	<option value='http://blog.roblox.com/2011/04/'> April 2011 </option>
+	<option value='http://blog.roblox.com/2011/03/'> March 2011 </option>
+	<option value='http://blog.roblox.com/2011/02/'> February 2011 </option>
+	<option value='http://blog.roblox.com/2011/01/'> January 2011 </option>
+	<option value='http://blog.roblox.com/2010/12/'> December 2010 </option>
+	<option value='http://blog.roblox.com/2010/11/'> November 2010 </option>
+	<option value='http://blog.roblox.com/2010/10/'> October 2010 </option>
+	<option value='http://blog.roblox.com/2010/09/'> September 2010 </option>
+	<option value='http://blog.roblox.com/2010/08/'> August 2010 </option>
+	<option value='http://blog.roblox.com/2010/07/'> July 2010 </option>
+	<option value='http://blog.roblox.com/2010/06/'> June 2010 </option>
+	<option value='http://blog.roblox.com/2010/05/'> May 2010 </option>
+	<option value='http://blog.roblox.com/2010/04/'> April 2010 </option>
+	<option value='http://blog.roblox.com/2010/03/'> March 2010 </option>
+	<option value='http://blog.roblox.com/2010/02/'> February 2010 </option>
+	<option value='http://blog.roblox.com/2010/01/'> January 2010 </option>
+	<option value='http://blog.roblox.com/2009/12/'> December 2009 </option>
+	<option value='http://blog.roblox.com/2009/11/'> November 2009 </option>
+	<option value='http://blog.roblox.com/2009/10/'> October 2009 </option>
+	<option value='http://blog.roblox.com/2009/09/'> September 2009 </option>
+	<option value='http://blog.roblox.com/2009/08/'> August 2009 </option>
+	<option value='http://blog.roblox.com/2009/07/'> July 2009 </option>
+	<option value='http://blog.roblox.com/2009/06/'> June 2009 </option>
+	<option value='http://blog.roblox.com/2009/05/'> May 2009 </option>
+	<option value='http://blog.roblox.com/2009/04/'> April 2009 </option>
+	<option value='http://blog.roblox.com/2009/03/'> March 2009 </option>
+	<option value='http://blog.roblox.com/2009/02/'> February 2009 </option>
+	<option value='http://blog.roblox.com/2009/01/'> January 2009 </option>
+	<option value='http://blog.roblox.com/2008/12/'> December 2008 </option>
+	<option value='http://blog.roblox.com/2008/11/'> November 2008 </option>
+	<option value='http://blog.roblox.com/2008/10/'> October 2008 </option>
+	<option value='http://blog.roblox.com/2008/09/'> September 2008 </option>
+	<option value='http://blog.roblox.com/2008/08/'> August 2008 </option>
+	<option value='http://blog.roblox.com/2008/07/'> July 2008 </option>
+	<option value='http://blog.roblox.com/2008/06/'> June 2008 </option>
+	<option value='http://blog.roblox.com/2008/05/'> May 2008 </option>
+	<option value='http://blog.roblox.com/2008/04/'> April 2008 </option>
+	<option value='http://blog.roblox.com/2008/03/'> March 2008 </option>
+	<option value='http://blog.roblox.com/2008/02/'> February 2008 </option>
+	<option value='http://blog.roblox.com/2008/01/'> January 2008 </option>
+	<option value='http://blog.roblox.com/2007/12/'> December 2007 </option>
+	<option value='http://blog.roblox.com/2007/11/'> November 2007 </option>
+	<option value='http://blog.roblox.com/2007/10/'> October 2007 </option>
+	<option value='http://blog.roblox.com/2007/09/'> September 2007 </option>
+	<option value='http://blog.roblox.com/2007/08/'> August 2007 </option>
+	<option value='http://blog.roblox.com/2007/07/'> July 2007 </option>
+	<option value='http://blog.roblox.com/2007/06/'> June 2007 </option>
+	<option value='http://blog.roblox.com/2007/05/'> May 2007 </option>
+	<option value='http://blog.roblox.com/2007/04/'> April 2007 </option>
+	<option value='http://blog.roblox.com/2007/03/'> March 2007 </option>
+	<option value='http://blog.roblox.com/2007/02/'> February 2007 </option>
+	<option value='http://blog.roblox.com/2007/01/'> January 2007 </option>
+	<option value='http://blog.roblox.com/2006/12/'> December 2006 </option>
+ </select>
+</div></aside>		</div><!-- #secondary .widget-area -->
+		<div class="clearBreak"></div>
+	</div><!-- #main -->
+	<div class="clearBreak"></div>
+</div><!-- #page -->
+	<footer id="colophon" role="contentinfo">
+		<div id="bottomFooter">
+			<div class="inner">
+				
+				
+<div id="supplementary" class="two">
+		<div id="first" class="widget-area" role="complementary">
+		<aside id="text-8" class="widget widget_text">			<div class="textwidget"><p class="logo">
+    	<a href="http://roblox.com">
+      	<span style="font-weight:900;">ROBLOX</span>
+        <span style="font-family:Arial, Helvetica, sans-serif">.com</span>
+      </a>
+    </p></div>
+		</aside>	</div><!-- #first .widget-area -->
+	
+		<div id="second" class="widget-area" role="complementary">
+		<aside id="nav_menu-3" class="widget widget_nav_menu"><div class="menu-main-footer-container"><ul id="menu-main-footer" class="menu"><li id="menu-item-6513" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6513"><a href="http://blog.roblox.com" >Blog Home</a></li>
+<li id="menu-item-8138" class="copyright menu-item menu-item-type-custom menu-item-object-custom menu-item-8138"><a href="#">©2012 ROBLOX Corporation</a></li>
+</ul></div></aside>	</div><!-- #second .widget-area -->
+	
+	</div><!-- #supplementary -->	
+				<div id="site-generator">
+										
+				</div>
+			</div>
+		</div>
+	</footer><!-- #colophon -->
+
+
+<!-- Lightbox Plus v2.3 - 2011.08.11 - Message: 0-->
+<script type="text/javascript">
+jQuery(document).ready(function($){
+  $("a[rel*=lightbox]").colorbox({opacity:0.8});
+});
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/si-captcha-for-wordpress/captcha/si_captcha.js?ver=1.0'></script>
+<script type="text/javascript">
+//<![CDATA[
+var si_captcha_styles = "\
+<!-- begin SI CAPTCHA Anti-Spam - comment form style -->\
+<style type='text/css'>\
+div#captchaImgDiv { display:block; }\
+.captchaSizeDivSmall { width:175px; height:45px; padding-top:10px; }\
+.captchaSizeDivLarge { width:250px; height:60px; padding-top:10px; }\
+img#si_image_com,#si_image_reg,#si_image_log,#si_image_side_login { border-style:none; margin:0; padding-right:5px; float:left; }\
+.captchaImgRefresh { border-style:none; margin:0; vertical-align:bottom; }\
+div#captchaInputDiv { display:block; padding-top:15px; padding-bottom:5px; }\
+label#captcha_code_label { margin:0; }\
+input#captcha_code { width:65px; }\
+</style>\
+<!-- end SI CAPTCHA Anti-Spam - comment form style -->\
+";
+jQuery(document).ready(function($) {
+$('head').append(si_captcha_styles);
+});
+//]]>
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/lightbox-plus/js/jquery.colorbox-min.js?ver=1.3.17.2'></script>
+<!--stats_footer_test--><script src="http://stats.wordpress.com/e-201215.js" type="text/javascript"></script>
+<script type="text/javascript">
+st_go({blog:'11460318',v:'ext',post:'8751'});
+var load_cmc = function(){linktracker_init(11460318,8751,2);};
+if ( typeof addLoadEvent != 'undefined' ) addLoadEvent(load_cmc);
+else load_cmc();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,1449 @@
+<!DOCTYPE html>
+<!--[if IE 6]>
+<html id="ie6" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 7]>
+<html id="ie7" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html id="ie8" dir="ltr" lang="en-US">
+<![endif]-->
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html dir="ltr" lang="en-US">
+<!--<![endif]-->
+<head>
+<script charset="utf-8" src="http://widgets.twimg.com/j/2/widget.js"></script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width" />
+<title>Interpo-what? Smoothing the Motion of Physics Objects | Roblox Blog</title>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style.css" />
+<link rel="pingback" href="http://blog.roblox.com/xmlrpc.php" />
+<!--[if lt IE 9]>
+<script src="http://blog.roblox.com/wp-content/themes/twentyeleven/js/html5.js" type="text/javascript"></script>
+<![endif]-->
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Feed" href="http://blog.roblox.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Comments Feed" href="http://blog.roblox.com/comments/feed/" />
+				
+	<script type="text/javascript">//<![CDATA[
+	// Google Analytics for WordPress by Yoast v4.2.3 | http://yoast.com/wordpress/google-analytics/
+	var _gaq = _gaq || [];
+	_gaq.push(['_setAccount','UA-486632-6']);
+	_gaq.push(['_trackPageview']);
+	(function() {
+		var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+	})();
+	//]]></script>
+<link rel="alternate" type="application/rss+xml" title="Roblox Blog &raquo; Interpo-what? Smoothing the Motion of Networked Objects Comments Feed" href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/feed/" />
+<link rel='stylesheet' id='roblox-tweet-picker-css'  href='http://blog.roblox.com/wp-content/plugins/roblox-tweet-picker/style.css?ver=3.3.1' type='text/css' media='all' />
+<link rel='stylesheet' id='lightboxStyle-css'  href='http://blog.roblox.com/wp-content/plugins/lightbox-plus/css/shadowed/colorbox.css?ver=2.0.2' type='text/css' media='screen' />
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/jquery/jquery.js?ver=1.7.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/waypoints.min.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/themes/roblox2012/_js/roblox-global.js?ver=3.3.1'></script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-includes/js/comment-reply.js?ver=20090102'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://blog.roblox.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://blog.roblox.com/wp-includes/wlwmanifest.xml" /> 
+<link rel='prev' title='Your ROBLOX Top-Three List' href='http://blog.roblox.com/2012/04/your-roblox-top-three-list/' />
+<link rel='next' title='Speeding ROBLOX Development with Continuous Testing' href='http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/' />
+<meta name="generator" content="WordPress 3.3.1" />
+<link rel='shortlink' href='http://wp.me/pM5lQ-2jh' />
+
+<!-- All in One SEO Pack 1.6.13.8 by Michael Torbert of Semper Fi Web Design[491,567] -->
+<meta name="description" content="An inside look at how ROBLOX is using interpolation to smooth the motion of physics objects in network games." />
+<meta name="keywords" content="interpolation, roblox, physics, interpolate, network physics,news,tech" />
+<link rel="canonical" href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/" />
+<!-- /all in one seo pack -->
+<script charset="utf-8" type="text/javascript">var switchTo5x=true;</script><script charset="utf-8" type="text/javascript" src="http://w.sharethis.com/button/buttons.js"></script><script type="text/javascript">stLight.options({publisher:'2f124f11-5f14-44c5-84ad-6c6a11bec982'});var st_type='wordpress3.3.1';</script><style type="text/css">
+body.custom-background { background-color: #fff; }
+</style>
+<meta property="og:title" content="Interpo-what? Smoothing the Motion of Networked Objects" />
+<meta property="og:image" content="http://blog.roblox.com/wp-content/uploads/2012/04/interpolate.jpg" />
+<meta property="fb:app_id" content="138850326224710" />
+<meta property="og:description" content="Dictionary.com defines “interpolate,” in mathematical terms, as inserting, estimating, or finding an intermediate term in a sequence. As dry as it sounds, it’s the reason objects are moving more smoothly in ROBLOX. Software Engineer Yunpeng Zhu is..." />
+<!--[if lte IE 7]>
+<link rel="stylesheet" type="text/css" media="all" href="http://blog.roblox.com/wp-content/themes/roblox2012/style_ie7.css" />
+<![endif]-->
+</head>
+
+<body class="single single-post postid-8883 single-format-standard custom-background singular two-column right-sidebar">
+<header id="branding" role="banner">
+	<div id="header">
+		<div class="inner">
+			<div id="header_logo_big">
+				<a href="http://roblox.com/"><img src="http://blog.roblox.com/wp-content/themes/roblox2012/_images/img-header_big.jpg" /></a>	
+			</div>
+			
+			<div id="menuMain">
+				<nav id="access" role="navigation">
+					<h3 class="assistive-text">Main menu</h3>
+										<div class="skip-link"><a class="assistive-text" href="#content" title="Skip to primary content">Skip to primary content</a></div>
+					<div class="skip-link"><a class="assistive-text" href="#secondary" title="Skip to secondary content">Skip to secondary content</a></div>
+										<div class="menu-utilities-container"><ul id="menu-utilities" class="menu"><li id="menu-item-7056" class="active menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-7056"><a href="http://blog.roblox.com" >Blog</a></li>
+<li id="menu-item-6648" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6648"><a href="http://corp.roblox.com/" >About Us</a></li>
+<li id="menu-item-6649" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6649"><a href="http://corp.roblox.com/leadership" >Leadership</a></li>
+<li id="menu-item-6650" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6650"><a href="http://corp.roblox.com/jobs" >Jobs</a></li>
+<li id="menu-item-6509" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6509"><a href="http://corp.roblox.com/roblox-press" >Press</a></li>
+<li id="menu-item-8783" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8783"><a href="http://corp.roblox.com/contact-us" >Contact</a></li>
+</ul></div>				</nav><!-- #access -->	
+			</div>
+			
+			
+			<div id="header_small">
+				<div class="inner">
+					<div id="header_logo_small">
+						<a href="http://roblox.com/"><img src="http://blog.roblox.com/wp-content/themes/roblox2012/_images/img-header_small.jpg "/></a>
+					</div>					
+				</div>
+			</div>
+			
+			
+			
+		</div>
+	</div>
+</header><!-- #branding -->
+
+<div id="page" class="hfeed">
+	<div id="main">
+		<div id="primary">
+			<div id="content" role="main">
+
+				<div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					
+					<nav id="nav-single">
+						<h3 class="assistive-text">Post navigation</h3>
+						<span class="nav-previous"><a href="http://blog.roblox.com/2012/04/your-roblox-top-three-list/" rel="prev"><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Previous</a></span>
+						<span class="nav-next"><a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/" rel="next">Next <img src="/wp-content/themes/roblox2012/_images/arrow_right.png" /></a></span>
+					</nav><!-- #nav-single -->
+
+					
+<article id="post-8883" class="post-8883 post type-post status-publish format-standard hentry category-news category-tech">
+	<div class="article">
+		<header class="entry-header">
+			<h1 class="entry-title">Interpo-what? Smoothing the Motion of Networked Objects</h1>
+	
+						<div class="entry-meta">
+				<span class="by-author"> <span class="sep"> By </span> <span class="author vcard"><a class="url fn n" href="http://blog.roblox.com/author/yunpengzhu/" title="View all posts by Yunpeng Zhu" rel="author">Yunpeng Zhu</a></span></span> - <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/" title="9:00 am" rel="bookmark"><time class="entry-date" datetime="2012-04-08T09:00:00+00:00" pubdate>April 8, 2012</time></a>			</div><!-- .entry-meta -->
+					</header><!-- .entry-header -->
+	
+		<div class="entry-content">
+			<p><em><a href="http://blog.roblox.com/wp-content/uploads/2012/04/interpolate.jpg"  rel="lightbox[8883]" title="interpolate"><img class="alignleft  wp-image-9013" title="interpolate" src="http://blog.roblox.com/wp-content/uploads/2012/04/interpolate.jpg" alt="Interpolate" width="360" height="284" /></a>Dictionary.com defines “interpolate,” in mathematical terms, as inserting, estimating, or finding an intermediate term in a sequence. As dry as it sounds, it’s the reason objects are moving more smoothly in ROBLOX. Software Engineer Yunpeng Zhu is here today to explain how he improved ROBLOX’s physics interpolation, and to share some telling video evidence.</em></p>
+<p>Anytime you take a video game online, there will be <em>latency</em>. The trick, for ROBLOX and other game developers, is to find efficient ways to manage the latency and keep players from perceiving it as <em>lag</em> – a freeze or slowdown in gameplay caused by a break in the flow of information between server and player.</p>
+<p><span id="more-8883"></span></p>
+<h2>Prioritizing physics objects</h2>
+<p>The latency challenge is unique for ROBLOX because each user-generated game can have thousands of physically simulated parts. The game server must constantly send data for these parts, such as position and velocity, so players see can what’s happening, as it’s happening. Depending on the number of moving parts and available bandwidth, it can become impossible to send position data for every moving object 30 times per second.</p>
+<p>To get around this problem, ROBLOX game servers send more data, at a higher frequency, for moving objects that are close to the player. This video shows the level of priority reflected on in-game objects. As the player moves, so too does the high-priority red zone.</p>
+<h5 style="text-align: center;"><iframe src="http://www.youtube.com/embed/TgWifRaifNM?rel=0" frameborder="0" width="530" height="350" allowfullscreen></iframe><br />
+Watch the player character (black dot) affect which objects are sending data at the highest frequency (red).</h5>
+<h2>Interpolating physically simulated moving objects</h2>
+<p>With the server sending out data in the most efficient way, we can work on hiding latency and &#8220;choppiness&#8221; on the player side. We can’t remove the latency – that’s not possible when a network is involved. But we can mask the choppiness with interpolation. Choppiness results when there is not enough network bandwidth available to update the position of an object at 30Hz.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2012/04/BasicInterpolation1.png"  rel="lightbox[8883]" title="BasicInterpolation"><img class="wp-image-8891 alignnone" style="margin-top: 18px;" title="BasicInterpolation" src="http://blog.roblox.com/wp-content/uploads/2012/04/BasicInterpolation1.png" alt="Example of object with basic interpolation" width="583" height="134" /></a></p>
+<p>The above graphic shows a ball’s position, as seen by the player, without interpolation. Notice the distance between each step. This is the result of network updates occurring more slowly than the rendering frequency. If we were to successively render the ball in ROBLOX at these exact locations, it would appear to jump from one position to the next.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2012/04/AddedInterpolation1.png"  rel="lightbox[8883]" title="AddedInterpolation"><img class="wp-image-8892 alignnone" style="margin-top: 18px;" title="AddedInterpolation" src="http://blog.roblox.com/wp-content/uploads/2012/04/AddedInterpolation1.png" alt="Example of object with added interpolation" width="583" height="134" /></a></p>
+<p>The above image shows the same data, but with interpolated steps, as indicated by the grey circles. If we render these interpolated steps, along with data received from the server, the ball will appear to move smoothly from one position to the next.</p>
+<h2>Putting it together</h2>
+<p>ROBLOX servers send more data, at a higher frequency, for physics objects that are close to the player. Interpolation then fills the data gaps, smoothing out the motion – even of far-away objects. This video shows the new interpolation code in action.</p>
+<h5 style="text-align: center;"><iframe src="http://www.youtube.com/embed/lEkBs2QW9Nw?rel=0" frameborder="0" width="530" height="350" allowfullscreen></iframe><br />
+Left: Old interpolation code. Right: New interpolation code.</h5>
+<p><strong>Longer data history</strong>: We keep a more comprehensive history of data received from the server. Previously, we kept only the last two data points from the server, which caused stuttering when data was cycling in and out quickly. Now, we can fill the gaps between every pair of interpolation points before moving on to the next.</p>
+<p><strong>Flexible data history</strong>: The game server sends data more often for objects that are closer to the player, so we can track the frequency of updates and use that information to determine how long of a data history we should keep for a given object. This ensures we’re interpolating using the optimal pairs of data.</p>
+<p><strong>Extrapolation</strong>: It’s not unusual for data from the server to arrive late or get lost. We use extrapolation in such situations to predict future position based on historical data – think of it like calculating, based on the previous few positions, where a part might end up. It’s very difficult to accurately predict movements of player-controlled characters, so we only extrapolate up to about 1/5th of a second.</p>
+<p>We are continuing to tune and improve our physics interpolation. It won’t change how you interact with ROBLOX, but it will improve your user experience.</p>
+			<div class='wpfblike' ><fb:like href='http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/' layout='default' show_faces='false' width='400' action='like' colorscheme='light' send='false' /></div>
+		<div class='stContainer'>
+			<span class='st_facebook_hcount' st_title='Interpo-what? Smoothing the Motion of Networked Objects' st_url='http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/' displayText='share'></span>
+			<span class='st_twitter_hcount' st_title='Interpo-what? Smoothing the Motion of Networked Objects @ROBLOX' st_url='http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/' displayText='share'></span>
+			<span class='st_linkedin_hcount' st_title='Interpo-what? Smoothing the Motion of Networked Objects' st_url='http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/' displayText='share'></span>
+			<span class='st_plusone_hcount' st_title='Interpo-what? Smoothing the Motion of Networked Objects' st_url='http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/' displayText='share'></span>
+		</div>					</div><!-- .entry-content -->
+	
+		<footer class="entry-meta">
+			Posted in <a href="http://blog.roblox.com/category/news/" title="View all posts in News" rel="category tag">News</a>, <a href="http://blog.roblox.com/category/tech/" title="View all posts in Tech" rel="category tag">Tech</a> by <a href="http://blog.roblox.com/author/yunpengzhu/">Yunpeng Zhu</a>. Bookmark the <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/" title="Permalink to Interpo-what? Smoothing the Motion of Networked Objects" rel="bookmark">permalink</a>.				
+					</footer><!-- .entry-meta -->
+	</div><!-- .article-8883 -->
+</article><!-- #post-8883 -->
+
+						<div id="comments">
+	
+	
+			<h2 id="comments-title">
+			278 thoughts on &ldquo;<span>Interpo-what? Smoothing the Motion of Networked Objects</span>&rdquo;		</h2>
+
+				<nav id="comment-nav-above">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-3/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+		<ol class="commentlist">
+				<li class="comment even thread-even depth-1" id="li-comment-74432">
+		<article id="comment-74432" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">scrin445</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74432"><time pubdate datetime="2012-04-11T00:27:12+00:00">April 11, 2012 at 12:27 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is a good update. However, it hasn&#8217;t helped much (To my opinion).</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74432#respond' onclick='return addComment.moveForm("comment-74432", "74432", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74398">
+		<article id="comment-74398" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Fuzzypumpkin</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74398"><time pubdate datetime="2012-04-10T17:58:55+00:00">April 10, 2012 at 5:58 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Very nice roblox,Might be the best update roblox has ever made.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74398#respond' onclick='return addComment.moveForm("comment-74398", "74398", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74287">
+		<article id="comment-74287" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">crazycoolmario</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74287"><time pubdate datetime="2012-04-10T08:34:16+00:00">April 10, 2012 at 8:34 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Wow&#8230;&#8230;.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74287#respond' onclick='return addComment.moveForm("comment-74287", "74287", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74284">
+		<article id="comment-74284" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Lord Ventus</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74284"><time pubdate datetime="2012-04-10T08:29:17+00:00">April 10, 2012 at 8:29 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Well yes, I love a new pysics engine, itis causing much lag. I can no longer build or play at all. Please fix this. I am using a high powered computer, and it&#8217;s slow.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74284#respond' onclick='return addComment.moveForm("comment-74284", "74284", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74242">
+		<article id="comment-74242" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">spater123</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74242"><time pubdate datetime="2012-04-10T01:21:56+00:00">April 10, 2012 at 1:21 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It will probley make more lag because the new one looks like it goes faster and might increase frame rate</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74242#respond' onclick='return addComment.moveForm("comment-74242", "74242", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74231">
+		<article id="comment-74231" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">rashiel123</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74231"><time pubdate datetime="2012-04-10T00:43:13+00:00">April 10, 2012 at 12:43 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Just a question..</p>
+<p>Since interpolation is estimating or finding an intermediate term in a sequence, this got me thinking; You were able to interpolate the position of physics-based objects, and I was wondering if you can update so that this is also possible to interpolate two Camera CFrames, and two Camera Focus Vector3&#8242;s in an easier manner. This&#8217;ll help many cutscene-makers out there, instead of having to do the math and write lots of loops, taking up more lines of code.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74231#respond' onclick='return addComment.moveForm("comment-74231", "74231", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment even depth-2" id="li-comment-74429">
+		<article id="comment-74429" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Anonymous</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74429"><time pubdate datetime="2012-04-10T23:34:03+00:00">April 10, 2012 at 11:34 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I didnt understand anything you just said o3o</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74429#respond' onclick='return addComment.moveForm("comment-74429", "74429", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-74230">
+		<article id="comment-74230" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Iliketrains</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74230"><time pubdate datetime="2012-04-10T00:40:02+00:00">April 10, 2012 at 12:40 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Epic!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74230#respond' onclick='return addComment.moveForm("comment-74230", "74230", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-74196">
+		<article id="comment-74196" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">GeneralPebbles</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74196"><time pubdate datetime="2012-04-09T21:20:37+00:00">April 9, 2012 at 9:20 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I find this Okay. I was hoping for many more features throughout my 5 years of playing. I means, physics look better, but does that mean we will still have the better servers? Or the wonders of dynamic light and dynamical destruction many F2P games now offer today? I believe roblox will be much more of a attractive game if it these main features are added. I mean G-mod 12 is going to rule the sandbox gene now</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74196#respond' onclick='return addComment.moveForm("comment-74196", "74196", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-74185">
+		<article id="comment-74185" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">LARKY</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74185"><time pubdate datetime="2012-04-09T20:12:19+00:00">April 9, 2012 at 8:12 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>okay thats awesome</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74185#respond' onclick='return addComment.moveForm("comment-74185", "74185", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-74123">
+		<article id="comment-74123" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">mrjoe9</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74123"><time pubdate datetime="2012-04-09T17:21:19+00:00">April 9, 2012 at 5:21 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I read the first paragraph then thought it was boring. I guess it&#8217;s saying that they are reducing lag. Doesn&#8217;t really bother me because I rarely have lag even though I have the slowest computer ever.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74123#respond' onclick='return addComment.moveForm("comment-74123", "74123", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-74270">
+		<article id="comment-74270" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">Claire</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74270"><time pubdate datetime="2012-04-10T07:20:04+00:00">April 10, 2012 at 7:20 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>They aren&#8217;t exactly reducing it, they&#8217;re just making te game run faster, closer to where you are. So it&#8217;s like moving the lag to a further away place, until you get close to it.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74270#respond' onclick='return addComment.moveForm("comment-74270", "74270", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74114">
+		<article id="comment-74114" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Bellade</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74114"><time pubdate datetime="2012-04-09T16:51:53+00:00">April 9, 2012 at 4:51 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Nice Good work on it Now players can have more Better moving Physics around :D</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74114#respond' onclick='return addComment.moveForm("comment-74114", "74114", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74094">
+		<article id="comment-74094" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Paul13379001</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74094"><time pubdate datetime="2012-04-09T15:59:52+00:00">April 9, 2012 at 3:59 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I love this.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74094#respond' onclick='return addComment.moveForm("comment-74094", "74094", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74089">
+		<article id="comment-74089" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">hellfang132</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74089"><time pubdate datetime="2012-04-09T15:57:03+00:00">April 9, 2012 at 3:57 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Finally better physics I have wanted that for a long time can you make a scene maker and an animation thing instead of having to script it?</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74089#respond' onclick='return addComment.moveForm("comment-74089", "74089", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74067">
+		<article id="comment-74067" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">~spitfire1111111</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74067"><time pubdate datetime="2012-04-09T15:40:09+00:00">April 9, 2012 at 3:40 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Epic. And just a quick question, How did you make the spheres endure such a long time bouncing? Nice job.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74067#respond' onclick='return addComment.moveForm("comment-74067", "74067", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74064">
+		<article id="comment-74064" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">TheRealGlobotLeader</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74064"><time pubdate datetime="2012-04-09T15:36:18+00:00">April 9, 2012 at 3:36 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is awesome.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74064#respond' onclick='return addComment.moveForm("comment-74064", "74064", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74045">
+		<article id="comment-74045" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">mariopartystar</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74045"><time pubdate datetime="2012-04-09T15:10:53+00:00">April 9, 2012 at 3:10 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Now, this is a real update with effort&#8230; I cant believe im saying this but keep the good work making  something like the above..etc&#8230;</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74045#respond' onclick='return addComment.moveForm("comment-74045", "74045", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74031">
+		<article id="comment-74031" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">TheNewFissy</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74031"><time pubdate datetime="2012-04-09T14:46:13+00:00">April 9, 2012 at 2:46 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>:D Sweet!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74031#respond' onclick='return addComment.moveForm("comment-74031", "74031", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74028">
+		<article id="comment-74028" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Anonymous</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74028"><time pubdate datetime="2012-04-09T14:40:23+00:00">April 9, 2012 at 2:40 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>OYUS, BETTER PHYSICS FTW!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74028#respond' onclick='return addComment.moveForm("comment-74028", "74028", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74022">
+		<article id="comment-74022" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">iiFlipii</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74022"><time pubdate datetime="2012-04-09T14:22:52+00:00">April 9, 2012 at 2:22 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I can&#8217;t wait to see more of this. I find it cool.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74022#respond' onclick='return addComment.moveForm("comment-74022", "74022", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-74012">
+		<article id="comment-74012" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Frittle</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74012"><time pubdate datetime="2012-04-09T14:15:27+00:00">April 9, 2012 at 2:15 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Could the physics be configurable? this can fix some games that were ruined with the previous update and enhance the ability to make new and better games.</p>
+<p>KTHXBAI</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74012#respond' onclick='return addComment.moveForm("comment-74012", "74012", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-74008">
+		<article id="comment-74008" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Zalton</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-74008"><time pubdate datetime="2012-04-09T14:09:45+00:00">April 9, 2012 at 2:09 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool! Looks like you guys have definitely improved with the physics since you started 05-06&#8230; Hopefully next on the list: No trip glitches/random flying around</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=74008#respond' onclick='return addComment.moveForm("comment-74008", "74008", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-73994">
+		<article id="comment-73994" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">SKULLMANDER</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73994"><time pubdate datetime="2012-04-09T13:47:57+00:00">April 9, 2012 at 1:47 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>A physics upgrade? Neat!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73994#respond' onclick='return addComment.moveForm("comment-73994", "73994", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-73987">
+		<article id="comment-73987" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">anonymous</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73987"><time pubdate datetime="2012-04-09T13:37:13+00:00">April 9, 2012 at 1:37 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>its nice to see where our bc money goes ;D keep up the great work roblox staff</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73987#respond' onclick='return addComment.moveForm("comment-73987", "73987", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-73978">
+		<article id="comment-73978" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Monkeymarky</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73978"><time pubdate datetime="2012-04-09T12:59:30+00:00">April 9, 2012 at 12:59 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>But say it was a rocket brick&#8230; Would it effect the  way I don&#8217;t get touch, but still explodes at me&#8230;as the timing is ever so smoother but still holds different lag timings&#8230;</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73978#respond' onclick='return addComment.moveForm("comment-73978", "73978", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-73973">
+		<article id="comment-73973" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">MrgamesNwatch</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73973"><time pubdate datetime="2012-04-09T12:47:06+00:00">April 9, 2012 at 12:47 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>this is great, the video clearly shows much smoother motion. Glad to see that ROBLOX is actually working on such issues.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73973#respond' onclick='return addComment.moveForm("comment-73973", "73973", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-73966">
+		<article id="comment-73966" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">pingypongy</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73966"><time pubdate datetime="2012-04-09T12:22:45+00:00">April 9, 2012 at 12:22 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>its pretty easy to understand. I&#8217;m lookign forward for the new physics update,but im looking more forward to the dynamic lighting,bouyancy etc from the hack weekend.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73966#respond' onclick='return addComment.moveForm("comment-73966", "73966", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-73964">
+		<article id="comment-73964" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Tyler Jordan (Cobalt10)</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73964"><time pubdate datetime="2012-04-09T12:13:05+00:00">April 9, 2012 at 12:13 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is actually very good. I&#8217;m not sure if you&#8217;ve always done innovation such as this, or if it&#8217;s the first time that you&#8217;ve actually talked about it in place of talking about your endless hats.</p>
+<p>Whatever the change was, however, continue doing it. THIS is how you run a proper game.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73964#respond' onclick='return addComment.moveForm("comment-73964", "73964", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-73946">
+		<article id="comment-73946" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Tonitoni</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73946"><time pubdate datetime="2012-04-09T11:37:04+00:00">April 9, 2012 at 11:37 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Awesome.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73946#respond' onclick='return addComment.moveForm("comment-73946", "73946", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-73918">
+		<article id="comment-73918" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">boomer19</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73918"><time pubdate datetime="2012-04-09T10:37:41+00:00">April 9, 2012 at 10:37 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>well its hard to explain so i&#8217;m going to use 2 words to describe this.<br />
+ Stop Animation<br />
+your basicly adding more frames like stop animation.Great job, but what i really want to see is terrain generator water, buoancy, bridges,<br />
+and dynamic lights, the ones used in hack week</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73918#respond' onclick='return addComment.moveForm("comment-73918", "73918", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-73958">
+		<article id="comment-73958" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">we think alike</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73958"><time pubdate datetime="2012-04-09T11:50:35+00:00">April 9, 2012 at 11:50 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>ever play xlegoxs train game i was thinking it work sortta like that for rope bridges</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73958#respond' onclick='return addComment.moveForm("comment-73958", "73958", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-73905">
+		<article id="comment-73905" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">m0rgoth</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73905"><time pubdate datetime="2012-04-09T10:17:09+00:00">April 9, 2012 at 10:17 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>ya, it doesn&#8217;t get rid of lag lol. it just made the engine a lot better and will make it so you can see objects moving around correctly. i personally don&#8217;t have any lag anyways&#8230;</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73905#respond' onclick='return addComment.moveForm("comment-73905", "73905", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-73841">
+		<article id="comment-73841" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Nathan Ford</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73841"><time pubdate datetime="2012-04-09T08:44:45+00:00">April 9, 2012 at 8:44 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Note:<br />
+This shall not &#8220;Remove&#8221; lag it just upgrading the physics engine.<br />
+Wich is like &#8220;Layers&#8221; on video games.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73841#respond' onclick='return addComment.moveForm("comment-73841", "73841", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-73838">
+		<article id="comment-73838" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">brightkyleiscool</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73838"><time pubdate datetime="2012-04-09T08:34:36+00:00">April 9, 2012 at 8:34 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Yay you fixed roblox woohooo!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73838#respond' onclick='return addComment.moveForm("comment-73838", "73838", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-even depth-1" id="li-comment-73836">
+		<article id="comment-73836" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">coolcamaro12</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73836"><time pubdate datetime="2012-04-09T08:32:10+00:00">April 9, 2012 at 8:32 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>It would be interesting to see how this improvement stacks up against demanding games&#8230;such as takeovertom&#8217;s vehicles with suspension.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73836#respond' onclick='return addComment.moveForm("comment-73836", "73836", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-odd thread-alt depth-1" id="li-comment-73833">
+		<article id="comment-73833" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">YuGiOhEX</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73833"><time pubdate datetime="2012-04-09T08:26:52+00:00">April 9, 2012 at 8:26 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>So, basically: Geek word, geek word, geek word, &#8220;Lag Reduced&#8221; geek word, geek word, geek word. No offence to people who understood the above article. It just means your smart! :)</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73833#respond' onclick='return addComment.moveForm("comment-73833", "73833", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	<ul class='children'>
+	<li class="comment odd alt depth-2" id="li-comment-73972">
+		<article id="comment-73972" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-39 photo avatar-default' height='39' width='39' /><span class="fn">MrgamesNwatch</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73972"><time pubdate datetime="2012-04-09T12:45:56+00:00">April 9, 2012 at 12:45 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>looks to me i&#8217;m smart then :3</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73972#respond' onclick='return addComment.moveForm("comment-73972", "73972", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+</ul>
+</li>
+	<li class="comment even thread-even depth-1" id="li-comment-73830">
+		<article id="comment-73830" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">hoho1243</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73830"><time pubdate datetime="2012-04-09T08:22:38+00:00">April 9, 2012 at 8:22 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Nice idea :3</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73830#respond' onclick='return addComment.moveForm("comment-73830", "73830", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-73829">
+		<article id="comment-73829" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">terminator528</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73829"><time pubdate datetime="2012-04-09T08:19:21+00:00">April 9, 2012 at 8:19 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>it looks soo cool but i didn&#8217;t understand much of it</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73829#respond' onclick='return addComment.moveForm("comment-73829", "73829", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-73819">
+		<article id="comment-73819" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">blablabla10</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73819"><time pubdate datetime="2012-04-09T07:47:30+00:00">April 9, 2012 at 7:47 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>If my understanding is correct, we&#8217;re going to nuke the lag. Game hint given, John knows what to do next.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73819#respond' onclick='return addComment.moveForm("comment-73819", "73819", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-73804">
+		<article id="comment-73804" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Flurite</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73804"><time pubdate datetime="2012-04-09T07:15:23+00:00">April 9, 2012 at 7:15 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>As mentioned in the article, this DOES NOT reduce lag, but rather there is better priority and interpolation of the closer objects, so it will SEEM LIKE the objects are &#8220;less laggier&#8221;.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73804#respond' onclick='return addComment.moveForm("comment-73804", "73804", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-73797">
+		<article id="comment-73797" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">pittyviper</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73797"><time pubdate datetime="2012-04-09T06:55:47+00:00">April 9, 2012 at 6:55 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>love iits graet roblox will be alot more realistic!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73797#respond' onclick='return addComment.moveForm("comment-73797", "73797", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-73791">
+		<article id="comment-73791" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Game Pro</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73791"><time pubdate datetime="2012-04-09T06:47:25+00:00">April 9, 2012 at 6:47 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>I like it.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73791#respond' onclick='return addComment.moveForm("comment-73791", "73791", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-73764">
+		<article id="comment-73764" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">MetroidSlayer</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73764"><time pubdate datetime="2012-04-09T05:44:29+00:00">April 9, 2012 at 5:44 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>What you should do is make it so that the User can set [or have it set automatically] on stuff like how often it re-sends the info.  That way, faster computers can have even better experience.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73764#respond' onclick='return addComment.moveForm("comment-73764", "73764", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-73760">
+		<article id="comment-73760" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">MehCooky</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73760"><time pubdate datetime="2012-04-09T05:31:44+00:00">April 9, 2012 at 5:31 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>So this will reduce &#8220;lag&#8221;? Then I&#8217;m all for it. Do et&#8230; Do et now!!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73760#respond' onclick='return addComment.moveForm("comment-73760", "73760", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-73756">
+		<article id="comment-73756" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Muppert5000</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73756"><time pubdate datetime="2012-04-09T05:25:47+00:00">April 9, 2012 at 5:25 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>This is a great idea! It&#8217;ll be sure to decrease lag! Also, the old view of the moving particles could of also been effected by lag, which doesnt let the particle flow smoothly, decreasing lag too, would make it flow more smoothly. I hope you like my idea!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73756#respond' onclick='return addComment.moveForm("comment-73756", "73756", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-73753">
+		<article id="comment-73753" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">jonman11</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73753"><time pubdate datetime="2012-04-09T05:20:29+00:00">April 9, 2012 at 5:20 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>So the designers REALLY think they fixed the lag now, eh?<br />
+Hope so.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73753#respond' onclick='return addComment.moveForm("comment-73753", "73753", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-73743">
+		<article id="comment-73743" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Arcus3</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73743"><time pubdate datetime="2012-04-09T04:42:49+00:00">April 9, 2012 at 4:42 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Cool.</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73743#respond' onclick='return addComment.moveForm("comment-73743", "73743", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-73725">
+		<article id="comment-73725" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">Murtaza.</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73725"><time pubdate datetime="2012-04-09T04:03:30+00:00">April 9, 2012 at 4:03 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Thank you who ever discovered this!</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73725#respond' onclick='return addComment.moveForm("comment-73725", "73725", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment even thread-even depth-1" id="li-comment-73717">
+		<article id="comment-73717" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">mariowillpay</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73717"><time pubdate datetime="2012-04-09T02:45:56+00:00">April 9, 2012 at 2:45 am</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Well this is like removing lag from the bricks</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73717#respond' onclick='return addComment.moveForm("comment-73717", "73717", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+	<li class="comment odd alt thread-odd thread-alt depth-1" id="li-comment-73698">
+		<article id="comment-73698" class="comment">
+			<footer class="comment-meta">
+				<div class="comment-author vcard">
+					<img alt='' src='http://blog.roblox.com/wp-includes/images/blank.gif' class='avatar avatar-68 photo avatar-default' height='68' width='68' /><span class="fn">coulson8880</span> on <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-4/#comment-73698"><time pubdate datetime="2012-04-08T23:33:55+00:00">April 8, 2012 at 11:33 pm</time></a> <span class="says">said:</span>
+									</div><!-- .comment-author .vcard -->
+
+				
+			</footer>
+
+			<div class="comment-content"><p>Please add it to the game</p>
+</div>
+
+			<div class="reply">
+				<a class='comment-reply-link' href='/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/?replytocom=73698#respond' onclick='return addComment.moveForm("comment-73698", "73698", "respond", "8883")'>Reply <span>&darr;</span></a>			</div><!-- .reply -->
+		</article><!-- #comment-## -->
+
+	</li>
+		</ol>
+
+				<nav id="comment-nav-below">
+			<h1 class="assistive-text">Comment navigation</h1>
+			<span class="nav-previous"><a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/comment-page-3/#comments" ><img src="/wp-content/themes/roblox2012/_images/arrow_left.png" /> Older Comments</a></span>
+			<span class="nav-next"></span>
+		</nav>
+		
+	
+											<div id="respond">
+				<h3 id="reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/#respond" style="display:none;">Cancel reply</a></small></h3>
+									<form action="http://blog.roblox.com/wp-comments-post.php" method="post" id="commentform">
+																										<p class="comment-form-author"><label for="author">Name</label> <input id="author" name="author" type="text" value="" size="30" /></p>
+
+
+
+
+<div class="captchaSizeDivLarge"><img id="si_image_com" class="si-captcha" src="http://blog.roblox.com/wp-content/plugins/si-captcha-for-wordpress/captcha/securimage_show.php?si_form_id=com&amp;prefix=9sld0i2BNdT68F5b" width="175" height="60" alt="CAPTCHA Image" title="CAPTCHA Image" />
+    <input id="si_code_com" name="si_code_com" type="hidden"  value="9sld0i2BNdT68F5b" />
+    <div id="si_refresh_com">
+<a href="#" rel="nofollow" title="Refresh Image" onclick="si_captcha_refresh('si_image_com','com','/wp-content/plugins/si-captcha-for-wordpress/captcha','http://blog.roblox.com/wp-content/plugins/si-captcha-for-wordpress/captcha/securimage_show.php?si_form_id=com&amp;prefix='); return false;">
+      <img class="captchaImgRefresh" src="http://blog.roblox.com/wp-content/plugins/si-captcha-for-wordpress/captcha/images/refresh.png" width="22" height="20" alt="Refresh Image" onclick="this.blur();" /></a>
+  </div>
+  </div>
+<br />
+<p><input id="captcha_code" name="captcha_code" type="text" size="6"  />
+<label id="captcha_code_label" for="captcha_code" >*Type the code. Lower-case letters are OK.</label><span class="required"></span>
+</p>												<p class="comment-form-comment"><label for="comment">Comment</label><textarea id="comment" name="comment" cols="45" rows="8" aria-required="true"></textarea></p>						<p class="form-allowed-tags">You may use these <abbr title="HyperText Markup Language">HTML</abbr> tags and attributes:  <code>&lt;a href=&quot;&quot; title=&quot;&quot;&gt; &lt;abbr title=&quot;&quot;&gt; &lt;acronym title=&quot;&quot;&gt; &lt;b&gt; &lt;blockquote cite=&quot;&quot;&gt; &lt;cite&gt; &lt;code&gt; &lt;del datetime=&quot;&quot;&gt; &lt;em&gt; &lt;i&gt; &lt;q cite=&quot;&quot;&gt; &lt;strike&gt; &lt;strong&gt; </code></p>						<p class="form-submit">
+							<input name="submit" type="submit" id="submit" value="Post Comment" />
+							<input type='hidden' name='comment_post_ID' value='8883' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+						</p>
+											</form>
+							</div><!-- #respond -->
+			<script type="text/javascript">
+    jQuery(document).ready(function() {
+        jQuery('#commentform').submit(function() {
+            _gaq.push(
+                ['_setAccount','UA-486632-6'],
+                ['_trackEvent','comment','submit']
+            );
+        });
+    });    
+</script>
+			
+
+</div><!-- #comments -->
+
+				
+			</div><!-- #content -->
+		</div><!-- #primary -->
+		<div id="secondary" class="widget-area" role="complementary">
+			<aside id="search-3" class="widget widget_search"><div class="aside widget_search"><h3 class="widget-title">Search</h3>	<form method="get" id="searchform" action="http://blog.roblox.com/">
+		<label for="s" class="assistive-text">Search</label>
+		<input type="text" class="field" name="s" id="s" placeholder="Search" />
+		<input type="submit" class="submit" name="submit" id="searchsubmit" value="Search" />
+	</form>
+</div></aside><aside id="text-11" class="widget widget_text"><div class="aside widget_text">			<div class="textwidget"><h2><a href="http://blog.roblox.com/roblox-conference-2012/" >ROBLOX Game Conference 2012</a></h2></div>
+		</div></aside><div id='fb-root'></div>
+					<script type='text/javascript'>
+						window.fbAsyncInit = function()
+						{
+							FB.init({appId: 138850326224710, status: true, cookie: true, xfbml: true});
+						};
+						(function()
+						{
+							var e = document.createElement('script'); e.async = true;
+							e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+							document.getElementById('fb-root').appendChild(e);
+						}());
+					</script>	
+					<aside id="roblox_tweets" class="widget widget_text">
+	<div class="aside widget_text">	<h3 class="widget-title">Twitter</h3>
+			<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=Shedletsky"><img src="https://si0.twimg.com/profile_images/947945684/184_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=Shedletsky">Shedletsky</a>
+ <blockquote class="twitter-tweet tw-hide-media"><p>Seems legit. Our users are writing books now. <a href="http://t.co/oczGHc8f" title="http://twitter.com/Shedletsky/status/189818351504195584/photo/1">twitter.com/Shedletsky/sta…</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=ROBLOX"><img src="https://si0.twimg.com/profile_images/919790633/robloxTwitter_icon_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=ROBLOX">ROBLOX</a>
+ <blockquote class="twitter-tweet"><p>ROBLOX Recruiting: We're looking for a Sr. Rendering Engineer, C++ 3D Graphics.More information is here: <a href="http://t.co/zOu3XkmO" title="http://ow.ly/a6P2K">ow.ly/a6P2K</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=Shedletsky"><img src="https://si0.twimg.com/profile_images/947945684/184_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=Shedletsky">Shedletsky</a>
+ <blockquote class="twitter-tweet"><p>It's official - 2012 <a href="https://twitter.com/search/%2523ROBLOX">#ROBLOX</a> Egg Hunt is the most popular game ever - 6000 concurrent players <a href="http://t.co/9k5SJzfE" title="http://bit.ly/Hmqiq5">bit.ly/Hmqiq5</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=Shedletsky"><img src="https://si0.twimg.com/profile_images/947945684/184_normal.png" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=Shedletsky">Shedletsky</a>
+ <blockquote class="twitter-tweet"><p>Tracking down missing items through dark corridors of SQL and caffiene		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+	<div class="roblox_tweet_box">
+		<div class="roblox_tweet_img">
+		<a href="https://twitter.com/intent/user?screen_name=DavidBaszucki"><img src="https://si0.twimg.com/profile_images/1751539043/06__1__normal.jpg" width="30" height="30" /></a>
+		</div><!-- .roblox_tweet_img -->
+		<div class="roblox_tweet_text">
+				<a href="https://twitter.com/intent/user?screen_name=DavidBaszucki">DavidBaszucki</a>
+ <blockquote class="twitter-tweet" lang="fr"><p><a href="https://twitter.com/search/%2523ROBLOX">#ROBLOX</a> partners with 20th Century Fox to promote @<a href="https://twitter.com/thethreestooges">thethreestooges</a> movie <a href="http://t.co/4PCtbX8g" title="http://blog.roblox.com/2012/04/roblox-and-20th-century-fox-partner-on-stoogeville-game/">blog.roblox.com/2012/04/roblox…</a>		</blockquote>
+		</div><!-- .roblox_tweet_text -->
+	</div><!-- .roblox_tweet_box -->
+
+</div></aside>
+<aside id="advancedrecentposts-2" class="widget widget_advancedrecentposts"><div class="aside widget_advancedrecentposts"><h3 class="widget-title"><a href="http://blog.roblox.com/blog/">Recent Articles</a></h3><ul class="advanced-recent-posts"><li><span class="date"></span> <a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/" title="Speeding ROBLOX Development with Continuous Testing" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/noBugs.jpg" title="Speeding ROBLOX Development with Continuous Testing" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/04/speeding-roblox-development-with-continuous-testing/" title="Speeding ROBLOX Development with Continuous Testing" >Speeding ROBLOX Development with Continuous Testing</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/" title="Interpo-what? Smoothing the Motion of Networked Objects" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/interpolate.jpg" title="Interpo-what? Smoothing the Motion of Networked Objects" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/04/interpo-what-smoothing-the-motion-of-physics-objects/" title="Interpo-what? Smoothing the Motion of Networked Objects" >Interpo-what? Smoothing the Motion of Networked Objects</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/04/your-roblox-top-three-list/" title="Your ROBLOX Top-Three List" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/roblox_three_wants-300x202.jpg" title="Your ROBLOX Top-Three List" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/04/your-roblox-top-three-list/" title="Your ROBLOX Top-Three List" >Your ROBLOX Top-Three List</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/04/some-of-these-eggs-hunt-you/" title="Some of These Eggs Hunt You" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/EggHunt2012.png" title="Some of These Eggs Hunt You" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/04/some-of-these-eggs-hunt-you/" title="Some of These Eggs Hunt You" >Some of These Eggs Hunt You</a></li><li><span class="date"></span> <a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/" title="ROBLOX Base Wars’ Low-lag Weapon Design" class="recent_thumbnail"><img src="http://blog.roblox.com/wp-content/uploads/2012/04/baseWarsWeapons_ft.jpg" title="ROBLOX Base Wars’ Low-lag Weapon Design" class="recent-posts-thumb" style=" width: 47px; height: 32px;" /></a><a href="http://blog.roblox.com/2012/04/roblox-base-wars-low-lag-weapon-design/" title="ROBLOX Base Wars’ Low-lag Weapon Design" >ROBLOX Base Wars’ Low-lag Weapon Design</a></li></ul></div></aside><aside id="categories-3" class="widget widget_categories"><div class="aside widget_categories"><h3 class="widget-title">Categories</h3>		<ul>
+	<li class="cat-item cat-item-28"><a href="http://blog.roblox.com/category/announcements/" title="View all posts filed under Announcements">Announcements</a>
+</li>
+	<li class="cat-item cat-item-2"><a href="http://blog.roblox.com/category/news/tales-from-the-pixel-mines/" title="Discussion of technical issues related to the development of Roblox">Bits and Bytes</a>
+</li>
+	<li class="cat-item cat-item-8"><a href="http://blog.roblox.com/category/news/contests/" title="Announcements, updates, and results of official ROBLOX contests.">Contests</a>
+</li>
+	<li class="cat-item cat-item-5"><a href="http://blog.roblox.com/category/news/deep-alpha/" title="Discussion of features so new they haven&#039;t even made it to alpha status">Deep Alpha</a>
+</li>
+	<li class="cat-item cat-item-3"><a href="http://blog.roblox.com/category/news/design-docs/" title="Discussion relating to Roblox design decisions">Design Docs</a>
+</li>
+	<li class="cat-item cat-item-35"><a href="http://blog.roblox.com/category/education/" title="View all posts filed under Education">Education</a>
+</li>
+	<li class="cat-item cat-item-36"><a href="http://blog.roblox.com/category/gaming/" title="View all posts filed under Gaming">Gaming</a>
+</li>
+	<li class="cat-item cat-item-1"><a href="http://blog.roblox.com/category/news/" title="General Roblox news">News</a>
+</li>
+	<li class="cat-item cat-item-4"><a href="http://blog.roblox.com/category/news/release-notes/" title="Find out what is new in the current release of Roblox">Release Notes</a>
+</li>
+	<li class="cat-item cat-item-6"><a href="http://blog.roblox.com/category/news/reports-from-robloxia/" title="Articles about our players and staff members.">Reports From Robloxia</a>
+</li>
+	<li class="cat-item cat-item-33"><a href="http://blog.roblox.com/category/news/reviews/" title="View all posts filed under Reviews">Reviews</a>
+</li>
+	<li class="cat-item cat-item-34"><a href="http://blog.roblox.com/category/tech/" title="View all posts filed under Tech">Tech</a>
+</li>
+	<li class="cat-item cat-item-14"><a href="http://blog.roblox.com/category/news/tutorials/" title="Videos and articles about how to do almost everything on ROBLOX.">Tutorials</a>
+</li>
+	<li class="cat-item cat-item-21"><a href="http://blog.roblox.com/category/uncategorized/" title="View all posts filed under Uncategorized">Uncategorized</a>
+</li>
+		</ul>
+</div></aside><aside id="linkcat-9" class="widget widget_links"><div class="aside widget_links"><h3 class="widget-title">ROBLOX</h3>
+	<ul class='xoxo blogroll'>
+<li><a href="http://wiki.roblox.com" title="Articles for Lua scripting and building in ROBLOX Studio." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com']);">Building/Scripting Wiki</a></li>
+<li><a href="http://www.facebook.com/roblox" rel="me" title="ROBLOX Facebook Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.facebook.com/roblox']);">Facebook</a></li>
+<li><a href="http://wiki.roblox.com/index.php/Change_Log" rel="me" title="A list of changes in each update of ROBLOX." target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://wiki.roblox.com/index.php/Change_Log']);">Product Change Log</a></li>
+<li><a href="http://blog.roblox.com/?feed=rss" rel="me" title="RSS feed of this blog.">RSS Feed</a></li>
+<li><a href="http://www.twitter.com/roblox" rel="me" title="ROBLOX Twitter Page" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.twitter.com/roblox']);">Twitter</a></li>
+<li><a href="http://community.roblox.com/wallpapers" title="ROBLOX wallpapers for your computer desktop." target="" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://community.roblox.com/wallpapers']);">Wallpapers</a></li>
+<li><a href="http://www.youtube.com/roblox" rel="me" title="ROBLOX YouTube Channel" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-blogroll','http://www.youtube.com/roblox']);">YouTube</a></li>
+
+	</ul>
+</div></aside>
+<aside id="archives-3" class="widget widget_archive"><div class="aside widget_archive"><h3 class="widget-title">Archives</h3>		<select name="archive-dropdown" onchange='document.location.href=this.options[this.selectedIndex].value;'> <option value="">Select Month</option> 	<option value='http://blog.roblox.com/2012/04/'> April 2012 </option>
+	<option value='http://blog.roblox.com/2012/03/'> March 2012 </option>
+	<option value='http://blog.roblox.com/2012/02/'> February 2012 </option>
+	<option value='http://blog.roblox.com/2012/01/'> January 2012 </option>
+	<option value='http://blog.roblox.com/2011/12/'> December 2011 </option>
+	<option value='http://blog.roblox.com/2011/11/'> November 2011 </option>
+	<option value='http://blog.roblox.com/2011/10/'> October 2011 </option>
+	<option value='http://blog.roblox.com/2011/09/'> September 2011 </option>
+	<option value='http://blog.roblox.com/2011/08/'> August 2011 </option>
+	<option value='http://blog.roblox.com/2011/07/'> July 2011 </option>
+	<option value='http://blog.roblox.com/2011/06/'> June 2011 </option>
+	<option value='http://blog.roblox.com/2011/05/'> May 2011 </option>
+	<option value='http://blog.roblox.com/2011/04/'> April 2011 </option>
+	<option value='http://blog.roblox.com/2011/03/'> March 2011 </option>
+	<option value='http://blog.roblox.com/2011/02/'> February 2011 </option>
+	<option value='http://blog.roblox.com/2011/01/'> January 2011 </option>
+	<option value='http://blog.roblox.com/2010/12/'> December 2010 </option>
+	<option value='http://blog.roblox.com/2010/11/'> November 2010 </option>
+	<option value='http://blog.roblox.com/2010/10/'> October 2010 </option>
+	<option value='http://blog.roblox.com/2010/09/'> September 2010 </option>
+	<option value='http://blog.roblox.com/2010/08/'> August 2010 </option>
+	<option value='http://blog.roblox.com/2010/07/'> July 2010 </option>
+	<option value='http://blog.roblox.com/2010/06/'> June 2010 </option>
+	<option value='http://blog.roblox.com/2010/05/'> May 2010 </option>
+	<option value='http://blog.roblox.com/2010/04/'> April 2010 </option>
+	<option value='http://blog.roblox.com/2010/03/'> March 2010 </option>
+	<option value='http://blog.roblox.com/2010/02/'> February 2010 </option>
+	<option value='http://blog.roblox.com/2010/01/'> January 2010 </option>
+	<option value='http://blog.roblox.com/2009/12/'> December 2009 </option>
+	<option value='http://blog.roblox.com/2009/11/'> November 2009 </option>
+	<option value='http://blog.roblox.com/2009/10/'> October 2009 </option>
+	<option value='http://blog.roblox.com/2009/09/'> September 2009 </option>
+	<option value='http://blog.roblox.com/2009/08/'> August 2009 </option>
+	<option value='http://blog.roblox.com/2009/07/'> July 2009 </option>
+	<option value='http://blog.roblox.com/2009/06/'> June 2009 </option>
+	<option value='http://blog.roblox.com/2009/05/'> May 2009 </option>
+	<option value='http://blog.roblox.com/2009/04/'> April 2009 </option>
+	<option value='http://blog.roblox.com/2009/03/'> March 2009 </option>
+	<option value='http://blog.roblox.com/2009/02/'> February 2009 </option>
+	<option value='http://blog.roblox.com/2009/01/'> January 2009 </option>
+	<option value='http://blog.roblox.com/2008/12/'> December 2008 </option>
+	<option value='http://blog.roblox.com/2008/11/'> November 2008 </option>
+	<option value='http://blog.roblox.com/2008/10/'> October 2008 </option>
+	<option value='http://blog.roblox.com/2008/09/'> September 2008 </option>
+	<option value='http://blog.roblox.com/2008/08/'> August 2008 </option>
+	<option value='http://blog.roblox.com/2008/07/'> July 2008 </option>
+	<option value='http://blog.roblox.com/2008/06/'> June 2008 </option>
+	<option value='http://blog.roblox.com/2008/05/'> May 2008 </option>
+	<option value='http://blog.roblox.com/2008/04/'> April 2008 </option>
+	<option value='http://blog.roblox.com/2008/03/'> March 2008 </option>
+	<option value='http://blog.roblox.com/2008/02/'> February 2008 </option>
+	<option value='http://blog.roblox.com/2008/01/'> January 2008 </option>
+	<option value='http://blog.roblox.com/2007/12/'> December 2007 </option>
+	<option value='http://blog.roblox.com/2007/11/'> November 2007 </option>
+	<option value='http://blog.roblox.com/2007/10/'> October 2007 </option>
+	<option value='http://blog.roblox.com/2007/09/'> September 2007 </option>
+	<option value='http://blog.roblox.com/2007/08/'> August 2007 </option>
+	<option value='http://blog.roblox.com/2007/07/'> July 2007 </option>
+	<option value='http://blog.roblox.com/2007/06/'> June 2007 </option>
+	<option value='http://blog.roblox.com/2007/05/'> May 2007 </option>
+	<option value='http://blog.roblox.com/2007/04/'> April 2007 </option>
+	<option value='http://blog.roblox.com/2007/03/'> March 2007 </option>
+	<option value='http://blog.roblox.com/2007/02/'> February 2007 </option>
+	<option value='http://blog.roblox.com/2007/01/'> January 2007 </option>
+	<option value='http://blog.roblox.com/2006/12/'> December 2006 </option>
+ </select>
+</div></aside>		</div><!-- #secondary .widget-area -->
+		<div class="clearBreak"></div>
+	</div><!-- #main -->
+	<div class="clearBreak"></div>
+</div><!-- #page -->
+	<footer id="colophon" role="contentinfo">
+		<div id="bottomFooter">
+			<div class="inner">
+				
+				
+<div id="supplementary" class="two">
+		<div id="first" class="widget-area" role="complementary">
+		<aside id="text-8" class="widget widget_text">			<div class="textwidget"><p class="logo">
+    	<a href="http://roblox.com">
+      	<span style="font-weight:900;">ROBLOX</span>
+        <span style="font-family:Arial, Helvetica, sans-serif">.com</span>
+      </a>
+    </p></div>
+		</aside>	</div><!-- #first .widget-area -->
+	
+		<div id="second" class="widget-area" role="complementary">
+		<aside id="nav_menu-3" class="widget widget_nav_menu"><div class="menu-main-footer-container"><ul id="menu-main-footer" class="menu"><li id="menu-item-6513" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-6513"><a href="http://blog.roblox.com" >Blog Home</a></li>
+<li id="menu-item-8138" class="copyright menu-item menu-item-type-custom menu-item-object-custom menu-item-8138"><a href="#">©2012 ROBLOX Corporation</a></li>
+</ul></div></aside>	</div><!-- #second .widget-area -->
+	
+	</div><!-- #supplementary -->	
+				<div id="site-generator">
+										
+				</div>
+			</div>
+		</div>
+	</footer><!-- #colophon -->
+
+
+<!-- Lightbox Plus v2.3 - 2011.08.11 - Message: 0-->
+<script type="text/javascript">
+jQuery(document).ready(function($){
+  $("a[rel*=lightbox]").colorbox({opacity:0.8});
+});
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/si-captcha-for-wordpress/captcha/si_captcha.js?ver=1.0'></script>
+<script type="text/javascript">
+//<![CDATA[
+var si_captcha_styles = "\
+<!-- begin SI CAPTCHA Anti-Spam - comment form style -->\
+<style type='text/css'>\
+div#captchaImgDiv { display:block; }\
+.captchaSizeDivSmall { width:175px; height:45px; padding-top:10px; }\
+.captchaSizeDivLarge { width:250px; height:60px; padding-top:10px; }\
+img#si_image_com,#si_image_reg,#si_image_log,#si_image_side_login { border-style:none; margin:0; padding-right:5px; float:left; }\
+.captchaImgRefresh { border-style:none; margin:0; vertical-align:bottom; }\
+div#captchaInputDiv { display:block; padding-top:15px; padding-bottom:5px; }\
+label#captcha_code_label { margin:0; }\
+input#captcha_code { width:65px; }\
+</style>\
+<!-- end SI CAPTCHA Anti-Spam - comment form style -->\
+";
+jQuery(document).ready(function($) {
+$('head').append(si_captcha_styles);
+});
+//]]>
+</script>
+<script type='text/javascript' src='http://blog.roblox.com/wp-content/plugins/lightbox-plus/js/jquery.colorbox-min.js?ver=1.3.17.2'></script>
+<!--stats_footer_test--><script src="http://stats.wordpress.com/e-201215.js" type="text/javascript"></script>
+<script type="text/javascript">
+st_go({blog:'11460318',v:'ext',post:'8883'});
+var load_cmc = function(){linktracker_init(11460318,8883,2);};
+if ( typeof addLoadEvent != 'undefined' ) addLoadEvent(load_cmc);
+else load_cmc();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+{
+  "dates": "Public YouTube publication date, exact recording date unverified. Desktop date shown is June 17, 2012. Full unmodified frames. Seek links round down to whole seconds.",
+  "url": "https://www.youtube.com/watch?v=xMbeCUoPboA",
+  "title": "how to make a roblox account",
+  "published": "2012-06-17",
+  "width": 612,
+  "height": 360,
+  "frames": [
+    {
+      "file": "2012-06-17-sign-up-81s.png",
+      "atSeconds": 81,
+      "seek": "https://www.youtube.com/watch?v=xMbeCUoPboA&t=81s",
+      "observation": "Sign Up clicked after the birthday and account form. The password fields are masked.",
+      "sha256": "229397928025ce710c077ccf4e197af402d99d91bc62ec963a0bf40a61e115e0"
+    },
+    {
+      "file": "2012-06-17-email-referral-tip-85s.png",
+      "atSeconds": 85,
+      "seek": "https://www.youtube.com/watch?v=xMbeCUoPboA&t=85s",
+      "observation": "Signed-in 13+ header, Login/NewEmailPlz.aspx, empty ReturnUrl, Bonus Round and Referral Code tooltip.",
+      "sha256": "c555de1f21e268b938142d07310d80102b01ed559c4343bd9d6bf4f39df64e9e"
+    },
+    {
+      "file": "2012-06-17-email-address-tip-87s.png",
+      "atSeconds": 87,
+      "seek": "https://www.youtube.com/watch?v=xMbeCUoPboA&t=87s",
+      "observation": "Your Email tooltip on the empty address field.",
+      "sha256": "199b9eb78a5db701ac7b266d7a19ae41ceec29c7e593c32c763c0072d7e6dc88"
+    },
+    {
+      "file": "2012-06-17-email-101s.png",
+      "atSeconds": 101,
+      "seek": "https://www.youtube.com/watch?v=xMbeCUoPboA&t=101s",
+      "observation": "Upper portion with clean email field, registration title, Privacy Policy and trust marks.",
+      "sha256": "98dbeccab1ff37a99dfc33ae9453d6d2421614e44301dc9ca959ca73d8e5a974"
+    },
+    {
+      "file": "2012-06-17-email-scrolled-116s.png",
+      "atSeconds": 116,
+      "seek": "https://www.youtube.com/watch?v=xMbeCUoPboA&t=116s",
+      "observation": "Empty referrer field, newsletter option, Age Verification sidebar and Ok, Done.",
+      "sha256": "5870353b32d662308f127b35fbcaf4ba85e34e1c4a32d450f5bc0a57814a1d39"
+    },
+    {
+      "file": "2012-06-17-email-hover-140.4s.png",
+      "atSeconds": 140.4,
+      "seek": "https://www.youtube.com/watch?v=xMbeCUoPboA&t=140s",
+      "observation": "Both inputs empty. The yellow Ok, Done button turns orange on hover.",
+      "sha256": "0ab7670709cb5113bfc31dda8942dd0a299956f18dddc82f10a69e947ad3f396"
+    },
+    {
+      "file": "2012-06-17-email-click-140.8s.png",
+      "atSeconds": 140.8,
+      "seek": "https://www.youtube.com/watch?v=xMbeCUoPboA&t=140s",
+      "observation": "Click on Ok, Done with no email or referral entered.",
+      "sha256": "b52417f6158c75df7b44274badb2fe534c2adb136958da9277bfde3223be759b"
+    },
+    {
+      "file": "2012-06-17-loading-142s.png",
+      "atSeconds": 142,
+      "seek": "https://www.youtube.com/watch?v=xMbeCUoPboA&t=142s",
+      "observation": "White loading page immediately following the click. The pointer remains in place.",
+      "sha256": "7d84c940c749f3d7fb1312ed676053d0b6fc85abfa803eaf0ba8db6d84f2c29f"
+    },
+    {
+      "file": "2012-06-17-loading-next-146s.png",
+      "atSeconds": 146,
+      "seek": "https://www.youtube.com/watch?v=xMbeCUoPboA&t=146s",
+      "observation": "Loading continues with the pointer still in place. No other page or cut visible.",
+      "sha256": "1f3becb1d4fe72c385f09d9fc0b7beeb13d360623ba8ce5b76120a32d4dcd3ac"
+    },
+    {
+      "file": "2012-06-17-games-start-147s.png",
+      "atSeconds": 147,
+      "seek": "https://www.youtube.com/watch?v=xMbeCUoPboA&t=147s",
+      "observation": "The Games search bar, report link and personal servers tab start to render beneath the same pointer.",
+      "sha256": "c956312f0d22ef536f1dfe1cc591eb0ceadb034549e989236a502dceb9eb9c51"
+    },
+    {
+      "file": "2012-06-17-games-heading-148s.png",
+      "atSeconds": 148,
+      "seek": "https://www.youtube.com/watch?v=xMbeCUoPboA&t=148s",
+      "observation": "Builders Club Games heading and Chat appear.",
+      "sha256": "4eaaaef86d7b1c398ab4e02b015ed024bc08635461f1976f47ea9edf78d6a38c"
+    },
+    {
+      "file": "2012-06-17-games-168s.png",
+      "atSeconds": 168,
+      "seek": "https://www.youtube.com/watch?v=xMbeCUoPboA&t=168s",
+      "observation": "Wider view shows http://www.roblox.com/Games.aspx for the same signed-in account.",
+      "sha256": "9fcaee6a16163a821de99690490f379f7e939eb30cb0aa9def2271a6b7381d96"
+    }
+  ]
+}

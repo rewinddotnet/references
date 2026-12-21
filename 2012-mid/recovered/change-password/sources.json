@@ -1,0 +1,149 @@
+{
+  "scope": "Change Password earlier donor and Gift Cards supporting references for the June 2012 theme. The existing references below are already present under their paths in the references repository.",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=hoVBsuXH1h4",
+    "title": "How to change ur password ROBLOX (new info vid 10/8/11)",
+    "published": "2011-04-28T15:17:56-07:00",
+    "sourceWidth": 1278,
+    "sourceHeight": 720,
+    "sourceFormat": "YouTube 136, 10 fps",
+    "method": "FFmpeg frame at the supplied time with a native-resolution crop only. No user details or entered values are present."
+  },
+  "files": [
+    {
+      "file": "20110428-personal-nav-108s.png",
+      "date": "2011-04-28",
+      "url": "https://www.youtube.com/watch?v=hoVBsuXH1h4&t=108s",
+      "seconds": 108,
+      "crop": {
+        "left": 208,
+        "top": 322,
+        "width": 846,
+        "height": 126
+      },
+      "sha256": "a12a3e7afe425a31433160112c0bffe5c248ff30e6b68a183f97d40937cd2c4a",
+      "note": "Account Settings has its personal submenu, with Account highlighted beneath the orange site notice. The earlier main navigation is not a June 2012 donor."
+    },
+    {
+      "file": "20110428-account-url-142s.png",
+      "date": "2011-04-28",
+      "url": "https://www.youtube.com/watch?v=hoVBsuXH1h4&t=142s",
+      "seconds": 142,
+      "crop": {
+        "left": 96,
+        "top": 26,
+        "width": 220,
+        "height": 22
+      },
+      "sha256": "e5a8fad51b18188bca454d8d37d550419a15e6fd23cdd310ba9b278591d4222b",
+      "note": "Signed-in account path in the address bar."
+    },
+    {
+      "file": "20110428-start-form-142s.png",
+      "date": "2011-04-28",
+      "url": "https://www.youtube.com/watch?v=hoVBsuXH1h4&t=142s",
+      "seconds": 142,
+      "crop": {
+        "left": 218,
+        "top": 188,
+        "width": 528,
+        "height": 80
+      },
+      "sha256": "241f43a31e5fc4a91302e3299ad4963ac32d8eb36340a0e2b3aa7351c29c0b98",
+      "note": "Change your password fieldset with its plain link."
+    },
+    {
+      "file": "20110428-start-form-162s.png",
+      "date": "2011-04-28",
+      "url": "https://www.youtube.com/watch?v=hoVBsuXH1h4&t=162s",
+      "seconds": 162,
+      "crop": {
+        "left": 218,
+        "top": 188,
+        "width": 528,
+        "height": 80
+      },
+      "sha256": "fe185822b873bbc79930f70fa7c26003a005310f62ade83b1ecad2ee4d41602e",
+      "note": "The link gains focus immediately before navigation."
+    },
+    {
+      "file": "20110428-form-url-165s.png",
+      "date": "2011-04-28",
+      "url": "https://www.youtube.com/watch?v=hoVBsuXH1h4&t=165s",
+      "seconds": 165,
+      "crop": {
+        "left": 96,
+        "top": 26,
+        "width": 294,
+        "height": 22
+      },
+      "sha256": "61e612cb48bb1656a864c52464d6f16b4ecae4eefc0ff68eb6ec929bed8c4cdb",
+      "note": "Change Password path in the address bar after clicking the link."
+    },
+    {
+      "file": "20110428-form-nav-166.5s.png",
+      "date": "2011-04-28",
+      "url": "https://www.youtube.com/watch?v=hoVBsuXH1h4&t=166.5s",
+      "seconds": 166.5,
+      "crop": {
+        "left": 208,
+        "top": 334,
+        "width": 846,
+        "height": 104
+      },
+      "sha256": "bc598c1ebaef4097031045f18290772b691089eb53222946ddc9af5118455919",
+      "note": "The same main header and orange notice now lead straight to the full-width Change Your Password header. No personal submenu appears."
+    },
+    {
+      "file": "20110428-form-166.5s.png",
+      "date": "2011-04-28",
+      "url": "https://www.youtube.com/watch?v=hoVBsuXH1h4&t=166.5s",
+      "seconds": 166.5,
+      "crop": {
+        "left": 206,
+        "top": 394,
+        "width": 846,
+        "height": 186
+      },
+      "sha256": "4698302ece31b0fdebcd8c0cc3a98116c5292c651616e3de854b28c2ad080299",
+      "note": "Empty form. The three field labels align against one column of inputs at the left. A pair of action buttons sits immediately below. There is no rule at the top or footer inside the panel."
+    }
+  ],
+  "existing": [
+    {
+      "file": "2012-mid/blog/cat-release-notes-20120611201918.source.html",
+      "date": "2012-06-11",
+      "url": "https://web.archive.org/web/20120611201918id_/http://blog.roblox.com/category/news/release-notes/",
+      "sha256": "8345cca499d1e5d6a984d902b8ddc2d9f84b227acf4e0deef85def947ae83583",
+      "note": "Post 5911, first published 2011-11-18, establishes guest purchase, the route, product selection and personalization instructions."
+    },
+    {
+      "file": "2012-mid/recovered/hosts/media/d457ea47a0e496a67cd3.png",
+      "date": "2012-05-19",
+      "url": "https://web.archive.org/web/20120519032012id_/http://blog.roblox.com/wp-content/uploads/2011/10/GC2.png",
+      "sha256": "d457ea47a0e496a67cd3800ec7dfb55cffa8fc6c2225050866b6bb00d03f11a0",
+      "note": "GC2.png from the November 2011 announcement. Four product options and the selected OBC and 25.00 defaults. The seasonal styling predates June."
+    },
+    {
+      "file": "2012-mid/recovered/hosts/media/abe92788fb98df165c6b.png",
+      "date": "2012-05-19",
+      "url": "https://web.archive.org/web/20120519032133id_/http://blog.roblox.com/wp-content/uploads/2011/10/GC3.png",
+      "sha256": "abe92788fb98df165c6b11ea2df7f75b8afb49a8925ec3a4c4de21a1a69dae8d",
+      "note": "GC3.png shows the labels, counter and button in the older form."
+    },
+    {
+      "file": "2012-mid/css/AllCSS-20120613-RBX2.css",
+      "date": "2012-06-14",
+      "url": "https://web.archive.org/web/20120614034131id_/http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20120613dqrwefu&t=RBX2",
+      "sha256": "c26cf0468ccc54e6949e79416226fdcc6f62a31d3a4d05c7f9a0d62a3d7ef94a",
+      "note": "June 13 build, June 14 capture. Use for the two-column Gift Cards layout, card selections, typography, colors and hover states, plus the general StandardBox, TextBox and Button styles."
+    },
+    {
+      "file": "2012-mid/pages/login-reset.html",
+      "date": "2012-06-12",
+      "url": "https://web.archive.org/web/20120612053146id_/https://www.roblox.com/Login/ResetPasswordRequest.aspx",
+      "sha256": "306a18ad85b97c8893832014f150d1cbdc8bf165095464d5e6be74e86204407e",
+      "note": "Related recovery request page, used only to verify the full-width login-family StandardBoxHeader and StandardBox."
+    }
+  ]
+}

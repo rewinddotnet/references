@@ -20596,6 +20596,26 @@
       "width": 1280,
       "height": 720,
       "sha256": "09d226dbac1e17101bb62fff8edc9c7e9f11737e783c5a4f3de73665d0517111"
+    },
+    {
+      "file": "home/late/media/gigya-login-donor.png",
+      "originalUrl": "https://cdns3.gigya.com/gs/GetSprite.ashx?path=%2FHTMLLogin%2FFullLogo%2F%5Bfacebook%5D_30.png%7C78%2C30",
+      "retrieved": "2026-12-22",
+      "width": 78,
+      "height": 30,
+      "sha256": "1760792f1d6018b1fa467cc3489befdf1dbd1d44c9f4f1e2943595b6d55673ba",
+      "role": "Current response from the exact inline URL in the September 22 Home replay. Offline replay only. The card is outside the measured areas.",
+      "replayLimit": "Later donor. The image size matches the inline dimensions. Its CDX digest matches 2026-11-10. The January 14, 2017 response has a different digest. The 2015 artwork remains unverified. The Rewind page uses the winter Connect card instead.",
+      "cdx": [
+        {
+          "timestamp": "20170114120903",
+          "digest": "TU3CGXDMAELT3JDZHA6NBO4AYSTUQAGL"
+        },
+        {
+          "timestamp": "20261110190353",
+          "digest": "IPMCJQSUM5J3LFDYXCJQFYTVXPZCVDMU"
+        }
+      ]
     }
   ],
   "notes": {

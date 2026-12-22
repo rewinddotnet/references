@@ -1,0 +1,380 @@
+{
+  "scope": "Signed-in creator actions around the June 2012 target. Publication dates are from public video metadata.",
+  "method": "Native frame crops from local copies of the public footage, with FFmpeg and Sharp. Crop coordinates are left, top, width and height in source pixels.",
+  "sources": [
+    {
+      "file": "20120518-SBTvysKfqhM-149s-tshirt-created.png",
+      "title": "How to make and sell a T-shirt on Roblox [2012]",
+      "channel": "MegaRobloxhelpers",
+      "published": "20120518",
+      "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=149s",
+      "seconds": 149,
+      "crop": [
+        129,
+        225,
+        616,
+        149
+      ],
+      "observed": "After creation the character page has T-Shirts selected. The newly created shirt appears first in My Wardrobe.",
+      "sourceSha256": "2c0796c1fe6794952b25d506de20ccc6c9c331b73f300fee776a4694e6941724",
+      "sha256": "b63c23f4e8531a71954ad36d6f04292efa6b245e7d7f570be226e344440cf93c"
+    },
+    {
+      "file": "20120518-SBTvysKfqhM-153s-owner-controls.png",
+      "title": "How to make and sell a T-shirt on Roblox [2012]",
+      "channel": "MegaRobloxhelpers",
+      "published": "20120518",
+      "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=153s",
+      "seconds": 153,
+      "crop": [
+        449,
+        240,
+        176,
+        326
+      ],
+      "observed": "Builders Club owner view with Configure this T-Shirt above Advertise this T-Shirt and the Delete from My Stuff control.",
+      "sourceSha256": "2c0796c1fe6794952b25d506de20ccc6c9c331b73f300fee776a4694e6941724",
+      "sha256": "c1e31a52b71f987524932a6c87d67cb76a4a95b1553be80dd1e089f1c3767c28"
+    },
+    {
+      "file": "20120518-SBTvysKfqhM-164s-tshirt-before-render.png",
+      "title": "How to make and sell a T-shirt on Roblox [2012]",
+      "channel": "MegaRobloxhelpers",
+      "published": "20120518",
+      "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=164s",
+      "seconds": 164,
+      "crop": [
+        127,
+        205,
+        635,
+        485
+      ],
+      "observed": "The Configure T-Shirt form has a single Back link above the name. The preview is initially a question mark. The description takes about 160 CSS pixels of height.",
+      "sourceSha256": "2c0796c1fe6794952b25d506de20ccc6c9c331b73f300fee776a4694e6941724",
+      "sha256": "eac16e9f14ff31b81e5f5aa674caefe1374f21e70c46ebfdc6969fe60b0b1d2d"
+    },
+    {
+      "file": "20120518-SBTvysKfqhM-170s-tshirt-loaded.png",
+      "title": "How to make and sell a T-shirt on Roblox [2012]",
+      "channel": "MegaRobloxhelpers",
+      "published": "20120518",
+      "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=170s",
+      "seconds": 170,
+      "crop": [
+        127,
+        205,
+        635,
+        485
+      ],
+      "observed": "The question mark gives way to a loaded square T-shirt with black side bars. The top controls, description and comments stay in place.",
+      "sourceSha256": "2c0796c1fe6794952b25d506de20ccc6c9c331b73f300fee776a4694e6941724",
+      "sha256": "2d0e04d6c822340ce877aee7ac904980a94afb91e3674106485a83ea49d824a4"
+    },
+    {
+      "file": "20120518-SBTvysKfqhM-185s-comments.png",
+      "title": "How to make and sell a T-shirt on Roblox [2012]",
+      "channel": "MegaRobloxhelpers",
+      "published": "20120518",
+      "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=185s",
+      "seconds": 185,
+      "crop": [
+        129,
+        278,
+        633,
+        270
+      ],
+      "observed": "The description is followed by the centered Save Changes and Cancel pair, then by comment settings, then Genre.",
+      "sourceSha256": "2c0796c1fe6794952b25d506de20ccc6c9c331b73f300fee776a4694e6941724",
+      "sha256": "94388636b204c3ad45036f403ddf5c8bffcb64946cd73b8a9da92c56ed59e388"
+    },
+    {
+      "file": "20120518-SBTvysKfqhM-190s-sale-closed.png",
+      "title": "How to make and sell a T-shirt on Roblox [2012]",
+      "channel": "MegaRobloxhelpers",
+      "published": "20120518",
+      "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=190s",
+      "seconds": 190,
+      "crop": [
+        127,
+        391,
+        635,
+        243
+      ],
+      "observed": "The Sell this Item legend has a matching tooltip. The initial version has First Previous 1 Next Last beneath its row.",
+      "sourceSha256": "2c0796c1fe6794952b25d506de20ccc6c9c331b73f300fee776a4694e6941724",
+      "sha256": "5994f1b3bf73aaa4965d27a867c62ddf907184aa7de4cb75d30e233ce81ad5db"
+    },
+    {
+      "file": "20120518-SBTvysKfqhM-218s-sale-no-currency.png",
+      "title": "How to make and sell a T-shirt on Roblox [2012]",
+      "channel": "MegaRobloxhelpers",
+      "published": "20120518",
+      "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=218s",
+      "seconds": 218,
+      "crop": [
+        127,
+        392,
+        635,
+        286
+      ],
+      "observed": "Checking Sell this Item reveals a pricing panel inset on both sides. The two currency fields are empty and the pointer over the fieldset shows the Sell this Item tooltip.",
+      "sourceSha256": "2c0796c1fe6794952b25d506de20ccc6c9c331b73f300fee776a4694e6941724",
+      "sha256": "0efbeffebf2bf4bb67f3da6e8bbd0db426707fcb27a701764748aafb4e25da59"
+    },
+    {
+      "file": "20120518-SBTvysKfqhM-228s-sale-robux.png",
+      "title": "How to make and sell a T-shirt on Roblox [2012]",
+      "channel": "MegaRobloxhelpers",
+      "published": "20120518",
+      "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=228s",
+      "seconds": 228,
+      "crop": [
+        127,
+        392,
+        635,
+        286
+      ],
+      "observed": "The first checked currency starts at 1. The historical fee is 10 percent. Rewind uses its actual shared marketplace fee.",
+      "sourceSha256": "2c0796c1fe6794952b25d506de20ccc6c9c331b73f300fee776a4694e6941724",
+      "sha256": "d47b49bedb3ab8fde0c4e5298f2af0035ab16704683297518111c5448da2d40f"
+    },
+    {
+      "file": "20120518-SBTvysKfqhM-251s-sale-save-hover.png",
+      "title": "How to make and sell a T-shirt on Roblox [2012]",
+      "channel": "MegaRobloxhelpers",
+      "published": "20120518",
+      "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=251s",
+      "seconds": 251,
+      "crop": [
+        127,
+        235,
+        635,
+        333
+      ],
+      "observed": "Both currencies have amounts and the older fee. The hovered bottom Save Changes button is blue. Version History has its pager directly beneath the first row.",
+      "sourceSha256": "2c0796c1fe6794952b25d506de20ccc6c9c331b73f300fee776a4694e6941724",
+      "sha256": "88f8c8023952d95b165a10ea3eabbc80810058839e1f351880a11b3cce0fb2a7"
+    },
+    {
+      "file": "20120518-SBTvysKfqhM-259s-saved-tshirt.png",
+      "title": "How to make and sell a T-shirt on Roblox [2012]",
+      "channel": "MegaRobloxhelpers",
+      "published": "20120518",
+      "source": "https://www.youtube.com/watch?v=SBTvysKfqhM&t=259s",
+      "seconds": 259,
+      "crop": [
+        127,
+        205,
+        635,
+        451
+      ],
+      "observed": "The red dashed confirmation appears above Name. The loaded square T-Shirt sits between black side bars inside a 420 by 230 preview.",
+      "sourceSha256": "2c0796c1fe6794952b25d506de20ccc6c9c331b73f300fee776a4694e6941724",
+      "sha256": "945654399d7134f4f7e6fe0d5119cb2108bf1a6539f3f3a5a710c67f09ca5ba8"
+    },
+    {
+      "file": "20120412-4aomjut0l8w-91s-upload-empty.png",
+      "title": "Roblox tutorial: How to run ads",
+      "channel": "theFPSfisherman",
+      "published": "20120412",
+      "source": "https://www.youtube.com/watch?v=4aomjut0l8w&t=91s",
+      "seconds": 91,
+      "crop": [
+        142,
+        230,
+        510,
+        68
+      ],
+      "observed": "Empty group ad form. The file input has green caption text, with a grey bordered Upload link below the name.",
+      "sourceSha256": "757fd8ccef4d8e4dffc445e3ceb1db4cb3c36d3017dcc03c3189c00627ce941d",
+      "sha256": "64669be1e7400753d0324941353d7b1a8ab353a6a2233ea50dad8cbd536cfb3b"
+    },
+    {
+      "file": "20120412-4aomjut0l8w-106s-upload-file.png",
+      "title": "Roblox tutorial: How to run ads",
+      "channel": "theFPSfisherman",
+      "published": "20120412",
+      "source": "https://www.youtube.com/watch?v=4aomjut0l8w&t=106s",
+      "seconds": 106,
+      "crop": [
+        142,
+        230,
+        510,
+        68
+      ],
+      "observed": "Selected file with a green filename and no ad name.",
+      "sourceSha256": "757fd8ccef4d8e4dffc445e3ceb1db4cb3c36d3017dcc03c3189c00627ce941d",
+      "sha256": "3555fc517d80ed5f610ff17ce9de4f9428ebde64e97d9862f80c2fe2fe04ae9d"
+    },
+    {
+      "file": "20120412-4aomjut0l8w-113s-upload-ready.png",
+      "title": "Roblox tutorial: How to run ads",
+      "channel": "theFPSfisherman",
+      "published": "20120412",
+      "source": "https://www.youtube.com/watch?v=4aomjut0l8w&t=113s",
+      "seconds": 113,
+      "crop": [
+        142,
+        230,
+        510,
+        68
+      ],
+      "observed": "An ad name and file have been supplied. Upload is still grey before hovering.",
+      "sourceSha256": "757fd8ccef4d8e4dffc445e3ceb1db4cb3c36d3017dcc03c3189c00627ce941d",
+      "sha256": "fcc51459e512008a333a5b8c4214aac962b2eb8c0f444a39293fa249aaeb9eaf"
+    },
+    {
+      "file": "20120412-4aomjut0l8w-114s-upload-hover.png",
+      "title": "Roblox tutorial: How to run ads",
+      "channel": "theFPSfisherman",
+      "published": "20120412",
+      "source": "https://www.youtube.com/watch?v=4aomjut0l8w&t=114s",
+      "seconds": 114,
+      "crop": [
+        142,
+        230,
+        510,
+        68
+      ],
+      "observed": "Upload turns blue with a hand pointer.",
+      "sourceSha256": "757fd8ccef4d8e4dffc445e3ceb1db4cb3c36d3017dcc03c3189c00627ce941d",
+      "sha256": "83d89fe4a40b2ba672c62a00b8149df11a306cca926569f05a48765a96a05ff0"
+    },
+    {
+      "file": "20120412-4aomjut0l8w-116s-ad-list-url.png",
+      "title": "Roblox tutorial: How to run ads",
+      "channel": "theFPSfisherman",
+      "published": "20120412",
+      "source": "https://www.youtube.com/watch?v=4aomjut0l8w&t=116s",
+      "seconds": 116,
+      "crop": [
+        58,
+        17,
+        215,
+        19
+      ],
+      "observed": "Immediately after Upload the address is www.roblox.com/My/AdInventory.aspx.",
+      "sourceSha256": "757fd8ccef4d8e4dffc445e3ceb1db4cb3c36d3017dcc03c3189c00627ce941d",
+      "sha256": "4b59f18e2e1f4b67b248d0efe87b9eb79e3301b1d14b51639a269d8aaca1c728"
+    },
+    {
+      "file": "20120412-4aomjut0l8w-116s-ad-list-after-upload.png",
+      "title": "Roblox tutorial: How to run ads",
+      "channel": "theFPSfisherman",
+      "published": "20120412",
+      "source": "https://www.youtube.com/watch?v=4aomjut0l8w&t=116s",
+      "seconds": 116,
+      "crop": [
+        144,
+        189,
+        530,
+        131
+      ],
+      "observed": "After Upload the group ad appears first in My User Ads with the Pending approval status. The historical bid row is absent on Rewind.",
+      "sourceSha256": "757fd8ccef4d8e4dffc445e3ceb1db4cb3c36d3017dcc03c3189c00627ce941d",
+      "sha256": "e7b63a359294cae53a569acaa200e5767e659c41c1c1dba5b9e6e0bc0a77e5b9"
+    },
+    {
+      "file": "20120109-rEXRz6qV4OI-319s-asset-ad-ready.png",
+      "title": "How to make and upload an ad on roblox",
+      "channel": "GamerBroFace",
+      "published": "20120109",
+      "source": "https://www.youtube.com/watch?v=rEXRz6qV4OI&t=319s",
+      "seconds": 319,
+      "crop": [
+        221,
+        622,
+        740,
+        66
+      ],
+      "observed": "An asset ad with a name filled in. The earlier browser uses a dark input border and a grey Upload link. The selected file path above is excluded.",
+      "sourceSha256": "1956db10eece94b19fd6fda30ed1abf9a443b89fb8f8a5262b9ab96cbc603428",
+      "sha256": "dfc68dde51cbc01eb9648426865a199333cfab9e9a721775eecdc228668fdbad"
+    },
+    {
+      "file": "20120109-rEXRz6qV4OI-336.5s-asset-ad-list-url.png",
+      "title": "How to make and upload an ad on roblox",
+      "channel": "GamerBroFace",
+      "published": "20120109",
+      "source": "https://www.youtube.com/watch?v=rEXRz6qV4OI&t=336s",
+      "seconds": 336.5,
+      "crop": [
+        74,
+        14,
+        343,
+        21
+      ],
+      "observed": "The January asset upload also opens www.roblox.com/My/AdInventory.aspx directly.",
+      "sourceSha256": "1956db10eece94b19fd6fda30ed1abf9a443b89fb8f8a5262b9ab96cbc603428",
+      "sha256": "dde525d0a56e6f84729a296db3a8695e57106f793a65b7c708c46d79bccb5ee6"
+    },
+    {
+      "file": "20120109-rEXRz6qV4OI-336.5s-asset-ad-list.png",
+      "title": "How to make and upload an ad on roblox",
+      "channel": "GamerBroFace",
+      "published": "20120109",
+      "source": "https://www.youtube.com/watch?v=rEXRz6qV4OI&t=336s",
+      "seconds": 336.5,
+      "crop": [
+        218,
+        218,
+        751,
+        222
+      ],
+      "observed": "The new ad is first and pending. This earlier blue theme supports the transition, not the June sizes.",
+      "sourceSha256": "1956db10eece94b19fd6fda30ed1abf9a443b89fb8f8a5262b9ab96cbc603428",
+      "sha256": "ba49f788301ee5bcbb6882f53432a2814118c3e250e502dc0b99cd9597f82e95"
+    },
+    {
+      "file": "20120731-Rz3WOjbzCH0-127s-decal-after-upload-url.png",
+      "title": "HOW TO MAKE A DECAL ON ROBLOX",
+      "channel": "TheCHRISTIAN9108",
+      "published": "20120731",
+      "source": "https://www.youtube.com/watch?v=Rz3WOjbzCH0&t=127s",
+      "seconds": 127,
+      "crop": [
+        78,
+        27,
+        300,
+        27
+      ],
+      "observed": "After creating a decal the uploader opens /User.aspx.",
+      "sourceSha256": "3f220dcdcbac663eb82f0f3607ab4bdbb28616e240896673b9fc57ff14f8cc47",
+      "sha256": "455ee61bcf069571087138a9124d39d483a0f310d1fdf4d50c9c99c44d3845ed"
+    },
+    {
+      "file": "20120731-Rz3WOjbzCH0-127s-decal-after-upload.png",
+      "title": "HOW TO MAKE A DECAL ON ROBLOX",
+      "channel": "TheCHRISTIAN9108",
+      "published": "20120731",
+      "source": "https://www.youtube.com/watch?v=Rz3WOjbzCH0&t=127s",
+      "seconds": 127,
+      "crop": [
+        53,
+        396,
+        818,
+        36
+      ],
+      "observed": "The signed-in user lands on the owner profile with Your Profile and Active Places.",
+      "sourceSha256": "3f220dcdcbac663eb82f0f3607ab4bdbb28616e240896673b9fc57ff14f8cc47",
+      "sha256": "4a3af8a330549bcec7f487236e90a742373604c1d8081946e6212f175bda5d0f"
+    },
+    {
+      "file": "20120429-DtBbYXlIC20-9s-configure-model.png",
+      "title": "Roblox Configuring Models",
+      "channel": "Gameplay and Tutorials",
+      "published": "20120429",
+      "source": "https://www.youtube.com/watch?v=DtBbYXlIC20&t=9s",
+      "seconds": 9,
+      "crop": [
+        120,
+        51,
+        194,
+        292
+      ],
+      "observed": "April model editor. Free Item follows Genre, then the single version and its First Previous 1 Next Last row. The narrow editor is an earlier layout.",
+      "sourceSha256": "623960a05d6054e1c414858b2cec2fa31e9a7275f4ceb4b845c301591c7c8155",
+      "sha256": "d984be448fd130d5a32c4682e70266eac0231344616181a529f6906b3e463b18"
+    }
+  ]
+}

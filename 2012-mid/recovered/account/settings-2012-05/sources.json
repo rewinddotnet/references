@@ -1,0 +1,106 @@
+{
+  "provenance": "Crops from a public ROBLOX profile tutorial. The date is the publication date on the watch page. The recording date and exact June 13–14 responses are unverified. The video shows the fixed RBX2 navigation and a signed-in free account with 13+ controls. The crops omit account identifiers and entered personal details. FFmpeg decoded PNGs at the native video resolution. Coordinates are pixels from the top left. The 640 × 480 recording is compressed. Enlarge the privacy view for reading.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=PPm0W5E1Kuw",
+      "title": "Roblox for Dummies: How to update your Profile Information!",
+      "published": "2012-05-13T06:21:52-07:00",
+      "durationSeconds": 271,
+      "width": 640,
+      "height": 480,
+      "frames": [
+        {
+          "file": "2012-05-13-account-top-83.5s.png",
+          "seconds": 83.5,
+          "seek": "https://www.youtube.com/watch?v=PPm0W5E1Kuw&t=83s",
+          "crop": {
+            "x": 105,
+            "y": 125,
+            "width": 425,
+            "height": 64
+          },
+          "observation": "The Account submenu item is selected. Account Settings opens with Your Information. Upgrades occupies the right column.",
+          "sha256": "13492dce7d5961512087f23074f4dcfb9904556946d6a90618ac987c070199db"
+        },
+        {
+          "file": "2012-05-13-upgrades-83.5s.png",
+          "seconds": 83.5,
+          "seek": "https://www.youtube.com/watch?v=PPm0W5E1Kuw&t=83s",
+          "crop": {
+            "x": 382,
+            "y": 155,
+            "width": 146,
+            "height": 62
+          },
+          "observation": "Join Builders Club identifies the free member view. Buy Robux and Top Up on Robux follow.",
+          "sha256": "c2752e3b61cf5857cbae533eca4c2722dad63a017dcbf55bbc3b4435c360cf3a"
+        },
+        {
+          "file": "2012-05-13-account-age-help-83.5s.png",
+          "seconds": 83.5,
+          "seek": "https://www.youtube.com/watch?v=PPm0W5E1Kuw&t=83s",
+          "crop": {
+            "x": 107,
+            "y": 201,
+            "width": 265,
+            "height": 12
+          },
+          "observation": "The faint Privacy Mode warning and round help icon corroborate the otherwise undated Your Information panel.",
+          "sha256": "becc73319d02f5cbc9efa44108804a2198401d49275283145848de750b4865ff"
+        },
+        {
+          "file": "2012-05-13-account-links-85s.png",
+          "seconds": 85,
+          "seek": "https://www.youtube.com/watch?v=PPm0W5E1Kuw&t=85s",
+          "crop": {
+            "x": 106,
+            "y": 185,
+            "width": 270,
+            "height": 181
+          },
+          "observation": "Select your theme precedes Change your password. Update Your Email Address uses the adult wording, two stacked actions and a newsletter checkbox. Update your personal blurb follows. No address row is visible in this unverified view.",
+          "sha256": "c571cab5f8bcd457e07bfed56bc33fdc33d0faa1f9c62ea9b322f4fbf4391422"
+        },
+        {
+          "file": "2012-05-13-privacy-history-145s.png",
+          "seconds": 145,
+          "seek": "https://www.youtube.com/watch?v=PPm0W5E1Kuw&t=145s",
+          "crop": {
+            "x": 0,
+            "y": 158,
+            "width": 377,
+            "height": 244
+          },
+          "observation": "Four stacked radio groups for Chat, Party, Private Message and Follow. The last two offer All Users, Best Friends, Friends and No One. Update and Cancel sit above the hovered Moderation History link. The status bar shows a fragment on My/Profile.aspx. Its exact casing is uncertain. The recording does not open it.",
+          "sha256": "f08b6b742b46a953b540e5c444cbafa7f59f13b5628df783889cf14398a4edfd"
+        },
+        {
+          "file": "2012-05-13-update-hover-146.2s.png",
+          "seconds": 146.2,
+          "seek": "https://www.youtube.com/watch?v=PPm0W5E1Kuw&t=146s",
+          "crop": {
+            "x": 106,
+            "y": 251,
+            "width": 270,
+            "height": 65
+          },
+          "observation": "Blue hover state on Update beside Cancel. Moderation History remains below the two buttons.",
+          "sha256": "afe0655d1f6655d60f8110ff7878ec9935be1067f27d10d10d886ddce0fcae0e"
+        },
+        {
+          "file": "2012-05-13-privacy-148s.png",
+          "seconds": 148,
+          "seek": "https://www.youtube.com/watch?v=PPm0W5E1Kuw&t=148s",
+          "crop": {
+            "x": 106,
+            "y": 158,
+            "width": 270,
+            "height": 158
+          },
+          "observation": "The unobscured lower panel with no hovered link. The follow group reads Follow Settings (Who can follow me). All four groups have All Users selected in this account.",
+          "sha256": "00236ad7427ce2b19bd1ae2dc7184c5889a083242f9fd925cd740220abd3f7bf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "provenance": "Public account tutorial showing the signed-in owner view. The date is the watch page publication date. This September 2012 recording uses a later account design with a blue Update button. It supplements the May 13 same-page Moderation History hover with the expanded table. June colors, typography, exact time format, closing behavior and the empty state are unverified. FFmpeg decoded native PNG crops in pixels from the top left. Account names and all moderation records are omitted.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=ShjW9OpXp54",
+      "title": "How To See Your Moderation History On ROBLOX",
+      "published": "2012-09-02T14:14:12-07:00",
+      "durationSeconds": 103,
+      "width": 640,
+      "height": 360,
+      "frames": [
+        {
+          "file": "2012-09-02-history-link-62s.png",
+          "seconds": 62,
+          "seek": "https://www.youtube.com/watch?v=ShjW9OpXp54&t=62s",
+          "crop": {
+            "x": 64,
+            "y": 66,
+            "width": 430,
+            "height": 210
+          },
+          "observation": "The link sits directly below Update. The table is hidden at this point.",
+          "sha256": "0abb70515f08b1fb271e0e40c4eab36a9d9bbcd1aa0860dc7af0a11c09310958"
+        },
+        {
+          "file": "2012-09-02-history-hover-62.3s.png",
+          "seconds": 62.3,
+          "seek": "https://www.youtube.com/watch?v=ShjW9OpXp54&t=62s",
+          "crop": {
+            "x": 64,
+            "y": 66,
+            "width": 430,
+            "height": 244
+          },
+          "observation": "The link underlines on hover.",
+          "sha256": "5d693381fe79fdd0fd428b74013a78d739f2fae745fdd853dce996219e6e5840"
+        },
+        {
+          "file": "2012-09-02-history-open-65.53s.png",
+          "seconds": 65.53,
+          "seek": "https://www.youtube.com/watch?v=ShjW9OpXp54&t=65s",
+          "crop": {
+            "x": 8,
+            "y": 12,
+            "width": 592,
+            "height": 69
+          },
+          "observation": "A table appears under the same link. The first three column headings are Action, Created (CST) and Expiration (CST).",
+          "sha256": "477e4da6d62e4461a4a66858e9050036c50dedef75ff7cbbb2a2e6872c497d38"
+        },
+        {
+          "file": "2012-09-02-history-note-66.1s.png",
+          "seconds": 66.1,
+          "seek": "https://www.youtube.com/watch?v=ShjW9OpXp54&t=66s",
+          "crop": {
+            "x": 202,
+            "y": 37,
+            "width": 354,
+            "height": 47
+          },
+          "observation": "The camera pans right, showing Note after Expiration (CST).",
+          "sha256": "780c9de4fc3dca805007d9cdf1c7dde04288c2c523db82a45b67d678952f49d2"
+        }
+      ]
+    }
+  ]
+}

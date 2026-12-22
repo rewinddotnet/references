@@ -173,6 +173,23 @@
       "sha256": "945654399d7134f4f7e6fe0d5119cb2108bf1a6539f3f3a5a710c67f09ca5ba8"
     },
     {
+      "file": "20120412-4aomjut0l8w-91s-group-ad-form-url.png",
+      "title": "Roblox tutorial: How to run ads",
+      "channel": "theFPSfisherman",
+      "published": "20120412",
+      "source": "https://www.youtube.com/watch?v=4aomjut0l8w&t=91s",
+      "seconds": 91,
+      "crop": [
+        62,
+        17,
+        343,
+        19
+      ],
+      "observed": "The recording shows a NewUserAd.aspx request whose target type is Group.",
+      "sourceSha256": "757fd8ccef4d8e4dffc445e3ceb1db4cb3c36d3017dcc03c3189c00627ce941d",
+      "sha256": "2f5294723f83980968499948876dae6584b6536acfb91da9c8c35f3b7013d239"
+    },
+    {
       "file": "20120412-4aomjut0l8w-91s-upload-empty.png",
       "title": "Roblox tutorial: How to run ads",
       "channel": "theFPSfisherman",
@@ -273,6 +290,23 @@
       "observed": "After Upload the group ad appears first in My User Ads with the Pending approval status. The historical bid row is absent on Rewind.",
       "sourceSha256": "757fd8ccef4d8e4dffc445e3ceb1db4cb3c36d3017dcc03c3189c00627ce941d",
       "sha256": "e7b63a359294cae53a569acaa200e5767e659c41c1c1dba5b9e6e0bc0a77e5b9"
+    },
+    {
+      "file": "20120109-rEXRz6qV4OI-319s-asset-ad-form-url.png",
+      "title": "How to make and upload an ad on roblox",
+      "channel": "GamerBroFace",
+      "published": "20120109",
+      "source": "https://www.youtube.com/watch?v=rEXRz6qV4OI&t=319s",
+      "seconds": 319,
+      "crop": [
+        74,
+        14,
+        470,
+        21
+      ],
+      "observed": "The recording shows a NewUserAd.aspx request whose target type is Asset.",
+      "sourceSha256": "1956db10eece94b19fd6fda30ed1abf9a443b89fb8f8a5262b9ab96cbc603428",
+      "sha256": "fc18d051a14cb4f44f192d05b0370decafdea86be8863bf0ac3e5d5f92b12437"
     },
     {
       "file": "20120109-rEXRz6qV4OI-319s-asset-ad-ready.png",

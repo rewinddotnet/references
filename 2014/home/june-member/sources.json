@@ -1,0 +1,303 @@
+{
+  "scope": "April 1 to June 30, 2014 signed-in Home and My Feed. Personal accounts, artwork and recorded game data are evidence only.",
+  "retrievedUTC": "2026-12-22T05:12:58.689Z",
+  "html": {
+    "reference": "tests/references/frame/2014-june/home.source.html",
+    "url": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/home.htm",
+    "capture": "June 20–21, 2014 in the Hamblox June browser cache (tests/references/frame/manifest.json). The four game lookups are dated June 20, 2014 at 20:12:33 UTC by the intact 1403295153928 in the first URL. The others share its truncated timestamp prefix."
+  },
+  "assets": [
+    {
+      "file": "1550d7a80830af516bd227f61e6a888e.png",
+      "url": "http://t5.rbxcdn.com/1550d7a80830af516bd227f61e6a888e",
+      "archived": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/1550d7a80830af516bd227f61e6a888e.png",
+      "bytes": 75312,
+      "sha256": "56736d0659298d4cbc2bf5b1c8c80b5e5391c047c936715ff2804f50057c0746",
+      "md5": "1550d7a80830af516bd227f61e6a888e",
+      "note": "Signed-in free member avatar"
+    },
+    {
+      "file": "6a2b21e071d0effbaf2543e2af7d9cf3.jpg",
+      "url": "http://t0.rbxcdn.com/6a2b21e071d0effbaf2543e2af7d9cf3",
+      "archived": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/6a2b21e071d0effbaf2543e2af7d9cf3.jpg",
+      "bytes": 2334,
+      "sha256": "5b42946762bb2e39c24e1471a174256762facaf6f662239ea7a12c152db5f8ec",
+      "md5": "6a2b21e071d0effbaf2543e2af7d9cf3",
+      "note": "My Best Friends avatar"
+    },
+    {
+      "file": "5a9edaa7ce4fd53918530f8dd5bb8acc.jpg",
+      "url": "http://t6.rbxcdn.com/5a9edaa7ce4fd53918530f8dd5bb8acc",
+      "archived": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/5a9edaa7ce4fd53918530f8dd5bb8acc.jpg",
+      "bytes": 7096,
+      "sha256": "dd63398c4408128071324a15cb4eaf2b00abf1ff1098dab04ac9a6ddcd2e203c",
+      "md5": "5a9edaa7ce4fd53918530f8dd5bb8acc",
+      "note": "Recently Played Games thumbnail"
+    },
+    {
+      "file": "0b42e9116239f94e9a53c6f8a412bc5d.jpg",
+      "url": "http://t4.rbxcdn.com/0b42e9116239f94e9a53c6f8a412bc5d",
+      "archived": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/0b42e9116239f94e9a53c6f8a412bc5d.jpg",
+      "bytes": 5195,
+      "sha256": "9987d8f636ae80ac5ab7a96296f3bbcd0d1c385a9e0a78406cc93ea9009be036",
+      "md5": "0b42e9116239f94e9a53c6f8a412bc5d",
+      "note": "Recently Played Games thumbnail"
+    },
+    {
+      "file": "ce39464c5ee3ad96a7846235a649329a.jpg",
+      "url": "http://t1.rbxcdn.com/ce39464c5ee3ad96a7846235a649329a",
+      "archived": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/ce39464c5ee3ad96a7846235a649329a.jpg",
+      "bytes": 13314,
+      "sha256": "ac6de25d104e87359438e722fc375fe98e716fa7153f51a35bdef97215a16009",
+      "md5": "ce39464c5ee3ad96a7846235a649329a",
+      "note": "Recently Played Games thumbnail"
+    },
+    {
+      "file": "a181cc593b44ce35803362354da7f59c.jpg",
+      "url": "http://t6.rbxcdn.com/a181cc593b44ce35803362354da7f59c",
+      "archived": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/a181cc593b44ce35803362354da7f59c.jpg",
+      "bytes": 11311,
+      "sha256": "c54d9118b9793901b9f822b2cd6140a2f902b2f6afe135798efad0e2e0c6055d",
+      "md5": "a181cc593b44ce35803362354da7f59c",
+      "note": "Recently Played Games thumbnail"
+    },
+    {
+      "file": "3354617924dd2c860acfc74b724c0c7e.jpg",
+      "url": "http://t3.rbxcdn.com/3354617924dd2c860acfc74b724c0c7e",
+      "archived": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/3354617924dd2c860acfc74b724c0c7e.jpg",
+      "bytes": 7587,
+      "sha256": "9487f0cbac014d7a4a318c2c323fa4ab2136e92440d4eed0f1321644385fa7af",
+      "md5": "3354617924dd2c860acfc74b724c0c7e",
+      "note": "Recently Played Games thumbnail"
+    },
+    {
+      "file": "home.source.js",
+      "url": "https://js.rbxcdn.com/76053a1c442b647945b5fccea497972e.js.gzip",
+      "archived": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/76053a1c442b647945b5fccea497972e.js.gzip",
+      "bytes": 4395,
+      "sha256": "9594341598b273c30489f3aae2164ce9e74b2b0fb2bad1219c93b93d63b2b7de",
+      "md5": "33cf507dac0b037a565e48064176fabf",
+      "note": "June Home.js bundle. This exact source URL is in Home HTML. The archived original matches the decoded CDN response byte for byte. Enter and Share post status. The progress indicator replaces Share until completion and the saved message is displayed with focus removed."
+    },
+    {
+      "file": "games-list.source.json",
+      "url": "http://www.roblox.com/games/list?maxRows=4&format=json",
+      "archived": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/maxRows%3D4%26format%3Djson",
+      "bytes": 261,
+      "sha256": "2b1d93a51503263365d2f9a115c53b26e339ec604fcaff724d7adf1fa64deec9",
+      "md5": "ff21adb2f9755e699921cd3e47a6b6d8",
+      "note": "Inline script of June Home requested four suggestions. This file holds the response in display order."
+    },
+    {
+      "file": "thumbnail-47324.source.json",
+      "url": "http://www.roblox.com/asset-thumbnail/json?assetId=47324&width=160&height=100&format=jpeg",
+      "archived": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/assetId%3D47324%26width%3D160%26height%3D100%26format%3Djpeg%26_%3D1403295153928",
+      "bytes": 76,
+      "sha256": "507d0c0fcac697853910b9ac08f3b77923d654a0f33ae3c2ccc217bd4a280fd8",
+      "md5": "0059a96a98b7aa77e75199a02bc71441",
+      "note": "Stored lookup for the June Play Games! item. Archive filenames for the longer IDs truncate the cache-buster suffix.",
+      "placeID": 47324
+    },
+    {
+      "file": "f8e108ce4c940a83590129150bad6bf5.jpg",
+      "url": "http://t1.rbxcdn.com/f8e108ce4c940a83590129150bad6bf5",
+      "archived": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/f8e108ce4c940a83590129150bad6bf5.jpg",
+      "bytes": 12656,
+      "sha256": "6b9b7c1fc9fdacb9706d0d1bb323107ab5698623a0f18c82c5654b64d6a037c5",
+      "md5": "f8e108ce4c940a83590129150bad6bf5",
+      "note": "June Play Games! suggestion image.",
+      "placeID": 47324
+    },
+    {
+      "file": "thumbnail-96623001.source.json",
+      "url": "http://www.roblox.com/asset-thumbnail/json?assetId=96623001&width=160&height=100&format=jpeg",
+      "archived": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/assetId%3D96623001%26width%3D160%26height%3D100%26format%3Djpeg%26_%3D1403295153",
+      "bytes": 76,
+      "sha256": "89f725c13c98f8ed922c494264eefe738699d37c856145d15d3bdc9f8e54cbb0",
+      "md5": "a0c3ee609b1c3a8be5106874744b894d",
+      "note": "Stored lookup for the June Play Games! item. Archive filenames for the longer IDs truncate the cache-buster suffix.",
+      "placeID": 96623001
+    },
+    {
+      "file": "2d74925d8d80267ee2775d7481c2ab78.jpg",
+      "url": "http://t3.rbxcdn.com/2d74925d8d80267ee2775d7481c2ab78",
+      "archived": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/2d74925d8d80267ee2775d7481c2ab78.jpg",
+      "bytes": 15588,
+      "sha256": "243d2d0202f3ecf33066f82725f91da5dc95365846d7706f13da95e3edea9a44",
+      "md5": "2d74925d8d80267ee2775d7481c2ab78",
+      "note": "June Play Games! suggestion image.",
+      "placeID": 96623001
+    },
+    {
+      "file": "thumbnail-1600503.source.json",
+      "url": "http://www.roblox.com/asset-thumbnail/json?assetId=1600503&width=160&height=100&format=jpeg",
+      "archived": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/assetId%3D1600503%26width%3D160%26height%3D100%26format%3Djpeg%26_%3D14032951539",
+      "bytes": 76,
+      "sha256": "236c731f91fa50869dca019d21222efa417f500d87210e03b967b79a8727fef5",
+      "md5": "53466a402ba8fd787a4c64b0609b455f",
+      "note": "Stored lookup for the June Play Games! item. Archive filenames for the longer IDs truncate the cache-buster suffix.",
+      "placeID": 1600503
+    },
+    {
+      "file": "643242fd1e947d5772527685d53eed18.jpg",
+      "url": "http://t1.rbxcdn.com/643242fd1e947d5772527685d53eed18",
+      "archived": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/643242fd1e947d5772527685d53eed18.jpg",
+      "bytes": 10430,
+      "sha256": "01a3a55e7bb310c37c484ceffa612d69244e190483a509f891df452d179383e3",
+      "md5": "643242fd1e947d5772527685d53eed18",
+      "note": "June Play Games! suggestion image.",
+      "placeID": 1600503
+    },
+    {
+      "file": "thumbnail-4175379.source.json",
+      "url": "http://www.roblox.com/asset-thumbnail/json?assetId=4175379&width=160&height=100&format=jpeg",
+      "archived": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/assetId%3D4175379%26width%3D160%26height%3D100%26format%3Djpeg%26_%3D14032951539",
+      "bytes": 76,
+      "sha256": "0854dd5c46a8f333f3930ec785c6ec4d704c30b710d2edc782089ed589ef290f",
+      "md5": "0a8e1dc1579e9263d761a253fc131b68",
+      "note": "Stored lookup for the June Play Games! item. Archive filenames for the longer IDs truncate the cache-buster suffix.",
+      "placeID": 4175379
+    },
+    {
+      "file": "0ccb6daf4125bdfa6280a362b3a18f29.jpg",
+      "url": "http://t5.rbxcdn.com/0ccb6daf4125bdfa6280a362b3a18f29",
+      "archived": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/0ccb6daf4125bdfa6280a362b3a18f29.jpg",
+      "bytes": 12217,
+      "sha256": "42672e45f1628c5b75d43d65e1d8ef49e6aa1c6cf5a41b098b046db9c7b74d64",
+      "md5": "0ccb6daf4125bdfa6280a362b3a18f29",
+      "note": "June Play Games! suggestion image.",
+      "placeID": 4175379
+    }
+  ],
+  "videos": [
+    {
+      "id": "x12sJK9iVao",
+      "url": "https://www.youtube.com/watch?v=x12sJK9iVao",
+      "title": "Roblox- (OLD) How to check your rank on Player Points Leaderboard",
+      "channel": "Emancyphur",
+      "publicationUTC": "2014-04-30T01:49:36.000Z",
+      "formatID": "135",
+      "codec": "avc1.4D401F",
+      "width": 752,
+      "height": 480,
+      "file": "x12sJK9iVao-11s.png",
+      "seconds": 11,
+      "source": "https://www.youtube.com/watch?v=x12sJK9iVao&t=11s",
+      "sha256": "0ac0c472fcad875b5f314627f9c1c64645adfe37cb61c8bdeec9e857833b658c",
+      "note": "April 30 UTC. Signed-in 13+ OBC user with the standard blue site, saved status, 1 System Notification(s) below the avatar, 5008 players online without a comma, and a time-specific Points and Leaderboards Update above My Feed."
+    },
+    {
+      "id": "ljexV4raKnk",
+      "url": "https://www.youtube.com/watch?v=ljexV4raKnk",
+      "title": "(ROBLOX) how to change your skin color",
+      "channel": "HOT YOGA",
+      "publicationUTC": "2014-05-18T02:25:28.000Z",
+      "formatID": "135",
+      "codec": "avc1.4D401E",
+      "width": 640,
+      "height": 480,
+      "file": "ljexV4raKnk-1s.png",
+      "seconds": 1,
+      "source": "https://www.youtube.com/watch?v=ljexV4raKnk&t=1s",
+      "sha256": "034bd1829ccd0afb3c4533b94f699a95b0f2ad7c48f7afcb1fddde401f5d74e1",
+      "note": "May 18 UTC. 13+ free account, no recently played games. You haven’t played any games recently. / Play Now and arrow. The Best Friends heading and Edit remain above the Facebook panel. Four featured games and four example characters."
+    },
+    {
+      "id": "dfNBbGgYKq8",
+      "url": "https://www.youtube.com/watch?v=dfNBbGgYKq8",
+      "title": "ROBLOX party chat glitch/bug",
+      "channel": "armyman12ful",
+      "publicationUTC": "2014-05-28T22:40:17.000Z",
+      "formatID": "136",
+      "codec": "avc1.4D401F",
+      "width": 1280,
+      "height": 638,
+      "file": "dfNBbGgYKq8-51s.png",
+      "seconds": 51,
+      "source": "https://www.youtube.com/watch?v=dfNBbGgYKq8&t=51s",
+      "sha256": "cf77c6617423435688a423fae07912223a1065b59c14a2475b90d2302ad79a2b",
+      "note": "May 28. 13+ OBC member with the black site theme. Bottom-left OBC ribbon, existing text in the status box, friends and group shout with separate byline, right-side report icons and five recent games."
+    },
+    {
+      "id": "tdoJ9-RHTU8",
+      "url": "https://www.youtube.com/watch?v=tdoJ9-RHTU8",
+      "title": "Roblox Party Glitch.",
+      "channel": "armyman12ful",
+      "publicationUTC": "2014-05-28T22:19:30.000Z",
+      "formatID": "136",
+      "codec": "avc1.64001F",
+      "width": 1280,
+      "height": 638,
+      "file": "tdoJ9-RHTU8-44s.png",
+      "seconds": 44,
+      "source": "https://www.youtube.com/watch?v=tdoJ9-RHTU8&t=44s",
+      "sha256": "fd619ec11f67a1920ba25b2aa67c41d549e752a7d8f83578b6a673c4adad98e8",
+      "note": "May 28. The same account scrolled to My Best Friends showing online indicators and optional quoted statuses. User and group rows retain their own report icons."
+    },
+    {
+      "id": "FZK-s9tZZhQ",
+      "url": "https://www.youtube.com/watch?v=FZK-s9tZZhQ",
+      "title": "How To Get Robux On Roblox Quick And Easy With Just Tickets",
+      "channel": "TyRealGolden",
+      "publicationUTC": "2014-06-08T07:26:54.000Z",
+      "formatID": "136",
+      "codec": "avc1.64001F",
+      "width": 1280,
+      "height": 716,
+      "file": "FZK-s9tZZhQ-65s.png",
+      "seconds": 65,
+      "source": "https://www.youtube.com/watch?v=FZK-s9tZZhQ&t=65s",
+      "sha256": "e6ac6843e792a72933e95fb894eb025b7eb76596c71fdbb5ceb752086a1d5f98",
+      "note": "June 8 UTC. 13+ free member. Group shouts and quoted player updates, posted by links, offline best friend and 1268 players online without a thousands separator."
+    },
+    {
+      "id": "WAG61rjNWWg",
+      "url": "https://www.youtube.com/watch?v=WAG61rjNWWg",
+      "title": "How to Trade on ROBLOX",
+      "channel": "BaconBros",
+      "publicationUTC": "2014-06-15T22:14:35.000Z",
+      "formatID": "136",
+      "codec": "avc1.64001F",
+      "width": 1280,
+      "height": 720,
+      "file": "WAG61rjNWWg-12s.png",
+      "seconds": 12,
+      "source": "https://www.youtube.com/watch?v=WAG61rjNWWg&t=12s",
+      "sha256": "e689b74a202bc105c393ff005410c57f36b03132925b89742788a4cd2a12fa8e",
+      "note": "June 15 UTC. 13+ BC member. BC ribbon, saved status, the member’s own group shouts with posted by and a friend status between them."
+    },
+    {
+      "id": "TGXnAp_q9SE",
+      "url": "https://www.youtube.com/watch?v=TGXnAp_q9SE",
+      "title": "how to turn you tix into robux on roblox",
+      "channel": "Fapp Gaming",
+      "publicationUTC": "2014-06-26T06:14:06.000Z",
+      "formatID": "136",
+      "codec": "avc1.64001F",
+      "width": 1280,
+      "height": 720,
+      "file": "TGXnAp_q9SE-6s.png",
+      "seconds": 6,
+      "source": "https://www.youtube.com/watch?v=TGXnAp_q9SE&t=6s",
+      "sha256": "fcb27d70a32ca2b0deb98ec52c523c67e09bf3bc0e2b5799a5a5a928c7a9cb18",
+      "note": "June 26 UTC publication. Taskbar is set to June 28. Free account on web.roblox.com with a maintenance banner, an empty status box, multiple group shouts and different friends with and without statuses."
+    },
+    {
+      "id": "UC25viJKMDM",
+      "url": "https://www.youtube.com/watch?v=UC25viJKMDM",
+      "title": "Tutorial Como Ter Corpo No Roblox",
+      "channel": "Fanzzu Luny",
+      "publicationUTC": "2014-07-01T01:25:46.000Z",
+      "formatID": "135",
+      "codec": "avc1.4D4016",
+      "width": 640,
+      "height": 480,
+      "file": "UC25viJKMDM-33s.png",
+      "seconds": 33,
+      "source": "https://www.youtube.com/watch?v=UC25viJKMDM&t=33s",
+      "sha256": "af817ed2ee685ffd1133e8a90268750a6c98555ad8e0880082da9d48e04cf7b4",
+      "note": "June 30 local, taskbar 22:15 on 30/06/2014. Published July 1 at 01:25 UTC. 13+ free member with a saved status, suggested games, recent games and the top of the Facebook image beneath an empty Best Friends section."
+    }
+  ],
+  "method": "PNG frames decoded at native dimensions using ffmpeg -ss T -i FILE -frames:v 1 ID-Ts.png. Binary originals copied without editing. All image bodies were checked against the MD5 in their original rbxcdn.com URLs."
+}

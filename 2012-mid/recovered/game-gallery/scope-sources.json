@@ -1,0 +1,119 @@
+{
+  "basis": "The selected ranges [start,end) from the original bytes preserve the document type, the five containing divs that set the width and alignment, and the unchanged public gallery fragments. All siblings and account-specific content are omitted.",
+  "files": [
+    {
+      "file": "76711571.scope.fragment.html",
+      "placeId": "76711571",
+      "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/http%20roblox.com/BC-Four-Corners-New-Lobby-place%5B2%5D.txt",
+      "sourceSha256": "a91b6ceeffb39b42342734098fa51d9082d895d321152711b626c7b6be3bb225",
+      "sha256": "118d61feacafa98b53b8a3ffad2e6a87d9754e09b125f1d01f254a18fe438bef",
+      "ranges": [
+        [
+          4,
+          125
+        ],
+        [
+          35793,
+          35817
+        ],
+        [
+          35849,
+          35900
+        ],
+        [
+          36252,
+          36337
+        ],
+        [
+          36351,
+          36394
+        ],
+        [
+          36412,
+          36437
+        ],
+        [
+          38783,
+          48786
+        ],
+        [
+          52583,
+          52589
+        ],
+        [
+          62614,
+          62620
+        ],
+        [
+          62630,
+          62636
+        ],
+        [
+          70908,
+          70914
+        ],
+        [
+          70980,
+          70986
+        ]
+      ]
+    },
+    {
+      "file": "51448531.scope.fragment.html",
+      "placeId": "51448531",
+      "source": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/June-July%202012/http%20roblox.com/The-Conquerors-v1-8-New-Map-and-Sniper-BC-place%5B1%5D.txt",
+      "sourceSha256": "f25ea7c0ba7d2ca47711826071809b10ed33fc5651c3e586524fb046d6a9a4e1",
+      "sha256": "00d5e7ee4528633a66879b1d3a388506bfc8841c81f24d46883c3a344c59b15a",
+      "ranges": [
+        [
+          4,
+          125
+        ],
+        [
+          35087,
+          35111
+        ],
+        [
+          35143,
+          35194
+        ],
+        [
+          35546,
+          35631
+        ],
+        [
+          35645,
+          35688
+        ],
+        [
+          35706,
+          35731
+        ],
+        [
+          38092,
+          45583
+        ],
+        [
+          49412,
+          49418
+        ],
+        [
+          59406,
+          59412
+        ],
+        [
+          59422,
+          59428
+        ],
+        [
+          67850,
+          67856
+        ],
+        [
+          67922,
+          67928
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><div id="Body" style=''><div id="ItemContainer" class="PlaceItemContainer"><div id="Item" class="StandardBox PlaceItem" style="width: 709px; min-height:350px;"><div id="Details" style="margin: 5px 10px"><div id="placeContainer"><div id="Thumbnail_Place" style="margin-bottom:12px;cursor:pointer;position:relative;" placeid="51448531">
+                        
+
+<style type="text/css">
+    .youTubeVideoOverlay 
+    {
+        position:absolute;
+        top:0px;
+        left:0px;
+        width: 120px;
+        height: 70px;
+        z-index:5;
+        cursor: pointer;
+        background: white;
+        opacity: 0.0;
+        filter: alpha(opacity=0.0);
+    }
+    .SelectedYouTubeGalleryIcon
+    {
+	    top: -3px; 
+	    margin: 2px !important;  /** !important makes sure we override the margin in divSmallGalleryItem **/ 
+	    border: 3px solid black; /** If you change this border size, you need to change the margin, as well as the top value **/
+    }
+    .RemoveYouTubeGalleryImage
+    {
+        cursor: pointer; 
+        position: absolute; 
+        top: -10px; 
+        right: -10px; 
+        z-index: 6; /** Make sure this is higher than z-index of youTubeVideoOverlay **/
+    }
+    .divSmallGalleryItem
+    {
+        height: 70px; 
+        width: 120px; 
+        float: left;
+        position:relative;
+        margin: 5px;
+    }
+    #divSmallGalleryItemBox
+    {
+        width: 420px; 
+        height:100px;
+        position:relative;
+        overflow-x: auto; 
+        overflow-y: hidden;
+    }
+    #divSmallGalleryScrollContainer
+    {
+        margin: 0px auto; 
+        margin-top: 5px; 
+        margin-bottom: 5px; /** Allows for scroll bar **/
+        display: inline-block; 
+        width: 130px;
+        *display:inline;
+        *zoom:1;
+    }
+    .smallGalleryThumbItem
+    {
+        float: left; 
+    }
+</style>
+
+<div style="margin: 0px auto; width: 420px">
+    <div id="ItemThumbnail" style="height:230px; width: 420px">
+        <div id="bigGalleryThumbItem" style="position: absolute;">
+            
+
+<a id="ctl00_cphRoblox_rbxRichMediaThumbDisplay_rbxGalleryAssetThumbnail_rbxAssetImage" title="The Conquerors v1.4 [ New Map/Units! ] BC_Image" onclick="__doPostBack(&#39;ctl00$cphRoblox$rbxRichMediaThumbDisplay$rbxGalleryAssetThumbnail$rbxAssetImage&#39;,&#39;&#39;)" style="display:inline-block;height:230px;width:420px;cursor:pointer;"><img src="http://t1ak.roblox.com/93d6be2e5a2d093f124357228a94f36a" height="230" width="420" border="0" onerror="return Roblox.Controls.Image.OnError(this)" alt="The Conquerors v1.4 [ New Map/Units! ] BC_Image" /></a>
+
+
+
+
+        </div>
+    </div>
+    
+        <div id="divSmallGalleryItemBox">
+                <div id="divSmallGalleryScrollContainer">
+        
+            <div class='divSmallGalleryItem SelectedYouTubeGalleryIcon' placeMediaItemId="28329">
+                
+                <div class="smallGalleryThumbItem">
+                    
+
+<a id="ctl00_cphRoblox_rbxRichMediaThumbDisplay_ItemMediaGallery_ctl01_ctl01_rbxAssetImage" title="The Conquerors v1.4 [ New Map/Units! ] BC_Image" onclick="__doPostBack(&#39;ctl00$cphRoblox$rbxRichMediaThumbDisplay$ItemMediaGallery$ctl01$ctl01$rbxAssetImage&#39;,&#39;&#39;)" style="display:inline-block;height:70px;width:120px;cursor:pointer;"><img src="http://t1ak.roblox.com/93d6be2e5a2d093f124357228a94f36a" height="70" width="120" border="0" onerror="return Roblox.Controls.Image.OnError(this)" alt="The Conquerors v1.4 [ New Map/Units! ] BC_Image" /></a>
+
+
+
+
+                </div>
+                <div class="youTubeVideoOverlay"></div>
+            </div>
+        
+                </div>
+                <script type="text/javascript">
+                    var autotransition = true;
+                    var muted = true;
+
+                    function autotransitionNext() {
+                        if (!autotransition)
+                            return;
+
+                        var next = $('.SelectedYouTubeGalleryIcon').next();
+                        if (next.length > 0)
+                            transitionGallery(next);
+                    }
+                    function transitionGallery(divSmallGalleryItem) {
+                        var thisItem = $(divSmallGalleryItem).find('.smallGalleryThumbItem');
+                        var youTubeVideoItem = thisItem.find('.divYouTubeVideoPlayer');
+                        if (youTubeVideoItem.length != 0) {
+                            thisItem = $(youTubeVideoItem.children()[0]).clone();
+
+                            if (thisItem.is("object") || thisItem.is("iframe")) {
+                                thisItem.height('230');
+                                thisItem.attr('Height', '230px'); // Iframes need height and width?
+                                thisItem.width('420');
+                                thisItem.attr('Width', '420px');
+
+                                var video = RobloxYouTubeVideoManager.GetVideo(thisItem.attr('id'));
+                                video.Muted = muted;
+                                video.Autoplay = true;
+                            }
+
+                            $('.PlaceThumbOverlay').fadeOut('slow');
+                        }
+                        else {
+                            var assetImageChild = thisItem.find('img')[0]; // Asset Image
+                            thisItem = $(assetImageChild).clone();
+                            thisItem.height('230');
+                            thisItem.width('420');
+                            
+                            setTimeout(function() { autotransitionNext(); }, 5000);
+
+                            $('.PlaceThumbOverlay').fadeIn('slow');
+                        }
+
+                        // Clear our any existing transitions incase they're going fast through them.
+                        $('#divTransitionLargeGalleryItem').remove();
+
+                        $('#ItemThumbnail').append("<div id='divTransitionLargeGalleryItem' style='display: none; position: absolute;'>");
+                        $('#divTransitionLargeGalleryItem').append(thisItem);
+                        $('#divTransitionLargeGalleryItem').fadeIn('slow', function () { });
+                        $('#bigGalleryThumbItem').fadeOut('slow', function () { $('#divTransitionLargeGalleryItem').attr('id', 'bigGalleryThumbItem'); $(this).remove(); });
+                        $('.divSmallGalleryItem').removeClass('SelectedYouTubeGalleryIcon');
+                        $(divSmallGalleryItem).addClass('SelectedYouTubeGalleryIcon');
+                    }
+                    $('.youTubeVideoOverlay').click(function () {
+                        // When they click on a small gallery image, we need to put it in the big gallery spot
+                        autotransition = false;
+                        muted = false;
+                        transitionGallery($(this).parent());
+                    });
+
+                    $(function() {
+                        if (false) {
+                            $('.PlaceThumbOverlay').hide();
+                        }
+                        else {
+                            setTimeout(function () { autotransitionNext(); }, 5000);
+                        }
+                    });
+                </script>
+            </div>
+        
+
+    
+
+    
+
+</div>
+
+
+
+                        <img src="images/overlay_bcOnly_big.png" id="ctl00_cphRoblox_PlaceBCOverlay" class="PlaceThumbOverlay" style="position:absolute;top:192px;left:0px" alt="Builders Club Only" />
+                        						
+                    </div>
+                    </div></div></div></div></div>

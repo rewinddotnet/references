@@ -1,0 +1,94 @@
+{
+  "recording": {
+    "title": "The most viewed forum post on Roblox",
+    "url": "https://www.youtube.com/watch?v=26HkOxlaelU",
+    "published": "2012-11-12T18:22:55-08:00",
+    "sourceSha256": "dfb0b6a1c47de2fbae045d2d5c58e50d912e4edfc3d5e69d799720c0e710ee9a",
+    "recordingMetadata": "../sources.json",
+    "timestampSeconds": 25,
+    "decodedFrameSize": [
+      1280,
+      600
+    ],
+    "decodedFrameFileSha256": "06440f4fd62577b0c46ed0d893c5422b0a923b58a317d34a28ce1d1524c775c9",
+    "details": "Signed-in MyForums in November, five months after June. The navigation above the table belongs to a later header. Dates of previous posts are numeric. Blue and red papers have the same bold subject style. The star is used for popular topics.",
+    "crops": [
+      {
+        "file": "2012-11-12-my-forums-rows-25s.png",
+        "sha256": "412247dd56dd837a527e8ef59994b406219bd79227e12063171e643a8ad11d54",
+        "crop": {
+          "left": 193,
+          "top": 341,
+          "width": 890,
+          "height": 257
+        }
+      },
+      {
+        "file": "2012-11-12-read-25s.png",
+        "sha256": "1bb1c9ef562b3080b26bb119eedd65ff582c51b6335e0f36da1064f8d070989f",
+        "crop": {
+          "left": 196,
+          "top": 574,
+          "width": 25,
+          "height": 20
+        }
+      }
+    ]
+  },
+  "index": {
+    "url": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FForum%2Fskins%2Fdefault%2Fimages%2F*&from=20111101&to=20120620&output=json&filter=statuscode:200&collapse=digest&limit=500",
+    "columns": [
+      "urlkey",
+      "timestamp",
+      "original",
+      "mimetype",
+      "statuscode",
+      "digest",
+      "length"
+    ],
+    "rows": [
+      [
+        "com,roblox)/forum/skins/default/images/topic-locked_notread.gif",
+        "20120320195337",
+        "http://www.roblox.com/Forum/skins/default/images/topic-locked_notread.gif",
+        "image/gif",
+        "200",
+        "XJDMM75YLUJ2BY6PDESPMSYSI56Z7M55",
+        "1603"
+      ],
+      [
+        "com,roblox)/forum/skins/default/images/topic-popular.gif",
+        "20120320195102",
+        "http://www.roblox.com/Forum/skins/default/images/topic-popular.gif",
+        "image/gif",
+        "200",
+        "JSEXXZ5UHHNFS5A5U3J3PVYN7D4K4WGL",
+        "1755"
+      ],
+      [
+        "com,roblox)/forum/skins/default/images/topic_notread.gif",
+        "20120320195102",
+        "http://www.roblox.com/Forum/skins/default/images/topic_notread.gif",
+        "image/gif",
+        "200",
+        "ULSKQH4QOX3UBYA3EJGBO572IEN4VAXK",
+        "1752"
+      ],
+      [
+        "com,roblox)/forum/skins/default/images/users_moderator.gif",
+        "20120320230718",
+        "http://www.roblox.com/Forum/skins/default/images/users_moderator.gif",
+        "image/gif",
+        "200",
+        "KIQV5KKB6C3NUXZTEHDYI72PTTWLMQJN",
+        "1040"
+      ]
+    ],
+    "note": "Internet Archive index entries. The digest is the archived payload SHA-1 encoded in base32. The moderator graphic preserved from December 2014 is byte-identical to the March 20, 2012 record. File names do not on their own identify the cases where a topic image appeared."
+  },
+  "moderator": {
+    "archiveFile": "2015/forums/moderator/users_moderator-2014-12-07.gif",
+    "sha256": "be02b9e2d9ab3594ffa9b5dd6a5ea1f1327fb4783819557a49e41bf8cde15878",
+    "matches": "KIQV5KKB6C3NUXZTEHDYI72PTTWLMQJN"
+  }
+}

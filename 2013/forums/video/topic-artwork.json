@@ -1,0 +1,61 @@
+{
+  "source": "https://bloxtoday.wordpress.com/2013/02/28/roblox-forums-have-a-new-look/",
+  "date": "2013-02-28",
+  "title": "ROBLOX Forums have a New Look!",
+  "publisher": "BloxToday",
+  "summary": "Period article describing a change in the topic graphics and Reply button. The listed image URLs are from the icon key. They document source paths. No image response from WordPress was used.",
+  "paths": [
+    {
+      "src": "https://i0.wp.com/www.roblox.com/images/Forums/popular-thread.png",
+      "state": "popular"
+    },
+    {
+      "src": "https://i0.wp.com/www.roblox.com/images/Forums/unread-thread.png",
+      "state": "unread"
+    },
+    {
+      "src": "https://i0.wp.com/www.roblox.com/images/Forums/locked_notread.png",
+      "state": "locked"
+    },
+    {
+      "src": "https://i0.wp.com/www.roblox.com/images/Forums/read-thread.png",
+      "state": "read"
+    },
+    {
+      "src": "https://i0.wp.com/www.roblox.com/images/Forums/forum-unread.png",
+      "state": "category"
+    }
+  ],
+  "recordings": [
+    {
+      "url": "https://www.youtube.com/watch?v=5lO_kRYMQEs",
+      "timestampSeconds": 113.4,
+      "source": "../video/20130323-myforums-top-113.4s.png",
+      "frameSha256": "1bc9f34a46ce07533a6ee604dcf9df2243aa8ebacbff97eba0f86a62e20c3a32",
+      "state": "read",
+      "crop": {
+        "left": 154,
+        "top": 529,
+        "width": 20,
+        "height": 20
+      },
+      "cropSha256": "eea5575f4f2868edf770368ac6f63e147fd0a127fb361e0e7f5fe8b59e981198",
+      "method": "ffmpeg decimal seek then RGB24 frame and native-size rectangle. The June 1 frame is just outside the target window."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=sUw2PgzOVtg",
+      "timestampSeconds": 87.3,
+      "source": "../june-donor/20130601-myforums-tables-87.3s.png",
+      "frameSha256": "84c8e51b7872b0e2c4c10e943fa719a0afe9cebdcaff544f2e6a5637ec0a19de",
+      "state": "locked and read",
+      "crop": {
+        "left": 233,
+        "top": 234,
+        "width": 20,
+        "height": 20
+      },
+      "cropSha256": "852f88684d8eb6e1113cb771e2f0f2e929a8802274807c0062d8605c7880fbdf",
+      "method": "ffmpeg decimal seek then RGB24 frame and native-size rectangle. The June 1 frame is just outside the target window."
+    }
+  ]
+}

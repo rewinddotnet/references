@@ -1,0 +1,5 @@
+# Keep the archived responses byte-for-byte, including their original line endings.
+*.htm -text
+*.html -text
+*.js -text
+*.css -text

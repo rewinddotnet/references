@@ -1,0 +1,125 @@
+{
+  "method": "Read the listed WARC byte ranges as single gzip members after checking SHA-256. Inspect only the RBXMarketing FirstHomePageVisit field name, data type and attributes in published guest response headers. Values are omitted. Lifetime is measured from the archive timestamp. Match data-first-visit in the payload verified against the archive digest.",
+  "observation": "The server sets a persistent host-only RBXMarketing cookie with a numeric FirstHomePageVisit field on every captured first visit to the animated landing page. The page script reads only the flag set in the HTML. The two direct login and registration controls omit this field. No request-side condition or repeat-visit HTTP response is established here.",
+  "records": [
+    {
+      "capture": "20140416130437",
+      "originalUrl": "http://www.roblox.com/Landing/Animated/",
+      "warcUrl": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2014-15/segments/1397609523429.20/warc/CC-MAIN-20140416005203-00216-ip-10-147-4-33.ec2.internal.warc.gz",
+      "warcOffset": 645364429,
+      "warcLength": 7044,
+      "warcSha256": "7dd749bff44e76ab6325e4e10cbd014ed0eda2f41f622e17075da091d0f0ab03",
+      "archiveDigest": "BDE2IYNQJOXWKTLOXT44YFYJRNO2JWFS",
+      "firstVisitInBody": "True",
+      "setsFirstHomePageVisit": true,
+      "firstHomePageVisit": {
+        "field": "FirstHomePageVisit",
+        "kind": "number",
+        "lifetimeDays": 10000,
+        "path": "/",
+        "domain": null,
+        "httpOnly": false
+      }
+    },
+    {
+      "capture": "20140418053726",
+      "originalUrl": "http://www.roblox.com/Landing/Animated",
+      "warcUrl": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2014-15/segments/1397609532573.41/warc/CC-MAIN-20140416005212-00463-ip-10-147-4-33.ec2.internal.warc.gz",
+      "warcOffset": 605891087,
+      "warcLength": 7045,
+      "warcSha256": "5f2202bf25ddfdc8ef52823d5aa24f3894be228c8e6fdcacada48e9b14755560",
+      "archiveDigest": "MQS5FQID4JTKX5PJ6N3TIDHGWP3IKOY5",
+      "firstVisitInBody": "True",
+      "setsFirstHomePageVisit": true,
+      "firstHomePageVisit": {
+        "field": "FirstHomePageVisit",
+        "kind": "number",
+        "lifetimeDays": 10000,
+        "path": "/",
+        "domain": null,
+        "httpOnly": false
+      }
+    },
+    {
+      "capture": "20140423115538",
+      "originalUrl": "http://www.roblox.com/Landing/Animated",
+      "warcUrl": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2014-15/segments/1398223202548.14/warc/CC-MAIN-20140423032002-00463-ip-10-147-4-33.ec2.internal.warc.gz",
+      "warcOffset": 808476503,
+      "warcLength": 7047,
+      "warcSha256": "e0e12c6eb15663c3ea1a056e570de0777c2acabc104f126982b4fb3522b3a323",
+      "archiveDigest": "KSSIW3KXCMOMU474PFCX5PXF72QAUUIY",
+      "firstVisitInBody": "True",
+      "setsFirstHomePageVisit": true,
+      "firstHomePageVisit": {
+        "field": "FirstHomePageVisit",
+        "kind": "number",
+        "lifetimeDays": 10000,
+        "path": "/",
+        "domain": null,
+        "httpOnly": false
+      }
+    },
+    {
+      "capture": "20140424224114",
+      "originalUrl": "http://www.roblox.com/Landing/Animated/",
+      "warcUrl": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2014-15/segments/1398223206770.7/warc/CC-MAIN-20140423032006-00216-ip-10-147-4-33.ec2.internal.warc.gz",
+      "warcOffset": 782998263,
+      "warcLength": 7050,
+      "warcSha256": "fd3daa08e7aa03f899f6a6888a88e01189a3e3354a95ec6635132175e0c57399",
+      "archiveDigest": "SAOLQGEPH4VBCOR2ZPEY2A5LCRJOQRWA",
+      "firstVisitInBody": "True",
+      "setsFirstHomePageVisit": true,
+      "firstHomePageVisit": {
+        "field": "FirstHomePageVisit",
+        "kind": "number",
+        "lifetimeDays": 10000,
+        "path": "/",
+        "domain": null,
+        "httpOnly": false
+      }
+    },
+    {
+      "capture": "20140425050525",
+      "originalUrl": "https://www.roblox.com/NewLogin",
+      "warcUrl": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2014-15/segments/1398223210034.18/warc/CC-MAIN-20140423032010-00086-ip-10-147-4-33.ec2.internal.warc.gz",
+      "warcOffset": 1066479601,
+      "warcLength": 9613,
+      "warcSha256": "fe3669850661ef74af718399f004efe8a862c1f14e4a68f12876592b98bbc606",
+      "archiveDigest": "SG7GNYPVQAKARXHGEC7MR24BPERGD65C",
+      "firstVisitInBody": null,
+      "setsFirstHomePageVisit": false,
+      "firstHomePageVisit": null
+    },
+    {
+      "capture": "20140425074430",
+      "originalUrl": "https://www.roblox.com/Login/Signup.aspx",
+      "warcUrl": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2014-15/segments/1398223211700.16/warc/CC-MAIN-20140423032011-00597-ip-10-147-4-33.ec2.internal.warc.gz",
+      "warcOffset": 1010276213,
+      "warcLength": 14262,
+      "warcSha256": "4325b50281f67cbc17f6a48f83398601cfaf7e3192cee5dc707ad9f777ca8347",
+      "archiveDigest": "VHPB5TGKQPFR5SWPKJ3R4HFMZR3WT6GE",
+      "firstVisitInBody": null,
+      "setsFirstHomePageVisit": false,
+      "firstHomePageVisit": null
+    },
+    {
+      "capture": "20140722145227",
+      "originalUrl": "http://www.roblox.com/",
+      "warcUrl": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2014-23/segments/1405997858962.69/warc/CC-MAIN-20140722025738-00064-ip-10-33-131-23.ec2.internal.warc.gz",
+      "warcOffset": 384497020,
+      "warcLength": 7038,
+      "warcSha256": "c5d4b69f1783c320d1612d0a6dde641c2fe0a5761a0fa8bd4f5275a63202a3f7",
+      "archiveDigest": "FYR4T4AFIPS3BN7XHHS3NXDDTVR2AEDC",
+      "firstVisitInBody": "True",
+      "setsFirstHomePageVisit": true,
+      "firstHomePageVisit": {
+        "field": "FirstHomePageVisit",
+        "kind": "number",
+        "lifetimeDays": 10000.04,
+        "path": "/",
+        "domain": null,
+        "httpOnly": false
+      }
+    }
+  ]
+}

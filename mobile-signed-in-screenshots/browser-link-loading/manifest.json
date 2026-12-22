@@ -1,0 +1,115 @@
+{
+  "video": {
+    "id": "NYE1tmeP-NQ",
+    "url": "https://www.youtube.com/watch?v=NYE1tmeP-NQ",
+    "title": "How to get on to the ROBLOX iPad site on [PC] *Works Still*",
+    "publisher": "Silent Hours",
+    "published_utc": "2013-07-02T16:08:07.000Z",
+    "video_format": "H.264, 1280x678 at 30 fps",
+    "video_sha256": "2a7a2823c6388e8bbe6749088dbd3cb336622e0a5853d13dbede2f0a1132f2f5",
+    "surface": "Desktop Chrome showing m.roblox.com. Public tutorial. Signed-in member, personal Home, then public Catalog. No membership marker on user row.",
+    "method": "Frames from the original size stream using ffmpeg -ss <seconds> -i NYE1tmeP-NQ.mp4 -frames:v 1 <output.png>. No cropping, compositing or UI changes."
+  },
+  "frames": [
+    {
+      "file": "20130702-NYE1tmeP-NQ-49.1s.png",
+      "seconds": 49.1,
+      "url": "https://www.youtube.com/watch?v=NYE1tmeP-NQ&t=49s",
+      "state": "Home with all five inset rows idle.",
+      "sha256": "0ffd02dc4c922674922850fc61cc6d150be3430aa08f4e0105da1e4127b8dc48"
+    },
+    {
+      "file": "20130702-NYE1tmeP-NQ-49.6s.png",
+      "seconds": 49.6,
+      "url": "https://www.youtube.com/watch?v=NYE1tmeP-NQ&t=49s",
+      "state": "Home with the Catalog row filled blue. Foreground white. No centered spinner visible in this frame.",
+      "sha256": "0323ba7b70d55483f71a1c7b38afab5fc06bc0a6bb5a168dedcf4bed4792f08c"
+    },
+    {
+      "file": "20130702-NYE1tmeP-NQ-50s.png",
+      "seconds": 50,
+      "url": "https://www.youtube.com/watch?v=NYE1tmeP-NQ&t=50s",
+      "state": "Selected Catalog row and a translucent circular loader at the center. The address shows the pending mobile Catalog destination.",
+      "sha256": "f77d39984d67d355d3762e89dbdebf0349523d4dc05652cbc5a1d007660d6e54"
+    },
+    {
+      "file": "20130702-NYE1tmeP-NQ-50.6s.png",
+      "seconds": 50.6,
+      "url": "https://www.youtube.com/watch?v=NYE1tmeP-NQ&t=50s",
+      "state": "Catalog displayed with the loader and selected state gone.",
+      "sha256": "431a47cde3cda7c35e04f95ae5f27d022ba7e96f07835a372c88c4ec67e78fee"
+    },
+    {
+      "file": "20130702-NYE1tmeP-NQ-58.333s.png",
+      "seconds": 58.333,
+      "url": "https://www.youtube.com/watch?v=NYE1tmeP-NQ&t=58s",
+      "state": "Catalog with Canada Top Hat selected, blue gradient and white text, price still green. Centered translucent loader again.",
+      "sha256": "edb89bfabc71a899396a60f7774efd30b909c602af9ee0936be6c31e588e70c8"
+    }
+  ],
+  "related_archived_inputs": [
+    {
+      "file": "mobile/2014/catalog-20140218003936.source.html",
+      "url": "https://web.archive.org/web/20140218003936id_/http://m.roblox.com:80/catalog",
+      "capture": "20140218003936",
+      "sha256": "ff0a570bbf2417331d2e927469b1751b4924e422cd4134a4271bd7fffc7825b7",
+      "cdx_digest": "4V77E4O2DGE56LOIXTT2PBMHEC6P7TVZ"
+    },
+    {
+      "file": "mobile/2015/catalog-20150212022824.source.html",
+      "url": "https://web.archive.org/web/20150212022824id_/http://m.roblox.com:80/catalog",
+      "capture": "20150212022824",
+      "sha256": "028673be42cc86f7f471d1dd619c7bfd79d2353042fca12dd88d2e2568c13f49",
+      "cdx_digest": "7W2PCANQ3RRG7ITXFKNO7LL5LXB63DX2"
+    },
+    {
+      "file": "mobile/assets/js/jquery-1.7.2.min-20120610010319.source.js",
+      "url": "https://web.archive.org/web/20120610010319id_/http://ajax.aspnetcdn.com/ajax/jQuery/jquery-1.7.2.min.js",
+      "capture": "20120610010319",
+      "sha256": "47b68dce8cb6805ad5b3ea4d27af92a241f4e29a5c12a274c852e4346a0500b4",
+      "cdx_digest": "VPGSXIJTJDYXRMLRIG2ELPEZ6GIX2R5P"
+    },
+    {
+      "file": "mobile/assets/js/jquery.mobile-1.1.1.min-20140518103953.source.js",
+      "url": "https://web.archive.org/web/20140518103953id_/http://ajax.aspnetcdn.com/ajax/jquery.mobile/1.1.1/jquery.mobile-1.1.1.min.js",
+      "capture": "20140518103953",
+      "sha256": "ee69519b8dd7ad9b5fde511668293b3793dbd0189785f26472ef75cc7926a5df",
+      "cdx_digest": "STMHZVCBW3H7NFF5GRTSFV3YORKH6TTD"
+    },
+    {
+      "file": "mobile/assets/js/baa6f72eff2d14fc4d4ca704369f0220-20140517092852.source.js",
+      "url": "https://web.archive.org/web/20140517092852id_/https://s3.amazonaws.com/js.roblox.com/baa6f72eff2d14fc4d4ca704369f0220.js",
+      "capture": "20140517092852",
+      "sha256": "db7ba96d101d6491476abb5aaf851a2fd8294d22de5d56f2032762591bf08496",
+      "cdx_digest": "JZIEFI2HEKES6HBI3QSNT7WEMI44UT6M"
+    },
+    {
+      "file": "mobile/assets/js/c5ba8eaacc1ccd1eb585ff4ef2f5b75d-20160717155527.source.js",
+      "url": "https://web.archive.org/web/20160717155527id_/http://js.rbxcdn.com/c5ba8eaacc1ccd1eb585ff4ef2f5b75d.js",
+      "capture": "20160717155527",
+      "sha256": "dd42578e92d672da7ec943a708c033d0c3094c30289fdc452b7530927a4a72cc",
+      "cdx_digest": "O24PRD4O5IK73HWFDMQIXXPARECHNFJL"
+    },
+    {
+      "file": "mobile/assets/css/page___b4a0b5e0af5adabc83fbf3b573670eee_m-20140517092852.source.css",
+      "url": "https://web.archive.org/web/20140517092852id_/https://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___b4a0b5e0af5adabc83fbf3b573670eee_m.css",
+      "capture": "20140517092852",
+      "sha256": "36a29aaeeb63c36c45852466f306b7db2e368b43f9cbebf1ea5a9104dbcc0766",
+      "cdx_digest": "3Z3LPMOOGQJ2CX24FIIADRGARUQGH4CS"
+    },
+    {
+      "file": "mobile/assets/css/page___a5167ea14c580bb49be08285eea069da_m-20151008123109.source.css",
+      "url": "https://web.archive.org/web/20151008123109id_/http://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___a5167ea14c580bb49be08285eea069da_m.css",
+      "capture": "20151008123109",
+      "sha256": "1a2bdb3f31cbb4f2e189b1b905dd425f8bf43603b193120f0e41d67309d8add9",
+      "cdx_digest": "ITYLE7USWOYTQ76UUXEHOPXP52D6QQ36"
+    },
+    {
+      "file": "mobile/assets/images/m.roblox.com/CSS/images/ajax-loader.gif",
+      "url": "https://web.archive.org/web/20140909114407id_/https://m.roblox.com/CSS/images/ajax-loader.gif",
+      "capture": "20140909114407",
+      "sha256": "6ad159790587aeed2e2598356ea659fe327c99976f7243899b011695b9ad526f",
+      "cdx_digest": "V622RVIV5R5SYTS5RP6MWSIPWW3AGEOD"
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "provenance": "Original-size crops of public YouTube recordings. Dates use watch-page publication times and may differ from recording dates. Times are seconds from video start, crop origins at upper left. Compare navigation and panel edges within each video, since different recording scales, site notices and headers affect the absolute gap. Account identifiers and entered values are excluded. The June 25 clip follows the younger age path and only corroborates shared panel geometry.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=Bz9GbyqMj6g",
+      "title": "How to Create a Roblox Account (2012)",
+      "published": "2012-06-04T13:13:50-07:00",
+      "durationSeconds": 116,
+      "width": 640,
+      "height": 480,
+      "frames": [
+        {
+          "file": "2012-06-04-birthday-26s.png",
+          "seconds": 26,
+          "seek": "https://www.youtube.com/watch?v=Bz9GbyqMj6g&t=26s",
+          "crop": {
+            "x": 85,
+            "y": 143,
+            "width": 469,
+            "height": 49
+          },
+          "observation": "Older News and Parents navigation. The birthday panel has a short gap below navigation.",
+          "sha256": "2c911c51ad87229986abf2ded42fa6de6d51728042d90becade76837821a7dbc"
+        },
+        {
+          "file": "2012-06-04-name-44.5s.png",
+          "seconds": 44.5,
+          "seek": "https://www.youtube.com/watch?v=Bz9GbyqMj6g&t=44s",
+          "crop": {
+            "x": 85,
+            "y": 143,
+            "width": 469,
+            "height": 49
+          },
+          "observation": "The name panel starts at the same height as the birthday panel.",
+          "sha256": "3568dda45ea4df6cda3d989a36fb038dd3336d7bdfb3644a604feb9317c837b2"
+        },
+        {
+          "file": "2012-06-04-bonus-82.5s.png",
+          "seconds": 82.5,
+          "seek": "https://www.youtube.com/watch?v=Bz9GbyqMj6g&t=82s",
+          "crop": {
+            "x": 85,
+            "y": 143,
+            "width": 469,
+            "height": 49
+          },
+          "observation": "Privacy Policy replaces Already Registered at the same height on the optional email page.",
+          "sha256": "9ba103f226745d837fbf873017ec2fbca482007d340579ec0d1a2c8c0ac19ba0"
+        },
+        {
+          "file": "2012-06-04-games-90s.png",
+          "seconds": 90,
+          "seek": "https://www.youtube.com/watch?v=Bz9GbyqMj6g&t=90s",
+          "crop": {
+            "x": 95,
+            "y": 210,
+            "width": 457,
+            "height": 111
+          },
+          "observation": "Games / Personal Servers tabs and Builders Club Games appear after sign-up.",
+          "sha256": "161501b5f04e2da386029538c8ecbdf8f1498eb90d27736ea5c51b2a19c858cd"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=xMbeCUoPboA",
+      "title": "how to make a roblox account",
+      "published": "2012-06-17T09:38:19-07:00",
+      "durationSeconds": 198,
+      "width": 612,
+      "height": 360,
+      "frames": [
+        {
+          "file": "2012-06-17-birthday-18s.png",
+          "seconds": 18,
+          "seek": "https://www.youtube.com/watch?v=xMbeCUoPboA&t=18s",
+          "crop": {
+            "x": 12,
+            "y": 56,
+            "width": 576,
+            "height": 80
+          },
+          "observation": "Birthday panel below the Blog navigation with more space than in the June 4 clip.",
+          "sha256": "bf1c793aeee472dcb820f98206975701234fff9aceee6f868d75d5d1173399d2"
+        },
+        {
+          "file": "2012-06-17-name-46s.png",
+          "seconds": 46,
+          "seek": "https://www.youtube.com/watch?v=xMbeCUoPboA&t=46s",
+          "crop": {
+            "x": 12,
+            "y": 56,
+            "width": 576,
+            "height": 80
+          },
+          "observation": "The name panel retains this gap below navigation.",
+          "sha256": "3ed14c9527e3b0c0489cdcac2ec7d11c0bdb1f6a524d77156833d6b8e5802d0b"
+        },
+        {
+          "file": "2012-06-17-bonus-101s.png",
+          "seconds": 101,
+          "seek": "https://www.youtube.com/watch?v=xMbeCUoPboA&t=101s",
+          "crop": {
+            "x": 12,
+            "y": 56,
+            "width": 576,
+            "height": 80
+          },
+          "observation": "Bonus Round and Privacy Policy retain the same gap. See also the wider optional email crop at 101 seconds.",
+          "sha256": "7cdaa9926eb7fe0e68b87740917c183b3bd0417f1ed754192666e66b1d76e6db"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=VCtiX-bhP9c",
+      "title": "como hacer un roblox (tutorial)",
+      "published": "2012-06-25T16:40:49-07:00",
+      "durationSeconds": 613,
+      "width": 450,
+      "height": 360,
+      "frames": [
+        {
+          "file": "2012-06-25-birthday-410s.png",
+          "seconds": 410,
+          "seek": "https://www.youtube.com/watch?v=VCtiX-bhP9c&t=410s",
+          "crop": {
+            "x": 58,
+            "y": 73,
+            "width": 340,
+            "height": 33
+          },
+          "observation": "Short gap below Blog navigation at the birthday panel.",
+          "sha256": "c2623aef22e540f8420ed60f0f329024899c4b5d9a84583e86670f83e0050572"
+        },
+        {
+          "file": "2012-06-25-name-430s.png",
+          "seconds": 430,
+          "seek": "https://www.youtube.com/watch?v=VCtiX-bhP9c&t=430s",
+          "crop": {
+            "x": 58,
+            "y": 73,
+            "width": 340,
+            "height": 33
+          },
+          "observation": "The name panel starts at the same height.",
+          "sha256": "c5d61feabe79e169be92ffae3b10b073862a1280cd3f0e733aa0f88675f176bf"
+        },
+        {
+          "file": "2012-06-25-bonus-531s.png",
+          "seconds": 531,
+          "seek": "https://www.youtube.com/watch?v=VCtiX-bhP9c&t=531s",
+          "crop": {
+            "x": 58,
+            "y": 73,
+            "width": 340,
+            "height": 33
+          },
+          "observation": "Privacy Policy replaces Already Registered. No additional gap on this younger account path.",
+          "sha256": "ade6bd686317379708d688521562fe1d243f5cf7fdf57f7d0169ba2df80465dc"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=p_30ng9rxzg",
+      "title": "How To Make An Account On ROBLOX",
+      "published": "2012-06-28T09:08:32-07:00",
+      "durationSeconds": 223,
+      "width": 640,
+      "height": 480,
+      "frames": [
+        {
+          "file": "2012-06-28-birthday-56s.png",
+          "seconds": 56,
+          "seek": "https://www.youtube.com/watch?v=p_30ng9rxzg&t=56s",
+          "crop": {
+            "x": 35,
+            "y": 59,
+            "width": 561,
+            "height": 75
+          },
+          "observation": "Birthday panel with the taller gap below Blog navigation.",
+          "sha256": "c07ff24e13e9ba5d5bfdf63c5697d3ba7a2611489fda39e063ca6f09067fd2d5"
+        },
+        {
+          "file": "2012-06-28-name-73s.png",
+          "seconds": 73,
+          "seek": "https://www.youtube.com/watch?v=p_30ng9rxzg&t=73s",
+          "crop": {
+            "x": 35,
+            "y": 59,
+            "width": 561,
+            "height": 75
+          },
+          "observation": "The name panel retains the same gap.",
+          "sha256": "bef2ddcf2ec1b25d3f3c6ce8d29b6c05c6f3e2aac59a0ccbe26b9b63a0fd6456"
+        },
+        {
+          "file": "2012-06-28-name-sidebar-73s.png",
+          "seconds": 73,
+          "seek": "https://www.youtube.com/watch?v=p_30ng9rxzg&t=73s",
+          "crop": {
+            "x": 430,
+            "y": 109,
+            "width": 149,
+            "height": 336
+          },
+          "observation": "Already Registered and Terms & Conditions panels include login and download links, TRUSTe and BBB marks.",
+          "sha256": "c051603844fc366139428b3480af5b6680c0812f86125a11cb7103ec231e2aa4"
+        },
+        {
+          "file": "2012-06-28-sign-up-100s.png",
+          "seconds": 100,
+          "seek": "https://www.youtube.com/watch?v=p_30ng9rxzg&t=100s",
+          "crop": {
+            "x": 97,
+            "y": 350,
+            "width": 280,
+            "height": 67
+          },
+          "observation": "Gold Sign Up! button with the pointer over it.",
+          "sha256": "80759aa7c4b4b1f4a496c1bb54194a65af4536b93c30fec08a0fb567bfb3838b"
+        },
+        {
+          "file": "2012-06-28-sign-up-focus-101.3s.png",
+          "seconds": 101.3,
+          "seek": "https://www.youtube.com/watch?v=p_30ng9rxzg&t=101s",
+          "crop": {
+            "x": 94,
+            "y": 350,
+            "width": 282,
+            "height": 62
+          },
+          "observation": "A border appears around Sign Up! during submission.",
+          "sha256": "67e025deaeaf5e23a974c6a411422119e555330632d255d927777d6e7abf8bd0"
+        },
+        {
+          "file": "2012-06-28-bonus-notice-107s.png",
+          "seconds": 107,
+          "seek": "https://www.youtube.com/watch?v=p_30ng9rxzg&t=107s",
+          "crop": {
+            "x": 35,
+            "y": 59,
+            "width": 561,
+            "height": 95
+          },
+          "observation": "An orange site announcement appears above Bonus Round and Privacy Policy. The greater gap includes that announcement.",
+          "sha256": "98ad0009b74167571be71ad8e44628bc199e09c19179d14587ef3c60d8ce9174"
+        },
+        {
+          "file": "2012-06-28-referrer-label-157.7s.png",
+          "seconds": 157.7,
+          "seek": "https://www.youtube.com/watch?v=p_30ng9rxzg&t=157s",
+          "crop": {
+            "x": 89,
+            "y": 288,
+            "width": 176,
+            "height": 84
+          },
+          "observation": "Did your friend send you? and Optional Referrer labels beneath the email section.",
+          "sha256": "1b6f5bc58c54869e29e871713290b9066d1fb6d806918d054da89ab6f870b6d8"
+        },
+        {
+          "file": "2012-06-28-referrer-mark-157.7s.png",
+          "seconds": 157.7,
+          "seek": "https://www.youtube.com/watch?v=p_30ng9rxzg&t=157s",
+          "crop": {
+            "x": 360,
+            "y": 339,
+            "width": 26,
+            "height": 29
+          },
+          "observation": "A green check beside the completed referrer field. Field values omitted.",
+          "sha256": "a26f485ba7f076f8e83841f5df54aef691a507882379acea6639affff0570ac3"
+        },
+        {
+          "file": "2012-06-28-complete-157.7s.png",
+          "seconds": 157.7,
+          "seek": "https://www.youtube.com/watch?v=p_30ng9rxzg&t=157s",
+          "crop": {
+            "x": 122,
+            "y": 385,
+            "width": 221,
+            "height": 40
+          },
+          "observation": "Pointer over the orange OK, Done control.",
+          "sha256": "2b55602d8ec4be1f43c26486cbec2946c0535f7e59fe3b6ee8bad0382ca9b3f5"
+        },
+        {
+          "file": "2012-06-28-games-160.7s.png",
+          "seconds": 160.7,
+          "seek": "https://www.youtube.com/watch?v=p_30ng9rxzg&t=160s",
+          "crop": {
+            "x": 51,
+            "y": 173,
+            "width": 498,
+            "height": 57
+          },
+          "observation": "Games / Personal Servers and Builders Club Games after submission. This does not establish behavior with a custom return URL.",
+          "sha256": "23f08eb402dc4e832d3190f220b2192a9e78bb8f2a7ca3d6598bcc4e33687de2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "provenance": "Original public ROBLOX tutorials. Publication times use Pacific time. Recording dates and the exact June 13–14 responses are unverified. FFmpeg decoded native-size PNG crops without resizing, compositing, redaction or annotation. Coordinates are integer pixels from the top left of the published video format. Open the small May status bars at 300–400% for reading. The crops exclude names, entered values, dates of birth, moderation records and mailbox content.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=PPm0W5E1Kuw",
+      "title": "Roblox for Dummies: How to update your Profile Information!",
+      "channel": "Game Er",
+      "channelUrl": "https://www.youtube.com/channel/UCejYKa1PBG1iH6vq2CuIX3w",
+      "published": "2012-05-13T06:21:52-07:00",
+      "role": "Signed-in owner with 13+ wording and an unverified address. Appears to be a free account. The Home portrait has no visible tier ribbon or daily bonus row. The Join Builders Club entry alone cannot establish membership.",
+      "durationSeconds": 271,
+      "width": 640,
+      "height": 480,
+      "format": "135",
+      "frames": [
+        {
+          "file": "2012-05-13-home-member-80s.png",
+          "seconds": 80,
+          "seek": "https://www.youtube.com/watch?v=PPm0W5E1Kuw&t=80s",
+          "crop": {
+            "x": 98,
+            "y": 201,
+            "width": 110,
+            "height": 108
+          },
+          "sha256": "e0e206d6e3b94f7df08d39ec6c566be3585e72912e29e4538fb59d2a66d6e667",
+          "observation": "The Home portrait before navigating to Account. No membership ribbon or daily bonus row is visible here."
+        },
+        {
+          "file": "2012-05-13-account-cancel-target-145.05s.png",
+          "seconds": 145.05,
+          "seek": "https://www.youtube.com/watch?v=PPm0W5E1Kuw&t=145s",
+          "crop": {
+            "x": 0,
+            "y": 254,
+            "width": 274,
+            "height": 150
+          },
+          "sha256": "93c28768af2a8ecc9973885b4b054a4f5fda091a31165f23b3149c9ebf73a247",
+          "observation": "The cursor touches Cancel between two hovers on Moderation History. The browser status bar shows the owner profile at /User.aspx. The clip does not activate Cancel."
+        },
+        {
+          "file": "2012-05-13-account-history-target-145.45s.png",
+          "seconds": 145.45,
+          "seek": "https://www.youtube.com/watch?v=PPm0W5E1Kuw&t=145s",
+          "crop": {
+            "x": 0,
+            "y": 254,
+            "width": 274,
+            "height": 150
+          },
+          "sha256": "630b6785f783fdec08a832005dd5ed7f9dd8b88e78e819f378c0962a9eb3b45b",
+          "observation": "Moving back over Moderation History restores a fragment on /My/Profile.aspx in the status bar. The fragment casing is hard to resolve."
+        },
+        {
+          "file": "2012-05-13-account-update-action-145.85s.png",
+          "seconds": 145.85,
+          "seek": "https://www.youtube.com/watch?v=PPm0W5E1Kuw&t=145s",
+          "crop": {
+            "x": 0,
+            "y": 254,
+            "width": 274,
+            "height": 150
+          },
+          "sha256": "f1bca2e98f4de559fe45238f5f16aca607547a07f408429f33feaba30be2039e",
+          "observation": "Update is blue. Its status bar now shows a Web Forms postback instead of either neighboring target."
+        },
+        {
+          "file": "2012-05-13-account-return-150.35s.png",
+          "seconds": 150.35,
+          "seek": "https://www.youtube.com/watch?v=PPm0W5E1Kuw&t=150s",
+          "crop": {
+            "x": 100,
+            "y": 126,
+            "width": 430,
+            "height": 64
+          },
+          "sha256": "68769ccf60ab60090fcbb79092ee51948e92e7e0750222910d64ac2c404d3996",
+          "observation": "After Update and a page load, Account Settings resumes with Your Information. Upgrades remains on the right. No intervening notice is visible in this instance."
+        },
+        {
+          "file": "2012-05-13-email-target-150.6s.png",
+          "seconds": 150.6,
+          "seek": "https://www.youtube.com/watch?v=PPm0W5E1Kuw&t=150s",
+          "crop": {
+            "x": 0,
+            "y": 280,
+            "width": 374,
+            "height": 122
+          },
+          "sha256": "d9fe454fc89972410a940b2e1c61a2795c47c2d9ce51c18bbe14400f8bb3bc01",
+          "observation": "The pointer crosses Update Email Address. The browser exposes /my/Email.aspx, also shown with an initial capital M in R45d-_rMTlk at 109.1s and 120s. The compressed May frame leaves capitalization uncertain. The editor is not opened."
+        },
+        {
+          "file": "2012-05-13-email-target-repeat-150.95s.png",
+          "seconds": 150.95,
+          "seek": "https://www.youtube.com/watch?v=PPm0W5E1Kuw&t=150s",
+          "crop": {
+            "x": 0,
+            "y": 280,
+            "width": 374,
+            "height": 122
+          },
+          "sha256": "19b6a264083dd90fdbf38ce401962b9ad879ab23cfaaa17478bfb0b534b88edb",
+          "observation": "The destination reappears at the same email link. This repeats the destination within the same recording. It does not establish the editor layout or the response to a submission."
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=UtWprvnS6XA",
+      "title": "roblox how to get chat party on and the rest",
+      "channel": "Bryan Perez",
+      "channelUrl": "https://www.youtube.com/channel/UC5ZjtuT2nNjujqvWd70u-oA",
+      "published": "2012-03-25T14:42:53-07:00",
+      "role": "Signed-in owner. Home shows a Turbo Builders Club ribbon. The account has a parent-managed address. Use only common controls when comparing with 13+ settings. This recording predates the April Age Up rollout.",
+      "durationSeconds": 96,
+      "width": 1280,
+      "height": 720,
+      "format": "136",
+      "frames": [
+        {
+          "file": "2012-03-25-home-tier-26s.png",
+          "seconds": 26,
+          "seek": "https://www.youtube.com/watch?v=UtWprvnS6XA&t=26s",
+          "crop": {
+            "x": 274,
+            "y": 392,
+            "width": 86,
+            "height": 30
+          },
+          "sha256": "17f3b39b1fbcee20aa1b79b64b2db1d2077a8fdcbb956094d566b306fa5f4200",
+          "observation": "The TBC ribbon below the owner portrait before opening Account."
+        },
+        {
+          "file": "2012-03-25-account-upgrades-30s.png",
+          "seconds": 30,
+          "seek": "https://www.youtube.com/watch?v=UtWprvnS6XA&t=30s",
+          "crop": {
+            "x": 274,
+            "y": 248,
+            "width": 728,
+            "height": 97
+          },
+          "sha256": "4716e1675cd46497a5ca3dcac8b4502b109148440e7d01b20aae7ddcbd07477d",
+          "observation": "Account Settings begins with Select your theme. The adjacent Upgrades list includes Join Builders Club despite the TBC ribbon."
+        },
+        {
+          "file": "2012-03-25-privacy-actions-44.1s.png",
+          "seconds": 44.1,
+          "seek": "https://www.youtube.com/watch?v=UtWprvnS6XA&t=44s",
+          "crop": {
+            "x": 280,
+            "y": 342,
+            "width": 450,
+            "height": 216
+          },
+          "sha256": "f6e30e49ac8df5afdbcfc1c0d8de6cd94c7163e0011cc3d523f247d43a706740",
+          "observation": "Four audience groups. Update and Cancel are closely spaced, with matching short buttons underneath Follow Settings. Different line wrapping from May."
+        },
+        {
+          "file": "2012-03-25-privacy-tip-48.1s.png",
+          "seconds": 48.1,
+          "seek": "https://www.youtube.com/watch?v=UtWprvnS6XA&t=48s",
+          "crop": {
+            "x": 280,
+            "y": 342,
+            "width": 450,
+            "height": 216
+          },
+          "sha256": "31176108bacfa7b741f5bbb2607fd4e07ba23a0c6363141c3197d6b796152e3b",
+          "observation": "A tooltip reading Party Availability Settings appears below the Follow row after the pointer passes several radios. The precise target is unverified."
+        },
+        {
+          "file": "2012-03-25-update-hover-53.45s.png",
+          "seconds": 53.45,
+          "seek": "https://www.youtube.com/watch?v=UtWprvnS6XA&t=53s",
+          "crop": {
+            "x": 280,
+            "y": 342,
+            "width": 450,
+            "height": 216
+          },
+          "sha256": "63b83d19a58f6ce002b29cf2e38d89ba3e1076a27bae1f0b11638c746d62c39c",
+          "observation": "Update turns blue and Cancel stays white, as in May."
+        },
+        {
+          "file": "2012-03-25-account-return-55.2s.png",
+          "seconds": 55.2,
+          "seek": "https://www.youtube.com/watch?v=UtWprvnS6XA&t=55s",
+          "crop": {
+            "x": 274,
+            "y": 224,
+            "width": 732,
+            "height": 102
+          },
+          "sha256": "12bdc164b0f3c1d47696e1654baeca97480798bad4d591eebc9965763f8c4ea1",
+          "observation": "Account Settings and Upgrades reappear after Update, before the separate Home click."
+        },
+        {
+          "file": "2012-03-25-home-tier-return-58.8s.png",
+          "seconds": 58.8,
+          "seek": "https://www.youtube.com/watch?v=UtWprvnS6XA&t=58s",
+          "crop": {
+            "x": 274,
+            "y": 392,
+            "width": 86,
+            "height": 30
+          },
+          "sha256": "9c3571908b6bacc5d36259c4bab0c573d0702f7b823ced7ce39cd02e6b7d42ad",
+          "observation": "The TBC ribbon remains visible after returning to Home."
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=R45d-_rMTlk",
+      "title": "How to Get Verified Sign Hat On Roblox!",
+      "channel": "wildboys434",
+      "channelUrl": "https://www.youtube.com/channel/UCD8VI2j-W2yNT_fBbEvTSzg",
+      "published": "2011-12-01T19:42:14-08:00",
+      "role": "Signed-in owner, adult email wording and an unverified address. Membership unverified. Earlier RBX2 donor for the editor only. These supplement the matching December frames in 2012-mid/recovered/account/email-donors by showing both borders and the top edges of each field without their contents.",
+      "durationSeconds": 340,
+      "width": 1280,
+      "height": 690,
+      "format": "136",
+      "frames": [
+        {
+          "file": "2011-12-01-email-first-edge-120s.png",
+          "seconds": 120,
+          "seek": "https://www.youtube.com/watch?v=R45d-_rMTlk&t=120s",
+          "crop": {
+            "x": 218,
+            "y": 224,
+            "width": 842,
+            "height": 45
+          },
+          "sha256": "446e46c7677346d017c824cc20eefbafe34d613b8fd17ed7624d83450a47e8af",
+          "observation": "Warning, both borders and the upper edge of the first input. This is a full-width gray box. Both labels appear in the existing email-form-120s crop."
+        },
+        {
+          "file": "2011-12-01-email-second-edge-120s.png",
+          "seconds": 120,
+          "seek": "https://www.youtube.com/watch?v=R45d-_rMTlk&t=120s",
+          "crop": {
+            "x": 218,
+            "y": 293,
+            "width": 842,
+            "height": 5
+          },
+          "sha256": "1822b4439fd5f00abd3a8db237321762b9edf40bf268cdefca261b775a6a0bf4",
+          "observation": "The second input has the same left and right edges as the first, approximately 28 source pixels below it."
+        },
+        {
+          "file": "2011-12-01-email-buttons-120s.png",
+          "seconds": 120,
+          "seek": "https://www.youtube.com/watch?v=R45d-_rMTlk&t=120s",
+          "crop": {
+            "x": 218,
+            "y": 315,
+            "width": 842,
+            "height": 48
+          },
+          "sha256": "c91934de340ebd793b55a0e9db1348a526a034e85de51b5e947fd27314e7e745",
+          "observation": "Update and Cancel align below the labels on the left, without a second column of controls. Includes the lower border."
+        }
+      ]
+    }
+  ]
+}

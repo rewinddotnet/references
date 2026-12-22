@@ -1,0 +1,606 @@
+{
+  "format": "Original HTTP response bodies. No cropping, transcoding or text conversion. Times are Wayback capture times in UTC. linkedBy names source pages in the parent folder, each with an independent timestamp and digest. For CDN assets, the hexadecimal key in the original page matches the response MD5. The stylesheet was verified against the Wayback CDX digest instead. No capture date is claimed as a publication date.",
+  "index": {
+    "file": "m.roblox.com-fetchcss.cdx.json",
+    "source": "https://web.archive.org/cdx/search/cdx?url=m.roblox.com%2FCSS%2FBase%2FCSS%2FFetchCSS%2A&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode%2Cdigest%2Clength&filter=statuscode%3A200&collapse=urlkey&output=json&limit=2000",
+    "sha256": "0745cc6d892d256542dfc6d4771d7178d7511ab7217cb6d41011e94f9a789eff",
+    "rows": 15
+  },
+  "assets": [
+    {
+      "file": "00cabda4ca4bc2fe63ec90eb7275f903-20130317151410.png",
+      "original": "http://t6ak.roblox.com/00cabda4ca4bc2fe63ec90eb7275f903",
+      "capturedUtc": "20130317151410",
+      "archive": "https://web.archive.org/web/20130317151410id_/http://t6ak.roblox.com/00cabda4ca4bc2fe63ec90eb7275f903",
+      "linkedBy": [
+        "catalog-20130517131314.source.html"
+      ],
+      "bytes": 4202,
+      "sha256": "c8a7d83ec4abed80fda4d2ed454306a2df74fc4a9e10ce8d6849e974d95db038",
+      "md5": "00cabda4ca4bc2fe63ec90eb7275f903"
+    },
+    {
+      "file": "07f01170c3fc634eb315c16b449b651b-20130607202129.png",
+      "original": "http://t0ak.roblox.com/07f01170c3fc634eb315c16b449b651b",
+      "capturedUtc": "20130607202129",
+      "archive": "https://web.archive.org/web/20130607202129id_/http://t0ak.roblox.com/07f01170c3fc634eb315c16b449b651b",
+      "linkedBy": [
+        "catalog-20130517131314.source.html"
+      ],
+      "bytes": 8931,
+      "sha256": "47e48235e62d6600017c473f26b529aff3d478ad7c198648e3b1014bd844881c",
+      "md5": "07f01170c3fc634eb315c16b449b651b"
+    },
+    {
+      "file": "0d1d8d74cdcee23e7da2e1615a871dc7-20130226212203.jpg",
+      "original": "http://t0ak.roblox.com/0d1d8d74cdcee23e7da2e1615a871dc7",
+      "capturedUtc": "20130226212203",
+      "archive": "https://web.archive.org/web/20130226212203id_/http://t0ak.roblox.com/0d1d8d74cdcee23e7da2e1615a871dc7",
+      "linkedBy": [
+        "items-101006911-20130322065613.source.html"
+      ],
+      "bytes": 22639,
+      "sha256": "33cc979bb0102164310196ab851eee84f87504b7bae64d13f8ea128f1a15d1ae",
+      "md5": "0d1d8d74cdcee23e7da2e1615a871dc7"
+    },
+    {
+      "file": "0d9e4a7716a6e9a09e4ff83da20f7161-20130101022506.png",
+      "original": "http://t4ak.roblox.com/0d9e4a7716a6e9a09e4ff83da20f7161",
+      "capturedUtc": "20130101022506",
+      "archive": "https://web.archive.org/web/20130101022506id_/http://t4ak.roblox.com/0d9e4a7716a6e9a09e4ff83da20f7161",
+      "linkedBy": [
+        "catalog-20130101160801.source.html"
+      ],
+      "bytes": 6444,
+      "sha256": "3fb25b8784f590f256067a5d07cb3adb34bfce9a914b78d7b846a65ce7f044b3",
+      "md5": "0d9e4a7716a6e9a09e4ff83da20f7161"
+    },
+    {
+      "file": "1246e9e71945cded25edf1abb3da8d07-20120902183458.png",
+      "original": "http://t2ak.roblox.com/1246e9e71945cded25edf1abb3da8d07",
+      "capturedUtc": "20120902183458",
+      "archive": "https://web.archive.org/web/20120902183458id_/http://t2ak.roblox.com/1246e9e71945cded25edf1abb3da8d07",
+      "linkedBy": [
+        "catalog-20120830071135.source.html"
+      ],
+      "bytes": 6183,
+      "sha256": "ee82fb6b7a3a788b2ae475cfb28327af9b90e9f9ac82414591377900bec812af",
+      "md5": "1246e9e71945cded25edf1abb3da8d07"
+    },
+    {
+      "file": "1a7900a0b5b5eafc7c8df3e182dc423c-20130210221740.png",
+      "original": "http://t3ak.roblox.com/1a7900a0b5b5eafc7c8df3e182dc423c",
+      "capturedUtc": "20130210221740",
+      "archive": "https://web.archive.org/web/20130210221740id_/http://t3ak.roblox.com/1a7900a0b5b5eafc7c8df3e182dc423c",
+      "linkedBy": [
+        "catalog-20130101160801.source.html"
+      ],
+      "bytes": 8585,
+      "sha256": "f971977a7700878aec441cfa19c6d9c8787bfa14e2ae80f2a534e3ccf871161a",
+      "md5": "1a7900a0b5b5eafc7c8df3e182dc423c"
+    },
+    {
+      "file": "1cbd2df93f2d698b74a86e5a562a6886-20130626073756.png",
+      "original": "http://t1ak.roblox.com/1cbd2df93f2d698b74a86e5a562a6886",
+      "capturedUtc": "20130626073756",
+      "archive": "https://web.archive.org/web/20130626073756id_/http://t1ak.roblox.com/1cbd2df93f2d698b74a86e5a562a6886",
+      "linkedBy": [
+        "catalog-20130517131314.source.html"
+      ],
+      "bytes": 12251,
+      "sha256": "4cfa588bd16c07f3dff136933977ae6ff4dcabc55c42fb0c177b1ceea47f2f9b",
+      "md5": "1cbd2df93f2d698b74a86e5a562a6886"
+    },
+    {
+      "file": "222d7ac2c3af76107db2b274e553b9fa-20130219045453.png",
+      "original": "http://t3ak.roblox.com/222d7ac2c3af76107db2b274e553b9fa",
+      "capturedUtc": "20130219045453",
+      "archive": "https://web.archive.org/web/20130219045453id_/http://t3ak.roblox.com/222d7ac2c3af76107db2b274e553b9fa",
+      "linkedBy": [
+        "catalog-20130101160801.source.html"
+      ],
+      "bytes": 10159,
+      "sha256": "c1f4899dc0c438146ad1533d6c7d79cc3f114256bbd0409eaee081faebe84697",
+      "md5": "222d7ac2c3af76107db2b274e553b9fa"
+    },
+    {
+      "file": "25e30cb94237eccbc7fa7f0bf31d7824-20130124173443.png",
+      "original": "http://t2ak.roblox.com/25e30cb94237eccbc7fa7f0bf31d7824",
+      "capturedUtc": "20130124173443",
+      "archive": "https://web.archive.org/web/20130124173443id_/http://t2ak.roblox.com/25e30cb94237eccbc7fa7f0bf31d7824",
+      "linkedBy": [
+        "catalog-20130101160801.source.html"
+      ],
+      "bytes": 5885,
+      "sha256": "5c96013167b5d3cd50ad0cf4df5942ebbdaf2918f83098f027b809162e69ae0b",
+      "md5": "25e30cb94237eccbc7fa7f0bf31d7824"
+    },
+    {
+      "file": "2fffacb10ae46465736def6e91408aab-20160402154321.source.js",
+      "original": "http://jsak.roblox.com/2fffacb10ae46465736def6e91408aab.js",
+      "capturedUtc": "20160402154321",
+      "archive": "https://web.archive.org/web/20160402154321id_/http://jsak.roblox.com/2fffacb10ae46465736def6e91408aab.js",
+      "linkedBy": [
+        "group-search-20130119042758.source.html",
+        "users-6702438-20130217045450.source.html"
+      ],
+      "bytes": 45472,
+      "sha256": "247d18550370d4eadf53f47d0fa1cb0ac8ae4b5f98659ad4ca1855108a37161c",
+      "md5": "2fffacb10ae46465736def6e91408aab"
+    },
+    {
+      "file": "32e110f23c71c08c40d413edd0d0db19-20120902183321.png",
+      "original": "http://t0ak.roblox.com/32e110f23c71c08c40d413edd0d0db19",
+      "capturedUtc": "20120902183321",
+      "archive": "https://web.archive.org/web/20120902183321id_/http://t0ak.roblox.com/32e110f23c71c08c40d413edd0d0db19",
+      "linkedBy": [
+        "catalog-20120830071135.source.html"
+      ],
+      "bytes": 7007,
+      "sha256": "6fbcb06f414fb5edd7ad3d0d984f14d7552710bb0fca4a5522cb7afff932299f",
+      "md5": "32e110f23c71c08c40d413edd0d0db19"
+    },
+    {
+      "file": "378168e716252f861742401e0170bc52-20120902183253.png",
+      "original": "http://t4ak.roblox.com/378168e716252f861742401e0170bc52",
+      "capturedUtc": "20120902183253",
+      "archive": "https://web.archive.org/web/20120902183253id_/http://t4ak.roblox.com/378168e716252f861742401e0170bc52",
+      "linkedBy": [
+        "catalog-20120830071135.source.html"
+      ],
+      "bytes": 7595,
+      "sha256": "571183c97b47b859a39887b97f13bba92ba24b636adac237d8a4c25854e71160",
+      "md5": "378168e716252f861742401e0170bc52"
+    },
+    {
+      "file": "483e6d4239dbb91650ee008a47dcb8ab-20130516201625.png",
+      "original": "http://t0ak.roblox.com/483e6d4239dbb91650ee008a47dcb8ab",
+      "capturedUtc": "20130516201625",
+      "archive": "https://web.archive.org/web/20130516201625id_/http://t0ak.roblox.com/483e6d4239dbb91650ee008a47dcb8ab",
+      "linkedBy": [
+        "catalog-20130517131314.source.html"
+      ],
+      "bytes": 4106,
+      "sha256": "0dad50d56a86173c7833d2f63846aded6c3289b5c35d28574b0c2e429646e87a",
+      "md5": "483e6d4239dbb91650ee008a47dcb8ab"
+    },
+    {
+      "file": "4b3b1d0216725d26e0189a144dfa08a3-20130527152202.png",
+      "original": "http://t4ak.roblox.com/4b3b1d0216725d26e0189a144dfa08a3",
+      "capturedUtc": "20130527152202",
+      "archive": "https://web.archive.org/web/20130527152202id_/http://t4ak.roblox.com/4b3b1d0216725d26e0189a144dfa08a3",
+      "linkedBy": [
+        "catalog-20130517131314.source.html"
+      ],
+      "bytes": 6519,
+      "sha256": "494e7e88573242101f9215f01954ab88a2685cdfd978ead66c14ff2de233bc73",
+      "md5": "4b3b1d0216725d26e0189a144dfa08a3"
+    },
+    {
+      "file": "4cc434d3261ae7e725abf04aea983ccb-20130102022217.png",
+      "original": "http://t0ak.roblox.com/4cc434d3261ae7e725abf04aea983ccb",
+      "capturedUtc": "20130102022217",
+      "archive": "https://web.archive.org/web/20130102022217id_/http://t0ak.roblox.com/4cc434d3261ae7e725abf04aea983ccb",
+      "linkedBy": [
+        "catalog-20130101160801.source.html"
+      ],
+      "bytes": 10009,
+      "sha256": "26501699bd4bbde53098fea90c7486d7f990a641eae38f995c77866d42ab8a75",
+      "md5": "4cc434d3261ae7e725abf04aea983ccb"
+    },
+    {
+      "file": "4f2e9920159a60b1ab296ef6e942a2af-20130415145246.png",
+      "original": "http://t4ak.roblox.com/4f2e9920159a60b1ab296ef6e942a2af",
+      "capturedUtc": "20130415145246",
+      "archive": "https://web.archive.org/web/20130415145246id_/http://t4ak.roblox.com/4f2e9920159a60b1ab296ef6e942a2af",
+      "linkedBy": [
+        "items-73151293-privatesales-20130501185505.source.html"
+      ],
+      "bytes": 6623,
+      "sha256": "6e5813dd0f0eb6777c26d25cd99b2efdf001c99c53f1c8d2b7832502d21f6376",
+      "md5": "4f2e9920159a60b1ab296ef6e942a2af"
+    },
+    {
+      "file": "53d63a3dcd09e07d5a981732facdf0c2-20130516201625.png",
+      "original": "http://t3ak.roblox.com/53d63a3dcd09e07d5a981732facdf0c2",
+      "capturedUtc": "20130516201625",
+      "archive": "https://web.archive.org/web/20130516201625id_/http://t3ak.roblox.com/53d63a3dcd09e07d5a981732facdf0c2",
+      "linkedBy": [
+        "catalog-20130517131314.source.html"
+      ],
+      "bytes": 10983,
+      "sha256": "b1bef66418db898335009a32c5941ac32136d7c083b1f42c6ea57b44a7beefec",
+      "md5": "53d63a3dcd09e07d5a981732facdf0c2"
+    },
+    {
+      "file": "53f3c2b4bd143738c50f00ee4dd005ce-20130123062501.png",
+      "original": "http://t0ak.roblox.com/53f3c2b4bd143738c50f00ee4dd005ce",
+      "capturedUtc": "20130123062501",
+      "archive": "https://web.archive.org/web/20130123062501id_/http://t0ak.roblox.com/53f3c2b4bd143738c50f00ee4dd005ce",
+      "linkedBy": [
+        "catalog-20130101160801.source.html"
+      ],
+      "bytes": 6305,
+      "sha256": "3b7daf816eff67d111a6d5cb37fb2ae868067ee4fa8d20f2ab5dd89a4168a0ad",
+      "md5": "53f3c2b4bd143738c50f00ee4dd005ce"
+    },
+    {
+      "file": "58c065f4bd88dea0654c541f7b212ba0-20130106084245.png",
+      "original": "http://t3ak.roblox.com/58c065f4bd88dea0654c541f7b212ba0",
+      "capturedUtc": "20130106084245",
+      "archive": "https://web.archive.org/web/20130106084245id_/http://t3ak.roblox.com/58c065f4bd88dea0654c541f7b212ba0",
+      "linkedBy": [
+        "catalog-20130101160801.source.html"
+      ],
+      "bytes": 8717,
+      "sha256": "0fb4e895fed9b5d60c4388f7e0ab5f5c5e893ed41f38ba9dac208658263f82bb",
+      "md5": "58c065f4bd88dea0654c541f7b212ba0"
+    },
+    {
+      "file": "6201908160fa2ff27feb03febdbfb2d9-20130516201626.png",
+      "original": "http://t2ak.roblox.com/6201908160fa2ff27feb03febdbfb2d9",
+      "capturedUtc": "20130516201626",
+      "archive": "https://web.archive.org/web/20130516201626id_/http://t2ak.roblox.com/6201908160fa2ff27feb03febdbfb2d9",
+      "linkedBy": [
+        "catalog-20130517131314.source.html"
+      ],
+      "bytes": 13070,
+      "sha256": "37e7a7c195e8ebaec0aab9d2e1adbf9530ff56285b4521bf0f95637daaaaccf1",
+      "md5": "6201908160fa2ff27feb03febdbfb2d9"
+    },
+    {
+      "file": "62b0a761008d9fa75837f550a9b48a83-20130219045454.png",
+      "original": "http://t6ak.roblox.com/62b0a761008d9fa75837f550a9b48a83",
+      "capturedUtc": "20130219045454",
+      "archive": "https://web.archive.org/web/20130219045454id_/http://t6ak.roblox.com/62b0a761008d9fa75837f550a9b48a83",
+      "linkedBy": [
+        "catalog-20130101160801.source.html"
+      ],
+      "bytes": 11020,
+      "sha256": "17eef44f4d2987a6aff166991197d5d11118e76a04cb5b61fdc99e64854a1798",
+      "md5": "62b0a761008d9fa75837f550a9b48a83"
+    },
+    {
+      "file": "6e8439f3ba6559263363ef64d9d954fc-20120902183543.png",
+      "original": "http://t7ak.roblox.com/6e8439f3ba6559263363ef64d9d954fc",
+      "capturedUtc": "20120902183543",
+      "archive": "https://web.archive.org/web/20120902183543id_/http://t7ak.roblox.com/6e8439f3ba6559263363ef64d9d954fc",
+      "linkedBy": [
+        "catalog-20120830071135.source.html"
+      ],
+      "bytes": 7980,
+      "sha256": "63404d83b777423def910ba12f867a409676e481126efb1d75ad13c3ef15f807",
+      "md5": "6e8439f3ba6559263363ef64d9d954fc"
+    },
+    {
+      "file": "77d1ab3a704ed19c4d362ae0bb3363b5-20121020095829.jpg",
+      "original": "http://t3ak.roblox.com/77d1ab3a704ed19c4d362ae0bb3363b5",
+      "capturedUtc": "20121020095829",
+      "archive": "https://web.archive.org/web/20121020095829id_/http://t3ak.roblox.com/77d1ab3a704ed19c4d362ae0bb3363b5",
+      "linkedBy": [
+        "items-42141197-20121114020355.source.html"
+      ],
+      "bytes": 27123,
+      "sha256": "96a602caa73227ebf5ba7602375258250396e21a5fc4a7115aea928b55d65c60",
+      "md5": "77d1ab3a704ed19c4d362ae0bb3363b5"
+    },
+    {
+      "file": "7b1f82f5375ea1e6c5e7c3e0425697f6-20130227000627.png",
+      "original": "http://t1ak.roblox.com/7b1f82f5375ea1e6c5e7c3e0425697f6",
+      "capturedUtc": "20130227000627",
+      "archive": "https://web.archive.org/web/20130227000627id_/http://t1ak.roblox.com/7b1f82f5375ea1e6c5e7c3e0425697f6",
+      "linkedBy": [
+        "catalog-20130101160801.source.html"
+      ],
+      "bytes": 11673,
+      "sha256": "99a71316e076f26be122b128cd318c02d93ae915e191c224b2ac818d058eb080",
+      "md5": "7b1f82f5375ea1e6c5e7c3e0425697f6"
+    },
+    {
+      "file": "7d5037b06bdc0fbd0604b8b16dc4c361-20130203182417.png",
+      "original": "http://t5ak.roblox.com/7d5037b06bdc0fbd0604b8b16dc4c361",
+      "capturedUtc": "20130203182417",
+      "archive": "https://web.archive.org/web/20130203182417id_/http://t5ak.roblox.com/7d5037b06bdc0fbd0604b8b16dc4c361",
+      "linkedBy": [
+        "catalog-20130101160801.source.html"
+      ],
+      "bytes": 7192,
+      "sha256": "73a895cffac88ef800f38de0b64a7ba532255a2d02fb64dc64fe7b13202b59fd",
+      "md5": "7d5037b06bdc0fbd0604b8b16dc4c361"
+    },
+    {
+      "file": "9e11b71f90c3522668c5bd7096412220-20130223132119.png",
+      "original": "http://t2ak.roblox.com/9e11b71f90c3522668c5bd7096412220",
+      "capturedUtc": "20130223132119",
+      "archive": "https://web.archive.org/web/20130223132119id_/http://t2ak.roblox.com/9e11b71f90c3522668c5bd7096412220",
+      "linkedBy": [
+        "catalog-20130101160801.source.html"
+      ],
+      "bytes": 7231,
+      "sha256": "546794becc753d69b4ccdb0001cf3e06f1e61e1ef3a791daae566b8f4eaa8bbc",
+      "md5": "9e11b71f90c3522668c5bd7096412220"
+    },
+    {
+      "file": "a281f40103954f1e2ebd21dd748f53c7-20120320202550.png",
+      "original": "http://t2ak.roblox.com/a281f40103954f1e2ebd21dd748f53c7",
+      "capturedUtc": "20120320202550",
+      "archive": "https://web.archive.org/web/20120320202550id_/http://t2ak.roblox.com/a281f40103954f1e2ebd21dd748f53c7",
+      "linkedBy": [
+        "catalog-20120830071135.source.html"
+      ],
+      "bytes": 12600,
+      "sha256": "f06cd46da76470f07c789da82df5e190a193fbebe2942e340187cb3e0f490aff",
+      "md5": "a281f40103954f1e2ebd21dd748f53c7"
+    },
+    {
+      "file": "a4527c07b36332f4b37cca2040ed8e3c-20130615010748.png",
+      "original": "http://t4ak.roblox.com/a4527c07b36332f4b37cca2040ed8e3c",
+      "capturedUtc": "20130615010748",
+      "archive": "https://web.archive.org/web/20130615010748id_/http://t4ak.roblox.com/a4527c07b36332f4b37cca2040ed8e3c",
+      "linkedBy": [
+        "catalog-20130517131314.source.html"
+      ],
+      "bytes": 6964,
+      "sha256": "ecd74dad41b5fa778e02c76e6d3798fb080b8d043f4fa9a77cc401d61ca32a47",
+      "md5": "a4527c07b36332f4b37cca2040ed8e3c"
+    },
+    {
+      "file": "a76e151357226bffed85d83cb8bee478-20131109193724.png",
+      "original": "http://t1ak.roblox.com/a76e151357226bffed85d83cb8bee478",
+      "capturedUtc": "20131109193724",
+      "archive": "https://web.archive.org/web/20131109193724id_/http://t1ak.roblox.com/a76e151357226bffed85d83cb8bee478",
+      "linkedBy": [
+        "user-profile-136893-20120829015112.source.html"
+      ],
+      "bytes": 58007,
+      "sha256": "967624ea88fcf5e219546a059e55db20b30173d5b4e0c7b57b9cdf5560dc193f",
+      "md5": "a76e151357226bffed85d83cb8bee478"
+    },
+    {
+      "file": "a9fb5c59d3370785281adedbc971b271-20130516201626.png",
+      "original": "http://t7ak.roblox.com/a9fb5c59d3370785281adedbc971b271",
+      "capturedUtc": "20130516201626",
+      "archive": "https://web.archive.org/web/20130516201626id_/http://t7ak.roblox.com/a9fb5c59d3370785281adedbc971b271",
+      "linkedBy": [
+        "catalog-20130517131314.source.html"
+      ],
+      "bytes": 7750,
+      "sha256": "ea88d93ccdde0c4097801e8e7272c10e10a75957294216d1397f5e803566f342",
+      "md5": "a9fb5c59d3370785281adedbc971b271"
+    },
+    {
+      "file": "ab340b10d81175ee166f4b4018b5d91b-20200623222718.source.js",
+      "original": "http://jsak.roblox.com/ab340b10d81175ee166f4b4018b5d91b.js",
+      "capturedUtc": "20200623222718",
+      "archive": "https://web.archive.org/web/20200623222718id_/http://jsak.roblox.com/ab340b10d81175ee166f4b4018b5d91b.js",
+      "linkedBy": [
+        "items-73151293-privatesales-20130501185505.source.html",
+        "users-31911650-20130417055958.source.html"
+      ],
+      "bytes": 45672,
+      "sha256": "36fdb4416994767ba3ca8be6b0a06ecf20c0a573b041399204a9bcbf4d8a6229",
+      "md5": "ab340b10d81175ee166f4b4018b5d91b"
+    },
+    {
+      "file": "adc4e9294ca0e9333052faa9bd6809e7-20130227042740.png",
+      "original": "http://t0ak.roblox.com/adc4e9294ca0e9333052faa9bd6809e7",
+      "capturedUtc": "20130227042740",
+      "archive": "https://web.archive.org/web/20130227042740id_/http://t0ak.roblox.com/adc4e9294ca0e9333052faa9bd6809e7",
+      "linkedBy": [
+        "catalog-20130101160801.source.html"
+      ],
+      "bytes": 14341,
+      "sha256": "ea4b262b88dbd715bf784049650f27fc18b43420fb8a5215c4213993d78dbf09",
+      "md5": "adc4e9294ca0e9333052faa9bd6809e7"
+    },
+    {
+      "file": "ba3a323af154b3362e5f6646ad201d99-20130213065404.png",
+      "original": "http://t3ak.roblox.com/ba3a323af154b3362e5f6646ad201d99",
+      "capturedUtc": "20130213065404",
+      "archive": "https://web.archive.org/web/20130213065404id_/http://t3ak.roblox.com/ba3a323af154b3362e5f6646ad201d99",
+      "linkedBy": [
+        "catalog-20120830071135.source.html"
+      ],
+      "bytes": 11813,
+      "sha256": "d6cb55cf17ac53f61b309eec1315dd7e2459a031e7b1d20477576732190e836a",
+      "md5": "ba3a323af154b3362e5f6646ad201d99"
+    },
+    {
+      "file": "bcafd7a446e749eede3cbd4845ff3caf-20120706222347.png",
+      "original": "http://t7ak.roblox.com/bcafd7a446e749eede3cbd4845ff3caf",
+      "capturedUtc": "20120706222347",
+      "archive": "https://web.archive.org/web/20120706222347id_/http://t7ak.roblox.com/bcafd7a446e749eede3cbd4845ff3caf",
+      "linkedBy": [
+        "catalog-20120830071135.source.html"
+      ],
+      "bytes": 11877,
+      "sha256": "80ac52f70b22478c8be2f9022eb34bae74f8cf579bef0f1fb8fa68a876ce416e",
+      "md5": "bcafd7a446e749eede3cbd4845ff3caf"
+    },
+    {
+      "file": "c2cbe891eda77c83906f3dc8db234af6-20130410165056.source.js",
+      "original": "http://jsak.roblox.com/c2cbe891eda77c83906f3dc8db234af6.js",
+      "capturedUtc": "20130410165056",
+      "archive": "https://web.archive.org/web/20130410165056id_/http://jsak.roblox.com/c2cbe891eda77c83906f3dc8db234af6.js",
+      "linkedBy": [
+        "catalog-20120830071135.source.html",
+        "user-profile-136893-20120829015112.source.html",
+        "user-profile-19358-20120829015221.source.html",
+        "user-profile-796590-20120829015225.source.html",
+        "user-profile-8166491-20120829015230.source.html",
+        "user-search-20120830071140.source.html"
+      ],
+      "bytes": 12019,
+      "sha256": "89889d8a4eb3bc7de96f3ac970f2cfde4463b53049c62eec6d34dc90aa108edd",
+      "md5": "c2cbe891eda77c83906f3dc8db234af6"
+    },
+    {
+      "file": "c5b9b953f51aae321404ada19f8c66f0-20130520071505.png",
+      "original": "http://t7ak.roblox.com/c5b9b953f51aae321404ada19f8c66f0",
+      "capturedUtc": "20130520071505",
+      "archive": "https://web.archive.org/web/20130520071505id_/http://t7ak.roblox.com/c5b9b953f51aae321404ada19f8c66f0",
+      "linkedBy": [
+        "catalog-20130517131314.source.html"
+      ],
+      "bytes": 13294,
+      "sha256": "d69725ab5ed015feb28befb7cf06b319d13197c12e38da553df50cc4345a046c",
+      "md5": "c5b9b953f51aae321404ada19f8c66f0"
+    },
+    {
+      "file": "cc1604e1614226c017d8fae40b03b41b-20130121215216.png",
+      "original": "http://t6ak.roblox.com/cc1604e1614226c017d8fae40b03b41b",
+      "capturedUtc": "20130121215216",
+      "archive": "https://web.archive.org/web/20130121215216id_/http://t6ak.roblox.com/cc1604e1614226c017d8fae40b03b41b",
+      "linkedBy": [
+        "catalog-20130101160801.source.html"
+      ],
+      "bytes": 7882,
+      "sha256": "80b308537aa8211f439a1fcda5bf58c7ce70d5fa40798f69cbae77d1b6adcfe8",
+      "md5": "cc1604e1614226c017d8fae40b03b41b"
+    },
+    {
+      "file": "d9a27ab95e513349b9d095c20b5af978-20130210221740.png",
+      "original": "http://t1ak.roblox.com/d9a27ab95e513349b9d095c20b5af978",
+      "capturedUtc": "20130210221740",
+      "archive": "https://web.archive.org/web/20130210221740id_/http://t1ak.roblox.com/d9a27ab95e513349b9d095c20b5af978",
+      "linkedBy": [
+        "catalog-20130101160801.source.html"
+      ],
+      "bytes": 8036,
+      "sha256": "b9f752a8485937c920458f9cec499146cfaafcde21b63a2ec040b60a2af69dba",
+      "md5": "d9a27ab95e513349b9d095c20b5af978"
+    },
+    {
+      "file": "db607d317c1cb16b7d93b8318a3841b3-20150720180436.source.js",
+      "original": "http://jsak.roblox.com/db607d317c1cb16b7d93b8318a3841b3.js",
+      "capturedUtc": "20150720180436",
+      "archive": "https://web.archive.org/web/20150720180436id_/http://jsak.roblox.com/db607d317c1cb16b7d93b8318a3841b3.js",
+      "linkedBy": [
+        "items-101006911-20130322065613.source.html",
+        "items-111095686-20130402080027.source.html",
+        "people-20130320155943.source.html",
+        "users-1-20130331005237.source.html",
+        "users-28618601-20130403112534.source.html",
+        "users-39833285-20130323060236.source.html"
+      ],
+      "bytes": 45601,
+      "sha256": "a28c38210d2047c9e24724a2e57cd1853fa5659ee39b9680ed5f6e4c0998cf63",
+      "md5": "db607d317c1cb16b7d93b8318a3841b3"
+    },
+    {
+      "file": "dc7ecba3685c2c97a1dc6fcec7a0c7dd-20130516201625.png",
+      "original": "http://t6ak.roblox.com/dc7ecba3685c2c97a1dc6fcec7a0c7dd",
+      "capturedUtc": "20130516201625",
+      "archive": "https://web.archive.org/web/20130516201625id_/http://t6ak.roblox.com/dc7ecba3685c2c97a1dc6fcec7a0c7dd",
+      "linkedBy": [
+        "catalog-20130517131314.source.html"
+      ],
+      "bytes": 9045,
+      "sha256": "480714fae6cb72020bf2ceba342d70907553c9406b299233a12fbc9cbb877396",
+      "md5": "dc7ecba3685c2c97a1dc6fcec7a0c7dd"
+    },
+    {
+      "file": "dd55b08f833319aee464d318781a6c05-20130516201625.png",
+      "original": "http://t6ak.roblox.com/dd55b08f833319aee464d318781a6c05",
+      "capturedUtc": "20130516201625",
+      "archive": "https://web.archive.org/web/20130516201625id_/http://t6ak.roblox.com/dd55b08f833319aee464d318781a6c05",
+      "linkedBy": [
+        "catalog-20130517131314.source.html"
+      ],
+      "bytes": 8530,
+      "sha256": "f552d272bb5f01395b2b3a559aba0734b5fcf52cab69720a7e86971bb9bc0d68",
+      "md5": "dd55b08f833319aee464d318781a6c05"
+    },
+    {
+      "file": "e088ff961b0be5b9a38f065f6e90863c-20130210221740.png",
+      "original": "http://t2ak.roblox.com/e088ff961b0be5b9a38f065f6e90863c",
+      "capturedUtc": "20130210221740",
+      "archive": "https://web.archive.org/web/20130210221740id_/http://t2ak.roblox.com/e088ff961b0be5b9a38f065f6e90863c",
+      "linkedBy": [
+        "catalog-20130101160801.source.html"
+      ],
+      "bytes": 5120,
+      "sha256": "1090cc00c125addf4d19efd72d668aa485d5fe423ac4aadfd2587832811657a0",
+      "md5": "e088ff961b0be5b9a38f065f6e90863c"
+    },
+    {
+      "file": "page___e4fb635af2e93e7eb8123958868327c0_m-20160402154321.source.css",
+      "original": "http://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___e4fb635af2e93e7eb8123958868327c0_m.css",
+      "capturedUtc": "20160402154321",
+      "archive": "https://web.archive.org/web/20160402154321id_/http://m.roblox.com/CSS/Base/CSS/FetchCSS?path=page___e4fb635af2e93e7eb8123958868327c0_m.css",
+      "linkedBy": [
+        "group-search-20130119042758.source.html",
+        "items-101006911-20130322065613.source.html",
+        "people-20130320155943.source.html",
+        "users-39833285-20130323060236.source.html",
+        "users-6702438-20130217045450.source.html"
+      ],
+      "bytes": 81000,
+      "sha256": "91d2802c56eac83eb39661dd467847c32d5e0aef851861b49e8e25f99192d8fb",
+      "cdxDigest": "CJDNJDU4IRBQEX4CJTVPJZ6PKPS2XAQV"
+    },
+    {
+      "file": "e7476a8a07754bb942616338dab1bae0-20130516201626.png",
+      "original": "http://t7ak.roblox.com/e7476a8a07754bb942616338dab1bae0",
+      "capturedUtc": "20130516201626",
+      "archive": "https://web.archive.org/web/20130516201626id_/http://t7ak.roblox.com/e7476a8a07754bb942616338dab1bae0",
+      "linkedBy": [
+        "catalog-20130517131314.source.html"
+      ],
+      "bytes": 7354,
+      "sha256": "127977544482d126bbe177e63e20bae79a82c63b2ba74ee7eab5f1a57a08ae35",
+      "md5": "e7476a8a07754bb942616338dab1bae0"
+    },
+    {
+      "file": "f079020615d6fd451db47f18bda0e06a-20130227055931.png",
+      "original": "http://t0ak.roblox.com/f079020615d6fd451db47f18bda0e06a",
+      "capturedUtc": "20130227055931",
+      "archive": "https://web.archive.org/web/20130227055931id_/http://t0ak.roblox.com/f079020615d6fd451db47f18bda0e06a",
+      "linkedBy": [
+        "catalog-20130517131314.source.html"
+      ],
+      "bytes": 4869,
+      "sha256": "0b6a65a0c47287d6096e44e05bbbb7365e7f885529d6874b22a1231d7ef9f59e",
+      "md5": "f079020615d6fd451db47f18bda0e06a"
+    },
+    {
+      "file": "f3cf668ce6f524a713b4676de3716ab8-20141002171938.source.js",
+      "original": "http://jsak.roblox.com/f3cf668ce6f524a713b4676de3716ab8.js",
+      "capturedUtc": "20141002171938",
+      "archive": "https://web.archive.org/web/20141002171938id_/http://jsak.roblox.com/f3cf668ce6f524a713b4676de3716ab8.js",
+      "linkedBy": [
+        "catalog-20130101160801.source.html",
+        "items-42141197-20121114020355.source.html",
+        "users-1-20121231131527.source.html",
+        "users-2798335-20121231131532.source.html"
+      ],
+      "bytes": 45378,
+      "sha256": "edda63ee582c0668b83f4d4ac6a86802e1a3fdef30f94ca84eaa819cba67cddd",
+      "md5": "f3cf668ce6f524a713b4676de3716ab8"
+    },
+    {
+      "file": "f4291640fdb0bfc719f66a786785f1fa-20120902183557.png",
+      "original": "http://t1ak.roblox.com/f4291640fdb0bfc719f66a786785f1fa",
+      "capturedUtc": "20120902183557",
+      "archive": "https://web.archive.org/web/20120902183557id_/http://t1ak.roblox.com/f4291640fdb0bfc719f66a786785f1fa",
+      "linkedBy": [
+        "catalog-20120830071135.source.html"
+      ],
+      "bytes": 7241,
+      "sha256": "4e2febed31342698a6dd772b05b2ffec59adb2c9a0e985fd628f22495ee78710",
+      "md5": "f4291640fdb0bfc719f66a786785f1fa"
+    },
+    {
+      "file": "f4bc9c1ffe4297383751e125134569a0-20120815020155.png",
+      "original": "http://t7ak.roblox.com/f4bc9c1ffe4297383751e125134569a0",
+      "capturedUtc": "20120815020155",
+      "archive": "https://web.archive.org/web/20120815020155id_/http://t7ak.roblox.com/f4bc9c1ffe4297383751e125134569a0",
+      "linkedBy": [
+        "catalog-20120830071135.source.html"
+      ],
+      "bytes": 10775,
+      "sha256": "f85edf076500469c5c4b8919d652bd78f6e95a64f090d26fd20f6e2a6d63e2c1",
+      "md5": "f4bc9c1ffe4297383751e125134569a0"
+    }
+  ]
+}

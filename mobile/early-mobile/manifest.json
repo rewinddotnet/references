@@ -1,0 +1,254 @@
+{
+  "format": "Wayback CDX and original HTTP response bodies, no screenshot crop or video time. Dates are archive timestamps, not inferred page publication dates. Each downloaded page matched its CDX digest.",
+  "archiveIndex": {
+    "file": "m.roblox.com-2012-to-201305.cdx.json",
+    "source": "https://web.archive.org/cdx/search/cdx?url=m.roblox.com&matchType=host&from=201201&to=20130531&fl=timestamp,original,mimetype,statuscode,digest,length&output=json&limit=1500",
+    "sha256": "271d04773d1db836c15d895ead64e0b30efa4819d96b44420ea01475d1d5dd6b",
+    "rows": 113
+  },
+  "captures": [
+    {
+      "file": "catalog-20120830071135.source.html",
+      "capturedUtc": "20120830071135",
+      "original": "http://m.roblox.com:80/Catalog",
+      "archive": "https://web.archive.org/web/20120830071135id_/http://m.roblox.com:80/Catalog",
+      "sha256": "c261894c64695689fd4c629d007373d29153e21d786d928f8c1336ff6ed0886e",
+      "cdxDigest": "DLOGIGCUSKRV5TOUP3VBICMLWQXKA2F3",
+      "bytes": 11192
+    },
+    {
+      "file": "catalog-20130101160801.source.html",
+      "capturedUtc": "20130101160801",
+      "original": "http://m.roblox.com:80/catalog",
+      "archive": "https://web.archive.org/web/20130101160801id_/http://m.roblox.com:80/catalog",
+      "sha256": "f53bb1a874a0c933caf7620848db8265eadbf98dd08709ee9ec9281a6ed2a520",
+      "cdxDigest": "4C7VFPD3GG3XAB7EPTUBYG23CB2YTJVL",
+      "bytes": 12260
+    },
+    {
+      "file": "catalog-20130517131314.source.html",
+      "capturedUtc": "20130517131314",
+      "original": "http://m.roblox.com:80/catalog",
+      "archive": "https://web.archive.org/web/20130517131314id_/http://m.roblox.com:80/catalog",
+      "sha256": "d1ab76319b8029dba08be5c9969e182e99a0b7bca161331843df8d06fe8bf3d0",
+      "cdxDigest": "JOU64GA46ZE2BCPS3ASQ26DWHNC6EQZA",
+      "bytes": 12529
+    },
+    {
+      "file": "catalog-verifypurchase-20130404002320.source.html",
+      "capturedUtc": "20130404002320",
+      "original": "http://m.roblox.com:80/Catalog/VerifyPurchase?assetid=111095686&type=tickets&expectedPrice=2",
+      "archive": "https://web.archive.org/web/20130404002320id_/http://m.roblox.com:80/Catalog/VerifyPurchase?assetid=111095686&type=tickets&expectedPrice=2",
+      "sha256": "ceaea9d591a1bd6736ebfdec4f465f02798e5b0aa9100c052e2b57a3218c3a56",
+      "cdxDigest": "FMDTTM4NSPD54V5DSTY4SXE5HUJ33VPF",
+      "bytes": 319
+    },
+    {
+      "file": "catalog-verifytransfer-20130503003503.source.html",
+      "capturedUtc": "20130503003503",
+      "original": "http://m.roblox.com:80/Catalog/VerifyTransfer?userAssetOptionId=829242&expectedPrice=21000",
+      "archive": "https://web.archive.org/web/20130503003503id_/http://m.roblox.com:80/Catalog/VerifyTransfer?userAssetOptionId=829242&expectedPrice=21000",
+      "sha256": "ceaea9d591a1bd6736ebfdec4f465f02798e5b0aa9100c052e2b57a3218c3a56",
+      "cdxDigest": "FMDTTM4NSPD54V5DSTY4SXE5HUJ33VPF",
+      "bytes": 319
+    },
+    {
+      "file": "group-search-20130119042758.source.html",
+      "capturedUtc": "20130119042758",
+      "original": "http://m.roblox.com:80/group-search",
+      "archive": "https://web.archive.org/web/20130119042758id_/http://m.roblox.com:80/group-search",
+      "sha256": "27aab4ee4b73b5955b03c93aac245ef04387421fcb69144d06e9ed8ee5d95898",
+      "cdxDigest": "CGT3NY2GYACXQJOVDH6SR5UFJNJJGXOL",
+      "bytes": 2759
+    },
+    {
+      "file": "group-search-20130520152937.source.html",
+      "capturedUtc": "20130520152937",
+      "original": "http://m.roblox.com:80/group-search",
+      "archive": "https://web.archive.org/web/20130520152937id_/http://m.roblox.com:80/group-search",
+      "sha256": "12c4866278bcd067cf4ffdd27b276373b27f4d986467e111109bd34c5a3ada25",
+      "cdxDigest": "WFMZFHQGVYDGG5F3QZMTMMJQGO3INU7H",
+      "bytes": 2759
+    },
+    {
+      "file": "items-101006911-20130322065613.source.html",
+      "capturedUtc": "20130322065613",
+      "original": "http://m.roblox.com:80/items/101006911",
+      "archive": "https://web.archive.org/web/20130322065613id_/http://m.roblox.com:80/items/101006911",
+      "sha256": "319536f68a3ae21bb7d9f59bf26a19c0b014fb65064929c3a8d66a01335e9606",
+      "cdxDigest": "HVP4YKLHFC2JY24THVAVPD5ODYFY5WR6",
+      "bytes": 3510
+    },
+    {
+      "file": "items-111095686-20130402080027.source.html",
+      "capturedUtc": "20130402080027",
+      "original": "http://m.roblox.com:80/items/111095686",
+      "archive": "https://web.archive.org/web/20130402080027id_/http://m.roblox.com:80/items/111095686",
+      "sha256": "ebbd9a2748f657295c95154c78e5e96566b0afbda6a61e81bd48c3b39ee1802e",
+      "cdxDigest": "ZULG3VYPA64ULXELKSXZWR63SP5ZBLXE",
+      "bytes": 3335
+    },
+    {
+      "file": "items-42141197-20121114020355.source.html",
+      "capturedUtc": "20121114020355",
+      "original": "http://m.roblox.com:80/items/42141197",
+      "archive": "https://web.archive.org/web/20121114020355id_/http://m.roblox.com:80/items/42141197",
+      "sha256": "ad838ad41d81b18bb7355c260d0b106e210b409a86701d1880a0905cfe0bfd20",
+      "cdxDigest": "QAGFF6PIF6MVDC7RZGAMUQYALFYXVW3R",
+      "bytes": 3090
+    },
+    {
+      "file": "items-73151293-privatesales-20130501185505.source.html",
+      "capturedUtc": "20130501185505",
+      "original": "http://m.roblox.com:80/items/73151293/privatesales",
+      "archive": "https://web.archive.org/web/20130501185505id_/http://m.roblox.com:80/items/73151293/privatesales",
+      "sha256": "e0fcd311817674c3288935bbaa8a16c3531f71304d0857cf75dc76f659deeeab",
+      "cdxDigest": "B7R4SQVRQGSDFBRTHLCANAUEX5PBJHD7",
+      "bytes": 9017
+    },
+    {
+      "file": "people-20130320155943.source.html",
+      "capturedUtc": "20130320155943",
+      "original": "http://m.roblox.com:80/people",
+      "archive": "https://web.archive.org/web/20130320155943id_/http://m.roblox.com:80/people",
+      "sha256": "e9321608bc80548bf6a5f86ebd14e9c9d8adab0927b33689a8264bec9b70c9ce",
+      "cdxDigest": "NC2TAQO5K54MIXXLR2LQ6SQED37B3HGF",
+      "bytes": 2749
+    },
+    {
+      "file": "people-20130520152942.source.html",
+      "capturedUtc": "20130520152942",
+      "original": "http://m.roblox.com:80/people",
+      "archive": "https://web.archive.org/web/20130520152942id_/http://m.roblox.com:80/people",
+      "sha256": "6204bf9992bc94897a0c3fde5b048bfa7502ddbd65791ce85094504343714c34",
+      "cdxDigest": "YZI66CB5CFV53ILV7DLAQALZDRBMR6X5",
+      "bytes": 2749
+    },
+    {
+      "file": "user-profile-136893-20120829015112.source.html",
+      "capturedUtc": "20120829015112",
+      "original": "http://m.roblox.com:80/User/Profile/136893",
+      "archive": "https://web.archive.org/web/20120829015112id_/http://m.roblox.com:80/User/Profile/136893",
+      "sha256": "d0685fcd5689b5a470a5c88ac5e5451e3505e4da2d4b7e5883a401bf5d26677a",
+      "cdxDigest": "BDJCCDXUSB2X2MMXOM3Z46VB7FN5T6VV",
+      "bytes": 2751
+    },
+    {
+      "file": "user-profile-19358-20120829015221.source.html",
+      "capturedUtc": "20120829015221",
+      "original": "http://m.roblox.com:80/User/Profile/19358",
+      "archive": "https://web.archive.org/web/20120829015221id_/http://m.roblox.com:80/User/Profile/19358",
+      "sha256": "87a1f47120417578090446a43e3576932450f34903c6a64f84de923916f230b5",
+      "cdxDigest": "4PMSZGC2QMVM72JXYVQKECJSG5JVLDOU",
+      "bytes": 2709
+    },
+    {
+      "file": "user-profile-796590-20120829015225.source.html",
+      "capturedUtc": "20120829015225",
+      "original": "http://m.roblox.com:80/User/Profile/796590",
+      "archive": "https://web.archive.org/web/20120829015225id_/http://m.roblox.com:80/User/Profile/796590",
+      "sha256": "ede7546c4a2cf5f119862f52f481d77763020d391abeb832e43f210a0e99bbbd",
+      "cdxDigest": "PVPQDXSR7ZXEU2FJOPBMHBMQZ2MSGFIL",
+      "bytes": 2802
+    },
+    {
+      "file": "user-profile-8166491-20120829015230.source.html",
+      "capturedUtc": "20120829015230",
+      "original": "http://m.roblox.com:80/User/Profile/8166491",
+      "archive": "https://web.archive.org/web/20120829015230id_/http://m.roblox.com:80/User/Profile/8166491",
+      "sha256": "a4da6177f9f068e69465fdef9717a88884d6f437482a392151c661fe061d1758",
+      "cdxDigest": "UWFCZS736UFWBYP4MORSKCTPOJS6GXOB",
+      "bytes": 2699
+    },
+    {
+      "file": "user-search-20120830071140.source.html",
+      "capturedUtc": "20120830071140",
+      "original": "http://m.roblox.com:80/User/Search",
+      "archive": "https://web.archive.org/web/20120830071140id_/http://m.roblox.com:80/User/Search",
+      "sha256": "89d1e120ac73dceb18c0d68ea532a18c30f99d59fd635a54444b1174f157248b",
+      "cdxDigest": "I7UXW2TIK2NVJXEWHWF54KO6LNA5PRJ5",
+      "bytes": 2635
+    },
+    {
+      "file": "users-1-20121231131527.source.html",
+      "capturedUtc": "20121231131527",
+      "original": "http://m.roblox.com:80/users/1",
+      "archive": "https://web.archive.org/web/20121231131527id_/http://m.roblox.com:80/users/1",
+      "sha256": "97b5bb065193c9ca4a3133b60ca600cdc0dcf2be0e4754cacf0f5b57c352fefe",
+      "cdxDigest": "OJFRDI5VFU4CWLE2UTP56TOW3WOYKPZF",
+      "bytes": 2698
+    },
+    {
+      "file": "users-1-20130331005237.source.html",
+      "capturedUtc": "20130331005237",
+      "original": "http://m.roblox.com:80/users/1",
+      "archive": "https://web.archive.org/web/20130331005237id_/http://m.roblox.com:80/users/1",
+      "sha256": "490d2f7de4830c0968fb139c257d9e1770221ac30a088b1df9569419b2c64970",
+      "cdxDigest": "5WRHZSTXIRMQKXU2BCQAOIVZHVJPXOO3",
+      "bytes": 2799
+    },
+    {
+      "file": "users-1-20130518020237.source.html",
+      "capturedUtc": "20130518020237",
+      "original": "http://m.roblox.com:80/users/1",
+      "archive": "https://web.archive.org/web/20130518020237id_/http://m.roblox.com:80/users/1",
+      "sha256": "e1e7452877ffc7004a4d9f7654270e9fffdd4825d26bf7784f6e485d61f5f721",
+      "cdxDigest": "3AHY4BMZCBTTPTD6QRY3EDBV7DNKHFKD",
+      "bytes": 2799
+    },
+    {
+      "file": "users-2798335-20121231131532.source.html",
+      "capturedUtc": "20121231131532",
+      "original": "http://m.roblox.com:80/users/2798335",
+      "archive": "https://web.archive.org/web/20121231131532id_/http://m.roblox.com:80/users/2798335",
+      "sha256": "781318db4373196e011626a408dae8459b6f1e1b224b83f7cf89e441ddd72cb7",
+      "cdxDigest": "USVONIXEPO6Q6QG6CI5AI4C5P2D673BD",
+      "bytes": 2660
+    },
+    {
+      "file": "users-28618601-20130403112534.source.html",
+      "capturedUtc": "20130403112534",
+      "original": "http://m.roblox.com:80/users/28618601",
+      "archive": "https://web.archive.org/web/20130403112534id_/http://m.roblox.com:80/users/28618601",
+      "sha256": "aef912173cc33fc0a370fd32804e752785a345cbdaf371c6f6deff1d8b2586a6",
+      "cdxDigest": "KAAZDBWV7V6XIQP7TREKSAGSVTZWUZZP",
+      "bytes": 2825
+    },
+    {
+      "file": "users-31911650-20130417055958.source.html",
+      "capturedUtc": "20130417055958",
+      "original": "http://m.roblox.com:80/users/31911650",
+      "archive": "https://web.archive.org/web/20130417055958id_/http://m.roblox.com:80/users/31911650",
+      "sha256": "37b1610b19a688b92a62865b7cafc6d600a95053319c199d3014f08b45ee6080",
+      "cdxDigest": "A3AK6JZ2G4KUJLFXMCOEZOK7GAXVT2FQ",
+      "bytes": 2871
+    },
+    {
+      "file": "users-39833285-20130323060236.source.html",
+      "capturedUtc": "20130323060236",
+      "original": "http://m.roblox.com:80/users/39833285",
+      "archive": "https://web.archive.org/web/20130323060236id_/http://m.roblox.com:80/users/39833285",
+      "sha256": "3337ca510abc3b50a6009e2dc767e248ec2e0605ba0ae7c5632fbd9ee65fa930",
+      "cdxDigest": "UBLQK2XEOAFHMMUWXQ7FRZKT3NT2WOLW",
+      "bytes": 2769
+    },
+    {
+      "file": "users-40510513-20130521063857.source.html",
+      "capturedUtc": "20130521063857",
+      "original": "http://m.roblox.com:80/users/40510513",
+      "archive": "https://web.archive.org/web/20130521063857id_/http://m.roblox.com:80/users/40510513",
+      "sha256": "6653651bb5c5d46e7e1bc38bb49fd6f5e5b4e111b38cb2a2a197f64aa4e7b4d4",
+      "cdxDigest": "MCXZQ2UKOXIJYI5XLDNHXKAW5ZJEHLZW",
+      "bytes": 2766
+    },
+    {
+      "file": "users-6702438-20130217045450.source.html",
+      "capturedUtc": "20130217045450",
+      "original": "http://m.roblox.com:80/users/6702438",
+      "archive": "https://web.archive.org/web/20130217045450id_/http://m.roblox.com:80/users/6702438",
+      "sha256": "b687477dce759d350d1f8e8c660c1daabf2a8eb88106d314917398c137347ce0",
+      "cdxDigest": "IPUQ5LB7Z74C66QEOVI4NLMF7KYRGYAN",
+      "bytes": 2773
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "retrievedUtc": "2026-12-22",
+  "format": "Single-post JSON responses and two URL prefixes in UTF-8. SHA-256 covers raw bytes for each response and the exact address string without a trailing newline for each excerpt. No frame, crop or playback time applies to these text sources.",
+  "scope": "Member-only m.roblox.com navigation. The January 9 and February 28, 2015 records in ../../mobile/cdx/m.roblox.com-2015.all.cdx.txt list /messages? and a login redirect. The February 28 record also lists /messages/sendmessage?. The index contains no query keys or authenticated page bodies. The June bookmark and September compose casing are later donors. No claim is made that the later addresses displaced the slash-ID versions.",
+  "posts": [
+    {
+      "file": "devforum-60678.source.json",
+      "publishedUtc": "2014-06-17T19:57:02.000Z",
+      "page": "https://devforum.roblox.com/t/add-the-develop-money-pages-to-roblox-mobile/5752/2",
+      "download": "https://devforum.roblox.com/posts/60678.json",
+      "revision": 1,
+      "sha256": "1a1367142c861fefab1f1f23f85afbc59cea7bddcdad1e15b726585bcb15ed4f",
+      "observation": "A user describes accessing friend requests and private messages on mobile in June 2014. This covers reachability, not screen layouts."
+    },
+    {
+      "file": "devforum-60760.source.json",
+      "publishedUtc": "2014-06-17T22:45:58.000Z",
+      "page": "https://devforum.roblox.com/t/add-the-develop-money-pages-to-roblox-mobile/5752/6",
+      "download": "https://devforum.roblox.com/posts/60760.json",
+      "revision": 1,
+      "sha256": "f32e28f0628ca04d750e2b66d6dd5889a8d540125c741f67808755545acb2348",
+      "observation": "A separate user asks for an Accept All button on mobile in June 2014."
+    },
+    {
+      "file": "devforum-102603.source.json",
+      "publishedUtc": "2014-10-04T00:26:43.000Z",
+      "page": "https://devforum.roblox.com/t/acceptignore-all-button-for-mobile-website/9432/1",
+      "download": "https://devforum.roblox.com/posts/102603.json",
+      "revision": 1,
+      "sha256": "42708e2c583f551f3633e07b82d1e2e3177ee48d52b18e5f6d9646b1f739cb9a",
+      "observation": "The October 2014 request explicitly identifies the mobile website and says each friend request had to be accepted individually. No evidence of the individual buttons or the screen that hosted them."
+    },
+    {
+      "file": "devforum-171036.source.json",
+      "publishedUtc": "2015-06-14T18:27:09.000Z",
+      "page": "https://devforum.roblox.com/t/can-we-have-deleting-pms-back/15839/8",
+      "download": "https://devforum.roblox.com/posts/171036.json",
+      "revision": 1,
+      "sha256": "4183d70875936e1867a49ec27c5790c03a39d031be89ab7b26844f181e1115ba",
+      "observation": "The preceding post discusses bookmarking individual messages and why screenshots cannot support replies. This sets the context for post 9."
+    },
+    {
+      "file": "devforum-171039.source.json",
+      "publishedUtc": "2015-06-14T18:33:57.000Z",
+      "page": "https://devforum.roblox.com/t/can-we-have-deleting-pms-back/15839/9",
+      "download": "https://devforum.roblox.com/posts/171039.json",
+      "revision": 1,
+      "sha256": "2d84e5f789a8abcf893aa341faadf93b80a60c17a16df423cf7b6677ccc3fa57",
+      "observation": "The reply gives http://m.roblox.com/messages?Id=824539214 as a bookmark for one message. A June 2015 donor for the address only. It does not establish a mobile deletion action, page copy or layout."
+    }
+  ],
+  "addressExcerpts": [
+    {
+      "source": "https://stackoverflow.com/questions/27328676/getting-a-a-value-from-a-element-on-a-page-from-a-url-and-using-it",
+      "publishedUtc": "2014-12-06T05:36:03.000Z",
+      "location": "Question body, first mobile compose address",
+      "address": "http://m.roblox.com/messages/sendmessage?id=",
+      "description": "December 2014 URL prefix, in the 2015 window.",
+      "addressSha256": "c7b8b4bea204dda364b8eebe208c989b6c0b9f88e1d6a8d5f244f9039b8afc26"
+    },
+    {
+      "source": "https://github.com/ext0/RobloxSharp/blob/2329a27e3cc6ec3d0f64ca5ee2a21f49d4572918/RobloxSharp/RobloxMessageHandler.cs#L45",
+      "publishedUtc": "2015-09-15T01:15:17Z",
+      "location": "Lines 45 and 80",
+      "address": "http://m.roblox.com/messages/sendmessage?Id=",
+      "description": "September 2015 donor for the mixed-case Id spelling. Only the URL prefix is reproduced.",
+      "sourceSha256": "6d38bb2453ae78abaec3ce43fb9bf3a66d661ea0e67f25a0a2ee81f3a06bfc05",
+      "addressSha256": "30540ca633a6df99abfb19b7eb4c3b2a95c1636dbaca1c60eee594d4c7ac1664"
+    }
+  ]
+}

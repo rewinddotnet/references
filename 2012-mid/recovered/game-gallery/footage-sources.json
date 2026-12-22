@@ -1,0 +1,169 @@
+{
+  "capture": "Full source frames from ffmpeg -ss <seconds> -i <video> -frames:v 1 <file>. Video timestamps are YouTube publication times in UTC. No scaling or cropping on the PNG proofs.",
+  "proofs": [
+    {
+      "video": "42UF7coHyuw",
+      "url": "https://www.youtube.com/watch?v=42UF7coHyuw",
+      "published": "2012-04-28T14:27:37Z",
+      "title": "ROBLOX Tutorial - How To Add-Delete Gallery Items - Tutorial 1",
+      "place": "Quest Engine",
+      "placeId": 67577956,
+      "viewer": "TBC owner, MEGA place",
+      "videoSha256": "8ff38a60c60fc6fa9851b827a479d815d1b27d68d190ce46d0911e118af56241",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 712,
+      "frames": [
+        {
+          "file": "2012-04-28-42UF7coHyuw-106s.png",
+          "seconds": 106,
+          "url": "https://www.youtube.com/watch?v=42UF7coHyuw&t=106s",
+          "sha256": "517980b6c62e03279021e886662c97ccebf363be2dc2b6f6e3f9bda21db11fa9",
+          "note": "One custom image. Left-aligned selected black border. Taskbar 2012-04-27."
+        },
+        {
+          "file": "2012-04-28-42UF7coHyuw-232s.png",
+          "seconds": 232,
+          "url": "https://www.youtube.com/watch?v=42UF7coHyuw&t=232s",
+          "sha256": "db3138b3ce90b74228e0fdff4ae6879bbc428686ecbf6f3b2ae58290f7ad2db8",
+          "note": "Review pending, first tile selected. Pointer over second image."
+        },
+        {
+          "file": "2012-04-28-42UF7coHyuw-233.55s.png",
+          "seconds": 233.55,
+          "url": "https://www.youtube.com/watch?v=42UF7coHyuw&t=233s",
+          "sha256": "1b8d92724e9e80acedb47e83734a3568f7302aab22aa0a521c3a13f06910a82e",
+          "note": "Manual transition to second tile. Black frame already transferred as the main image crossfades."
+        },
+        {
+          "file": "2012-04-28-42UF7coHyuw-246s.png",
+          "seconds": 246,
+          "url": "https://www.youtube.com/watch?v=42UF7coHyuw&t=246s",
+          "sha256": "736c71ed834e5e18c2b625fa4379cc56a2eb5888d8f796e7a94130ef1b845c78",
+          "note": "First tile remains selected after a manual return to it."
+        },
+        {
+          "file": "2012-04-28-42UF7coHyuw-258s.png",
+          "seconds": 258,
+          "url": "https://www.youtube.com/watch?v=42UF7coHyuw&t=258s",
+          "sha256": "679c801d4ed9c3b0c7c66e49c02ec303e287f643621cc9dae4e2cdeef1eb3916",
+          "note": "First item is a muted YouTube player at 0:00. The recording has cut to the next day, so the initial page load is unverified."
+        },
+        {
+          "file": "2012-04-28-42UF7coHyuw-273.5s.png",
+          "seconds": 273.5,
+          "url": "https://www.youtube.com/watch?v=42UF7coHyuw&t=273s",
+          "sha256": "a713ec318f7914d62c9d9216883f84ff54b80bb41d5c80ef817f5e232c96738a",
+          "note": "Pointer over the embedded player control immediately before playback."
+        },
+        {
+          "file": "2012-04-28-42UF7coHyuw-288.6s.png",
+          "seconds": 288.6,
+          "url": "https://www.youtube.com/watch?v=42UF7coHyuw&t=288s",
+          "sha256": "26a64e669e08954a4d15449fee84c9c808ac8aa3718be5e12505a7bddaf77d57",
+          "note": "End of the 15-second video. Pointer outside gallery."
+        },
+        {
+          "file": "2012-04-28-42UF7coHyuw-289s.png",
+          "seconds": 289,
+          "url": "https://www.youtube.com/watch?v=42UF7coHyuw&t=289s",
+          "sha256": "2cb25f347572c11bfe3b2776c2331c02a667be4d4cf4d6b64b168c449b041d2f",
+          "note": "Video ends. Selected black border already on second tile as the main images overlap."
+        },
+        {
+          "file": "2012-04-28-42UF7coHyuw-289.5s.png",
+          "seconds": 289.5,
+          "url": "https://www.youtube.com/watch?v=42UF7coHyuw&t=289s",
+          "sha256": "8ea1006f0162639131b193f4cf6d2b17279b4accc0fa3553359bc999945ea955",
+          "note": "Second tile selected. MEGA overlay visible again, pointer still outside gallery."
+        },
+        {
+          "file": "2012-04-28-42UF7coHyuw-316s.png",
+          "seconds": 316,
+          "url": "https://www.youtube.com/watch?v=42UF7coHyuw&t=316s",
+          "sha256": "1ffe8e5d9e7f0148a8c4893592fb354e8a7c41480ee124d19c099ea5a63069b7",
+          "note": "Second image remains selected at the end of the sequence."
+        },
+        {
+          "file": "2012-04-28-42UF7coHyuw-417s.png",
+          "seconds": 417,
+          "url": "https://www.youtube.com/watch?v=42UF7coHyuw&t=417s",
+          "sha256": "5ca5c789ef6d74a5becf8363108c335cc61228895a9a7a1adda7989ab28bc80f",
+          "note": "Both authored items removed. Only generated preview remains and Play and Build move up."
+        }
+      ]
+    },
+    {
+      "video": "ZJ5c9PlrgZ0",
+      "url": "https://www.youtube.com/watch?v=ZJ5c9PlrgZ0",
+      "published": "2012-06-22T20:29:24Z",
+      "title": "Roblox How to start a new server (Updated Read Description)",
+      "place": "The Conquerors v2.0 [ New Naval Map! ]",
+      "placeId": 13149917,
+      "viewer": "Signed-in visitor, viewer membership unverified, OBC creator",
+      "videoSha256": "0d203571f9d637f53f464f86017aa3eb5a23ae16ed1f2ed691eb537629b8daa5",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 686,
+      "frames": [
+        {
+          "file": "2012-06-22-ZJ5c9PlrgZ0-32s.png",
+          "seconds": 32,
+          "url": "https://www.youtube.com/watch?v=ZJ5c9PlrgZ0&t=32s",
+          "sha256": "4bdb386737f40c238ea77bcc225621cd02a0c9528f6611d20a46b36c4ded9e05",
+          "note": "Initial item selected. Native horizontal scrollbar at far left, fourth tile clipped."
+        },
+        {
+          "file": "2012-06-22-ZJ5c9PlrgZ0-35.5s.png",
+          "seconds": 35.5,
+          "url": "https://www.youtube.com/watch?v=ZJ5c9PlrgZ0&t=35s",
+          "sha256": "f825798152ebe7b76f0cd4a912dd27534559a88f500389c9dc703a005d4b91b7",
+          "note": "First item still selected. Browser window menu open."
+        },
+        {
+          "file": "2012-06-22-ZJ5c9PlrgZ0-35.9s.png",
+          "seconds": 35.9,
+          "url": "https://www.youtube.com/watch?v=ZJ5c9PlrgZ0&t=35s",
+          "sha256": "fb546d0c4df11e9a4528a7ecc5e185a326061cf2278c76687ac9781a39b11f31",
+          "note": "Second border selected while main images crossfade. Pointer outside gallery."
+        },
+        {
+          "file": "2012-06-22-ZJ5c9PlrgZ0-36.4s.png",
+          "seconds": 36.4,
+          "url": "https://www.youtube.com/watch?v=ZJ5c9PlrgZ0&t=36s",
+          "sha256": "ea50e3ab4e79eb92dce4dd99b266e075365ccb425263edc672799fda107287ce",
+          "note": "Second screenshot fully visible. Scrollbar remains at far left."
+        },
+        {
+          "file": "2012-06-22-ZJ5c9PlrgZ0-66s.png",
+          "seconds": 66,
+          "url": "https://www.youtube.com/watch?v=ZJ5c9PlrgZ0&t=66s",
+          "sha256": "e29267bfcd97da2546f409130e509130b370e442aaecff5ecb89ce5a1cfc5bcd",
+          "note": "Later image beyond visible tiles, original three tiles and left scroll position remain visible."
+        }
+      ]
+    },
+    {
+      "video": "frAGv1SgA6M",
+      "url": "https://www.youtube.com/watch?v=frAGv1SgA6M",
+      "published": "2012-08-04T03:41:30Z",
+      "title": "ROBLOX - Sword Fights On The Heights IV \"John, Loved Of Muses Badge\" - How To Get",
+      "place": "Sword Fights on the Heights IV",
+      "placeId": 47324,
+      "viewer": "Non-owner, Remove from Favorites visible, viewer membership unverified, OBC creator",
+      "videoSha256": "03ad68e2e318be42abfaa5a22dc5bafd94628ff6338eff9edb6141eaf63d9fab",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "frames": [
+        {
+          "file": "2012-08-04-frAGv1SgA6M-2s.png",
+          "seconds": 2,
+          "url": "https://www.youtube.com/watch?v=frAGv1SgA6M&t=2s",
+          "sha256": "6729e432251375633b7abc366e2611bf2257e9544a1c596eeae93abc1b2b9251",
+          "note": "Intro still. Second tile selected, first tile displays dark rounded play glyph. Overlaid text by video author."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "scope": "Signed-in creator flows around the June 13 and 14, 2012 RBX2 site. Times below use public recordings and are measured from the start of the source video.",
+  "method": "The source SHA-256 identifies the public video stream before extraction. The full-frame SHA-256 identifies its decoded RGB24 frame before cropping. FFmpeg extracted one unscaled PNG per crop in source coordinates [left, top, width, height]. Crops omit unrelated desktop content and local filenames. Frame dates are publication dates unless a note states otherwise.",
+  "sources": [
+    {
+      "file": "20120603-E6jG3pmIeNw-27s-membership.png",
+      "title": "How to advertise on ROBLOX",
+      "channel": "DisturbedKittie",
+      "published": "20120603",
+      "source": "https://www.youtube.com/watch?v=E6jG3pmIeNw&t=27s",
+      "seconds": 27,
+      "viewer": "Signed-in OBC member. The owner opens an active place through My Places and takes its Advertise action.",
+      "notes": "Published June 3, 2012. The desktop date reads June 1 but Home already includes June 2 activity. Use early June as a same-generation donor. Bidding and cash-related instructions differ from the free Rewind workflow.",
+      "stream": {
+        "format": "137",
+        "width": 1440,
+        "height": 1080
+      },
+      "crop": [
+        72,
+        366,
+        302,
+        382
+      ],
+      "observed": "The profile card on Home identifies this member as OBC.",
+      "sourceSha256": "c959579ac415cf36207b1fd68191c9ec0164fb282515d4161a09018e34314ed9",
+      "frameRgb24Sha256": "0951e208b19f556931fd3d8b2b78be7efc3f503ba035c0d73b2ef4ab0aec62cc",
+      "sha256": "166d913ec0753194b1352f3648c6d58a49f72a2bf50167cb8aa0a78914b01b39"
+    },
+    {
+      "file": "20120603-E6jG3pmIeNw-38s-owner-place.png",
+      "title": "How to advertise on ROBLOX",
+      "channel": "DisturbedKittie",
+      "published": "20120603",
+      "source": "https://www.youtube.com/watch?v=E6jG3pmIeNw&t=38s",
+      "seconds": 38,
+      "viewer": "Signed-in OBC member. The owner opens an active place through My Places and takes its Advertise action.",
+      "notes": "Published June 3, 2012. The desktop date reads June 1 but Home already includes June 2 activity. Use early June as a same-generation donor. Bidding and cash-related instructions differ from the free Rewind workflow.",
+      "stream": {
+        "format": "137",
+        "width": 1440,
+        "height": 1080
+      },
+      "crop": [
+        70,
+        246,
+        636,
+        658
+      ],
+      "observed": "My Places lists Advertise between Configure and Create Badge for the expanded active place.",
+      "sourceSha256": "c959579ac415cf36207b1fd68191c9ec0164fb282515d4161a09018e34314ed9",
+      "frameRgb24Sha256": "97cd93b46bc462107d91f2127b38c156cd0cb6edb62a21f3e958fdfc35f9ae48",
+      "sha256": "225b149bac0dfdd83a9d0a9a03548815ae370fe608da794a26ff21df3f59cb4a"
+    },
+    {
+      "file": "20120603-E6jG3pmIeNw-43s-asset-route.png",
+      "title": "How to advertise on ROBLOX",
+      "channel": "DisturbedKittie",
+      "published": "20120603",
+      "source": "https://www.youtube.com/watch?v=E6jG3pmIeNw&t=43s",
+      "seconds": 43,
+      "viewer": "Signed-in OBC member. The owner opens an active place through My Places and takes its Advertise action.",
+      "notes": "Published June 3, 2012. The desktop date reads June 1 but Home already includes June 2 activity. Use early June as a same-generation donor. Bidding and cash-related instructions differ from the free Rewind workflow.",
+      "stream": {
+        "format": "137",
+        "width": 1440,
+        "height": 1080
+      },
+      "crop": [
+        274,
+        28,
+        588,
+        36
+      ],
+      "observed": "The destination is /My/NewUserAd.aspx?targetId=38052453&targettype=Asset.",
+      "sourceSha256": "c959579ac415cf36207b1fd68191c9ec0164fb282515d4161a09018e34314ed9",
+      "frameRgb24Sha256": "e184567b9fb71cd1b76e2d2fa0d8ae8bfae1b1db6e066d8228ca2b0ed2182cc1",
+      "sha256": "8c047ce0763eb0b05f33cb089a19b40803a06e23b045cfb95e319f32df29393e"
+    },
+    {
+      "file": "20120603-E6jG3pmIeNw-43s-instructions.png",
+      "title": "How to advertise on ROBLOX",
+      "channel": "DisturbedKittie",
+      "published": "20120603",
+      "source": "https://www.youtube.com/watch?v=E6jG3pmIeNw&t=43s",
+      "seconds": 43,
+      "viewer": "Signed-in OBC member. The owner opens an active place through My Places and takes its Advertise action.",
+      "notes": "Published June 3, 2012. The desktop date reads June 1 but Home already includes June 2 activity. Use early June as a same-generation donor. Bidding and cash-related instructions differ from the free Rewind workflow.",
+      "stream": {
+        "format": "137",
+        "width": 1440,
+        "height": 1080
+      },
+      "crop": [
+        70,
+        312,
+        1280,
+        676
+      ],
+      "observed": "The heading, three download links and numbered software instructions precede separate advice and tutorial paragraphs.",
+      "sourceSha256": "c959579ac415cf36207b1fd68191c9ec0164fb282515d4161a09018e34314ed9",
+      "frameRgb24Sha256": "e184567b9fb71cd1b76e2d2fa0d8ae8bfae1b1db6e066d8228ca2b0ed2182cc1",
+      "sha256": "300f1f87f2b617792c995f388eb665d0700331c4e5d2107bbd4eba3560f7fc0a"
+    },
+    {
+      "file": "20120603-E6jG3pmIeNw-84.5s-empty-form.png",
+      "title": "How to advertise on ROBLOX",
+      "channel": "DisturbedKittie",
+      "published": "20120603",
+      "source": "https://www.youtube.com/watch?v=E6jG3pmIeNw&t=84s",
+      "seconds": 84.5,
+      "viewer": "Signed-in OBC member. The owner opens an active place through My Places and takes its Advertise action.",
+      "notes": "Published June 3, 2012. The desktop date reads June 1 but Home already includes June 2 activity. Use early June as a same-generation donor. Bidding and cash-related instructions differ from the free Rewind workflow.",
+      "stream": {
+        "format": "137",
+        "width": 1440,
+        "height": 1080
+      },
+      "crop": [
+        68,
+        550,
+        1282,
+        348
+      ],
+      "observed": "Upload an Ad and Name Your Ad have aligned fields. The question icon follows the name label. Upload Ad is a green button. The full width through the bottom border shows no promotion on the right.",
+      "sourceSha256": "c959579ac415cf36207b1fd68191c9ec0164fb282515d4161a09018e34314ed9",
+      "frameRgb24Sha256": "1c9c455a8cebc79d15080d32d78b5816593cbca9adb799b34d7020203b9ecff7",
+      "sha256": "dcafcfc616cf8cff0ba4f0c2bc08834a47436d7739ac6c67076d5324033e9529"
+    },
+    {
+      "file": "20120603-E6jG3pmIeNw-114s-entered-name.png",
+      "title": "How to advertise on ROBLOX",
+      "channel": "DisturbedKittie",
+      "published": "20120603",
+      "source": "https://www.youtube.com/watch?v=E6jG3pmIeNw&t=114s",
+      "seconds": 114,
+      "viewer": "Signed-in OBC member. The owner opens an active place through My Places and takes its Advertise action.",
+      "notes": "Published June 3, 2012. The desktop date reads June 1 but Home already includes June 2 activity. Use early June as a same-generation donor. Bidding and cash-related instructions differ from the free Rewind workflow.",
+      "stream": {
+        "format": "137",
+        "width": 1440,
+        "height": 1080
+      },
+      "crop": [
+        68,
+        764,
+        1282,
+        134
+      ],
+      "observed": "The name has been filled in. The action and surrounding empty area remain unchanged.",
+      "sourceSha256": "c959579ac415cf36207b1fd68191c9ec0164fb282515d4161a09018e34314ed9",
+      "frameRgb24Sha256": "daca3ec8556010d07c3d2e3c83b3c7a2ac3002fbb00c4592385ac86e8a2358a4",
+      "sha256": "0bdcb9628f90eee7b135ad0e6d42807b9f1c29bed96f18a54f341893467300c5"
+    },
+    {
+      "file": "20120603-E6jG3pmIeNw-115.8s-active-button.png",
+      "title": "How to advertise on ROBLOX",
+      "channel": "DisturbedKittie",
+      "published": "20120603",
+      "source": "https://www.youtube.com/watch?v=E6jG3pmIeNw&t=115s",
+      "seconds": 115.8,
+      "viewer": "Signed-in OBC member. The owner opens an active place through My Places and takes its Advertise action.",
+      "notes": "Published June 3, 2012. The desktop date reads June 1 but Home already includes June 2 activity. Use early June as a same-generation donor. Bidding and cash-related instructions differ from the free Rewind workflow.",
+      "stream": {
+        "format": "137",
+        "width": 1440,
+        "height": 1080
+      },
+      "crop": [
+        72,
+        826,
+        184,
+        62
+      ],
+      "observed": "A dotted focus rectangle appears around the label during submission. The pointer is hidden in this recording.",
+      "sourceSha256": "c959579ac415cf36207b1fd68191c9ec0164fb282515d4161a09018e34314ed9",
+      "frameRgb24Sha256": "01f3ca56007fac62598f4ee9dbb38d64aa059b6890aaae8d250643ab77bad8ec",
+      "sha256": "478088f80ea56b4e29d65f6a93222b8e399662a14b602b266a14035b68f0b8c5"
+    },
+    {
+      "file": "20120603-E6jG3pmIeNw-120s-inventory-path.png",
+      "title": "How to advertise on ROBLOX",
+      "channel": "DisturbedKittie",
+      "published": "20120603",
+      "source": "https://www.youtube.com/watch?v=E6jG3pmIeNw&t=120s",
+      "seconds": 120,
+      "viewer": "Signed-in OBC member. The owner opens an active place through My Places and takes its Advertise action.",
+      "notes": "Published June 3, 2012. The desktop date reads June 1 but Home already includes June 2 activity. Use early June as a same-generation donor. Bidding and cash-related instructions differ from the free Rewind workflow.",
+      "stream": {
+        "format": "137",
+        "width": 1440,
+        "height": 1080
+      },
+      "crop": [
+        278,
+        28,
+        318,
+        36
+      ],
+      "observed": "Successful upload opens /My/AdInventory.aspx.",
+      "sourceSha256": "c959579ac415cf36207b1fd68191c9ec0164fb282515d4161a09018e34314ed9",
+      "frameRgb24Sha256": "5bacf2e310b2b0e2a02b68ae9e70593262c28158e02c68d088c12c44fffd0ae8",
+      "sha256": "09101c58a027b12eded4f985e6673de0cedfe5977a718d6dca8e42c3dc8499f5"
+    },
+    {
+      "file": "20120603-E6jG3pmIeNw-120s-new-ad.png",
+      "title": "How to advertise on ROBLOX",
+      "channel": "DisturbedKittie",
+      "published": "20120603",
+      "source": "https://www.youtube.com/watch?v=E6jG3pmIeNw&t=120s",
+      "seconds": 120,
+      "viewer": "Signed-in OBC member. The owner opens an active place through My Places and takes its Advertise action.",
+      "notes": "Published June 3, 2012. The desktop date reads June 1 but Home already includes June 2 activity. Use early June as a same-generation donor. Bidding and cash-related instructions differ from the free Rewind workflow.",
+      "stream": {
+        "format": "137",
+        "width": 1440,
+        "height": 1080
+      },
+      "crop": [
+        72,
+        384,
+        1276,
+        618
+      ],
+      "observed": "The new ad is first in My User Ads. The first and third names stay on one line. The second wraps after my and for. The historical bid row and Remove action are visible.",
+      "sourceSha256": "c959579ac415cf36207b1fd68191c9ec0164fb282515d4161a09018e34314ed9",
+      "frameRgb24Sha256": "5bacf2e310b2b0e2a02b68ae9e70593262c28158e02c68d088c12c44fffd0ae8",
+      "sha256": "897f12bd2bb93a69a6d380f12ead60e6b2b6c4359893b4ad95e0213544983d02"
+    },
+    {
+      "file": "20120626-xEE9fWFNwo4-329s-shirt-route.png",
+      "title": "How to Make a Shirt or Pants on Roblox",
+      "channel": "Chase Summers-Perry",
+      "published": "20120626",
+      "source": "https://www.youtube.com/watch?v=xEE9fWFNwo4&t=329s",
+      "seconds": 329,
+      "viewer": "Signed-in Builders Club member creating and viewing their own shirt. Matching name, BC ribbon and clothing type are visible.",
+      "notes": "Published June 26, 2012. The desktop clock and updated date agree. The same RBX2 frame remains visible through creation and the pending previews.",
+      "stream": {
+        "format": "136",
+        "width": 960,
+        "height": 720
+      },
+      "crop": [
+        104,
+        104,
+        280,
+        20
+      ],
+      "observed": "Shirt Builder uses /My/ContentBuilder.aspx?ContentType=11.",
+      "sourceSha256": "e670ecdfd07f472c31210c6644392a02ac73c28bd971a5c7b421859120ac56e1",
+      "frameRgb24Sha256": "799ca19999216d75f8e4c1e0449a580742295dbafc14e1f1ed9a770c85452b17",
+      "sha256": "dcc4599394de8aeea3a79755037f4b02f2f0bc6a579606dfd72036498d9fc7cd"
+    },
+    {
+      "file": "20120626-xEE9fWFNwo4-329s-shirt-builder.png",
+      "title": "How to Make a Shirt or Pants on Roblox",
+      "channel": "Chase Summers-Perry",
+      "published": "20120626",
+      "source": "https://www.youtube.com/watch?v=xEE9fWFNwo4&t=329s",
+      "seconds": 329,
+      "viewer": "Signed-in Builders Club member creating and viewing their own shirt. Matching name, BC ribbon and clothing type are visible.",
+      "notes": "Published June 26, 2012. The desktop clock and updated date agree. The same RBX2 frame remains visible through creation and the pending previews.",
+      "stream": {
+        "format": "136",
+        "width": 960,
+        "height": 720
+      },
+      "crop": [
+        154,
+        268,
+        644,
+        332
+      ],
+      "observed": "Shirt Builder has the template, seven numbered steps, upload heading, file control, Create Shirt and moderation notice.",
+      "sourceSha256": "e670ecdfd07f472c31210c6644392a02ac73c28bd971a5c7b421859120ac56e1",
+      "frameRgb24Sha256": "799ca19999216d75f8e4c1e0449a580742295dbafc14e1f1ed9a770c85452b17",
+      "sha256": "e3d31c986122b6e294f8038014ab21c2d3b5db3fc435077cfbab897beae406c0"
+    },
+    {
+      "file": "20120626-xEE9fWFNwo4-337.7s-create-shirt.png",
+      "title": "How to Make a Shirt or Pants on Roblox",
+      "channel": "Chase Summers-Perry",
+      "published": "20120626",
+      "source": "https://www.youtube.com/watch?v=xEE9fWFNwo4&t=337s",
+      "seconds": 337.7,
+      "viewer": "Signed-in Builders Club member creating and viewing their own shirt. Matching name, BC ribbon and clothing type are visible.",
+      "notes": "Published June 26, 2012. The desktop clock and updated date agree. The same RBX2 frame remains visible through creation and the pending previews.",
+      "stream": {
+        "format": "136",
+        "width": 960,
+        "height": 720
+      },
+      "crop": [
+        268,
+        544,
+        442,
+        56
+      ],
+      "observed": "The user selects Create Shirt.",
+      "sourceSha256": "e670ecdfd07f472c31210c6644392a02ac73c28bd971a5c7b421859120ac56e1",
+      "frameRgb24Sha256": "02cb54251f648a804b954700a300b3602c264707dc3b3830987dca927747a8e9",
+      "sha256": "388b4058316cdb15d3c1b5bbd97b88b5d772738219a4db4af80cf515f141fc33"
+    },
+    {
+      "file": "20120626-xEE9fWFNwo4-340.8s-wardrobe-route.png",
+      "title": "How to Make a Shirt or Pants on Roblox",
+      "channel": "Chase Summers-Perry",
+      "published": "20120626",
+      "source": "https://www.youtube.com/watch?v=xEE9fWFNwo4&t=340s",
+      "seconds": 340.8,
+      "viewer": "Signed-in Builders Club member creating and viewing their own shirt. Matching name, BC ribbon and clothing type are visible.",
+      "notes": "Published June 26, 2012. The desktop clock and updated date agree. The same RBX2 frame remains visible through creation and the pending previews.",
+      "stream": {
+        "format": "136",
+        "width": 960,
+        "height": 720
+      },
+      "crop": [
+        104,
+        104,
+        280,
+        20
+      ],
+      "observed": "After upload the URL is /My/Character.aspx?AttireTypeID=11.",
+      "sourceSha256": "e670ecdfd07f472c31210c6644392a02ac73c28bd971a5c7b421859120ac56e1",
+      "frameRgb24Sha256": "624b781e8b9ea0343ee3123e0733a61e255031b7c2a77e23c3f422d925f4e0cf",
+      "sha256": "99c5a363ce9efef520bcdf71800d3d5864097d96255d6779ddeba9b6fcdc48c4"
+    },
+    {
+      "file": "20120626-xEE9fWFNwo4-340.8s-wardrobe.png",
+      "title": "How to Make a Shirt or Pants on Roblox",
+      "channel": "Chase Summers-Perry",
+      "published": "20120626",
+      "source": "https://www.youtube.com/watch?v=xEE9fWFNwo4&t=340s",
+      "seconds": 340.8,
+      "viewer": "Signed-in Builders Club member creating and viewing their own shirt. Matching name, BC ribbon and clothing type are visible.",
+      "notes": "Published June 26, 2012. The desktop clock and updated date agree. The same RBX2 frame remains visible through creation and the pending previews.",
+      "stream": {
+        "format": "136",
+        "width": 960,
+        "height": 720
+      },
+      "crop": [
+        158,
+        284,
+        620,
+        316
+      ],
+      "observed": "The new shirt is first in My Wardrobe with a gray question mark and progress icon at the upper left. Wear stays usable at top right.",
+      "sourceSha256": "e670ecdfd07f472c31210c6644392a02ac73c28bd971a5c7b421859120ac56e1",
+      "frameRgb24Sha256": "624b781e8b9ea0343ee3123e0733a61e255031b7c2a77e23c3f422d925f4e0cf",
+      "sha256": "4a319ef1ecdd53853ec2ed3f3a0392938ac18355c8f1487cb5ff660f4d35ccc7"
+    },
+    {
+      "file": "20120626-xEE9fWFNwo4-343s-initial-item.png",
+      "title": "How to Make a Shirt or Pants on Roblox",
+      "channel": "Chase Summers-Perry",
+      "published": "20120626",
+      "source": "https://www.youtube.com/watch?v=xEE9fWFNwo4&t=343s",
+      "seconds": 343,
+      "viewer": "Signed-in Builders Club member creating and viewing their own shirt. Matching name, BC ribbon and clothing type are visible.",
+      "notes": "Published June 26, 2012. The desktop clock and updated date agree. The same RBX2 frame remains visible through creation and the pending previews.",
+      "stream": {
+        "format": "136",
+        "width": 960,
+        "height": 720
+      },
+      "crop": [
+        156,
+        260,
+        512,
+        340
+      ],
+      "observed": "The initial detail document displays the square question mark.",
+      "sourceSha256": "e670ecdfd07f472c31210c6644392a02ac73c28bd971a5c7b421859120ac56e1",
+      "frameRgb24Sha256": "94dfe0c8a1da7f83d427e03b8a9f83c9c203e660a7a74e214d9f4615f99deb8b",
+      "sha256": "0a5399efca91d239345ed1714b1008d53f58d578758416793dd43545cb0f18b0"
+    },
+    {
+      "file": "20120626-xEE9fWFNwo4-344s-pending-item.png",
+      "title": "How to Make a Shirt or Pants on Roblox",
+      "channel": "Chase Summers-Perry",
+      "published": "20120626",
+      "source": "https://www.youtube.com/watch?v=xEE9fWFNwo4&t=344s",
+      "seconds": 344,
+      "viewer": "Signed-in Builders Club member creating and viewing their own shirt. Matching name, BC ribbon and clothing type are visible.",
+      "notes": "Published June 26, 2012. The desktop clock and updated date agree. The same RBX2 frame remains visible through creation and the pending previews.",
+      "stream": {
+        "format": "136",
+        "width": 960,
+        "height": 720
+      },
+      "crop": [
+        156,
+        262,
+        512,
+        338
+      ],
+      "observed": "Once the page is active the progress icon appears at the upper left of the square. The BC ribbon and Configure this Shirt identify the owner. The footage ends before the final render is visible.",
+      "sourceSha256": "e670ecdfd07f472c31210c6644392a02ac73c28bd971a5c7b421859120ac56e1",
+      "frameRgb24Sha256": "705d057a48090e3d693bf87daa4fc6da07743c10fb9ee5a8c2bd70e24aa2ad0c",
+      "sha256": "9554c5d9a2df7a57b67d03876ba1152f9b9e3e45d6ddd50f5cfc9d7aed66274d"
+    },
+    {
+      "file": "20120824-5ww3ikE61Fw-11.7s-group-action.png",
+      "title": "ROBLOX - How to Upload, and share an Advertisement (ad)",
+      "channel": "Dailyvalue",
+      "published": "20120824",
+      "source": "https://www.youtube.com/watch?v=5ww3ikE61Fw&t=11s",
+      "seconds": 11.7,
+      "viewer": "Signed-in group member selecting Advertise Group. The viewer is not the displayed group owner. Exact membership tier is unverified.",
+      "notes": "Published August 24, 2012. This later donor corroborates the content and layout of the early June asset form for group advertising only. It does not establish the exact group changeover date or June group permissions.",
+      "stream": {
+        "format": "135",
+        "width": 824,
+        "height": 480
+      },
+      "crop": [
+        80,
+        126,
+        666,
+        238
+      ],
+      "observed": "The group controls have Advertise Group and the member has a role distinct from the listed owner.",
+      "sourceSha256": "fa205dfdb859647001c4dbcb40f7db0d4077fffa5b2a455619eae2bec37daf0f",
+      "frameRgb24Sha256": "d13ab8aa13d568b8cf8342e1a8941f8685fca856923ba1114d4fcaf77699517b",
+      "sha256": "14a2cc95bb0c576c49bef95efb4a89114fd7bcb30ee0f3ba2747b4a16262878b"
+    },
+    {
+      "file": "20120824-5ww3ikE61Fw-17.5s-group-form.png",
+      "title": "ROBLOX - How to Upload, and share an Advertisement (ad)",
+      "channel": "Dailyvalue",
+      "published": "20120824",
+      "source": "https://www.youtube.com/watch?v=5ww3ikE61Fw&t=17s",
+      "seconds": 17.5,
+      "viewer": "Signed-in group member selecting Advertise Group. The viewer is not the displayed group owner. Exact membership tier is unverified.",
+      "notes": "Published August 24, 2012. This later donor corroborates the content and layout of the early June asset form for group advertising only. It does not establish the exact group changeover date or June group permissions.",
+      "stream": {
+        "format": "135",
+        "width": 824,
+        "height": 480
+      },
+      "crop": [
+        78,
+        50,
+        692,
+        420
+      ],
+      "observed": "The group form also has two final paragraphs, aligned fields, the help icon, a green Upload Ad control and no extra ad promotion.",
+      "sourceSha256": "fa205dfdb859647001c4dbcb40f7db0d4077fffa5b2a455619eae2bec37daf0f",
+      "frameRgb24Sha256": "fe2931f74eb4e62485481665081bb88494ce5db44546a768637030f28b8cf829",
+      "sha256": "221e79716b6cfb240fa44872878e7e2970a914a9e954569e97d33dce201f94ff"
+    },
+    {
+      "file": "20120505-EM3BAeMZcLA-183s-decal-builder.png",
+      "title": "Roblox - How to Make a Decal (Tutorial)",
+      "channel": "Roblox Ralphieboy",
+      "published": "20120505",
+      "source": "https://www.youtube.com/watch?v=EM3BAeMZcLA&t=183s",
+      "seconds": 183,
+      "viewer": "Signed-in creator uploading a personal decal. Membership tier is unverified.",
+      "notes": "Published May 5, 2012. Earlier RBX2 donor. The native browse label is localized. The recording adds a congratulatory caption above the resulting profile.",
+      "stream": {
+        "format": "137",
+        "width": 1920,
+        "height": 1080
+      },
+      "crop": [
+        290,
+        356,
+        1320,
+        594
+      ],
+      "observed": "The four numbered steps, insertion guidance and Upload Texture controls appear on the Decal Builder.",
+      "sourceSha256": "e894e5e436aa725a7f5cc49971762fd4e6304ee3d2326128e7c4ece6ce1aa43e",
+      "frameRgb24Sha256": "e24fb4666967a27d7ae59950db980a000f7c6b241c059e9dbc315e6ea51d2ce3",
+      "sha256": "a3c733c5cd840fd72406426ce3c958f2069cc7f46143b39724c26a1fe037f95a"
+    },
+    {
+      "file": "20120505-EM3BAeMZcLA-210s-decal-result.png",
+      "title": "Roblox - How to Make a Decal (Tutorial)",
+      "channel": "Roblox Ralphieboy",
+      "published": "20120505",
+      "source": "https://www.youtube.com/watch?v=EM3BAeMZcLA&t=210s",
+      "seconds": 210,
+      "viewer": "Signed-in creator uploading a personal decal. Membership tier is unverified.",
+      "notes": "Published May 5, 2012. Earlier RBX2 donor. The native browse label is localized. The recording adds a congratulatory caption above the resulting profile.",
+      "stream": {
+        "format": "137",
+        "width": 1920,
+        "height": 1080
+      },
+      "crop": [
+        118,
+        28,
+        480,
+        38
+      ],
+      "observed": "After submission, the browser URL reads /User.aspx.",
+      "sourceSha256": "e894e5e436aa725a7f5cc49971762fd4e6304ee3d2326128e7c4ece6ce1aa43e",
+      "frameRgb24Sha256": "7995162cf31598c365b46949b3185f6745bb5fa25f2136e49ce8a1ed3fa713ab",
+      "sha256": "aca231189654e1cc09aa3b95a7e175bd1de68a31ced618ec841a114c8a767638"
+    },
+    {
+      "file": "20120420-px0nwSVROM0-53s-decal-form.png",
+      "title": "Roblox: How to Make A Decal/Picture (HD)",
+      "channel": "freexavier",
+      "published": "20120420",
+      "source": "https://www.youtube.com/watch?v=px0nwSVROM0&t=53s",
+      "seconds": 53,
+      "viewer": "Signed-in creator uploading a personal decal. Membership tier is unverified.",
+      "notes": "Published April 20, 2012. Earlier same-generation Firefox donor. Native browser controls have browser-specific positions.",
+      "stream": {
+        "format": "136",
+        "width": 1278,
+        "height": 720
+      },
+      "crop": [
+        168,
+        316,
+        928,
+        366
+      ],
+      "observed": "Decal Builder uses four steps, a file picker, Create Decal and moderation instructions.",
+      "sourceSha256": "5434fdb8a74932da05d5108efb18f9348f7a1a80ef9ecf7eb7b30e58014b0cf2",
+      "frameRgb24Sha256": "35c8d961fdc738af6bfa21dd61e3d826bed1554bc91d48fcded08ce356baf5d5",
+      "sha256": "402ab8c7978bea3ce02ff751d85524d4033b140202fe10b03a6f4e20dc54705d"
+    }
+  ],
+  "assets": [
+    {
+      "file": "2012-mid/recovered/media/images/btn_green_30h_t1.png",
+      "source": "https://web.archive.org/web/20120612002321id_/http://www.roblox.com/images/btn_green_30h_t1.png",
+      "capture": "20120612002321",
+      "sha256": "f89911af8bac609d29e68a214c004da6fe18f8bc9ebb6034cf750eb3e8b4b2c5",
+      "role": "Existing original used by the June user ad controls."
+    },
+    {
+      "file": "2012-mid/recovered/media/images/btn_green_30h_t2.png",
+      "source": "https://web.archive.org/web/20120611220828id_/http://www.roblox.com/images/btn_green_30h_t2.png",
+      "capture": "20120611220828",
+      "sha256": "ef6ce2bfd6104ac21fa3be4c083fbe5381686817aac13dccc7a380c2cc1355a5",
+      "role": "Existing original used by the June user ad controls."
+    },
+    {
+      "file": "2012-mid/recovered/media/images/buttons/questionmark-25x25.png",
+      "source": "https://web.archive.org/web/20120509195459id_/https://www.roblox.com/images/Buttons/questionmark-25x25.png",
+      "capture": "20120509195459",
+      "sha256": "9cb5ab68adb44a660e1a462a69fc7666e4e521b751026786685e088ce3b1a6b7",
+      "role": "Existing original used by the June user ad controls."
+    },
+    {
+      "file": "2012-mid/recovered/character/wardrobe-controls/ProgressIndicator.gif",
+      "source": "https://web.archive.org/web/20120711152827id_/http://www.roblox.com/Thumbs/ProgressIndicator.gif",
+      "capture": "20120711152827",
+      "sha256": "c705ff9f28b48bfa4c45e90db47e148a681b872d4c293b581ed1e477f9205d9d",
+      "role": "Existing pending thumbnail progress image. Its 12-frame GIF is byte-identical to the copy used for the site."
+    }
+  ]
+}

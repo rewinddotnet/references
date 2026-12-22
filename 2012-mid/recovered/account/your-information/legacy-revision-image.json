@@ -1,0 +1,98 @@
+{
+  "url": "https://rbxlegacy.wiki/api.php?action=query&format=json&prop=revisions%7Cimageinfo&rvprop=ids%7Ctimestamp&iiprop=timestamp%7Curl%7Csize%7Csha1&formatversion=2&revids=47267%7C45912%7C45102%7C46164",
+  "data": {
+    "batchcomplete": true,
+    "query": {
+      "pages": [
+        {
+          "pageid": 963,
+          "ns": 6,
+          "title": "File:Account verify thankyou.jpg",
+          "revisions": [
+            {
+              "revid": 45102,
+              "parentid": 14311,
+              "timestamp": "2009-12-18T21:39:45Z"
+            }
+          ],
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2022-12-25T03:47:08Z",
+              "size": 14198,
+              "width": 316,
+              "height": 142,
+              "url": "https://rbxlegacy.wiki/images/d/d6/Account_verify_thankyou.jpg",
+              "descriptionurl": "https://rbxlegacy.wiki/index.php/File:Account_verify_thankyou.jpg",
+              "descriptionshorturl": "https://rbxlegacy.wiki/index.php?curid=963",
+              "sha1": "06b878e65e0ac9c73890afc6b64360ad3c3c88f6"
+            }
+          ]
+        },
+        {
+          "pageid": 1619,
+          "ns": 6,
+          "title": "File:Image-Account email verify2.jpg",
+          "revisions": [
+            {
+              "revid": 45912,
+              "parentid": 15121,
+              "timestamp": "2010-06-15T01:02:46Z"
+            }
+          ],
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2022-12-25T03:47:18Z",
+              "size": 28363,
+              "width": 583,
+              "height": 315,
+              "url": "https://rbxlegacy.wiki/images/d/d2/Image-Account_email_verify2.jpg",
+              "descriptionurl": "https://rbxlegacy.wiki/index.php/File:Image-Account_email_verify2.jpg",
+              "descriptionshorturl": "https://rbxlegacy.wiki/index.php?curid=1619",
+              "sha1": "377aa1042646d35d44e9e2849cf4f8eee02cb70b"
+            }
+          ]
+        },
+        {
+          "pageid": 1817,
+          "ns": 6,
+          "title": "File:My account.jpg",
+          "revisions": [
+            {
+              "revid": 46164,
+              "parentid": 15373,
+              "timestamp": "2010-01-05T20:43:47Z"
+            }
+          ],
+          "imagerepository": ""
+        },
+        {
+          "pageid": 2633,
+          "ns": 6,
+          "title": "File:UserInfo.PNG",
+          "revisions": [
+            {
+              "revid": 47267,
+              "parentid": 16476,
+              "timestamp": "2012-04-28T12:27:54Z"
+            }
+          ],
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2022-12-26T02:54:21Z",
+              "size": 9210,
+              "width": 562,
+              "height": 169,
+              "url": "https://rbxlegacy.wiki/images/a/ad/UserInfo.PNG",
+              "descriptionurl": "https://rbxlegacy.wiki/index.php/File:UserInfo.PNG",
+              "descriptionshorturl": "https://rbxlegacy.wiki/index.php?curid=2633",
+              "sha1": "395b0e5da8d13fe72ad055620116d129983a4104"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

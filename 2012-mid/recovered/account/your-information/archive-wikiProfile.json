@@ -1,0 +1,17 @@
+{
+  "target": "https://web.archive.org/cdx/search/cdx?url=wiki.roblox.com%2Findex.php%2FMy_Account&from=20111101&to=20141231&output=json&collapse=digest&limit=110&fl=timestamp%2Cstatuscode%2Cdigest%2Cmimetype",
+  "rows": [
+    [
+      "timestamp",
+      "statuscode",
+      "digest",
+      "mimetype"
+    ],
+    [
+      "20120511233215",
+      "200",
+      "FU2XKFGZO55SO252FZEPO6SXAT2KTCHR",
+      "text/html"
+    ]
+  ]
+}

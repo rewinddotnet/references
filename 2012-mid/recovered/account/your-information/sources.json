@@ -1,0 +1,47 @@
+{
+  "note": "The April 28 file page and the same-day My Account edit identify the Your Information panel. The 2022 reimport on the legacy mirror matches the stored image byte for byte by SHA-1. The file age comes from the original Wiki revisions. The article does not establish every June layout or whether editing an email used a popup. The legacy mirror uses different revision IDs.",
+  "archive": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20120507-wikidump.7z",
+  "archiveSha256": "3b904d3a8117b1303cbc67df5ce8babb1598799595f262aad1d355cbd2364d71",
+  "archiveMember": "wikirobloxcom-20120507-history.xml",
+  "memberSha256": "10eb7b7a534533ee40cdf6324d08346a7ea85fb5e396cfa1ef68da55679957b1",
+  "extraction": "Original byte slices, zero-based offsets at the opening revision tag. The source history ends in a malformed page much later in the dump. Both recorded revisions are complete.",
+  "records": [
+    {
+      "file": "My_Account-57353.xml",
+      "sha256": "cb25ff619c95f9093993cf00e7780f4d52bdc364d7b7ef1a50dfacac8de633cd",
+      "title": "My Account",
+      "revision": 57353,
+      "date": "2012-04-28T12:32:30Z",
+      "offset": 46682055,
+      "length": 3916
+    },
+    {
+      "file": "UserInfo-57350.xml",
+      "sha256": "49d9ab9525457e9673cc9016b13284b7473aa04418b2aa96a4dfb86ec8fa8b3c",
+      "title": "File:UserInfo.PNG",
+      "revision": 57350,
+      "date": "2012-04-28T12:27:54Z",
+      "offset": 21435773,
+      "length": 243
+    }
+  ],
+  "metadata": [
+    {
+      "file": "legacy-revision-image.json",
+      "sha256": "3d26bb6940056df7078cf4b18a2ab9dfb9fd26e471b00220da6196f3de5d472c"
+    },
+    {
+      "file": "legacy-revision-account.json",
+      "sha256": "11e23fbfabbb14b4c091ef0e2b04a820cc12dafc5aeebcf01b8502045e9fe12e"
+    },
+    {
+      "file": "archive-wikiProfile.json",
+      "sha256": "b6754b8d704d2245b9bee07c451ac1a38f05c0366c58335c1c3fac894e0604c3"
+    }
+  ],
+  "image": {
+    "file": "../../../signed-in/account/classic_Account-Your-Information.png",
+    "sha1": "395b0e5da8d13fe72ad055620116d129983a4104",
+    "sha256": "5385627e64f2a758dcb538d75aca8098fbcc78cd772549395fbe7585852d821c"
+  }
+}

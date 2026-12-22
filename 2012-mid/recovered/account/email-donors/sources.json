@@ -1,0 +1,155 @@
+{
+  "provenance": "Public account tutorials from before and after June 2012. Dates are watch page publication times in Pacific time. The 2011 upload falls on Dec 2 in UTC. The older RBX2 recording shows a separate page and the late 2012 redesign uses a modal. Neither establishes the exact switch date, and neither is direct evidence for the optional post-signup prompt. FFmpeg decoded native PNG crops from top-left pixel coordinates. All account names, filled fields and messages containing personal data are excluded.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=R45d-_rMTlk",
+      "title": "How to Get Verified Sign Hat On Roblox!",
+      "published": "2011-12-01T19:42:14-08:00",
+      "durationSeconds": 340,
+      "width": 1280,
+      "height": 690,
+      "frames": [
+        {
+          "file": "2011-12-01-account-update-link-109.1s.png",
+          "seconds": 109.1,
+          "seek": "https://www.youtube.com/watch?v=R45d-_rMTlk&t=109s",
+          "crop": {
+            "x": 217,
+            "y": 131,
+            "width": 509,
+            "height": 146
+          },
+          "observation": "Account Settings has Update Email Address and Re-Send Email Verification stacked in the adult email section. The native tooltip says Update Your Email Address.",
+          "sha256": "4fea8ee0f211b0cfe2a80fa85fc0721f276905c0a093df068628e1f2bd4e0bc8"
+        },
+        {
+          "file": "2011-12-01-account-update-target-109.1s.png",
+          "seconds": 109.1,
+          "seek": "https://www.youtube.com/watch?v=R45d-_rMTlk&t=109s",
+          "crop": {
+            "x": 0,
+            "y": 633,
+            "width": 256,
+            "height": 19
+          },
+          "observation": "The browser status bar identifies www.roblox.com/My/Email.aspx.",
+          "sha256": "14bfbf4461c859e7730202be4609d889725b3b2ed250478dcfbe72c49d8e6fb7"
+        },
+        {
+          "file": "2011-12-01-email-url-120s.png",
+          "seconds": 120,
+          "seek": "https://www.youtube.com/watch?v=R45d-_rMTlk&t=120s",
+          "crop": {
+            "x": 154,
+            "y": 0,
+            "width": 246,
+            "height": 22
+          },
+          "observation": "After navigating away from Account the browser shows the My/Email.aspx address.",
+          "sha256": "cbc87bec4158b6a3b0d3912b176c149d316d1caaf6a9dddcf84ff0a0c0c6ed01"
+        },
+        {
+          "file": "2011-12-01-email-top-120s.png",
+          "seconds": 120,
+          "seek": "https://www.youtube.com/watch?v=R45d-_rMTlk&t=120s",
+          "crop": {
+            "x": 218,
+            "y": 162,
+            "width": 849,
+            "height": 94
+          },
+          "observation": "The full-width form sits under the main navigation and site announcement, without a personal submenu or a black heading. It begins with a red warning about account ownership.",
+          "sha256": "c870a0283ecf98b62dd82b8e975a1790d3da6846e7de9c26e23eb5f9d014050d"
+        },
+        {
+          "file": "2011-12-01-email-form-120s.png",
+          "seconds": 120,
+          "seek": "https://www.youtube.com/watch?v=R45d-_rMTlk&t=120s",
+          "crop": {
+            "x": 218,
+            "y": 254,
+            "width": 250,
+            "height": 110
+          },
+          "observation": "New Email Address and Verify Password precede Update and Cancel. The right edge of the crop stops before the inputs.",
+          "sha256": "b8dece5e79be78294bc5d25232a8f11ac7196621558697e4c0dc572105cc1e4b"
+        },
+        {
+          "file": "2011-12-01-email-update-hover-135s.png",
+          "seconds": 135,
+          "seek": "https://www.youtube.com/watch?v=R45d-_rMTlk&t=135s",
+          "crop": {
+            "x": 218,
+            "y": 319,
+            "width": 232,
+            "height": 46
+          },
+          "observation": "The Update button uses blue hover, with Cancel immediately beside it.",
+          "sha256": "0e5a7b77c40bcf2885be197f0fe3be811c8bfbf2f12243599e29401689a5fba5"
+        },
+        {
+          "file": "2011-12-01-email-return-138.5s.png",
+          "seconds": 138.5,
+          "seek": "https://www.youtube.com/watch?v=R45d-_rMTlk&t=138s",
+          "crop": {
+            "x": 159,
+            "y": 0,
+            "width": 168,
+            "height": 22
+          },
+          "observation": "The browser returns to My/Profile.aspx after Update. The screen recording does not establish the server response.",
+          "sha256": "c4425f2102044e008903de1265a524449517776654a75939b425715a93f617bf"
+        },
+        {
+          "file": "2011-12-01-email-account-return-138.5s.png",
+          "seconds": 138.5,
+          "seek": "https://www.youtube.com/watch?v=R45d-_rMTlk&t=138s",
+          "crop": {
+            "x": 216,
+            "y": 221,
+            "width": 325,
+            "height": 115
+          },
+          "observation": "The Account submenu and Account Settings header reappear. This older version starts with the theme selector.",
+          "sha256": "d3da4d530befff16f211ff05ec1caa0d7159df0f56d0947fd2810fadb2bb03d7"
+        }
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=GK68TKmBgl4",
+      "title": "ROBLOX - How to change you're email! (2012)",
+      "published": "2012-12-21T09:57:32-08:00",
+      "durationSeconds": 318,
+      "width": 960,
+      "height": 720,
+      "frames": [
+        {
+          "file": "2012-12-21-email-modal-92.7s.png",
+          "seconds": 92.7,
+          "seek": "https://www.youtube.com/watch?v=GK68TKmBgl4&t=92s",
+          "crop": {
+            "x": 320,
+            "y": 295,
+            "width": 311,
+            "height": 138
+          },
+          "observation": "In the redesigned account screen, the blank Change Email Address modal has a close button, Email Address, Verify Password, Update and Cancel.",
+          "sha256": "b72b9618a263b19d31b0eb96db1fdf4271f4de336693e2c8580d0db9b19319e0"
+        },
+        {
+          "file": "2012-12-21-email-confirmation-149s.png",
+          "seconds": 149,
+          "seek": "https://www.youtube.com/watch?v=GK68TKmBgl4&t=149s",
+          "crop": {
+            "x": 320,
+            "y": 297,
+            "width": 311,
+            "height": 123
+          },
+          "observation": "Email Address Changed confirmation with a message about verification and an OK button.",
+          "sha256": "951399ca408752f0856c5ac338f186455fb683d7ec687096b02a9f1b1e9a0130"
+        }
+      ]
+    }
+  ]
+}

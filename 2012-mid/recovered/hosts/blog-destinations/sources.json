@@ -1,0 +1,86 @@
+{
+  "scope": "Related views for the corporate Blogs and Parents pages. These four community screenshots show the blog destinations. The publication dates come from the visible articles. Their capture dates are unknown. The two 261px images linked from corp/blogs are absent from this evidence. None of these screenshots should replace them.",
+  "primaryReferences": [
+    "2012-mid/corp/blogs-20120203144605.source.html",
+    "2012-mid/corp/parents-20120109080016.source.html",
+    "2012-mid/blog/home-20120613230152.source.html",
+    "2012-mid/corp/roblox-press-images-video-20120611201025.source.html"
+  ],
+  "sourceIndex": {
+    "archive": "https://archive.org/download/wiki-roblox.fandom.com-20260509/roblox.fandom.com-20260509-dumpMeta/roblox.fandom.com-20260509-images.txt.zst",
+    "sha1": "2e88e6b785f211cfbaaab78c47ba0061634dd36c",
+    "sha256": "42360577657ff40ebc6e38fab42297975be11a08277edd31baf67c1e37460dd6",
+    "rows": 73807,
+    "excerpt": "selected-images.tsv",
+    "excerptSha256": "2cb72967e621cedac8f98bf208e521858d1085bdb52103777734d94866b4f3d5",
+    "columns": [
+      "filename",
+      "image URL",
+      "uploader",
+      "bytes",
+      "SHA-1",
+      "upload timestamp"
+    ],
+    "method": "Four individual rows copied from the May 2026 index. Original PNG bodies downloaded from the indexed image URLs with format=original. All image lengths and SHA-1 values match the index. No pixels were altered."
+  },
+  "images": [
+    {
+      "file": "Robloxcorpblog.png",
+      "source": "https://static.wikia.nocookie.net/roblox/images/5/56/Robloxcorpblog.png/revision/latest?cb=20210628001326&format=original",
+      "uploader": "Plexiglassroses",
+      "uploaded": "2021-06-28T00:13:26Z",
+      "articleDate": "2011-12-27",
+      "observation": "The company blog shows The Evolution of Voxels in Video Games. The red R, title and dark bar cover the width of the site.",
+      "width": 1903,
+      "height": 935,
+      "bytes": 129136,
+      "sha1": "421f1241f0d399f6fc233371f8a5a1d2f710b0b9",
+      "sha256": "3c067b2f6d043c697e25a212f6d879a91687cffb158bd519dd7348aa094fb808"
+    },
+    {
+      "file": "Robloxcommunityblog.png",
+      "source": "https://static.wikia.nocookie.net/roblox/images/2/23/Robloxcommunityblog.png/revision/latest?cb=20210628001529&format=original",
+      "uploader": "Plexiglassroses",
+      "uploaded": "2021-06-28T00:15:29Z",
+      "articleDate": "2012-01-06",
+      "observation": "The Community Blog shows the Mac Studio beta announcement. The illustrated banner spans the page. The title is on the left.",
+      "width": 1903,
+      "height": 938,
+      "bytes": 535746,
+      "sha1": "8e9853f233d0a527bb45823bf436e7add0be964a",
+      "sha256": "fb7899c43e2ae9155f9a58d2ea6c03833012f7e2536a422f2dab2a42c594000e"
+    },
+    {
+      "file": "Robloxblog2012.png",
+      "source": "https://static.wikia.nocookie.net/roblox/images/1/17/Robloxblog2012.png/revision/latest?cb=20210630000228&format=original",
+      "uploader": "Plexiglassroses",
+      "uploaded": "2021-06-30T00:02:28Z",
+      "articleDate": "2012-02-17",
+      "observation": "The conference ticket headline appears below stacked ROBLOX.com and Corporation headers.",
+      "width": 1903,
+      "height": 942,
+      "bytes": 321235,
+      "sha1": "695292195e0edf030d49d9d7d53c2eb59e25a946",
+      "sha256": "1cdb2dde199713238ac409a97c7636290c74a0d7f41f2dcf6bfd923b9e11dfe0"
+    },
+    {
+      "file": "Robloxblogapril2012.png",
+      "source": "https://static.wikia.nocookie.net/roblox/images/b/bd/Robloxblogapril2012.png/revision/latest?cb=20210630000907&format=original",
+      "uploader": "Plexiglassroses",
+      "uploaded": "2021-06-30T00:09:07Z",
+      "articleDate": "2012-04-21",
+      "observation": "The Weekly Roundup shows navigation next to the Corporation logo. The June 13 archived homepage HTML and styles are the primary source for June.",
+      "width": 1904,
+      "height": 931,
+      "bytes": 295549,
+      "sha1": "124548953878f550fdd499c1cb26c61697cbe183",
+      "sha256": "fc9db28daca4aff730d9ed5a2756f8ee685b3ed42e20bff9f82ee30052aa10a9"
+    }
+  ],
+  "styleEvidence": {
+    "file": "corp-twentyeleven.cdx.json",
+    "source": "https://web.archive.org/cdx/search/cdx?url=http%3A%2F%2Fcorp.roblox.com%2Fwp-content%2Fthemes%2Ftwentyeleven%2Fstyle.css&output=json&from=2011&to=2014&limit=60",
+    "sha256": "bb5dcf088b20520122b9afa0457ddabf67611f87f1825c4ce7e0e654417b3d3c",
+    "note": "The two early corporate pages both link to this stylesheet. The oldest indexed response in the period is dated October 22, 2012. Its CDX digest differs from the existing 2012-mid/blog/theme-twentyeleven/style.css Git blob. The original manifest for the latter lists the different robloxCorp2012 URL. The January and February utility menu layout remains unverified. This index records provenance only."
+  }
+}

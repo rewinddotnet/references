@@ -1,0 +1,154 @@
+{
+  "scope": "Catalog.aspx in June 2012. Earlier RBX2 footage supplements the preserved June 13 Featured, Free Models and June 14 Best Selling Models responses. Times are measured from video start. Crops retain original pixels and omit unrelated desktop areas. June price-field dimensions remain unverified.",
+  "frames": [
+    {
+      "file": "20111008-sale-currency-34.5s.png",
+      "source": "https://www.youtube.com/watch?v=dKGR99cXO74&t=34s",
+      "title": "How To Buy Clothes On Roblox",
+      "channel": "TheAthensEmpire",
+      "uploadDate": "20111008",
+      "seconds": 34.5,
+      "frameSize": [
+        1278,
+        720
+      ],
+      "crop": {
+        "left": 206,
+        "top": 83,
+        "width": 343,
+        "height": 554
+      },
+      "detail": "Signed-in For Sale sidebar on Hats. Currency below Categories with All selected, ROBUX, Tickets, Lowest and Highest price inputs, Apply and the start of the Legend. Earlier RBX2 donor.",
+      "sha256": "d75ae338e790703176fba971d20f2d08ef3d1ba3c931b42f619e80da6fa5f7f1"
+    },
+    {
+      "file": "20120105-featured-search-126s.png",
+      "source": "https://www.youtube.com/watch?v=dnbCWae9cao&t=126s",
+      "title": "How to buy stuff from the Catalog",
+      "channel": "ROBLOX05012000",
+      "uploadDate": "20120105",
+      "seconds": 126,
+      "frameSize": [
+        640,
+        480
+      ],
+      "crop": {
+        "left": 0,
+        "top": 53,
+        "width": 640,
+        "height": 350
+      },
+      "detail": "Signed-in user has entered hat in the Featured catalog. The current URL is Catalog.aspx.",
+      "sha256": "2f13da081af39d3ebaabfe9b5d52a0a2f1c6d48ceea4bdfa4aa5b890150a92b0"
+    },
+    {
+      "file": "20120105-featured-results-129s.png",
+      "source": "https://www.youtube.com/watch?v=dnbCWae9cao&t=129s",
+      "title": "How to buy stuff from the Catalog",
+      "channel": "ROBLOX05012000",
+      "uploadDate": "20120105",
+      "seconds": 129,
+      "frameSize": [
+        640,
+        480
+      ],
+      "crop": {
+        "left": 0,
+        "top": 53,
+        "width": 640,
+        "height": 350
+      },
+      "detail": "The search keeps Featured selected and uses m=Featured, c=8, t=AllTime, d=All and q=hat. Includes title and keyword heading.",
+      "sha256": "efc1a577656f9023021eea4b2d2946258f8b753b5c6649d0bbec0ef72337a818"
+    },
+    {
+      "file": "20120524-featured-member-9s.png",
+      "source": "https://www.youtube.com/watch?v=YAaRrfh45ss&t=9s",
+      "title": "Roblox Buying Glitched",
+      "channel": "xSwordsOfDeath",
+      "uploadDate": "20120524",
+      "seconds": 9,
+      "frameSize": [
+        1152,
+        720
+      ],
+      "crop": {
+        "left": 178,
+        "top": 84,
+        "width": 824,
+        "height": 631
+      },
+      "detail": "May RBX2 in Chrome on macOS. Member header, ad, Limited U and BC overlays and item hover.",
+      "sha256": "588b2c5c67b7586ef06b75c216fe946941b3b1cf69c47f7f5d938b0c287a13e4"
+    }
+  ],
+  "index": {
+    "source": "https://web.archive.org/cdx/search/cdx?url=www.roblox.com%2FCatalog.aspx*&from=201201&to=201208&output=json&filter=statuscode:200&collapse=digest&limit=3000",
+    "notes": "Selected Wayback CDX records verify recorded URLs only. Response bodies were unavailable. These entries do not establish the layout.",
+    "columns": [
+      "urlkey",
+      "timestamp",
+      "original",
+      "mimetype",
+      "statuscode",
+      "digest",
+      "length"
+    ],
+    "rows": [
+      [
+        "com,roblox)/catalog.aspx?c=0&d=all&m=forsale&mn=-9223372036854775808&mx=9223372036854775807&q=",
+        "20120427161841",
+        "http://www.roblox.com:80/Catalog.aspx?m=ForSale&c=0&d=All&q=&mn=-9223372036854775808&mx=9223372036854775807",
+        "text/html",
+        "200",
+        "EUAXYINJL37SZCWFVP5I36YC4UOLVLBG",
+        "15038"
+      ],
+      [
+        "com,roblox)/catalog.aspx?c=11&d=all&m=forsale&mn=-9223372036854775808&mx=9223372036854775807&q=&t=alltime",
+        "20120613225907",
+        "http://www.roblox.com:80/Catalog.aspx?m=ForSale&c=11&t=AllTime&d=All&q=&mn=-9223372036854775808&mx=9223372036854775807",
+        "text/html",
+        "200",
+        "T6TPTR5PL5F7SOQRYQIB4GRAG27OK33K",
+        "14553"
+      ],
+      [
+        "com,roblox)/catalog.aspx?c=32&d=all&m=forsale&mn=-9223372036854775808&mx=9223372036854775807&p=2&q=&t=alltime",
+        "20120614070409",
+        "http://www.roblox.com:80/Catalog.aspx?m=ForSale&c=32&t=AllTime&d=All&q=&p=2&mn=-9223372036854775808&mx=9223372036854775807",
+        "text/html",
+        "200",
+        "5RSZDGBMPCWJQROYCR2ONZYH7D67TAQG",
+        "14354"
+      ],
+      [
+        "com,roblox)/catalog.aspx?c=11&d=all&m=topfavorites&mn=-9223372036854775808&mx=9223372036854775807&q=zombie&t=alltime",
+        "20120614103944",
+        "http://www.roblox.com:80/Catalog.aspx?m=TopFavorites&c=11&t=AllTime&d=All&q=zombie&mn=-9223372036854775808&mx=9223372036854775807",
+        "text/html",
+        "200",
+        "3LMIHQLGGDQW43PGIN3TZOZHHVOOEANY",
+        "14993"
+      ],
+      [
+        "com,roblox)/catalog.aspx?c=11&d=robux&m=forsale&mn=-9223372036854775808&mx=9223372036854775807&q=&t=alltime",
+        "20120615142218",
+        "http://www.roblox.com:80/Catalog.aspx?m=ForSale&c=11&t=AllTime&d=Robux&q=&mn=-9223372036854775808&mx=9223372036854775807",
+        "text/html",
+        "200",
+        "USF3QVLMIH2GC2LU64RX7XMTQHZMLUMK",
+        "14067"
+      ],
+      [
+        "com,roblox)/catalog.aspx?c=17&d=tickets&m=forsale&mn=-9223372036854775808&mx=9223372036854775807&q=&t=alltime",
+        "20120618165128",
+        "http://www.roblox.com:80/Catalog.aspx?m=ForSale&c=17&t=AllTime&d=Tickets&q=&mn=-9223372036854775808&mx=9223372036854775807",
+        "text/html",
+        "200",
+        "C7LRB3WLCOYCKFLS4C35QGEDPYNBQ3EG",
+        "10692"
+      ]
+    ]
+  }
+}

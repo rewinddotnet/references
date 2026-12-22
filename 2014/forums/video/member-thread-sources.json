@@ -1,0 +1,24 @@
+{
+  "id": "5pMVCMBh83U",
+  "title": "How To make a New Forum On Roblox [New Thread]",
+  "channel": "C & T BMX Fails,Tricks, and Starters",
+  "published": "2014-08-18T09:55:33-07:00",
+  "url": "https://www.youtube.com/watch?v=5pMVCMBh83U",
+  "method": "Full frame extracted from the recording with ffmpeg at the indicated timestamp.",
+  "frames": [
+    {
+      "file": "20140818-thread-after-posting-49s.png",
+      "url": "https://www.youtube.com/watch?v=5pMVCMBh83U&t=49s",
+      "seconds": 49,
+      "sha256": "20b7779a3e48c77e2510b6beb26f25bda7bece2cf08cbd9f6688c7f72131c30b",
+      "observation": "Member thread with a numeric date, a text month for Joined and a Track Thread checkbox. Same forum layout as June with a later sidebar. The post controls may still be loading."
+    },
+    {
+      "file": "20140818-board-after-posting-54s.png",
+      "url": "https://www.youtube.com/watch?v=5pMVCMBh83U&t=54s",
+      "seconds": 54,
+      "sha256": "05d81d7852e763e8f968a92248c11de525c7185276fb7928d9b9d592c1c364a3",
+      "observation": "Board with the new post read. Ordinary threads show gray and green. Popular threads show gray and yellow. The surrounding late sidebar postdates June."
+    }
+  ]
+}

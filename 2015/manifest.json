@@ -20747,6 +20747,20 @@
       "method": "Location headers of archived 302 responses, read from web.archive.org.",
       "role": "14 redirects for missing posts and malformed forum IDs to MessageId=6, and 12 for unavailable forums to /Forum/Default.aspx, 2012 to 2015.",
       "sha256": "111099c1e2e87d4ad0ca8713d0d5d8fb98b3d57f8f0030b69b755a106c1d4adc"
+    },
+    {
+      "file": "studio/game-upload/game-upload-2015-02-28.html",
+      "originalFile": "20150228004247-Game_Upload_aspx.html",
+      "originalUrl": "http://www.roblox.com/Game/Upload.aspx",
+      "capture": "20150228004247",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2015-11/segments/1424936461612.31/warc/CC-MAIN-20150226074101-00124-ip-10-28-5-156.ec2.internal.warc.gz",
+      "warcOffset": 716824351,
+      "warcLength": 2180,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Signed out.",
+      "role": "The same dialog as May 1, 2015, with the HTML 4.0 doctype that lays it out in quirks mode.",
+      "sha256": "6b98cf7d21379fa22ba4a63b9ed16dd0c11bf1e55bb0012da86c4460f9d70100"
     }
   ],
   "notes": {

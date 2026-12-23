@@ -29412,6 +29412,20 @@
       "viewer": "Signed out.",
       "role": "A badge its creator discontinued: the notice replaces the place card.",
       "sha256": "6832b7ab88ebae2be9e5c4c9155eee59922dc8f805ece4d387a662a314ad18c1"
+    },
+    {
+      "file": "game-detail/may/place-friends-only-20130519.html",
+      "originalFile": "20130519191352-Aobocodos-Place-place_id=59029.html",
+      "originalUrl": "http://www.roblox.com/Aobocodos-Place-place?id=59029",
+      "capture": "20130519191352",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2013-20/segments/1368698017611/warc/CC-MAIN-20130516095337-00019-ip-10-60-113-184.ec2.internal.warc.gz",
+      "warcOffset": 679843040,
+      "warcLength": 18255,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Signed out.",
+      "role": "A friends-only place for a guest: no Play and no icon.",
+      "sha256": "a6e87b2b4d03b9e676388b03879cc19b1754727d9b765e112374e1f5b69d8ff6"
     }
   ],
   "notes": {

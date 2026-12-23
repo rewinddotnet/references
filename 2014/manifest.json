@@ -18428,6 +18428,200 @@
       "viewer": "Signed out.",
       "role": "Group search without results: no table header.",
       "sha256": "6d423119f3aaa3f5f4a1fffc89f993f50b1b069f32f29b87b2b12f5d14bf0c6b"
+    },
+    {
+      "file": "event/captures/bloxcon-2014-05-25.html",
+      "originalFile": "20140525230659.html",
+      "capture": "20140525230659",
+      "originalUrl": "http://www.roblox.com/event/bloxcon",
+      "archiveUrl": "https://web.archive.org/web/20140525230659id_/http://www.roblox.com/event/bloxcon",
+      "viewer": "Signed out.",
+      "role": "BLOXcon 2014 page before the event.",
+      "sha256": "7931295a2b6f3955458e457ececc6ff9b4316718853b1c0bf502ce0fbc4555c0"
+    },
+    {
+      "file": "event/captures/bloxcon-2014-06-06.html",
+      "originalFile": "20140606184734.html",
+      "capture": "20140606184734",
+      "originalUrl": "http://www.roblox.com/event/bloxcon",
+      "archiveUrl": "https://web.archive.org/web/20140606184734id_/http://www.roblox.com/event/bloxcon",
+      "viewer": "Signed out.",
+      "role": "BLOXcon 2014 page, June 6.",
+      "sha256": "61b36bf851dab88932dd6f62f9f5744eb07f4d93d10aa1067f2bd29fbf8018af"
+    },
+    {
+      "file": "event/captures/bloxcon-2014-06-13.html",
+      "originalFile": "20140613193011.html",
+      "capture": "20140613193011",
+      "originalUrl": "http://www.roblox.com/event/bloxcon",
+      "archiveUrl": "https://web.archive.org/web/20140613193011id_/http://www.roblox.com/event/bloxcon",
+      "viewer": "Signed out.",
+      "role": "BLOXcon 2014 page before the event, with the BLOXY vote.",
+      "sha256": "961751090ec19a4071454babc72d4dbd60dcff50ea3b187893396f83a5c42600"
+    },
+    {
+      "file": "event/captures/bloxcon-2014-06-20.html",
+      "originalFile": "20140620220945.html",
+      "capture": "20140620220945",
+      "originalUrl": "http://www.roblox.com/event/bloxcon",
+      "archiveUrl": "https://web.archive.org/web/20140620220945id_/http://www.roblox.com/event/bloxcon",
+      "viewer": "Signed out.",
+      "role": "BLOXcon 2014 page on the eve of the event, with the live stream.",
+      "sha256": "6e721edde7ebdb1a504d0b331b89c099b123d0156b6cb963f68c38462acca027"
+    },
+    {
+      "file": "event/captures/bloxcon-2014-06-27.html",
+      "originalFile": "20140627221002.html",
+      "capture": "20140627221002",
+      "originalUrl": "http://www.roblox.com/event/bloxcon",
+      "archiveUrl": "https://web.archive.org/web/20140627221002id_/http://www.roblox.com/event/bloxcon",
+      "viewer": "Signed out.",
+      "role": "BLOXcon 2014 page after the event.",
+      "sha256": "fab1e42d027a5186607e46260983b4306046398aeb7b0c46f27e10df0d750691"
+    },
+    {
+      "file": "event/styles/main-2014-06-09.css",
+      "originalFile": "main67.css",
+      "capture": "20140609190206",
+      "originalUrl": "https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___67b87d83dbbb8c15045b82cb59da6d20_m.css",
+      "archiveUrl": "https://web.archive.org/web/20140609190206id_/https://www.roblox.com/CSS/Base/CSS/FetchCSS?path=main___67b87d83dbbb8c15045b82cb59da6d20_m.css",
+      "role": "Main stylesheet linked by the June 13 BLOXcon capture.",
+      "sha256": "0e655964c15e8626da0ce3d347ab6feb74bf6f887ea54d16d5b30ef210c1012f"
+    },
+    {
+      "file": "event/styles/eb6f2658779d94a3229963d5a2500e71.css",
+      "originalFile": "live-eb6f2658779d94a3229963d5a2500e71.css",
+      "originalUrl": "https://css.rbxcdn.com/eb6f2658779d94a3229963d5a2500e71",
+      "method": "Content-addressed file, still served at this URL.",
+      "role": "Stylesheet linked by the BLOXcon captures of 05-30, 06-06, 06-13.",
+      "sha256": "b26ecfe282180d79c919a561920d20b72698dfbb31f25df8d93f335891f2ef77"
+    },
+    {
+      "file": "event/styles/d21704a01a481915c13a0b5567f04e34.css",
+      "originalFile": "live-d21704a01a481915c13a0b5567f04e34.css",
+      "originalUrl": "https://css.rbxcdn.com/d21704a01a481915c13a0b5567f04e34",
+      "method": "Content-addressed file, still served at this URL.",
+      "role": "Stylesheet linked by the BLOXcon captures of 05-25.",
+      "sha256": "ca9d09175e1c9f5a148d7193fdb21064292a1aafcbfab2534b02e7c2fba8557f"
+    },
+    {
+      "file": "event/styles/b592dd49b6017e49ca7bbde09abfa575.css",
+      "originalFile": "live-b592dd49b6017e49ca7bbde09abfa575.css",
+      "originalUrl": "https://css.rbxcdn.com/b592dd49b6017e49ca7bbde09abfa575",
+      "method": "Content-addressed file, still served at this URL.",
+      "role": "Stylesheet linked by the BLOXcon captures of 06-20, 06-21, 06-27.",
+      "sha256": "6e5aee6a2c9f75905440a52878068a6691506069322463d943679df7eac8d1c6"
+    },
+    {
+      "file": "event/media/12db58b0034d862ca05a1480ca5a42f7.jpg",
+      "originalFile": "12db58b0034d862ca05a1480ca5a42f7",
+      "originalUrl": "https://images.rbxcdn.com/12db58b0034d862ca05a1480ca5a42f7",
+      "method": "Content-addressed file, still served at this URL.",
+      "role": "Image used by the BLOXcon page.",
+      "sha256": "7b4a9281c92cb0d37ac27af885d4e82b0fa26093d643072758625247dd74ed7d"
+    },
+    {
+      "file": "event/media/1721d4d1d90f4165776f8898318db23a.png",
+      "originalFile": "1721d4d1d90f4165776f8898318db23a",
+      "originalUrl": "https://images.rbxcdn.com/1721d4d1d90f4165776f8898318db23a",
+      "method": "Content-addressed file, still served at this URL.",
+      "role": "Image used by the BLOXcon page.",
+      "sha256": "62da3174f26000e8e3a3a76f889f219f54f4abcd4f9767f67dd0afcd672c6e01"
+    },
+    {
+      "file": "event/media/2af4ebb41b979e2f240378fc2fa5a517.jpg",
+      "originalFile": "2af4ebb41b979e2f240378fc2fa5a517.jpg",
+      "originalUrl": "https://images.rbxcdn.com/2af4ebb41b979e2f240378fc2fa5a517.jpg",
+      "method": "Content-addressed file, still served at this URL.",
+      "role": "Image used by the BLOXcon page.",
+      "sha256": "ca8f92c01adf25500d36205b288e6b02a027ca5a1c7f152b5c8cba8cd2d29e17"
+    },
+    {
+      "file": "event/media/30080c560e5abef28e49e3a508ae00b0.png",
+      "originalFile": "30080c560e5abef28e49e3a508ae00b0",
+      "originalUrl": "https://images.rbxcdn.com/30080c560e5abef28e49e3a508ae00b0",
+      "method": "Content-addressed file, still served at this URL.",
+      "role": "Image used by the BLOXcon page.",
+      "sha256": "9f493500a341171856d1b84cd10365bddf8667191c9d6fd0f0625640d2d42ef0"
+    },
+    {
+      "file": "event/media/4a3740fc3ae13e506738745ff0648184.png",
+      "originalFile": "4a3740fc3ae13e506738745ff0648184",
+      "originalUrl": "https://images.rbxcdn.com/4a3740fc3ae13e506738745ff0648184",
+      "method": "Content-addressed file, still served at this URL.",
+      "role": "Image used by the BLOXcon page.",
+      "sha256": "9d077f8a94bb75845370b16085392812a6846b421413bc737873dda1f48408c8"
+    },
+    {
+      "file": "event/media/902418cdd45d3d443800c55cabbf21d3.jpg",
+      "originalFile": "902418cdd45d3d443800c55cabbf21d3.jpg",
+      "originalUrl": "https://images.rbxcdn.com/902418cdd45d3d443800c55cabbf21d3.jpg",
+      "method": "Content-addressed file, still served at this URL.",
+      "role": "Image used by the BLOXcon page.",
+      "sha256": "38bd9a31c6222774f5c3b9eeb627f9a7fa522e4b10cddf904d8d3629b2fda126"
+    },
+    {
+      "file": "event/media/beb00116e9265aef9de980b253763f1d.png",
+      "originalFile": "beb00116e9265aef9de980b253763f1d",
+      "originalUrl": "https://images.rbxcdn.com/beb00116e9265aef9de980b253763f1d",
+      "method": "Content-addressed file, still served at this URL.",
+      "role": "Image used by the BLOXcon page.",
+      "sha256": "91394f9be91e698a19fd6e5f691d00b0e8599216ff022281b896c774c4c56e64"
+    },
+    {
+      "file": "event/media/c9320ca95c1162d6d53c7eee0f6d766a.png",
+      "originalFile": "c9320ca95c1162d6d53c7eee0f6d766a",
+      "originalUrl": "https://images.rbxcdn.com/c9320ca95c1162d6d53c7eee0f6d766a",
+      "method": "Content-addressed file, still served at this URL.",
+      "role": "Image used by the BLOXcon page.",
+      "sha256": "d50cbb9eabec76ef4ce561692516104ab7fc68157500f1f9c14825eb0252fbcb"
+    },
+    {
+      "file": "event/media/e208d803544730688da1791aab218da9.jpg",
+      "originalFile": "e208d803544730688da1791aab218da9",
+      "originalUrl": "https://images.rbxcdn.com/e208d803544730688da1791aab218da9",
+      "method": "Content-addressed file, still served at this URL.",
+      "role": "Image used by the BLOXcon page.",
+      "sha256": "700bd9ca7ca71cb2623055b9913d234b0107f07f48fae5c22b0f112264a93c2b"
+    },
+    {
+      "file": "blog/captures/2014-05-one-week-left-for-bloxy-award-entries-and-hall-of-fame-voting.html",
+      "originalFile": "one-week.html",
+      "capture": "20151027062903",
+      "originalUrl": "http://blog.roblox.com:80/2014/05/one-week-left-for-bloxy-award-entries-and-hall-of-fame-voting/",
+      "archiveUrl": "https://web.archive.org/web/20151027062903id_/http://blog.roblox.com:80/2014/05/one-week-left-for-bloxy-award-entries-and-hall-of-fame-voting/",
+      "viewer": "Signed out.",
+      "role": "May 2014 blog post. The 2014 captures hold only a cookie wall, so this is a 2015 copy.",
+      "sha256": "44bad5cb8699c1e56b8608c534a7498652874b856231a7c94d960c41254ff7bc"
+    },
+    {
+      "file": "blog/captures/2014-05-virtual-bloxcon-is-coming-june-21st-and-youre-invited.html",
+      "originalFile": "virtual.html",
+      "capture": "20150621210435",
+      "originalUrl": "http://blog.roblox.com:80/2014/05/virtual-bloxcon-is-coming-june-21st-and-youre-invited/",
+      "archiveUrl": "https://web.archive.org/web/20150621210435id_/http://blog.roblox.com:80/2014/05/virtual-bloxcon-is-coming-june-21st-and-youre-invited/",
+      "viewer": "Signed out.",
+      "role": "May 2014 blog post. The 2014 captures hold only a cookie wall, so this is a 2015 copy.",
+      "sha256": "798158b8c185a31dd980c67f4b6eb21416c679034a507bd4e07d5e118cf05910"
+    },
+    {
+      "file": "blog/captures/2014-05-time-to-start-submitting-your-bloxy-entries.html",
+      "originalFile": "time.html",
+      "capture": "20150629145521",
+      "originalUrl": "http://blog.roblox.com:80/2014/05/time-to-start-submitting-your-bloxy-entries/",
+      "archiveUrl": "https://web.archive.org/web/20150629145521id_/http://blog.roblox.com:80/2014/05/time-to-start-submitting-your-bloxy-entries/",
+      "viewer": "Signed out.",
+      "role": "May 2014 blog post. The 2014 captures hold only a cookie wall, so this is a 2015 copy.",
+      "sha256": "238d447a723a1806fa07e3066b5eeb39a2679ccfa8d1a7f9231f37cada3817fb"
+    },
+    {
+      "file": "blog/media/d77d7f0d2bb8b4336be9.png",
+      "originalFile": "BLOXYs-2014.png",
+      "capture": "20140601",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2014/05/BLOXYs-2014.png",
+      "archiveUrl": "https://web.archive.org/web/20140601id_/http://blog.roblox.com/wp-content/uploads/2014/05/BLOXYs-2014.png",
+      "role": "Image in a May 2014 blog post.",
+      "sha256": "d77d7f0d2bb8b4336be9f86949a8f4cbe6f5762a84d7bdaf234f950a8e7f6582"
     }
   ],
   "notes": {

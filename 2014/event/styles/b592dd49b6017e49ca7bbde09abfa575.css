@@ -1,0 +1,322 @@
+#SponsoredPage .title, 
+#SponsoredPage .related-items-container, 
+.sponsored-ad-container, 
+#SponsoredPage .game-container .VisitButtonPlay a, 
+#SponsoredPage .game-container .roblox-place-image, 
+#SponsoredPage .game-container .title, 
+#Footer, 
+#testingSitePanelWrapper, .videoContainer,
+.forceSpace,
+.site-header,
+.sponsored-ad-container,
+.mySubmenuFixed.Redesign,
+.forceSpaceUnderSubmenu,
+.footer-container{
+	display: none;
+}
+
+html,body{
+	margin: 0;
+	padding: 0;
+	background-color: #000;
+}
+
+body{
+	background-image: url("https://s3.amazonaws.com/images.roblox.com/e208d803544730688da1791aab218da9");
+	background-size: auto;
+	background-repeat: repeat-x;
+	background-position: top center;
+	line-height: 1;
+}
+
+h1,h3,h4{
+	margin: 0;
+	padding: 0;
+	display: block;
+	font-weight: 600;
+}
+
+p{
+	margin: 0;
+	padding: 0;
+
+}
+
+a,img{
+	text-decoration: none;
+	border: none;
+}
+
+#Body,
+div#testingSitePanelWrapper, #BodyWrapper{
+	width: auto;
+	background-color: transparent;
+	padding: 0;
+}
+
+.sponsor-container{
+	width: 970px;
+	margin: 0 auto 10px;
+	font-family: 'Source Sans Pro';
+	font-size: 16px;
+	
+}
+
+.sponsor-header{
+	height: 60px;
+	background-color: #fff;
+}
+
+.sponsor-logo{
+
+}
+
+.sponsor-logo-link,
+.sponsor-header-link{
+	float: left;
+}
+
+.sponsor-social{
+	float: right;
+	margin: 20px 10px;
+}
+
+.sponsor-logo-link{
+	display: inline-block;
+	background-image:url("https://s3.amazonaws.com/images.roblox.com/4a3740fc3ae13e506738745ff0648184");
+	background-size: 352px 58px;
+	background-position: center;
+	width: 352px;
+	height: 58px;
+}
+
+.ie7 .sponsor-logo-link, 
+.ie8 .sponsor-logo-link {
+    background-image: none;
+}
+
+.sponsor-header-link{
+	color: #aaa;
+	font-size: 1em;
+	margin: 20px 10px 0;
+	display: inline-block;
+}
+
+.sponsor-header-link:link,
+.sponsor-header-link:hover,
+.sponsor-header-link:active{
+	color: #aaa;
+}
+.sponsor-title{
+	color: #fff;
+	height: 40px;
+	margin: 0 10px;
+}
+
+.sponsor-title h1{
+	font-size: 1.9em;
+	margin: 5px 0 8px;
+	color: #fff;
+}
+
+.sponsor-title h3{
+	margin: 5px 0 0 0;
+	font-size: 1.1em;
+	color: #fff;
+}
+
+.sponsor-title span{
+	font-size: 0.7em;
+}
+
+.sponsor-header img{
+	height: 58px;
+	margin: 2px 10px;
+}
+
+.sponsor-header-content{
+	width: 970px;
+	margin: 0 auto;
+}
+
+.sponsor-content{
+	padding: 30px 0;
+}
+
+.sponsor-section{
+	margin: 0 auto;
+	*zoom: 1; /*For IE 6/7 only*/
+}
+
+.sponsor-section:before,
+.sponsor-section:after {
+	content: " ";
+	display: table;
+}
+
+.sponsor-section:after {
+    clear: both;
+}
+
+.sponsor-main-stage,
+.sponsor-feature-stage{
+	height: 420px;
+	margin-bottom: 30px;
+	padding: 5px 0;
+}
+
+.sponsor-main-stage .sponsor-left-box,
+.sponsor-feature-stage .sponsor-left-box{
+	width: 330px;
+	margin-right: 20px;
+	background-color: #000;
+}
+
+.sponsor-main-stage .sponsor-right-box,
+.sponsor-feature-stage .sponsor-right-box{
+	background-color: #000;
+}
+
+
+.sponsor-game-stage{
+	
+}
+
+.sponsor-left-box{
+	width: 350px;
+	float: left;
+}
+
+.sponsor-text-box{
+	background-color: #fff;
+	padding: 10px;
+	height: 360px;
+	overflow-y: auto;
+}
+
+.sponsor-text-list{
+	list-style: none;
+	margin: 0;
+	padding: 15px 10px;
+}
+
+.sponsor-text-list li{
+	list-style: none;
+	margin: 0 0 30px 0;
+}
+
+.sponsor-text-list li span,
+.sponsor-text-list li a{
+	margin: 0 0 8px 0;
+	display: block;
+}
+
+.sponsor-feature-date{
+	font-weight: 800;
+	font-size: 1em;
+}
+
+.sponsor-main-logo{
+	background-image:url("https://s3.amazonaws.com/images.roblox.com/beb00116e9265aef9de980b253763f1d");
+	background-size: 310px 199px;
+	background-position: center;
+	width: 310px;
+	height: 199px;
+}
+
+.sponsor-text-box p{
+	font-size: 1em;
+	padding: 20px 10px;
+	color: #aaa;
+}
+
+.sponsor-feature-text{
+	color: #aaa;
+}
+
+.sponsor-feature-subject{
+	font-style: italic;
+}
+
+.sponsor-feature-link{
+	text-decoration: none;
+}
+
+.sponsor-right-box{
+	width: 620px;
+	float: left;
+}
+.sponsor-player{
+	margin: 5px 0 0 0;
+	min-height: 380px;
+}
+
+.sponsor-gameplay-box{
+	padding: 20px 25px;
+	background-color: #fff;
+}
+
+.sponsor-game-list,
+.sponsor-hackathon-box{
+	float: left;
+}
+
+.sponsor-game-list{
+	width: 640px;
+}
+
+.sponsor-game-item{
+	display: inline-block;
+	width: 200px;
+	margin: 0 10px 20px 0;
+	zoom: 1; 
+    *display: inline; // fixed for IE
+}
+
+.sponsor-game-item a{
+	display: inline-block;
+}
+
+.sponsor-game-item img{
+	border: none;
+}
+
+.sponsor-game-thumb{
+
+}
+
+.sponsor-game-item h4{
+	font-size: 0.7em;
+	margin: 2px 0;
+	display: block;
+	line-height: 1.2;
+	height: 12px;
+}
+
+.sponsor-game-item span{
+	color: #aaa;
+	font-size: 0.6em;
+	display: inline-block;
+}
+
+.sponsor-hackathon-box{
+	width: 270px;
+	padding: 0 5px;
+}
+
+.sponsor-hackathon-box p{
+	margin: 10px 0 0;
+	color: #aaa;
+}
+
+.sponsor-hackathon{
+	background-image:url("https://s3.amazonaws.com/images.roblox.com/1721d4d1d90f4165776f8898318db23a");
+	background-size: 270px 235px;
+	background-position: center;
+	width: 270px;
+	height: 235px;
+	display: inline-block;
+}
+
+
+

@@ -29426,6 +29426,80 @@
       "viewer": "Signed out.",
       "role": "A friends-only place for a guest: no Play and no icon.",
       "sha256": "a6e87b2b4d03b9e676388b03879cc19b1754727d9b765e112374e1f5b69d8ff6"
+    },
+    {
+      "file": "catalog/browse-filters/featured-gear-20130222.html",
+      "originalFile": "f20130222035014.html",
+      "capture": "20130222035014",
+      "originalUrl": "http://www.roblox.com:80/catalog/browse.aspx?Subcategory=5&CurrencyType=1&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&PageNumber=7&IncludeNotForSale=false&LegendExpanded=true&Category=0",
+      "archiveUrl": "https://web.archive.org/web/20130222035014id_/http://www.roblox.com:80/catalog/browse.aspx?Subcategory=5&CurrencyType=1&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&PageNumber=7&IncludeNotForSale=false&LegendExpanded=true&Category=0",
+      "viewer": "Signed out.",
+      "role": "Featured Type above Gear Attributes; Any Robux Prices alone, sending CurrencyType=3.",
+      "sha256": "0932f6ad9f445a6a7d97702f5f3b8234afaeac67332d4a481b7816d33bb52010"
+    },
+    {
+      "file": "catalog/browse-filters/featured-gear-20130408.html",
+      "originalFile": "f20130408235858.html",
+      "capture": "20130408235858",
+      "originalUrl": "http://www.roblox.com:80/catalog/browse.aspx?Subcategory=5&CurrencyType=1&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&PageNumber=10&IncludeNotForSale=false&LegendExpanded=true&Category=0",
+      "archiveUrl": "https://web.archive.org/web/20130408235858id_/http://www.roblox.com:80/catalog/browse.aspx?Subcategory=5&CurrencyType=1&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&PageNumber=10&IncludeNotForSale=false&LegendExpanded=true&Category=0",
+      "viewer": "Signed out.",
+      "role": "Featured Type above Gear Attributes; Any Robux Prices alone, sending CurrencyType=3.",
+      "sha256": "364b242f1fc97d9a48a68e8ddec92ddf511c785db115fdc8158f50a9077b9614"
+    },
+    {
+      "file": "catalog/browse-filters/gear-20130609.html",
+      "originalFile": "gear0.html",
+      "capture": "20130609061733",
+      "originalUrl": "http://www.roblox.com:80/catalog/browse.aspx?Keyword=&CurrencyType=0&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&IncludeNotForSale=false&LegendExpanded=true&Category=5",
+      "archiveUrl": "https://web.archive.org/web/20130609061733id_/http://www.roblox.com:80/catalog/browse.aspx?Keyword=&CurrencyType=0&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&IncludeNotForSale=false&LegendExpanded=true&Category=5",
+      "viewer": "Signed out.",
+      "role": "Gear at CurrencyType=0 with Any Robux Prices selected and an empty Keyword without a Category list.",
+      "sha256": "baa9ac8e24e60e02f707540b866ec0391db8aa33b90b5accc06ffb8478485d98"
+    },
+    {
+      "file": "forums/search-author-20130512.html",
+      "originalFile": "f130512.html",
+      "capture": "20130512134911",
+      "originalUrl": "http://www.roblox.com/Forum/Search/default.aspx?SearchFor=1&SearchText=thecj9999",
+      "archiveUrl": "https://web.archive.org/web/20130512134911id_/http://www.roblox.com/Forum/Search/default.aspx?SearchFor=1&SearchText=thecj9999",
+      "viewer": "Signed out.",
+      "role": "Forum search by author.",
+      "sha256": "21f72ad2dff011426bcf09df7059daf1b082cf572455b8b9b2bcf14560e09002"
+    },
+    {
+      "file": "forums/search-forum-20130729.html",
+      "originalFile": "f20130729053157.html",
+      "capture": "20130729053157",
+      "originalUrl": "http://www.roblox.com/Forum/Search/default.aspx?searchText=buncake&forum=13",
+      "archiveUrl": "https://web.archive.org/web/20130729053157id_/http://www.roblox.com/Forum/Search/default.aspx?searchText=buncake&forum=13",
+      "viewer": "Signed out.",
+      "role": "Forum search within one forum.",
+      "sha256": "99c5d53c49631fc007e806f9b2791c737714bdc175a7faf43e874ef1c10e4ba9"
+    },
+    {
+      "file": "catalog/lists-empty-20130523.html",
+      "originalFile": "ls12-20130523221710.html",
+      "capture": "20130523221710",
+      "originalUrl": "http://www.roblox.com/Catalog/Lists.aspx?m=RecentlyUpdated&c=0&q=",
+      "archiveUrl": "https://web.archive.org/web/20130523221710id_/http://www.roblox.com/Catalog/Lists.aspx?m=RecentlyUpdated&c=0&q=",
+      "viewer": "Signed out.",
+      "role": "Catalog/Lists.aspx without items.",
+      "sha256": "b58330121984028411144884d81375b4e4ab3fa19e7f5ebaf790219cd53d0bb2"
+    },
+    {
+      "file": "groups/search-results-20130521.html",
+      "originalFile": "20130521005709-Groups_search_aspx_val=smarties.html",
+      "originalUrl": "http://www.roblox.com/Groups/search.aspx?val=smarties",
+      "capture": "20130521005709",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2013-20/segments/1368699632815/warc/CC-MAIN-20130516102032-00076-ip-10-60-113-184.ec2.internal.warc.gz",
+      "warcOffset": 682783399,
+      "warcLength": 13393,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Signed out.",
+      "role": "Group search results with a blank search box.",
+      "sha256": "f88d1cb3922da359530cfd53c8b8a7baebad15d815c5f1cb77604da717f4ab54"
     }
   ],
   "notes": {

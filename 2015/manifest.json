@@ -20789,6 +20789,110 @@
       "viewer": "Signed out.",
       "role": "The same page while closed to visitors: the banner has no Play.",
       "sha256": "d2afe90248ab48cbfdff0a34bd81cd06a86064485262fdccaed7c79bb033d961"
+    },
+    {
+      "file": "catalog/browse-filters/gear-20141103.html",
+      "originalFile": "gear.html",
+      "capture": "20141103090945",
+      "originalUrl": "http://www.roblox.com:80/catalog/browse.aspx?CatalogContext=1&SortType=4&SortAggregation=3&SortCurrency=0&LegendExpanded=true&Category=5",
+      "archiveUrl": "https://web.archive.org/web/20141103090945id_/http://www.roblox.com:80/catalog/browse.aspx?CatalogContext=1&SortType=4&SortAggregation=3&SortCurrency=0&LegendExpanded=true&Category=5",
+      "viewer": "Signed out.",
+      "role": "Gear: Any Robux Prices alone.",
+      "sha256": "7e9aa6c89c23facbc4e02084b04306e0b11408cdd3061a008ebb5af5f4cf18fb"
+    },
+    {
+      "file": "catalog/browse-filters/featured-gear-20141107.html",
+      "originalFile": "feat5.html",
+      "capture": "20141107000224",
+      "originalUrl": "http://www.roblox.com:80/catalog/browse.aspx?CatalogContext=1&Subcategory=5&CurrencyType=1&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&PageNumber=2&IncludeNotForSale=false&LegendExpanded=true&Category=0",
+      "archiveUrl": "https://web.archive.org/web/20141107000224id_/http://www.roblox.com:80/catalog/browse.aspx?CatalogContext=1&Subcategory=5&CurrencyType=1&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&PageNumber=2&IncludeNotForSale=false&LegendExpanded=true&Category=0",
+      "viewer": "Signed out.",
+      "role": "Featured Gear, with Featured left selected in the search box.",
+      "sha256": "f4cae305c3a9832f353c6a83e20392e8abd1fd0eb71621b16dcb32aedb149ce8"
+    },
+    {
+      "file": "catalog/browse-filters/collectible-gear-20141114.html",
+      "originalFile": "coll5.html",
+      "capture": "20141114022134",
+      "originalUrl": "http://www.roblox.com:80/catalog/browse.aspx?CatalogContext=1&Subcategory=5&CurrencyType=1&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&PageNumber=4&LegendExpanded=true&Category=2",
+      "archiveUrl": "https://web.archive.org/web/20141114022134id_/http://www.roblox.com:80/catalog/browse.aspx?CatalogContext=1&Subcategory=5&CurrencyType=1&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&PageNumber=4&LegendExpanded=true&Category=2",
+      "viewer": "Signed out.",
+      "role": "Collectible Gear: no Show unavailable items.",
+      "sha256": "7c236e684644036480d1249d4f7689502578d262c846e0540a96f34defb5e3f6"
+    },
+    {
+      "file": "catalog/browse-filters/all-free-20141101.html",
+      "originalFile": "all5.html",
+      "capture": "20141101025812",
+      "originalUrl": "http://www.roblox.com:80/catalog/browse.aspx?CatalogContext=1&Subcategory=1&CurrencyType=5&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&PageNumber=3&LegendExpanded=true&Category=1",
+      "archiveUrl": "https://web.archive.org/web/20141101025812id_/http://www.roblox.com:80/catalog/browse.aspx?CatalogContext=1&Subcategory=1&CurrencyType=5&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&PageNumber=3&LegendExpanded=true&Category=1",
+      "viewer": "Signed out.",
+      "role": "Free: no price sort and no Show unavailable items.",
+      "sha256": "80704a70cbfe2d39a828ba21bc47e3c10b6ec7753ddc6b9e2591383f4e8b86ef"
+    },
+    {
+      "file": "catalog/browse-filters/hats-search-empty-20141101.html",
+      "originalFile": "clo9kw.html",
+      "capture": "20141101014226",
+      "originalUrl": "http://www.roblox.com:80/catalog/browse.aspx?CatalogContext=1&Subcategory=9&Keyword=beast+mode&LegendExpanded=true&Category=3",
+      "archiveUrl": "https://web.archive.org/web/20141101014226id_/http://www.roblox.com:80/catalog/browse.aspx?CatalogContext=1&Subcategory=9&Keyword=beast+mode&LegendExpanded=true&Category=3",
+      "viewer": "Signed out.",
+      "role": "A Hats search without results: no Creators.",
+      "sha256": "8620ec38235883dc4ccf9e74cfe961d7cf827cb794fc959cc71c3c8e9da80952"
+    },
+    {
+      "file": "catalog/browse-filters/group-creator-20141110.html",
+      "originalFile": "allcid.html",
+      "capture": "20141110185643",
+      "originalUrl": "http://www.roblox.com:80/catalog/browse.aspx?CatalogContext=1&Subcategory=1&CreatorID=41724890&CurrencyType=0&pxMin=0&pxMax=0&SortType=3&SortAggregation=3&SortCurrency=0&PageNumber=3&IncludeNotForSale=false&LegendExpanded=false&Category=1",
+      "archiveUrl": "https://web.archive.org/web/20141110185643id_/http://www.roblox.com:80/catalog/browse.aspx?CatalogContext=1&Subcategory=1&CreatorID=41724890&CurrencyType=0&pxMin=0&pxMax=0&SortType=3&SortAggregation=3&SortCurrency=0&PageNumber=3&IncludeNotForSale=false&LegendExpanded=false&Category=1",
+      "viewer": "Signed out.",
+      "role": "A group chosen by ID, listed after ROBLOX and named \"Group:\" in the breadcrumb.",
+      "sha256": "0975eac4ec4d499ea72963dea044f19b10f71aaceb9c567b81d66653b079317c"
+    },
+    {
+      "file": "catalog/browse-filters/creator-unavailable-20150208.html",
+      "originalFile": "allcn.html",
+      "capture": "20150208061500",
+      "originalUrl": "http://www.roblox.com/catalog/browse.aspx?Subcategory=1&CreatorName=IceSlipper&CurrencyType=0&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&IncludeNotForSale=false&LegendExpanded=true&Category=1",
+      "archiveUrl": "https://web.archive.org/web/20150208061500id_/http://www.roblox.com/catalog/browse.aspx?Subcategory=1&CreatorName=IceSlipper&CurrencyType=0&pxMin=0&pxMax=0&SortType=0&SortAggregation=3&SortCurrency=0&IncludeNotForSale=false&LegendExpanded=true&Category=1",
+      "viewer": "Signed out.",
+      "role": "A player chosen by name, listed after ROBLOX, whose items are all unavailable.",
+      "sha256": "d0feefa89a25c84259651815c9ad377263464874e30e314c4d41c43dedeeb151"
+    },
+    {
+      "file": "groups/search-results-20150125.html",
+      "originalFile": "20150125121512-Groups_search_aspx_val=S_W_A_T.html",
+      "originalUrl": "http://www.roblox.com/Groups/search.aspx?val=S.W.A.T",
+      "capture": "20150125121512",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2015-06/segments/1422115899686.93/warc/CC-MAIN-20150124161139-00198-ip-10-180-212-252.ec2.internal.warc.gz",
+      "warcOffset": 1036499782,
+      "warcLength": 14817,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Signed out.",
+      "role": "Twenty groups a page; the box keeps the search.",
+      "sha256": "d7b769ca076584b838adba468f07c5b0f0fd09253aa9b71d9ad73a3b51ea0fe5"
+    },
+    {
+      "file": "forums/search-forum-20150118.html",
+      "originalFile": "f20150118173945.html",
+      "capture": "20150118173945",
+      "originalUrl": "http://www.roblox.com:80/Forum/Search/default.aspx?searchText=REMOVED&forum=REMOVED",
+      "archiveUrl": "https://web.archive.org/web/20150118173945id_/http://www.roblox.com:80/Forum/Search/default.aspx?searchText=REMOVED&forum=REMOVED",
+      "viewer": "Signed out.",
+      "role": "Forum search within one forum.",
+      "sha256": "a941c524f17236112c9797010719530406fe71fd2c1ca2f4396ee02ff1bc7573"
+    },
+    {
+      "file": "forums/search-author-20150417.html",
+      "originalFile": "f150417.html",
+      "capture": "20150417191131",
+      "originalUrl": "http://www.roblox.com:80/Forum/Search/default.aspx?SearchFor=1&SearchText=Retrolex",
+      "archiveUrl": "https://web.archive.org/web/20150417191131id_/http://www.roblox.com:80/Forum/Search/default.aspx?SearchFor=1&SearchText=Retrolex",
+      "viewer": "Signed out.",
+      "role": "Forum search by author.",
+      "sha256": "8d340d099c906c211baafdc3282c90a37ceea8484e7246582daf6b5ee9565f3e"
     }
   ],
   "notes": {

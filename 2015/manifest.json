@@ -20616,6 +20616,34 @@
           "digest": "IPMCJQSUM5J3LFDYXCJQFYTVXPZCVDMU"
         }
       ]
+    },
+    {
+      "file": "catalog-item/december/model-building-tools-20141218.html",
+      "originalFile": "20141218004433-New-ROBLOX-Building-Tools-New-Wiring-Tool-Added-item_id=60771067.html",
+      "originalUrl": "http://www.roblox.com/New-ROBLOX-Building-Tools-New-Wiring-Tool-Added-item?id=60771067",
+      "capture": "20141218004433",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2014-52/segments/1418802765093.40/warc/CC-MAIN-20141217075245-00083-ip-10-231-17-201.ec2.internal.warc.gz",
+      "warcOffset": 1015260555,
+      "warcLength": 24218,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Guest.",
+      "role": "Free model: Price: FREE, Take One, (N Taken) and the thumbs panel without vote buttons for a guest.",
+      "sha256": "137dd34a8a94a75bf8dd26a20ec09b412e139608eeaabed203d6fb82bdb5916d"
+    },
+    {
+      "file": "catalog-item/december/shirt-navy-tank-top-20141223.html",
+      "originalFile": "20141223034130-Navy-Tank-Top-item_id=77132563.html",
+      "originalUrl": "http://www.roblox.com/Navy-Tank-Top-item?id=77132563",
+      "capture": "20141223034130",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2014-52/segments/1418802778068.138/warc/CC-MAIN-20141217075258-00096-ip-10-231-17-201.ec2.internal.warc.gz",
+      "warcOffset": 763117916,
+      "warcLength": 23234,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Guest.",
+      "role": "R$ and Tx prices with the empty RobuxAndTicketsPurchasePanel divider, which the page CSS draws as img-or_divider.png.",
+      "sha256": "5fd529ec479bd0fea99f3409a2ff1891d9764aa12d1a42097ba07ab0bd21106e"
     }
   ],
   "notes": {

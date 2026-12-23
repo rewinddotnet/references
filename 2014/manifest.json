@@ -18012,6 +18012,138 @@
       "role": "The June 27 Landing/Circa2012 and Signup bundle recurs before the mid-July homepage change.",
       "limits": "The status field on a revisit is blank. The same response digest or close capture time alone does not prove the redirect Location, visitor policy or request initiator.",
       "sha256": "3d39d64ab0d2f92dad51980aae41e0e5c21dbc80f6121a359049ed6a6ffe3807"
+    },
+    {
+      "file": "forums/editor-july/new-post-100s.png",
+      "originalFile": "9pC7X0L8-hQ-100s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=9pC7X0L8-hQ",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=9pC7X0L8-hQ&t=100s",
+      "title": "[ROBLOX:] Posting a Forum Thread (2014)",
+      "channel": "soap girl lisha",
+      "published": "2014-07-01",
+      "dateBasis": "YouTube upload date.",
+      "frameSeconds": 100,
+      "frameSize": [
+        1280,
+        680
+      ],
+      "sourceSha256": "a775379bc1b17a09068dc76ee8801d70dc63fdef674c7791486af2660c8c2381",
+      "viewer": "Signed-in desktop.",
+      "role": "New Post form: field sizes, no-replies checkbox left of Cancel, Preview and Post.",
+      "limits": "A browser extension recolours the page. Use it for layout, not colour.",
+      "sha256": "54d0321a8d5a21a91d980ea63e1c65bd5a6009ddc79cfd5041dd3b89b6fc36d0"
+    },
+    {
+      "file": "user-ads/manage-video/ads-list-535s.png",
+      "originalFile": "k4AIOd2yajk-535s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=k4AIOd2yajk",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=k4AIOd2yajk&t=535s",
+      "title": "roblox how to advertise your place",
+      "channel": "Noter Mute",
+      "published": "2014-02-04",
+      "dateBasis": "YouTube upload date.",
+      "frameSeconds": 535,
+      "frameSize": [
+        1104,
+        720
+      ],
+      "sourceSha256": "cf4be9009f26f28bc2348a55e40e16f9fcf711aedc254ce8b35b4e091f3c2269",
+      "viewer": "Signed in as the ads' owner.",
+      "role": "Ads in My Creations: one row per ad with thumbnail, name, destination, statistics, status and gear.",
+      "limits": "February 4 is before the April to June window, in the same page generation. Rewind has no bids.",
+      "sha256": "6c1a65558a21bebb608712a6bde7880b87154239fb1ecd893decc59df2be77fb"
+    },
+    {
+      "file": "user-ads/manage-video/ads-menu-540s.png",
+      "originalFile": "k4AIOd2yajk-540s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=k4AIOd2yajk",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=k4AIOd2yajk&t=540s",
+      "title": "roblox how to advertise your place",
+      "channel": "Noter Mute",
+      "published": "2014-02-04",
+      "dateBasis": "YouTube upload date.",
+      "frameSeconds": 540,
+      "frameSize": [
+        1104,
+        720
+      ],
+      "sourceSha256": "cf4be9009f26f28bc2348a55e40e16f9fcf711aedc254ce8b35b4e091f3c2269",
+      "viewer": "Signed in as the ads' owner.",
+      "role": "The gear menu open: Run Ad and Remove Ad.",
+      "limits": "February 4 is before the April to June window, in the same page generation. Rewind has no bids.",
+      "sha256": "ab794a972f3de990ac6b399fdb00f56161e539034eff7755324038faf62153a3"
+    },
+    {
+      "file": "user-ads/manage-video/ads-creative-708s.png",
+      "originalFile": "lVapPlVRv1M-708s.png",
+      "originalUrl": "https://www.youtube.com/watch?v=lVapPlVRv1M",
+      "videoSeekUrl": "https://www.youtube.com/watch?v=lVapPlVRv1M&t=708s",
+      "title": "How To Start A Successful Group On Roblox!",
+      "channel": "AndyGee1111",
+      "published": "2014-11-28",
+      "dateBasis": "YouTube upload date.",
+      "frameSeconds": 708,
+      "frameSize": [
+        640,
+        480
+      ],
+      "sourceSha256": "7dc1f2536245da19d2722fd9608ee597fc039baa12b85b5c86b4e39c8fec23f3",
+      "viewer": "Signed in as the ads' owner.",
+      "role": "An ad's full-size creative open over My Creations after its thumbnail was clicked.",
+      "limits": "November 28 is after the April to June window.",
+      "sha256": "511d45438d1b605522c74b5e38e1cedcc99cc32001fbfad50043e01975d91e17"
+    },
+    {
+      "file": "sets/places-search-20140620.fragment.html",
+      "originalFile": "m=TopFavorites&c=9&t=AllTime&d=All&q=windows+98.htm",
+      "originalUrl": "http://www.roblox.com/Catalog/Lists.aspx?m=TopFavorites&c=9&t=AllTime&d=All&q=windows+98",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2014%20cache/june/m%3DTopFavorites%26c%3D9%26t%3DAllTime%26d%3DAll%26q%3Dwindows%2B98.htm",
+      "sourceSha256": "29e67a2892021ef6f31384ff6b7d3cf3b76b6011aa55f20fa30702f16157632a",
+      "capture": "20140620",
+      "dateBasis": "The same browser cache holds requests stamped June 20, 2014.",
+      "viewer": "Signed in. The page header, which names the member, is not preserved.",
+      "role": "Results of a search from the Games page: title \"Virtual Good Place Items\", the Time filter, \"Favorite Places, All Time (Keyword: windows 98 )\" and places with Updated, Creator and Favorited.",
+      "method": "Bytes of #CatalogContainer up to its closing clear, with its inline scripts removed because one names the member.",
+      "sha256": "9e17d910c6b8aaf76cd5accd09a6c41ef783de10b420bc94be3d60dc603d181e"
+    },
+    {
+      "file": "sets/places-20140218.html",
+      "originalFile": "lists-20140218004750.html",
+      "capture": "20140218004750",
+      "originalUrl": "http://www.roblox.com:80/Catalog/Lists.aspx",
+      "archiveUrl": "https://web.archive.org/web/20140218004750id_/http://www.roblox.com:80/Catalog/Lists.aspx",
+      "viewer": "Signed out (Wayback crawler).",
+      "role": "The same place list without a keyword: \"Favorite Places, All Time\", 20 places.",
+      "limits": "Before the April to June window. The October 9, 2014 capture has the same labels.",
+      "sha256": "5b3a7b9b9a2bd858d73016da8e5cfe200edd618f15341a8bed8161f1bda420f2"
+    },
+    {
+      "file": "catalog-item/april/model-force-push-20140420.html",
+      "originalFile": "20140420182652-Force-Push-item_id=12222258.html",
+      "originalUrl": "http://www.roblox.com/Force-Push-item?id=12222258",
+      "capture": "20140420182652",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2014-15/segments/1397609539066.13/warc/CC-MAIN-20140416005219-00319-ip-10-147-4-33.ec2.internal.warc.gz",
+      "warcOffset": 646959885,
+      "warcLength": 21740,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Guest.",
+      "role": "Free model: Price: FREE, Take One, (N Taken) and the thumbs panel without vote buttons for a guest.",
+      "sha256": "747dec6209d4562bad19fb987ea685bd7441d1154e73f03f71d2e46638581873"
+    },
+    {
+      "file": "catalog-item/april/decal-alien-vs-hunter-20140417.html",
+      "originalFile": "20140417152940-Alien-Vs-Hunter-AVH-item_id=5288794.html",
+      "originalUrl": "http://www.roblox.com/Alien-Vs-Hunter-AVH-item?id=5288794",
+      "capture": "20140417152940",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2014-15/segments/1397609530136.5/warc/CC-MAIN-20140416005210-00638-ip-10-147-4-33.ec2.internal.warc.gz",
+      "warcOffset": 662054626,
+      "warcLength": 20459,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Guest.",
+      "role": "Off-sale decal: disabled Buy Now and (N Taken), with no thumbs panel.",
+      "sha256": "b5cf70e0400b88411b8935a85f66441ab2ddeed13a94b8b03459316df864b16e"
     }
   ],
   "notes": {

@@ -2931,6 +2931,16 @@
       "originalUrl": "https://cdn2.gigya.com/gs/i/shareBar/button/mobile/topCountImg.png",
       "role": "Recovered directly from the Gigya CDN. The January 20, 2015 mobile item page identifies the ShareBar. Historical image bytes unverified.",
       "linkedFrom": "captures/enhanced/item-162067148-2015-01-20.enhanced.html"
+    },
+    {
+      "file": "captures/2014/error-2014-09-06.html",
+      "originalFile": "home_pagenotfound-20140906.html",
+      "capture": "20140906065524",
+      "originalUrl": "http://m.roblox.com/Catalog/VerifyPurchase?assetid=97756645&type=robux",
+      "archiveUrl": "https://web.archive.org/web/20140906065524id_/http://m.roblox.com/Catalog/VerifyPurchase?assetid=97756645&type=robux",
+      "viewer": "signed out (every m.roblox.com capture is signed out)",
+      "role": "The template's error page, answered with status 500: \"ROBLOX Error\" header, h2 \"Unexpected error with your request\", h3 \"Please try again after a few moments.\", customer service line and Return Home.",
+      "sha256": "e2f21a72093e285c3c079133e9debafee2d2738407f84f4c218b0bf04ab0e995"
     }
   ],
   "notes": {

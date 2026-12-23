@@ -29302,6 +29302,102 @@
       "role": "Board list with popular and ordinary thread icons beside reply and view counts.",
       "limits": "July 3 is six weeks after the Spring window, in the same page generation.",
       "sha256": "599a49e6f527e3de97bc237cf993f8c19402e98b0b2e2b9eabfd4b9c47409cc6"
+    },
+    {
+      "file": "forums/messages/unknown-forum-20130515.html",
+      "originalFile": "2013-06.html",
+      "capture": "20130515215135",
+      "originalUrl": "http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=6",
+      "archiveUrl": "https://web.archive.org/web/20130515215135id_/http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=6",
+      "viewer": "Guest.",
+      "role": "MessageId 6, \"Error: Unknown forum\".",
+      "sha256": "98b9d664e496af1b4555443c450dc1326a557ad54f303869bfc64f44b249fda5"
+    },
+    {
+      "file": "forums/messages/post-missing-20130520.html",
+      "originalFile": "2013-09.html",
+      "capture": "20130520091802",
+      "originalUrl": "http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=9",
+      "archiveUrl": "https://web.archive.org/web/20130520091802id_/http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=9",
+      "viewer": "Guest.",
+      "role": "MessageId 9, \"Error: Post Does Not Exist\".",
+      "sha256": "90c3c62e70abe9b0cdc404982cda0c120ed8d6e173fc3ebdc124d3f04bc00b25"
+    },
+    {
+      "file": "forums/messages/posting-too-fast-20130520.html",
+      "originalFile": "2013-17.html",
+      "capture": "20130520071929",
+      "originalUrl": "http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=17&ForumId=-1",
+      "archiveUrl": "https://web.archive.org/web/20130520071929id_/http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=17&ForumId=-1",
+      "viewer": "Guest.",
+      "role": "MessageId 17, \"Error: You Are Posting Too Fast\".",
+      "sha256": "011d916c1b0e65989befe9c47fe27fdcda1ed9e471870df8a6d69b066bf78621"
+    },
+    {
+      "file": "forums/groups/entertainment-20130517.html",
+      "originalFile": "20130517093103-g6.html",
+      "capture": "20130517093103",
+      "originalUrl": "http://www.roblox.com/Forum/ShowForumGroup.aspx?ForumGroupID=6",
+      "archiveUrl": "https://web.archive.org/web/20130517093103id_/http://www.roblox.com/Forum/ShowForumGroup.aspx?ForumGroupID=6",
+      "viewer": "Guest.",
+      "role": "Forum group page: breadcrumb above and below one group table, no clock, search box or side column.",
+      "sha256": "41131b4485a146e13cb38ad44035f794051190922dc9471c9f62f63bdae1ef59"
+    },
+    {
+      "file": "catalog-item/may/badge-100k-visits-20130518.html",
+      "originalFile": "20130518190425-100k-Visits-item_id=34452130.html",
+      "originalUrl": "http://www.roblox.com/100k-Visits-item?id=34452130",
+      "capture": "20130518190425",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2013-20/segments/1368696382705/warc/CC-MAIN-20130516092622-00090-ip-10-60-113-184.ec2.internal.warc.gz",
+      "warcOffset": 685030371,
+      "warcLength": 19056,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Guest.",
+      "role": "Badge: \"Earn this badge at:\" with the place thumbnail and name, disabled Buy Now, (0 Sold) and the favorite count.",
+      "sha256": "1b4e73958358e903f375142458767770570d2f650f059516e306176c6e63a221"
+    },
+    {
+      "file": "catalog-item/may/gear-amethyst-periastron-20130523.html",
+      "originalFile": "20130523035517-Amethyst-Periastron-Kappa-item_id=93136802.html",
+      "originalUrl": "http://www.roblox.com/Amethyst-Periastron-Kappa-item?id=93136802",
+      "capture": "20130523035517",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2013-20/segments/1368702777399/warc/CC-MAIN-20130516111257-00006-ip-10-60-113-184.ec2.internal.warc.gz",
+      "warcOffset": 681261831,
+      "warcLength": 24101,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Guest.",
+      "role": "Gear: Gear Attributes stacked under Genres, with no \"Use this in:\" line.",
+      "sha256": "67b57eba1c92e02f6ba7c2c28465746246c3137b0ab69d1f7408d94c6f380f96"
+    },
+    {
+      "file": "game-detail/may/place-back-to-the-future-20130518.html",
+      "originalFile": "20130518083400-Back-to-the-future-part-3-ending-place_id=58603088.html",
+      "originalUrl": "http://www.roblox.com/Back-to-the-future-part-3-ending-place?id=58603088",
+      "capture": "20130518083400",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2013-20/segments/1368696381630/warc/CC-MAIN-20130516092621-00056-ip-10-60-113-184.ec2.internal.warc.gz",
+      "warcOffset": 571067099,
+      "warcLength": 18001,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Guest.",
+      "role": "Place summary: genre link and gear restriction lines.",
+      "sha256": "8daeb93d1912b3215fe5a666f513340c8da1c364bbda559218297e2b65a54147"
+    },
+    {
+      "file": "game-detail/may/place-island-war-tycoon-20130520.html",
+      "originalFile": "20130520165530-2-Player-Island-War-Tycoon-Original-Read-Desc-place_id=75507994.html",
+      "originalUrl": "http://www.roblox.com/2-Player-Island-War-Tycoon-Original-Read-Desc-place?id=75507994",
+      "capture": "20130520165530",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2013-20/segments/1368699113041/warc/CC-MAIN-20130516101153-00044-ip-10-60-113-184.ec2.internal.warc.gz",
+      "warcOffset": 701526603,
+      "warcLength": 22124,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Guest.",
+      "role": "Place summary: genre link and gear restriction lines.",
+      "sha256": "442de7142dcac2e8227874418c686d87750fd5354d091bdc1dc5c3fb37160dfc"
     }
   ],
   "notes": {

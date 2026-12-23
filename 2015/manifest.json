@@ -20644,6 +20644,109 @@
       "viewer": "Guest.",
       "role": "R$ and Tx prices with the empty RobuxAndTicketsPurchasePanel divider, which the page CSS draws as img-or_divider.png.",
       "sha256": "5fd529ec479bd0fea99f3409a2ff1891d9764aa12d1a42097ba07ab0bd21106e"
+    },
+    {
+      "file": "forums/messages/unknown-forum-20150201.html",
+      "originalFile": "2015-06.html",
+      "capture": "20150201043226",
+      "originalUrl": "http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=6",
+      "archiveUrl": "https://web.archive.org/web/20150201043226id_/http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=6",
+      "viewer": "Guest.",
+      "role": "MessageId 6, \"Error: Unknown forum\".",
+      "sha256": "2ffd344ee809e2040c148184f39a2ff47c4c3803287c07f218770c2ff2e7633a"
+    },
+    {
+      "file": "forums/messages/post-missing-20141127.html",
+      "originalFile": "2015-09.html",
+      "capture": "20141127070913",
+      "originalUrl": "http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=9",
+      "archiveUrl": "https://web.archive.org/web/20141127070913id_/http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=9",
+      "viewer": "Guest.",
+      "role": "MessageId 9, \"Error: Post Does Not Exist\".",
+      "sha256": "9da139ba1e1caff45fb3d3015ff8bcbddf84230aa241c3ed83d111cf86a5bc59"
+    },
+    {
+      "file": "forums/messages/post-blocked-20150209.html",
+      "originalFile": "2015-08.html",
+      "capture": "20150209080907",
+      "originalUrl": "http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=8&ForumID=18",
+      "archiveUrl": "https://web.archive.org/web/20150209080907id_/http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=8&ForumID=18",
+      "viewer": "Guest.",
+      "role": "MessageId 8, \"Post Blocked by ROBLOX Rules\".",
+      "sha256": "a7f24f4d91bb7b658751057d3c868f2b37f234accd07b33c156b7fc66165759f"
+    },
+    {
+      "file": "forums/groups/game-creation-20141216.html",
+      "originalFile": "20141216234054-g9.html",
+      "capture": "20141216234054",
+      "originalUrl": "http://www.roblox.com/Forum/ShowForumGroup.aspx?ForumGroupID=9",
+      "archiveUrl": "https://web.archive.org/web/20141216234054id_/http://www.roblox.com/Forum/ShowForumGroup.aspx?ForumGroupID=9",
+      "viewer": "Guest.",
+      "role": "Forum group page: breadcrumb above and below one group table, no clock or search box, with the skyscraper.",
+      "sha256": "2c2856c901f89b0ae2826823e066f3e015e8a67bbddbefbd0d8e418a148b9926"
+    },
+    {
+      "file": "game-detail/february/place-destroy-the-town-20150201.html",
+      "originalFile": "20150201114425-Destroy-The-Town-Grand-Re-opening-place_id=70181971.html",
+      "originalUrl": "http://www.roblox.com/Destroy-The-Town-Grand-Re-opening-place?id=70181971",
+      "capture": "20150201114425",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2015-06/segments/1422122245449.81/warc/CC-MAIN-20150124175725-00225-ip-10-180-212-252.ec2.internal.warc.gz",
+      "warcOffset": 985117756,
+      "warcLength": 20951,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Guest.",
+      "role": "Place page with allowed gear icons.",
+      "sha256": "3cf75ec467942a99e5d25cd254c934a00e1f3505383451ca651bf7fc571db272"
+    },
+    {
+      "file": "game-detail/february/place-mein-krafts-place-20150201.html",
+      "originalFile": "20150201002927-Mein-Krafts-Place-place_id=51004886.html",
+      "originalUrl": "http://www.roblox.com/Mein-Krafts-Place-place?id=51004886",
+      "capture": "20150201002927",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2015-06/segments/1422115857200.13/warc/CC-MAIN-20150124161057-00222-ip-10-180-212-252.ec2.internal.warc.gz",
+      "warcOffset": 761147720,
+      "warcLength": 21840,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Guest.",
+      "role": "Place page with allowed gear icons.",
+      "sha256": "13db363de4d4d1478855c5385f2063d44c01db949c00f763f4f1440c54ee2b91"
+    },
+    {
+      "file": "game-detail/february/place-are-you-dirty-or-clean-20150227.html",
+      "originalFile": "20150227040533-Are-You-Dirty-or-Clean-place_id=23243758.html",
+      "originalUrl": "http://www.roblox.com/Are-You-Dirty-or-Clean-place?id=23243758",
+      "capture": "20150227040533",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2015-11/segments/1424936460472.17/warc/CC-MAIN-20150226074100-00161-ip-10-28-5-156.ec2.internal.warc.gz",
+      "warcOffset": 707131025,
+      "warcLength": 20341,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Guest.",
+      "role": "Place page with allowed gear icons.",
+      "sha256": "6443d244021ac1826dad5e0f5437807a33996867d4a9e66369a1f56640078746"
+    },
+    {
+      "file": "game-detail/february/place-content-deleted-20150228.html",
+      "originalFile": "20150228052332-Content-Deleted-place_id=121928496.html",
+      "originalUrl": "http://www.roblox.com/Content-Deleted-place?id=121928496",
+      "capture": "20150228052332",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2015-11/segments/1424936461650.2/warc/CC-MAIN-20150226074101-00010-ip-10-28-5-156.ec2.internal.warc.gz",
+      "warcOffset": 735381071,
+      "warcLength": 21733,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Guest.",
+      "role": "Place under review.",
+      "sha256": "0f903cf1648b607d1aa4b94f478a171416d2dd096f2685420b9db1d50f580ed9"
+    },
+    {
+      "file": "forums/messages/redirects.json",
+      "originalUrl": "http://www.roblox.com/Forum/",
+      "method": "Location headers of archived 302 responses, read from web.archive.org.",
+      "role": "14 redirects for missing posts and malformed forum IDs to MessageId=6, and 12 for unavailable forums to /Forum/Default.aspx, 2012 to 2015.",
+      "sha256": "111099c1e2e87d4ad0ca8713d0d5d8fb98b3d57f8f0030b69b755a106c1d4adc"
     }
   ],
   "notes": {

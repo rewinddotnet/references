@@ -21,5 +21,32 @@
     "original": "http://www.roblox.com/Forum/Search/default.aspx",
     "wayback_url": "https://web.archive.org/web/20120612012947id_/http://www.roblox.com/Forum/Search/default.aspx",
     "title": "Free Games at ROBLOX.com"
+  },
+  "messages/unknown-forum-20120610": {
+    "file": "messages/unknown-forum-20120610.html",
+    "bytes": 25107,
+    "sha256": "32d654e6b668d911",
+    "timestamp": "20120610182348",
+    "original": "http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=6",
+    "wayback_url": "https://web.archive.org/web/20120610182348id_/http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=6",
+    "role": "MessageId 6, \"Error: Unknown forum\"."
+  },
+  "messages/post-missing-20120427": {
+    "file": "messages/post-missing-20120427.html",
+    "bytes": 25356,
+    "sha256": "d55943ad2f859d05",
+    "timestamp": "20120427210501",
+    "original": "http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=9",
+    "wayback_url": "https://web.archive.org/web/20120427210501id_/http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=9",
+    "role": "MessageId 9, \"Error: Post Does Not Exist\"."
+  },
+  "groups/tech-center-20120617": {
+    "file": "groups/tech-center-20120617.html",
+    "bytes": 34353,
+    "sha256": "634107685672f7c9",
+    "timestamp": "20120617054232",
+    "original": "http://www.roblox.com/Forum/ShowForumGroup.aspx?ForumGroupID=4",
+    "wayback_url": "https://web.archive.org/web/20120617054232id_/http://www.roblox.com/Forum/ShowForumGroup.aspx?ForumGroupID=4",
+    "role": "Forum group page: breadcrumb above and below one group table, no clock, search box or side column."
   }
 }

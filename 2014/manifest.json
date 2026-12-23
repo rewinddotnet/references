@@ -18144,6 +18144,40 @@
       "viewer": "Guest.",
       "role": "Off-sale decal: disabled Buy Now and (N Taken), with no thumbs panel.",
       "sha256": "b5cf70e0400b88411b8935a85f66441ab2ddeed13a94b8b03459316df864b16e"
+    },
+    {
+      "file": "forums/messages/unknown-forum-20140622.html",
+      "originalFile": "2014-06.html",
+      "capture": "20140622121008",
+      "originalUrl": "http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=6",
+      "archiveUrl": "https://web.archive.org/web/20140622121008id_/http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=6",
+      "viewer": "Guest.",
+      "role": "MessageId 6, \"Error: Unknown forum\".",
+      "sha256": "0c80ee752c30fcf56014803846d657e679ef983a4fd4861af3606294cf1d1959"
+    },
+    {
+      "file": "forums/messages/post-missing-20141006.html",
+      "originalFile": "2014-09.html",
+      "capture": "20141006031421",
+      "originalUrl": "http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=9",
+      "archiveUrl": "https://web.archive.org/web/20141006031421id_/http://www.roblox.com:80/Forum/Msgs/default.aspx?MessageId=9",
+      "viewer": "Guest.",
+      "role": "MessageId 9, \"Error: Post Does Not Exist\".",
+      "sha256": "56d08c1630a67c2dd6035cd6b0b9bcd3ab4babfbc09a17e03a8827986264f575"
+    },
+    {
+      "file": "forums/groups/roblox-20140419.html",
+      "originalFile": "20140419200814-Forum_ShowForumGroup_aspx_ForumGroupID=1.html",
+      "originalUrl": "http://www.roblox.com/Forum/ShowForumGroup.aspx?ForumGroupID=1",
+      "capture": "20140419200814",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2014-15/segments/1397609537376.43/warc/CC-MAIN-20140416005217-00521-ip-10-147-4-33.ec2.internal.warc.gz",
+      "warcOffset": 652615530,
+      "warcLength": 12303,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Guest.",
+      "role": "Forum group page: breadcrumb above and below one group table, no clock or search box, with the skyscraper.",
+      "sha256": "c015ff7fc6c72cd9dd3112df900dc92701933feada292b9651739c6103aaccec"
     }
   ],
   "notes": {

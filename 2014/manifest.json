@@ -18178,6 +18178,64 @@
       "viewer": "Guest.",
       "role": "Forum group page: breadcrumb above and below one group table, no clock or search box, with the skyscraper.",
       "sha256": "c015ff7fc6c72cd9dd3112df900dc92701933feada292b9651739c6103aaccec"
+    },
+    {
+      "file": "catalog-item/april/badge-discontinued-20140416.html",
+      "originalFile": "20140416130351-100k-Visits-item_id=64475688.html",
+      "originalUrl": "http://www.roblox.com/100k-Visits-item?id=64475688",
+      "capture": "20140416130351",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2014-15/segments/1397609523429.20/warc/CC-MAIN-20140416005203-00534-ip-10-147-4-33.ec2.internal.warc.gz",
+      "warcOffset": 642637977,
+      "warcLength": 20884,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Signed out.",
+      "role": "A badge its creator discontinued: the notice replaces the place card.",
+      "sha256": "f4f85788c1cd299a45e67fd537f95f100d6ae69f4a7a55e19c7feedb8ba30a4b"
+    },
+    {
+      "file": "game-detail/place-in-another-game-20140421.html",
+      "originalFile": "20140421162553-Digimon-Master-BC-place_id=93437351.html",
+      "originalUrl": "http://www.roblox.com/Digimon-Master-BC-place?id=93437351",
+      "capture": "20140421162553",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2014-15/segments/1397609540626.47/warc/CC-MAIN-20140416005220-00430-ip-10-147-4-33.ec2.internal.warc.gz",
+      "warcOffset": 638041435,
+      "warcLength": 21496,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Signed out.",
+      "role": "A Builders Club-only place that is not its game's start place: the banner that names and plays the game, the Game statistic and the Builders Club ribbon.",
+      "sha256": "a504edfcff3013381f713e3e15aae71b3ebb59e2568c46a1dee75a3de4712a96"
+    },
+    {
+      "file": "game-detail/place-192800-guest-20140602.html",
+      "originalFile": "pizza-20140602013450.html",
+      "capture": "20140602013450",
+      "originalUrl": "http://www.roblox.com/Work-at-a-Pizza-Place-place?id=192800",
+      "archiveUrl": "https://web.archive.org/web/20140602013450id_/http://www.roblox.com/Work-at-a-Pizza-Place-place?id=192800",
+      "viewer": "Signed out.",
+      "role": "Guest place page: the Join ROBLOX column and Other free games and items, with no gear, passes, badges or lower tabs.",
+      "sha256": "ddf42fd898f758beebe9d36241f1d4157df1272c2d45d48a72bb36b9ea4ad85c"
+    },
+    {
+      "file": "game-detail/place-192800-guest-20140620.html",
+      "originalFile": "pizza-20140620221004.html",
+      "capture": "20140620221004",
+      "originalUrl": "http://www.roblox.com/Work-at-a-Pizza-Place-place?id=192800",
+      "archiveUrl": "https://web.archive.org/web/20140620221004id_/http://www.roblox.com/Work-at-a-Pizza-Place-place?id=192800",
+      "viewer": "Signed out.",
+      "role": "The last capture of that guest page.",
+      "sha256": "ac64cb8ce76829f17e9a08909e788ffa6b167edfdbdf06bba7f4196620056269"
+    },
+    {
+      "file": "game-detail/place-192800-guest-20140627.html",
+      "originalFile": "pizza-20140627221019.html",
+      "capture": "20140627221019",
+      "originalUrl": "http://www.roblox.com/Work-at-a-Pizza-Place-place?id=192800",
+      "archiveUrl": "https://web.archive.org/web/20140627221019id_/http://www.roblox.com/Work-at-a-Pizza-Place-place?id=192800",
+      "viewer": "Signed out.",
+      "role": "The first capture of the next guest page: lower tabs in place of the Join ROBLOX column and free links, still with no gear, passes or badges.",
+      "sha256": "79941d0a2597db7c2ec336aea77e59f8bd2f115ed0933902f86e3d2665af496d"
     }
   ],
   "notes": {

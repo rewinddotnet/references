@@ -29398,6 +29398,20 @@
       "viewer": "Guest.",
       "role": "Place summary: genre link and gear restriction lines.",
       "sha256": "442de7142dcac2e8227874418c686d87750fd5354d091bdc1dc5c3fb37160dfc"
+    },
+    {
+      "file": "catalog-item/may/badge-discontinued-20130526.html",
+      "originalFile": "20130526014558-1-item_id=108709729.html",
+      "originalUrl": "http://www1.roblox.com/1-item?id=108709729",
+      "capture": "20130526014558",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2013-20/segments/1368706477730/warc/CC-MAIN-20130516121437-00044-ip-10-60-113-184.ec2.internal.warc.gz",
+      "warcOffset": 837233132,
+      "warcLength": 18749,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Signed out.",
+      "role": "A badge its creator discontinued: the notice replaces the place card.",
+      "sha256": "6832b7ab88ebae2be9e5c4c9155eee59922dc8f805ece4d387a662a314ad18c1"
     }
   ],
   "notes": {

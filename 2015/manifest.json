@@ -20761,6 +20761,34 @@
       "viewer": "Signed out.",
       "role": "The same dialog as May 1, 2015, with the HTML 4.0 doctype that lays it out in quirks mode.",
       "sha256": "6b98cf7d21379fa22ba4a63b9ed16dd0c11bf1e55bb0012da86c4460f9d70100"
+    },
+    {
+      "file": "game-detail/december/place-in-another-game-20141220.html",
+      "originalFile": "20141220063435-Destroy-ROBLOX-City-place_id=28885170.html",
+      "originalUrl": "http://www.roblox.com/Destroy-ROBLOX-City-place?id=28885170",
+      "capture": "20141220063435",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2014-52/segments/1418802769550.123/warc/CC-MAIN-20141217075249-00105-ip-10-231-17-201.ec2.internal.warc.gz",
+      "warcOffset": 773804413,
+      "warcLength": 25263,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Signed out.",
+      "role": "A place that is not its game's start place: the banner, the Game statistic, and Recommendations and Commentary without Games.",
+      "sha256": "423adc6448fb845f8dbfa2eb8de0f767c50dd5bedd75d780b30882a2c5d8ef98"
+    },
+    {
+      "file": "game-detail/december/place-in-another-game-closed-20141221.html",
+      "originalFile": "20141221221720-festa-de-aniversario-do-jander-divirtanse-place_id=141641885.html",
+      "originalUrl": "http://www.roblox.com/festa-de-aniversario-do-jander-divirtanse-place?id=141641885",
+      "capture": "20141221221720",
+      "archive": "Common Crawl",
+      "warc": "crawl-data/CC-MAIN-2014-52/segments/1418802772743.56/warc/CC-MAIN-20141217075252-00163-ip-10-231-17-201.ec2.internal.warc.gz",
+      "warcOffset": 763098063,
+      "warcLength": 20341,
+      "method": "HTTP body of the WARC response, unchanged. Its SHA-1 matches WARC-Payload-Digest.",
+      "viewer": "Signed out.",
+      "role": "The same page while closed to visitors: the banner has no Play.",
+      "sha256": "d2afe90248ab48cbfdff0a34bd81cd06a86064485262fdccaed7c79bb033d961"
     }
   ],
   "notes": {

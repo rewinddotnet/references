@@ -2941,6 +2941,26 @@
       "viewer": "signed out (every m.roblox.com capture is signed out)",
       "role": "The template's error page, answered with status 500: \"ROBLOX Error\" header, h2 \"Unexpected error with your request\", h3 \"Please try again after a few moments.\", customer service line and Return Home.",
       "sha256": "e2f21a72093e285c3c079133e9debafee2d2738407f84f4c218b0bf04ab0e995"
+    },
+    {
+      "file": "captures/2013/item-no-description-2013-05-01.html",
+      "originalFile": "items_71484089-20130501.html",
+      "capture": "20130501194333",
+      "originalUrl": "http://m.roblox.com:80/items/71484089",
+      "archiveUrl": "https://web.archive.org/web/20130501194333id_/http://m.roblox.com:80/items/71484089",
+      "viewer": "Signed out.",
+      "role": "An item without a description: \"[ no description ]\". One private seller sets its price.",
+      "sha256": "86e6896043591175be5393d4d15f1e7842ee993ba28e2bfb0b6877a7c685f03e"
+    },
+    {
+      "file": "captures/2015/item-no-description-2015-04-03.html",
+      "originalFile": "items_112492515-20150403.html",
+      "capture": "20150403180338",
+      "originalUrl": "http://m.roblox.com:80/items/112492515",
+      "archiveUrl": "https://web.archive.org/web/20150403180338id_/http://m.roblox.com:80/items/112492515",
+      "viewer": "Signed out.",
+      "role": "A free decal without a description: \"[ no description ]\".",
+      "sha256": "4e54c1b92aa46ec819b3b48ec9f2f865fa2afa34156838be04b28d0b6d716f5e"
     }
   ],
   "notes": {

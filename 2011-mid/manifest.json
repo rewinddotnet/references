@@ -1976,6 +1976,36 @@
       "originalUrl": "http://www.roblox.com:80/info/Privacy.aspx",
       "sourceUrl": "https://web.archive.org/web/20110630070350/http://www.roblox.com:80/info/Privacy.aspx",
       "state": "part 6 of 6. Archive screenshot without the page's stylesheet"
+    },
+    {
+      "file": "info/terms-20110626.html",
+      "date": "2011-06-26",
+      "originalUrl": "http://www.roblox.com:80/info/TermsOfService.aspx",
+      "sourceUrl": "https://web.archive.org/web/20110626023113/http://www.roblox.com:80/info/TermsOfService.aspx",
+      "state": "guest",
+      "removed": [
+        "hidden form fields"
+      ]
+    },
+    {
+      "file": "info/free-games-20110630.html",
+      "date": "2011-06-30",
+      "originalUrl": "http://www.roblox.com:80/FreeGames.aspx",
+      "sourceUrl": "https://web.archive.org/web/20110630074817/http://www.roblox.com:80/FreeGames.aspx",
+      "state": "guest",
+      "removed": [
+        "hidden form fields"
+      ]
+    },
+    {
+      "file": "groups/search-20110423.html",
+      "date": "2011-04-23",
+      "originalUrl": "http://www.roblox.com:80/Groups/Search.aspx?sort=Member+Count&filter=All&val=",
+      "sourceUrl": "https://web.archive.org/web/20110423161648/http://www.roblox.com:80/Groups/Search.aspx?sort=Member+Count&filter=All&val=",
+      "state": "guest, blank search",
+      "removed": [
+        "hidden form fields"
+      ]
     }
   ]
 }

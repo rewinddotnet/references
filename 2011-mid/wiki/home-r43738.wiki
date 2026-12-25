@@ -1,0 +1,64 @@
+__NOTOC____NOEDITSECTION__
+<!--MrDoomBringer would absolutely love it if you would please contact him on MSN or a PM to his Roblox account if you are making any kind of major changes such as realigning the page, adding in a new box, etc. Yes, I know the code gets cramped, that's why only Sysops can edit it. Don't break it. It's hard to fix.--> <!------------------ Start of first 3 boxes, Welcome/Facts/Introoooooooo ------------------------------> {|valign="top" cellspacing="10" cellpadding="8" style="width:100%; vertical-align:top;" 
+|- style="vertical-align:top; color: black"
+
+|style=" {{border-radius|6px}}; width:70%; height:100%; border:2px solid #000000; background:#c3d6ea; "|
+
+<h2 style="{{border-radius|6px}}; background:#b32e1c; font-size:120%; font-weight:bold; border:2px solid #000000; color: #FFFFFF; padding:0.2em 0.4em;">Welcome to the Wiki!</h2>
+
+'''[http://www.roblox.com Roblox]''' is a '''free''' online [[Games Page|Multiplayer]] game, where you play in user-created worlds with blocks. Unlike most other games there aren't any pre-defined goals. You are given [[Class Reference|a variety of objects]], [[Lua Help|a scripting language]], [[People Browser|other people]] and left to do whatever you want. With your free account, you get a [[Character]] and a [[Place]]. You can customize your place and character however you want, and visit anyone else's [[Place|place]] as well.
+
+This Help Center is here to help you learn how to play [[Roblox]], how to build using the [[Studio|Roblox Studio]], and how to [[Lua Help|Script]] using the Lua language.
+
+|style="{{border-radius|6px}}; width:20%; border:2px solid #000000; background:#c3d6ea;"|
+
+<h2 style="{{border-radius|6px}};background:#b32e1c; font-size:120%; font-weight:bold; border:2px solid #000000; color:#FFFFFF; padding:0.2em 0.4em;">The Help Center Facts</h2>
+As of today, the {{SITENAME}} encompasses [[Special:Allpages|{{NUMBEROFARTICLES}}]] articles and [[Special:ImageList|{{NUMBEROFFILES}}]] files.<br>
+
+[[Special:Statistics|See {{SITENAME}} Stats]]
+
+|style="{{border-radius|6px}}; background-color: #f8f8f8; border: dashed 2px; border-color: #ff0000 #ff0000 #aa0000 #aa0000;"|
+
+{{ImageLink|image=DOOM_confused.png|size=150px|title=Doom is confused! Click here to find out why!|link=Welcome to Roblox}}
+[[Welcome to Roblox|New to Roblox? Start here!]]
+
+|- style="vertical-align: top"
+
+<!------------------ Bottom two panels ------------------------------>
+|style="width:60%; {{border-radius|6px}}; background-color: #c3d6ea; border:2px solid #000000;"|
+
+<h2 style="{{border-radius|6px}} margin:0; background:#b32e1c; font-size:120%; font-weight:bold; border:2px solid #000000; color:#FFFFFF; padding:0.2em 0.4em;">General Information</h2>
+{|cellspacing=5
+|{{CatItem|CommunityGuidelinesIcon.png|http://roblox.zendesk.com/entries/221897|Community Guidelines|The rules of Roblox|external=true}}
+|{{CatItem|Admin-75x75.png|http://roblox.zendesk.com/entries/222041|ROBLOX HQ|Who works at ROBLOX?|external=true}}
+|-
+|{{CatItem|RobloxGuide.png|Parents|Parents|How to use the Parental Controls}}
+|{{CatItem|Nobel.png|Badges, Rankings, Stats, and Robux|Badges, Ranks and Money|How to move up in Robloxia}}
+|-
+|{{CatItem|Faq.PNG|FAQ|Frequently Asked Questions|Have an issue? Go right here}}
+|{{CatItem|Faq.PNG|Support|Billing and Support|Billing issues should go here}}
+|-
+|{{CatItem|RixtyLogo_thumb.png|Rixty|Rixty|Pay for ROBLOX products without a credit card in the US}}
+|{{CatItem|WallieLogo_thumb.gif|Wallie|Wallie|Pay for ROBLOX products without a credit card in Europe}}
+|-
+|{{CatItem|PayMo.png|PayMo|PayMo|Pay for ROBLOX products with a cellphone}}
+|{{CatItem|RobloxCards.png|Roblox Cards|ROBLOX Cards|Pay for ROBLOX Products without a credit card}}
+|}
+
+|colspan="2" style="width:40%; {{border-radius|6px}}; background-color: #c3d6ea; border:2px solid #000000;"|
+
+<h2 style="{{border-radius|6px}}; background:#b32e1c; font-size:120%; font-weight:bold; border:2px solid #000000; text-align:left; color:#FFFFFF; padding:0.2em 0.4em;">Building and Scripting</h2>
+{|cellspacing=5
+|{{CatItem|manual.png|Tutorials|Tutorials|Get you started nice and easy}}
+|-
+|{{CatItem|LuaIco2.png|Lua Help|Lua Help|Scripting, and how to}}
+|-
+|{{CatItem|NewLogo.png|Studio|Roblox Studio|How to build in your Place}}
+|-
+|{{CatItem|LuaCode.png|Function_Dump|Function Dump|A list of useful functions}}
+|-
+|{{CatItem|LuaCode.png|Scripting|Scripting Reference|Terms and functions for Roblox Lua}}
+|-
+|{{CatItem|LuaCode.png|Class Reference|Class Reference|A list of every Object in Roblox}}
+|}
+|}

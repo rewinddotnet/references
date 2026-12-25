@@ -1,0 +1,9 @@
+__NOEDITSECTION__
+{{CatUp|Studio}}
+The '''Command Bar''' is one of the most widely used features of Roblox Studio, besides the [[Output]].
+__TOC__
+== What the Command Bar is Used For ==
+The Command Bar is used for many things.  It can be used to run a script while the game isn't running, or to access functions that would raise an error in regular [[RBX.lua.Script (Object)|scripts]] or [[RBX.lua.LocalScript (Object)|local scripts]].  You can even use it to CFrame parts.
+
+== How to setup the Command Bar ==
+Setting up the command bar is easy.  First, in the toolbar, click '''View'''.  In the submenu that pops up, click '''Toolbars'''.  In the next submenu that pops up, click '''Command''' if it is not already checked.<br/>[[Image:Studio%28Menu$View$Toolbars$Command%29.png]]<br/><br/>You should now have a command bar that looks like this:<br/>[[Image:Studio%28Command%29.png]]

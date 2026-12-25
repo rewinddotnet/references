@@ -1,0 +1,392 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" xmlns:fb="http://www.facebook.com/2008/fbml">
+<head id="Head1">
+<meta http-equiv="X-UA-Compatible" content="IE=7" /><title>
+Free Games at ROBLOX.com
+</title>
+<link id="Imports" rel="stylesheet" type="text/css" href="/CSS/Base/CSS/AllCSS.ashx?v=20110516qrwef&amp;t=RBX2" /><link id="Link1" rel="icon" type="image/vnd.microsoft.icon" href="../../favicon.ico" /><link rel="Stylesheet" type="text/css" href="/css/Base/CSS/party.css" /><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta http-equiv="Content-Language" content="en-us" /><meta name="author" content="ROBLOX Corporation" /><meta id="metadescription" name="description" content="Free Games and Building Games! A virtual world for kids with user-created castles, cars, spaceships, swords, battles, trucks, zombies and awesome destruction. Build, battle, chat, or just hang out online." /><meta id="metakeywords" name="keywords" content="free games, online games, building games, virtual world" /></head>
+<body>
+<form name="aspnetForm" method="post" action="/My/Share/PleaseUpgradeMe.aspx" id="aspnetForm">
+<div id="fb-root"></div>
+<div id="MasterContainer">
+<div id="InstallationInstructions" class="modalPopup blueAndWhite" style="display: none;overflow:hidden;width:380px;" >
+<div style="padding: 0px 0px 10px 0px; text-align:center;">
+<div class="titleBar">
+Installation Instructions
+</div>
+<div style="text-align: left; width: 350px; margin: 0px auto; font-size: 15px; margin-top: 10px">
+1) A window will open. Click <b>Run</b>.<br />&nbsp;&nbsp;&nbsp;&nbsp;(If there is no "Run" button, click Open).<br />
+2) Click <b>Run</b> and start playing ROBLOX!<br />
+<br /></div>
+<img id="ie7_install_img" src="" alt="Installation Instructions"/><br /><br />
+<div id="CancelButton" onclick="return Roblox.Client._onCancel();" class="Button" style="width: 80px; margin: 0px auto;">Close Window</div></div></div>
+<iframe id="downloadInstallerIFrame" src="" style="visibility:hidden; height: 0px; width:1px;"></iframe>
+<div id="pluginObjDiv" style="height: 0px; width:1px;visibility:hidden;"></div>
+<div ID="PlaceLauncherStatusPanel" style="display: none; width: 300px;">
+<div class="modalPopup blueAndWhite PlaceLauncherModal" style="min-height: 160px;">
+<div id="Spinner" style="margin:0 1em 1em 0; padding:20px 0px;">
+<img src="/images/ProgressIndicator3.gif" alt="Progress" /></div>
+<div id="status" style="min-height:40px; text-align:center; margin: 5px 20px;">
+<div id="Starting" class="PlaceLauncherStatus" style="display:block">
+Starting Roblox...
+</div>
+<div id="Waiting" class="PlaceLauncherStatus">Connecting to Players...</div>
+<div id="StatusBackBuffer" class="PlaceLauncherStatus PlaceLauncherStatusBackBuffer"></div></div>
+<div style="text-align: center; margin-top: 1em;">
+<input type="button" class="Button CancelPlaceLauncherButton" value="Cancel" /></div></div></div>
+<div style="width: 100%">
+<div id="friend_dock_chattemplate" style="display:none;">
+<div id="CHATUSERID_friend_dock_chatbox" userid="CHATUSERID" class="friend_dock_chatbox">
+<div class="friend_dock_chatbox_titlebar blinkoffheader" userid="CHATUSERID">
+<div class="friend_dock_chatbox_username">
+<a style="color:White;" class="friend_dock_chatbox_username_display" href="/user.aspx?id=CHATUSERID">CHATUSERNAME</a>
+<a class="friend_dock_chatbox_username_abuse" style="color:White;font-size: 9px; line-height: 14px; cursor: pointer" alt="Report Abuse" href="#" onclick="ReportAbuse(CHATUSERID); return false;">(Report)</a></div>
+<div class="friend_dock_chatbox_closebutton">
+<a href="#" style="color:White;" onclick="ChatBar.CloseChat($(this).parents('.friend_dock_chatbox').filter(':first'));return false;">-</a></div></div>
+<div class="friend_dock_chatbox_currentlocation" style="margin: 10px; font-size: 12px; height: 18px"></div>
+<div id="CHATUSERID_friend_dock_chatbox_chat" class="friend_dock_chatbox_chat"></div>
+<textarea class="friend_dock_chatbox_entry" maxlength="255"></textarea></div></div>
+<div id="friend_dock_friendtemplate" style="display:none;">
+<div id="UID_CURRTAB_friend" userid="UID" username="USERNAME" class="friend_dock_friend">
+<div id="UID_CURRTAB_onlinestatus" class="friend_dock_onlinestatus"></div>
+<div id="UID_CURRTAB_offlinestatus" class="friend_dock_offlinestatus"></div>
+<div id="UID_CURRTAB_dropdown" class="friendBarDropDown" userid="UID" username="USERNAME" style="display: none">
+<div id="UID_CURRTAB_dropdownbutton" class="friend_dropdownbutton20"></div>
+<div id="UID_CURRTAB_dropdownlist" class="friendBarDropDownList">
+<ul>
+<li onclick="ChatBar.ToggleChat('UID', 'USERNAME');" startchattingdisplay><div>Start chatting</div></li>
+<li onclick="window.location.href = '/user.aspx?id=UID';"><div>View Profile</div></li></ul></div></div>
+<img src="/images/cross.png" alt="" class="RemoveActiveChat" onclick="ChatBar.RemoveActiveChat(this);return false;"/>
+<div class="friend_dock_newmessage" style="display:none;"></div>
+<img thumbnail_holder alt="" onclick="ChatBar.ToggleChat('UID', 'USERNAME'); return false;" width="48" height="48" class="ActiveChatThumb" />
+<div class="friend_dock_username"><span class="friend_dock_username_href">USERNAME</span></div></div></div>
+<div id="friend_dock_chatholder"></div>
+<div id='friend_dock_minimized_container' style= >
+<div style="float:right">
+<a href="#" class="tab_white19h">
+<span style="color: #03F" onclick="ChatBar.ShowFriends();return false;">
+Chat
+<img class="new_messages_master_indicator" style="display:none; border: none; margin-right: 5px" src="/images/newmessage.png" />
+<img src="/images/FriendsBar/openChatBar.png" style="border: none" /></span></a></div></div>
+<div id="friend_dock_container" style=display:none; >
+<div id="friend_dock_titlebar">
+<div style="float:left;">
+<a id="bestFriendsTab" style="text-decoration: none" class="tab_white19h" href="#" onclick="ChatBar.TogglePanel('bestFriendsTab_dock_thumbnails');return false;"><span>Best Friends</span></a>
+<a id="friendsTab" style="text-decoration: none" class="tab_white19h" href="#" onclick="ChatBar.TogglePanel('friendsTab_dock_thumbnails');return false;"><span>Online Friends</span></a>
+<a id="recentsTab" style="text-decoration: none" class="tab_white19h" href="#" onclick="ChatBar.TogglePanel('recentsTab_dock_thumbnails');return false;"><span>Recent</span></a>
+<a id="chatsTab" style="text-decoration: none" class="tab_white19h" href="#" onclick="ChatBar.TogglePanel('chatsTab_dock_thumbnails_chat');return false;"><span>Chats</span></a>
+<img class="new_messages_master_indicator" style="display:none; vertical-align: middle" src="/images/newmessage.png" alt="" /></div>
+<div id="partycontainer" style="display:none;margin-left:10px;float:right;"></div>
+<div style="float:right;">
+<div class="friend_dock_chatsettings" style="display:none">
+<div style="padding:10px 10px 10px 10px">
+<div class="chat_settings_group_header">Who can chat with me:</div>
+<input type="radio" id="chat_settings_all" name="rdoOnline" checked = checked /> <b>All Users</b><br />
+<input type="radio" id="chat_settings_friends" name="rdoOnline" /> <b>Friends</b><br />
+<input type="radio" id="chat_settings_bestfriends" name="rdoOnline" /> <b>Best Friends</b><br />
+<input type="radio" id="chat_settings_noone" name="rdoOnline" /> <b>No One</b><br /><br />
+<hr />
+<div class="chat_settings_group_header">Chat Notifications:</div>
+<input type="radio" id="chat_settings_soundon" name="rdoNotifications" checked = checked /> <b>All</b><br />
+<input type="radio" id="chat_settings_soundoff" name="rdoNotifications" /> <b>None</b><br />
+<div style="text-align:center; margin-top: 5px;">
+<input type="button" onclick="ChatBar.ApplySettings();$('.friend_dock_chatsettings').hide();" value="Save"></div></div></div>
+<div class="tab_white19h">
+<span>
+<b><a onclick="$('.friend_dock_chatsettings').toggle(); return false" href="#">Settings</a></b>&nbsp;&nbsp;&nbsp;
+<img src="/images/friendsbar/closeChatBar.png" onclick="ChatBar.HideFriends();return false;" style="border: none; cursor: pointer" /></span></div></div></div>
+<div id="friend_dock_thumb_container">
+<div id="friendsTab_dock_thumbnails" style="display: none">
+<div id="friendsTab_dock_thumbnails_empty" style="display:none; font-size:12px; margin-top:40px;">No results found. Find some friends <a href="/Browse.aspx">here</a>.</div></div>
+<div id="bestFriendsTab_dock_thumbnails" style="float:left; display: none">
+<div id="bestFriendsTab_dock_thumbnails_empty" style="display:none; font-size:12px; margin-top:40px;">No results? Start off by <a href="/my/editfriends.aspx">adding some Best Friends.</a></div></div>
+<div id="recentsTab_dock_thumbnails" style="float:left; display: none">
+<div id="recentsTab_dock_thumbnails_empty" style="display:none; font-size:12px; margin-top:40px;">You have not had any recent interactions.</div></div>
+<div id="chatsTab_dock_thumbnails_chat" style="float:left; display: none">
+<div id="chatsTab_dock_thumbnails_chat_empty" style="display:none; font-size:12px; margin-top:40px;">You are not currently chatting with anyone.</div></div></div></div>
+<div id="chatfix"></div>
+<div id="jPlayerDiv"></div>
+<style>
+.
+{
+background-color: #FF8A00;
+}
+</style></div>
+<div id="Container">
+<div id="HeaderContainer">
+<div id="AdvertisingLeaderboard">
+<iframe id="cphBannerAd_UserBanner_AsyncUserAdIFrame" allowtransparency="true" frameborder="0" scrolling="no" height="102" src="/Ads/IFrameUserAdContent.aspx?userAdTypeId=1&amp;forceAdToShow=False" width="728"></iframe></div>
+<div id="Header">
+<div id="Banner">
+<div id="Options">
+<div id="Authentication">
+<span id="AuthenticationBannerSpan">
+<span id="BannerOptionsLoginView_BannerOptions_Authenticated_lnLoginName">Hi User </span>
+<span class="rbx2hide">| </span>
+<a id="BannerOptionsLoginView_BannerOptions_Authenticated_lsLoginStatus" href="javascript:postback">Logout</a></span></div></div>
+<a id="Logo" href="/Default.aspx" style="cursor: pointer; border: none;"></a>
+<div id="Alerts">
+<table style="width:100%;height:100%">
+<tr>
+<td valign="middle">
+<div id="BannerAlertsLoginView_BannerAlerts_Authenticated_rbxBannerAlert_rbxAlerts_AlertSpacePanel">
+<div class="AlertSpace">
+<div class="MessageAlert">
+<div class="icons message_icon"></div>
+<a id="BannerAlertsLoginView_BannerAlerts_Authenticated_rbxBannerAlert_rbxAlerts_MessageAlertCaptionHyperLink" class="MessageAlertCaption tooltip-left" title="Inbox" href="../Inbox.aspx">4</a></div>
+<div class="FriendsAlert">
+<div class="icons friends_icon"></div>
+<a id="BannerAlertsLoginView_BannerAlerts_Authenticated_rbxBannerAlert_rbxAlerts_FriendsAlertCaptionHyperLink" class="FriendsAlertCaption tooltip-right" title="Friend Requests" href="../EditFriends.aspx">0</a></div>
+<div class="RobuxAlert">
+<div class="icons robux_icon"></div>
+<a id="BannerAlertsLoginView_BannerAlerts_Authenticated_rbxBannerAlert_rbxAlerts_RobuxAlertCaptionHyperLink" class="RobuxAlertCaption tooltip-left" title="ROBUX" href="../AccountBalance.aspx">28</a></div>
+<div class="TicketsAlert">
+<div class="icons tickets_icon"></div>
+<a id="BannerAlertsLoginView_BannerAlerts_Authenticated_rbxBannerAlert_rbxAlerts_TicketsAlertCaptionHyperLink" class="TicketsAlertCaption tooltip-right" title="Tickets" href="../AccountBalance.aspx">10</a></div></div></div></td></tr></table></div></div>
+<div class="Navigation">
+<div class="dropdownnavcontainer">
+<div class="dropdownmainnav" style="z-index:1023;">
+<div style="float: left; width: 50%; text-align: left;" onclick="window.location = '/all-games'">
+<img src="/images/GenreIconsInverted/Classic.png" />
+<a href='/all-games' title="All" style="padding: 0; margin: 0 2px 0 0; border: none; font-size: 15px;">All</a></div>
+<div style="float: left; width: 50%; text-align: left;" onclick="window.location = '/town-and-city-games'">
+<img src="/images/GenreIconsInverted/City.png" />
+<a href='/town-and-city-games' title="Town and City" style="padding: 0; margin: 0 2px 0 0; border: none; font-size: 15px;">Town and City</a></div>
+<div style="float: left; width: 50%; text-align: left;" onclick="window.location = '/medieval-games'">
+<img src="/images/GenreIconsInverted/Castle.png" />
+<a href='/medieval-games' title="Fantasy" style="padding: 0; margin: 0 2px 0 0; border: none; font-size: 15px;">Fantasy</a></div>
+<div style="float: left; width: 50%; text-align: left;" onclick="window.location = '/sci-fi-games'">
+<img src="/images/GenreIconsInverted/SciFi.png" />
+<a href='/sci-fi-games' title="Sci-Fi" style="padding: 0; margin: 0 2px 0 0; border: none; font-size: 15px;">Sci-Fi</a></div>
+<div style="float: left; width: 50%; text-align: left;" onclick="window.location = '/ninja-games'">
+<img src="/images/GenreIconsInverted/Ninja.png" />
+<a href='/ninja-games' title="Ninja" style="padding: 0; margin: 0 2px 0 0; border: none; font-size: 15px;">Ninja</a></div>
+<div style="float: left; width: 50%; text-align: left;" onclick="window.location = '/scary-games'">
+<img src="/images/GenreIconsInverted/Cthulu.png" />
+<a href='/scary-games' title="Scary" style="padding: 0; margin: 0 2px 0 0; border: none; font-size: 15px;">Scary</a></div>
+<div style="float: left; width: 50%; text-align: left;" onclick="window.location = '/pirate-games'">
+<img src="/images/GenreIconsInverted/Pirate.png" />
+<a href='/pirate-games' title="Pirate" style="padding: 0; margin: 0 2px 0 0; border: none; font-size: 15px;">Pirate</a></div>
+<div style="float: left; width: 50%; text-align: left;" onclick="window.location = '/adventure-games'">
+<img src="/images/GenreIconsInverted/Adventure.png" />
+<a href='/adventure-games' title="Adventure" style="padding: 0; margin: 0 2px 0 0; border: none; font-size: 15px;">Adventure</a></div>
+<div style="float: left; width: 50%; text-align: left;" onclick="window.location = '/sports-games'">
+<img src="/images/GenreIconsInverted/Sports.png" />
+<a href='/sports-games' title="Sports" style="padding: 0; margin: 0 2px 0 0; border: none; font-size: 15px;">Sports</a></div>
+<div style="float: left; width: 50%; text-align: left;" onclick="window.location = '/funny-games'">
+<img src="/images/GenreIconsInverted/LOL.png" />
+<a href='/funny-games' title="Funny" style="padding: 0; margin: 0 2px 0 0; border: none; font-size: 15px;">Funny</a></div>
+<div style="float: left; width: 50%; text-align: left;" onclick="window.location = '/wild-west-cowboy-games'">
+<img src="/images/GenreIconsInverted/WildWest.png" />
+<a href='/wild-west-cowboy-games' title="Wild West" style="padding: 0; margin: 0 2px 0 0; border: none; font-size: 15px;">Wild West</a></div>
+<div style="float: left; width: 50%; text-align: left;" onclick="window.location = '/war-games'">
+<img src="/images/GenreIconsInverted/ModernMilitary.png" />
+<a href='/war-games' title="War" style="padding: 0; margin: 0 2px 0 0; border: none; font-size: 15px;">War</a></div>
+<div style="float: left; width: 50%; text-align: left;" onclick="window.location = '/skatepark-games'">
+<img src="/images/GenreIconsInverted/Skatepark.png" />
+<a href='/skatepark-games' title="Skate Park" style="padding: 0; margin: 0 2px 0 0; border: none; font-size: 15px;">Skate Park</a></div>
+<div style="float: left; width: 50%; text-align: left;" onclick="window.location = '/gametutorials-games'">
+<img src="/images/GenreIconsInverted/Tutorial.gif" />
+<a href='/gametutorials-games' title="Tutorial" style="padding: 0; margin: 0 2px 0 0; border: none; font-size: 15px;">Tutorial</a></div></div>
+<div class="dropdownmainnav" style="width:145px;border-left:0px;z-index:1023">
+<div onclick="window.location = '/games.aspx'"><a href="/games.aspx" style="font-size:15px;"><b>Most Popular</b></a><br /></div>
+<div onclick="window.location = '/games.aspx?m=TopFavorites'"><a href="/games.aspx?t=PastWeek&m=TopFavorites" style="font-size:15px;">Top Favorites</a><br /></div>
+<div onclick="window.location = '/games.aspx?m=Featured'"><a href="/games.aspx?m=Featured" style="font-size:15px;">Featured Games</a><br /></div>
+<div onclick="window.location = '/Catalog.aspx?m=TopFavorites&c=9&t=AllTime&d=All&q='"><a href="/Catalog.aspx?m=TopFavorites&c=9&t=AllTime&d=All&q=" style="font-size:15px;">Search Games</a></div></div></div>
+<ul id="Menu_MenuUL">
+<li><a id="Menu_hlMyRobloxLink_hlMyRoblox" href="../Home.aspx" style="font-weight:bold;">My ROBLOX</a></li>
+<li class="gamesLink"><a id="hlGames" href="/Games.aspx" style="" title="Games">Games</a> <a id="gamesMenuToggle" onclick='toggleDropDownNav();' style="padding:0 2px;cursor:pointer;border:none;background:url(/images/topNav_arrow_white.png) no-repeat;height:6px;width:10px;display:inline-block;*margin-bottom:5px;"></a></li>
+<li><a id="hlCatalog" href="/Catalog.aspx" style="" title="Catalog">Catalog</a></li>
+<li><a id="hlBrowse" href="/Browse.aspx" style="" title="People">People</a></li>
+<li><a id="hlBuildersClub" href="/Upgrades/BuildersClub.aspx" style="" title="Builders Club">Builders Club</a></li>
+<li id="Menu_ContestsMenuTab"><a id="hlContests" href="/Contests/" style="" title="Contests">Contests</a></li>
+<li><a id="hlForum" onclick="" href="/Forum/Default.aspx" style="" title="Forum">Forum</a></li>
+<li><a id="hlNews" href="http://blog.roblox.com/" target="_blank" title="News">News</a><a id="hlNewsFeed" href="http://blog.roblox.com/?feed=rss" title="RSS" class="icons rss_icon" style="padding: 0; margin: 0 4px 0 0; border: none;"></a> <a style="display:none;" id="h1Twitter" href="https://www.twitter.com/roblox" target="_blank" title="The ROBLOX Twitter Feed" class="icons twitter_icon" style="padding: 0; margin: 0 4px 0 0; border: none;"></a></li>
+<li><a id="hlParents" href="/Parents.aspx" style="" title="Parents">Parents</a></li>
+<li><a id="hlHelp" href="/Help/Builderman.aspx" style="" title="Help">Help</a></li></ul></div></div></div>
+<div id="Announcement">
+<div class="SystemAlert">
+<div id="SystemAlertTextColor" class="SystemAlertText" style="background-color:Orange;">
+<div class="Exclamation"></div>
+<div id="LabelAnnouncement">Experienced testers welcome at <a href="http://sitetest.roblox.com">sitetest.roblox.com</a>!</div></div></div></div>
+<div id="Body">
+<div id="cphRoblox_subMenu" class="subMenu">
+<ul>
+<li><a class=""
+href="/My/Home.aspx">Home</a></li>
+<li><a class=""
+href="/My/Places.aspx">Places</a></li>
+<li><a class=""
+href="/My/Inbox.aspx">Inbox</a></li>
+<li><a class=""
+href="/My/Profile.aspx">Account</a></li>
+<li><a href="/User.aspx?submenu=true">Profile</a></li>
+<li><a class=""
+href="/My/EditFriends.aspx">Friends</a></li>
+<li><a class=""
+href="/My/Character.aspx">Character</a></li>
+<li><a class=""
+href="/My/Stuff.aspx">Stuff</a></li>
+<li id="cphRoblox_SetsUrl"><a class=""
+href="/My/Sets.aspx">Sets</a></li>
+<li><a class=""
+href="/My/Groups.aspx">Groups</a></li>
+<li><a class=""
+href="/My/AccountBalance.aspx">Money</a></li>
+<li><a class=""
+href="/My/AdInventory.aspx">Advertising</a></li>
+<li><a class=""
+href="/My/LinkInventory.aspx">Ambassadors</a></li>
+<li>
+<a style="border: none;" class=""
+href="/My/InviteAFriend.aspx">Share</a>
+<ul>
+<li><a href="/My/Share/PleaseUpgradeMe.aspx">Please Upgrade Me</a></li>
+<li><a href="/My/InviteAFriend.aspx">Invite A Friend</a></li>
+<li id="cphRoblox_ref1"><a href="/My/Share/ReferralLeaderboards.aspx">Referral Leaderboards</a></li></ul></li></ul></div>
+<div id="PleaseUpgradeMeContainer">
+<div class="StandardBoxHeader">
+<span>Please Upgrade Me (<a href="javascript:PreviewAnd(1);" style="color:Yellow;">Print</a>) (<a href="javascript:void(0)"
+onclick="$find('myBehaviorMaster5').show(); return false;" style="color:Yellow;">Email</a>)</span></div>
+<div class="StandardBox">
+<div style="border-top: 1px solid #CCCCCC; border-left: 1px solid #CCCCCC; border-right: 3px solid #CCCCCC;
+border-bottom: 3px solid #CCCCCC; padding: 4px;">
+<table class="EmailTemplateTable">
+<tr class="EmailTemplateLogoRow" style="height: 90px;">
+<td colspan="2">
+<a href="http://www.roblox.com" title="ROBLOX.com">
+<img src="http://www.roblox.com/images/roblox_logo.png" alt="ROBLOX.com" border="0" /></a></td></tr>
+<tr class="EmailTemplateRow" style="height: 50px;">
+<td></td>
+<td>
+Dear
+<input type="text" name="ToName" id="ToName" />,
+</td></tr>
+<tr class="EmailTemplateRow">
+<td style="vertical-align: top;">
+<div style="margin-right: 10px; text-align: center;">
+<h1 class="EmailTemplateH1">
+User</h1>
+<a id="cphRoblox_cphMyRobloxContent_AvatarImage" disabled="disabled" title="User" onclick="return false" style="display:inline-block;height:200px;width:150px;"><img src="http://t3ak.roblox.com/8ee5b7eea3dbd9686e2c15c32deb393e" border="0" onerror="return Roblox.Controls.Image.OnError(this)" alt="User" /></a></div></td>
+<td style="vertical-align: top;">
+<p>
+On ROBLOX.com, I am building my own piece of a virtual world and community. I've
+made <b>
+13</b> friends and bought
+many cool virtual items with the money I've earned. I consider myself to be a very
+good
+<select name="CharacterType" id="CharacterType">
+<option selected="selected">builder</option>
+<option>scripter</option>
+<option>designer</option>
+<option>player</option>
+<option>socialite</option>
+<option>friend</option>
+<option>manager</option>
+<option>marketer</option></select>, and it makes me think that someday, I might want to be
+<select name="RealType" id="RealType">
+<option selected="selected">an architect</option>
+<option>a programmer</option>
+<option>an engineer</option>
+<option>a game designer</option>
+<option>an advertising designer</option>
+<option>an artist</option>
+<option>a fashion designer</option>
+<option>a currency trader</option>
+<option>a CEO</option>
+<option>a middle manager</option>
+<option>an accountant</option>
+<option>John Shedletsky</option></select>.
+</p>
+<p>
+On ROBLOX,
+<select name="CharacterAction" id="CharacterAction">
+<option selected="selected">I build</option>
+<option>I play</option>
+<option>I design</option>
+<option>I create</option>
+<option>I script</option>
+<option>I manage</option></select>
+<select name="ActionNoun" id="ActionNoun">
+<option selected="selected">games</option>
+<option>characters</option>
+<option>places</option>
+<option>houses</option>
+<option>models</option>
+<<option>groups</option>
+<option>meshes</option>
+<option>badges</option>
+<option>clothing</option>
+<option>for no good reason at all</option></select>. Some of the real-world skills that ROBLOX helps me learn are:
+</p>
+<ul>
+<li>Thinking outside the box</li>
+<li>Programming</li>
+<li>Design</li>
+<li>Marketing</li>
+<li>Finances</li>
+<li>Communication</li>
+<li>Physics and geometry</li>
+<li>Expressing my creativity</li></ul>
+<p>
+I want to take the next step on ROBLOX. If I upgrade my membership on ROBLOX.com,
+I get more places, more money, and more abilities. You can see a full list of the
+benefits of Builders Club here:
+<p>
+<a href="https://www.roblox.com/Upgrades/BuildersClub.aspx" title="Builders Club Upgrade">
+https://www.roblox.com/Upgrades/BuildersClub.aspx</a></p></p>
+<p>
+Builders Club membership on ROBLOX.com is only $5.95 a month. That's less than 20¢
+a day. Please help me out.
+</p>
+<p>
+Sincerely,</p>
+<p>
+<input type="text" name="FromName" id="FromName" /></p>
+<p>
+<b>P.S.</b>
+<input type="text" name="PSText" value="Thanks!" id="PSText" size="50" /></p></td></tr>
+<tr class="EmailTemplateRow">
+<td colspan="2" style="text-align: center">
+<h1 class="EmailTemplateH1">
+Here's something I could be making with Builders Club:</h1>
+<a id="cphRoblox_cphMyRobloxContent_PlaceImage_AssetThumbnailImage" disabled="disabled" title="Welcome to the Town of Robloxia™ VIP link in desc. - a ROBLOX free game" href="/Welcome-to-the-Town-of-Robloxia-VIP-link-in-desc-item?id=20723719" style="display:inline-block;height:230px;width:420px;"><img src="http://t5ak.roblox.com/19c12ecf2f2ee4d2f091b33dadc58261" border="0" onerror="return Roblox.Controls.Image.OnError(this)" alt="Welcome to the Town of Robloxia™ VIP link in desc. - a ROBLOX free game" /></a>
+<h2><span id="cphRoblox_cphMyRobloxContent_PlaceImage_HeaderText">Welcome to the Town of Robloxi...</span></h2></td></tr>
+<tr class="EmailTemplateRow" style="height: 50px;">
+<td colspan="2" style="text-align: center">
+<input type="button" name="PreviewPrint" value="Preview and Print" id="PreviewPrint"
+onclick="PreviewAnd(1);" style="cursor: pointer;" />
+<input type="button" name="PreviewEmail" value="Send Email" id="PreviewEmail" onclick="$find('myBehaviorMaster5').show(); return false;"
+style="cursor: pointer;" /></td></tr></table></div></div></div>
+<div id="cphRoblox_cphMyRobloxContent_SendEmailBox" class="modalPopup" style="display: none;">
+<div id="cphRoblox_cphMyRobloxContent_UpdatePanel2">
+<div>
+<p style="margin: 10px; font-size: 14px; text-align: center;">
+Email addresses to send to (separate multiple emails with commas):<br />
+<input type="text" name="EmailTo" id="EmailTo" size="40" /></p>
+<div style="text-align: center; margin-left: 20px">
+<input type="button" class="MediumButton" value="Send" style="cursor: pointer" name="Send"
+id="SendButton" onclick="PreviewAnd(2);" />
+<input type="button" class="MediumButton" value="Cancel" style="cursor: pointer"
+name="Cancel" id="Cancel" onclick="$find('myBehaviorMaster5').hide(); return false;" /></div></div></div></div></div>
+<div id="Footer">
+<div class="FooterNav">
+<a id="rbxFooter_PrivacyHyperLink" href="/info/Privacy.aspx"><b>Privacy Policy</b></a>
+&nbsp;|&nbsp;
+<a id="rbxFooter_AdvertiseHyperLink" href="http://sales.roblox.com">Advertise with Us</a>
+&nbsp;|&nbsp;
+<a id="rbxFooter_ContactHyperLink" href="/info/ContactUs.aspx">Contact Us</a>
+&nbsp;|&nbsp;
+<a id="rbxFooter_AboutHyperLink" href="/info/About.aspx">About Us</a>
+&nbsp;|&nbsp;
+<a id="rbxFooter_FreeGamesHyperLink" href="/FreeGames.aspx">Free Games</a>
+&nbsp;|&nbsp;
+<a id="rbxFooter_JobsHyperLink" href="http://jobs.roblox.com">Jobs</a></div>
+<div class="FooterNav">
+<div id="rbxFooter_SEOGenreLinks" class="SEOGenreLinks"><a href='/town-and-city-games' title='Town and City Games'>Town and City</a>&nbsp;|&nbsp;<a href='/medieval-games' title='Fantasy Games'>Fantasy</a>&nbsp;|&nbsp;<a href='/sci-fi-games' title='Sci-Fi Games'>Sci-Fi</a>&nbsp;|&nbsp;<a href='/ninja-games' title='Ninja Games'>Ninja</a>&nbsp;|&nbsp;<a href='/scary-games' title='Scary Games'>Scary</a>&nbsp;|&nbsp;<a href='/pirate-games' title='Pirate Games'>Pirate</a>&nbsp;|&nbsp;<a href='/adventure-games' title='Adventure Games'>Adventure</a>&nbsp;|&nbsp;<a href='/sports-games' title='Sports Games'>Sports</a>&nbsp;|&nbsp;<a href='/funny-games' title='Funny Games'>Funny</a>&nbsp;|&nbsp;<a href='/wild-west-cowboy-games' title='Wild West Games'>Wild West</a>&nbsp;|&nbsp;<a href='/war-games' title='War Games'>War</a>&nbsp;|&nbsp;<a href='/skatepark-games' title='Skate Park Games'>Skate Park</a>&nbsp;|&nbsp;<a href='/gametutorials-games' title='Tutorial Games'>Tutorial</a></div></div>
+<p class="Legalese">
+ROBLOX, "Online Building Toy", characters, logos, names, and all related indicia are trademarks of <a id="rbxFooter_hlRobloxCorporation" href="/info/About.aspx">ROBLOX Corporation</a>, ©2011. Patents pending.
+<br />
+ROBLOX is not sponsored, authorized or endorsed by any producer of plastic building bricks, including The LEGO Group, MEGA Brands, and K'Nex,<br /> and no resemblance to the products of these companies is intended.<br />Use of this site signifies your acceptance of the <a id="rbxFooter_hlTermsOfService" href="/info/TermsOfService.aspx">Terms and Conditions</a>.
+<br /></p></div></div></div></form></body></html>

@@ -2,6 +2,49 @@
   "era": "2011",
   "files": [
     {
+      "file": "frame/outrageous/AllCSS-20110703-Outrageous2.css",
+      "date": "2011-07-03",
+      "originalUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20110630qrwef&t=Outrageous2",
+      "sourceUrl": "https://web.archive.org/web/20110703012701id_/http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20110630qrwef&t=Outrageous2"
+    },
+    {
+      "file": "frame/outrageous/head_02.jpg",
+      "date": "2011-06-29",
+      "originalUrl": "http://www.roblox.com/images/cssthemes/outrageous2/head_02.jpg",
+      "sourceUrl": "https://web.archive.org/web/20110629220128im_/http://www.roblox.com/images/cssthemes/outrageous2/head_02.jpg"
+    },
+    {
+      "file": "frame/outrageous/topNav_black.png",
+      "date": "2011-06-29",
+      "originalUrl": "http://www.roblox.com/images/cssthemes/outrageous2/topNav_black.png",
+      "sourceUrl": "https://web.archive.org/web/20110629220130im_/http://www.roblox.com/images/cssthemes/outrageous2/topNav_black.png"
+    },
+    {
+      "file": "frame/outrageous/bkg.jpg",
+      "date": "2011-07-03",
+      "originalUrl": "http://www.roblox.com/images/cssthemes/outrageous2/bkg.jpg",
+      "sourceUrl": "https://web.archive.org/web/20110703012704im_/http://www.roblox.com/images/cssthemes/outrageous2/bkg.jpg"
+    },
+    {
+      "file": "frame/HeaderGradientW800.png",
+      "date": "2011-06-15",
+      "originalUrl": "http://www.roblox.com/images/HeaderGradientW800.png",
+      "sourceUrl": "https://web.archive.org/web/20110615123040id_/http://www.roblox.com/images/HeaderGradientW800.png"
+    },
+    {
+      "file": "frame/DarkGradientW150.png",
+      "date": "2011-06-15",
+      "originalUrl": "http://www.roblox.com/images/DarkGradientW150.png",
+      "sourceUrl": "https://web.archive.org/web/20110615123005id_/http://www.roblox.com/images/DarkGradientW150.png"
+    },
+    {
+      "file": "info/help-home-20110609.html",
+      "date": "2011-06-09",
+      "originalUrl": "http://roblox.zendesk.com/home",
+      "sourceUrl": "https://web.archive.org/web/20110609185925id_/http://roblox.zendesk.com/home",
+      "state": "guest, the help center framed by /Help/Builderman.aspx"
+    },
+    {
       "file": "css/AllCSS-20110621-RBX2.css",
       "date": "2011-06-21",
       "originalUrl": "http://www.roblox.com/CSS/AllCSS.ashx?v=20110620aqrwef&t=RBX2",
@@ -115,6 +158,76 @@
       "removed": [
         "hidden form fields",
         "script tokens"
+      ]
+    },
+    {
+      "file": "frame/holidays/home-20101021-halloween.jpg",
+      "date": "2010-10-21",
+      "originalUrl": "http://www.roblox.com/My/Home.aspx",
+      "sourceUrl": "https://www.youtube.com/watch?v=cOBHXYaMy4M",
+      "state": "member, ROBLOX 3.0, Halloween, same design as June 2011; the big avatar and the title are the video's",
+      "removed": [
+        "account name and group shout (painted over)"
+      ]
+    },
+    {
+      "file": "frame/holidays/home-20101116-thanksgiving.jpg",
+      "date": "2010-11-16",
+      "originalUrl": "http://www.roblox.com/My/Home.aspx",
+      "sourceUrl": "https://www.youtube.com/watch?v=csMp1VHt1aM",
+      "state": "member, ROBLOX 3.0, Thanksgiving, same design as June 2011; pointer on Inbox",
+      "removed": [
+        "account name and group shouts (painted over)"
+      ]
+    },
+    {
+      "file": "frame/holidays/account-20101221-roblox-1.jpg",
+      "date": "2010-12-21",
+      "originalUrl": "http://www.roblox.com/My/Profile.aspx",
+      "sourceUrl": "https://www.youtube.com/watch?v=9FVfYJ2zh7o",
+      "state": "member, ROBLOX 1.0, no holiday art during Christmas",
+      "removed": [
+        "account name, status, address and place name (painted over)"
+      ]
+    },
+    {
+      "file": "frame/holidays/account-20101221-roblox-3.jpg",
+      "date": "2010-12-21",
+      "originalUrl": "http://www.roblox.com/my/profile.aspx",
+      "sourceUrl": "https://www.youtube.com/watch?v=9FVfYJ2zh7o",
+      "state": "the same member in the same minute, ROBLOX 3.0, Christmas",
+      "removed": [
+        "account names (painted over)"
+      ]
+    },
+    {
+      "file": "frame/holidays/account-20101221-outrageous-2.jpg",
+      "date": "2010-12-21",
+      "originalUrl": "http://www.roblox.com/Upgrades/BuildersClub.aspx",
+      "sourceUrl": "https://www.youtube.com/watch?v=9FVfYJ2zh7o",
+      "state": "the same member a minute later on the Outrageous Builders Club page, which keeps its own art",
+      "removed": [
+        "account names (painted over)"
+      ]
+    },
+    {
+      "file": "frame/holidays/not-approved-20101227.jpg",
+      "date": "2010-12-27",
+      "originalUrl": "http://www.roblox.com/Membership/NotApproved.aspx",
+      "sourceUrl": "https://www.youtube.com/watch?v=VGcE2gZv2m8",
+      "state": "suspended member, Reminder, Christmas background",
+      "removed": [
+        "offensive items (painted over)"
+      ]
+    },
+    {
+      "file": "frame/holidays/parents-20101229.jpg",
+      "date": "2010-12-29",
+      "originalUrl": "http://www.roblox.com/Parents/ControlPanel.aspx",
+      "sourceUrl": "https://www.youtube.com/watch?v=RElF9GYQvJs",
+      "state": "parent account, Parent Edition, ordinary sky during Christmas",
+      "removed": [
+        "account names (painted over)"
       ]
     },
     {
@@ -1646,6 +1759,17 @@
       ]
     },
     {
+      "file": "account/account-20111218-end.jpg",
+      "date": "2011-12-18",
+      "originalUrl": "http://www.roblox.com/My/Profile.aspx",
+      "sourceUrl": "https://www.youtube.com/watch?v=x-mmB-PYI3Q",
+      "state": "member, the end of the page down to the footer",
+      "removed": [
+        "personal blurb (painted over)",
+        "another program's window (cropped)"
+      ]
+    },
+    {
       "file": "moderation/not-approved-20110723-warning.jpg",
       "date": "2011-07-23",
       "originalUrl": "http://www.roblox.com/Membership/NotApproved.aspx",
@@ -1774,6 +1898,18 @@
       "originalUrl": "http://www.roblox.com/Maintenance_Page",
       "sourceUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkpmNx0DCFy8StLYQzmnUmCEU_SOLxqdHqcyEfWguFFEteaPhLRY_J5lmupAkTuRSXhtbOeBwVypMfTbv0wU0dvLUShUDkVA6SWC9pBbYJT5zGvSql5vwOy92nVqTXpEvHiYDjxrld5qM/s1600/roblox+maitenance+page.bmp",
       "sourcePage": "https://thecurrentrobloxnews.blogspot.com/2011/06/roblox-site-down.html"
+    },
+    {
+      "file": "maintenance/Maintenance.png",
+      "date": "2008-12-17",
+      "originalUrl": "http://wiki.roblox.com/index.php/File:Maintenance.png",
+      "state": "Picture on the maintenance page, pixel for pixel in maintenance-20110608.bmp. From the May 5, 2018 wiki.roblox.com dump"
+    },
+    {
+      "file": "maintenance/Logo 267 70.png",
+      "date": "2008-12-17",
+      "originalUrl": "http://wiki.roblox.com/index.php/File:Logo_267_70.png",
+      "state": "Picture on the maintenance page, pixel for pixel in maintenance-20110608.bmp. From the May 5, 2018 wiki.roblox.com dump"
     },
     {
       "file": "error-pages/doesnt-exist-20110130.html",

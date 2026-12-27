@@ -2,9 +2,10 @@
 
 Where the 2014 theme has no page body or loader of its own, it imports the 2015
 theme's directly (each route names both themes' bodies and loaders). Eras borrow from the
-era before them first (AGENTS.md), but Rewind has no 2013 theme (removed by
-the owner, November 7, 2026), so each page below borrows the next
-generation's, 2015's, with the reason no April-June 2014 page is drawn. Page
+era before them first (AGENTS.md). The 2013 theme was rebuilt after most of this
+list was written; a December 26, 2026 review of every shared page found none
+where spring 2013's body is closer to June 2014 than 2015's. Each page below
+gives its nearest evidence. Page
 names are the files in `src/lib/themes/2015/pages/` or
 `src/lib/server/themes/2015/`. AGENTS.md's rule holds here: every borrowing is
 disclosed with its real date, and adding a borrowed page adds it to this list.
@@ -15,15 +16,19 @@ No April-June 2014 capture or recording of these signed-in pages was found
 (searches of November 5, 14 and 15, 2026: references/develop/2014-search-log.md,
 references/groups/2014-search-log.md), and none from earlier in 2014 or
 2013; the December 2014-February 2015 pages are the nearest of their
-generation. Create a Badge follows February 9, 2015's recording, Create New
-Place December 21, 2014's (references/develop/2014D-place-create), and the
+generation. Create a Badge follows February 9, 2015's recording and Create New
+Place December 21, 2014's (references/develop/2014D-place-create); a May 26,
+2014 recording (`../../create-place/`) and the wiki's May 9, 2014
+template pictures (`../../develop/wiki/Templates1-3.png`) show the same Create
+Place page. The
 Audit Log is a reconstruction in both themes (no body survives).
 
 `create-badge`, `create-place`, `group-audit`, `report`
 
 The zero-membership landing (`group-join`) follows the January 17, 2015
 recording in `references/groups/2015J-no-groups/`, with the visible Building
-category populated by local group search. The standalone Developer Exchange
+category populated by local group search. A June 17, 2014 capture shows My
+Groups without a group (`../../groups/no-groups/`). The standalone Developer Exchange
 help document (`developer-exchange-help`) follows the March 11, 2015 capture in
 `references/develop/2015M-developer-exchange-help/` and dates its program details
 to that capture.
@@ -89,13 +94,11 @@ which the 2014 theme draws with June 2014's menu and tabs
 `create-catalog`, `create-hat`, `create-import`, `create-studio`,
 `create-game-items`
 
-## August 1, 2014 donor: the 2014 theme's own maintenance page
+## May 16, 2014: the 2014 theme's own maintenance page
 
-No April-June 2014 maintenance capture survives; the 2014 theme draws the
-August 1, 2014 donor (`images.rbxcdn.com/ROBLOX_Maintenance.htm` and
-`Maintenance.png`, 31 days after June, recorded in
-`references/error-pages/manifest.json#maintenance-search`). The 2015 theme draws
-its own in-window February 18, 2015 `c0.rbxcdn.com/offline.htm`.
+The [May 16, 2014 page](../../error-pages/maintenance/offline-20140516.html) is in
+the window and replaces the August 1, 2014 donor. The 2015 theme draws its own
+February 18, 2015 `c0.rbxcdn.com/offline.htm`.
 
 `maintenance`
 
@@ -114,11 +117,12 @@ places used" note is left out because Rewind has no active place limit.
 
 `develop`, `create`
 
-## November 10, 2014 donor in the June Develop shell
+## May 1, 2014 picture shows the shared Developer Exchange tab
 
-Developer Exchange has no April-June 2014 body (a March 4, 2014 302 is the
-only capture; no recording found). Both themes draw the November 10, 2014
-recording's tab with January 3, 2015's copy
+The wiki's May 1, 2014 picture
+([Devex-carousel.png](../../developer-exchange/wiki/Devex-carousel.png)) shows the
+same heading, copy, "Get it now." link and rate panel. Both themes draw the
+sharper November 10, 2014 recording's tab with January 3, 2015's copy
 (references/develop/2014N-developer-exchange-video); the 2014 theme's shell
 drops the Library tab, as June 19, 2014 shows.
 
@@ -139,19 +143,19 @@ differences; the products link follows src/lib/catalog/develop-editions.ts.
 
 `ads`, `create-game-pass`, `place-configuration`
 
-## September 6, 2014 donor, same skeleton as February 2015
+## Sets: January and April 2014 pages
 
-No Sets capture survives between January 12 and September 6, 2014;
-September's, the closer to June, is February 2015's skeleton
-(references/frame/2014-june/sets-20140906).
+The [January 12](sets-20140112.html) and [April 17, 2014](../../sets/sets-20140417.html)
+pages have February 2015's skeleton. Their Move Item dialog is the older plain box
+with a close button and a "Select Set:" list, which the 2014 theme draws;
+September 6, 2014 already has the two-button question the 2015 theme draws.
 
 `sets`
 
-## September 9, 2014 donor, the page both themes draw
+## April 8 and July 6, 2014 recordings show the shared Download page
 
-/Download has no April-June 2014 body (only redirects to it survive); both
-themes draw the September 9, 2014 page
-(references/download/2014S-september/search-log.md).
+`../../download/april/` and `../../download/july/` show the body of the
+September 9, 2014 page both themes draw (references/download/2014S-september).
 
 `download`
 

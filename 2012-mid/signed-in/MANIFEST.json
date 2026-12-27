@@ -27,7 +27,7 @@
     "modals-buttons-boxes.css": 226,
     "gamecard.css": 24
   },
-  "total_files": 115,
+  "total_files": 120,
   "files": [
     {
       "path": "abuse-report/classic_ReportAbuse-form-2048x1458.jpg",
@@ -1035,7 +1035,7 @@
       "bytes": 52793,
       "sha256": "e47c2fcb785022a4",
       "source": "/tmp/archivist-2012/work/blog_imgs/2012-07-12_the_day_that_we_ve_all_be_4.png",
-      "note": "Primary-source proof: moderator ostrichSized states TS Live Beta (TBC+) launched July 11, 2012 \u2014 AFTER June 13-14 anchor!",
+      "note": "Primary-source proof: moderator ostrichSized states TS Live Beta (TBC+) launched July 11, 2012 — AFTER June 13-14 anchor!",
       "width": 640,
       "height": 228
     },
@@ -1336,6 +1336,56 @@
       "sha256": "7317bbffde5d7ea3",
       "source": "/tmp/archivist-2013/main-miikart/hamblo-cache/jj2012-IFrameUserAdContent-1.html",
       "note": "User Ad iframe markup."
+    },
+    {
+      "path": "modals/jun2012_purchase-confirm.fragment.html",
+      "category": "modals",
+      "kind": "html-fragment",
+      "era": "2012-06",
+      "bytes": 1772,
+      "sha256": "e70f482588d5b9b0",
+      "source": "Hamblo browser cache, June-July 2012, Mr-Robot-item[1]~1.txt",
+      "note": "Verbatim #PurchaseVerificationView of the Mr. Robot hat page."
+    },
+    {
+      "path": "modals/jun2012_purchase-success.fragment.html",
+      "category": "modals",
+      "kind": "html-fragment",
+      "era": "2012-06",
+      "bytes": 1606,
+      "sha256": "3054883b1c3601bd",
+      "source": "Hamblo browser cache, June-July 2012, Mr-Robot-item[1].txt",
+      "note": "Verbatim #PurchaseConfirmationView of the Mr. Robot hat page."
+    },
+    {
+      "path": "places/jun2012_place-badges.fragment.html",
+      "category": "places",
+      "kind": "html-fragment",
+      "era": "2012-06",
+      "bytes": 4266,
+      "sha256": "2f8d7c1a12b09ce2",
+      "source": "Hamblo browser cache, June-July 2012, Welcome-To-The-Town-Of-Robloxia-place[1].txt",
+      "note": "Verbatim badge table of a place page."
+    },
+    {
+      "path": "account/jun2012_obc-profile-banner.fragment.html",
+      "category": "account",
+      "kind": "html-fragment",
+      "era": "2012-06",
+      "bytes": 540,
+      "sha256": "dba238b3291ea01e",
+      "source": "Hamblo browser cache, June-July 2012, User[4].aspx",
+      "note": "Verbatim notice above another member's Outrageous Builders Club profile."
+    },
+    {
+      "path": "catalog/jun2012_places-list.fragment.html",
+      "category": "catalog",
+      "kind": "html-fragment",
+      "era": "2012-06",
+      "bytes": 35813,
+      "sha256": "20013e4e3d476fc2",
+      "source": "Hamblo browser cache, June-July 2012, Catalog[1].aspx",
+      "note": "Title and .Assets column of Catalog.aspx?m=TopFavorites&c=9. Creator names redacted."
     }
   ]
 }

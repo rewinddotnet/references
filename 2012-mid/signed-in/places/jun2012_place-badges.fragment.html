@@ -1,0 +1,85 @@
+<div id="ctl00_cphRoblox_BadgeStatsContainer" class="BadgeStats" style="margin-top: 10px;">
+                
+<div id="BadgeStatsHeader">Badges</div>
+<hr class="PlaceItemHR BadgeStatsHR" />
+<div id="BadgeStats">
+    
+            <table class="BadgeTable">
+        
+            <tr class="BadgeRow">
+                <td class="BadgeIconColumn">
+                    <a id="ctl00_cphRoblox_PlaceBadgeStats_BadgeRepeater_ctl01_AssetThumbnailHyperLink" title="Town of Robloxia VIP!" href="/Town-of-Robloxia-VIP-item?id=83630096" style="display:inline-block;height:75px;width:75px;cursor:pointer;"><img src="http://t1ak.roblox.com/964305ccce6c04b77d22a930c5b94594" height="75" width="75" border="0" onerror="return Roblox.Controls.Image.OnError(this)" alt="Town of Robloxia VIP!" /></a> 
+                </td>
+                <td class="BadgeDescriptionColumn">
+                    <a id="ctl00_cphRoblox_PlaceBadgeStats_BadgeRepeater_ctl01_AssetNameHyperLink" title="click to view" href="/Town-of-Robloxia-VIP-item?id=83630096">Town of Robloxia VIP!</a>      
+                    <br /><br />
+                    You must join "Rebel Squad" and buy the VIP t-shirt!
+                </td>
+                <td class="BadgeStatsColumn">
+                    Rarity: 00.0% (Impossible)<br />
+                    Won yesterday: 0<br />
+                    Won ever: 98
+                </td>
+            </tr>
+        
+            <tr class="AlternatingBadgeRow">
+                <td class="BadgeIconColumn">
+                    <a id="ctl00_cphRoblox_PlaceBadgeStats_BadgeRepeater_ctl02_AssetThumbnailHyperLink" title="I visited Town of Robloxia!" href="/I-visited-Town-of-Robloxia-item?id=83629937" style="display:inline-block;height:75px;width:75px;cursor:pointer;"><img src="http://t5ak.roblox.com/48daa17dafdbc8a745a44df8c01e8436" height="75" width="75" border="0" onerror="return Roblox.Controls.Image.OnError(this)" alt="I visited Town of Robloxia!" /></a> 
+                </td>
+                <td class="BadgeDescriptionColumn">       
+                    <a id="ctl00_cphRoblox_PlaceBadgeStats_BadgeRepeater_ctl02_AssetNameHyperLink" title="click to view" href="/I-visited-Town-of-Robloxia-item?id=83629937">I visited Town of Robloxia!</a>      
+                    <br /><br />
+                    Simply join to recieve badge!
+                </td>
+                <td class="BadgeStatsColumn">
+                    Rarity: 21.9% (Challenging)<br />
+                    Won yesterday: 6620<br />
+                    Won ever: 313313
+                </td>
+            </tr>
+        
+                
+            </table>
+            <div id="BadgesShowContainer" style="display:none"><a id="BadgesShowMore">See More</a></div>
+        
+    <script type="text/javascript">
+        $(function () {
+            var maxRows = 4,
+                maxHeight = "400px",
+                table = $(".BadgeTable"),
+                tableRows = $(".BadgeTable tr"),
+                showMoreLink = $("#BadgesShowMore"),
+                collapsedHeight = 0;
+
+            badgesShowMore = function () {
+                //table.removeClass("BadgeTableCollapsed");
+                //table.css('max-height', "");
+                tableRows.show();
+                showMoreLink.text("See Less");
+                showMoreLink.unbind('click');
+                showMoreLink.bind('click', badgesShowLess);
+            }
+            badgesShowLess = function () {
+                //table.addClass("BadgeTableCollapsed");
+                //table.css('max-height', collapsedHeight + "px");
+                tableRows.hide();
+
+                for (var i = 0; i < maxRows && i < tableRows.length; i++)
+                    collapsedHeight += tableRows.slice(i, i + 1).show()
+
+                showMoreLink.text("See More");
+                showMoreLink.unbind('click');
+                showMoreLink.bind('click', badgesShowMore);
+            }
+            for (var i = 0; i < maxRows && i < tableRows.length; i++)
+                collapsedHeight += tableRows.slice(i, i + 1).height();
+
+            if (tableRows.length > maxRows || table.height() > 400) {
+                $("#BadgesShowContainer").show();
+                badgesShowLess();
+            }
+        });
+</script>
+</div>
+
+            </div>

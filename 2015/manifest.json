@@ -2,6 +2,27 @@
   "era": "2015",
   "files": [
     {
+      "file": "blog/captures/2014-12-happy-holidays-excerpt.html",
+      "originalUrl": "http://blog.roblox.com/2014/12/happy-holidays-from-roblox-2/",
+      "capture": "20141226205218",
+      "archiveUrl": "https://web.archive.org/web/20141226205218id_/http://blog.roblox.com/2014/12/happy-holidays-from-roblox-2/",
+      "role": "observed (in window). Comments left out."
+    },
+    {
+      "file": "blog/media/happy_holidays_art_feat.jpg",
+      "originalUrl": "http://blog.roblox.com/wp-content/uploads/2014/12/happy_holidays_art_feat.jpg",
+      "capture": "20150908090734",
+      "archiveUrl": "https://web.archive.org/web/20150908090734im_/http://blog.roblox.com/wp-content/uploads/2014/12/happy_holidays_art_feat.jpg",
+      "role": "Featured picture of that article."
+    },
+    {
+      "file": "error-pages/access-denied-original.png",
+      "originalUrl": "http://images.rbxcdn.com/05636e8bda24cdc11428e091e386605c.png",
+      "capture": "20160402195105",
+      "archiveUrl": "https://web.archive.org/web/20160402195105im_/http://images.rbxcdn.com/05636e8bda24cdc11428e091e386605c.png",
+      "role": "The 403 page’s picture, in the design of error-pages/wiki-uploads/20141226-access-denied.png."
+    },
+    {
       "file": "auth/feb/login-2015-02-08.html",
       "originalFile": "auth/2015F/login-20150208004256.source.html",
       "capture": "20150208004256",
@@ -20893,6 +20914,223 @@
       "viewer": "Signed out.",
       "role": "Forum search by author.",
       "sha256": "8d340d099c906c211baafdc3282c90a37ceea8484e7246582daf6b5ee9565f3e"
+    },
+    {
+      "file": "wiki/studio-20150131223410.html",
+      "date": "2015-01-31",
+      "capture": "20150131223410",
+      "originalUrl": "http://wiki.roblox.com/index.php/Studio",
+      "sourceUrl": "https://data.commoncrawl.org/ (CC-MAIN-2015-06)"
+    },
+    {
+      "file": "wiki/media/Inbox_Content.png",
+      "date": "2012-02-14",
+      "originalUrl": "http://wiki.roblox.com/images/8/8b/Inbox_Content.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Spam_chain.jpg",
+      "date": "2010-01-12",
+      "originalUrl": "http://wiki.roblox.com/images/5/5e/Spam_chain.jpg",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Spam_space.jpg",
+      "date": "2010-01-13",
+      "originalUrl": "http://wiki.roblox.com/images/4/47/Spam_space.jpg",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/HowAdsWork.png",
+      "date": "2008-11-20",
+      "originalUrl": "http://wiki.roblox.com/images/8/8b/HowAdsWork.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/AdPie.png",
+      "date": "2008-11-20",
+      "originalUrl": "http://wiki.roblox.com/images/1/16/AdPie.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Bcoverlay.png",
+      "date": "2013-11-25",
+      "originalUrl": "http://wiki.roblox.com/images/f/f1/Bcoverlay.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Tbcoverlay.png",
+      "date": "2013-11-25",
+      "originalUrl": "http://wiki.roblox.com/images/3/32/Tbcoverlay.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Obcoverlay.png",
+      "date": "2013-11-25",
+      "originalUrl": "http://wiki.roblox.com/images/3/3e/Obcoverlay.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Catalog_page.jpg",
+      "date": "2012-09-14",
+      "originalUrl": "http://wiki.roblox.com/images/9/93/Catalog_page.jpg",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Catalog_sort.jpg",
+      "date": "2012-09-14",
+      "originalUrl": "http://wiki.roblox.com/images/a/ab/Catalog_sort.jpg",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Add-To-Game.png",
+      "date": "2012-12-11",
+      "originalUrl": "http://wiki.roblox.com/images/a/a3/Add-To-Game.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Add-To-Game2.png",
+      "date": "2012-12-11",
+      "originalUrl": "http://wiki.roblox.com/images/1/1b/Add-To-Game2.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Commissions_tab.jpeg",
+      "date": "2012-12-10",
+      "originalUrl": "http://wiki.roblox.com/images/a/a1/Commissions_tab.jpeg",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/GameCreatePlaceLimit.PNG",
+      "date": "2014-01-16",
+      "originalUrl": "http://wiki.roblox.com/images/1/1d/GameCreatePlaceLimit.PNG",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/GameSavePlaceLimit.PNG",
+      "date": "2014-01-16",
+      "originalUrl": "http://wiki.roblox.com/images/d/d7/GameSavePlaceLimit.PNG",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/BasicBuildingLoby.png",
+      "date": "2014-01-16",
+      "originalUrl": "http://wiki.roblox.com/images/f/fd/BasicBuildingLoby.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/BasicBuildingZone.png",
+      "date": "2014-01-16",
+      "originalUrl": "http://wiki.roblox.com/images/c/cc/BasicBuildingZone.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Active.png",
+      "date": "2014-03-04",
+      "originalUrl": "http://wiki.roblox.com/images/f/f8/Active.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Game-and-a-Place.png",
+      "date": "2014-03-04",
+      "originalUrl": "http://wiki.roblox.com/images/1/1e/Game-and-a-Place.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/PlayerLimit.PNG",
+      "date": "2011-08-23",
+      "originalUrl": "http://wiki.roblox.com/images/0/08/PlayerLimit.PNG",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Comment.PNG",
+      "date": "2011-08-23",
+      "originalUrl": "http://wiki.roblox.com/images/0/0c/Comment.PNG",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/ChatSettings.PNG",
+      "date": "2011-08-24",
+      "originalUrl": "http://wiki.roblox.com/images/f/f8/ChatSettings.PNG",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/AccessPrivileges.PNG",
+      "date": "2011-08-24",
+      "originalUrl": "http://wiki.roblox.com/images/4/45/AccessPrivileges.PNG",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/CopyProtection.PNG",
+      "date": "2011-08-24",
+      "originalUrl": "http://wiki.roblox.com/images/d/d8/CopyProtection.PNG",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Promote_on_your_game.jpg",
+      "date": "2012-10-09",
+      "originalUrl": "http://wiki.roblox.com/images/8/88/Promote_on_your_game.jpg",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Trade_History.png",
+      "date": "2010-04-02",
+      "originalUrl": "http://wiki.roblox.com/images/1/14/Trade_History.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/GameExplorerImages.png",
+      "date": "2014-12-12",
+      "originalUrl": "http://wiki.roblox.com/images/8/85/GameExplorerImages.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/AddDecalWithToolbox.gif",
+      "date": "2014-12-12",
+      "originalUrl": "http://wiki.roblox.com/images/b/b9/AddDecalWithToolbox.gif",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/AddDecalWithGameExplorer.gif",
+      "date": "2014-12-12",
+      "originalUrl": "http://wiki.roblox.com/images/c/c4/AddDecalWithGameExplorer.gif",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/UploadShirtPageNew.png",
+      "date": "2013-11-19",
+      "originalUrl": "http://wiki.roblox.com/images/3/37/UploadShirtPageNew.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Transparent_Template.png",
+      "date": "2008-10-18",
+      "originalUrl": "http://wiki.roblox.com/images/5/51/Transparent_Template.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/HomeTab.PNG",
+      "date": "2015-01-05",
+      "originalUrl": "http://wiki.roblox.com/images/7/70/HomeTab.PNG",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Terrain.PNG",
+      "date": "2014-06-20",
+      "originalUrl": "http://wiki.roblox.com/images/9/99/Terrain.PNG",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Test.PNG",
+      "date": "2015-01-05",
+      "originalUrl": "http://wiki.roblox.com/images/9/9f/Test.PNG",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
+      "file": "wiki/media/Plugins.PNG",
+      "date": "2014-06-20",
+      "originalUrl": "http://wiki.roblox.com/images/a/a4/Plugins.PNG",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
     }
   ],
   "notes": {

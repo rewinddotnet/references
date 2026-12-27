@@ -2,6 +2,34 @@
   "era": "2010",
   "files": [
     {
+      "file": "maintenance/offline-20100127-guest.html",
+      "date": "2010-01-27",
+      "originalUrl": "http://www.roblox.com/Login/FulfillConstraint.aspx?ReturnUrl=http://www.roblox.com/Default.aspx",
+      "sourceUrl": "https://web.archive.org/web/20100127091417id_/http://www.roblox.com/Login/FulfillConstraint.aspx?ReturnUrl=http://www.roblox.com/Default.aspx",
+      "state": "guest, site offline",
+      "removed": [
+        "view state",
+        "Wayback toolbar"
+      ]
+    },
+    {
+      "file": "maintenance/offline-20100418-sitetest-guest.html",
+      "date": "2010-04-18",
+      "originalUrl": "http://sitetest.roblox.com/Login/FulfillConstraint.aspx?ReturnUrl=http%3a%2f%2fsitetest.roblox.com%2fDefault.aspx",
+      "sourceUrl": "https://web.archive.org/web/20100418181011id_/http://sitetest.roblox.com/Login/FulfillConstraint.aspx?ReturnUrl=http%3a%2f%2fsitetest.roblox.com%2fDefault.aspx",
+      "state": "guest, the public test server, offline; the footer has the genre links",
+      "removed": [
+        "view state",
+        "Wayback toolbar"
+      ]
+    },
+    {
+      "file": "maintenance/robloxteamsitedownimage1.jpg",
+      "date": "2011-04-11",
+      "originalUrl": "http://c0.roblox.com/robloxteamsitedownimage1",
+      "sourceUrl": "https://web.archive.org/web/20110411215524im_/http://c0.roblox.com/robloxteamsitedownimage1"
+    },
+    {
       "file": "account/settings-20100105-test.jpg",
       "date": "2010-01-05",
       "originalUrl": "http://wiki.roblox.com/images/3/3a/My_account.jpg",
@@ -253,6 +281,12 @@
       "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
     },
     {
+      "file": "creator/configure-place-gear-20091222.jpg",
+      "date": "2009-12-22",
+      "originalUrl": "http://wiki.roblox.com/images/8/85/Places_gearsetting.jpg",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z"
+    },
+    {
       "file": "creator/my-places-201003-member.png",
       "date": "2010-03",
       "sourceUrl": "https://www.youtube.com/watch?v=Nxbb9S80cYA&t=10s",
@@ -433,6 +467,12 @@
       "file": "groups/create-group-20100112.jpg",
       "date": "2010-01-12",
       "originalUrl": "http://wiki.roblox.com/images/3/33/Create_group.jpg",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20120507-wikidump.7z"
+    },
+    {
+      "file": "groups/group-admin-20100112.jpg",
+      "date": "2010-01-12",
+      "originalUrl": "http://wiki.roblox.com/images/d/df/Group_admin_page.jpg",
       "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20120507-wikidump.7z"
     },
     {

@@ -2,6 +2,159 @@
   "era": "2011",
   "files": [
     {
+      "file": "creator/reset-place-20110827-picker.png",
+      "date": "2011-08-27",
+      "originalUrl": "https://www.youtube.com/watch?v=92OQaYv7aQM",
+      "sourceUrl": "https://www.youtube.com/watch?v=92OQaYv7aQM&t=28s",
+      "role": "Reset Place on Configure: the three templates. The black directions belong to the video.",
+      "bytes": 426371,
+      "sha256": "c61ee781428452f043de4c3a5bd3f71e872018e5edcd12ae75b97e0ea611465e",
+      "width": 1428,
+      "height": 1071
+    },
+    {
+      "file": "creator/reset-place-20110827-tooltip.png",
+      "date": "2011-08-27",
+      "originalUrl": "https://www.youtube.com/watch?v=92OQaYv7aQM",
+      "sourceUrl": "https://www.youtube.com/watch?v=92OQaYv7aQM&t=29s",
+      "role": "Reset Place on Configure: pointer on Empty Baseplate. The black directions belong to the video.",
+      "bytes": 460165,
+      "sha256": "6888999f17f1494e67e2a00ea107d03e5827021798ed24a63063cdeacc036ffc",
+      "width": 1428,
+      "height": 1071
+    },
+    {
+      "file": "creator/reset-place-20110827-selected.png",
+      "date": "2011-08-27",
+      "originalUrl": "https://www.youtube.com/watch?v=92OQaYv7aQM",
+      "sourceUrl": "https://www.youtube.com/watch?v=92OQaYv7aQM&t=32s",
+      "role": "Reset Place on Configure: Empty Baseplate selected in teal. The black directions belong to the video.",
+      "bytes": 475706,
+      "sha256": "04cf29a7a948822535a94af00217007a2dd1ca1c668c5279d6f5b278b733af07",
+      "width": 1428,
+      "height": 1071
+    },
+    {
+      "file": "creator/reset-place-20110827-update.png",
+      "date": "2011-08-27",
+      "originalUrl": "https://www.youtube.com/watch?v=92OQaYv7aQM",
+      "sourceUrl": "https://www.youtube.com/watch?v=92OQaYv7aQM&t=35s",
+      "role": "Reset Place on Configure: pointer on Update. The black directions belong to the video.",
+      "bytes": 484169,
+      "sha256": "f549c6b0da38ce7f5b8d54975cdc046544c07fa5cf8a8af69bcfda941ccb84ca",
+      "width": 1428,
+      "height": 1071
+    },
+    {
+      "file": "creator/reset-place-20110827-saved.png",
+      "date": "2011-08-27",
+      "originalUrl": "https://www.youtube.com/watch?v=92OQaYv7aQM",
+      "sourceUrl": "https://www.youtube.com/watch?v=92OQaYv7aQM&t=39s",
+      "role": "Reset Place on Configure: the saved notice. The black directions belong to the video.",
+      "bytes": 880294,
+      "sha256": "931f7c53c5c8ac9342a85516870efc0303773146f6d5bbf5f28bda127db5636f",
+      "width": 1428,
+      "height": 1071
+    },
+    {
+      "file": "groups/visitor-20110409.png",
+      "date": "2011-04-09",
+      "originalUrl": "https://www.youtube.com/watch?v=cW5O9yt9mOc",
+      "sourceUrl": "https://www.youtube.com/watch?v=cW5O9yt9mOc&t=36s",
+      "role": "A public group seen by a signed-in visitor.",
+      "bytes": 760225,
+      "sha256": "2f5fd971c707e8154f41b24d54baecb318a9e22018d792f22208472bdb8dafac",
+      "width": 1265,
+      "height": 464
+    },
+    {
+      "file": "groups/joined-20110409.png",
+      "date": "2011-04-09",
+      "originalUrl": "https://www.youtube.com/watch?v=cW5O9yt9mOc",
+      "sourceUrl": "https://www.youtube.com/watch?v=cW5O9yt9mOc&t=46s",
+      "role": "The same group just after joining.",
+      "bytes": 621233,
+      "sha256": "8c2f141a38fc0d51f5f8c132e5c33fa09b261133386c50c4c4251e63c9637b9f",
+      "width": 1265,
+      "height": 464
+    },
+    {
+      "file": "account/ambassadors-20110619.png",
+      "date": "2011-06-19",
+      "originalUrl": "https://www.youtube.com/watch?v=_WA1PdeGZ4k",
+      "sourceUrl": "https://www.youtube.com/watch?v=_WA1PdeGZ4k&t=1s",
+      "role": "Link Inventory Summary with running and problem links.",
+      "bytes": 1029315,
+      "sha256": "db622f319786e97486c243fe170b83e125e5179b40d8ea609f3fe36e9b41217c",
+      "width": 1285,
+      "height": 723
+    },
+    {
+      "file": "forums/message-20110511-missing.html",
+      "date": "2011-05-11",
+      "originalUrl": "http://www.roblox.com/Forum/Msgs/default.aspx?MessageId=9",
+      "sourceUrl": "https://web.archive.org/web/20110511024558if_/http://www.roblox.com/Forum/Msgs/default.aspx?MessageId=9",
+      "role": "Forum error for a post that does not exist. Scripts removed.",
+      "bytes": 1148,
+      "sha256": "f637d7d8950b4c89aa07ae856c90c309ece95805336368461e1f4f33af5e4c89"
+    },
+    {
+      "file": "forums/message-20110706-unknown.html",
+      "date": "2011-07-06",
+      "originalUrl": "http://www.roblox.com/Forum/Msgs/default.aspx?MessageId=6",
+      "sourceUrl": "https://web.archive.org/web/20110706021402if_/http://www.roblox.com/Forum/Msgs/default.aspx?MessageId=6",
+      "role": "Forum error for an unknown forum. Scripts removed.",
+      "bytes": 1032,
+      "sha256": "41e37932f7e7766d1b9dd48253514645954993fa2b4d8e757e0f102322c6c92b"
+    },
+    {
+      "file": "forums/message-20111125-fast.html",
+      "date": "2011-11-25",
+      "originalUrl": "http://www.roblox.com/Forum/Msgs/default.aspx?MessageId=17",
+      "sourceUrl": "https://web.archive.org/web/20111125215844if_/http://www.roblox.com/Forum/Msgs/default.aspx?MessageId=17",
+      "role": "Forum error for posting too fast. Scripts removed.",
+      "bytes": 1119,
+      "sha256": "e564ca1f78c035e749bd8e408f36de75b05a4a6c4582e405d8f1ca9c4528af86"
+    },
+    {
+      "file": "forums/board-20110702-guest.html",
+      "date": "2011-07-02",
+      "originalUrl": "http://www.roblox.com/Forum/ShowForum.aspx?ForumID=13",
+      "sourceUrl": "https://web.archive.org/web/20110702043312if_/http://www.roblox.com/Forum/ShowForum.aspx?ForumID=13",
+      "role": "ROBLOX Talk, guest. A few topics and both ends of the list kept, scripts removed.",
+      "bytes": 14260,
+      "sha256": "4ad4db36e6abfaf16a3501ea742e11dd76d5f46929867165b29b15df67b4b588"
+    },
+    {
+      "file": "forums/board-20110702-guest.png",
+      "date": "2011-07-02",
+      "originalUrl": "http://www.roblox.com/Forum/ShowForum.aspx?ForumID=13",
+      "sourceUrl": "https://web.archive.org/web/20110702043312if_/http://www.roblox.com/Forum/ShowForum.aspx?ForumID=13",
+      "role": "Picture of the replayed page.",
+      "bytes": 439156,
+      "sha256": "72207f91883c1a6305349a1cd93a70f28275a17b7de5a9f40ad1e38811a40bc5",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file": "forums/group-20110903-guest.html",
+      "date": "2011-09-03",
+      "originalUrl": "http://www.roblox.com/Forum/ShowForumGroup.aspx?ForumGroupID=1",
+      "sourceUrl": "https://web.archive.org/web/20110903033256if_/http://www.roblox.com/Forum/ShowForumGroup.aspx?ForumGroupID=1",
+      "role": "ROBLOX forum group, guest. Scripts removed.",
+      "bytes": 8016,
+      "sha256": "24e9807819376ab09872b8ca70f944f1735761faff39b6ad6aef12473e4612aa"
+    },
+    {
+      "file": "contests/rate-script-201102.txt",
+      "date": "2011-02",
+      "originalUrl": "http://www.roblox.com/Contests/Rate.aspx?ID=42",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/Rate%5B1%5D.aspx",
+      "role": "The ballot script that writes the played and not played notes.",
+      "bytes": 768,
+      "sha256": "01aa74e036d2c93dfd3f16746241b9160d08bbd76b26518197442906cf783c5b"
+    },
+    {
       "file": "frame/outrageous/AllCSS-20110703-Outrageous2.css",
       "date": "2011-07-03",
       "originalUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx?v=20110630qrwef&t=Outrageous2",

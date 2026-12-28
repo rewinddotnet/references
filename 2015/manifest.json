@@ -2,6 +2,50 @@
   "era": "2015",
   "files": [
     {
+      "file": "auth/newlogin-rejected-20150214.png",
+      "date": "2015-02-14",
+      "originalUrl": "https://www.youtube.com/watch?v=sZp6T6xgJCs",
+      "sourceUrl": "https://www.youtube.com/watch?v=sZp6T6xgJCs&t=78s",
+      "role": "/newlogin after a refused sign-in. The user name is blacked out.",
+      "bytes": 169527,
+      "sha256": "e09f87a9d30dc4659ebf9dfdfc0269b50cca8ae5f1860a77aef597d5fbe184d1",
+      "width": 1122,
+      "height": 534
+    },
+    {
+      "file": "groups/20150125-owner-172s.png",
+      "date": "2015-01-25",
+      "originalUrl": "https://www.youtube.com/watch?v=XAlIe1wZA08",
+      "sourceUrl": "https://www.youtube.com/watch?v=XAlIe1wZA08&t=172s",
+      "role": "My Groups, owner with the Controls box.",
+      "bytes": 319070,
+      "sha256": "1d9883c9741c3e822348439d1974751aeef8ead823d71c4ecd4e78e149b5ae72",
+      "width": 1122,
+      "height": 530
+    },
+    {
+      "file": "groups/20150103-member-187s.png",
+      "date": "2015-01-03",
+      "originalUrl": "https://www.youtube.com/watch?v=_zSxHvBxQMw",
+      "sourceUrl": "https://www.youtube.com/watch?v=_zSxHvBxQMw&t=187s",
+      "role": "My Groups, member. The advertisement is blacked out.",
+      "bytes": 291357,
+      "sha256": "b79dd43adce376f66575f07a28627978bccd2b0f51a841bb35965d94cbeb5f0c",
+      "width": 1122,
+      "height": 560
+    },
+    {
+      "file": "groups/group-admin-members-20150604.png",
+      "date": "2015-06-04",
+      "originalUrl": "https://devforum.roblox.com/t/group-admin-page-error/15534/1",
+      "sourceUrl": "https://devforum.roblox.com/t/group-admin-page-error/15534/1",
+      "role": "Group Admin, Members and Join Requests.",
+      "bytes": 266712,
+      "sha256": "66004a6c6c186e9f4193a716cb3878e2992f68b7b177bcb8d349afb1b36c383f",
+      "width": 800,
+      "height": 528
+    },
+    {
       "file": "blog/captures/feed-20141221162642.xml",
       "originalUrl": "http://blog.roblox.com/feed/",
       "capture": "20141221162642",

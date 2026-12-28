@@ -2,6 +2,136 @@
   "era": "2013",
   "files": [
     {
+      "file": "create/group-items/20121023-chooser-37s.png",
+      "date": "2012-10-23",
+      "originalUrl": "https://www.youtube.com/watch?v=WjNrlkbcmoo",
+      "sourceUrl": "https://www.youtube.com/watch?v=WjNrlkbcmoo&t=37s",
+      "role": "ROBLOX Asset Builder opened for a group: Pants, Shirt and T-Shirt.",
+      "bytes": 685637,
+      "sha256": "5dff8a1240907a5a34b48449aacf524aa7e52307f742e677e78d98bab036fe7f",
+      "width": 1350,
+      "height": 570
+    },
+    {
+      "file": "create/group-items/20130726-tshirt-53s.png",
+      "date": "2013-07-26",
+      "originalUrl": "https://www.youtube.com/watch?v=0J_iRBWjxAU",
+      "sourceUrl": "https://www.youtube.com/watch?v=0J_iRBWjxAU&t=53s",
+      "role": "T-Shirt Builder for a group, with the group note.",
+      "bytes": 141690,
+      "sha256": "cc097f857624bcf705a49b84d14047f4be9d5fb6986089efac7bab97cd93442f",
+      "width": 450,
+      "height": 360
+    },
+    {
+      "file": "auth/account-deleted-20130402.png",
+      "date": "2013-04-02",
+      "originalUrl": "https://www.youtube.com/watch?v=AxsdqMdKyOw",
+      "sourceUrl": "https://www.youtube.com/watch?v=AxsdqMdKyOw&t=49s",
+      "role": "Account Deleted.",
+      "bytes": 223271,
+      "sha256": "248c1b925d6f64a53fe67ec1ceef411521aea7f6f9a9a302cf0bd90173a24406",
+      "width": 960,
+      "height": 680
+    },
+    {
+      "file": "messages/video/2013-04-02-inbox-empty.png",
+      "date": "2013-04-02",
+      "originalUrl": "https://www.youtube.com/watch?v=AxsdqMdKyOw",
+      "sourceUrl": "https://www.youtube.com/watch?v=AxsdqMdKyOw&t=40s",
+      "role": "Empty inbox.",
+      "bytes": 264801,
+      "sha256": "ec8acfbd5f590771781949d4a852df52ff400672ad7c24771f287d2066243e4f",
+      "width": 960,
+      "height": 690
+    },
+    {
+      "file": "groups/video/20130115-create-roleset-82s.png",
+      "date": "2013-01-15",
+      "originalUrl": "https://www.youtube.com/watch?v=9eHpFriHG1g",
+      "sourceUrl": "https://www.youtube.com/watch?v=9eHpFriHG1g&t=82s",
+      "role": "Create New RoleSet dialog.",
+      "bytes": 56594,
+      "sha256": "95a3ec3422826fc2c3f711bf40fc9382fb05acca0ac1df8bf9df59dcbd31c4c6",
+      "width": 400,
+      "height": 226
+    },
+    {
+      "file": "home/video/20130215-obc-10s.png",
+      "date": "2013-02-15",
+      "originalUrl": "https://www.youtube.com/watch?v=xHyTB-rfbvY",
+      "sourceUrl": "https://www.youtube.com/watch?v=xHyTB-rfbvY&t=10s",
+      "role": "Home in the Outrageous Builders Club skin.",
+      "bytes": 1002932,
+      "sha256": "792a49f3790535213243ff7ab1ae1adb5a934c88b0ebae374bf8252c2edf677a",
+      "width": 972,
+      "height": 682
+    },
+    {
+      "file": "character/video/20121218-empty-faces-29s.png",
+      "date": "2012-12-18",
+      "originalUrl": "https://www.youtube.com/watch?v=aivBAHpFzXs",
+      "sourceUrl": "https://www.youtube.com/watch?v=aivBAHpFzXs&t=29s",
+      "role": "Character Customizer with no faces owned.",
+      "bytes": 295522,
+      "sha256": "94d4630c850f86fb2b7eed7dd736430c46ad2f1bbb641af2aa4453414e590530",
+      "width": 1280,
+      "height": 568
+    },
+    {
+      "file": "friends/friends-empty-20130622.html",
+      "date": "2013-06-22",
+      "originalUrl": "http://www.roblox.com/Friends.aspx?UserID=1",
+      "sourceUrl": "https://web.archive.org/web/20130622193516if_/http://www.roblox.com/Friends.aspx?UserID=1",
+      "role": "Friends page of a user without friends, guest. Scripts removed.",
+      "bytes": 745,
+      "sha256": "3cb9caa3426f260f85c817c686f3c4b305dd616314a5f2edc3f8ac571f3faaca"
+    },
+    {
+      "file": "games/game-servers-20131126.png",
+      "date": "2013-11-26",
+      "originalUrl": "http://wiki.roblox.com/index.php/File:GameServers.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z",
+      "role": "Running servers on a game page. The coloured marks were added by the wiki's author.",
+      "bytes": 132694,
+      "sha256": "abf0fc19d582ddfca9abd7f17f36f815a8920308bbad7ddee2f5c857bb625664",
+      "width": 1408,
+      "height": 228
+    },
+    {
+      "file": "catalog/audio-item-20131126.png",
+      "date": "2013-11-26",
+      "originalUrl": "http://wiki.roblox.com/index.php/File:AudioPage.png",
+      "sourceUrl": "https://archive.org/download/wiki-wikirobloxcom/wikirobloxcom-20180505-wikidump.7z",
+      "role": "An audio item's page.",
+      "bytes": 150921,
+      "sha256": "a8be6f83db91fc98a4e04833499f9917a6d4e16ebeb1b29dcca449033a8cf41e",
+      "width": 823,
+      "height": 387
+    },
+    {
+      "file": "groups/video/20121217-group-store-owner.png",
+      "date": "2012-12-17",
+      "originalUrl": "https://arbiratorrobloxnews.wordpress.com/2012/12/17/gift-guesses-gift-5-festival-gift-of-group-fundraising/",
+      "sourceUrl": "https://arbiratorrobloxnews.wordpress.com/2012/12/17/gift-guesses-gift-5-festival-gift-of-group-fundraising/",
+      "role": "Group Store tab, owner.",
+      "bytes": 132015,
+      "sha256": "fc54bcb2ac24f7b0cf1c12280e52e637aebec3d9941140b29d5f5f2ccd840a5f",
+      "width": 655,
+      "height": 437
+    },
+    {
+      "file": "messages/quote-attribution-20130818.png",
+      "date": "2013-08-18",
+      "originalUrl": "https://foreverroblox.wordpress.com/2013/08/18/whats-happening-with-forever-roblox-18th-august-2013/",
+      "sourceUrl": "https://foreverroblox.wordpress.com/2013/08/18/whats-happening-with-forever-roblox-18th-august-2013/",
+      "role": "The line above quoted text in a reply. Names and message are blacked out.",
+      "bytes": 10548,
+      "sha256": "51f70f9ff85e1ed02f63ddd0f6a15d6a44fc56e68cc61c1e702962b450085c41",
+      "width": 755,
+      "height": 231
+    },
+    {
       "file": "frame/holiday-themes/pages/easter-guest-game-20130404.html",
       "originalUrl": "http://www.roblox.com/Catalog-Heaven-place?id=26838733",
       "capture": "20130404012103",

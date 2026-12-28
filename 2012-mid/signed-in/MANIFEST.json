@@ -30,6 +30,30 @@
   "total_files": 120,
   "files": [
     {
+      "path": "friends/requests-20120520.png",
+      "category": "friends",
+      "kind": "video-frame",
+      "era": "2012-05-20",
+      "bytes": 551782,
+      "sha256": "746c0ca180eea0aa",
+      "source": "https://www.youtube.com/watch?v=JA1PwWmeicg&t=12s",
+      "note": "Friend Requests box on the owner's profile.",
+      "width": 960,
+      "height": 684
+    },
+    {
+      "path": "friends/request-received-20120520.png",
+      "category": "friends",
+      "kind": "video-frame",
+      "era": "2012-05-20",
+      "bytes": 471330,
+      "sha256": "d75ea1d061b9a7ba",
+      "source": "https://www.youtube.com/watch?v=JA1PwWmeicg&t=22s",
+      "note": "A received friend request. The message is blacked out.",
+      "width": 960,
+      "height": 677
+    },
+    {
       "path": "abuse-report/classic_ReportAbuse-form-2048x1458.jpg",
       "category": "abuse-report",
       "kind": "screenshot",

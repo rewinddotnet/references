@@ -1,0 +1,18 @@
+// excerpt of work/2011/evidence/footage/hamblo/February-May-2011_http-roblox.com/Rate[1].aspx
+function switchvote(enable, which) {
+                var whichdiv;
+                if (which == "1") {
+                    whichdiv = $("#CanVoteFor1");
+                }
+                else {
+                    whichdiv = $("#CanVoteFor2");
+                }
+                if (enable == "true") {
+                    whichdiv.html("<div class=\"can_vote\"></div><div class=\"vote_text\">You have played this place!</div>");
+                }
+                else {
+                    whichdiv.html("<div class=\"cannot_vote\"></div><div class=\"no_vote_text\">You have not played this place yet.</div>");
+                }
+            }
+
+            

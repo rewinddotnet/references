@@ -1,0 +1,612 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>ROBLOX Blog</title>
+	<atom:link href="http://blog.roblox.com/feed/" rel="self" type="application/rss+xml" />
+	<link>http://blog.roblox.com</link>
+	<description>Empowering and informing builders.</description>
+	<lastBuildDate>Fri, 24 May 2013 00:45:43 +0000</lastBuildDate>
+	<language>en</language>
+	<sy:updatePeriod>hourly</sy:updatePeriod>
+	<sy:updateFrequency>1</sy:updateFrequency>
+	<generator>http://wordpress.org/?v=3.3.1</generator>
+		<item>
+		<title>Condense and Compress: Our Custom Binary File Format</title>
+		<link>http://blog.roblox.com/2013/05/condense-and-compress-our-custom-binary-file-format/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=condense-and-compress-our-custom-binary-file-format</link>
+		<comments>http://blog.roblox.com/2013/05/condense-and-compress-our-custom-binary-file-format/#comments</comments>
+		<pubDate>Thu, 23 May 2013 16:06:57 +0000</pubDate>
+		<dc:creator>Arseny Kapoulkine</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Tech]]></category>
+		<category><![CDATA[binary]]></category>
+		<category><![CDATA[file format]]></category>
+		<category><![CDATA[XML]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=23700</guid>
+		<description><![CDATA[Think about the performance improvements and rendering features we’ve brought to ROBLOX in the last year. Among them are featherweight parts, fast clusters, efficient collision detection and dynamic lighting. These improvements have crushed the limits – on part count, physics &#8230; <a href="http://blog.roblox.com/2013/05/condense-and-compress-our-custom-binary-file-format/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Binary-City.jpg" rel="lightbox[23700]" title="Binary City"><img class="alignleft  wp-image-23743" title="Binary City" src="http://blog.roblox.com/wp-content/uploads/2013/05/Binary-City.jpg" alt="Binary City" width="384" height="240" /></a>Think about the performance improvements and rendering features we’ve brought to ROBLOX in the last year. Among them are <a href="http://blog.roblox.com/2012/12/featherweight-parts-one-million-parts-one-roblox-world/" target="_blank">featherweight parts</a>, <a href="http://blog.roblox.com/2013/01/fast-parts-rendering-moving-parts-4-5x-faster-in-roblox/" target="_blank">fast clusters</a>, <a href="http://blog.roblox.com/2013/02/impulse-solver-gives-robloxs-physics-a-serious-speed-boost/" target="_blank">efficient collision detection</a> and <a href="http://blog.roblox.com/2013/05/lights-on-dynamic-lighting-and-shadows-are-here/" target="_blank">dynamic lighting</a>. These improvements have crushed the limits – on part count, physics simulation and aesthetic flexibility – builders once encountered and opened doors to a world of possibilities. They’ve also exposed <em>new</em> limits as builders have pushed the boundaries further than ever. In this article, we&#8217;ll explain how we&#8217;ve achieved an approximately 100x reduction in the file size of ROBLOX places and a 5-10x reduction in load/save time.<span id="more-23700"></span></p>
+<p>Think about featherweight parts. The feature, which now applies to all ROBLOX parts (as opposed to only select shapes and materials), allows you to create a ROBLOX place with tens of thousands of bricks, and have it run on both desktop and mobile devices. However, a place with tens of thousands of parts can result in a very large file. Our test place, which we&#8217;ll reference throughout this article, has 50,000 parts and weighs in at a whopping 230 megabytes. That’s big enough to affect builders in multiple ways: rendering, saving/loading, publishing, loading the place from a server and more.</p>
+<p>We decided the time was right to address the file size of ROBLOX creations – both to improve the user experience and support the development of a yet-unannounced project. To that end, we are soon going to start testing a new file format, which saves ROBLOX data in binary format rather than XML. The change will be transparent, but over time reduce the time builders spend waiting. We will roll out the new method of saving ROBLOX data slowly, starting with the temporary files created for “Play Solo” and “Start Server” sessions in ROBLOX Studio, and eventually bring it to Personal Build Server storage, place uploads and local saves.</p>
+<h1><a href="http://blog.roblox.com/wp-content/uploads/2013/05/XML-Icon.png" rel="lightbox[23700]" title="XML Icon"><img class="alignright  wp-image-23720" style="margin-bottom: 12px;" title="XML Icon" src="http://blog.roblox.com/wp-content/uploads/2013/05/XML-Icon.png" alt="XML Icon" width="205" height="205" /></a>Out with the old</h1>
+<p>File size matters. It affects the time it takes to save and load a file locally, and publish to and load content from ROBLOX.com. Additionally, there is a file-size restriction on what can be published to ROBLOX.com (builders have found workarounds by writing scripts that generate additional parts after a game has loaded).</p>
+<p>ROBLOX has long saved place data in <a href="http://en.wikipedia.org/wiki/XML">XML format</a>. It’s an intuitive, hierarchy-based format, where each object has properties, and each property has a value, and everything fits together in a nice tree of data. However, it doesn’t scale infinitely, primarily because it takes time to convert memory-readable data to a string (e.g., upon save) and there is significant redundancy. Two parts that are nearly identical are stored entirely as individual chunks of XML. Saved as XML, our test place with 50,000 parts and a file size of 230 megabytes takes 23 seconds to save and 37 seconds to load. While there are benefits, such as being human-readable (useful for debugging purposes) and forward/backward-compatible (useful in an environment where ROBLOX Studio and the ROBLOX Player are not always in version-parity), we’re growing out of the format.</p>
+<p>We considered improving our XML <a href="http://en.wikipedia.org/wiki/Parsing" target="_blank">parser</a>, but knew the benefits would be limited. We decided to go big by overhauling the format in which we save ROBLOX data.</p>
+<h1>In with the new</h1>
+<h1><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Binary-Pull-Quote.jpg" rel="lightbox[23700]" title="Binary Pull Quote"><img class="alignright" style="margin-bottom: 12px;" title="Binary Pull Quote" src="http://blog.roblox.com/wp-content/uploads/2013/05/Binary-Pull-Quote.jpg" alt="Binary Pull Quote" width="225" height="450" /></a></h1>
+<p>One of the alternatives to the text-heavy XML format is binary. There are stark contrasts between the two.</p>
+<ul>
+<li>Binary is not human-readable. However, binary data closely resembles its in-memory representation, meaning it’s easy for us to get an object that’s in memory and write it as a stream of bytes (and vice versa).</li>
+<li>Rather than a hierarchy of objects, each containing all 30-odd properties and their values, ROBLOX data is stored in groups (i.e., for each property, we save the value for all objects in the place) to reduce repetition. This also makes it easier to <em>skip</em> loading deprecated data, which might occur if we remove a part property sometime in the future. We still get the benefit of forward and backward compatibility.</li>
+</ul>
+<p>By saving a ROBLOX creation in binary format, we eliminate redundant references to properties (which cannot be added/removed by users and are often static) and reduce file sizes by roughly 10x. It&#8217;s not as simple as pushing some magical switch, though; we created a custom method of saving property values (integers) in a way that is both fast and compressible.</p>
+<h2>Converting property values for speed and compression</h2>
+<p>It starts with breaking the property value integers down to four bytes. The maximum value for each byte is 2^8-1 (or 255). Seven looks like this:</p>
+<table style="width: 40%; margin-left: 30%; margin-right: 30%; text-align: center;" border="1" cellspacing="0" cellpadding="2">
+<tbody>
+<tr>
+<td valign="top" width="160">0</td>
+<td valign="top" width="160">0</td>
+<td valign="top" width="160">0</td>
+<td valign="top" width="160">7</td>
+</tr>
+</tbody>
+</table>
+<p>And a value of 258 looks like this:</p>
+<table style="width: 40%; margin-left: 30%; margin-right: 30%; text-align: center;" border="1" cellspacing="0" cellpadding="2">
+<tbody>
+<tr>
+<td valign="top" width="160">0</td>
+<td valign="top" width="160">0</td>
+<td valign="top" width="160">1</td>
+<td valign="top" width="160">2</td>
+</tr>
+</tbody>
+</table>
+<p>Rather than store each value by row, our code stores values by column. Because most property values in ROBLOX are small, we end up with many zeros stacking. This sort of redundancy is great for compression.</p>
+<p>For example, let’s say we want to write the following integers to the file: 1, 5, 4, 258. A naïve approach would write their bytes consecutively, like this:</p>
+<table style="width: 80%; margin-left: 10%; margin-right: 10%; text-align: center;" width="470" border="1" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">1</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">5</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">4</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">1</td>
+<td valign="top" width="29">2</td>
+</tr>
+</tbody>
+</table>
+<p>But in our re-order by column, they get written as:</p>
+<table style="width: 80%; margin-left: 10%; margin-right: 10%; text-align: center;" width="470" border="1" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">0</td>
+<td valign="top" width="29">1</td>
+<td valign="top" width="29">1</td>
+<td valign="top" width="29">5</td>
+<td valign="top" width="29">4</td>
+<td valign="top" width="29">2</td>
+</tr>
+</tbody>
+</table>
+<p>This compresses much more efficiently as so many zeros are repeated.</p>
+<p>Negative numbers throw a wrench into this technique. They&#8217;re not terribly common, but they can arise in ROBLOX data when, for example, a negative number is used to offset a GUI element. After applying the mathematical operation known as <a href="http://en.wikipedia.org/wiki/Two's_complement" target="_blank">two&#8217;s complement</a> to reverse the sign <span style="font-family: Courier New;">(2^32 + (-7))</span>, negative seven looks like this:</p>
+<table style="width: 40%; margin-left: 30%; margin-right: 30%; text-align: center;" border="1" cellspacing="0" cellpadding="2">
+<tbody>
+<tr>
+<td valign="top" width="160">255</td>
+<td valign="top" width="160">255</td>
+<td valign="top" width="160">255</td>
+<td valign="top" width="160">249</td>
+</tr>
+</tbody>
+</table>
+<p>All these non-zero numbers interfere with our goal: a highly compressible byte stream of zeros. We engineered a second trick to translate negative integers into small positive integers. Anytime a value is greater than or equal to 0, we run it through this formula:</p>
+<pre style="padding-left: 30px;">2 x n</pre>
+<p>Anytime a number is less than 0, we treat it as:</p>
+<pre style="padding-left: 30px;">2 x |n| - 1</pre>
+<p>This means a value of 7 is represented as 14 <span style="font-family: Courier New;">(2 x 7)</span>. A value of -7 is represented as 13 <span style="font-family: Courier New;">(2 x |7| &#8211; 1)</span>. When we stack these numbers, the zeros accumulate and we have a very compressible file.</p>
+<table style="width: 40%; margin-left: 30%; margin-right: 30%; text-align: center;" border="1" cellspacing="0" cellpadding="2">
+<tbody>
+<tr>
+<td valign="top" width="160">0</td>
+<td valign="top" width="160">0</td>
+<td valign="top" width="160">0</td>
+<td valign="top" width="160">14</td>
+</tr>
+<tr>
+<td valign="top" width="160">0</td>
+<td valign="top" width="160">0</td>
+<td valign="top" width="160">0</td>
+<td valign="top" width="160">13</td>
+</tr>
+</tbody>
+</table>
+<p>All of these conversions and calculations happen at very little cost. For that reason, it&#8217;s much more efficient to handle this work on the front end than rely entirely on a compression algorithm.</p>
+<p>After breaking the property value integers down to bytes, we automatically run the data through <a href="https://code.google.com/p/lz4/">LZ4</a> compression, which is a lossless algorithm that quickly compresses the binary data at very little cost. This reduces the file size even further. Previously, there was no compression at this stage of the file-storage process – it only happened via <a href="http://en.wikipedia.org/wiki/Gzip">Gzip</a>’s automatic compression when a creation was transferred via HTTP to ROBLOX.com.</p>
+<h2>Testing the new format</h2>
+<p>With the binary file format and LZ4 compression, the 230 megabyte ROBLOX place is reduced to less than 1 megabyte. After Gzip&#8217;s compression, the file is around 100 kilobytes. Here are results of a couple tests we ran internally:</p>
+<p style="padding-bottom: 0px;"><strong>Test 1<br />
+</strong>We built a test place with 50,000 parts, 150,000 ManualWeld joints and 8 million voxels.</p>
+<table style="margin-bottom: 16px; margin-left: 5%; margin-right: 5%;" width="90%" cellspacing="0" cellpadding="2">
+<tbody>
+<tr>
+<td valign="top" width="213"></td>
+<td valign="top" width="213"><strong>XML</strong></td>
+<td valign="top" width="213"><strong>Binary</strong></td>
+</tr>
+<tr style="background-color: #e0e0e0;">
+<td valign="top" width="213"><strong>Size</strong></td>
+<td valign="top" width="213">230 mb</td>
+<td valign="top" width="213">600 kb</td>
+</tr>
+<tr>
+<td valign="top" width="213"><strong>Size (after Gzip)</strong></td>
+<td valign="top" width="213">3.9 mb</td>
+<td valign="top" width="213">93 kb</td>
+</tr>
+<tr style="background-color: #e0e0e0;">
+<td valign="top" width="213"><strong>Load time</strong></td>
+<td valign="top" width="213">27 seconds</td>
+<td valign="top" width="213">3.7 seconds</td>
+</tr>
+<tr>
+<td valign="top" width="213"><strong>Save time</strong></td>
+<td valign="top" width="213">20 seconds</td>
+<td valign="top" width="213">0.5 seconds</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Test 2<br />
+</strong>We tested <a href="http://www.roblox.com/Welcome-to-the-Neighborhood-of-Robloxia-V-3-place?id=92898409" target="_blank">Welcome to the Neighborhood of ROBLOXia</a>, an actual ROBLOX level built with 40,000 parts. The level does not include many joints, which explains the difference in numbers compared to the test place. Many intrepid builders have stripped joints from their levels via script to reduce file size, but at the loss of physical simulation. This should simplify life for them.</p>
+<table style="margin-bottom: 16px; margin-left: 5%; margin-right: 5%;" width="90%" cellspacing="0" cellpadding="2">
+<tbody>
+<tr>
+<td valign="top" width="213"></td>
+<td valign="top" width="213"><strong>XML</strong></td>
+<td valign="top" width="213"><strong>Binary</strong></td>
+</tr>
+<tr style="background-color: #e0e0e0;">
+<td valign="top" width="213"><strong>Size</strong></td>
+<td valign="top" width="213">112 mb</td>
+<td valign="top" width="213">1 mb</td>
+</tr>
+<tr>
+<td valign="top" width="213"><strong>Size (after Gzip)</strong></td>
+<td valign="top" width="213">3.5 mb</td>
+<td valign="top" width="213">700 kb</td>
+</tr>
+<tr style="background-color: #e0e0e0;">
+<td valign="top" width="213"><strong>Load time</strong></td>
+<td valign="top" width="213">15 seconds</td>
+<td valign="top" width="213">2 seconds</td>
+</tr>
+<tr>
+<td valign="top" width="213"><strong>Save time</strong></td>
+<td valign="top" width="213">9 seconds</td>
+<td valign="top" width="213">0.2 seconds</td>
+</tr>
+</tbody>
+</table>
+<p><em>Note: load/save times are from the server; Studio save time is the same, Studio load time is slightly longer since it does some extra work to set up a system that handles undo/redo.</em></p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Binary-Banner.jpg" rel="lightbox[23700]" title="Binary-Banner"><img class="aligncenter  wp-image-23724" title="Binary-Banner" src="http://blog.roblox.com/wp-content/uploads/2013/05/Binary-Banner.jpg" alt="Binary-Banner" width="487" height="28" /></a></p>
+<p>In both tests, there are improvements on the order of a 100x reduction in file size and 5-10x reduction in load/save time. As stated at the beginning of this article, we will roll out the binary file format slowly, starting with temporary files that are created when you start a play session via ROBLOX Studio using “Play Solo” or “Start Server”. We have done due diligence to ensure this won’t corrupt your data, but we will be <a href="http://www.roblox.com/Forum/ShowForum.aspx?ForumID=14">seeking feedback</a> if you notice any odd behavior (e.g., your parts are not appearing as they should or, more unlikely, you cannot open a file).</p>
+<p>We will eventually begin storing data in binary format for Personal Build Server and local saves. At that time, you should start to see a greater benefit. Our hope is you’ll simply ease into a smoother build, save and publish process, and enjoy a subtle, but significant increase in the quality of the ROBLOX experience.</p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/condense-and-compress-our-custom-binary-file-format/feed/</wfw:commentRss>
+		<slash:comments>14</slash:comments>
+		</item>
+		<item>
+		<title>Sneak Peek: Memorial Day Sale</title>
+		<link>http://blog.roblox.com/2013/05/sneak-peek-memorial-day-sale/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=sneak-peek-memorial-day-sale</link>
+		<comments>http://blog.roblox.com/2013/05/sneak-peek-memorial-day-sale/#comments</comments>
+		<pubDate>Wed, 22 May 2013 21:46:49 +0000</pubDate>
+		<dc:creator>Christina McGrath</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[sale]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=23646</guid>
+		<description><![CDATA[Happy (upcoming) Memorial Day! We&#8217;ll be having a massive sale to celebrate the holiday weekend, and each and every item were voted into the sale by users! We&#8217;re going to go over some of the discounted items in this article, &#8230; <a href="http://blog.roblox.com/2013/05/sneak-peek-memorial-day-sale/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/IMG_MemorialDaySale2013.png" rel="lightbox[23646]" title="IMG_MemorialDaySale2013"><img class="alignright  wp-image-23696" title="IMG_MemorialDaySale2013" src="http://blog.roblox.com/wp-content/uploads/2013/05/IMG_MemorialDaySale2013.png" alt="" width="252" height="252" /></a>Happy (upcoming) Memorial Day! We&#8217;ll be having a massive sale to celebrate the holiday weekend, and each and every item were voted into the sale by users! We&#8217;re going to go over <em>some</em> of the discounted items in this article, but not <em>all</em> of them. There will be several surprise deals that you&#8217;ll only be able to find during the sale itself, so make and sure to keep checking out our <a href="http://www.roblox.com/Catalog/">catalog </a>throughout the upcoming week. The Memorial Day sale officially begins Friday, May 24th, and runs all the way through Wednesday, May 29th. <span id="more-23646"></span></p>
+<p><strong>Hats that will become limited:</strong></p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/valkyrieswordssk9.png" rel="lightbox[23646]" title="valkyrieswordssk9"><img class="aligncenter  wp-image-23655" title="valkyrieswordssk9" src="http://blog.roblox.com/wp-content/uploads/2013/05/valkyrieswordssk9.png" alt="" width="422" height="152" /></a></p>
+<ul>
+<li><a href="http://www.roblox.com/Valkyrie-Helm-item?id=1365767">Valkyrie Helm</a></li>
+<li><a href="http://www.roblox.com/Sword-pack-item?id=19398258">Sword pack</a></li>
+<li><a href="http://www.roblox.com/Sk9r-Boi-item?id=16412796">Sk9r Boi</a></li>
+</ul>
+<p><strong>Hats that are going <em>back</em> on sale:</strong></p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/hatsbackonsale.png" rel="lightbox[23646]" title="hatsbackonsale"><img class="aligncenter  wp-image-23650" title="hatsbackonsale" src="http://blog.roblox.com/wp-content/uploads/2013/05/hatsbackonsale.png" alt="" width="383" height="153" /></a></p>
+</div>
+<ul>
+<li><a href="http://www.roblox.com/Blue-Plaid-Fedora-item?id=15929967">Blue Plaid Fedora </a></li>
+<li><a href="http://www.roblox.com/Headstack-item?id=1080950">Headstack </a></li>
+<li><a href="http://www.roblox.com/Sk10r-Boi-item?id=47702745">Sk10r Boi </a></li>
+</ul>
+<p><strong>Hats already on sale that will be FURTHER discounted:</strong></p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/saleitems.png" rel="lightbox[23646]" title="saleitems"><img class="aligncenter  wp-image-23656" title="saleitems" src="http://blog.roblox.com/wp-content/uploads/2013/05/saleitems.png" alt="" width="613" height="164" /></a></p>
+<ul>
+<li><a href="http://www.roblox.com/Bluesteel-Crown-item?id=106689991">Bluesteel Crown</a></li>
+<li><a href="http://www.roblox.com/8-Ball-Headphones-item?id=60674565">8 Ball Headphones</a></li>
+<li><a href="http://www.roblox.com/Mr-Hatbot-item?id=18015836">Mr. Hatbot</a></li>
+<li><a href="http://www.roblox.com/Classic-Swordpack-Throwback-item?id=106690045">Classic Swordpack Throwback</a></li>
+</ul>
+<p>We also had users vote on their favorite re-textured hats on ROBLOX. The vote was so close, that we decided to choose two of the top ranked hats to become yours to own.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/retextures2.png" rel="lightbox[23646]" title="retextures"><img class="aligncenter size-full wp-image-23686" title="retextures" src="http://blog.roblox.com/wp-content/uploads/2013/05/retextures2.png" alt="" width="517" height="172" /></a></p>
+<ul>
+<li>Bluesteel Bathysphere</li>
+<li>Crimsonwrath, Lord of the Magma</li>
+</ul>
+<p>Again, keep yourself tuned in to the Catalog to find these items, and many other surprise items we haven&#8217;t mentioned that will go on sale throughout the week!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/sneak-peek-memorial-day-sale/feed/</wfw:commentRss>
+		<slash:comments>252</slash:comments>
+		</item>
+		<item>
+		<title>Aperson1890 Proves Building is Constructive at Maker Faire</title>
+		<link>http://blog.roblox.com/2013/05/aperson1890-proves-building-is-constructive-at-maker-faire/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=aperson1890-proves-building-is-constructive-at-maker-faire</link>
+		<comments>http://blog.roblox.com/2013/05/aperson1890-proves-building-is-constructive-at-maker-faire/#comments</comments>
+		<pubDate>Tue, 21 May 2013 23:45:31 +0000</pubDate>
+		<dc:creator>Andrew Haak</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[building]]></category>
+		<category><![CDATA[Maker Faire]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=23537</guid>
+		<description><![CDATA[Looking back, there are a lot of Maker Faire stories to tell. I talked with independent game developers about the potential of distributing a game on ROBLOX. I talked with parents who were looking to guide the play habits of &#8230; <a href="http://blog.roblox.com/2013/05/aperson1890-proves-building-is-constructive-at-maker-faire/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/aperson1890-Building-at-Maker-Faire.jpg" rel="lightbox[23537]" title="aperson1890 Building at Maker Faire"><img class="alignleft  wp-image-23539" title="aperson1890 Building at Maker Faire" src="http://blog.roblox.com/wp-content/uploads/2013/05/aperson1890-Building-at-Maker-Faire.jpg" alt="aperson1890 Building at Maker Faire" width="389" height="238" /></a>Looking back, there are a lot of <a href="http://bloxcon.roblox.com/makerfaire" target="_blank">Maker Faire</a> stories to tell. I talked with independent game developers about the potential of distributing a game on ROBLOX. I talked with parents who were looking to guide the play habits of their children down productive paths. I talked with former ROBLOX builders who, after witnessing dynamic lighting and other modern features, headed home to revive their dormant accounts. I saw a maker wearing a 3D-printer backpack buy a ROBLOX fedora before striking a pose for me (I was photographing the booth). But probably the most memorable story was that of <a href="http://www.roblox.com/User.aspx?ID=870691" target="_blank">aperson1890</a>, a longtime ROBLOX builder, 2012 RGC 2012 <a title="RGC 2012: Observations from the First-ever ROBLOX Hackathon" href="http://blog.roblox.com/2012/07/rgc-2012-observations-from-the-first-ever-roblox-hackathon/">Hackathon</a> winner, and up-and-coming programmer who was in the booth all weekend.<span id="more-23537"></span></p>
+<p>It was hard not to be intrigued by aperson1890. On Saturday morning, he set up shop at a laptop on the build table. He pulled out a file folder of sketches and notes, thoughts and ideas. He turned on some K-pop via YouTube. He started building, his ultra-patient parents spectating from the booth&#8217;s fringe.</p>
+<p>Later in the day, I sat down in an open chair next to him. He showed me his progress in translating sketched designs into tangible ROBLOX builds and, only half joking, told me he never finishes anything &#8212; and that these projects probably wouldn&#8217;t be any different. To my surprise, he did manage to complete a slightly less ambitious project on Sunday: back at what became &#8220;his&#8221; corner-booth workstation, aperson1890 built the <a href="http://www.roblox.com/ROBLOX-Booth-at-Maker-Faire-Bay-Area-2013-place?id=116034291" target="_blank">Maker Faire booth in ROBLOX</a> for everyone to see.</p>
+<p>&#8220;I started playing Sword Fight on the Heights for a little bit but when I lost my connection I started building stuff since ROBLOX Studio doesn&#8217;t require an internet connection,&#8221; recalls aperson1890. &#8220;I didn&#8217;t really know what to build at the time, so I decided, &#8216;why not the booth?&#8217; I worked on that for all the second the day and an hour of the first day.&#8221;</p>
+<div id="attachment_23549" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Maker-Faire-ROBLOX-Build.jpg" rel="lightbox[23537]" title="Maker Faire ROBLOX Build by aperson1890"><img class="wp-image-23549" title="Maker Faire ROBLOX Build by aperson1890" src="http://blog.roblox.com/wp-content/uploads/2013/05/Maker-Faire-ROBLOX-Build.jpg" alt="Maker Faire ROBLOX Build by aperson1890" width="614" height="294" /></a><p class="wp-caption-text">Just imagine hundreds of other people and exhibitors, and you&#39;re practically there!</p></div>
+<p>He built everything from scratch by surveying the surroundings and translating a couple sketches (one of which was the big, red Maker Faire robot that stood outside our booth with its gorilla-like stature).</p>
+<p>The ongoing project caught the attention of just about every ROBLOX staffer who manned the booth. We were impressed not only with his building prowess, but also his sharp, self-taught ability to write Lua scripts, Java and C++. After interacting with aperson1890 &#8212; or Dante, as he&#8217;s known outside ROBLOX &#8212; we even brought up the idea of having the 16-year-old spend some of his summer free time with ROBLOX developers at our downtown San Mateo office.</p>
+<p>Right place at the right time? Maybe. But aperson1890 has been self-organizing and developing his technical chops for years. That&#8217;s the type of person we like. It all started more than four years ago, when he read a scripting tutorial on the ROBLOX Wiki that introduced what he calls the &#8220;dot.&#8221;</p>
+<p>&#8220;Game dot, workspace dot, all that,&#8221; he says. &#8220;I got really interested in Lua coding, so I learned more. After a few years, I sort of mastered it, and then I went into other languages like Java and C++.&#8221;</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/aperson1890-Browsing-Sketches.jpg" rel="lightbox[23537]" title="aperson1890 Browsing Sketches"><img class="alignnone  wp-image-23597" title="aperson1890 Browsing Sketches" src="http://blog.roblox.com/wp-content/uploads/2013/05/aperson1890-Browsing-Sketches.jpg" alt="aperson1890 Browsing Sketches" width="614" height="342" /></a></p>
+<p>Now, he&#8217;s constantly working on small projects. On the Monday following Maker Faire, it was Minesweeper and an ant farm, which he&#8217;s developing as a project for his AP computer science class. The ants randomly move around and respond to food and pheromones, and he&#8217;s planning to make it more of a game by allowing players to manipulate the ants and environment, and see how things shake out. He credits ROBLOX for giving him a medium of developing his coding knowledge and launching him into other programming languages.</p>
+<p>There were plenty of other sights and sounds to consume at Maker Faire Bay Area 2013. For an inside look at ROBLOX&#8217;s &#8220;Editors Choice&#8221;-winning booth and other exhibitors, <a title="Photo Gallery: Live from Maker Faire Bay Area 2013" href="http://blog.roblox.com/2013/05/photo-gallery-live-from-maker-faire-bay-area-2013/">check out the photo gallery we published live from the event</a> or watch this quick video of footage we captured in and out of the ROBLOX booth.</p>
+<p style="text-align: center;"><iframe src="http://www.youtube.com/embed/l5QOM6gXf_4?rel=0" frameborder="0" width="530" height="350" allowfullscreen></iframe></p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/aperson1890-proves-building-is-constructive-at-maker-faire/feed/</wfw:commentRss>
+		<slash:comments>53</slash:comments>
+		</item>
+		<item>
+		<title>Developer&#8217;s Journal: Stylized and Efficient Level Design</title>
+		<link>http://blog.roblox.com/2013/05/developers-journal-stylish-and-efficient-level-design/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=developers-journal-stylish-and-efficient-level-design</link>
+		<comments>http://blog.roblox.com/2013/05/developers-journal-stylish-and-efficient-level-design/#comments</comments>
+		<pubDate>Tue, 21 May 2013 01:01:40 +0000</pubDate>
+		<dc:creator>MahPizzaIsHere</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[building]]></category>
+		<category><![CDATA[developers journal]]></category>
+		<category><![CDATA[level design]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=23542</guid>
+		<description><![CDATA[Last month, we gave builders an opportunity to write for the ROBLOX blog. We received a wealth of thoughtful submissions and quickly started working with potential authors on articles that leverage their unique experience and expertise. MahPizzaIsHere has established himself &#8230; <a href="http://blog.roblox.com/2013/05/developers-journal-stylish-and-efficient-level-design/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><em><a href="http://blog.roblox.com/wp-content/uploads/2013/05/developersjournalpizza.png" rel="lightbox[23542]" title="developersjournalpizza"><img class="alignleft  wp-image-23204" title="developersjournalpizza" src="http://blog.roblox.com/wp-content/uploads/2013/05/developersjournalpizza.png" alt="" width="392" height="294" /></a></em></p>
+<p><em>Last month, we gave builders an opportunity to write for the ROBLOX blog. We received a wealth of thoughtful submissions and quickly started working with potential authors on articles that leverage their unique experience and expertise. MahPizzaIsHere has established himself as a premiere builder and level designer, and today discusses his techniques for designing stylized, but efficient first-person-shooter levels.</em></p>
+<p>Hello, I’m <a href="http://www.roblox.com/User.aspx?ID=16455123">MahPizzaIsHere</a>, and I’m a member of StudioMM. I’ve been tasked with designing and building all the maps for <a href="http://www.roblox.com/Borderline-WIP-place?id=52949677">Borderline</a>, a highly anticipated first-person shooter that&#8217;s been <a title="Borderline Could Be ROBLOX’s Summer Blockbuster FPS" href="http://blog.roblox.com/2013/01/borderline-could-be-robloxs-summer-blockbuster-fps/">in development</a> for some time now.<span id="more-23542"></span></p>
+<h2>Crowd-sourcing: a fine line<strong><em><br />
+</em></strong></h2>
+<p>Much of game development is focused on programming, and with good reason–the average ROBLOX game designer spends many hours slaving over their code. This means map development often gets put on the back burner. A common solution to this problem is to crowd-source maps, which has been attempted with varying degrees of success. Games that feature simple design aesthetics often find success with crowd-sourcing because asking builders to put a few hours into level design isn’t that big of a burden to anyone involved. Crowd-sourcing maps to a game with a more complex and detailed design aesthetic, on the other hand, is much harder. Borderline fits in the latter category, and that’s where I come in.</p>
+<h2>Grounded in realism: environments based on real locales</h2>
+<p>From the beginning, StudioMM wanted Borderline to have a certain element of realism, so building maps that exist in the real world was of paramount importance. This lead to the creation of several real places, including <a href="http://www.roblox.com/Corregidor-place?id=57634343">Corregidor</a>, an island in the Philippines, <a href="http://www.roblox.com/Sarir-Oil-Field-place?id=46588872">Sarir Oil Field</a>, the largest oil field in Libya, and <a href="http://www.roblox.com/Manhattan-Project-place?id=57634389">Manhattan Project</a>, based on New York City’s Manhattan Bridge. These locations are designed to tie into a storyline; my maps are not arbitrary. Realism and continuity create a deeper connection between player and map, and I want players to feel like they&#8217;re fighting for something meaningful.</p>
+<p><a title="Manhattan Project 7" href="http://blog.roblox.com/wp-content/uploads/2013/05/Manhattan-Project-7.png" rel="lightbox[23177]" target="_blank"><img class="alignnone" title="Manhattan Project 7" src="http://blog.roblox.com/wp-content/uploads/2013/05/Manhattan-Project-7.png" alt="" width="614" height="267" /></a></p>
+<h2>Balance: size, detail and brick count</h2>
+<p>When I was originally tasked with creating the maps for Borderline, it was with the understanding that the environments would be large, extremely detailed, and low on brick count. I realize this sounds contradictory–and therein lies the rub. Having to balance size, detail and brick count is difficult, but I’ve developed methods that allow me to do all three.</p>
+<p>One of the methods I’ve adopted is &#8220;dynamic terrain.&#8221; Dynamic terrain is a very important part of my style. Essentially, it is the use of CFramed parts to create an uninterrupted, but non-flat surface for the environment. Each brick is matched with the edge of its neighbor and rotated based off that edge. Although there are several methods that builders use, I prefer using <a href="http://wiki.roblox.com/index.php/User:Anaminus/CmdUtl" target="_blank">Anaminus’s Command Utility v5 plugin</a>. Among its functions is “edge select,” which lets you efficiently create dynamic terrain. Builders <a href="http://www.roblox.com/Compound-place?id=56243423" target="_blank">samaxis</a>, <a href="http://www.roblox.com/Countryside-place?id=4303346" target="_blank">finwei</a>, and yours truly are considered pioneers of its use and have excellent examples in their places. Typically, I use rotate increments of five degrees. This way, terrain is neither too harsh nor too subtle.</p>
+<p>Though it’s a time consuming method, dynamic terrain appears to be extremely detailed and uses very few bricks. It’s also the perfect solution to building extremely large maps&#8211;you can make the individual parts large, leading to a detailed map without using excessive bricks.</p>
+<p>I&#8217;ve also learned to limit the temptation to copy and paste parts. Doing this may cause your brick count to skyrocket before you know it and there&#8217;s usually a more efficient way to achieve the look you seek. Every single decision you make when building competitive levels needs to revolve around being efficient. Though this requires more time, it ensures your work will be the most accurate representation of what you had in mind, as you’ll be forced to create several revisions. Re-visiting your work time and time again will help you catch bugs, both minor and major.</p>
+<p><a title="Corregidor 2" href="http://blog.roblox.com/wp-content/uploads/2013/05/Corregidor-2.png" rel="lightbox[23177]" target="_blank"><img class="alignnone" title="Corregidor 2" src="http://blog.roblox.com/wp-content/uploads/2013/05/Corregidor-2.png" alt="" width="614" height="267" /></a></p>
+<h2>Balance: planning for gameplay</h2>
+<p>Borderline seeks to combine hi-tech vehicular combat with classic infantry operations, which creates a substantial problem: the infantryman obviously wants intense action, but armored units want wide open spaces to maneuver. I&#8217;ve turned to well known shooters (Battlefield 3, for example) for answers, and have found that these games have massive environments, but attract infantry to certain choke points and strategic objectives. On Corregidor, for example, I envision jets flying over the thousands of studs of island but perhaps 80 percent of infantry clustered around one objective. Ideally, my solution will please both parties.</p>
+<p>Although maps tend to develop a flow organically as players learn the routes and tricks, planning how a battle will progress and take shape is a very important part in competitive level design. This is especially important in games with <a href="http://tf2wiki.net/wiki/Control_points" target="_blank">capture points</a> or <a href="http://battlefield.wikia.com/wiki/Rush" target="_blank">rush modes</a>, where everything has to be balanced so both teams have an equal chance to succeed. I consider the distance of each team from capture points at any given moment, and space elements accordingly. Additionally, I plan out how much cover I will provide and its location. Corregidor, being very vehicle-based, is a lot of open space. Sarir Oil Field, designed to blend infantry and armored warfare, has a lot of cover around capture points but less in between, which will hopefully allow mobility between points but also encourage intense firefights. Manhattan Project is almost exclusively for infantry, and thus has dense cover throughout.</p>
+<h2>Style</h2>
+<p><strong></strong>My building style has been described as sweeping, industrial, and simple. I often use Google Images as a resource to refer to pictures of things that I can’t accurately picture in my head. I’ve been able to build oil wells, shipping crates, tankers and cranes extremely realistically by referring to images on the internet. To re-iterate, I build these structures with a question in the back of my mind: “how can I make this as realistic as possible while using the least amount of bricks?”</p>
+<h2><span style="color: #000000; font-weight: bold;">Maintaining interest</span></h2>
+<p><strong></strong>Having built for years on ROBLOX has taken some dedication. It&#8217;s very easy to lose interest in projects and quit before completion in search of inspiration elsewhere. In order to stifle this feeling, I’ve taken the lead in marketing Borderline. I’m constantly posting pictures of my maps on <a href="https://twitter.com/3DTickles">Twitter</a> and reading the comments section of Borderline so I can process feedback in the form of place updates. The feedback loop keeps me interested in continuing to do high-quality work during Borderline&#8217;s development.</p>
+<p><a title="Sarir Oil Field 17" href="http://blog.roblox.com/wp-content/uploads/2013/05/Sarir-Oil-Field-17.png" rel="lightbox[23177]" target="_blank"><img class="alignnone" title="Sarir Oil Field 17" src="http://blog.roblox.com/wp-content/uploads/2013/05/Sarir-Oil-Field-17.png" alt="" width="612" height="267" /></a></p>
+<h2>Final word</h2>
+<p><strong></strong>We’re hopeful that the Borderline project will be finished by the middle of summer. Working on this game has taught me how to be a creative problem solver, and how to work well with others (even if they are half way around the world). It’s been a really rewarding experience.</p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/developers-journal-stylish-and-efficient-level-design/feed/</wfw:commentRss>
+		<slash:comments>37</slash:comments>
+		</item>
+		<item>
+		<title>Weekly ROBLOX Roundup: May 17th, 2013</title>
+		<link>http://blog.roblox.com/2013/05/weekly-roblox-roundup-may-17th-2013/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=weekly-roblox-roundup-may-17th-2013</link>
+		<comments>http://blog.roblox.com/2013/05/weekly-roblox-roundup-may-17th-2013/#comments</comments>
+		<pubDate>Mon, 20 May 2013 02:14:22 +0000</pubDate>
+		<dc:creator>Andrew Haak</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Weekly ROBLOX Roundup]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=23452</guid>
+		<description><![CDATA[Every week, we’re busy telling the stories behind our platform, our technology and our place in the gaming and technology industries. For those of you who catch up with ROBLOX over the weekend, the Weekly ROBLOX Roundup collects the best &#8230; <a href="http://blog.roblox.com/2013/05/weekly-roblox-roundup-may-17th-2013/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2013/01/Weekly-ROBLOX-Roundup-V2.jpg" rel="lightbox[23452]" title="Weekly ROBLOX Roundup Logo, V2"><img class="alignright" title="Weekly ROBLOX Roundup Logo, V2" src="http://blog.roblox.com/wp-content/uploads/2013/01/Weekly-ROBLOX-Roundup-V2.jpg" alt="Weekly ROBLOX Roundup Logo, V2" width="326" height="132" /></a>Every week, we’re busy telling the stories behind our platform, our technology and our place in the gaming and technology industries. For those of you who catch up with ROBLOX over the weekend, the Weekly ROBLOX Roundup collects the best stuff to hit our various avenues of publication in the last week. This time: how to make your <strong>dynamic lighting and shadows</strong> look amazing, renting plots of land in <strong>KlamKnights City</strong>, our weekend at <strong>Maker Faire Bay Area</strong>, tips for submitting to the <strong>ROBLOX Film Fest</strong>, <strong>Team Zombie Defence Tycoon</strong>, and other bits and pieces. Enjoy.<span id="more-23452"></span></p>
+<hr size="1" />
+<h1>Seven-day Blog Recap</h1>
+<h2>How to make your dynamic lighting look amazing</h2>
+<p>While there is a considerable benefit to simply enabling dynamic lighting in your place &#8212; that is, your parts immediately cast realistic shadows &#8212; ROBLOX builders have found many ways to manipulate <a href="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-Titanic-Sinking.jpg" rel="lightbox[23452]" title="ROBLOX Titanic Sinking"><img class="alignleft" style="margin-top: 12px;" title="ROBLOX Titanic Sinking" src="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-Titanic-Sinking-300x130.jpg" alt="ROBLOX Titanic Sinking" width="300" height="130" /></a>the feature for much more impressive and immersive effects. In this article, we had four <strong><a title="Builders’ Tips for Beautiful Uses of Dynamic Lighting" href="http://blog.roblox.com/2013/05/builders-tips-for-beautiful-uses-of-dynamic-lighting/">proven dynamic lighting aficionados provide tips, techniques and resources</a></strong> for creating amazing atmosphere. From beginner to advanced, there&#8217;s something for everyone who&#8217;s looking to make their mark with dynamic lighting.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Cold-Fusion-by-Spacek531.jpg" rel="lightbox[23452]" title="Cold Fusion by Spacek531"><img class="alignnone  wp-image-23272" title="Cold Fusion by Spacek531" src="http://blog.roblox.com/wp-content/uploads/2013/05/Cold-Fusion-by-Spacek531.jpg" alt="Cold Fusion by Spacek531" width="614" height="288" /></a></p>
+<h2>KlamKnights City, a personal server where you earn the right to build</h2>
+<p>There are many Personal Build Servers on ROBLOX, but KlamKnights City separates itself from the crowd by renting out plots of land to members of the KlamKnights group. Having not seen anything quite like this before, Alan got in touch with the owners of KlamKnights City to discuss how they manage their land and what they strive to accomplish in their bustling, ever-changing place. To learn more about another example of how ROBLOX builders demonstrate entrepreneurship, <strong><a title="Spotlight: KlamKnights City, by Aaronstone4real &amp; Klamman" href="http://blog.roblox.com/2013/05/spotlight-aaronstone4real-klammans-klamknights-city/">read the complete blog article</a></strong>.</p>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/04/Maker-Faire-Bay-Area-2013-Badge.png" rel="lightbox[23452]" title="Maker Faire Bay Area 2013 Badge"><img class="alignright  wp-image-21732" title="Maker Faire Bay Area 2013 Badge" src="http://blog.roblox.com/wp-content/uploads/2013/04/Maker-Faire-Bay-Area-2013-Badge.png" alt="Maker Faire Bay Area 2013 Badge" width="159" height="159" /></a>ROBLOX&#8217;s Maker Faire weekend extravaganza</h2>
+<p>We&#8217;ve been hyping up our &#8220;<a title="Build and Battle with the ROBLOX Team This Weekend at Maker Faire" href="http://blog.roblox.com/2013/05/build-and-battle-with-the-roblox-team-this-weekend-at-maker-faire/">mini BLOXcon</a>&#8221; at Maker Faire Bay Area 2013 for the last couple weeks and, finally, this weekend, it happened. Alan and I were in the thick of the ROBLOX booth and exploring the Maker Faire grounds throughout Saturday, and we left the event with a <strong><a title="Photo Gallery: Live from Maker Faire Bay Area 2013" href="http://blog.roblox.com/2013/05/photo-gallery-live-from-maker-faire-bay-area-2013/">nice gallery of photo evidence</a></strong>. If you couldn&#8217;t attend the event, live vicariously through us by browsing through it!</p>
+<div id="attachment_23500" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-Maker-Faire-Booth.jpg" rel="lightbox[23452]" title="ROBLOX Maker Faire Booth"><img class="wp-image-23500" title="ROBLOX Maker Faire Booth" src="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-Maker-Faire-Booth.jpg" alt="ROBLOX Maker Faire Booth" width="614" height="391" /></a><p class="wp-caption-text">The booth.</p></div>
+<h2>Behind the scenes with the ROBLOX Client Team</h2>
+<p>By popular demand, we&#8217;ve been spending time with various teams over the past few weeks to convey to you, our valued readers, what the typical day is like at ROBLOX HQ. We&#8217;ve already covered both the Web Team and the Content Team; most recently, we went behind the scenes with the Client Team &#8212; the people who develop everything from our network code to rendering to physics. For the inside scoop, <strong><a title="A Day in the Life of the ROBLOX Client Team" href="http://blog.roblox.com/2013/05/a-day-in-the-life-of-the-roblox-client-team/">check out the article</a></strong>.</p>
+<h2>Tips for getting your Film Fest entry noticed</h2>
+<p>We&#8217;ve been accepting submissions to the ROBLOX Film Festival for the past couple weeks and have already accumulated more than 200 entries. We&#8217;re not even close to done, though; there are still two weeks left to perfect and submit an entry of your own. Since we&#8217;re at the mid-point, we decided to <strong><a title="Tips for Submitting a Successful Film Fest Entry" href="http://blog.roblox.com/2013/05/tips-for-submitting-a-successful-film-fest-entry/">compile some tips for getting noticed</a></strong> and successfully navigating the rules and requirements of the contest. Good luck to everyone who enters! We can&#8217;t wait to see your films.</p>
+<hr size="1" />
+<h1>You should play this ROBLOX game</h1>
+<p>Zombie-survival games were one of the most ripe candidates for dynamic lighting &#8212; they&#8217;re almost always more fun to play when there&#8217;s an element of mystery and suspense provided by the night. <strong><a href="http://www.roblox.com/Team-Zombie-Defence-Tycoon-4-0-Dynamic-Lighting-place?id=5389146" target="_blank">Team Zombie Defence Tycoon</a></strong> is a game that got a breath of life with the introduction of dynamic lighting. As you and a crew of other ROBLOXians fend off waves of zombies, you have to use the power of light &#8212; in addition to teamwork and powerful weaponry &#8212; to survive, scavenge money and ultimately build out an impenetrable fortress. <a id="ctl00_cphRoblox_CreatorHyperLink" href="http://www.roblox.com/User.aspx?ID=1436298">Maggymoo</a> put an interesting twist on the tycoon genre by making it entirely collaborative and more action-packed than I&#8217;ve come to expect. It wouldn&#8217;t be far-fetched to sink significant time into this game.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Team-Zombie-Defence-Tycoon.jpg" rel="lightbox[23452]" title="Team-Zombie-Defence-Tycoon"><img class="alignnone  wp-image-23480" title="Team-Zombie-Defence-Tycoon" src="http://blog.roblox.com/wp-content/uploads/2013/05/Team-Zombie-Defence-Tycoon.jpg" alt="" width="614" height="294" /></a></p>
+<hr size="1" />
+<h1>Bits</h1>
+<div>
+<ul>
+<li>John made a <a href="https://twitter.com/Shedletsky/status/336163830516305920" target="_blank">new friend</a> at Maker Faire today!</li>
+<li>Now that Maker Faire has happened, it&#8217;s time to start looking forward to our summer <a href="http://bloxcon.roblox.com" target="_blank">BLOXcon</a> events, which kick off in less than two months!</li>
+</ul>
+<h2>Find us on social media:</h2>
+<p style="text-align: center;"><a href="http://www.facebook.com/roblox"><img style="margin-right: 10px;" title="facebook_logo" src="http://blog.roblox.com/wp-content/uploads/2011/09/f_logo1.jpg" alt="Facebook Logo" width="100" height="100" /></a>   <a href="http://www.twitter.com/roblox"><img style="margin-right: 10px;" title="Twitter Icon" src="http://blog.roblox.com/wp-content/uploads/2013/02/twitter-bird-white-on-blue.png" alt="Twitter Icon" width="100" height="100" /></a>  <a href="http://www.youtube.com/roblox"><img style="margin-right: 10px;" title="YouTube Icon" src="http://blog.roblox.com/wp-content/uploads/2013/02/YouTube-Icon.png" alt="YouTube Icon" width="100" height="100" /></a>  <a href="http://google.com/+roblox"><img title="Google Plus Icon" src="http://blog.roblox.com/wp-content/uploads/2013/02/GooglePlus-256-Gloss-Red.png" alt="Google Plus Icon" width="100" height="100" /></a></p>
+</div>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/weekly-roblox-roundup-may-17th-2013/feed/</wfw:commentRss>
+		<slash:comments>24</slash:comments>
+		</item>
+		<item>
+		<title>Photo Gallery: Live from Maker Faire Bay Area 2013</title>
+		<link>http://blog.roblox.com/2013/05/photo-gallery-live-from-maker-faire-bay-area-2013/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=photo-gallery-live-from-maker-faire-bay-area-2013</link>
+		<comments>http://blog.roblox.com/2013/05/photo-gallery-live-from-maker-faire-bay-area-2013/#comments</comments>
+		<pubDate>Sat, 18 May 2013 23:59:03 +0000</pubDate>
+		<dc:creator>Andrew Haak</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Maker Faire]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=23483</guid>
+		<description><![CDATA[Update, 10 p.m.: Hello from Maker Faire 2013! This is Alan with updates straight from ROBLOX&#8217;s booth. Andrew did a great job capturing our booth and the interactions between our staff and builders earlier in the day, so I decided, &#8230; <a href="http://blog.roblox.com/2013/05/photo-gallery-live-from-maker-faire-bay-area-2013/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><em>Update, 10 p.m.</em>: Hello from Maker Faire 2013! This is Alan with updates straight from ROBLOX&#8217;s booth. Andrew did a great job capturing our booth and the interactions between our staff and builders earlier in the day, so I decided, as the sun began to set on day one of Maker Faire, to take a step outside and shoot some of the amazing creations and props scattered throughout the grounds. Check out what I saw below!</p>
+<div id="attachment_23514" class="wp-caption aligncenter" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/giraffe.jpg" rel="lightbox[23483]" title="giraffe"><img class="wp-image-23514" title="giraffe" src="http://blog.roblox.com/wp-content/uploads/2013/05/giraffe.jpg" alt="" width="614" height="465" /></a><p class="wp-caption-text">This giraffe was straight out of steampunk lore.</p></div>
+<p><span id="more-23483"></span></p>
+<div id="attachment_23515" class="wp-caption aligncenter" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/CrabCarpg.jpg" rel="lightbox[23483]" title="CrabCarpg"><img class="wp-image-23515" title="CrabCarpg" src="http://blog.roblox.com/wp-content/uploads/2013/05/CrabCarpg.jpg" alt="" width="614" height="815" /></a><p class="wp-caption-text">This car featured several forms of sea-life that sang and moved their heads!</p></div>
+<div id="attachment_23516" class="wp-caption aligncenter" style="width: 623px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Forrest.jpg" rel="lightbox[23483]" title="Forest"><img class="wp-image-23516" title="Forest" src="http://blog.roblox.com/wp-content/uploads/2013/05/Forrest.jpg" alt="" width="613" height="463" /></a><p class="wp-caption-text">A wider view of the light forest Andrew shot earlier.</p></div>
+<div id="attachment_23517" class="wp-caption aligncenter" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/FightingRobots.jpg" rel="lightbox[23483]" title="FightingRobots"><img class="wp-image-23517" title="FightingRobots" src="http://blog.roblox.com/wp-content/uploads/2013/05/FightingRobots.jpg" alt="" width="614" height="460" /></a><p class="wp-caption-text">These robots were set in dueling positions. They were made largely from wooden joints and bottles.</p></div>
+<div id="attachment_23518" class="wp-caption aligncenter" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/SteamTrain.jpg" rel="lightbox[23483]" title="SteamTrain"><img class="wp-image-23518" title="SteamTrain" src="http://blog.roblox.com/wp-content/uploads/2013/05/SteamTrain.jpg" alt="" width="614" height="815" /></a><p class="wp-caption-text">This was one of many steam-powered vehicles that were carrying kids throughout the faire.</p></div>
+<div id="attachment_23519" class="wp-caption aligncenter" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/exit.jpg" rel="lightbox[23483]" title="exit"><img class="wp-image-23519" title="exit" src="http://blog.roblox.com/wp-content/uploads/2013/05/exit.jpg" alt="" width="614" height="461" /></a><p class="wp-caption-text">People exiting the grounds as the sun began to set.</p></div>
+<div id="attachment_23520" class="wp-caption aligncenter" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Tree.jpg" rel="lightbox[23483]" title="Tree"><img class="wp-image-23520" title="Tree" src="http://blog.roblox.com/wp-content/uploads/2013/05/Tree.jpg" alt="" width="614" height="461" /></a><p class="wp-caption-text">This massive tree was built in the center of the faire. I don&#39;t know what it was made out of, but it was quite impressive.</p></div>
+<div id="attachment_23521" class="wp-caption aligncenter" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/curiosity.jpg" rel="lightbox[23483]" title="curiosity"><img class="wp-image-23521" title="curiosity" src="http://blog.roblox.com/wp-content/uploads/2013/05/curiosity.jpg" alt="" width="614" height="461" /></a><p class="wp-caption-text">I heard someone rummaging around in there. I think she heard me taking pictures, and poked her head up for a look.</p></div>
+<p>And finally&#8230;a look at our spiffy uniforms, from a rather bizarre perspective!</p>
+<div id="attachment_23522" class="wp-caption aligncenter" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/whoa.jpg" rel="lightbox[23483]" title="whoa"><img class="wp-image-23522" title="whoa" src="http://blog.roblox.com/wp-content/uploads/2013/05/whoa.jpg" alt="" width="614" height="461" /></a><p class="wp-caption-text">This spinning mirror contraption was super neat.</p></div>
+<p>We can&#8217;t wait to see what day two has in store for us! We&#8217;ve captured a ton of images and some awesome video, so keep your eyes peeled for more Maker Faire 2013 media in the near-future.</p>
+<hr size="1" />
+<p><em>Original post, 4 p.m.</em>: As I write this from the calm and quiet of a Saturday afternoon at ROBLOX HQ, the <a title="Build and Battle with the ROBLOX Team This Weekend at Maker Faire" href="http://blog.roblox.com/2013/05/build-and-battle-with-the-roblox-team-this-weekend-at-maker-faire/">ROBLOX booth at Maker Faire Bay Area 2013</a> is abuzz with people &#8212; everyone from newcomers and longtime builders to inquisitive onlookers and fellow Makers. The constant influx of people has already made day one of our &#8220;mini-BLOXcon&#8221; at Maker Faire a joy, and the weekend event isn&#8217;t even half finished. I was in the ROBLOX booth for the first six hours of the Faire today and explored the grounds for a while thereafter. Here are some of the sights I saw.</p>
+<div id="attachment_23485" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-Fedora-Model.jpg" rel="lightbox[23483]" title="ROBLOX Fedora Model"><img class="wp-image-23485" title="ROBLOX Fedora Model" src="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-Fedora-Model.jpg" alt="ROBLOX Fedora Model" width="614" height="381" /></a><p class="wp-caption-text">One of the hottest sellers of the day? The real-world ROBLOX Fedora!</p></div>
+<div id="attachment_23486" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Builder-Discussion.jpg" rel="lightbox[23483]" title="Builderman talking with ROBLOXians"><img class="wp-image-23486" title="Builderman talking with ROBLOXians" src="http://blog.roblox.com/wp-content/uploads/2013/05/Builder-Discussion.jpg" alt="Builderman talking with ROBLOXians" width="614" height="394" /></a><p class="wp-caption-text">Builderman talks ROBLOX with fellow builders.</p></div>
+<div id="attachment_23490" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Dynamic-Lighting-Demo-Sign.jpg" rel="lightbox[23483]" title="Dynamic Lighting Demo Sign"><img class="wp-image-23490" title="Dynamic Lighting Demo Sign" src="http://blog.roblox.com/wp-content/uploads/2013/05/Dynamic-Lighting-Demo-Sign.jpg" alt="Dynamic Lighting Demo Sign" width="614" height="372" /></a><p class="wp-caption-text">We&#39;re running dynamic lighting demos throughout the weekend. They&#39;re unbelievably cool.</p></div>
+<div id="attachment_23491" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Ben-Dynamic-Lighting-Demo.jpg" rel="lightbox[23483]" title="Ben Giving Dynamic Lighting Demo"><img class="wp-image-23491" title="Ben Giving Dynamic Lighting Demo" src="http://blog.roblox.com/wp-content/uploads/2013/05/Ben-Dynamic-Lighting-Demo.jpg" alt="Ben Giving Dynamic Lighting Demo" width="614" height="417" /></a><p class="wp-caption-text">Ben delivers an unbelievably awesome dynamic lighting demo.</p></div>
+<div id="attachment_23493" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Builder-Building.jpg" rel="lightbox[23483]" title="Builder, Building"><img class="wp-image-23493" title="Builder, Building" src="http://blog.roblox.com/wp-content/uploads/2013/05/Builder-Building.jpg" alt="Builder, Building" width="614" height="411" /></a><p class="wp-caption-text">A builder finds time for some ROBLOX action.</p></div>
+<div id="attachment_23494" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-Builder.jpg" rel="lightbox[23483]" title="ROBLOX Builder"><img class="wp-image-23494" title="ROBLOX Builder" src="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-Builder.jpg" alt="ROBLOX Builder" width="614" height="394" /></a><p class="wp-caption-text">As does this Maker Faire attendee.</p></div>
+<div id="attachment_23495" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/3D-Printer-Backpack.jpg" rel="lightbox[23483]" title="3D Printer Backpack"><img class="wp-image-23495" title="3D Printer Backpack" src="http://blog.roblox.com/wp-content/uploads/2013/05/3D-Printer-Backpack.jpg" alt="3D Printer Backpack" width="614" height="368" /></a><p class="wp-caption-text">The ROBLOX Fedora looks marvelous with a 3D printer backpack!</p></div>
+<div id="attachment_23498" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-Demo.jpg" rel="lightbox[23483]" title="ROBLOX Demo by Jodie"><img class="wp-image-23498" title="ROBLOX Demo by Jodie" src="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-Demo.jpg" alt="ROBLOX Demo by Jodie" width="614" height="391" /></a><p class="wp-caption-text">Jodie offers a quick ROBLOX demo.</p></div>
+<div id="attachment_23500" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-Maker-Faire-Booth.jpg" rel="lightbox[23483]" title="ROBLOX Maker Faire Booth"><img class="wp-image-23500" title="ROBLOX Maker Faire Booth" src="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-Maker-Faire-Booth.jpg" alt="ROBLOX Maker Faire Booth" width="614" height="387" /></a><p class="wp-caption-text">The booth.</p></div>
+<div id="attachment_23503" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Forest.jpg" rel="lightbox[23483]" title="Forest"><img class="wp-image-23503" title="Forest" src="http://blog.roblox.com/wp-content/uploads/2013/05/Forest.jpg" alt="Forest" width="614" height="399" /></a><p class="wp-caption-text">The kind of forest you only see at Maker Faire.</p></div>
+<div id="attachment_23504" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Light-Show.jpg" rel="lightbox[23483]" title="Light Show"><img class="wp-image-23504" title="Light Show" src="http://blog.roblox.com/wp-content/uploads/2013/05/Light-Show.jpg" alt="Light Show" width="614" height="402" /></a><p class="wp-caption-text">One of many Maker Faire lighting displays.</p></div>
+<p>Keep an eye on this post. We&#8217;ll be updating it in the near future with more photos from the Maker Faire. If all goes according to plan, you&#8217;ll get to see some of the nighttime entertainment. That, of course, means fire!</p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/photo-gallery-live-from-maker-faire-bay-area-2013/feed/</wfw:commentRss>
+		<slash:comments>113</slash:comments>
+		</item>
+		<item>
+		<title>Tips for Submitting a Successful Film Fest Entry</title>
+		<link>http://blog.roblox.com/2013/05/tips-for-submitting-a-successful-film-fest-entry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=tips-for-submitting-a-successful-film-fest-entry</link>
+		<comments>http://blog.roblox.com/2013/05/tips-for-submitting-a-successful-film-fest-entry/#comments</comments>
+		<pubDate>Fri, 17 May 2013 21:15:36 +0000</pubDate>
+		<dc:creator>Andrew Haak</dc:creator>
+				<category><![CDATA[Contests]]></category>
+		<category><![CDATA[News]]></category>
+		<category><![CDATA[BLOXcon 2013]]></category>
+		<category><![CDATA[contest]]></category>
+		<category><![CDATA[Film Festival]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=23335</guid>
+		<description><![CDATA[The submission phase of the ROBLOX International Film Festival is in full swing! During the first two weeks, ROBLOX builders have submitted more than 200 films, and many of them are undoubtedly capable of earning a coveted BLOXY Award. But &#8230; <a href="http://blog.roblox.com/2013/05/tips-for-submitting-a-successful-film-fest-entry/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2013/04/Film-Festival-Poster.jpg" rel="lightbox[23335]" title="ROBLOX International Film Fest 2013"><img class="alignleft  wp-image-21994" style="border: 4px solid black;" title="ROBLOX International Film Fest 2013" src="http://blog.roblox.com/wp-content/uploads/2013/04/Film-Festival-Poster.jpg" alt="ROBLOX International Film Fest 2013" width="305" height="253" /></a>The submission phase of the <a href="http://bloxcon.roblox.com/bloxcon/filmfest2013" target="_blank">ROBLOX International Film Festival</a> is in full swing! During the first two weeks, ROBLOX builders have submitted more than 200 films, and many of them are undoubtedly capable of earning a coveted BLOXY Award. But don’t let that dissuade you; there are still two <em>more</em> weeks to submit and the weekend is imminent. It’s a perfect time to get started on your own film.</p>
+<p>Those of you who didn’t swoop in and enter right away actually have an advantage: you can see what categories are stacked with competition and what categories remain thin. <span id="more-23335"></span>For instance, we’ve received a lot of ROBLOX machinima and commercials, but a relatively small number of city-specific films and physics/building showcases. If you want to improve your odds of getting noticed, produce a film that falls under a category with fewer entries. Create a city-specific film that <em>shows the essence</em> of Chicago, London or New York City within ROBLOX. Capture footage of yourself building something <em>cool and intricate</em>, then speed up the footage so we can see the whole process.</p>
+<p>You can see all 200+ films that have been entered to date and survey the competition on the <a href="http://promoshq.wildfireapp.com/website/6/contests/321677" target="_blank">Film Festival contest</a>. The submission deadline is June 2nd and, the next day, we’ll be opening the contest up for voting. If you’re planning on voting, it’s worth your while to start bookmarking your favorites today!</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Film-Fest-More-Info1.png" rel="lightbox[23335]" title="Click for more Film Fest info"><img class="alignright" style="margin-top: 5px;" title="Click for more Film Fest info" src="http://blog.roblox.com/wp-content/uploads/2013/05/Film-Fest-More-Info1.png" alt="Click for more Film Fest info" width="190" height="190" /></a>We’ve compiled some additional tips that should help ensure your video makes it through our approval process and becomes available for voting.</p>
+<ol>
+<li>Make sure that you leave the video up on your YouTube channel. If you take it down, neither we nor your fellow ROBLOX builders can see it.</li>
+<li>Beware of music libraries bundled in with video editing software. YouTube and Sony have great selections for you to use <em>on their sites</em>, but often restrict the viewing of such content externally. This will get your entry disqualified.</li>
+<li>Timing is everything. Part of being a ROBLOX cinematographer is not only making a great video, but also keeping it in check with the requirements. We are seeing a lot of videos that are too long. While a few seconds is not an issue, leave footage on the cutting room floor to get near the time limit.</li>
+<li>Remember that Film Festival content rules are the same as those of ROBLOX.com. Make sure you double check on-screen chat and music before sending it our way.</li>
+</ol>
+<p>Keep those entries rolling in! And remember that if your video was disqualified, you can fix the little things and resubmit it.</p>
+<p><em>For complete information about the categories we’re seeking, time limits, prizes and a FAQ, please visit the ROBLOX Internation Film Festival page on the BLOXcon site.</em></p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/tips-for-submitting-a-successful-film-fest-entry/feed/</wfw:commentRss>
+		<slash:comments>56</slash:comments>
+		</item>
+		<item>
+		<title>A Day in the Life of the ROBLOX Client Team</title>
+		<link>http://blog.roblox.com/2013/05/a-day-in-the-life-of-the-roblox-client-team/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=a-day-in-the-life-of-the-roblox-client-team</link>
+		<comments>http://blog.roblox.com/2013/05/a-day-in-the-life-of-the-roblox-client-team/#comments</comments>
+		<pubDate>Thu, 16 May 2013 21:59:07 +0000</pubDate>
+		<dc:creator>Alan Fackler</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[behind the scenes]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=23288</guid>
+		<description><![CDATA[ROBLOX is about 70 people strong, with teams specializing in everything from web and client development to customer service and marketing. While each team executes starkly contrasting projects, we’re united by our shared values and the ultimate goal of making &#8230; <a href="http://blog.roblox.com/2013/05/a-day-in-the-life-of-the-roblox-client-team/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><em>ROBLOX is about 70 people strong, with teams specializing in everything from web and client development to customer service and marketing. While each team executes starkly contrasting projects, we’re united by our shared values and the ultimate goal of making ROBLOX the best digital-creation experience. We’re going behind the scenes with teams across ROBLOX to provide some insight into the tasks and challenges associated with achieving that goal. So far, we&#8217;ve dissected the day of a ROBLOX <a title="A Day in the Life of the ROBLOX Web Team" href="http://blog.roblox.com/2013/04/a-day-in-the-life-of-the-roblox-web-team/">web developer</a> and <a title="A Day in the Life of the ROBLOX Content Team" href="http://blog.roblox.com/2013/05/a-day-in-the-life-of-the-roblox-content-team-2/">Content Team member</a>. Today, we shift our focus to the ROBLOX Client Team.</em></p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Data-StreamLogo.png" rel="lightbox[23288]" title="Data-StreamLogo"><img class="wp-image-23377 alignnone" title="Data-StreamLogo" src="http://blog.roblox.com/wp-content/uploads/2013/05/Data-StreamLogo.png" alt="" width="614" height="130" /><span id="more-23288"></span></a></p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/scrummeeting4.jpg" rel="lightbox[23288]" title="scrummeeting"><img class="alignright  wp-image-23382" title="scrummeeting" src="http://blog.roblox.com/wp-content/uploads/2013/05/scrummeeting4.jpg" alt="" width="336" height="169" /></a>It&#8217;s Thursday morning, and a wide range of people are gathered in one of the many ROBLOX meeting rooms here at HQ. A projection of a list is beamed onto the board in the center of the room, and a fast-paced conversation is taking place between physicists, graphics specialists, and other generally <em>smart </em>individuals.They&#8217;re talking about changes that are happening to our platform, which makes sense. They&#8217;re the ones tasked with planning, implementing, and monitoring each change made to the ROBLOX client engine, after all. Big and small, they cover everything. Where are we with our new look? How far along is the prototype for streaming parts? What are the pros and cons of an overlay data model? The jargon, even for a seasoned tech journalist, can be difficult to follow. Everything is abbreviated, consolidated, and the topics of discussion change at the drop of a hat.</p>
+<p>The Client Team consists of the most <em>technically diverse</em> members of ROBLOX&#8211;to understand how they work, it&#8217;s easiest to split the members of the team into three sub-teams: rendering, physics, and networking. At its core, the Client Team works to ensure that your gameplay experience is stable. This sounds like a simple notion. Spend five minutes in a meeting with these guys, and you realize, <em>it&#8217;s not. </em></p>
+<h2>Rendering</h2>
+<p>The Rendering Team focuses on the look of ROBLOX, and they&#8217;re always busy tweaking and enhancing the appearance of our platform (these were the guys responsible for a small, minor change we recently made that you may have heard of called <em>dynamic lighting</em>). As we mentioned in the blog article, dynamic lighting marks the first of many steps we&#8217;ll be taking to overhaul ROBLOX&#8217;s look. From a visual perspective, ROBLOX is constantly evolving. The rendering sub-team is responsible for not only making sure that everyone is satisfied with major or minor evolutionary steps, but that the user experience remains stable after the changes take effect. They&#8217;re prototyping another major visual change that we&#8217;re not quite ready to mention here, and are currently working to ensure that these changes will work on <em>any machine</em>.</p>
+<div id="attachment_23374" class="wp-caption alignnone" style="width: 623px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/discussion1.jpg" rel="lightbox[23288]" title="discussion"><img class="wp-image-23374" title="discussion" src="http://blog.roblox.com/wp-content/uploads/2013/05/discussion1.jpg" alt="" width="613" height="278" /></a><p class="wp-caption-text">Technical Director Nachi Lau and Rendering Specialist Arseny Kapoulkine kick around some ideas on their whiteboard.</p></div>
+<h2 style="text-align: left;">Physics</h2>
+<p>ROBLOX runs a realistic, distributed physics simulation, so it probably comes as no surprise that there is a dedicated sub-team that focuses on a course I struggled with in high school (I got a C-, it was an AP course<em>, don&#8217;t judge me</em>). The members of this team work tirelessly to ensure that our physics system is as accurate and efficient as possible. Currently, the Physics sub-team is working on improving physics performance on ROBLOX terrain, and ironing out bugs that have to do with object collisions. They&#8217;re also working on implementing a new addition to our physics engine that focuses on articulated bodies and realistic mechanical creations.</p>
+<h2>Networking</h2>
+<p>Every time you join a game, your client connects to a server, figures out the state of the virtual world you want to inhabit, loads all aspects of the level, then drops you in it. The Networking sub-team works to make sure this process is bug free, and just as important, <em>fast. </em>Currently, they&#8217;re experimenting with a &#8220;streaming&#8221; system, which means any level that you join will load as you play in it. Conceivably, this would make &#8220;join times&#8221; a thing of the past. Joining would be instant, and the level would load as you explored it, seamlessly and in real time. This has been an ongoing project the Networking sub-team has been working on, and they&#8217;re currently in the process of testing a nearly finished prototype. You&#8217;ll learn more about this soon.</p>
+<h2>Getting to it<strong><br />
+</strong></h2>
+<p><strong></strong>Watching the Client Team work throughout the day is revealing&#8211;the majority of them are neck deep in code, or in ROBLOX testing environments (it seems like every time I walk by Kevin He&#8217;s desk, ROBLOX is open and something is exploding). This isn&#8217;t to say that it&#8217;s quiet; there is a high amount of in-person collaboration. Members meet individually to discuss solutions, and can often be found at grouped around single desks pointing at screens or jotting down thoughts on one of the many whiteboards found throughout the office. These are the people making big changes to a platform based on collaboration and teamwork, so it&#8217;s fitting that these qualities find their way into their work days.</p>
+<h2>The end of the day</h2>
+<p><strong></strong>It&#8217;s 5:49 PM, and Engineering Director Adam Miller adjusts his glasses and glances at his iPhone. Leading up the Client Team, Adam is very specific about the types of people who populate his growing division. He explains:</p>
+<p><em>Every member of the Client Team can&#8217;t just have opinions, they have to be able to make those opinions into a reality. We have a healthy level of debates, but each idea is backed up with data and implementation. You can&#8217;t just say, &#8220;I think A is better than B,&#8221; because we&#8217;ll immediately ask you, &#8220;Can you prove that?&#8221; We don&#8217;t accept theories, ever. We demand data.</em></p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/a-day-in-the-life-of-the-roblox-client-team/feed/</wfw:commentRss>
+		<slash:comments>94</slash:comments>
+		</item>
+		<item>
+		<title>Builders&#8217; Tips for Beautiful Uses of Dynamic Lighting</title>
+		<link>http://blog.roblox.com/2013/05/builders-tips-for-beautiful-uses-of-dynamic-lighting/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=builders-tips-for-beautiful-uses-of-dynamic-lighting</link>
+		<comments>http://blog.roblox.com/2013/05/builders-tips-for-beautiful-uses-of-dynamic-lighting/#comments</comments>
+		<pubDate>Wed, 15 May 2013 20:21:59 +0000</pubDate>
+		<dc:creator>Andrew Haak</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[building]]></category>
+		<category><![CDATA[dynamic lighting]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=23216</guid>
+		<description><![CDATA[Dynamic lighting has been available on ROBLOX for almost one week, meaning intrepid builders have had time to explore the depth of the feature and devise tips, tricks and techniques for harnessing its beauty. In this article, a pair of &#8230; <a href="http://blog.roblox.com/2013/05/builders-tips-for-beautiful-uses-of-dynamic-lighting/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Dynamic-Lighting-Explorer1.jpg" rel="lightbox[23216]" title="Dynamic Lighting Explorer"><img class="alignleft  wp-image-23036" title="Dynamic Lighting Explorer" src="http://blog.roblox.com/wp-content/uploads/2013/05/Dynamic-Lighting-Explorer1.jpg" alt="Dynamic Lighting Explorer" width="381" height="225" /></a>Dynamic lighting has been available on ROBLOX for almost one week, meaning intrepid builders have had time to explore the depth of the feature and devise tips, tricks and techniques for harnessing its beauty. In this article, a pair of winners of our dynamic lighting video contest and a pair of builders who have demonstrated an understanding of dynamic lighting describe what they&#8217;ve learned in week one. If you&#8217;re an up-and-coming dynamic lighting aficionado, you shouldn&#8217;t miss these 100% builder-provided techniques.</p>
+<p><em>We recommend you read our <a title="Lights On: Dynamic Lighting and Shadows are Here" href="http://blog.roblox.com/2013/05/lights-on-dynamic-lighting-and-shadows-are-here/" target="_blank">introduction to dynamic lighting</a> to learn how to manipulate basic dynamic lighting variables before going deeper into this article. Here, we&#8217;ll gradually move from beginner techniques to more advanced practices. <a href="http://www.roblox.com/User.aspx?ID=100519" target="_blank">Ravenshield</a>, one of the winners of our <a title="Presenting the Winners of the Dynamic Lighting Video Contest" href="http://blog.roblox.com/2013/05/presenting-the-winners-of-the-dynamic-lighting-video-contest/" target="_blank">dynamic lighting video contest</a>, kicks things off with a foundational consideration: the overall level of brightness in your place.<span id="more-23216"></span></em></p>
+<h2><span style="color: #000000; font-weight: bold;"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Ravenshield-Brightness.png" rel="lightbox[23216]" title="Ravenshield on Brightness"><img class="alignright  wp-image-23227" style="border-left-width: 2px; border-left-style: solid; border-left-color: #cccccc; margin-top: 15px;" title="Ravenshield on Brightness" src="http://blog.roblox.com/wp-content/uploads/2013/05/Ravenshield-Brightness.png" alt="Ravenshield on Brightness" width="154" height="312" /></a>Ravenshield: cross-check place brightness</span></h2>
+<p>During the creation of my dynamic lighting video trailer, I discovered that, when it comes to brightness, no two monitors are exactly alike. My primary monitor is an LED monitor, which is very bright. That was where I set up the atmosphere and recorded my dynamic lighting video contest entry. However, when I shared the video, viewers told me it was too dark &#8212; they &#8220;barely saw anything.&#8221; I saw the details very clearly on my screen but, when I watched the video on my other monitor, I noticed the visual problem for myself. My second screen was way darker. I should have cross-checked.</p>
+<p>My tip for you is to get a friend to launch your place on their computer and see if there is a difference. If it’s dark on either machine, tweak your lighting settings. Make things a touch brighter in your place. Personally, I would rather make my things a bit too bright than so dark that other players can&#8217;t see anything!</p>
+<p style="text-align: center;"><iframe src="http://www.youtube.com/embed/-Lxs5V6PwrY?rel=0" frameborder="0" width="530" height="350" allowfullscreen></iframe></p>
+<p><em>Once you&#8217;ve established a level of brightness that fits your place and makes it playable across displays, it&#8217;s time to start considering the more dramatic effects of dynamic lighting, such as the color of lighting and vivid shadows that pop.</em></p>
+<h2>Ravenshield: g<span style="color: #000000; font-weight: bold;">ive your lighting some color</span></h2>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Ravenshield-Color.png" rel="lightbox[23216]" title="Ravenshield on Color"><img class="alignleft" style="border-right-width: 2px; border-right-style: solid; border-right-color: #cccccc; margin-top: 16px; margin-bottom: 4px;" title="Ravenshield on Color" src="http://blog.roblox.com/wp-content/uploads/2013/05/Ravenshield-Color.png" alt="Ravenshield on Color" width="199" height="311" /></a></h2>
+<p>I find realism to be a focal point of my creations. I want the light to feel real. To achieve that, I carefully consider the spaces I want to light. I spend a lot of time tweaking each light &#8212; moving it up and down, and changing the brightness and radius. But the most important variable, in my opinion, is the color of the light.</p>
+<p>The color of the light is essential for making your creation either realistic or very cartoony, depending on your goals. If you were to draw lights on a piece of paper, you’d usually color them yellow. In ROBLOX, I have determined that a light tone of yellow – almost white – is a better option for realistic-looking places. This especially applies to candles and other flaming objects.</p>
+<p>Try to observe your surroundings in the real world! Catch the color-tone of your lamp, or perhaps light a candle in a dark room to see the way it lights up the surrounding space and walls.</p>
+<h2><a href="http://www.roblox.com/User.aspx?id=78114" target="_blank">Spacek531</a>: make your shadows <em>pop</em></h2>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Cold-Fusion-by-Spacek531.jpg" rel="lightbox[23216]" title="Cold Fusion by Spacek531"><img class="alignnone" title="Cold Fusion by Spacek531" src="http://blog.roblox.com/wp-content/uploads/2013/05/Cold-Fusion-by-Spacek531.jpg" alt="Cold Fusion by Spacek531" width="614" height="287" /></a></p>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Spacek531-Shadows.png" rel="lightbox[23216]" title="Spacek531 on Shadows"><img class="alignright" style="border-left-width: 2px; border-left-style: solid; border-left-color: #cccccc;" title="Spacek531 on Shadows" src="http://blog.roblox.com/wp-content/uploads/2013/05/Spacek531-Shadows.png" alt="Spacek531 on Shadows" width="154" height="400" /></a></h2>
+<p>One of the neat things about dynamic lighting is the shadows. Shadows add a sense of realism to a place and, when coupled with fog, can truly make a place look like a clone of real life. When thinking about dynamic lighting, think about the shadows first and worry about the light that will shine down later.</p>
+<p>Do you want the shadows to be dark? Usually, dark shadows give a better contrast between the light and dark areas, and make the lighting feel more realistic. In my place, <a href="http://www.roblox.com/Cold-Fusion-the-Power-of-Dynamic-Lighting-place?id=2169503" target="_blank">Cold Fusion</a>, I am using a very dark Ambient setting (31,45,47) and a high Brightness setting (1.5). In order to make your shadows really pop, you need to have low, low Ambient and high Brightness.</p>
+<p>Another thing to keep in mind when designing your lighting is that you do not need to have a gray Ambient setting. For example, if your place is supposed to be warm and sunny, try making the lighting slightly yellow. If the place is supposed to be cold or rainy, adjust the lighting to be blue or indigo. Dynamic Lighting is more than flashlights and headlights and table lamps; you can set the mood of the place just by tweaking the Ambient lighting settings.</p>
+<div id="attachment_23276" class="wp-caption alignnone" style="width: 624px"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Cold-Fusion-Ambient-Settings.jpg" rel="lightbox[23216]" title="Cold Fusion Ambient Settings"><img class="wp-image-23276" title="Cold Fusion Ambient Settings" src="http://blog.roblox.com/wp-content/uploads/2013/05/Cold-Fusion-Ambient-Settings.jpg" alt="Cold Fusion Ambient Settings" width="614" height="226" /></a><p class="wp-caption-text">An example of how different Ambient settings affect the look of a place (click to enlarge).</p></div>
+<p><em><a href="http://www.roblox.com/User.aspx?ID=1141336" target="_blank">TheAmazeman</a>, best known for his long-popular <a href="http://www.roblox.com/ROBLOX-Titanic-Lights-place?id=4458424" target="_blank">ROBLOX Titanic</a> and <a href="http://www.roblox.com/Survive-The-End-of-ROBLOX-Dynamic-Lighting-place?id=5462664" target="_blank">Survive the End of ROBLOX</a> games, has been working with dynamic lighting since it was available for testing in April. He offers a couple tips, covering lighting inspiration and an efficient method for implementing lights in an existing place or model (for advanced builders).</em></p>
+<h2>TheAmazeman: find your lighting inspiration</h2>
+<p>I acquired experience with dynamic lighting when it was available on ROBLOX&#8217;s test environment. When it was released to the official site, I put on the second half of the Titanic movie by James Cameron and got to work &#8212; coding and testing while watching the movie. I did more with dynamic lighting than create a stationary lit level. I set the light shining from the windows of the ROBLOX Titanic to turn from yellow to blue-green upon going beneath the water surface. Shortly after, the lights completely dissipate. I took advantage of the voxel lighting to light multiple decks of Roblox Titanic with one brick; you can do the same with floors of an office building, for example. Increase and experiment with the range of lights.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-Titanic-Sinking.jpg" rel="lightbox[23216]" title="ROBLOX Titanic Sinking"><img class="alignnone" title="ROBLOX Titanic Sinking" src="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-Titanic-Sinking.jpg" alt="ROBLOX Titanic Sinking" width="614" height="267" /></a></p>
+<h2>TheAmazeman: light an existing model quickly</h2>
+<p>If you have a bunch of bricks within one model that have yet to receive the dynamic lighting treatment (PointLights), don’t waste time copying and pasting PointLights into every single part. Use this for loop:</p>
+<p style="text-align: center;"><a href="http://blog.roblox.com/wp-content/uploads/2013/05/TheAmazemans-Lighting-Script.png" rel="lightbox[23216]" title="TheAmazeman's Lighting Loop"><img class="aligncenter size-full wp-image-23253" style="border: 2px solid #cccccc;" title="TheAmazeman's Lighting Loop" src="http://blog.roblox.com/wp-content/uploads/2013/05/TheAmazemans-Lighting-Script.png" alt="TheAmazeman's Lighting Loop" width="452" height="198" /></a></p>
+<p>The script finds all bricks within a model you specify (lines 1-2), and clones a PointLight into every brick that passes your if/then statement test (line 3). It doesn’t double-copy because it checks for a light (line 4) before cloning (lines 5-9).</p>
+<p>Line 7 allows you to change the color of the lighting (all Color3 values are on a scale of 0 to 1). To change your game’s Ambient setting (e.g., 100,100,100) in a script, you ultimately have to determine your desired <a href="http://cloford.com/resources/colours/500col.htm" target="_blank">color&#8217;s Hex value</a> (maximum of 255). You can have the script calculate the Hex value via division:</p>
+<pre style="padding-left: 30px;">Color3.new(100/255,100/255,100/255)</pre>
+<p>Or manually calculate the Hex value and insert it in the script:</p>
+<pre style="padding-left: 30px;">Color3.new(.392,.392,.392)</pre>
+<p><em>Finally, <a href="http://www.roblox.com/User.aspx?id=235377" target="_blank">ninjabart122</a>, the creator of the beautiful <a href="http://www.roblox.com/%E5%B7%AB%E5%A5%B3%E7%A5%9E%E7%A4%BE-the-Unicode-Dojo-place?id=1940901" target="_blank">Unicode Dojo</a>, offers his thoughts on the importance of making dynamic lighting life-like and interactive. These tips, too, are geared toward advanced builders.</em></p>
+<h2>ninjabart122: make dynamic lighting&#8230; dynamic!</h2>
+<p>There are many ways to incorporate dynamic lighting into your place or creation, but the best way, in my opinion, is by giving it a breath of life. Even an interactive light switch can make the feature much more immersive than simply installing it in a brick.</p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Unicode-Dojo-by-ninjabart122.jpg" rel="lightbox[23216]" title="Unicode Dojo by ninjabart122"><img class="alignnone  wp-image-23266" title="Unicode Dojo by ninjabart122" src="http://blog.roblox.com/wp-content/uploads/2013/05/Unicode-Dojo-by-ninjabart122.jpg" alt="Unicode Dojo by ninjabart122" width="614" height="293" /></a></p>
+<p>For example, I used the new dynamic lighting to create a more vivid experience in one of my places. In it, the lanterns are off during the day and on at night, lighting the entire place. I&#8217;ve <a href="http://www.roblox.com/Timed-Lighting-Demo-item?id=115902277" target="_blank">published a model</a> that turns a red light into a green light when the game time is within 6:00 p.m. and 7:30 a.m. as a demonstration of this technique.</p>
+<p>You don&#8217;t have to stop there; for example, think about how flames work. Fire doesn’t have a consistent glow; it flickers and the light has varying depth. Another example is street lamps; they, of course, aren’t on during the day, so it&#8217;s worth the time to script them so they&#8217;re only on when necessary. Muzzle flares, fireflies, and many other small details, I believe, bring out the full potential of dynamic lighting.</p>
+<p><em>The possibilities of dynamic lighting are endless, and we&#8217;d love to have you contribute your thoughts and techniques in the comments of this article. You can also discuss all aspects of dynamic lighting and other ROBLOX creations in the <a href="http://www.roblox.com/Forum/ShowForumGroup.aspx?ForumGroupID=9" target="_blank">Game Creation and Development</a> section of the <a href="http://www.roblox.com/Forum/Default.aspx" target="_blank">ROBLOX Forum</a>.</em></p>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/builders-tips-for-beautiful-uses-of-dynamic-lighting/feed/</wfw:commentRss>
+		<slash:comments>82</slash:comments>
+		</item>
+		<item>
+		<title>Build and Battle with the ROBLOX Team This Weekend at Maker Faire</title>
+		<link>http://blog.roblox.com/2013/05/build-and-battle-with-the-roblox-team-this-weekend-at-maker-faire/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=build-and-battle-with-the-roblox-team-this-weekend-at-maker-faire</link>
+		<comments>http://blog.roblox.com/2013/05/build-and-battle-with-the-roblox-team-this-weekend-at-maker-faire/#comments</comments>
+		<pubDate>Wed, 15 May 2013 00:10:09 +0000</pubDate>
+		<dc:creator>Andrew Haak</dc:creator>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Maker Faire]]></category>
+
+		<guid isPermaLink="false">http://blog.roblox.com/?p=23185</guid>
+		<description><![CDATA[The time is nigh! This weekend – the 18th and 19th of May, to be exact – the entire ROBLOX team will be descending upon the San Mateo County Event Center for one of the Bay Area’s biggest events of &#8230; <a href="http://blog.roblox.com/2013/05/build-and-battle-with-the-roblox-team-this-weekend-at-maker-faire/">Continue reading <span class="meta-nav">&#8594;</span></a>]]></description>
+			<content:encoded><![CDATA[<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-at-Maker-Faire-Bay-Area-2013.png" rel="lightbox[23185]" title="ROBLOX at Maker Faire Bay Area 2013"><img class="alignleft  wp-image-23187" style="margin-bottom: 12px;" title="ROBLOX at Maker Faire Bay Area 2013" src="http://blog.roblox.com/wp-content/uploads/2013/05/ROBLOX-at-Maker-Faire-Bay-Area-2013.png" alt="ROBLOX at Maker Faire Bay Area 2013" width="614" height="126" /></a></p>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/What-is-Maker-Faire.jpg"><br />
+</a>The time is nigh! This weekend – the 18th and 19th of May, to be exact – the entire ROBLOX team will be descending upon the San Mateo County Event Center for one of the Bay Area’s biggest events of the year: <a href="http://makerfaire.com/" target="_blank">Maker Faire Bay Area</a>. The Maker Faire figures to draw more than 100,000 attendees and hundreds of Makers &#8212; ROBLOX builders included. We will be showcasing the digital side of Maker culture right in the center of the Expo Hall and we&#8217;d love for you to join us at Booth 338.<span id="more-23185"></span></p>
+<p>With <a href="http://bloxcon.roblox.com" target="_blank">BLOXcon</a> heading to Chicago, London and New York City this summer, we decided to overhaul our Maker Faire presence so we can still have an equally awesome time with our hometown crowd. We’re looking for as many of you California natives (and willing travelers) as possible to join us at the event. Think of it like a “mini-BLOXcon.”</p>
+<h2><a href="http://blog.roblox.com/wp-content/uploads/2013/05/What-is-Maker-Faire.jpg" rel="lightbox[23185]" title="What is Maker Faire?"><img class="alignright size-full wp-image-23194" style="margin-top: 8px;" title="What is Maker Faire?" src="http://blog.roblox.com/wp-content/uploads/2013/05/What-is-Maker-Faire.jpg" alt="What is Maker Faire?" width="160" height="270" /></a>There’s going to be a lot of awesome stuff to do.</h2>
+<ul>
+<li>Be among the first to see pieces of our summer BLOXcon content</li>
+<li>Meet, build with and battle against ROBLOX admins (all of whom will be appearing in the booth at some point during the weekend, so keep an eye out) and fellow ROBLOXians</li>
+<li>Get up close and personal with dynamic lighting (and take away tips and tricks that give you a competitive edge)</li>
+<li>Play-test, experiment with and provide feedback on brand-new ROBLOX features and product development</li>
+<li>Participate in collaborative, in-person building and playing</li>
+</ul>
+<h2>While you&#8217;re there, get your hands on nifty new schwag!</h2>
+<ul>
+<li>ROBLOX World Tour 2013 t-shirts</li>
+<li>Real (as in, non-virtual) black pinstripe fedoras with ROBLOX logo hat pins</li>
+<li>Discounted <a href="https://www.roblox.com/Gamecard/" target="_blank">ROBLOX cards</a> ($25 cards for $20)</li>
+<li>Exclusive, virtual <a href="http://www.roblox.com/The-Maker-Fedora-item?id=115363212" target="_blank">Maker Faire Fedora</a> (<em>only</em> available if you redeem a Maker Faire ROBLOX card by June 3rd, 2013)</li>
+<li>ROBLOX earbuds</li>
+</ul>
+<p><a href="http://blog.roblox.com/wp-content/uploads/2013/05/Block-Town-Render.jpg" rel="lightbox[23185]" title="Block Town Render"><img class="alignnone size-full wp-image-23189" title="Block Town Render" src="http://blog.roblox.com/wp-content/uploads/2013/05/Block-Town-Render.jpg" alt="Block Town Render" width="614" height="213" /></a></p>
+<p>Of course, your ticket also gets you access to <a href="http://makerfaire.com/bayarea-2013/maker-info/" target="_blank">hundreds of other exhibitors</a>, many of which are doing exciting things – digital and physical – to promote the <a href="http://en.wikipedia.org/wiki/Maker_culture" target="_blank">Maker</a> movement. All-day advance tickets start at $15 (12 and under) and $20 (13-21). Click <a href="http://makerfaire2013.eventbrite.com/" target="_blank">here</a> to see all the available options. You may be able to purchase tickets at the gate on the day(s) of the event, but the prices rise and rumor has it the number of available tickets is dwindling.</p>
+<p>Whether you’re in the neighborhood or thinking about making the trek from afar, we really hope to see you there. Again, look for Booth 338 in the center of the Expo Hall.</p>
+<h2>Important links</h2>
+<ul>
+<li><a href="http://makerfaire2013.eventbrite.com/" target="_blank">Buy tickets</a> / <a href="http://makerfaire.com/bayarea-2013-ticketinfo/" target="_blank">ticket information</a></li>
+<li><a href="http://makerfaire.com/">Maker Faire Bay Area 2013 website</a> / <a href="http://makerfaire.com/bayarea-2013/maker-info/" target="_blank">Meet this year&#8217;s Makers</a></li>
+<li><a href="http://goo.gl/maps/OocuU" target="_blank">San Mateo County Events Center</a> (map)</li>
+</ul>
+]]></content:encoded>
+			<wfw:commentRss>http://blog.roblox.com/2013/05/build-and-battle-with-the-roblox-team-this-weekend-at-maker-faire/feed/</wfw:commentRss>
+		<slash:comments>140</slash:comments>
+		</item>
+	</channel>
+</rss>

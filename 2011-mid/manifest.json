@@ -2670,6 +2670,91 @@
       "removed": "account names",
       "originalUrl": "http://www.roblox.com/Info/PrivacyMode.aspx",
       "sourceUrl": "https://web.archive.org/web/20110626011207/http://www.roblox.com/Info/PrivacyMode.aspx"
+    },
+    {
+      "file": "client/game-upload-201101.html",
+      "date": "2011-01",
+      "originalUrl": "http://www.roblox.com/Game/Upload.aspx",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/January%202011/http%20roblox.com/Upload%5B1%5D.aspx",
+      "role": "Studio asks before leaving an edited place",
+      "removed": "account names, hidden form state and local paths"
+    },
+    {
+      "file": "client/post-image-2011-spring.html",
+      "date": "2011-02 to 2011-05",
+      "originalUrl": "http://www.roblox.com/UploadMedia/PostImage.aspx",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/PostImage%5B1%5D.aspx",
+      "role": "Dialog after a screenshot, uploading disabled",
+      "removed": "account names, hidden form state and local paths"
+    },
+    {
+      "file": "client/upload-video-201111.html",
+      "date": "2011-11",
+      "originalUrl": "http://www.roblox.com/UploadMedia/UploadVideo.aspx",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/November%202011/http%20roblox.com/UploadVideo%5B1%5D.aspx",
+      "role": "Dialog after a recording, YouTube linked",
+      "removed": "account names, hidden form state and local paths"
+    },
+    {
+      "file": "client/upload-choice-2011-spring.html",
+      "date": "2011-02 to 2011-05",
+      "originalUrl": "http://www.roblox.com/IDE/Upload.aspx",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/Upload%5B2%5D~1.aspx",
+      "role": "Publish to ROBLOX, the choice of an account whose places are used up",
+      "removed": "account names, hidden form state and local paths"
+    },
+    {
+      "file": "client/upload-progress-2011-spring.html",
+      "date": "2011-02 to 2011-05",
+      "originalUrl": "http://www.roblox.com/IDE/Upload.aspx",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/Upload%5B1%5D.aspx",
+      "role": "Publish to ROBLOX, uploading",
+      "removed": "account names, hidden form state and local paths"
+    },
+    {
+      "file": "client/save-model-2011-spring.html",
+      "date": "2011-02 to 2011-05",
+      "originalUrl": "http://www.roblox.com/UI/Save.aspx",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/Save%5B6%5D.aspx",
+      "role": "Publish Selection to ROBLOX, the form",
+      "removed": "account names, hidden form state and local paths"
+    },
+    {
+      "file": "client/save-progress-2011-spring.html",
+      "date": "2011-02 to 2011-05",
+      "originalUrl": "http://www.roblox.com/UI/Save.aspx",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/Save%5B1%5D.aspx",
+      "role": "Publish Selection to ROBLOX, uploading",
+      "removed": "account names, hidden form state and local paths"
+    },
+    {
+      "file": "client/toolbox-free-models-2011-spring.html",
+      "date": "2011-02 to 2011-05",
+      "originalUrl": "http://www.roblox.com/IDE/ClientToolbox.aspx",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/ClientToolbox%5B3%5D.aspx",
+      "role": "Studio Toolbox, Free Models",
+      "removed": "account names, hidden form state and local paths"
+    },
+    {
+      "file": "client/roblox-old-2011-spring.css",
+      "date": "2011-02 to 2011-05",
+      "originalUrl": "http://www.roblox.com/CSS/RobloxOld.css",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/RobloxOld%5B1%5D.css",
+      "role": "Style sheet of Studio's dialogs"
+    },
+    {
+      "file": "client/toolbox-2011-spring.css",
+      "date": "2011-02 to 2011-05",
+      "originalUrl": "http://www.roblox.com/CSS/Toolbox.css",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/February-May%202011/http%20roblox.com/Toolbox%5B1%5D.css",
+      "role": "Style sheet of the Studio Toolbox"
+    },
+    {
+      "file": "client/media-20110621.css",
+      "date": "2011-06-21",
+      "originalUrl": "http://www.roblox.com/CSS/Base/CSS/AllCSS.ashx",
+      "sourceUrl": "https://archive.hamblo.xyz/Unsorted/2011-2012%20cache/May-June%202011/http%20roblox.com/AllCSS%5B1%5D~1.css",
+      "role": "The rules of AllCSS.ashx (RBX2) that the screenshot and video dialogs use"
     }
   ]
 }

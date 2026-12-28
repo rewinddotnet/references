@@ -1,0 +1,73 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Save</title>
+    <link href="../RobloxOld.css" rel="stylesheet" type="text/css" />
+</head>
+<body bgcolor="buttonface" scroll="no">
+    <form name="PublishContent" method="post" action="Save.aspx" id="PublishContent">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="" />
+</div>
+
+    <input id="DialogResult" type="hidden" />
+    
+            <div id="Uploading" style="display: block; font-weight: bold; color: royalblue">
+                Uploading. Please wait...</div>
+            <div id="Confirmation" style="display: none;">
+                <table height="100%" width="100%">
+                    <tr valign="top" height="100%">
+                        <td>
+                            The upload has completed!
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="right">
+                            <table cellspacing="5" cellpadding="0" border="0">
+                                <tr>
+                                    <td>
+                                        <input class="OKCancelButton" onclick="window.close(); return false" type="button"
+                                            value="Close" />
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div id="Failure" style="display: none;">
+                <p>
+                    The upload has failed.</p>
+            </div>
+
+            <script type="text/javascript">
+                function uploadData() {
+                    try {
+                        var workspace = window.external;
+                        var content = workspace.WriteSelection();
+                        content.Upload("http://www.roblox.com/Data/Upload.ashx?[redacted]");
+                        document.getElementById("Uploading").style.display = 'none';
+                        document.getElementById("Confirmation").style.display = 'block';
+                    }
+                    catch (ex) {
+                        try {
+                            var workspace = window.external;
+                            var content = workspace.WriteSelection();
+                            content.Upload("http://www.roblox.com/Data/Upload.ashx?[redacted]");
+                            document.getElementById("Uploading").style.display = 'none';
+                            document.getElementById("Confirmation").style.display = 'block';
+                        }
+                        catch (ex2) {
+                            document.getElementById("Uploading").style.display = 'none';
+                            document.getElementById("Failure").style.display = 'block';
+                        }
+                    }
+                }
+                window.setTimeout("uploadData()", 1000);
+            </script>
+
+        
+    </form>
+</body>
+</html>

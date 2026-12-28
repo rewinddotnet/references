@@ -1,0 +1,21 @@
+.InGamePopup{background:url(/images/cssspecific/rbx2/containerBkg_01.png);_overflow:hidden;}
+#post-image-main,#upload-video-main{font-size:16pt;font-weight:bold;text-align:center;}
+#post-image-main a,#post-image-main a:hover,#upload-video-main a,#upload-video-main a:hover{text-decoration:none;}
+#post-image-ul,#upload-video-ul{text-align:left;font-weight:normal;font-size:12pt;}
+#post-image-small,#upload-video-small{font-weight:normal;font-size:12pt;}
+#post-image-footer,#upload-video-footer{text-align:right;}
+#post-image-footer a,#upload-video-footer a{font-size:12pt;font-weight:bold;text-decoration:none;}
+#post-image-footer a:hover,#upload-video-footer a:hover{text-decoration:none;}
+.StandardBox,.StandardBoxWhite,.StandardBoxGray{float:none;border:2px solid #6e99c9;background-color:White;padding:10px 10px 10px 10px;margin-bottom:10px;display:block;}
+.StandardBoxWhite{*zoom:1;}
+.StandardBoxHeader,.StandardBoxHeaderGray,.StandardTabWhite,.StandardTabGray,.StandardTabGrayActive{float:none;background-color:#6e99c9;text-align:center;color:White;font-size:16px;font-weight:bold;padding:5px 12px 5px 12px;display:block;*display:inline;*zoom:1;cursor:pointer;}
+.StandardTabWhite,.StandardTabGrayActive,.StandardTabGray{display:inline-block;height:26px;z-index:2;position:relative;*display:inline;*zoom:1;}
+.StandardTabWhite span{*padding-right:14px;}
+.Column1d .StandardBox,.Column1d .StandardBoxWhite{width:416px;}
+.Column1d .StandardBoxHeader,.Column1d .StandardBoxHeaderGray,.Column1d .StandardTabWhite{width:416px;}
+.Column2d .StandardBox,.Column2d .StandardBoxWhite{width:416px;}
+.Column2d .StandardBoxHeader,.Column2d .StandardBoxHeaderGray,.Column2d .StandardTabWhite{width:416px;}
+.StandardTabWhite{background:url(/images/cssspecific/rbx2/tab_white_26h_t1.png) no-repeat left top;padding:0 4px;float:none;text-align:left;}
+.StandardTabWhite span{display:block;width:100%;*width:115%;height:26px;padding:5px 5px 0 9px;background:url(/images/cssspecific/rbx2/tab_white_26h_t2.png) no-repeat right top;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#000;font-weight:normal;}
+.StandardBoxWhite{position:relative;top:-1px;background:#fff;border:1px solid #ccc;padding:8px;color:Black;}
+.Column1d .StandardTabWhite,.Column2d .StandardTabWhite{width:auto;}

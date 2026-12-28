@@ -1,0 +1,39 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" >
+<html xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<title>Upload</title>
+		<link href="../RobloxOld.css" rel="stylesheet" type="text/css" />
+	</head>
+	<body bgcolor="buttonface" scroll="no">
+		<form name="PublishContent" method="post" action="/IDE/Upload.aspx" id="PublishContent">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="" />
+</div>
+
+<div>
+
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="" />
+</div>
+		    <input id="DialogResult" type="hidden" />		    
+			
+			        <table height="100%" cellpadding="12" width="100%">
+			            <tr valign="top">
+					        <td colspan="2">
+						        <p>You are about to publish this Place to ROBLOX.  Please choose how you would like to save your work:</p>
+					        </td>
+				        </tr>
+				        <tr>
+					        <td width="120" valign="top"><input type="submit" name="ChoosePublishContentModificationButton" value="Update" id="ChoosePublishContentModificationButton" class="OKCancelButton" style="width:100%;" /></td>
+					        <td valign="top"><strong>Update an existing Place on ROBLOX.</strong><br />Choose this to make changes to a Place you have previously created.  You will have the opportunity to select which Place you wish to update.</td>
+				        </tr>
+				        <tr>
+					        <td width="120" valign="top"><input class="OKCancelButton" onclick="DialogResult.value='2'; window.close(); return false" style="WIDTH: 100%" type="button" value="Cancel" /></td>
+					        <td valign="top"><strong>Keep playing and exit later.</strong></td>
+				        </tr>
+				    </table>
+			    
+		</form>
+	</body>
+</html>

@@ -1,0 +1,127 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head id="Head1"><title>
+	Toolbox
+</title><link href="../CSS/Base/CSS/Toolbox.css" type="text/css" rel="stylesheet" /></head>
+    <body class="Page" bottommargin="0" leftmargin="0" rightmargin="0">
+        <form name="fToolbox" method="post" action="/IDE/ClientSetsToolbox.aspx" id="fToolbox">
+<div>
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['fToolbox'];
+if (!theForm) {
+    theForm = document.fToolbox;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd" type="text/javascript"></script>
+<script src="/ScriptResource.axd" type="text/javascript"></script>
+<script src="../js/jquery-1.4.4.min.js" type="text/javascript"></script>
+<script src="../js/AjaxHelper.js" type="text/javascript"></script>
+<script src="ClientToolbox.js" type="text/javascript"></script>
+            <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ScriptManager1', 'fToolbox', [], [], [], 90, '');
+//]]>
+</script>
+
+            <div id="ToolboxContainer">
+                <div id="ToolboxControls">
+                    <div id="SetTabs">
+                        <div id="RobloxSets" class="Tabs" onclick="ClientToolbox.ChangeTab('RobloxSets')">ROBLOX Sets</div>
+                        <div id="OtherSets" class="Tabs" onclick="ClientToolbox.ChangeTab('OtherSets')">Inventory</div>
+                         <div  id="MySets" class="Tabs" onclick="ClientToolbox.ChangeTab('MySets')">My Sets</div>
+                    </div>
+                    <div id="ToolboxSelector" style="margin: 5px 0 5px 0;">
+                        <select name="ddlSets" id="ddlSets" class="Toolboxes" onChange="ClientToolbox.DropDownListChanged();">
+
+</select>
+                    </div>
+                    <div id="ToolboxSearch" style="display:none;">
+                        <input type="text" id ="tbSearch" class="Search" onkeypress="return disableEnterKey(event)"/>
+                        <div id="Button" class="ButtonText" onclick="ClientToolbox.Search();">Search</div>
+                     </div>
+                </div>
+                <div id="Navigation" class="Navigation" style="display:none;">
+                    <div id="Previous" onclick="ClientToolbox.Paging('previous')">
+                        <a id="A1" class="PreviousPage" style="cursor:pointer;"><span class="NavigationIndicators">&lt;&lt;</span> Prev</a>
+                    </div>
+                    <div id="Next" onclick="ClientToolbox.Paging('next')">
+                        <a id="A2" class="NextPage" style="cursor:pointer;">Next <span class="NavigationIndicators">&gt;&gt;</span></a>
+                    </div>
+                    <div id="Location">
+                    </div>
+                </div>
+                <div id="ToolboxItems">
+                </div>
+            </div>
+            <script type="text/javascript">
+                ClientToolbox.IsUserAuthenticated = true;
+                ClientToolbox.IsDecalCreationEnabled = true;
+                ClientToolbox.RequestURL = 'http://www.roblox.com/asset/';
+                ClientToolbox.ClientToolboxIE9DragEnabled = true;
+
+                function insertContent(id) {
+                    try {
+                        window.external.Insert(ClientToolbox.RequestURL + "?id=" + id);
+                    }
+                    catch (x) {
+                        alert("Could not insert the requested item");
+                    }
+                }
+                function dragRBX(id) {
+                    try {
+                        window.external.StartDrag(ClientToolbox.RequestURL + "?id=" + id);
+                    }
+                    catch (x) {
+                        alert("Sorry Could not drag the requested item");
+                    }
+                }
+                function disableEnterKey(e)
+                {
+                    var key;
+                    if(window.event)
+                        key = window.event.keyCode; //IE
+                    else
+                        key = e.which; //firefox
+                    return (key != 13);
+                }
+
+                $("#tbSearch").keyup(function(event){
+                    if(event.keyCode == 13){
+                        $("#Button").click();
+                        return false;
+                    }
+                });
+
+                $(function()
+                {
+                    try
+                    {
+                        ClientToolbox.OnPageLoad();
+                    }
+                    catch (x) { }
+                });
+            </script>
+        </form>
+    </body>
+</html>

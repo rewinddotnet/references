@@ -1,0 +1,95 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <title>ROBLOX</title>
+        <link rel="stylesheet" type="text/css" href="/CSS/Base/CSS/AllCSS.ashx?v=&lt;%= Roblox.WebsiteSettings.Properties.Settings.Default.CSSVersion %>&amp;t=RBX2"></link>
+    </head>
+    <body class="InGamePopup">
+        <form name="aspnetForm" method="post" action="/UploadMedia/UploadVideo.aspx" id="aspnetForm">
+<div>
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['aspnetForm'];
+if (!theForm) {
+    theForm = document.aspnetForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd" type="text/javascript"></script>
+<script src="/ScriptResource.axd" type="text/javascript"></script>
+<div>
+
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="" />
+</div>
+            <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager', 'aspnetForm', [], [], [], 90, 'ctl00');
+//]]>
+</script>
+
+            <div style="margin: 12px">
+                
+    <div class="StandardTabWhite">
+        <span>ROBLOX Video</span></div>
+    <div class="StandardBoxWhite">
+        <div id="upload-video-main">
+            <p>
+                Hey, you just recorded a video in ROBLOX! You could:</p>
+            <ul id="upload-video-ul">
+                <li>Go to <a href="#" onclick="window.external.OpenVideoFolder(); return false;">My
+                    Videos</a> folder to check it out!</li>
+                <li>Upload the video to your YouTube account</li>
+            </ul>
+        </div>
+        <hr />
+        
+                <div id="upload-video-main">
+                    <p>
+                        Would you like to upload it to your <span id="ctl00_GameContentPlaceHolder_YoutubeIDLabel">[redacted]</span> YouTube account?</p>
+                    <script type="text/javascript">
+                        function onOK() {
+                            window.external.UploadVideo('[redacted]', true, 1, document.getElementById('video-title').value);
+                            window.close();
+                        }
+
+                        function onCancel() {
+                            window.close();
+                        }
+                    </script>
+                    <span style="font-size: 12pt;">Title of the video: </span>
+                    <input type="text" id="video-title" size="25" value="[redacted]'s ROBLOX video" /><br />
+                    <input type="submit" name="ctl00$GameContentPlaceHolder$PostButton" value="Yes, upload now!" onclick="onOK();" id="ctl00_GameContentPlaceHolder_PostButton" />
+                    <input type="submit" name="ctl00$GameContentPlaceHolder$CancelButton" value="No thanks" onclick="onCancel();" id="ctl00_GameContentPlaceHolder_CancelButton" />
+                    <input type="submit" name="ctl00$GameContentPlaceHolder$DisconnectButton" value="Change YouTube user" id="ctl00_GameContentPlaceHolder_DisconnectButton" />
+                    <br />
+                    <br />
+                </div>
+            
+        <div id="upload-video-footer">
+            <a href="#" onclick="window.external.UploadVideo('', false, 0, ''); window.close(); return false;">
+                Not interested, don't bother me again</a></div>
+    </div>
+
+            </div>
+        </form>
+    </body>
+</html>

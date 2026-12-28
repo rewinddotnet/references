@@ -1,0 +1,74 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Save</title>
+    <link href="../RobloxOld.css" rel="stylesheet" type="text/css" />
+</head>
+<body bgcolor="buttonface" scroll="no">
+    <form name="PublishContent" method="post" action="Save.aspx" id="PublishContent">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="" />
+</div>
+
+<div>
+
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="" />
+</div>
+    <input id="DialogResult" type="hidden" />
+    
+            <table border="0" cellpadding="1" cellspacing="1" height="100%" width="100%">
+                <tr>
+                    <td height="100%">
+                        <table border="0" height="100%" width="100%">
+                            <tr>
+                                <td colspan="2">
+                                    
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="right" style="height: 26px" valign="top">
+                                    Name:
+                                </td>
+                                <td style="height: 26px" width="100%">
+                                    <input name="NameTextBox" type="text" value="Model 3" id="NameTextBox" style="width:100%;" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="right" height="100%" valign="top">
+                                    Description:
+                                </td>
+                                <td height="100%">
+                                    <textarea name="DescriptionTextBox" rows="2" cols="20" id="DescriptionTextBox" style="height:100%;width:100%;"></textarea>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    &nbsp;
+                                </td>
+                                <td width="100%">
+                                    <input id="IsPublicDomainCheckBox" type="checkbox" name="IsPublicDomainCheckBox" /><label for="IsPublicDomainCheckBox">Publish for free public use.</label>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="right">
+                        <table border="0" cellpadding="0" cellspacing="5">
+                            <tr>
+                                <td>
+                                    <input type="submit" name="PublishNewContentButton" value="Publish" id="PublishNewContentButton" class="OKCancelButton" />
+                                </td>
+                                <td>
+                                    <input onclick="window.close(); return false" type="button" value="Cancel" class="OKCancelButton" />
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        
+    </form>
+</body>
+</html>

@@ -1,0 +1,78 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <title>ROBLOX</title>
+        <link rel="stylesheet" type="text/css" href="/CSS/Base/CSS/AllCSS.ashx?v=&lt;%= Roblox.WebsiteSettings.Properties.Settings.Default.CSSVersion %>&amp;t=RBX2"></link>
+        <link rel="stylesheet" type="text/css" href="[redacted]" />
+    </head>
+    <body class="InGamePopup">
+        <form name="aspnetForm" method="post" action="PostImage.aspx" id="aspnetForm">
+<div>
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['aspnetForm'];
+if (!theForm) {
+    theForm = document.aspnetForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd" type="text/javascript"></script>
+<script src="/ScriptResource.axd" type="text/javascript"></script>
+            <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager', document.getElementById('aspnetForm'));
+Sys.WebForms.PageRequestManager.getInstance()._updateControls([], [], [], 90);
+//]]>
+</script>
+
+            <div style="margin: 12px">
+                
+    <div class="StandardTabWhite"><span>ROBLOX Screenshot&nbsp;&nbsp;</span></div>
+    <div class="StandardBoxWhite">
+        <div id="post-image-main">
+            <p>Hey, you just took a screenshot in ROBLOX! You could:</p>
+            <ul id="post-image-ul">
+                <li>Go to <a href="#" onclick="window.external.OpenPicFolder(); return false;">My Pictures</a> folder to check it out!</li>
+                <li>Paste it to your favorite painting software</li>
+            </ul>
+        </div>
+        <hr />
+        
+                <div id="post-image-main">
+                    <p>The image uploading feature is disabled.</p>
+                </div>
+            
+        
+        <div id="post-image-footer"><a href="#" onclick="if ('True' == 'True') window.external.PostImage(false, 0, 0, 0); else window.external.PostImage(false, 0); window.close(); return false;">Never show this again</a></div>
+    </div>
+
+            </div>
+        
+
+<script type="text/javascript">
+//<![CDATA[
+Sys.Application.initialize();
+//]]>
+</script>
+</form>
+    </body>
+</html>
